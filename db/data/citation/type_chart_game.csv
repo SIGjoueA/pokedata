@@ -1,0 +1,2 @@
+id,table_name,row_key,column_name,document_id,observed_value,agrees
+623646,type_chart_game,"[""go""]",*,1064,"{""templates"":""POKEMON_TYPE_*""}",1

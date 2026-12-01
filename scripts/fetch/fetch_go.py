@@ -4,6 +4,8 @@
   bulbapedia  « List of Pokémon by base stats (GO) », « List of moves in Pokémon GO », and the {{Spindata/GO}} blocks of
               every species page (only these blocks are kept: the fingerprint covers the useful content)
   pogowiki    Pokémon GO Wiki (Fandom): « Possible attacks » section of every species page (moves, removed / event moves)
+  go4b        lot 4b pages (trades, friendship, IV floors, lucky, raids, Shadow): Bulbapedia and Pokémon GO Wiki (wikitext),
+              Serebii (HTML reduced to text: the fingerprint covers the text)
 Polite: MediaWiki API, 1 request/second, small batches, identifiable User-Agent.
 """
 import csv, json, os, re, sys, time, urllib.parse
@@ -108,10 +110,41 @@ def wikis(m):
     print("pogowiki species", len(got), "missing", [t for t in ft if t not in got][:20])
 
 
+GO4B_BULBA = ["Trade (GO)", "Individual values", "Raid Battle (GO)", "Shadow Raid", "Mega Raid", "Shadow Pokémon (GO)"]
+GO4B_FANDOM = ["Trading", "Lucky Pokémon", "Combat Power", "Raid Battle", "Weather", "Shadow Pokémon", "Friends"]
+GO4B_SEREBII = ["trades", "luckypokemon", "raidbattles", "research", "friends", "shadowpokemon"]
+
+
+def html_text(h):
+    import html as H
+    h = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<!--.*?-->", "", h)
+    h = re.sub(r"(?i)<(br|tr|p|div|h\d|li|table)[^>]*>", "\n", h)
+    h = re.sub(r"(?i)</t[dh]>", " | ", h)
+    t = H.unescape(re.sub(r"<[^>]+>", "", h))
+    t = re.sub(r"[ \t\r]+", " ", t)
+    return re.sub(r"\n\s*\n+", "\n", t).strip()
+
+
+def go4b(m):
+    for t, (final, rev, text) in mw(BULBA_API, GO4B_BULBA, 6).items():
+        save(m, f"bulbapedia-go:page:{t}", "bulbapedia", f"page-{t}", final, rev, text, BULBA_WIKI)
+    for t, (final, rev, text) in mw(FANDOM_API, GO4B_FANDOM, 7).items():
+        save(m, f"pogowiki:page:{t}", "pogowiki", f"page-{t}", final, rev, text, FANDOM_WIKI)
+    for pg in GO4B_SEREBII:
+        time.sleep(1)
+        url = f"https://www.serebii.net/pokemongo/{pg}.shtml"
+        txt = html_text(http_get(url).decode("latin-1"))
+        fn = GO / "serebii" / f"{pg}.txt"; fn.parent.mkdir(parents=True, exist_ok=True); fn.write_text(txt, "utf-8")
+        m[f"serebii-go:{pg}"] = {"source_id": "serebii", "revision": None, "retrieved_at": NOW, "path": str(fn.relative_to(ROOT)),
+                                 "url": url, "sha256": sha256_bytes(txt.encode()), "title": pg}
+    print("go4b", len(GO4B_BULBA), len(GO4B_FANDOM), len(GO4B_SEREBII))
+
+
 if __name__ == "__main__":
     GO.mkdir(parents=True, exist_ok=True)
     m = load_manifest()
     steps = sys.argv[1:] or ["gm", "wikis"]
     if "gm" in steps: gm(m); save_manifest(m)
     if "wikis" in steps: wikis(m)
+    if "go4b" in steps: go4b(m)
     save_manifest(m)

@@ -2,12 +2,17 @@
  "counts": {
   "evolution_method_go": 567,
   "go_cp_multiplier": 109,
-  "go_learnset": 7876,
-  "go_move": 330,
-  "go_move_stats": 330,
+  "go_friendship_level": 6,
+  "go_iv_floor": 16,
+  "go_learnset": 8932,
+  "go_move": 350,
+  "go_move_stats": 350,
   "go_pokemon": 1394,
   "go_power_up_cost": 98,
-  "go_setting": 13
+  "go_setting": 16,
+  "go_trade_cost": 24,
+  "raid_tier": 13,
+  "type_efficacy": 120
  },
  "discrepancies": {
   "by_table_rule": {
@@ -37,7 +42,7 @@
     "table": "go_pokemon"
    },
    {
-    "chosen": "[\"121-mega\",\"2026-11-30\",null,\"V0121_POKEMON_STARMIE_NORMAL\",276,229,155,\"water\",\"psychic\",null,null,null,null,null,null,null,null,\"{\\\"mega_energy_cost\\\":300,\\\"mega_energy_cost_subsequent\\\":60,\\\"temp_evolution\\\":\\\"TEMP_EVOLUTION_MEGA\\\"}\",null,null]",
+    "chosen": "[\"121-mega\",\"2026-11-30\",null,\"V0121_POKEMON_STARMIE_NORMAL\",276,229,155,\"water\",\"psychic\",null,null,null,null,null,null,null,null,\"{\\\"mega_energy_cost\\\":300,\\\"mega_energy_cost_subsequent\\\":60,\\\"mega_move\\\":\\\"TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE\\\",\\\"temp_evolution\\\":\\\"TEMP_EVOLUTION_MEGA\\\"}\",null,null]",
     "dissent": [
      {
       "document_id": 1066,
@@ -5540,6 +5545,565 @@
   "95:ROCK_SLIDE",
   "97:PSYSHOCK",
   "99:MUD_SHOT_FAST"
+ ],
+ "lot4b": {
+  "apex": {
+   "V0243_POKEMON_RAIKOU_S": 1,
+   "V0244_POKEMON_ENTEI_S": 1,
+   "V0245_POKEMON_SUICUNE_S": 1,
+   "V0249_POKEMON_LUGIA_S": 1,
+   "V0250_POKEMON_HO_OH_S": 1,
+   "V0380_POKEMON_LATIAS_S": 1,
+   "V0381_POKEMON_LATIOS_S": 1
+  },
+  "discrepancies": {
+   "go_iv_floor:majority": 1,
+   "go_iv_floor:open": 4,
+   "go_setting:open": 1,
+   "raid_tier:open": 14
+  },
+  "iv_floor": {
+   "game-data": 1,
+   "majority": 13,
+   "unanimous": 2
+  },
+  "mega_moves": {
+   "added": 20
+  },
+  "open": {
+   "go_iv_floor": 4,
+   "go_setting": 1,
+   "raid_tier": 14
+  },
+  "raid_tier": {
+   "majority": 13
+  },
+  "shadow": {
+   "purified-only": 528,
+   "shadow-only": 528
+  },
+  "trade_cost": {
+   "game-data": 3,
+   "majority": 4,
+   "unanimous": 17
+  }
+ },
+ "lot4b_discrepancies": [
+  {
+   "chosen": "null",
+   "column": "min_iv",
+   "dissent": [
+    {
+     "document_id": 3117,
+     "source": "bulbapedia",
+     "value": {
+      "min_iv": 0
+     }
+    },
+    {
+     "document_id": 3124,
+     "source": "pogowiki",
+     "value": {
+      "min_iv": 10
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"gbl-reward\",\"2026-11-30\"]",
+   "rule": "open",
+   "table": "go_iv_floor"
+  },
+  {
+   "chosen": "null",
+   "column": "min_iv",
+   "dissent": [
+    {
+     "document_id": 3117,
+     "source": "bulbapedia",
+     "value": {
+      "min_iv": 0
+     }
+    },
+    {
+     "document_id": 3124,
+     "source": "pogowiki",
+     "value": {
+      "min_iv": 10
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"max-battle\",\"2026-11-30\"]",
+   "rule": "open",
+   "table": "go_iv_floor"
+  },
+  {
+   "chosen": "null",
+   "column": "min_iv",
+   "dissent": [
+    {
+     "document_id": 3117,
+     "source": "bulbapedia",
+     "value": {
+      "min_iv": 0
+     }
+    },
+    {
+     "document_id": 3124,
+     "source": "pogowiki",
+     "value": {
+      "min_iv": 11
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"super-mega-raid\",\"2026-11-30\"]",
+   "rule": "open",
+   "table": "go_iv_floor"
+  },
+  {
+   "chosen": "null",
+   "column": "min_iv",
+   "dissent": [
+    {
+     "document_id": 3116,
+     "source": "bulbapedia",
+     "value": {
+      "min_iv": 0
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"trade-0\",\"2026-11-30\"]",
+   "rule": "open",
+   "table": "go_iv_floor"
+  },
+  {
+   "chosen": "[\"trade-lucky\",\"2026-11-30\",null,12,null,null,null]",
+   "column": "*",
+   "dissent": [
+    {
+     "document_id": 3129,
+     "source": "serebii",
+     "value": {
+      "min_iv": 10
+     }
+    }
+   ],
+   "note": null,
+   "row": "[\"trade-lucky\",\"2026-11-30\"]",
+   "rule": "majority",
+   "table": "go_iv_floor"
+  },
+  {
+   "chosen": "null",
+   "column": "*",
+   "dissent": [
+    {
+     "document_id": 3116,
+     "source": "bulbapedia",
+     "value": [
+      5,
+      10,
+      25,
+      75
+     ]
+    },
+    {
+     "document_id": 3123,
+     "source": "pogowiki",
+     "value": [
+      5,
+      10,
+      15,
+      20
+     ]
+    }
+   ],
+   "note": "chances de chanceux selon l'âge du Pokémon : les wikis ne concordent pas au-delà de la première année",
+   "row": "[\"lucky.trade_chance_by_age\",\"2026-11-30\"]",
+   "rule": "open",
+   "table": "go_setting"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3118,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.5974,
+      "boss_hp": 600,
+      "time_limit_s": 180
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 600,
+      "time_limit_s": 180
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"1\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3119,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.5974,
+      "boss_hp": 600,
+      "time_limit_s": 180
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 600,
+      "time_limit_s": 180
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"1\",\"go-shadow-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3118,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.73,
+      "boss_hp": 3600,
+      "time_limit_s": 180
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 3600,
+      "time_limit_s": 180
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"3\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3119,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.76,
+      "boss_hp": 4000,
+      "time_limit_s": 180
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 4000,
+      "time_limit_s": 180
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"3\",\"go-shadow-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3118,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 15000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 15000,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"5\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3119,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.82,
+      "boss_hp": 15000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 15000,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"5\",\"go-shadow-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_hp,time_limit_s,boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3118,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 9000,
+      "time_limit_s": 180
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"community-day\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3118,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.985,
+      "boss_hp": 20000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 20000,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"elite\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3118,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 9000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3120,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 9000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 9000,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"mega\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3120,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 22500,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 22500,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"mega-legendary\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3120,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 22500,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 22500,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"primal\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3120,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 25000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 25000,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"super-mega\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3120,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 25000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 25000,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"super-mega-legendary\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  },
+  {
+   "chosen": "null",
+   "column": "boss_cpm",
+   "dissent": [
+    {
+     "document_id": 3118,
+     "source": "bulbapedia",
+     "value": {
+      "boss_cpm": 0.79,
+      "boss_hp": 15000,
+      "time_limit_s": 300
+     }
+    },
+    {
+     "document_id": 3125,
+     "source": "pogowiki",
+     "value": {
+      "boss_hp": 15000,
+      "time_limit_s": 300
+     }
+    }
+   ],
+   "note": "moins de 2 sources concordantes",
+   "row": "[\"go\",\"ultra-beast\",\"go-raid\"]",
+   "rule": "open",
+   "table": "raid_tier"
+  }
  ],
  "mapping": {
   "duplicate": 1024,

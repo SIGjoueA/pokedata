@@ -457,3 +457,19 @@ Règles (`scripts/phases/phase4.py`, téléchargement `scripts/fetch/fetch_go.py
 - **Rapport.** `reports/phase4-go.md` (comparaison au Pokédex), détail dans `reports/phase4-details.json`.
 
 Laissé de côté, en attente de décision (aucune ligne) : les attaques de Queulorior (`SMEARGLE_MOVES_SETTINGS`) ; les attaques données par un changement de forme (`formChanges.moveReassignment` : Kyurem, Necrozma, Zacian / Zamazenta, Dialga / Palkia Originels) ; Mewtwo Armure (forme absente de `form`, lot 4c).
+
+## 25. Phase 4, lot 4b-1 : mécaniques GO (schéma 1.4.0, données 2026.12.01.1)
+
+Script : `scripts/phases/phase4b.py`, après `phase4.py` (même espace de noms). Pages des wikis : `fetch_go.py go4b`.
+
+- **Obscur / Purifié.** Frustration et Retour (shadowChargeMove / purifiedChargeMove du gabarit) dans `go_learnset` avec les statuts `shadow-only` et `purified-only`.
+- **Attaques de Méga.** Gabarits `VM_MOVE_TEMP_EVOLUTION_*` : une ligne `go_move` (identifiant = movementId, `move_id` = attaque de base d'après vfxName) et `go_move_stats` (PvE seulement). La forme Méga y renvoie par `go_pokemon.extra.mega_move` ; pas de ligne de moveset pour les Méga. Ce sont les attaques `*_PLUS` du Pokédex.
+- **Amitié.** `go_friendship_level`, niveaux 0 à 5, GAME_MASTER (FRIENDSHIP_LEVEL_*).
+- **Échanges.** `go_trade_cost` : 4 catégories × 6 niveaux. Ce qui est impossible vient du GAME_MASTER (unlockedTrading, stardust NULL) ; les montants passent par la règle 2 sur 3 (Bulbapedia, Serebii, Pokémon GO Wiki), un wiki ne comptant qu'une voix même cité par deux pages.
+- **IV minimum.** `go_iv_floor` : GAME_MASTER (météo, niveaux max) + règle 2 sur 3 pour le reste. Une absence de plancher dans la liste de Bulbapedia compte comme « 0 ».
+- **Chanceux.** `go_setting` lucky.* ; la chance selon l'âge n'est pas publiée (wikis en désaccord).
+- **Raids.** `raid_tier` (jeu `go`, kinds `go-raid` / `go-shadow-raid`) : PV et durée par la règle 2 sur 3 ; `rules.gm_raid_level` quand l'identifiant RAID_LEVEL_* existe dans le GAME_MASTER ; multiplicateur du boss vide (Bulbapedia seul).
+- **Table des types GO.** `type_chart` « go », `type_chart_game` go → go, `type_efficacy` (couples ≠ 1) depuis POKEMON_TYPE_*.attackScalar.
+- **API.** `go/trade.json` (amitié, coûts, IV minimum, chanceux, échange à distance, questions ouvertes), `go/raids.json`, `type/charts.json`.
+
+Sous-lot 4b-2, à venir : `go_release` (sorties, formes présentes, chromatiques datés quand deux sources concordent, Obscur / Purifié, release_status).

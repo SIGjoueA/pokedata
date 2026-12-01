@@ -1,0 +1,17 @@
+source,valid_from,valid_to,min_iv,iv_bonus,level_min,level_max
+egg,2026-11-30,,10,,,20.0
+purified-bonus,2026-11-30,,,2,25.0,
+raid,2026-11-30,,10,,20.0,20.0
+raid-weather-boosted,2026-11-30,,10,,25.0,25.0
+research,2026-11-30,,10,,,15.0
+rocket,2026-11-30,,0,,8.0,8.0
+rocket-giovanni,2026-11-30,,6,,8.0,8.0
+rocket-weather-boosted,2026-11-30,,4,,13.0,13.0
+shadow-raid,2026-11-30,,6,,,
+trade-1,2026-11-30,,1,,,
+trade-2,2026-11-30,,2,,,
+trade-3,2026-11-30,,3,,,
+trade-4,2026-11-30,,5,,,
+trade-lucky,2026-11-30,,12,,,
+wild,2026-11-30,,0,,,30.0
+wild-weather-boosted,2026-11-30,,4,,6.0,35.0

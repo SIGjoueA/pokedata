@@ -291,6 +291,40 @@ class Api(unittest.TestCase):
         self.assertTrue(any(l["form_id"] == "6" for l in m["learners"]))
         self.assertIn("go_cpm", json.loads((API / "index.json").read_text("utf-8"))["endpoints"])
 
+    def test_phase4b_go(self):
+        db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        q = lambda s_, *a: db.execute(s_, a).fetchall()
+        ls = dict(q("SELECT go_move_id, status FROM go_learnset WHERE form_id='6' AND valid_to IS NULL"))
+        self.assertEqual((ls.get("FRUSTRATION"), ls.get("RETURN")), ("shadow-only", "purified-only"))
+        ex = json.loads(q("SELECT extra FROM go_pokemon WHERE form_id='121-mega' AND valid_to IS NULL")[0][0])
+        self.assertEqual(ex.get("mega_move"), "TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE")
+        self.assertEqual(q("SELECT kind, move_id IS NOT NULL FROM go_move WHERE id=?", ex["mega_move"]), [("charged", 1)])
+        self.assertEqual(q("SELECT stardust FROM go_trade_cost WHERE category='special-new' AND friendship_level=4"), [(40000,)])
+        self.assertEqual(q("SELECT stardust FROM go_trade_cost WHERE category='special-new' AND friendship_level=0"), [(None,)])
+        iv = dict(q("SELECT source, min_iv FROM go_iv_floor WHERE valid_to IS NULL"))
+        self.assertEqual((iv.get("raid"), iv.get("trade-lucky"), iv.get("egg")), (10, 12, 10))
+        self.assertEqual(q("SELECT boss_hp, time_limit_s FROM raid_tier WHERE game_id='go' AND tier='5' AND kind='go-raid'"), [(15000, 300)])
+        f = dict(((a, d), x) for a, d, x in q("SELECT attacking_type, defending_type, factor FROM type_efficacy WHERE type_chart_id='go'"))
+        self.assertAlmostEqual(f[("fire", "grass")], 1.6)
+        self.assertAlmostEqual(f[("normal", "ghost")], 0.390625)
+        self.assertNotIn(("fire", "normal"), f)
+        for t_ in ("go_friendship_level", "go_trade_cost", "go_iv_floor", "raid_tier", "type_efficacy", "type_chart", "type_chart_game"):
+            n = q(f"SELECT COUNT(*) FROM {t_}")[0][0]
+            v = q("SELECT COUNT(*) FROM verification WHERE table_name=? AND status IN ('game-data','majority','unanimous','manual')", t_)[0][0]
+            self.assertTrue(n > 0 and n == v, t_)
+        tr = json.loads((API / "go" / "trade.json").read_text("utf-8"))
+        self.assertEqual(tr["trade_cost"]["by_category"]["special-new"]["4"]["stardust"], 40000)
+        self.assertEqual(len(tr["friendship_levels"]), 6)
+        rd = json.loads((API / "go" / "raids.json").read_text("utf-8"))
+        self.assertTrue(any(t["tier"] == "mega" and t["boss_hp"] == 9000 for t in rd["tiers"]))
+        ch = json.loads((API / "type" / "charts.json").read_text("utf-8"))
+        self.assertEqual(ch["charts"]["go"]["efficacy"]["fire"]["grass"], 1.6)
+        self.assertEqual(ch["charts"]["go"]["games"], ["go"])
+        m = json.loads((API / "go" / "move" / "TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE.json").read_text("utf-8"))
+        self.assertEqual(m["learners"], [{"form_id": "121-mega", "status": "mega-exclusive"}])
+        ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
+        self.assertTrue({"go_trade", "go_raids", "type_charts"} <= set(ep))
+
     def test_search(self):
         s = json.loads((API / "search" / "fr.json").read_text("utf-8"))
         self.assertIn(["pikachu", "Pikachu", 25], s)

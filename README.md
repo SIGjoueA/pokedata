@@ -57,6 +57,9 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/pokemon/{id}/go-cp.json` | PC des 35 combinaisons d'IV à 91 % ou plus aux niveaux 15 à 51, et PC min–max par demi-niveau |
 | `api/v1/go/moves.json`, `go/move/{id}.json` | attaques GO : valeurs PvE et PvP, capacité équivalente de la série principale, Pokémon qui l'apprennent |
 | `api/v1/go/cpm.json` | CPM par demi-niveau (1 à 55), coûts de montée en niveau (poussière, bonbons, bonbons XL), constantes |
+| `api/v1/go/trade.json` | Niveaux d'amitié, coûts d'échange, IV minimum par origine, chanceux |
+| `api/v1/go/raids.json` | Paliers de raid GO : PV du boss, durée |
+| `api/v1/type/charts.json` | Tables des types (pour l'instant celle de Pokémon GO) |
 | `api/v1/type/index.json`, `game/index.json`, `game/{id}.json` | référentiels (`game/{id}.json` : règles et verrous de chromatiques) |
 | `api/v1/search/{lang}.json` | index de recherche `[nom normalisé, nom, id]` |
 | `api/v1/meta/{sources,changelog,verification,languages}.json` | provenance, journal, statuts |

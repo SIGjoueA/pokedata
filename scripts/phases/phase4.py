@@ -164,11 +164,20 @@ for fid, t in sorted(FORM_TPL.items()):
            "base_capture_rate": enc.get("baseCaptureRate"), "base_flee_rate": enc.get("baseFleeRate"), "extra": None,
            "is_tradable": 1 if p_.get("isTradable") else 0, "is_transferable": 1 if p_.get("isTransferable") else 0}
     gp_rows.append(row)
+# Mega-exclusive charged moves (lot 4b): VM_MOVE_TEMP_EVOLUTION_<MEGA…>_V<dex>_POKEMON_<NAME> templates; the go_move rows are
+# added by phase4b, the Mega form points to its move in go_pokemon.extra.mega_move
+VM_MEGA = {}
+for t_, d_ in GMT.items():
+    m_ = re.match(r"VM_MOVE_(TEMP_EVOLUTION_(?:MEGA(?:_[XYZ])?|PRIMAL))_V(\d{4})_POKEMON_", t_)
+    if m_ and "moveSettings" in d_:
+        VM_MEGA[(int(m_.group(2)), m_.group(1))] = (t_, d_["moveSettings"]["movementId"])
 for mf, (bf, t, o_) in sorted(MEGA_OF.items()):
     p_ = gm_tpl[t][2]; st_ = o_["stats"]
     br = next((b for b in p_.get("evolutionBranch", []) if b.get("temporaryEvolution") == o_["tempEvoId"]), {})
     t1, t2 = _types(o_.get("typeOverride1") or p_.get("type"), o_.get("typeOverride2") if "typeOverride1" in o_ else p_.get("type2"))
     ex = {k2: br[k1] for k1, k2 in (("temporaryEvolutionEnergyCost", "mega_energy_cost"), ("temporaryEvolutionEnergyCostSubsequent", "mega_energy_cost_subsequent")) if k1 in br}
+    vm_ = VM_MEGA.get((int(FORMS[bf]["species_id"]), o_["tempEvoId"]))
+    if vm_: ex["mega_move"] = vm_[1]
     gp_rows.append({"form_id": mf, "valid_from": GM_DATE, "valid_to": None, "template_id": t, "base_atk": st_["baseAttack"], "base_def": st_["baseDefense"],
                     "base_sta": st_["baseStamina"], "type1_id": t1, "type2_id": t2, "buddy_km": None, "candy_to_evolve": None, "third_move_stardust": None,
                     "third_move_candy": None, "purify_stardust": None, "purify_candy": None, "base_capture_rate": None, "base_flee_rate": None,
@@ -482,4 +491,4 @@ P4["discrepancies"] = {"by_table_rule": dict(collections.Counter(f"{d_[0]}:{d_[4
                                  for d_ in _dd]}
 json.dump(P4, open(ROOT / "reports/phase4-details.json", "w"), ensure_ascii=False, indent=1, sort_keys=True, default=list)
 print("phase4", json.dumps({k: P4[k] for k in ("counts", "mapping", "stats_check", "move_check", "learnset", "evolutions", "wiki_blocks")}, ensure_ascii=False, default=dict))
-if os.environ.get("P4_DRY"): sys.exit(0)
+if os.environ.get("P4_DRY") and "4b" not in PHASES: sys.exit(0)

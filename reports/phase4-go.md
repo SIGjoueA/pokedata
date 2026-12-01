@@ -8,12 +8,17 @@ Photo du GAME_MASTER du **2026-11-30** (miroir alexelgt, relu sur le miroir Poke
 |---|---|
 | evolution_method_go | 567 |
 | go_cp_multiplier | 109 |
-| go_learnset | 7876 |
-| go_move | 330 |
-| go_move_stats | 330 |
+| go_friendship_level | 6 |
+| go_iv_floor | 16 |
+| go_learnset | 8932 |
+| go_move | 350 |
+| go_move_stats | 350 |
 | go_pokemon | 1394 |
 | go_power_up_cost | 98 |
-| go_setting | 13 |
+| go_setting | 16 |
+| go_trade_cost | 24 |
+| raid_tier | 13 |
+| type_efficacy | 120 |
 | evolution_method (jeu go) | 567 (dont 8 paires d'évolution nouvelles) |
 
 Movesets : 7542 normales, 215 élite, 119 legacy. Formes non reprises (costumes, motifs) : 140 gabarits ; elles relèvent du lot 4c.
@@ -34,9 +39,9 @@ Distance de copain : 0 écarts. Coût de la 2e attaque chargée : 0 écarts.
 
 ## Attaques
 
-- pokedata : 330 attaques (81 immédiates), dont 326 avec des valeurs PvP. Pokédex : 324.
+- pokedata : 350 attaques (81 immédiates), dont 326 avec des valeurs PvP. Pokédex : 324.
 - Seulement dans le Pokédex : ACID_SPRAY_PLUS, BRICK_BREAK_PLUS, DRILL_PECK_PLUS, DYNAMIC_PUNCH_PLUS, FUTURE_SIGHT_PLUS, LIQUIDATION_PLUS, MOONBLAST_PLUS, MYST_FIRE_PLUS, NIGHT_SHADE_PLUS, OMINOUS_WIND_PLUS, OUTRAGE_PLUS, PSYBEAM_PLUS, SEED_BOMB_PLUS, SURF_PLUS, VOLT_TACKLE_PLUS, ZAP_CANNON_PLUS.
-- Seulement dans pokedata : AEROBLAST_PLUS, AEROBLAST_PLUS_PLUS, CRUSH_CLAW, FISSURE, GIGA_DRAIN, GULP_MISSILE_GORGING, GULP_MISSILE_GULPING, HEART_STAMP, HORN_DRILL, HYDRO_PUMP_BLASTOISE, KOWTOW_CLEAVE, LEECH_LIFE, MEGA_DRAIN, REST, SACRED_FIRE_PLUS, SACRED_FIRE_PLUS_PLUS, SCALD_BLASTOISE, SECRET_SWORD, SOAK_FAST, WATER_GUN_FAST_BLASTOISE, WRAP_GREEN, WRAP_PINK.
+- Seulement dans pokedata : AEROBLAST_PLUS, AEROBLAST_PLUS_PLUS, CRUSH_CLAW, FISSURE, GIGA_DRAIN, GULP_MISSILE_GORGING, GULP_MISSILE_GULPING, HEART_STAMP, HORN_DRILL, HYDRO_PUMP_BLASTOISE, KOWTOW_CLEAVE, LEECH_LIFE, MEGA_DRAIN, REST, SACRED_FIRE_PLUS, SACRED_FIRE_PLUS_PLUS, SCALD_BLASTOISE, SECRET_SWORD, SOAK_FAST, TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL, TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE, TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL, TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE, TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE, TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY, TEMP_EVOLUTION_MEGA_V0229_POKEMON_HOUNDOOM, TEMP_EVOLUTION_MEGA_V0302_POKEMON_SABLEYE, TEMP_EVOLUTION_MEGA_V0310_POKEMON_MANECTRIC, TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR, TEMP_EVOLUTION_MEGA_V0609_POKEMON_CHANDELURE, TEMP_EVOLUTION_MEGA_V0652_POKEMON_CHESNAUGHT, TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX, TEMP_EVOLUTION_MEGA_V0658_POKEMON_GRENINJA, TEMP_EVOLUTION_MEGA_V0687_POKEMON_MALAMAR, TEMP_EVOLUTION_MEGA_V0870_POKEMON_FALINKS, TEMP_EVOLUTION_MEGA_X_V0026_POKEMON_RAICHU, TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO, TEMP_EVOLUTION_MEGA_Y_V0026_POKEMON_RAICHU, TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO, WATER_GUN_FAST_BLASTOISE, WRAP_GREEN, WRAP_PINK.
 - PvE (puissance/énergie/durée) : 0 écarts. PvP (puissance/énergie/tours) : 0 écarts.
 
 ## Movesets
@@ -205,5 +210,93 @@ Sur 1273 formes communes (hors Méga) : 1247 movesets identiques ; 10 avec un po
 - **Queulorior (235)** : le GAME_MASTER ne lui donne aucune attaque dans son gabarit ; ses attaques viennent de SMEARGLE_MOVES_SETTINGS (Gribouille). Le Pokédex les met toutes en « normales ». Les classer ainsi dans go_learnset serait une convention nouvelle : pas de ligne pour l'instant.
 - **Attaques liées à un changement de forme** (Kyurem Noir / Blanc, Necrozma Crinière / Ailes, Zacian / Zamazenta Couronnés, Dialga / Palkia Originels) : le GAME_MASTER les donne dans formChanges.moveReassignment, pas dans le gabarit de la forme. Le Pokédex les compte en normales ou en élite. Même chose : convention à valider, pas de ligne.
 - **Mewtwo Armure (150-armored)** et les formes femelles / Gigamax que le Pokédex couvre : pas de forme correspondante dans pokedata (Mewtwo Armure) ou pas de gabarit propre dans le GAME_MASTER (stats identiques à la forme de base). Mewtwo Armure relève des formes propres à GO (lot 4c).
-- **Attaques _PLUS** du Pokédex (LIQUIDATION_PLUS…) : absentes du GAME_MASTER du 30/11 ; elles ne sont pas reprises.
+- **Attaques _PLUS** du Pokédex : voir le lot 4b ci-dessous (ce sont les attaques propres aux Méga-Évolutions, reprises sous leur identifiant du GAME_MASTER).
+
+# Lot 4b : Obscur / Purifié, attaques de Méga, amitié, échanges, IV, chanceux, raids, table des types
+
+Tout ce qui est dans le GAME_MASTER est pris tel quel (game-data). Le reste passe par la règle 2 sur 3 entre Bulbapedia, Serebii et le Pokémon GO Wiki (Poképédia n'a pas de page pour ces mécaniques) : une valeur n'est publiée que si deux sources au moins la donnent, et un wiki cité par deux de ses pages ne compte qu'une fois. Sinon : rien de publié, écart « open ».
+
+| table | lignes | détail |
+|---|---|---|
+| go_learnset (Obscur / Purifié) | 1056 | 528 Frustration (shadow-only), 528 Retour (purified-only) |
+| go_move + go_move_stats (Méga) | 20 | attaques chargées propres à une Méga, PvE seulement |
+| go_friendship_level | 6 | niveaux 0 à 5, GAME_MASTER |
+| go_trade_cost | 24 | 3 game-data, 4 majority, 17 unanimous |
+| go_iv_floor | 16 | 1 game-data, 13 majority, 2 unanimous |
+| raid_tier | 13 | 13 majority |
+| go_setting (ajouts) | 3 | lucky.powerup_stardust_discount (GM), lucky.trade_chance_base (2 wikis), trade.remote (GM) |
+| type_efficacy (table GO) | 120 | couples ≠ 1 de la table « go », GAME_MASTER |
+
+## D'où viennent les attaques *_PLUS du Pokédex
+
+Ce ne sont ni des variantes Obscures ni des attaques d'événement. Le GAME_MASTER a des gabarits `VM_MOVE_TEMP_EVOLUTION_MEGA[_X|_Y]_V<num>_POKEMON_<NOM>` : une attaque chargée réservée à la Méga-Évolution (verrouillée, énergie −100), dont le champ vfxName renvoie à l'attaque de base (liquidation, outrage…). Le Pokédex les a ajoutées à la main sous le nom `<BASE>_PLUS` (build/go-moves-patch.json, apply-v58.py, fix-v60-41.mjs). pokedata les reprend sous l'identifiant du GAME_MASTER (movementId), relie move_id à l'attaque de base par vfxName, et la forme Méga y renvoie par go_pokemon.extra.mega_move (aucune ligne de moveset pour les Méga, comme au lot 4a). Aucun gabarit COMBAT_ n'existe pour elles : pas de valeurs PvP.
+
+| forme | GAME_MASTER (pokedata) | attaque de base (id) / puissance | Pokédex |
+|---|---|---|---|
+| 15-mega | TEMP_EVOLUTION_MEGA_V0015_POKEMON_BEEDRILL | 565 / 140 | — |
+| 26-mega-x | TEMP_EVOLUTION_MEGA_X_V0026_POKEMON_RAICHU | 344 / 170 | VOLT_TACKLE_PLUS (même puissance) |
+| 26-mega-y | TEMP_EVOLUTION_MEGA_Y_V0026_POKEMON_RAICHU | 192 / 160 | ZAP_CANNON_PLUS (même puissance) |
+| 36-mega | TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE | 585 / 160 | MOONBLAST_PLUS (même puissance) |
+| 71-mega | TEMP_EVOLUTION_MEGA_V0071_POKEMON_VICTREEBEL | 491 / 160 | ACID_SPRAY_PLUS (même puissance) |
+| 121-mega | TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE | 710 / 180 | LIQUIDATION_PLUS (même puissance) |
+| 149-mega | TEMP_EVOLUTION_MEGA_V0149_POKEMON_DRAGONITE | 200 / 185 | OUTRAGE_PLUS (même puissance) |
+| 150-mega-x | TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO | 223 / 130 | DYNAMIC_PUNCH_PLUS (même puissance) |
+| 150-mega-y | TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO | 248 / 140 | FUTURE_SIGHT_PLUS (même puissance) |
+| 227-mega | TEMP_EVOLUTION_MEGA_V0227_POKEMON_SKARMORY | 65 / 170 | DRILL_PECK_PLUS (même puissance) |
+| 229-mega | TEMP_EVOLUTION_MEGA_V0229_POKEMON_HOUNDOOM | 399 / 150 | — |
+| 302-mega | TEMP_EVOLUTION_MEGA_V0302_POKEMON_SABLEYE | 101 / 160 | NIGHT_SHADE_PLUS (même puissance) |
+| 310-mega | TEMP_EVOLUTION_MEGA_V0310_POKEMON_MANECTRIC | 435 / 150 | — |
+| 398-mega | TEMP_EVOLUTION_MEGA_V0398_POKEMON_STARAPTOR | 413 / 150 | — |
+| 609-mega | TEMP_EVOLUTION_MEGA_V0609_POKEMON_CHANDELURE | 466 / 145 | OMINOUS_WIND_PLUS (même puissance) |
+| 652-mega | TEMP_EVOLUTION_MEGA_V0652_POKEMON_CHESNAUGHT | 402 / 150 | SEED_BOMB_PLUS (même puissance) |
+| 655-mega | TEMP_EVOLUTION_MEGA_V0655_POKEMON_DELPHOX | 595 / 140 | MYST_FIRE_PLUS (même puissance) |
+| 658-mega | TEMP_EVOLUTION_MEGA_V0658_POKEMON_GRENINJA | 57 / 130 | SURF_PLUS (même puissance) |
+| 687-mega | TEMP_EVOLUTION_MEGA_V0687_POKEMON_MALAMAR | 60 / 170 | PSYBEAM_PLUS (même puissance) |
+| 870-mega | TEMP_EVOLUTION_MEGA_V0870_POKEMON_FALINKS | 280 / 150 | BRICK_BREAK_PLUS (même puissance) |
+
+Le GAME_MASTER du 2026-11-30 en a 20, le Pokédex 16 : les quatre de plus (Dardargnan, Démolosse, Élecsprint, Étouraptor) sont arrivées après la photo du Pokédex.
+Les seules attaques du GAME_MASTER nommées *_PLUS (AEROBLAST_PLUS, AEROBLAST_PLUS_PLUS, SACRED_FIRE_PLUS, SACRED_FIRE_PLUS_PLUS) sont autre chose : les shadowChargeMove / purifiedChargeMove de Lugia et Ho-Oh Obscurs Apex (gabarits V0249_POKEMON_LUGIA_S, V0250_POKEMON_HO_OH_S). Ces formes « _S » (7 gabarits : V0243_POKEMON_RAIKOU_S, V0244_POKEMON_ENTEI_S, V0245_POKEMON_SUICUNE_S, V0249_POKEMON_LUGIA_S, V0250_POKEMON_HO_OH_S, V0380_POKEMON_LATIAS_S, V0381_POKEMON_LATIOS_S) n'ont pas de ligne dans `form` : elles relèvent des formes propres à GO (lot 4c), rien de publié.
+
+## Obscur et Purifié
+
+Frustration / Retour : pokedata 528 formes, Pokédex 659 formes (champs shm / pum). Seulement dans le Pokédex : 132 — 3-female, 3-gmax, 3-mega, 6-gmax, 6-mega-x, 6-mega-y, 9-gmax, 9-mega, 12-female, 12-gmax, 15-mega, 18-mega, 19-female, 20-female, 41-female, 42-female, 44-female, 45-female, 52-gmax, 64-female, 65-female, 65-mega, 68-gmax, 71-mega, 80-mega, 94-gmax, 94-mega, 97-female, 99-gmax, 111-female, 112-female, 115-mega, 121-mega, 123-female, 127-mega, 129-female, 130-female, 130-mega, 131-gmax, 142-mega, 143-gmax, 149-mega, 150-mega-x, 150-mega-y, 154-female, 165-female, 166-female, 178-female, 181-mega, 185-female, 186-female, 190-female, 194-female, 195-female, 198-female, 202-female, 203-female, 207-female, 208-female, 208-mega …. Seulement dans pokedata : 1 — 555-galar-zen.
+Les formes du Pokédex en plus sont surtout des Méga (le Pokédex recopie le bloc de la forme de base) et des formes sans gabarit propre. La disponibilité Obscur / Purifié elle-même (go_release shadow / purified) vient au sous-lot 4b-2.
+
+## Table des types GO
+
+120 couples ≠ 1. Le Pokédex n'a pas de table GO (core.json : tables 1, 2 et 6 des jeux principaux). En convertissant sa table 6 (×2 → 1,6 ; ×0,5 → 0,625 ; ×0 → 0,390625), aucun écart : les deux concordent.
+Les tables des jeux principaux (type_chart 1/2/6) ne sont pas encore remplies : elles viendront avec un lot dédié.
+
+## Échanges, IV, raids : ce qui est publié
+
+- **Amitié** : seuils de 0 / 1 / 7 / 30 / 90 points (niveau 5 « Ami pour toujours » : 90 aussi dans le GAME_MASTER), bonus d'attaque 1 → 1,12, remise d'échange 0 / 0 / 20 % / 92 % / 96 % / 96 %, tout du GAME_MASTER.
+- **Coûts d'échange** : niveaux 1 à 4, les trois wikis concordent (unanimous). Niveau 0 : les échanges spéciaux et les nouveaux Pokémon sont impossibles (GAME_MASTER, unlockedTrading) ; l'échange ordinaire à 100 Poussières vient de Bulbapedia + Pokémon GO Wiki. Niveau 5 : Bulbapedia, plus la remise du GAME_MASTER identique au niveau 4 (majority, avec une note).
+- **IV minimum** : sauvage 0 (4 et niveau 6–35 par météo, GAME_MASTER), œuf / raid / études 10, raid Obscur et Giovanni 6, Rocket 0 (4 par météo, niveau 8 / 13), échanges 1 / 2 / 3 / 5 selon l'amitié, échange chanceux 12, purification +2 et niveau 25.
+- **Raids** : PV du boss et durée pour 13 paliers (1, 3, 5, Méga, Méga légendaire, Primo, Ultra-Chimère, Élite, Super Méga ×2, Obscur 1 / 3 / 5). Le palier Jour de Communauté n'est que chez Bulbapedia : pas publié. Les anciens paliers 2 et 4 ne sont pas repris.
+
+## Écarts du lot 4b
+
+| table : règle | nombre |
+|---|---|
+| go_iv_floor:majority | 1 |
+| go_iv_floor:open | 4 |
+| go_setting:open | 1 |
+| raid_tier:open | 14 |
+
+- **go_iv_floor** gbl-reward, 2026-11-30 (open, min_iv) : bulbapedia {"min_iv": 0}; pogowiki {"min_iv": 10} — moins de 2 sources concordantes
+- **go_iv_floor** max-battle, 2026-11-30 (open, min_iv) : bulbapedia {"min_iv": 0}; pogowiki {"min_iv": 10} — moins de 2 sources concordantes
+- **go_iv_floor** super-mega-raid, 2026-11-30 (open, min_iv) : bulbapedia {"min_iv": 0}; pogowiki {"min_iv": 11} — moins de 2 sources concordantes
+- **go_iv_floor** trade-0, 2026-11-30 (open, min_iv) : bulbapedia {"min_iv": 0} — moins de 2 sources concordantes
+- **go_iv_floor** trade-lucky, 2026-11-30 (majority) : serebii {"min_iv": 10}
+- **go_setting** lucky.trade_chance_by_age, 2026-11-30 (open) : bulbapedia [5, 10, 25, 75]; pogowiki [5, 10, 15, 20] — chances de chanceux selon l'âge du Pokémon : les wikis ne concordent pas au-delà de la première année
+- **raid_tier** go, community-day, go-raid (open, boss_hp,time_limit_s,boss_cpm) : bulbapedia {"boss_cpm": 0.79, "boss_hp": 9000, "time_limit_s": 180} — moins de 2 sources concordantes
+- **raid_tier, multiplicateur du boss** (13 paliers) : seul Bulbapedia donne ce multiplicateur (le Pokémon GO Wiki ne donne que les PV, Serebii rien). Colonne laissée vide, écart open.
+
+## Points laissés de côté au lot 4b
+
+- **IV minimum contestés** : combats Dynamax (Pokémon GO Wiki 10, Bulbapedia ne liste aucun plancher), Super Méga-Raids (11 contre aucun), récompenses de Ligue de combat (10 contre aucun), échange entre simples amis (Bulbapedia seul). Rien de publié ; un troisième avis réglerait la question.
+- **Chance d'obtenir un chanceux selon l'âge du Pokémon** : Bulbapedia 5 / 10 / 25 / 75 %, Pokémon GO Wiki 5 / 10 / 15 / 20 %. Seuls les 5 % de la première année sont publiés.
+- **Échange chanceux** : Serebii dit 10/10/10, Bulbapedia et le Pokémon GO Wiki 12/12/12 : 12 retenu (majority).
+- **Sous-lot 4b-2** (sorties, formes présentes dans GO, chromatiques datés, Obscur / Purifié disponibles, release_status) : pas dans cette release.
+- **Échangeable / transférable et legacy** : déjà publiés au lot 4a (GAME_MASTER ; legacy confirmé par Bulbapedia ET le Pokémon GO Wiki).
 

@@ -1,0 +1,2 @@
+table_name,row_key,column_name,status,value_sha256,sources_fingerprint,verified_at,update_id
+type_chart,"[""go""]",*,game-data,78be4e0eec0b84294825aa67e67f7f105716b88f757e81141ad0ddf284566150,550bc8a3dd7fabc2381d6c590d806fdfb2547c4675a7c35f74b1a0e1723041f2,2026-12-01T16:36:54Z,16

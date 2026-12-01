@@ -1,0 +1,14 @@
+game_id,tier,kind,boss_level,boss_hp,boss_cpm,time_limit_s,rules
+go,1,go-raid,,600,,180,
+go,1,go-shadow-raid,,600,,180,"{""gm_raid_level"":""RAID_LEVEL_1_SHADOW""}"
+go,3,go-raid,,3600,,180,
+go,3,go-shadow-raid,,4000,,180,"{""gm_raid_level"":""RAID_LEVEL_3_SHADOW""}"
+go,5,go-raid,,15000,,300,
+go,5,go-shadow-raid,,15000,,300,"{""gm_raid_level"":""RAID_LEVEL_5_SHADOW""}"
+go,elite,go-raid,,20000,,300,
+go,mega,go-raid,,9000,,300,"{""gm_raid_level"":""RAID_LEVEL_MEGA""}"
+go,mega-legendary,go-raid,,22500,,300,"{""gm_raid_level"":""RAID_LEVEL_MEGA_5""}"
+go,primal,go-raid,,22500,,300,"{""gm_raid_level"":""RAID_LEVEL_PRIMAL""}"
+go,super-mega,go-raid,,25000,,300,
+go,super-mega-legendary,go-raid,,25000,,300,
+go,ultra-beast,go-raid,,15000,,300,"{""gm_raid_level"":""RAID_LEVEL_ULTRA_BEAST""}"

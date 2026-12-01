@@ -163,6 +163,96 @@ w("## Points laissés de côté (à trancher, rien de publié)\n")
 w("- **Queulorior (235)** : le GAME_MASTER ne lui donne aucune attaque dans son gabarit ; ses attaques viennent de SMEARGLE_MOVES_SETTINGS (Gribouille). Le Pokédex les met toutes en « normales ». Les classer ainsi dans go_learnset serait une convention nouvelle : pas de ligne pour l'instant.")
 w("- **Attaques liées à un changement de forme** (Kyurem Noir / Blanc, Necrozma Crinière / Ailes, Zacian / Zamazenta Couronnés, Dialga / Palkia Originels) : le GAME_MASTER les donne dans formChanges.moveReassignment, pas dans le gabarit de la forme. Le Pokédex les compte en normales ou en élite. Même chose : convention à valider, pas de ligne.")
 w("- **Mewtwo Armure (150-armored)** et les formes femelles / Gigamax que le Pokédex couvre : pas de forme correspondante dans pokedata (Mewtwo Armure) ou pas de gabarit propre dans le GAME_MASTER (stats identiques à la forme de base). Mewtwo Armure relève des formes propres à GO (lot 4c).")
-w("- **Attaques _PLUS** du Pokédex (LIQUIDATION_PLUS…) : absentes du GAME_MASTER du 30/11 ; elles ne sont pas reprises.")
+w("- **Attaques _PLUS** du Pokédex : voir le lot 4b ci-dessous (ce sont les attaques propres aux Méga-Évolutions, reprises sous leur identifiant du GAME_MASTER).")
 w("")
+
+# =============================================================================== lot 4b
+B = det.get("lot4b")
+if B:
+    w("# Lot 4b : Obscur / Purifié, attaques de Méga, amitié, échanges, IV, chanceux, raids, table des types\n")
+    w("Tout ce qui est dans le GAME_MASTER est pris tel quel (game-data). Le reste passe par la règle 2 sur 3 entre Bulbapedia, Serebii et le "
+      "Pokémon GO Wiki (Poképédia n'a pas de page pour ces mécaniques) : une valeur n'est publiée que si deux sources au moins la donnent, "
+      "et un wiki cité par deux de ses pages ne compte qu'une fois. Sinon : rien de publié, écart « open ».\n")
+    n = lambda t: q(f"SELECT COUNT(*) c FROM {t}")[0]["c"]
+    w("| table | lignes | détail |\n|---|---|---|")
+    w(f"| go_learnset (Obscur / Purifié) | {B['shadow'].get('shadow-only', 0) + B['shadow'].get('purified-only', 0)} | {B['shadow'].get('shadow-only', 0)} Frustration (shadow-only), {B['shadow'].get('purified-only', 0)} Retour (purified-only) |")
+    w(f"| go_move + go_move_stats (Méga) | {B['mega_moves'].get('added', 0)} | attaques chargées propres à une Méga, PvE seulement |")
+    w(f"| go_friendship_level | {n('go_friendship_level')} | niveaux 0 à 5, GAME_MASTER |")
+    for t, k in (("go_trade_cost", "trade_cost"), ("go_iv_floor", "iv_floor"), ("raid_tier", "raid_tier")):
+        w(f"| {t} | {n(t)} | " + ", ".join(f"{v} {s_}" for s_, v in sorted(B.get(k, {}).items())) + " |")
+    w(f"| go_setting (ajouts) | 3 | lucky.powerup_stardust_discount (GM), lucky.trade_chance_base (2 wikis), trade.remote (GM) |")
+    w(f"| type_efficacy (table GO) | {n('type_efficacy')} | couples ≠ 1 de la table « go », GAME_MASTER |")
+    w("")
+    w("## D'où viennent les attaques *_PLUS du Pokédex\n")
+    w("Ce ne sont ni des variantes Obscures ni des attaques d'événement. Le GAME_MASTER a des gabarits `VM_MOVE_TEMP_EVOLUTION_MEGA[_X|_Y]_V<num>_POKEMON_<NOM>` : "
+      "une attaque chargée réservée à la Méga-Évolution (verrouillée, énergie −100), dont le champ vfxName renvoie à l'attaque de base (liquidation, outrage…). "
+      "Le Pokédex les a ajoutées à la main sous le nom `<BASE>_PLUS` (build/go-moves-patch.json, apply-v58.py, fix-v60-41.mjs). "
+      "pokedata les reprend sous l'identifiant du GAME_MASTER (movementId), relie move_id à l'attaque de base par vfxName, et la forme Méga y renvoie par go_pokemon.extra.mega_move "
+      "(aucune ligne de moveset pour les Méga, comme au lot 4a). Aucun gabarit COMBAT_ n'existe pour elles : pas de valeurs PvP.\n")
+    pxp = {}
+    for fid, g_ in px.items():
+        for m_ in g_.get("cm", []) or []:
+            if m_.endswith("_PLUS"): pxp[fid] = m_
+    ours_p = {f: json.loads(r["extra"]).get("mega_move") for f, r in gp.items() if r["extra"] and "mega_move" in r["extra"]}
+    w("| forme | GAME_MASTER (pokedata) | attaque de base (id) / puissance | Pokédex |\n|---|---|---|---|")
+    for f in sorted(set(pxp) | set(ours_p), key=lambda f: (int(f.split("-")[0]), f)):
+        m_ = ours_p.get(f); base = mv.get(m_, {}).get("move_id") if m_ else None
+        pw = mv.get(m_, {}).get("pve_power") if m_ else None
+        pxv = pxm.get(pxp.get(f), [None, None, None]) if f in pxp else None
+        cmp_ = "" if not (pxv and m_) else (" (même puissance)" if pxv[2] == pw else f" (puissance Pokédex {pxv[2]}, GM {pw})")
+        w(f"| {f} | {m_ or '—'} | {base or '—'}{f' / {pw}' if pw else ''} | {pxp.get(f, '—')}{cmp_} |")
+    w(f"\nLe GAME_MASTER du {snap} en a {len(ours_p)}, le Pokédex {len(pxp)} : les quatre de plus (Dardargnan, Démolosse, Élecsprint, Étouraptor) sont arrivées après la photo du Pokédex.")
+    gm_plus = ["AEROBLAST_PLUS", "AEROBLAST_PLUS_PLUS", "SACRED_FIRE_PLUS", "SACRED_FIRE_PLUS_PLUS"]
+    w(f"Les seules attaques du GAME_MASTER nommées *_PLUS ({', '.join(gm_plus)}) sont autre chose : les shadowChargeMove / purifiedChargeMove de Lugia et Ho-Oh Obscurs Apex "
+      f"(gabarits V0249_POKEMON_LUGIA_S, V0250_POKEMON_HO_OH_S). Ces formes « _S » ({len(B.get('apex', {}))} gabarits : {', '.join(sorted(B.get('apex', {})))}) n'ont pas de ligne dans `form` : "
+      "elles relèvent des formes propres à GO (lot 4c), rien de publié.\n")
+    # Frustration / Return vs Pokédex
+    shm = {f: g_.get("shm") for f, g_ in px.items() if g_.get("shm")}
+    ours_sh = {f for f, m in ls.items() if any(s_ == "shadow-only" for s_ in m.values())}
+    only_px_sh = sorted(set(shm) - ours_sh, key=lambda f: (int(f.split("-")[0]), f))
+    only_us_sh = sorted(ours_sh - set(shm), key=lambda f: (int(f.split("-")[0]), f))
+    w("## Obscur et Purifié\n")
+    w(f"Frustration / Retour : pokedata {len(ours_sh)} formes, Pokédex {len(shm)} formes (champs shm / pum). "
+      f"Seulement dans le Pokédex : {len(only_px_sh)} — {', '.join(only_px_sh[:60])}{' …' if len(only_px_sh) > 60 else ''}. "
+      f"Seulement dans pokedata : {len(only_us_sh)}{' — ' + ', '.join(only_us_sh[:40]) if only_us_sh else ''}.")
+    w("Les formes du Pokédex en plus sont surtout des Méga (le Pokédex recopie le bloc de la forme de base) et des formes sans gabarit propre. "
+      "La disponibilité Obscur / Purifié elle-même (go_release shadow / purified) vient au sous-lot 4b-2.\n")
+    # type chart vs mainline Pokédex chart
+    w("## Table des types GO\n")
+    tc = {(r["attacking_type"], r["defending_type"]): r["factor"] for r in q("SELECT * FROM type_efficacy WHERE type_chart_id='go'")}
+    try:
+        core = json.loads((PX / "core.json").read_text("utf-8")).get("charts", {})
+        ch6 = core.get("6", {})
+        conv = {2: 1.6, 0.5: 0.625, 0: 0.390625}
+        dif = [f"{a}→{d} : GO {f_}, jeux principaux {ch6.get(a, {}).get(d, 1)}" for (a, d), f_ in tc.items() if conv.get(ch6.get(a, {}).get(d, 1), 1) != f_]
+        dif += [f"{a}→{d} : absent de GO, jeux principaux {v}" for a, dd in ch6.items() for d, v in dd.items() if (a, d) not in tc and v != 1]
+        w(f"{len(tc)} couples ≠ 1. Le Pokédex n'a pas de table GO (core.json : tables 1, 2 et 6 des jeux principaux). En convertissant sa table 6 (×2 → 1,6 ; ×0,5 → 0,625 ; ×0 → 0,390625), "
+          f"{len(dif) or 'aucun'} écart{'s' if len(dif) > 1 else ''}{' : ' + '; '.join(dif[:20]) if dif else ' : les deux concordent'}.")
+    except Exception as e:
+        w(f"{len(tc)} couples ≠ 1 (comparaison avec le Pokédex impossible : {e}).")
+    w("Les tables des jeux principaux (type_chart 1/2/6) ne sont pas encore remplies : elles viendront avec un lot dédié.\n")
+    w("## Échanges, IV, raids : ce qui est publié\n")
+    w("- **Amitié** : seuils de 0 / 1 / 7 / 30 / 90 points (niveau 5 « Ami pour toujours » : 90 aussi dans le GAME_MASTER), bonus d'attaque 1 → 1,12, remise d'échange 0 / 0 / 20 % / 92 % / 96 % / 96 %, tout du GAME_MASTER.")
+    w("- **Coûts d'échange** : niveaux 1 à 4, les trois wikis concordent (unanimous). Niveau 0 : les échanges spéciaux et les nouveaux Pokémon sont impossibles (GAME_MASTER, unlockedTrading) ; "
+      "l'échange ordinaire à 100 Poussières vient de Bulbapedia + Pokémon GO Wiki. Niveau 5 : Bulbapedia, plus la remise du GAME_MASTER identique au niveau 4 (majority, avec une note).")
+    w("- **IV minimum** : sauvage 0 (4 et niveau 6–35 par météo, GAME_MASTER), œuf / raid / études 10, raid Obscur et Giovanni 6, Rocket 0 (4 par météo, niveau 8 / 13), échanges 1 / 2 / 3 / 5 selon l'amitié, échange chanceux 12, purification +2 et niveau 25.")
+    w("- **Raids** : PV du boss et durée pour 13 paliers (1, 3, 5, Méga, Méga légendaire, Primo, Ultra-Chimère, Élite, Super Méga ×2, Obscur 1 / 3 / 5). "
+      "Le palier Jour de Communauté n'est que chez Bulbapedia : pas publié. Les anciens paliers 2 et 4 ne sont pas repris.\n")
+    w("## Écarts du lot 4b\n")
+    w("| table : règle | nombre |\n|---|---|")
+    for k, v in sorted(B.get("discrepancies", {}).items()): w(f"| {k} | {v} |")
+    w("")
+    for d in det.get("lot4b_discrepancies", []):
+        vals = "; ".join(f"{x['source']} {json.dumps(x['value'], ensure_ascii=False)}" for x in d["dissent"])
+        if d["table"] == "raid_tier" and d["column"] == "boss_cpm": continue
+        w(f"- **{d['table']}** {', '.join(str(x) for x in json.loads(d['row']))} ({d['rule']}{', ' + d['column'] if d['column'] != '*' else ''}) : {vals}" + (f" — {d['note']}" if d.get("note") else ""))
+    ncpm = sum(1 for d in det.get("lot4b_discrepancies", []) if d["table"] == "raid_tier" and d["column"] == "boss_cpm")
+    w(f"- **raid_tier, multiplicateur du boss** ({ncpm} paliers) : seul Bulbapedia donne ce multiplicateur (le Pokémon GO Wiki ne donne que les PV, Serebii rien). Colonne laissée vide, écart open.\n")
+    w("## Points laissés de côté au lot 4b\n")
+    w("- **IV minimum contestés** : combats Dynamax (Pokémon GO Wiki 10, Bulbapedia ne liste aucun plancher), Super Méga-Raids (11 contre aucun), récompenses de Ligue de combat (10 contre aucun), échange entre simples amis (Bulbapedia seul). Rien de publié ; un troisième avis réglerait la question.")
+    w("- **Chance d'obtenir un chanceux selon l'âge du Pokémon** : Bulbapedia 5 / 10 / 25 / 75 %, Pokémon GO Wiki 5 / 10 / 15 / 20 %. Seuls les 5 % de la première année sont publiés.")
+    w("- **Échange chanceux** : Serebii dit 10/10/10, Bulbapedia et le Pokémon GO Wiki 12/12/12 : 12 retenu (majority).")
+    w("- **Sous-lot 4b-2** (sorties, formes présentes dans GO, chromatiques datés, Obscur / Purifié disponibles, release_status) : pas dans cette release.")
+    w("- **Échangeable / transférable et legacy** : déjà publiés au lot 4a (GAME_MASTER ; legacy confirmé par Bulbapedia ET le Pokémon GO Wiki).")
+    w("")
 print("\n".join(L))

@@ -448,7 +448,12 @@ def main():
                 o["purify"] = {"stardust": r["purify_stardust"], "candy": r["purify_candy"]}
             if r["is_tradable"] is not None: o["tradable"] = bool(r["is_tradable"])
             if r["is_transferable"] is not None: o["transferable"] = bool(r["is_transferable"])
-            if ex.get("temp_evolution"): o["mega"] = ex
+            if ex.get("temp_evolution"):
+                o["mega"] = ex
+                if ex.get("mega_move") in gmoves:      # lot 4b: Mega-exclusive charged move (VM_MOVE_TEMP_EVOLUTION_*)
+                    learners[ex["mega_move"]].append({"form_id": r["form_id"], "status": "mega-exclusive"})
+                else:
+                    o["mega"].pop("mega_move", None)
             elif ex: o["extra"] = ex
             gpk[r["form_id"]] = o
         by_sp = collections.defaultdict(dict)
@@ -488,13 +493,70 @@ def main():
                      "go_fast_moves": sum(1 for m in gmoves.values() if m["kind"] == "fast"),
                      "go_learnset_rows": sum(len(v["fast"]) + len(v["charged"]) for v in learn.values()),
                      "go_evolution_methods": sum(len(v) for v in go_evo.values())}
-        write("go/index.json", {"snapshot": snap, "game_master": gdoc, "counts": go_counts,
+        go_index = {"snapshot": snap, "game_master": gdoc, "counts": go_counts,
                                 "statuses": {"normal": "dans le pool actuel du GAME_MASTER", "elite": "liste élite du GAME_MASTER (CT élite, événements)",
-                                             "legacy": "retirée du pool : liste élite ou absente du GAME_MASTER, retrait attesté par Bulbapedia ET le Pokémon GO Wiki"},
+                                             "legacy": "retirée du pool : liste élite ou absente du GAME_MASTER, retrait attesté par Bulbapedia ET le Pokémon GO Wiki",
+                                             "shadow-only": "attaque imposée aux Pokémon Obscurs (shadowChargeMove du GAME_MASTER, Frustration)",
+                                             "purified-only": "attaque donnée à la purification (purifiedChargeMove du GAME_MASTER, Retour)",
+                                             "mega-exclusive": "attaque chargée propre à une Méga-Évolution (go_pokemon.mega.mega_move, modèles VM_MOVE_TEMP_EVOLUTION_*)"},
                                 "files": {"pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json", "pokemon_go_cp": "pokemon/{id}/go-cp.json",
-                                          "moves": "go/moves.json", "move": "go/move/{id}.json", "cpm": "go/cpm.json"},
-                                "species": sorted(by_sp)})
+                                          "moves": "go/moves.json", "move": "go/move/{id}.json", "cpm": "go/cpm.json",
+                                          "trade": "go/trade.json", "raids": "go/raids.json", "type_charts": "type/charts.json"},
+                                "species": sorted(by_sp)}
+        # ---------------------------------------------------------------- lot 4b: friendship, trades, IV floors, lucky, raids
+        def vst(table, k_):
+            st_ = status(table, k_)
+            return {"verification": st_} if st_ and st_ != "game-data" else {}
+        fr = [{"level": r["level"], "min_points": r["min_points"], "attack_bonus": r["attack_bonus"], "raid_ball_bonus": r["raid_ball_bonus"],
+               "trading_discount": r["trading_discount"], "lucky_friend_applicator": bool(r["lucky_friend_applicator"]),
+               "unlocked_trading": json.loads(r["unlocked_trading"]) if r["unlocked_trading"] else []}
+              for r in q("SELECT * FROM go_friendship_level WHERE valid_to IS NULL ORDER BY level") if okv("go_friendship_level", rk(r["level"], r["valid_from"]))]
+        tc = collections.defaultdict(dict)
+        for r in q("SELECT * FROM go_trade_cost WHERE valid_to IS NULL ORDER BY category, friendship_level"):
+            k_ = rk(r["category"], r["friendship_level"], r["valid_from"])
+            if okv("go_trade_cost", k_):
+                tc[r["category"]][str(r["friendship_level"])] = {"stardust": r["stardust"], **vst("go_trade_cost", k_)}
+        ivf = []
+        for r in q("SELECT * FROM go_iv_floor WHERE valid_to IS NULL ORDER BY source"):
+            k_ = rk(r["source"], r["valid_from"])
+            if okv("go_iv_floor", k_):
+                ivf.append({"source": r["source"], **{c: r[c] for c in ("min_iv", "iv_bonus", "level_min", "level_max") if r[c] is not None}, **vst("go_iv_floor", k_)})
+        lucky = {k[6:]: v for k, v in go_set.items() if k.startswith("lucky.")}
+        opn = collections.defaultdict(list)
+        for r in q("SELECT * FROM discrepancy WHERE table_name IN ('go_trade_cost','go_iv_floor','go_setting','raid_tier') AND rule='open'"):
+            opn[r["table_name"]].append({"row": json.loads(r["row_key"]), "column": r["column_name"], "note": r["note"],
+                                         "values": [{"source": a.get("source"), "value": a.get("value")} for a in json.loads(r["alternatives"] or "[]")]})
+        if fr or tc:
+            write("go/trade.json", {"snapshot": snap, "friendship_levels": fr,
+                                    "trade_cost": {"categories": {"regular-in-dex": "Pokémon ordinaire déjà au Pokédex", "regular-new": "Pokémon ordinaire absent du Pokédex",
+                                                                  "special-in-dex": "échange spécial (légendaire, chromatique, Gigamax…) déjà au Pokédex",
+                                                                  "special-new": "échange spécial absent du Pokédex"},
+                                                   "note": "stardust null = échange impossible à ce niveau d'amitié", "by_category": tc},
+                                    "iv_floors": ivf, "lucky": lucky, "remote_trade": go_set.get("trade.remote"),
+                                    "open_questions": [o for t_ in ("go_trade_cost", "go_iv_floor", "go_setting") for o in opn.get(t_, [])]})
+        rt = []
+        for r in q("SELECT * FROM raid_tier WHERE game_id='go' ORDER BY kind, tier"):
+            k_ = rk(r["game_id"], r["tier"], r["kind"])
+            if okv("raid_tier", k_):
+                rt.append({"tier": r["tier"], "kind": r["kind"], **{c: r[c] for c in ("boss_level", "boss_hp", "boss_cpm", "time_limit_s") if r[c] is not None},
+                           **({"rules": json.loads(r["rules"])} if r["rules"] else {}), **vst("raid_tier", k_)})
+        if rt:
+            write("go/raids.json", {"snapshot": snap, "tiers": rt, "open_questions": opn.get("raid_tier", [])})
+        go_counts.update({"go_trade_costs": sum(len(v) for v in tc.values()), "go_iv_floors": len(ivf), "go_raid_tiers": len(rt)})
+        write("go/index.json", go_index)
 
+    # type charts (lot 4b: only the GO chart so far; mainline charts come later)
+    charts = {}
+    for c in q("SELECT * FROM type_chart ORDER BY id"):
+        if not okv("type_chart", rk(c["id"])):
+            continue
+        eff = collections.defaultdict(dict)
+        for r in q("SELECT * FROM type_efficacy WHERE type_chart_id=? ORDER BY attacking_type, defending_type", c["id"]):
+            if okv("type_efficacy", rk(c["id"], r["attacking_type"], r["defending_type"])):
+                eff[r["attacking_type"]][r["defending_type"]] = r["factor"]
+        charts[c["id"]] = {"id": c["id"], "note": c["note"], "games": [r["game_id"] for r in q("SELECT game_id FROM type_chart_game WHERE type_chart_id=? ORDER BY game_id", c["id"])],
+                           "default_factor": 1, "efficacy": eff}
+    write("type/charts.json", {"note": "facteurs ≠ 1 seulement (attaquant → défenseur) ; un couple absent vaut 1", "charts": charts})
     write("type/index.json", [{"id": t["id"], "generation": t["generation_id"], "names": names[("type", t["id"])]}
                               for t in q("SELECT * FROM type ORDER BY pokeapi_id")])
     glist = []
@@ -557,7 +619,7 @@ def main():
                              "pokemon_locations": "pokemon/{id}/locations.json",
                              "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
                              "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
-                             "go_cpm": "go/cpm.json",
+                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "type_charts": "type/charts.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

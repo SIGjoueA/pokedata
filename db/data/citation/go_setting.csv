@@ -12,3 +12,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 622369,go_setting,"[""shadow.powerup_stardust_multiplier"",""2026-11-30""]",*,1064,"{""key"":""shadow.powerup_stardust_multiplier"",""value"":1.2}",1
 622370,go_setting,"[""xl_candy.min_player_level"",""2026-11-30""]",*,1064,"{""key"":""xl_candy.min_player_level"",""value"":31}",1
 622371,go_setting,"[""xl_candy.min_pokemon_level"",""2026-11-30""]",*,1064,"{""key"":""xl_candy.min_pokemon_level"",""value"":40}",1
+623525,go_setting,"[""lucky.powerup_stardust_discount"",""2026-11-30""]",*,1064,"{""powerUpStardustDiscountPercent"":0.5}",1
+623526,go_setting,"[""lucky.trade_chance_base"",""2026-11-30""]",*,3116,"{""chance"":0.05}",1
+623527,go_setting,"[""lucky.trade_chance_base"",""2026-11-30""]",*,3123,"{""chance"":0.05}",1
+623528,go_setting,"[""trade.remote"",""2026-11-30""]",*,1064,"{""enabled"":true,""maxRemoteTradesPerDay"":1,""pokemonUntradableDays"":30,""requestedPokemonCount"":3,""taggingUnlockPointThreshold"":85,""timeLimitMinutes"":2880,""tradeExpiryReminderMinutes"":1440}",1

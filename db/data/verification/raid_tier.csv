@@ -1,0 +1,14 @@
+table_name,row_key,column_name,status,value_sha256,sources_fingerprint,verified_at,update_id
+raid_tier,"[""go"",""1"",""go-raid""]",*,majority,a69b93b104fcab4f8d75945d93023f59d7949201b1837a40e1aade638af37ae8,cefea3ef7c3484c7134f89ce32476912fa23536f56ba1d1d84dd0d00f3362b1f,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""1"",""go-shadow-raid""]",*,majority,a925a04ac5e00f117b7342ff46ae404f2bda8662b505b51607d9659249097b3b,e29bd3e635471bba55ff0ac2fad46b450ec71f0c7177627d29a4de4f7eaf2e5a,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""3"",""go-raid""]",*,majority,3600385d1aa5d9a6c1f7227504e9b24f1dff0a1cefea60954bfcd8e7bd4742dd,6baa5e83926161401c823f217f4f5740f68ece273c551539c270ab404b12db65,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""3"",""go-shadow-raid""]",*,majority,0eb3c7db1488be6979deb925f44447cede4bd8175595564d50170071bfbf17ea,c41f9245eae30ec397d9881cbea28f8ed049a1ef2b47af6a64ee58392c82b144,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""5"",""go-raid""]",*,majority,37b66f6f7bfd0b6fa31cea1285f2e2421a35730440a54f847f057f201c7c2ff3,d5ee41108ac1ebe42df0e4e2d28699f113a1acfcfd6ad9b802f7972291118e2b,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""5"",""go-shadow-raid""]",*,majority,6a03780faea62ec05feb253e2716523646c053571bdf49f337153fb92369d9aa,18f662cd0f46a9a211c1522d8f6dc5d1f621571e3d3a5ecb4baf87c481e1694c,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""elite"",""go-raid""]",*,majority,4a9ee676d35d01e831aac35bbbf9bbaaeecd52279b60ea006006974c692b0436,e5504fbe73854caac6e6b481b5198397deff361bc47097ec42a8c0839d5862c7,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""mega"",""go-raid""]",*,majority,2b18d16cb8edf774487473dcfc45562d1f3b4f8b9ddfa44c11f040c1344012b3,990b18123b9eeb9d4ed00d221bec79d0d27a5426be65bc2ad6fa125a72b184ba,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""mega-legendary"",""go-raid""]",*,majority,8fea2ed46172a8c44cafd9e6b3bafbb31549769dd6c20a226452fa4bdbfbfa0e,92815fe04d4fdfb937f0a52d541912eec8c4ba005f48f5b937ac3f7e46d42399,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""primal"",""go-raid""]",*,majority,cdea7bfa44c8e3e9e7aecf08b7a237dd97b7b9127526332d3a57416850e9e79e,059b99b8894b07a95db6b70f5eb494b2e3723e0d05e00acee3bd9f25fae95a5a,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""super-mega"",""go-raid""]",*,majority,1faa2b570513db8fe71d445095bd6bce4f70064e3546ad67280a9eb2b2cab487,33cfdee6cbcbdc4dda2deab5c7f783b17c26767d7168d5bfadc29cab2f504c65,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""super-mega-legendary"",""go-raid""]",*,majority,7dbb8f48b98998427c7c95c0bf7b032a196ac91ef191e1eaa5b24957bc583b8d,33cfdee6cbcbdc4dda2deab5c7f783b17c26767d7168d5bfadc29cab2f504c65,2026-12-01T16:36:54Z,16
+raid_tier,"[""go"",""ultra-beast"",""go-raid""]",*,majority,78e77d33615406b2a1bffe60e9223e78440f36c9d6807b057b241ea518d5b023,48c9f194658b62916b3c93e259c4e2b11a73d6adcbaf4f351d775dd78ec86d5d,2026-12-01T16:36:54Z,16
