@@ -1,0 +1,14 @@
+id,table_name,row_key,column_name,document_id,observed_value,agrees
+622359,go_setting,"[""best_buddy.level_boost"",""2026-11-30""]",*,1064,"{""key"":""best_buddy.level_boost"",""value"":1}",1
+622360,go_setting,"[""cp.formula"",""2026-11-30""]",*,1064,"{""key"":""cp.formula"",""value"":""max(10, floor((base_atk+iv_atk) * sqrt(base_def+iv_def) * sqrt(base_sta+iv_sta) * cpm^2 / 10))""}",1
+622361,go_setting,"[""cpm.half_level_rule"",""2026-11-30""]",*,1064,"{""key"":""cpm.half_level_rule"",""value"":""cpm(L+0.5) = sqrt((cpm(L)^2 + cpm(L+1)^2) / 2)""}",1
+622362,go_setting,"[""gm.snapshot_date"",""2026-11-30""]",*,1064,"{""key"":""gm.snapshot_date"",""value"":""2026-11-30""}",1
+622363,go_setting,"[""gm.snapshot_upload_ms"",""2026-11-30""]",*,1064,"{""key"":""gm.snapshot_upload_ms"",""value"":1796063789732}",1
+622364,go_setting,"[""pokemon.max_level"",""2026-11-30""]",*,1064,"{""key"":""pokemon.max_level"",""value"":50}",1
+622365,go_setting,"[""power_up.per_level"",""2026-11-30""]",*,1064,"{""key"":""power_up.per_level"",""value"":2}",1
+622366,go_setting,"[""purified.powerup_candy_multiplier"",""2026-11-30""]",*,1064,"{""key"":""purified.powerup_candy_multiplier"",""value"":0.9}",1
+622367,go_setting,"[""purified.powerup_stardust_multiplier"",""2026-11-30""]",*,1064,"{""key"":""purified.powerup_stardust_multiplier"",""value"":0.9}",1
+622368,go_setting,"[""shadow.powerup_candy_multiplier"",""2026-11-30""]",*,1064,"{""key"":""shadow.powerup_candy_multiplier"",""value"":1.2}",1
+622369,go_setting,"[""shadow.powerup_stardust_multiplier"",""2026-11-30""]",*,1064,"{""key"":""shadow.powerup_stardust_multiplier"",""value"":1.2}",1
+622370,go_setting,"[""xl_candy.min_player_level"",""2026-11-30""]",*,1064,"{""key"":""xl_candy.min_player_level"",""value"":31}",1
+622371,go_setting,"[""xl_candy.min_pokemon_level"",""2026-11-30""]",*,1064,"{""key"":""xl_candy.min_pokemon_level"",""value"":40}",1

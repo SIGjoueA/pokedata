@@ -1,0 +1,5778 @@
+{
+ "counts": {
+  "evolution_method_go": 567,
+  "go_cp_multiplier": 109,
+  "go_learnset": 7876,
+  "go_move": 330,
+  "go_move_stats": 330,
+  "go_pokemon": 1394,
+  "go_power_up_cost": 98,
+  "go_setting": 13
+ },
+ "discrepancies": {
+  "by_table_rule": {
+   "go_learnset:game-data": 195,
+   "go_learnset:majority": 11,
+   "go_learnset:open": 9,
+   "go_move_stats:game-data": 32,
+   "go_pokemon:game-data": 2
+  },
+  "items": [
+   {
+    "chosen": "[\"843\",\"2026-11-30\",null,\"V0843_POKEMON_SILICOBRA_NORMAL\",103,123,141,\"ground\",null,3.0,null,50000,50,null,null,null,null,null,1,1]",
+    "dissent": [
+     {
+      "document_id": 1066,
+      "source": "bulbapedia",
+      "value": {
+       "atk": 103,
+       "def": 112,
+       "sta": 141
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"843\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_pokemon"
+   },
+   {
+    "chosen": "[\"121-mega\",\"2026-11-30\",null,\"V0121_POKEMON_STARMIE_NORMAL\",276,229,155,\"water\",\"psychic\",null,null,null,null,null,null,null,null,\"{\\\"mega_energy_cost\\\":300,\\\"mega_energy_cost_subsequent\\\":60,\\\"temp_evolution\\\":\\\"TEMP_EVOLUTION_MEGA\\\"}\",null,null]",
+    "dissent": [
+     {
+      "document_id": 1066,
+      "source": "bulbapedia",
+      "value": {
+       "atk": 303,
+       "def": 229,
+       "sta": 155
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"121-mega\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_pokemon"
+   },
+   {
+    "chosen": "[\"AIR_CUTTER\",\"2026-11-30\",null,\"flying\",55,-50,2500,1600,2300,60,-40,null,\"{\\\"attackerAttackStatStageChange\\\":1,\\\"buffActivationChance\\\":0.125}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2300,
+       "pve_damage_window_start_ms": 1600,
+       "pve_duration_ms": 2500,
+       "pve_energy": -50,
+       "pve_power": 55,
+       "pvp_buffs": "{\"attackerAttackStatStageChange\":1,\"buffActivationChance\":0.3}",
+       "pvp_energy": -35,
+       "pvp_power": 45,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "flying"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"AIR_CUTTER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"BITE_FAST\",\"2026-11-30\",null,\"dark\",6,4,500,300,500,2,4,1,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 500,
+       "pve_damage_window_start_ms": 300,
+       "pve_duration_ms": 500,
+       "pve_energy": 4,
+       "pve_power": 6,
+       "pvp_buffs": null,
+       "pvp_energy": 2,
+       "pvp_power": 4,
+       "pvp_turns": 1,
+       "snapshot": "2026-08-28",
+       "type_id": "dark"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"BITE_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"BLAZE_KICK\",\"2026-11-30\",null,\"fire\",40,-33,1000,250,600,60,-35,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 600,
+       "pve_damage_window_start_ms": 250,
+       "pve_duration_ms": 1000,
+       "pve_energy": -33,
+       "pve_power": 40,
+       "pvp_buffs": null,
+       "pvp_energy": -40,
+       "pvp_power": 60,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "fire"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"BLAZE_KICK\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"BODY_SLAM\",\"2026-11-30\",null,\"normal\",50,-33,2000,1300,1800,65,-40,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 1800,
+       "pve_damage_window_start_ms": 1300,
+       "pve_duration_ms": 2000,
+       "pve_energy": -33,
+       "pve_power": 50,
+       "pvp_buffs": null,
+       "pvp_energy": -35,
+       "pvp_power": 55,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "normal"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"BODY_SLAM\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"BRINE\",\"2026-11-30\",null,\"water\",65,-50,2500,1700,2300,100,-60,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2300,
+       "pve_damage_window_start_ms": 1700,
+       "pve_duration_ms": 2500,
+       "pve_energy": -50,
+       "pve_power": 65,
+       "pvp_buffs": null,
+       "pvp_energy": -50,
+       "pvp_power": 60,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "water"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"BRINE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"BUBBLE_BEAM\",\"2026-11-30\",null,\"water\",45,-33,2000,1550,1800,50,-50,null,\"{\\\"buffActivationChance\\\":1.0,\\\"targetAttackStatStageChange\\\":-1}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 1800,
+       "pve_damage_window_start_ms": 1550,
+       "pve_duration_ms": 2000,
+       "pve_energy": -33,
+       "pve_power": 45,
+       "pvp_buffs": "{\"buffActivationChance\":1.0,\"targetAttackStatStageChange\":-1}",
+       "pvp_energy": -40,
+       "pvp_power": 25,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "water"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"BUBBLE_BEAM\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"BULLDOZE\",\"2026-11-30\",null,\"ground\",80,-50,3500,2600,3100,80,-55,null,\"{\\\"buffActivationChance\\\":1.0,\\\"targetDefenseStatStageChange\\\":-1}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 3100,
+       "pve_damage_window_start_ms": 2600,
+       "pve_duration_ms": 3500,
+       "pve_energy": -50,
+       "pve_power": 80,
+       "pvp_buffs": "{\"buffActivationChance\":0.5,\"targetDefenseStatStageChange\":-1}",
+       "pvp_energy": -45,
+       "pvp_power": 45,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "ground"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"BULLDOZE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"CHARGE_BEAM_FAST\",\"2026-11-30\",null,\"electric\",7,14,1000,750,950,6,11,3,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 950,
+       "pve_damage_window_start_ms": 750,
+       "pve_duration_ms": 1000,
+       "pve_energy": 14,
+       "pve_power": 7,
+       "pvp_buffs": null,
+       "pvp_energy": 11,
+       "pvp_power": 5,
+       "pvp_turns": 3,
+       "snapshot": "2026-08-28",
+       "type_id": "electric"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"CHARGE_BEAM_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"CRUSH_CLAW\",\"2026-11-30\",null,\"normal\",0,0,2000,1300,1800,null,null,null,null]",
+    "dissent": [
+     {
+      "document_id": 1067,
+      "source": "bulbapedia",
+      "value": {
+       "pve_duration_ms": 2000.0,
+       "pve_energy": 0.0,
+       "pve_power": 0.0,
+       "pvp_energy": 0.0,
+       "pvp_power": 0.0
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"CRUSH_CLAW\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"DARK_PULSE\",\"2026-11-30\",null,\"dark\",80,-50,3000,1400,2300,80,-45,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2300,
+       "pve_damage_window_start_ms": 1400,
+       "pve_duration_ms": 3000,
+       "pve_energy": -50,
+       "pve_power": 80,
+       "pvp_buffs": null,
+       "pvp_energy": -50,
+       "pvp_power": 80,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "dark"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"DARK_PULSE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"DOUBLE_IRON_BASH\",\"2026-11-30\",null,\"steel\",70,-33,2000,1300,2000,70,-35,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2000,
+       "pve_damage_window_start_ms": 1300,
+       "pve_duration_ms": 2000,
+       "pve_energy": -33,
+       "pve_power": 70,
+       "pvp_buffs": null,
+       "pvp_energy": -35,
+       "pvp_power": 55,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "steel"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"DOUBLE_IRON_BASH\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"DRAINING_KISS\",\"2026-11-30\",null,\"fairy\",60,-50,2500,900,1200,80,-55,null,\"{\\\"attackerDefenseStatStageChange\\\":1,\\\"buffActivationChance\\\":1.0}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 1200,
+       "pve_damage_window_start_ms": 900,
+       "pve_duration_ms": 2500,
+       "pve_energy": -50,
+       "pve_power": 60,
+       "pvp_buffs": null,
+       "pvp_energy": -55,
+       "pvp_power": 60,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "fairy"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"DRAINING_KISS\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"FISSURE\",\"2026-11-30\",null,\"ground\",9001,-25,3000,1200,2500,null,null,null,null]",
+    "dissent": [
+     {
+      "document_id": 1067,
+      "source": "bulbapedia",
+      "value": {
+       "pve_duration_ms": 3000.0,
+       "pve_energy": 25.0,
+       "pve_power": 9001.0,
+       "pvp_energy": 0.0,
+       "pvp_power": 0.0
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"FISSURE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"HIGH_HORSEPOWER\",\"2026-11-30\",null,\"ground\",105,-100,1500,900,1100,100,-55,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 1100,
+       "pve_damage_window_start_ms": 900,
+       "pve_duration_ms": 1500,
+       "pve_energy": -100,
+       "pve_power": 105,
+       "pvp_buffs": null,
+       "pvp_energy": -60,
+       "pvp_power": 100,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "ground"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"HIGH_HORSEPOWER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"HORN_DRILL\",\"2026-11-30\",null,\"normal\",9000,-25,2000,600,1600,null,null,null,null]",
+    "dissent": [
+     {
+      "document_id": 1067,
+      "source": "bulbapedia",
+      "value": {
+       "pve_duration_ms": 2000.0,
+       "pve_energy": 25.0,
+       "pve_power": 9000.0,
+       "pvp_energy": 0.0,
+       "pvp_power": 0.0
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"HORN_DRILL\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"INFESTATION_FAST\",\"2026-11-30\",null,\"bug\",9,13,1000,750,950,10,12,3,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 950,
+       "pve_damage_window_start_ms": 750,
+       "pve_duration_ms": 1000,
+       "pve_energy": 13,
+       "pve_power": 9,
+       "pvp_buffs": null,
+       "pvp_energy": 12,
+       "pvp_power": 6,
+       "pvp_turns": 3,
+       "snapshot": "2026-08-28",
+       "type_id": "bug"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"INFESTATION_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"IRON_HEAD\",\"2026-11-30\",null,\"steel\",60,-50,2000,1400,1800,85,-50,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 1800,
+       "pve_damage_window_start_ms": 1400,
+       "pve_duration_ms": 2000,
+       "pve_energy": -50,
+       "pve_power": 60,
+       "pvp_buffs": null,
+       "pvp_energy": -50,
+       "pvp_power": 70,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "steel"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"IRON_HEAD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"LEECH_LIFE\",\"2026-11-30\",null,\"bug\",0,0,2500,1150,1400,null,null,null,null]",
+    "dissent": [
+     {
+      "document_id": 1067,
+      "source": "bulbapedia",
+      "value": {
+       "pve_duration_ms": 2500.0,
+       "pve_energy": 0.0,
+       "pve_power": 0.0,
+       "pvp_energy": 0.0,
+       "pvp_power": 0.0
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"LEECH_LIFE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"LOW_KICK_FAST\",\"2026-11-30\",null,\"fighting\",5,5,500,200,500,6,8,2,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 500,
+       "pve_damage_window_start_ms": 200,
+       "pve_duration_ms": 500,
+       "pve_energy": 5,
+       "pve_power": 5,
+       "pvp_buffs": null,
+       "pvp_energy": 8,
+       "pvp_power": 5,
+       "pvp_turns": 2,
+       "snapshot": "2026-08-28",
+       "type_id": "fighting"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"LOW_KICK_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"LUNGE\",\"2026-11-30\",null,\"bug\",55,-33,3000,2500,2800,70,-45,null,\"{\\\"buffActivationChance\\\":1.0,\\\"targetAttackStatStageChange\\\":-1}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2800,
+       "pve_damage_window_start_ms": 2500,
+       "pve_duration_ms": 3000,
+       "pve_energy": -33,
+       "pve_power": 55,
+       "pvp_buffs": "{\"buffActivationChance\":1.0,\"targetAttackStatStageChange\":-1}",
+       "pvp_energy": -45,
+       "pvp_power": 60,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "bug"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"LUNGE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"MAGNET_BOMB\",\"2026-11-30\",null,\"steel\",75,-33,3000,2400,2800,70,-40,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2800,
+       "pve_damage_window_start_ms": 2400,
+       "pve_duration_ms": 3000,
+       "pve_energy": -33,
+       "pve_power": 75,
+       "pvp_buffs": null,
+       "pvp_energy": -45,
+       "pvp_power": 70,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "steel"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"MAGNET_BOMB\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"MIRROR_COAT\",\"2026-11-30\",null,\"psychic\",60,-50,2500,2200,2400,75,-45,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2400,
+       "pve_damage_window_start_ms": 2200,
+       "pve_duration_ms": 2500,
+       "pve_energy": -50,
+       "pve_power": 60,
+       "pvp_buffs": null,
+       "pvp_energy": -55,
+       "pvp_power": 60,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "psychic"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"MIRROR_COAT\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"MOONBLAST\",\"2026-11-30\",null,\"fairy\",130,-100,4000,2300,3800,90,-50,null,\"{\\\"buffActivationChance\\\":0.1,\\\"targetAttackStatStageChange\\\":-1}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 3800,
+       "pve_damage_window_start_ms": 2300,
+       "pve_duration_ms": 4000,
+       "pve_energy": -100,
+       "pve_power": 130,
+       "pvp_buffs": "{\"buffActivationChance\":0.1,\"targetAttackStatStageChange\":-1}",
+       "pvp_energy": -60,
+       "pvp_power": 110,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "fairy"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"MOONBLAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"POISON_FANG\",\"2026-11-30\",null,\"poison\",30,-33,1500,700,1200,50,-40,null,\"{\\\"buffActivationChance\\\":1.0,\\\"targetDefenseStatStageChange\\\":-1}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 1200,
+       "pve_damage_window_start_ms": 700,
+       "pve_duration_ms": 1500,
+       "pve_energy": -33,
+       "pve_power": 30,
+       "pvp_buffs": "{\"buffActivationChance\":1.0,\"targetDefenseStatStageChange\":-1}",
+       "pvp_energy": -40,
+       "pvp_power": 45,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "poison"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"POISON_FANG\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"PSYCHO_BOOST\",\"2026-11-30\",null,\"psychic\",130,-33,4000,3500,4000,85,-35,null,\"{\\\"attackerAttackStatStageChange\\\":-2,\\\"buffActivationChance\\\":1.0}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 4000,
+       "pve_damage_window_start_ms": 3500,
+       "pve_duration_ms": 4000,
+       "pve_energy": -50,
+       "pve_power": 70,
+       "pvp_buffs": "{\"attackerAttackStatStageChange\":-2,\"buffActivationChance\":1.0}",
+       "pvp_energy": -35,
+       "pvp_power": 70,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "psychic"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"PSYCHO_BOOST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"RAGE_FIST\",\"2026-11-30\",null,\"ghost\",100,-50,3000,2750,3000,55,-40,null,\"{\\\"attackerAttackStatStageChange\\\":1,\\\"buffActivationChance\\\":1.0}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 3000,
+       "pve_damage_window_start_ms": 2750,
+       "pve_duration_ms": 3000,
+       "pve_energy": -50,
+       "pve_power": 100,
+       "pvp_buffs": "{\"attackerAttackStatStageChange\":1,\"buffActivationChance\":1.0}",
+       "pvp_energy": -35,
+       "pvp_power": 50,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "ghost"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"RAGE_FIST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"SAND_TOMB\",\"2026-11-30\",null,\"ground\",60,-33,4000,1700,4000,55,-45,null,\"{\\\"buffActivationChance\\\":1.0,\\\"targetDefenseStatStageChange\\\":-1}\"]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 4000,
+       "pve_damage_window_start_ms": 1700,
+       "pve_duration_ms": 4000,
+       "pve_energy": -33,
+       "pve_power": 60,
+       "pvp_buffs": "{\"buffActivationChance\":1.0,\"targetDefenseStatStageChange\":-1}",
+       "pvp_energy": -40,
+       "pvp_power": 40,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "ground"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"SAND_TOMB\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"SCRATCH_FAST\",\"2026-11-30\",null,\"normal\",6,4,500,300,500,3,4,1,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 500,
+       "pve_damage_window_start_ms": 300,
+       "pve_duration_ms": 500,
+       "pve_energy": 4,
+       "pve_power": 6,
+       "pvp_buffs": null,
+       "pvp_energy": 2,
+       "pvp_power": 4,
+       "pvp_turns": 1,
+       "snapshot": "2026-08-28",
+       "type_id": "normal"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"SCRATCH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"SHADOW_BALL\",\"2026-11-30\",null,\"ghost\",100,-50,3000,2400,2800,90,-50,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2800,
+       "pve_damage_window_start_ms": 2400,
+       "pve_duration_ms": 3000,
+       "pve_energy": -50,
+       "pve_power": 100,
+       "pvp_buffs": null,
+       "pvp_energy": -50,
+       "pvp_power": 100,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "ghost"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"SHADOW_BALL\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"SHADOW_FORCE\",\"2026-11-30\",null,\"ghost\",140,-100,2000,1800,2000,120,-65,null,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 2000,
+       "pve_damage_window_start_ms": 1800,
+       "pve_duration_ms": 2000,
+       "pve_energy": -100,
+       "pve_power": 140,
+       "pvp_buffs": null,
+       "pvp_energy": -90,
+       "pvp_power": 120,
+       "pvp_turns": null,
+       "snapshot": "2026-08-28",
+       "type_id": "ghost"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"SHADOW_FORCE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"TAKE_DOWN_FAST\",\"2026-11-30\",null,\"normal\",7,8,1000,750,900,14,9,3,null]",
+    "dissent": [
+     {
+      "document_id": 1065,
+      "source": "go-gm",
+      "value": {
+       "pve_damage_window_end_ms": 900,
+       "pve_damage_window_start_ms": 750,
+       "pve_duration_ms": 1000,
+       "pve_energy": 8,
+       "pve_power": 7,
+       "pvp_buffs": null,
+       "pvp_energy": 8,
+       "pvp_power": 5,
+       "pvp_turns": 3,
+       "snapshot": "2026-08-28",
+       "type_id": "normal"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"TAKE_DOWN_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"WATER_GUN_FAST_BLASTOISE\",\"2026-11-30\",null,\"water\",10,6,1000,300,500,6,4,null,null]",
+    "dissent": [
+     {
+      "document_id": 1067,
+      "source": "bulbapedia",
+      "value": {
+       "pve_duration_ms": 1000.0,
+       "pve_energy": 6.0,
+       "pve_power": 10.0,
+       "pvp_energy": 4.0,
+       "pvp_power": 6.0,
+       "pvp_turns": 2.0
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"WATER_GUN_FAST_BLASTOISE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_move_stats"
+   },
+   {
+    "chosen": "[\"1005\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3074,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3075,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1005\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1005\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3074,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3075,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1005\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1006\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3076,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3077,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1006\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1006\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3076,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3077,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1006\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1008\",\"DRAGON_PULSE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3081,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "DRAGON_PULSE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1008\",\"DRAGON_PULSE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1009\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3082,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1009\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1009\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3082,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1009\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1010\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3084,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1010\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1010\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3084,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1010\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1020\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3104,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1020\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1020\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3104,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1020\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1021\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3106,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1021\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1021\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3106,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1021\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1022\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3108,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1022\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1022\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3108,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1022\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1023\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3110,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1023\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1023\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3110,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1023\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1024\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3112,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1024\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"1024\",\"TAKE_DOWN_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3112,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "TAKE_DOWN_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"1024\",\"TAKE_DOWN_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"106\",\"BRICK_BREAK\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"106\",\"BRICK_BREAK\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"108\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1282,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1283,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"108\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"109\",\"ACID_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"109\",\"ACID_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"110\",\"ACID_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"110\",\"ACID_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"113\",\"PSYBEAM\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"113\",\"PSYBEAM\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"115\",\"STOMP\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"115\",\"STOMP\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"117\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1300,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1301,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"117\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"120\",\"QUICK_ATTACK_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"120\",\"QUICK_ATTACK_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"121\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1308,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1309,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"121\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"121\",\"QUICK_ATTACK_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"121\",\"QUICK_ATTACK_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"121\",\"TACKLE_FAST\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"121\",\"TACKLE_FAST\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"130\",\"DRAGON_TAIL_FAST\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"130\",\"DRAGON_TAIL_FAST\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"130\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1326,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1327,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"130\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"131\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1328,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1329,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"131\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"134\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1334,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1335,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"134\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"134\",\"SCALD\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1334,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1335,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"134\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"137\",\"QUICK_ATTACK_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"137\",\"QUICK_ATTACK_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"139\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1344,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1345,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"139\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"145\",\"HEAT_WAVE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1356,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HEAT_WAVE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"145\",\"HEAT_WAVE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"145-galar\",\"ANCIENT_POWER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1357,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "ANCIENT_POWER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"145-galar\",\"ANCIENT_POWER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"145-galar\",\"BRAVE_BIRD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1357,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "BRAVE_BIRD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"145-galar\",\"BRAVE_BIRD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"145-galar\",\"CLOSE_COMBAT\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1357,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "CLOSE_COMBAT"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"145-galar\",\"CLOSE_COMBAT\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"145-galar\",\"FLY\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1357,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "FLY"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"145-galar\",\"FLY\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"147\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1360,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1361,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"147\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"148\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1362,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1363,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"148\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"150\",\"HYPER_BEAM\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"150\",\"HYPER_BEAM\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"150\",\"SHADOW_BALL\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"150\",\"SHADOW_BALL\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"160\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1386,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1387,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"160\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"171\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1408,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1409,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"171\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"172\",\"QUICK_ATTACK_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"172\",\"QUICK_ATTACK_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"173\",\"PSYCHIC\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"173\",\"PSYCHIC\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"18\",\"HEAT_WAVE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1102,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HEAT_WAVE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"18\",\"HEAT_WAVE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"184\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1434,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1435,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"184\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"186\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1438,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1439,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"186\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"186\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1438,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1439,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"186\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"186\",\"WEATHER_BALL_WATER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1438,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     },
+     {
+      "document_id": 1439,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"186\",\"WEATHER_BALL_WATER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"199\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1464,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1465,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"199\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"199-galar\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1464,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1465,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"199-galar\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"211\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1488,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1489,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"211\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"214\",\"ROCK_TOMB\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1494,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "ROCK_TOMB"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"214\",\"ROCK_TOMB\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"23\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1112,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1113,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"23\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"230\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1526,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1527,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"230\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"24\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1114,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1115,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"24\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"245\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1556,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1557,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"245\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"245\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1556,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1557,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"245\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"249\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1564,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1565,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"249\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"270\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1606,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1607,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"270\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"271\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1608,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1609,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"271\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"272\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1610,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1611,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"272\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"272\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1610,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1611,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"272\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"272\",\"WEATHER_BALL_WATER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1610,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     },
+     {
+      "document_id": 1611,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"272\",\"WEATHER_BALL_WATER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"279\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1624,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1625,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"279\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"279\",\"WEATHER_BALL_WATER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1624,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     },
+     {
+      "document_id": 1625,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"279\",\"WEATHER_BALL_WATER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"306\",\"BRICK_BREAK\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1678,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "BRICK_BREAK"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"306\",\"BRICK_BREAK\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"319\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1704,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1705,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"319\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"320\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1706,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1707,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"320\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"321\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1708,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1709,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"321\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"323\",\"ROCK_TOMB\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1712,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "ROCK_TOMB"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"323\",\"ROCK_TOMB\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"323\",\"SCORCHING_SANDS\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1712,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCORCHING_SANDS"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"323\",\"SCORCHING_SANDS\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"330\",\"TWISTER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1726,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "TWISTER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"330\",\"TWISTER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"336\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1738,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1739,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"336\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"337\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1740,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     },
+     {
+      "document_id": 1741,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"337\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"338\",\"WEATHER_BALL_FIRE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1742,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     },
+     {
+      "document_id": 1743,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"338\",\"WEATHER_BALL_FIRE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"339\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1744,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1745,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"339\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"340\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1746,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1747,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"340\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"341\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1748,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1749,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"341\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"342\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1750,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1751,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"342\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"350\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1766,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1767,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"350\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"351\",\"WEATHER_BALL_ROCK\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1768,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ROCK"
+      }
+     },
+     {
+      "document_id": 1769,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ROCK"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"351\",\"WEATHER_BALL_ROCK\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"351-rainy\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1768,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1769,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"351-rainy\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"351-rainy\",\"WEATHER_BALL_WATER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1768,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     },
+     {
+      "document_id": 1769,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"351-rainy\",\"WEATHER_BALL_WATER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"351-snowy\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1769,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"351-snowy\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"351-sunny\",\"WEATHER_BALL_FIRE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1769,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"351-sunny\",\"WEATHER_BALL_FIRE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"369\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1804,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1805,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"369\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"37\",\"WEATHER_BALL_FIRE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1140,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     },
+     {
+      "document_id": 1141,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"37\",\"WEATHER_BALL_FIRE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"37-alola\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1140,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     },
+     {
+      "document_id": 1141,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"37-alola\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"373\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1812,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1813,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"373\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"374\",\"STRUGGLE\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"374\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"38\",\"WEATHER_BALL_FIRE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1142,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     },
+     {
+      "document_id": 1143,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"38\",\"WEATHER_BALL_FIRE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"38-alola\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1142,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     },
+     {
+      "document_id": 1143,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"38-alola\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"382\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1830,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1831,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"382\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"394\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1854,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1855,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"394\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"395\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1856,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1857,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"395\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"407\",\"WEATHER_BALL_FIRE\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1880,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     },
+     {
+      "document_id": 1881,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"407\",\"WEATHER_BALL_FIRE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"413\",\"SUCKER_PUNCH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1892,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SUCKER_PUNCH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"413\",\"SUCKER_PUNCH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"413-sandy\",\"SUCKER_PUNCH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1892,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SUCKER_PUNCH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"413-sandy\",\"SUCKER_PUNCH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"413-trash\",\"SUCKER_PUNCH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1892,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SUCKER_PUNCH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"413-trash\",\"SUCKER_PUNCH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"419\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1904,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1905,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"419\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"421-sunshine\",\"WEATHER_BALL_FIRE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1908,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_FIRE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"421-sunshine\",\"WEATHER_BALL_FIRE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"433\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1932,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1933,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"433\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"437\",\"WEATHER_BALL_WATER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1940,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     },
+     {
+      "document_id": 1941,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_WATER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"437\",\"WEATHER_BALL_WATER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"445\",\"TWISTER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1956,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "TWISTER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"445\",\"TWISTER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"450\",\"WEATHER_BALL_ROCK\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1966,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ROCK"
+      }
+     },
+     {
+      "document_id": 1967,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ROCK"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"450\",\"WEATHER_BALL_ROCK\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"460\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1986,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     },
+     {
+      "document_id": 1987,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"460\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"462\",\"MAGNET_BOMB\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1990,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "MAGNET_BOMB"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"462\",\"MAGNET_BOMB\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"479-wash\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2024,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2025,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"479-wash\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"484\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2034,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2035,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"484\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"484-origin\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2034,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2035,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"484-origin\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"495\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2056,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 2057,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"495\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"496\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2058,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 2059,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"496\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"503\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2072,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2073,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"503\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"516\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2098,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2099,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"516\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"545\",\"AQUA_TAIL\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2156,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "AQUA_TAIL"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"545\",\"AQUA_TAIL\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"55\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1176,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1177,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"55\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"555-zen\",\"INCINERATE_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2176,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "INCINERATE_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"555-zen\",\"INCINERATE_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"594\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2254,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2255,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"594\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"61\",\"SCALD\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1188,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1189,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"61\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"61\",\"SCALD_BLASTOISE\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"61\",\"SCALD_BLASTOISE\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"62\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1190,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1191,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"62\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"62\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1190,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1191,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"62\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"647\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2360,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2361,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"647\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"647-resolute\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2360,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2361,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"647-resolute\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"649\",\"TECHNO_BLAST_NORMAL\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2364,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "TECHNO_BLAST_NORMAL"
+      }
+     },
+     {
+      "document_id": 2365,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "TECHNO_BLAST_NORMAL"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"649\",\"TECHNO_BLAST_NORMAL\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"649-burn\",\"FLAMETHROWER\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2364,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "FLAMETHROWER"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"649-burn\",\"FLAMETHROWER\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"649-burn\",\"TECHNO_BLAST_BURN\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2364,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "TECHNO_BLAST_BURN"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"649-burn\",\"TECHNO_BLAST_BURN\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"65\",\"PSYCHIC\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"65\",\"PSYCHIC\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"658\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2382,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2383,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"658\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"668\",\"EMBER_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2402,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "EMBER_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"668\",\"EMBER_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"69\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1204,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1205,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"69\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"691\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2448,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2449,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"691\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"698\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2462,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     },
+     {
+      "document_id": 2463,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"698\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"699\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2464,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     },
+     {
+      "document_id": 2465,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"699\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"705-hisui\",\"DRAGON_PULSE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2476,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "DRAGON_PULSE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"705-hisui\",\"DRAGON_PULSE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"705-hisui\",\"HEAVY_SLAM\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2476,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HEAVY_SLAM"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"705-hisui\",\"HEAVY_SLAM\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"705-hisui\",\"TACKLE_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2476,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "TACKLE_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"705-hisui\",\"TACKLE_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"705-hisui\",\"WATER_PULSE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2476,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WATER_PULSE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"705-hisui\",\"WATER_PULSE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"706-hisui\",\"DRACO_METEOR\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2478,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "DRACO_METEOR"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"706-hisui\",\"DRACO_METEOR\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"706-hisui\",\"DRAGON_TAIL_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2478,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "DRAGON_TAIL_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"706-hisui\",\"DRAGON_TAIL_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"706-hisui\",\"HEAVY_SLAM\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2478,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HEAVY_SLAM"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"706-hisui\",\"HEAVY_SLAM\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"706-hisui\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2478,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2479,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"706-hisui\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"706-hisui\",\"IRON_TAIL_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2478,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "IRON_TAIL_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"706-hisui\",\"IRON_TAIL_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"706-hisui\",\"SLUDGE_WAVE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2478,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SLUDGE_WAVE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"706-hisui\",\"SLUDGE_WAVE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"706-hisui\",\"WATER_GUN_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2478,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WATER_GUN_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"706-hisui\",\"WATER_GUN_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"72\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1210,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 1211,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"72\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"721\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2508,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2509,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"721\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"721\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2508,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 2509,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"721\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"729\",\"AQUA_JET\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2524,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "AQUA_JET"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"729\",\"AQUA_JET\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"73\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1212,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1213,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"73\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"73\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1212,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1213,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"73\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"730\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2526,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2527,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"730\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"781\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2628,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 2629,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"781\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"788\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2642,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2643,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"788\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"8\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1082,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1083,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"8\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"80\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1226,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1227,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"80\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"80-galar\",\"SCALD\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1226,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     },
+     {
+      "document_id": 1227,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SCALD"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"80-galar\",\"SCALD\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"800-ultra\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2666,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"800-ultra\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"800-ultra\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2666,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"800-ultra\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"801\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2668,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 2669,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"801\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"801\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2668,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"801\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"807\",\"PLASMA_FISTS\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2680,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "PLASMA_FISTS"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"807\",\"PLASMA_FISTS\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"843\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2752,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 2753,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"843\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"844\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2754,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 2755,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"844\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"845\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2756,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 2757,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"845\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"856\",\"PSYSHOCK\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2778,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "PSYSHOCK"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"856\",\"PSYSHOCK\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"857\",\"PSYSHOCK\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2780,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "PSYSHOCK"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"857\",\"PSYSHOCK\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"858\",\"PSYSHOCK\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2782,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "PSYSHOCK"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"858\",\"PSYSHOCK\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"875\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2816,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     },
+     {
+      "document_id": 2817,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"875\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"875-noice\",\"WEATHER_BALL_ICE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2816,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WEATHER_BALL_ICE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"875-noice\",\"WEATHER_BALL_ICE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"877\",\"AURA_WHEEL_ELECTRIC\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2820,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "AURA_WHEEL_ELECTRIC"
+      }
+     },
+     {
+      "document_id": 2821,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "AURA_WHEEL_ELECTRIC"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"877\",\"AURA_WHEEL_ELECTRIC\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"88\",\"ACID_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"88\",\"ACID_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"89\",\"ACID_FAST\",\"legacy\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy: removed from the regular pool (Bulbapedia + Pokémon GO Wiki); absent from the GM",
+    "row": "[\"89\",\"ACID_FAST\",\"2026-11-30\"]",
+    "rule": "majority",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"89\",\"LICK_FAST\",\"elite\",\"2026-11-30\",null]",
+    "dissent": [],
+    "note": "legacy not confirmed (1 wiki of 2)",
+    "row": "[\"89\",\"LICK_FAST\",\"2026-11-30\"]",
+    "rule": "open",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"9\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1084,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1085,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"9\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"91\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 1248,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 1249,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"91\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"942\",\"PSYCHIC_FANGS\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2948,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "PSYCHIC_FANGS"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"942\",\"PSYCHIC_FANGS\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"943\",\"PSYCHIC_FANGS\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2950,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "PSYCHIC_FANGS"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"943\",\"PSYCHIC_FANGS\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"948\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2960,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 2961,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"948\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"949\",\"WRAP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 2962,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     },
+     {
+      "document_id": 2963,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "WRAP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"949\",\"WRAP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"977\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3018,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 3019,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"977\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"978\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3020,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     },
+     {
+      "document_id": 3021,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"978\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"978-droopy\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3020,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"978-droopy\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"978-stretchy\",\"HYDRO_PUMP\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3020,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "HYDRO_PUMP"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"978-stretchy\",\"HYDRO_PUMP\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"984\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3032,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3033,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"984\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"984\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3032,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3033,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"984\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"985\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3034,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3035,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"985\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"985\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3034,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3035,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"985\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"986\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3036,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3037,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"986\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"986\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3036,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3037,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"986\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"987\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3038,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3039,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"987\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"987\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3038,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3039,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"987\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"988\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3040,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3041,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"988\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"988\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3040,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3041,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"988\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"989\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3042,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3043,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"989\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"989\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3042,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3043,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"989\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"990\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3044,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3045,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"990\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"990\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3044,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3045,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"990\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"991\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3046,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3047,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"991\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"991\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3046,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3047,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"991\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"992\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3048,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3049,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"992\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"992\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3048,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3049,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"992\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"993\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3050,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3051,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"993\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"993\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3050,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3051,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"993\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"994\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3052,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3053,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"994\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"994\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3052,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3053,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"994\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"995\",\"SPLASH_FAST\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3054,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     },
+     {
+      "document_id": 3055,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "SPLASH_FAST"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"995\",\"SPLASH_FAST\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   },
+   {
+    "chosen": "[\"995\",\"STRUGGLE\",\"normal\",\"2026-11-30\",null]",
+    "dissent": [
+     {
+      "document_id": 3054,
+      "source": "bulbapedia",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     },
+     {
+      "document_id": 3055,
+      "source": "pogowiki",
+      "value": {
+       "flag": "absent",
+       "move": "STRUGGLE"
+      }
+     }
+    ],
+    "note": null,
+    "row": "[\"995\",\"STRUGGLE\",\"2026-11-30\"]",
+    "rule": "game-data",
+    "table": "go_learnset"
+   }
+  ]
+ },
+ "evo_unmapped": [],
+ "evolutions": {
+  "methods": 567,
+  "new_pair": 8
+ },
+ "gm": {
+  "crossread": [
+   "8e227be44f288d34463e23bf04e9b564d3c16f79",
+   "2026-08-28",
+   "5c947ac64d1de8859bea1b3bf044609d74b6e8429d53f8cb1aa30a72a46dce84"
+  ],
+  "main": [
+   "29cf966e30440e45c5565684dd4a2af1fa3a4dd2",
+   "2026-11-30",
+   "b1a88e6391ffa9ad1c55031cb2603844a5699045383d7d56786c98f656261d85"
+  ]
+ },
+ "learnset": {
+  "elite": 215,
+  "legacy": 119,
+  "normal": 7542
+ },
+ "legacy": [
+  "100:SIGNAL_BEAM",
+  "101:TACKLE_FAST",
+  "103:ZEN_HEADBUTT_FAST",
+  "106:STOMP",
+  "107:BRICK_BREAK",
+  "107:ROCK_SMASH_FAST",
+  "109:ACID_FAST:absent-from-gm",
+  "110:ACID_FAST:absent-from-gm",
+  "112:MEGAHORN",
+  "113:PSYBEAM:absent-from-gm",
+  "114:POWER_WHIP",
+  "115:BRICK_BREAK",
+  "117:BLIZZARD",
+  "119:DRILL_RUN",
+  "119:ICY_WIND",
+  "119:POISON_JAB_FAST",
+  "12:BUG_BITE_FAST",
+  "120:QUICK_ATTACK_FAST:absent-from-gm",
+  "121:QUICK_ATTACK_FAST:absent-from-gm",
+  "123:BUG_BUZZ",
+  "123:STEEL_WING_FAST",
+  "124:ICE_PUNCH",
+  "124:POUND_FAST",
+  "127:SUBMISSION",
+  "130:DRAGON_PULSE",
+  "131:DRAGON_PULSE",
+  "131:ICE_BEAM",
+  "131:ICE_SHARD_FAST",
+  "133:BODY_SLAM",
+  "136:HEAT_WAVE",
+  "137:DISCHARGE",
+  "137:PSYBEAM",
+  "137:QUICK_ATTACK_FAST:absent-from-gm",
+  "137:SIGNAL_BEAM",
+  "137:TACKLE_FAST",
+  "137:ZEN_HEADBUTT_FAST",
+  "138:BRINE",
+  "138:ROCK_TOMB",
+  "139:ROCK_SLIDE",
+  "139:ROCK_THROW_FAST",
+  "141:FURY_CUTTER_FAST",
+  "149:DRAGON_PULSE",
+  "15:BUG_BITE_FAST",
+  "160:WATER_GUN_FAST",
+  "172:QUICK_ATTACK_FAST:absent-from-gm",
+  "173:BODY_SLAM",
+  "174:BODY_SLAM",
+  "175:ZEN_HEADBUTT_FAST",
+  "176:STEEL_WING_FAST",
+  "176:ZEN_HEADBUTT_FAST",
+  "18:AIR_CUTTER",
+  "18:WING_ATTACK_FAST",
+  "186:EARTHQUAKE",
+  "21:TWISTER",
+  "22:TWISTER",
+  "23:GUNK_SHOT",
+  "230:WATER_GUN_FAST",
+  "238:FROST_BREATH_FAST",
+  "239:THUNDERBOLT",
+  "240:FLAMETHROWER",
+  "245:HIDDEN_POWER_FAST",
+  "25:THUNDER",
+  "257:STONE_EDGE",
+  "26:THUNDER",
+  "27:ROCK_TOMB",
+  "34:FURY_CUTTER_FAST",
+  "36:POUND_FAST",
+  "374:STRUGGLE:absent-from-gm",
+  "38:EMBER_FAST",
+  "38:FIRE_BLAST",
+  "38:FLAMETHROWER",
+  "39:BODY_SLAM",
+  "39:PLAY_ROUGH",
+  "41:SLUDGE_BOMB",
+  "42:OMINOUS_WIND",
+  "47:BUG_BITE_FAST",
+  "49:BUG_BITE_FAST",
+  "5:SCRATCH_FAST",
+  "52:BODY_SLAM",
+  "53:NIGHT_SLASH",
+  "57:CROSS_CHOP",
+  "57:KARATE_CHOP_FAST",
+  "59:BITE_FAST",
+  "59:BULLDOZE",
+  "6:EMBER_FAST",
+  "6:FLAMETHROWER",
+  "6:WING_ATTACK_FAST",
+  "61:SCALD_BLASTOISE:absent-from-gm",
+  "62:SUBMISSION",
+  "65:DAZZLING_GLEAM",
+  "66:LOW_KICK_FAST",
+  "67:CROSS_CHOP",
+  "68:KARATE_CHOP_FAST",
+  "68:STONE_EDGE",
+  "68:SUBMISSION",
+  "70:RAZOR_LEAF_FAST",
+  "75:ROCK_SLIDE",
+  "77:FIRE_BLAST",
+  "78:EMBER_FAST",
+  "83:CUT_FAST",
+  "84:SWIFT",
+  "85:AIR_CUTTER",
+  "86:AQUA_JET",
+  "86:WATER_GUN_FAST",
+  "87:AQUA_JET",
+  "87:ICE_SHARD_FAST",
+  "87:ICY_WIND",
+  "88:ACID_FAST:absent-from-gm",
+  "89:ACID_FAST:absent-from-gm",
+  "91:BLIZZARD",
+  "92:OMINOUS_WIND",
+  "92:SUCKER_PUNCH_FAST",
+  "93:LICK_FAST",
+  "94:DARK_PULSE",
+  "94:SLUDGE_WAVE",
+  "95:IRON_HEAD",
+  "95:ROCK_SLIDE",
+  "97:PSYSHOCK",
+  "99:MUD_SHOT_FAST"
+ ],
+ "mapping": {
+  "duplicate": 1024,
+  "mapped": 1330,
+  "megas": 64
+ },
+ "move_check": {
+  "bulbapedia:absent": 2,
+  "bulbapedia:diff": 5,
+  "bulbapedia:ok": 323,
+  "pokeminers:diff": 27,
+  "pokeminers:ok": 292
+ },
+ "move_unmapped": [
+  "GULP_MISSILE_GORGING",
+  "GULP_MISSILE_GULPING"
+ ],
+ "pokedex_map_diff": [
+  "29: pokedex V0029_POKEMON_NIDORAN / pokedata V0029_POKEMON_NIDORAN_NORMAL",
+  "32: pokedex V0032_POKEMON_NIDORAN / pokedata V0032_POKEMON_NIDORAN_NORMAL",
+  "201: pokedex V0201_POKEMON_UNOWN / pokedata V0201_POKEMON_UNOWN_A",
+  "412: pokedex V0412_POKEMON_BURMY / pokedata V0412_POKEMON_BURMY_PLANT",
+  "421: pokedex V0421_POKEMON_CHERRIM / pokedata V0421_POKEMON_CHERRIM_OVERCAST",
+  "422: pokedex V0422_POKEMON_SHELLOS / pokedata V0422_POKEMON_SHELLOS_WEST_SEA",
+  "423: pokedex V0423_POKEMON_GASTRODON / pokedata V0423_POKEMON_GASTRODON_WEST_SEA",
+  "487: pokedex V0487_POKEMON_GIRATINA / pokedata V0487_POKEMON_GIRATINA_ALTERED",
+  "492: pokedex V0492_POKEMON_SHAYMIN / pokedata V0492_POKEMON_SHAYMIN_LAND",
+  "550: pokedex V0550_POKEMON_BASCULIN / pokedata V0550_POKEMON_BASCULIN_RED_STRIPED",
+  "555: pokedex V0555_POKEMON_DARMANITAN / pokedata V0555_POKEMON_DARMANITAN_STANDARD",
+  "585: pokedex V0585_POKEMON_DEERLING / pokedata V0585_POKEMON_DEERLING_SPRING",
+  "586: pokedex V0586_POKEMON_SAWSBUCK / pokedata V0586_POKEMON_SAWSBUCK_SPRING",
+  "641: pokedex V0641_POKEMON_TORNADUS / pokedata V0641_POKEMON_TORNADUS_INCARNATE",
+  "642: pokedex V0642_POKEMON_THUNDURUS / pokedata V0642_POKEMON_THUNDURUS_INCARNATE",
+  "645: pokedex V0645_POKEMON_LANDORUS / pokedata V0645_POKEMON_LANDORUS_INCARNATE",
+  "647: pokedex V0647_POKEMON_KELDEO / pokedata V0647_POKEMON_KELDEO_ORDINARY",
+  "664: pokedex V0664_POKEMON_SCATTERBUG / pokedata V0664_POKEMON_SCATTERBUG_ICY_SNOW",
+  "665: pokedex V0665_POKEMON_SPEWPA / pokedata V0665_POKEMON_SPEWPA_ICY_SNOW",
+  "666: pokedex V0666_POKEMON_VIVILLON / pokedata V0666_POKEMON_VIVILLON_MEADOW",
+  "669: pokedex V0669_POKEMON_FLABEBE / pokedata V0669_POKEMON_FLABEBE_RED",
+  "670: pokedex V0670_POKEMON_FLOETTE / pokedata V0670_POKEMON_FLOETTE_RED",
+  "671: pokedex V0671_POKEMON_FLORGES / pokedata V0671_POKEMON_FLORGES_RED",
+  "676: pokedex V0676_POKEMON_FURFROU / pokedata V0676_POKEMON_FURFROU_NATURAL",
+  "681: pokedex V0681_POKEMON_AEGISLASH / pokedata V0681_POKEMON_AEGISLASH_SHIELD",
+  "718: pokedex V0718_POKEMON_ZYGARDE / pokedata V0718_POKEMON_ZYGARDE_FIFTY_PERCENT",
+  "720: pokedex V0720_POKEMON_HOOPA / pokedata V0720_POKEMON_HOOPA_CONFINED",
+  "741: pokedex V0741_POKEMON_ORICORIO / pokedata V0741_POKEMON_ORICORIO_BAILE",
+  "745: pokedex V0745_POKEMON_LYCANROC / pokedata V0745_POKEMON_LYCANROC_MIDDAY",
+  "746: pokedex V0746_POKEMON_WISHIWASHI / pokedata V0746_POKEMON_WISHIWASHI_SOLO",
+  "774: pokedex V0774_POKEMON_MINIOR_METEOR / pokedata V0774_POKEMON_MINIOR_METEOR_RED",
+  "778: pokedex V0778_POKEMON_MIMIKYU / pokedata V0778_POKEMON_MIMIKYU_DISGUISED",
+  "849: pokedex V0849_POKEMON_TOXTRICITY / pokedata V0849_POKEMON_TOXTRICITY_AMPED",
+  "854: pokedex V0854_POKEMON_SINISTEA / pokedata V0854_POKEMON_SINISTEA_PHONY",
+  "855: pokedex V0855_POKEMON_POLTEAGEIST / pokedata V0855_POKEMON_POLTEAGEIST_PHONY",
+  "875: pokedex V0875_POKEMON_EISCUE / pokedata V0875_POKEMON_EISCUE_ICE",
+  "876: pokedex V0876_POKEMON_INDEEDEE / pokedata V0876_POKEMON_INDEEDEE_MALE",
+  "877: pokedex V0877_POKEMON_MORPEKO / pokedata V0877_POKEMON_MORPEKO_FULL_BELLY",
+  "888: pokedex V0888_POKEMON_ZACIAN / pokedata V0888_POKEMON_ZACIAN_HERO",
+  "889: pokedex V0889_POKEMON_ZAMAZENTA / pokedata V0889_POKEMON_ZAMAZENTA_HERO",
+  "905: pokedex V0905_POKEMON_ENAMORUS / pokedata V0905_POKEMON_ENAMORUS_INCARNATE",
+  "925: pokedex V0925_POKEMON_MAUSHOLD / pokedata V0925_POKEMON_MAUSHOLD_FAMILY_OF_FOUR",
+  "931: pokedex V0931_POKEMON_SQUAWKABILLY / pokedata V0931_POKEMON_SQUAWKABILLY_GREEN",
+  "964: pokedex V0964_POKEMON_PALAFIN / pokedata V0964_POKEMON_PALAFIN_ZERO",
+  "978: pokedex V0978_POKEMON_TATSUGIRI / pokedata V0978_POKEMON_TATSUGIRI_CURLY",
+  "982: pokedex V0982_POKEMON_DUDUNSPARCE / pokedata V0982_POKEMON_DUDUNSPARCE_TWO",
+  "999: pokedex V0999_POKEMON_GIMMIGHOUL_NORMAL / pokedata None",
+  "1007: pokedex V1007_POKEMON_KORAIDON / pokedata V1007_POKEMON_KORAIDON_APEX",
+  "1008: pokedex V1008_POKEMON_MIRAIDON / pokedata V1008_POKEMON_MIRAIDON_ULTIMATE",
+  "1012: pokedex V1012_POKEMON_POLTCHAGEIST / pokedata V1012_POKEMON_POLTCHAGEIST_COUNTERFEIT",
+  "1013: pokedex V1013_POKEMON_SINISTCHA / pokedata V1013_POKEMON_SINISTCHA_UNREMARKABLE",
+  "422-east: pokedex V0422_POKEMON_SHELLOS / pokedata V0422_POKEMON_SHELLOS_EAST_SEA",
+  "423-east: pokedex V0423_POKEMON_GASTRODON / pokedata V0423_POKEMON_GASTRODON_EAST_SEA",
+  "931-blue-plumage: pokedex V0931_POKEMON_SQUAWKABILLY / pokedata V0931_POKEMON_SQUAWKABILLY_BLUE",
+  "931-white-plumage: pokedex V0931_POKEMON_SQUAWKABILLY / pokedata V0931_POKEMON_SQUAWKABILLY_WHITE",
+  "931-yellow-plumage: pokedex V0931_POKEMON_SQUAWKABILLY / pokedata V0931_POKEMON_SQUAWKABILLY_YELLOW",
+  "982-three-segment: pokedex V0982_POKEMON_DUDUNSPARCE / pokedata V0982_POKEMON_DUDUNSPARCE_THREE"
+ ],
+ "skipped_templates": [
+  "V0001_POKEMON_BULBASAUR_FALL_2019:costume",
+  "V0003_POKEMON_VENUSAUR_COPY_2019:costume",
+  "V0004_POKEMON_CHARMANDER_FALL_2019:costume",
+  "V0004_POKEMON_CHARMANDER_GOGGLES_2026:costume",
+  "V0005_POKEMON_CHARMELEON_GOGGLES_2026:costume",
+  "V0006_POKEMON_CHARIZARD_COPY_2019:costume",
+  "V0006_POKEMON_CHARIZARD_GOGGLES_2026:costume",
+  "V0007_POKEMON_SQUIRTLE_FALL_2019:costume",
+  "V0009_POKEMON_BLASTOISE_COPY_2019:costume",
+  "V0010_POKEMON_CATERPIE_GOFEST_2026:costume",
+  "V0025_POKEMON_PIKACHU_ADVENTURE_HAT_2020:costume",
+  "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026:costume",
+  "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_MALAYSIA_01:costume",
+  "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01:costume",
+  "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_SINGAPORE_01:costume",
+  "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_TAIWAN_01:costume",
+  "V0025_POKEMON_PIKACHU_BB_2026:costume",
+  "V0025_POKEMON_PIKACHU_COPY_2019:costume",
+  "V0025_POKEMON_PIKACHU_COSTUME_2020:costume",
+  "V0025_POKEMON_PIKACHU_DIWALI_2024:costume",
+  "V0025_POKEMON_PIKACHU_DOCTOR:costume",
+  "V0025_POKEMON_PIKACHU_FALL_2019:costume",
+  "V0025_POKEMON_PIKACHU_FLYING_01:costume",
+  "V0025_POKEMON_PIKACHU_FLYING_02:costume",
+  "V0025_POKEMON_PIKACHU_FLYING_03:costume",
+  "V0025_POKEMON_PIKACHU_FLYING_04:costume",
+  "V0025_POKEMON_PIKACHU_FLYING_5TH_ANNIV:costume",
+  "V0025_POKEMON_PIKACHU_FLYING_OKINAWA:costume",
+  "V0025_POKEMON_PIKACHU_FOSSIL_2026:costume",
+  "V0025_POKEMON_PIKACHU_GLASS_HELMET_2026:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2022:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2024_MTIARA:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2024_STIARA:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2025_GOGGLES_BLUE:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2025_GOGGLES_RED:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2025_GOGGLES_YELLOW:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2025_MONOCLE_BLUE:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2025_MONOCLE_RED:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2025_MONOCLE_YELLOW:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2026_CAP_BLUE:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2026_CAP_RED:costume",
+  "V0025_POKEMON_PIKACHU_GOFEST_2026_CAP_YELLOW:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2024_A:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2024_A_02:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2024_B:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2024_B_02:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2025_A:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2025_A_02:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2025_B:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2025_B_02:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2026_A:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2026_A_02:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2026_B:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2026_B_02:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2026_C:costume",
+  "V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02:costume",
+  "V0025_POKEMON_PIKACHU_HALLOWEEN_2026:costume",
+  "V0025_POKEMON_PIKACHU_HORIZONS:costume",
+  "V0025_POKEMON_PIKACHU_JEJU:costume",
+  "V0025_POKEMON_PIKACHU_KARIYUSHI:costume",
+  "V0025_POKEMON_PIKACHU_KURTA:costume",
+  "V0025_POKEMON_PIKACHU_K_2026_A_01:costume",
+  "V0025_POKEMON_PIKACHU_PXP_2026:costume",
+  "V0025_POKEMON_PIKACHU_SUMMER_2023_A:costume",
+  "V0025_POKEMON_PIKACHU_SUMMER_2023_B:costume",
+  "V0025_POKEMON_PIKACHU_SUMMER_2023_C:costume",
+  "V0025_POKEMON_PIKACHU_SUMMER_2023_D:costume",
+  "V0025_POKEMON_PIKACHU_SUMMER_2023_E:costume",
+  "V0025_POKEMON_PIKACHU_TSHIRT_01:costume",
+  "V0025_POKEMON_PIKACHU_TSHIRT_02:costume",
+  "V0025_POKEMON_PIKACHU_TSHIRT_03:costume",
+  "V0025_POKEMON_PIKACHU_VISOR_2026:costume",
+  "V0025_POKEMON_PIKACHU_VS_2019:costume",
+  "V0025_POKEMON_PIKACHU_WCS_2022:costume",
+  "V0025_POKEMON_PIKACHU_WCS_2023:costume",
+  "V0025_POKEMON_PIKACHU_WCS_2024:costume",
+  "V0025_POKEMON_PIKACHU_WCS_2025:costume",
+  "V0025_POKEMON_PIKACHU_WCS_2026:costume",
+  "V0025_POKEMON_PIKACHU_WINTER_2020:costume",
+  "V0041_POKEMON_ZUBAT_HALLOWEEN_2026_01:costume",
+  "V0042_POKEMON_GOLBAT_HALLOWEEN_2026_01:costume",
+  "V0054_POKEMON_PSYDUCK_SWIM_2025:costume",
+  "V0068_POKEMON_MACHAMP_WILDAREA_2026_01:costume",
+  "V0079_POKEMON_SLOWPOKE_2020:costume",
+  "V0080_POKEMON_SLOWBRO_2021:costume",
+  "V0094_POKEMON_GENGAR_COSTUME_2020:costume",
+  "V0131_POKEMON_LAPRAS_COSTUME_2020:costume",
+  "V0132_POKEMON_DITTO_SPRING_2026_A:costume",
+  "V0132_POKEMON_DITTO_SPRING_2026_B:costume",
+  "V0133_POKEMON_EEVEE_GOFEST_2024_MTIARA:costume",
+  "V0133_POKEMON_EEVEE_GOFEST_2024_STIARA:costume",
+  "V0142_POKEMON_AERODACTYL_SUMMER_2023:costume",
+  "V0143_POKEMON_SNORLAX_WILDAREA_2024:costume",
+  "V0150_POKEMON_MEWTWO_A:costume",
+  "V0169_POKEMON_CROBAT_HALLOWEEN_2026_01:costume",
+  "V0185_POKEMON_SUDOWOODO_WINTER_2025:costume",
+  "V0196_POKEMON_ESPEON_GOFEST_2024_SSCARF:costume",
+  "V0197_POKEMON_UMBREON_GOFEST_2024_MSCARF:costume",
+  "V0199_POKEMON_SLOWKING_2022:costume",
+  "V0222_POKEMON_CORSOLA_SPRING_2026:costume",
+  "V0225_POKEMON_DELIBIRD_WINTER_2020:costume",
+  "V0243_POKEMON_RAIKOU_S:costume",
+  "V0244_POKEMON_ENTEI_S:costume",
+  "V0245_POKEMON_SUICUNE_S:costume",
+  "V0249_POKEMON_LUGIA_S:costume",
+  "V0250_POKEMON_HO_OH_S:costume",
+  "V0302_POKEMON_SABLEYE_COSTUME_2020:costume",
+  "V0327_POKEMON_SPINDA_00:costume",
+  "V0327_POKEMON_SPINDA_01:costume",
+  "V0327_POKEMON_SPINDA_02:costume",
+  "V0327_POKEMON_SPINDA_03:costume",
+  "V0327_POKEMON_SPINDA_04:costume",
+  "V0327_POKEMON_SPINDA_05:costume",
+  "V0327_POKEMON_SPINDA_06:costume",
+  "V0327_POKEMON_SPINDA_07:costume",
+  "V0327_POKEMON_SPINDA_08:costume",
+  "V0327_POKEMON_SPINDA_09:costume",
+  "V0327_POKEMON_SPINDA_10:costume",
+  "V0327_POKEMON_SPINDA_11:costume",
+  "V0327_POKEMON_SPINDA_12:costume",
+  "V0327_POKEMON_SPINDA_13:costume",
+  "V0327_POKEMON_SPINDA_14:costume",
+  "V0327_POKEMON_SPINDA_15:costume",
+  "V0327_POKEMON_SPINDA_16:costume",
+  "V0327_POKEMON_SPINDA_17:costume",
+  "V0327_POKEMON_SPINDA_18:costume",
+  "V0327_POKEMON_SPINDA_19:costume",
+  "V0380_POKEMON_LATIAS_S:costume",
+  "V0381_POKEMON_LATIOS_S:costume",
+  "V0613_POKEMON_CUBCHOO_WINTER_2020:costume",
+  "V0614_POKEMON_BEARTIC_WINTER_2020:costume",
+  "V0737_POKEMON_CHARJABUG_WINTER_2025:costume",
+  "V0738_POKEMON_VIKAVOLT_WINTER_2025:costume",
+  "V0760_POKEMON_BEWEAR_WILDAREA_2025:costume",
+  "V0774_POKEMON_MINIOR_METEOR:no-form",
+  "V0854_POKEMON_SINISTEA_A_HALLOWEEN_2026_01:costume",
+  "V0854_POKEMON_SINISTEA_P_HALLOWEEN_2026_01:costume",
+  "V0855_POKEMON_POLTEAGEIST_A_HALLOWEEN_2026_01:costume",
+  "V0855_POKEMON_POLTEAGEIST_P_HALLOWEEN_2026_01:costume",
+  "V0870_POKEMON_FALINKS_GOFEST_2025_TRAIN_CONDUCTOR:costume",
+  "V0999_POKEMON_GIMMIGHOUL_COIN_A1:no-form",
+  "V0999_POKEMON_GIMMIGHOUL_COIN_A2_2026:costume"
+ ],
+ "stats_check": {
+  "bulbapedia:absent": 270,
+  "bulbapedia:diff": 2,
+  "bulbapedia:ok": 1122
+ },
+ "wiki_blocks": {
+  "bulbapedia:matched": 1135,
+  "bulbapedia:unmatched": 85,
+  "pogowiki:matched": 1096,
+  "pogowiki:unmatched": 30
+ },
+ "wiki_only": {
+  "bulbapedia": 336,
+  "pogowiki": 338
+ }
+}

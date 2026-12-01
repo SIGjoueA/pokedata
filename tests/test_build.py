@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.3.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.4.0")
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -255,6 +255,41 @@ class Api(unittest.TestCase):
         self.assertTrue(any(l["id"] == "johto-route-32" for l in g["locations"]))
         p = json.loads((API / "pokemon" / "25" / "locations.json").read_text("utf-8"))
         self.assertEqual(p["forms"]["25"]["red"]["game"], "rb")
+
+    def test_phase4_go(self):
+        import math
+        db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        q = lambda s_, *a: db.execute(s_, a).fetchall()
+        cpm = dict(q("SELECT level, cpm FROM go_cp_multiplier"))
+        self.assertAlmostEqual(cpm[40.0], 0.7903, places=4)
+        self.assertAlmostEqual(cpm[50.0], 0.8403, places=4)
+        def cp(fid, L):
+            a, d, s_ = q("SELECT base_atk, base_def, base_sta FROM go_pokemon WHERE form_id=? AND valid_to IS NULL", fid)[0]
+            return max(10, int((a + 15) * math.sqrt(d + 15) * math.sqrt(s_ + 15) * cpm[L] ** 2 / 10))
+        self.assertEqual((cp("6", 50.0), cp("6", 51.0)), (3266, 3305))
+        self.assertEqual(cp("150", 50.0), 4724)
+        # Eevee → Espeon: 25 candies, 10 km as buddy, by day
+        r = q("""SELECT m.time_of_day, m.conditions FROM evolution_method m JOIN evolution e ON e.id=m.evolution_id
+                 WHERE e.from_form_id='133' AND e.to_form_id='196' AND m.game_id='go' AND m.trigger='go-candy'""")
+        self.assertTrue(any(t_ == "day" and json.loads(c_).get("candy") == 25 and json.loads(c_).get("buddy_km") == 10 for t_, c_ in r))
+        self.assertEqual(q("SELECT is_tradable FROM go_pokemon WHERE form_id='151' AND valid_to IS NULL"), [(0,)])
+        el = {m for (m,) in q("SELECT go_move_id FROM go_learnset WHERE form_id='6' AND status IN ('elite','legacy')")}
+        self.assertTrue({"BLAST_BURN", "DRAGON_BREATH_FAST"} <= el)
+        self.assertIn(("FIRE_SPIN_FAST", "normal"), q("SELECT go_move_id, status FROM go_learnset WHERE form_id='6'"))
+        self.assertEqual(q("SELECT pvp_turns FROM go_move_stats WHERE go_move_id='FIRE_SPIN_FAST' AND valid_to IS NULL"), [(3,)])
+        for t_ in ("go_pokemon", "go_move", "go_move_stats", "go_learnset", "go_cp_multiplier", "go_power_up_cost", "go_setting"):
+            n = q(f"SELECT COUNT(*) FROM {t_}")[0][0]
+            v = q("SELECT COUNT(*) FROM verification WHERE table_name=? AND status IN ('game-data','majority','unanimous','manual')", t_)[0][0]
+            self.assertTrue(n > 0 and n == v, t_)
+        g = json.loads((API / "pokemon" / "6" / "go-cp.json").read_text("utf-8"))
+        self.assertEqual(len(g["forms"]["6"]["iv_91"]), 35)
+        self.assertEqual(g["forms"]["6"]["iv_91"][-1]["cp"][g["levels"].index("50")], 3266)
+        p = json.loads((API / "pokemon" / "6" / "go.json").read_text("utf-8"))
+        self.assertEqual(p["forms"]["6"]["max_cp"]["50"], 3266)
+        self.assertIn("6-mega-x", p["forms"])
+        m = json.loads((API / "go" / "move" / "FIRE_SPIN_FAST.json").read_text("utf-8"))
+        self.assertTrue(any(l["form_id"] == "6" for l in m["learners"]))
+        self.assertIn("go_cpm", json.loads((API / "index.json").read_text("utf-8"))["endpoints"])
 
     def test_search(self):
         s = json.loads((API / "search" / "fr.json").read_text("utf-8"))

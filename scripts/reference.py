@@ -101,6 +101,9 @@ SOURCES = [
     ("pokepedia", "Poképédia", 2, "https://www.pokepedia.fr", "CC BY-NC-SA 3.0 FR", "Faits seulement, aucune prose reprise."),
     ("pokeapi", "PokeAPI (CSV)", 3, "https://github.com/PokeAPI/pokeapi", "BSD-3-Clause (code)", "Amorce et correspondance des identifiants."),
     ("showdown", "Pokémon Showdown (data/)", 3, "https://github.com/smogon/pokemon-showdown", "MIT", "Données par génération (mods)."),
+    ("go-gm", "GAME_MASTER de Pokémon GO (miroirs alexelgt/game_masters et PokeMiners/game_masters)", 1, "https://github.com/alexelgt/game_masters",
+     "Données de jeu © Niantic / The Pokémon Company", "Fichier de données du jeu, extrait par la communauté ; fait foi pour GO (photo datée)."),
+    ("pogowiki", "Pokémon GO Wiki (Fandom)", 2, "https://pokemongo.fandom.com", "CC BY-SA 3.0", "Faits seulement, aucune prose reprise (movesets, attaques retirées)."),
     ("official", "Sources officielles (pokemon.com, Nintendo eShop, communiqués)", 4, "https://www.pokemon.com", None, "Dates et langues."),
 ]
 

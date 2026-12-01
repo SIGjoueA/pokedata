@@ -4,7 +4,7 @@ Only verified data is exported (status game-data, unanimous, majority, manual; s
 and flagged). Data files carry no version or timestamp: only api/v1/index.json does, so a weekly update
 only changes the files whose data really changed.
 """
-import collections, json, os, re, shutil, sqlite3, sys, unicodedata
+import collections, json, math, os, re, shutil, sqlite3, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import BUILD, ROOT
 
@@ -389,6 +389,112 @@ def main():
         if okv("shiny_lock", rk(r["form_id"], r["game_id"])):
             shiny[r["game_id"]]["locks"].append({"form_id": r["form_id"], **({"note": r["note"]} if r["note"] else {})})
 
+    # ------------------------------------------------------------------ Pokémon GO (schema 1.4.0, lot 4a)
+    go_counts = {}
+    go_set = {r["key"]: json.loads(r["value"]) for r in q("SELECT * FROM go_setting WHERE valid_to IS NULL ORDER BY key")
+              if okv("go_setting", rk(r["key"], r["valid_from"]))}
+    if go_set:
+        snap = go_set.get("gm.snapshot_date")
+        cpm = {r["level"]: r["cpm"] for r in q("SELECT * FROM go_cp_multiplier ORDER BY level") if okv("go_cp_multiplier", rk(r["level"]))}
+        def lv(x): return str(int(x)) if x == int(x) else str(x)
+        def cp_at(b, iv, L):
+            return max(10, int((b[0] + iv[0]) * math.sqrt(b[1] + iv[1]) * math.sqrt(b[2] + iv[2]) * cpm[L] ** 2 / 10))
+        gmoves = {}
+        for r in q("SELECT m.id, m.move_id, m.kind, s.* FROM go_move m JOIN go_move_stats s ON s.go_move_id = m.id AND s.valid_to IS NULL ORDER BY m.id"):
+            if not (okv("go_move", rk(r["id"])) and okv("go_move_stats", rk(r["id"], r["valid_from"]))):
+                continue
+            pve = {k: r["pve_" + k] for k in ("power", "energy", "duration_ms", "damage_window_start_ms", "damage_window_end_ms") if r["pve_" + k] is not None}
+            pvp = {k: r["pvp_" + k] for k in ("power", "energy", "turns") if r["pvp_" + k] is not None}
+            if r["pvp_buffs"]: pvp["buffs"] = json.loads(r["pvp_buffs"])
+            gmoves[r["id"]] = {"id": r["id"], "kind": r["kind"], "type": r["type_id"], "move_id": r["move_id"],
+                               "names": names.get(("move", str(r["move_id"])), {}) if r["move_id"] else {},
+                               "valid_from": r["valid_from"], "pve": pve, **({"pvp": pvp} if pvp else {})}
+        ls_status = {}
+        learn = collections.defaultdict(lambda: {"fast": [], "charged": []})
+        learners = collections.defaultdict(list)
+        for r in q("SELECT * FROM go_learnset WHERE valid_to IS NULL ORDER BY form_id, go_move_id"):
+            k_ = rk(r["form_id"], r["go_move_id"], r["valid_from"])
+            if not okv("go_learnset", k_) or r["go_move_id"] not in gmoves:
+                continue
+            st = status("go_learnset", k_)
+            e = {"id": r["go_move_id"], "status": r["status"], **({"verification": st} if st != "game-data" else {})}
+            learn[r["form_id"]]["fast" if gmoves[r["go_move_id"]]["kind"] == "fast" else "charged"].append(e)
+            learners[r["go_move_id"]].append({"form_id": r["form_id"], "status": r["status"]})
+        ls_disc = collections.defaultdict(list)
+        for r in q("SELECT * FROM discrepancy WHERE table_name='go_learnset' AND rule='open'"):
+            k_ = json.loads(r["row_key"]); ls_disc[k_[0]].append({"move": k_[1], "note": r["note"]})
+        go_evo = collections.defaultdict(list)
+        for r in q("SELECT e.from_form_id, e.to_form_id, m.* FROM evolution_method m JOIN evolution e ON e.id = m.evolution_id WHERE m.game_id='go' ORDER BY e.from_form_id, e.to_form_id, m.variant"):
+            if not okv("evolution_method", rk(r["evolution_id"], "go", r["variant"])):
+                continue
+            o = {"to": r["to_form_id"], **{c: r[c] for c in ("item_id", "time_of_day", "gender") if r[c] is not None}}
+            if r["conditions"]: o.update(json.loads(r["conditions"]))
+            go_evo[r["from_form_id"]].append(o)
+        form_sp = {r["id"]: r["species_id"] for r in q("SELECT id, species_id FROM form")}
+        gpk = {}
+        for r in q("SELECT * FROM go_pokemon WHERE valid_to IS NULL ORDER BY form_id"):
+            if not okv("go_pokemon", rk(r["form_id"], r["valid_from"])):
+                continue
+            b = (r["base_atk"], r["base_def"], r["base_sta"])
+            ex = json.loads(r["extra"]) if r["extra"] else {}
+            o = {"form_id": r["form_id"], "species_id": form_sp[r["form_id"]], "template_id": r["template_id"], "valid_from": r["valid_from"],
+                 "stats": {"atk": b[0], "def": b[1], "sta": b[2]}, "types": [t for t in (r["type1_id"], r["type2_id"]) if t],
+                 "max_cp": {lv(L): cp_at(b, (15, 15, 15), L) for L in (40.0, 50.0, 51.0) if L in cpm}}
+            for c in ("buddy_km", "candy_to_evolve", "base_capture_rate", "base_flee_rate"):
+                if r[c] is not None: o[c] = r[c]
+            if r["third_move_stardust"] is not None or r["third_move_candy"] is not None:
+                o["third_move"] = {"stardust": r["third_move_stardust"], "candy": r["third_move_candy"]}
+            if r["purify_stardust"] is not None:
+                o["purify"] = {"stardust": r["purify_stardust"], "candy": r["purify_candy"]}
+            if r["is_tradable"] is not None: o["tradable"] = bool(r["is_tradable"])
+            if r["is_transferable"] is not None: o["transferable"] = bool(r["is_transferable"])
+            if ex.get("temp_evolution"): o["mega"] = ex
+            elif ex: o["extra"] = ex
+            gpk[r["form_id"]] = o
+        by_sp = collections.defaultdict(dict)
+        for fid, o in gpk.items():
+            by_sp[o["species_id"]][fid] = o
+        write("go/pokemon.json", sorted(gpk.values(), key=lambda o: (o["species_id"], o["form_id"])))
+        CP_LEVELS = [15.0, 20.0, 25.0, 30.0, 35.0, 40.0, 41.0, 45.0, 50.0, 51.0]
+        IV91 = [(a, d, s) for a in range(16) for d in range(16) for s in range(16) if a + d + s >= 41]
+        half = sorted(L for L in cpm if L <= 51)
+        for sid, fo in sorted(by_sp.items()):
+            forms_go = {}
+            for fid, o in sorted(fo.items(), key=lambda kv: (len(kv[0]), kv[0])):
+                forms_go[fid] = {**o, "moves": learn.get(fid, {"fast": [], "charged": []}),
+                                 **({"evolutions": go_evo[fid]} if fid in go_evo else {}),
+                                 **({"open_questions": ls_disc[fid]} if fid in ls_disc else {})}
+            write(f"pokemon/{sid}/go.json", {"species_id": sid, "snapshot": snap, "forms": forms_go})
+            cpf = {}
+            for fid, o in fo.items():
+                if "mega" in o:   # Mega / Primal: temporary, not powered up on its own
+                    continue
+                b = (o["stats"]["atk"], o["stats"]["def"], o["stats"]["sta"])
+                cpf[fid] = {"stats": o["stats"],
+                            "iv_91": [{"iv": list(iv), "pct": round(sum(iv) / 45 * 100, 1), "cp": [cp_at(b, iv, L) for L in CP_LEVELS]} for iv in IV91],
+                            "range": {lv(L): [cp_at(b, (0, 0, 0), L), cp_at(b, (15, 15, 15), L)] for L in half}}
+            if cpf:
+                write(f"pokemon/{sid}/go-cp.json", {"species_id": sid, "snapshot": snap, "formula": go_set.get("cp.formula"),
+                                                     "levels": [lv(L) for L in CP_LEVELS], "iv_min_pct": 91, "forms": cpf})
+        for mid, m in gmoves.items():
+            write(f"go/move/{mid}.json", {**m, "learners": learners.get(mid, [])})
+        write("go/moves.json", [{**m, "learners": len(learners.get(mid, []))} for mid, m in gmoves.items()])
+        pu = [{"level": lv(r["level"]), "stardust": r["stardust"], "candy": r["candy"], "xl_candy": r["xl_candy"]}
+              for r in q("SELECT * FROM go_power_up_cost WHERE valid_to IS NULL ORDER BY level") if okv("go_power_up_cost", rk(r["level"], r["valid_from"]))]
+        write("go/cpm.json", {"snapshot": snap, "cpm": {lv(L): v for L, v in cpm.items()}, "power_up_cost": pu,
+                              "settings": go_set})
+        gdoc = [dict(r) for r in q("SELECT d.* FROM source_document d WHERE d.source_id='go-gm' ORDER BY d.id")]
+        go_counts = {"go_forms": len(gpk), "go_species": len(by_sp), "go_moves": len(gmoves),
+                     "go_fast_moves": sum(1 for m in gmoves.values() if m["kind"] == "fast"),
+                     "go_learnset_rows": sum(len(v["fast"]) + len(v["charged"]) for v in learn.values()),
+                     "go_evolution_methods": sum(len(v) for v in go_evo.values())}
+        write("go/index.json", {"snapshot": snap, "game_master": gdoc, "counts": go_counts,
+                                "statuses": {"normal": "dans le pool actuel du GAME_MASTER", "elite": "liste élite du GAME_MASTER (CT élite, événements)",
+                                             "legacy": "retirée du pool : liste élite ou absente du GAME_MASTER, retrait attesté par Bulbapedia ET le Pokémon GO Wiki"},
+                                "files": {"pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json", "pokemon_go_cp": "pokemon/{id}/go-cp.json",
+                                          "moves": "go/moves.json", "move": "go/move/{id}.json", "cpm": "go/cpm.json"},
+                                "species": sorted(by_sp)})
+
     write("type/index.json", [{"id": t["id"], "generation": t["generation_id"], "names": names[("type", t["id"])]}
                               for t in q("SELECT * FROM type ORDER BY pokeapi_id")])
     glist = []
@@ -434,7 +540,7 @@ def main():
               "machines": db.execute("SELECT COUNT(*) FROM machine").fetchone()[0],
               "learnset_forms": len(lsets), "learnset_rows": nls,
               "locations": len(locs), "location_games": len(loc_games), "encounters": nenc,
-              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values())}
+              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), **go_counts}
     write("index.json", {"api_version": "v1", "schema_version": meta["schema_version"], "data_version": dv,
                          "generated_at": meta["generated_at"], "license": {"code": "MIT", "notice": meta["license_notice"]},
                          "counts": counts, "download": dl,
@@ -449,6 +555,9 @@ def main():
                              "learnset": "learnset/{form_id}.json",
                              "location_index": "location/index.json", "locations": "location/{game_id}.json",
                              "pokemon_locations": "pokemon/{id}/locations.json",
+                             "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
+                             "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
+                             "go_cpm": "go/cpm.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

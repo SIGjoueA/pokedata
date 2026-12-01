@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.01 — Phase 4, lot 4a : Pokémon GO (schéma 1.4.0)
+
+- Type : release · schéma 1.4.0 · 2026-12-01T15:50:11Z → 2026-12-01T15:50:11Z (UTC)
+- Import et vérification : 1025 espèces, 1588 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 920 capacités, 7817 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1394 formes GO, 330 attaques GO, 7876 lignes de movesets GO, 61062 traductions ; 4778 écarts notés ; 10727 données (re)vérifiées.
+- Statuts de vérification : disputed 87, game-data 255466, majority 1739, manual 484, single-source 3, unanimous 47665
+- Lignes : species 1025, form 1588, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61062, discrepancy 4778
+
 ## 2026.11.26.10 — Correctifs : Méga-Latias/Latios dans X/Y, reproduction de Motisma et de Pikachu Cosplay
 
 - Type : release · schéma 1.3.0 · 2026-11-26T12:59:01Z → 2026-11-26T12:59:01Z (UTC)

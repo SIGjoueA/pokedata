@@ -439,3 +439,21 @@ Règle (`scripts/phases/phase3.py`, bloc « form changes ») :
 - les formes appareil de Motisma (Épée/Bouclier et DLC), car un Motisma éclos a toujours sa forme normale : Bulbapedia, et Showdown `changesFrom`.
 
 Chaque ligne retirée garde ses citations, une vérification `manual` et une discrepancy `manual` dont la valeur retenue est nulle.
+
+
+## 24. Phase 4, lot 4a : Pokémon GO (schéma 1.4.0, données 2026.12.01)
+
+Schéma validé le 01/12/2026, migration `db/migrations/0005_go.sql` (ajouts seulement) : colonnes `go_pokemon.is_tradable` / `is_transferable` et `go_release.release_status`, tables `go_power_up_cost`, `go_friendship_level`, `go_trade_cost`, `go_iv_floor`, `go_setting`, trois index. Les tables d'amitié, d'échange et de planchers d'IV restent vides jusqu'au lot 4b.
+
+**Option A : une photo du GAME_MASTER.** Une seule version des données GO, datée du jour du GAME_MASTER lu (`valid_from` = 2026-11-30, `valid_to` NULL, clé `go_setting` `gm.snapshot_date`). Pas d'historique reconstitué : les prochaines photos fermeront les lignes qui changent (`valid_to`) et en ouvriront de nouvelles.
+
+Règles (`scripts/phases/phase4.py`, téléchargement `scripts/fetch/fetch_go.py`) :
+- **Sources.** GAME_MASTER (miroir alexelgt, rang 1, empreinte sha256 et commit dans `source_document`). Relu sur le miroir PokeMiners, plus ancien : un écart y est un rééquilibrage, noté `game-data`. Contrôles : Bulbapedia (liste des stats GO, liste des attaques GO, blocs `{{Spindata/GO}}` des fiches d'espèce) et Pokémon GO Wiki (Fandom, rang 2, sections « Possible attacks »). Serebii et Poképédia ne distinguent pas les attaques legacy ; ils ne sont pas lus pour ce lot.
+- **Gabarits → formes.** Le gabarit à forme explicite (`…_ALTERED`, `…_PLANT`) passe avant `…_NORMAL`, qui passe avant le gabarit nu. Quelques alias écrits à la main (Zygarde, Necrozma, Shellos / Gastrodon, Hoopa, Zacian / Zamazenta, Gimmighoul Marche…). Costumes et motifs non repris (lot 4c). Les Méga et Primo viennent des `tempEvoOverrides` (stats, types, énergie Méga dans `extra`) et n'ont pas de moveset propre.
+- **Statuts.** Stats, coûts, attaques, CPM : `game-data`. Les CPM des demi-niveaux sont calculés (`cpm.half_level_rule`). Les coûts par demi-niveau viennent de `POKEMON_UPGRADE_SETTINGS` (bonbons XL à partir du niveau 40).
+- **Movesets.** `normal` et `elite` viennent du GAME_MASTER (`game-data`). `legacy` : attaque de la liste élite ou absente du GAME_MASTER que Bulbapedia ET le Pokémon GO Wiki disent retirée du pool, vérification `majority`. L'appartenance à la liste élite reste dans la citation. Si un seul wiki dit « retirée » : reste `elite`, discrepancy `open`. Une attaque du GAME_MASTER absente des wikis est gardée (discrepancy `game-data`). Frustration et Retour : lot 4b.
+- **Évolutions.** `evolution_method` avec le jeu `go` et le déclencheur `go-candy`. Moment de la journée et sexe dans les colonnes. Bonbons, objet GO, leurre, km de copain, quête, échange gratuit, pleine lune… dans `conditions`. Les paires d'évolution qui n'existent que dans GO sont ajoutées à `evolution`.
+- **API.** `go/index.json`, `go/pokemon.json`, `pokemon/{id}/go.json`, `pokemon/{id}/go-cp.json` (35 combinaisons d'IV à 91 % ou plus, niveaux 15 à 51, et fourchette min–max par demi-niveau), `go/moves.json`, `go/move/{id}.json`, `go/cpm.json`.
+- **Rapport.** `reports/phase4-go.md` (comparaison au Pokédex), détail dans `reports/phase4-details.json`.
+
+Laissé de côté, en attente de décision (aucune ligne) : les attaques de Queulorior (`SMEARGLE_MOVES_SETTINGS`) ; les attaques données par un changement de forme (`formChanges.moveReassignment` : Kyurem, Necrozma, Zacian / Zamazenta, Dialga / Palkia Originels) ; Mewtwo Armure (forme absente de `form`, lot 4c).

@@ -7,6 +7,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 1,e,1,level-up,16,,,,,,,,,,
 1,frlg,1,level-up,16,,,,,,,,,,
 1,frlgsw,1,level-up,16,,,,,,,,,,
+1,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 1,gs,1,level-up,16,,,,,,,,,,
 1,hgss,1,level-up,16,,,,,,,,,,
 1,lgpe,1,level-up,16,,,,,,,,,,
@@ -34,6 +35,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 2,e,1,level-up,7,,,,,,,,,,
 2,frlg,1,level-up,7,,,,,,,,,,
 2,frlgsw,1,level-up,7,,,,,,,,,,
+2,go,1,go-candy,,,,,,,,,,,"{""candy"":12,""candy_purified"":10}"
 2,gs,1,level-up,7,,,,,,,,,,
 2,hgss,1,level-up,7,,,,,,,,,,
 2,lgpe,1,level-up,7,,,,,,,,,,
@@ -56,6 +58,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 3,e,1,level-up,30,,,,,,,,,,
 3,frlg,1,level-up,30,,,,,,,,,,
 3,frlgsw,1,level-up,30,,,,,,,,,,
+3,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 3,gs,1,level-up,30,,,,,,,,,,
 3,hgss,1,level-up,30,,,,,,,,,,
 3,lgpe,1,level-up,30,,,,,,,,,,
@@ -70,16 +73,20 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 3,usum,1,level-up,30,,,,,,,,,,
 3,xy,1,level-up,30,,,,,,,,,,
 3,y,1,level-up,30,,,,,,,,,,
+4,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 4,la,1,use-item,,85,,,,,,,,,
 4,sv,1,use-item,,85,,,,,,,,,
 4,svdisk,1,use-item,,85,,,,,,,,,
 4,svmask,1,use-item,,85,,,,,,,,,
+5,go,1,go-candy,,,,,,,,,,,"{""candy"":400,""quest"":[""DIPPLIN_EVOLUTION_QUEST""]}"
 5,sv,1,level-up,,,,913,,,,,,,
 5,svdisk,1,level-up,,,,913,,,,,,,
 5,svmask,1,level-up,,,,913,,,,,,,
+6,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 6,sv,1,use-item,,2110,,,,,,,,,
 6,svdisk,1,use-item,,2110,,,,,,,,,
 6,svmask,1,use-item,,2110,,,,,,,,,
+7,go,1,go-candy,,,,,,,,,,,"{""candy"":400}"
 7,sv,1,use-item,,2111,,,,,,,,,
 7,svdisk,1,use-item,,2111,,,,,,,,,
 7,svmask,1,use-item,,2111,,,,,,,,,
@@ -91,6 +98,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 8,e,1,use-item,,85,,,,,,,,,
 8,frlg,1,use-item,,85,,,,,,,,,
 8,frlgsw,1,use-item,,85,,,,,,,,,
+8,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 8,gs,1,use-item,,85,,,,,,,,,
 8,hgss,1,use-item,,85,,,,,,,,,
 8,lgpe,1,use-item,,85,,,,,,,,,
@@ -118,6 +126,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 10,e,1,level-up,28,,,,,,,,,,
 10,frlg,1,level-up,28,,,,,,,,,,
 10,frlgsw,1,level-up,28,,,,,,,,,,
+10,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 10,gs,1,level-up,28,,,,,,,,,,
 10,hgss,1,level-up,28,,,,,,,,,,
 10,lgpe,1,level-up,28,,,,,,,,,,
@@ -140,6 +149,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 12,bdsp,1,level-up,,,,205,,,,,,,
 12,bw,1,level-up,,,,205,,,,,,,
 12,dp,1,level-up,,,,205,,,,,,,
+12,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 12,hgss,1,level-up,,,,205,,,,,,,
 12,la,1,level-up,,,,205,,,,,,,
 12,oras,1,level-up,,,,205,,,,,,,
@@ -158,6 +168,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 13,e,1,level-up,35,,,,,,,,,,
 13,frlg,1,level-up,35,,,,,,,,,,
 13,frlgsw,1,level-up,35,,,,,,,,,,
+13,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 13,gs,1,level-up,35,,,,,,,,,,
 13,hgss,1,level-up,35,,,,,,,,,,
 13,lgpe,1,level-up,35,,,,,,,,,,
@@ -183,6 +194,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 15,e,1,level-up,10,,,,,,,,,,
 15,frlg,1,level-up,10,,,,,,,,,,
 15,frlgsw,1,level-up,10,,,,,,,,,,
+15,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 15,gs,1,level-up,10,,,,,,,,,,
 15,hgss,1,level-up,10,,,,,,,,,,
 15,lgpe,1,level-up,10,,,,,,,,,,
@@ -205,6 +217,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 16,e,1,level-up,42,,,,,,,,,,
 16,frlg,1,level-up,42,,,,,,,,,,
 16,frlgsw,1,level-up,42,,,,,,,,,,
+16,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 16,gs,1,level-up,42,,,,,,,,,,
 16,hgss,1,level-up,42,,,,,,,,,,
 16,la,1,level-up,,,,,,,,,,,
@@ -227,6 +240,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 17,bdsp,1,trade,,,298,,,,,,,,
 17,bw,1,trade,,,298,,,,,,,,
 17,dp,1,trade,,,298,,,,,,,,
+17,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 17,hgss,1,trade,,,298,,,,,,,,
 17,la,1,use-item,,298,,,,,,,,,
 17,oras,1,trade,,,298,,,,,,,,
@@ -248,6 +262,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 18,e,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 18,frlg,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 18,frlgsw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+18,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 18,gs,1,level-up,,,,,,,,,,,
 18,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 18,la,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -267,6 +282,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 19,bdsp,1,level-up,,,,246,,,,,,,
 19,bw,1,level-up,,,,246,,,,,,,
 19,dp,1,level-up,,,,246,,,,,,,
+19,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 19,hgss,1,level-up,,,,246,,,,,,,
 19,la,1,level-up,,,,246,,,,,,,
 19,oras,1,level-up,,,,246,,,,,,,
@@ -285,6 +301,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 20,e,1,level-up,32,,,,,,,,,,
 20,frlg,1,level-up,32,,,,,,,,,,
 20,frlgsw,1,level-up,32,,,,,,,,,,
+20,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 20,gs,1,level-up,32,,,,,,,,,,
 20,hgss,1,level-up,32,,,,,,,,,,
 20,lgpe,1,level-up,32,,,,,,,,,,
@@ -310,6 +327,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 21,e,1,trade,,,212,,,,,,,,
 21,frlg,1,trade,,,212,,,,,,,,
 21,frlgsw,1,trade,,,212,,,,,,,,
+21,go,1,go-candy,,212,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_DRAGON_SCALE""}"
 21,gs,1,trade,,,,,,,,,,,
 21,hgss,1,trade,,,212,,,,,,,,
 21,oras,1,trade,,,212,,,,,,,,
@@ -332,6 +350,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 22,e,1,level-up,33,,,,,,,,,,
 22,frlg,1,level-up,33,,,,,,,,,,
 22,frlgsw,1,level-up,33,,,,,,,,,,
+22,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 22,gs,1,level-up,33,,,,,,,,,,
 22,hgss,1,level-up,33,,,,,,,,,,
 22,lgpe,1,level-up,33,,,,,,,,,,
@@ -354,6 +373,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 23,e,1,use-item,,84,,,,,,,,,
 23,frlg,1,use-item,,84,,,,,,,,,
 23,frlgsw,1,use-item,,84,,,,,,,,,
+23,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 23,gs,1,use-item,,84,,,,,,,,,
 23,hgss,1,use-item,,84,,,,,,,,,
 23,lgpe,1,use-item,,84,,,,,,,,,
@@ -370,6 +390,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 23,y,1,use-item,,84,,,,,,,,,
 23,za,1,use-item,,84,,,,,,,,,
 23,zadlc,1,use-item,,84,,,,,,,,,
+24,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 24,sw,1,level-up,42,,,,,,,,,,
 24,swcrown,1,level-up,42,,,,,,,,,,
 24,swisle,1,level-up,42,,,,,,,,,,
@@ -383,6 +404,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 25,e,1,trade,,,210,,,,,,,,
 25,frlg,1,trade,,,210,,,,,,,,
 25,frlgsw,1,trade,,,210,,,,,,,,
+25,go,1,go-candy,,210,,,,,,,,,"{""candy"":50,""candy_purified"":45,""go_item"":""ITEM_METAL_COAT""}"
 25,gs,1,trade,,,,,,,,,,,
 25,hgss,1,trade,,,210,,,,,,,,
 25,la,1,use-item,,210,,,,,,,,,
@@ -407,6 +429,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 27,bdsp,1,trade,,,299,,,,,,,,
 27,bw,1,trade,,,299,,,,,,,,
 27,dp,1,trade,,,299,,,,,,,,
+27,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 27,hgss,1,trade,,,299,,,,,,,,
 27,la,1,use-item,,299,,,,,,,,,
 27,oras,1,trade,,,299,,,,,,,,
@@ -424,6 +447,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 28,bdsp,1,trade,,,300,,,,,,,,
 28,bw,1,trade,,,300,,,,,,,,
 28,dp,1,trade,,,300,,,,,,,,
+28,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 28,hgss,1,trade,,,300,,,,,,,,
 28,la,1,use-item,,300,,,,,,,,,
 28,oras,1,trade,,,300,,,,,,,,
@@ -445,6 +469,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 29,e,1,level-up,20,,,,,,,,,,
 29,frlg,1,level-up,20,,,,,,,,,,
 29,frlgsw,1,level-up,20,,,,,,,,,,
+29,go,1,go-candy,,,,,,,,,,,"{""candy"":400,""candy_purified"":360}"
 29,gs,1,level-up,20,,,,,,,,,,
 29,hgss,1,level-up,20,,,,,,,,,,
 29,la,1,level-up,,,,,,,,,,,
@@ -473,6 +498,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 30,e,1,level-up,7,,,,,,,,,,
 30,frlg,1,level-up,7,,,,,,,,,,
 30,frlgsw,1,level-up,7,,,,,,,,,,
+30,go,1,go-candy,,,,,,,,,,,"{""candy"":12,""candy_purified"":10}"
 30,gs,1,level-up,7,,,,,,,,,,
 30,hgss,1,level-up,7,,,,,,,,,,
 30,lgpe,1,level-up,7,,,,,,,,,,
@@ -494,6 +520,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 31,e,1,use-item,,84,,,,,,,,,
 31,frlg,1,use-item,,84,,,,,,,,,
 31,frlgsw,1,use-item,,84,,,,,,,,,
+31,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 31,gs,1,use-item,,84,,,,,,,,,
 31,hgss,1,use-item,,84,,,,,,,,,
 31,la,1,use-item,,84,,,,,,,,,
@@ -522,6 +549,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 32,e,1,use-item,,83,,,,,,,,,
 32,frlg,1,use-item,,83,,,,,,,,,
 32,frlgsw,1,use-item,,83,,,,,,,,,
+32,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 32,gs,1,use-item,,83,,,,,,,,,
 32,hgss,1,use-item,,83,,,,,,,,,
 32,la,1,use-item,,83,,,,,,,,,
@@ -550,6 +578,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 33,e,1,use-item,,82,,,,,,,,,
 33,frlg,1,use-item,,82,,,,,,,,,
 33,frlgsw,1,use-item,,82,,,,,,,,,
+33,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 33,gs,1,use-item,,82,,,,,,,,,
 33,hgss,1,use-item,,82,,,,,,,,,
 33,la,1,use-item,,82,,,,,,,,,
@@ -578,6 +607,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 34,e,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 34,frlg,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 34,frlgsw,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
+34,go,1,go-candy,,,,,,,day,,,,"{""buddy_km"":10.0,""candy"":25,""must_be_buddy"":true,""priority"":100,""quest"":[""ESPEON_EVOLUTION_QUEST""]}"
 34,gs,1,level-up,,,,,,,,,,,
 34,hgss,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 34,la,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
@@ -603,6 +633,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 35,e,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 35,frlg,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 35,frlgsw,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
+35,go,1,go-candy,,,,,,,night,,,,"{""buddy_km"":10.0,""candy"":25,""must_be_buddy"":true,""priority"":100,""quest"":[""UMBREON_EVOLUTION_QUEST""]}"
 35,gs,1,level-up,,,,,,,,,,,
 35,hgss,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 35,la,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
@@ -625,6 +656,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 36,bdsp,2,level-up,,,,,,,,,,,"{""location"":""moss-rock""}"
 36,bw,1,level-up,,,,,,,,,,,"{""location"":""moss-rock""}"
 36,dp,1,level-up,,,,,,,,,,,"{""location"":""moss-rock""}"
+36,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""lure"":""ITEM_TROY_DISK_MOSSY"",""priority"":200}"
 36,hgss,1,level-up,,,,,,,,,,,"{""location"":""moss-rock""}"
 36,la,1,level-up,,,,,,,,,,,"{""location"":""moss-rock""}"
 36,la,2,use-item,,85,,,,,,,,,
@@ -645,6 +677,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 37,bdsp,1,level-up,,,,,,,,,,,"{""location"":""ice-rock""}"
 37,bw,1,level-up,,,,,,,,,,,"{""location"":""ice-rock""}"
 37,dp,1,level-up,,,,,,,,,,,"{""location"":""ice-rock""}"
+37,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""lure"":""ITEM_TROY_DISK_GLACIAL"",""priority"":200}"
 37,hgss,1,level-up,,,,,,,,,,,"{""location"":""ice-rock""}"
 37,la,1,level-up,,,,,,,,,,,"{""location"":""ice-rock""}"
 37,la,2,use-item,,885,,,,,,,,,
@@ -661,6 +694,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 37,xy,1,level-up,,,,,,,,,,,"{""location"":""ice-rock""}"
 37,za,1,use-item,,885,,,,,,,,,
 37,zadlc,1,use-item,,885,,,,,,,,,
+38,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""priority"":100,""quest"":[""SYLVEON_EVOLUTION_QUEST""]}"
 38,la,1,level-up,,,,,fairy,,,,,,"{""affection_points"":50}"
 38,oras,1,level-up,,,,,fairy,,,,,,"{""affection_points"":50}"
 38,sm,1,level-up,,,,,fairy,,,,,,"{""affection_points"":50}"
@@ -682,6 +716,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 39,e,1,trade,,,229,,,,,,,,
 39,frlg,1,trade,,,229,,,,,,,,
 39,frlgsw,1,trade,,,229,,,,,,,,
+39,go,1,go-candy,,229,,,,,,,,,"{""candy"":25,""candy_purified"":22,""go_item"":""ITEM_UP_GRADE""}"
 39,gs,1,trade,,,,,,,,,,,
 39,hgss,1,trade,,,229,,,,,,,,
 39,la,1,use-item,,229,,,,,,,,,
@@ -707,6 +742,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 40,e,1,level-up,40,,,,,,,,,,
 40,frlg,1,level-up,40,,,,,,,,,,
 40,frlgsw,1,level-up,40,,,,,,,,,,
+40,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 40,gs,1,level-up,40,,,,,,,,,,
 40,hgss,1,level-up,40,,,,,,,,,,
 40,lgpe,1,level-up,40,,,,,,,,,,
@@ -729,6 +765,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 41,e,1,level-up,10,,,,,,,,,,
 41,frlg,1,level-up,10,,,,,,,,,,
 41,frlgsw,1,level-up,10,,,,,,,,,,
+41,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 41,gs,1,level-up,10,,,,,,,,,,
 41,hgss,1,level-up,10,,,,,,,,,,
 41,lgpe,1,level-up,10,,,,,,,,,,
@@ -750,6 +787,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 42,e,1,level-up,40,,,,,,,,,,
 42,frlg,1,level-up,40,,,,,,,,,,
 42,frlgsw,1,level-up,40,,,,,,,,,,
+42,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 42,gs,1,level-up,40,,,,,,,,,,
 42,hgss,1,level-up,40,,,,,,,,,,
 42,lgpe,1,level-up,40,,,,,,,,,,
@@ -772,6 +810,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 43,e,1,level-up,30,,,,,,,,,,
 43,frlg,1,level-up,30,,,,,,,,,,
 43,frlgsw,1,level-up,30,,,,,,,,,,
+43,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 43,gs,1,level-up,30,,,,,,,,,,
 43,hgss,1,level-up,30,,,,,,,,,,
 43,lgpe,1,level-up,30,,,,,,,,,,
@@ -799,6 +838,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 44,e,1,level-up,55,,,,,,,,,,
 44,frlg,1,level-up,55,,,,,,,,,,
 44,frlgsw,1,level-up,55,,,,,,,,,,
+44,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 44,gs,1,level-up,55,,,,,,,,,,
 44,hgss,1,level-up,55,,,,,,,,,,
 44,lgpe,1,level-up,55,,,,,,,,,,
@@ -826,6 +866,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 45,e,1,level-up,16,,,,,,,,,,
 45,frlg,1,level-up,16,,,,,,,,,,
 45,frlgsw,1,level-up,16,,,,,,,,,,
+45,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 45,gs,1,level-up,16,,,,,,,,,,
 45,hgss,1,level-up,16,,,,,,,,,,
 45,oras,1,level-up,16,,,,,,,,,,
@@ -847,6 +888,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 46,e,1,level-up,32,,,,,,,,,,
 46,frlg,1,level-up,32,,,,,,,,,,
 46,frlgsw,1,level-up,32,,,,,,,,,,
+46,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 46,gs,1,level-up,32,,,,,,,,,,
 46,hgss,1,level-up,32,,,,,,,,,,
 46,oras,1,level-up,32,,,,,,,,,,
@@ -868,6 +910,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 47,e,1,level-up,14,,,,,,,,,,
 47,frlg,1,level-up,14,,,,,,,,,,
 47,frlgsw,1,level-up,14,,,,,,,,,,
+47,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 47,gs,1,level-up,14,,,,,,,,,,
 47,hgss,1,level-up,14,,,,,,,,,,
 47,la,1,level-up,,,,,,,,,,,
@@ -888,6 +931,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 48,e,1,level-up,36,,,,,,,,,,
 48,frlg,1,level-up,36,,,,,,,,,,
 48,frlgsw,1,level-up,36,,,,,,,,,,
+48,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 48,gs,1,level-up,36,,,,,,,,,,
 48,hgss,1,level-up,36,,,,,,,,,,
 48,oras,1,level-up,36,,,,,,,,,,
@@ -908,6 +952,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 50,e,1,level-up,18,,,,,,,,,,
 50,frlg,1,level-up,18,,,,,,,,,,
 50,frlgsw,1,level-up,18,,,,,,,,,,
+50,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 50,gs,1,level-up,18,,,,,,,,,,
 50,hgss,1,level-up,18,,,,,,,,,,
 50,oras,1,level-up,18,,,,,,,,,,
@@ -929,6 +974,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 51,e,1,level-up,30,,,,,,,,,,
 51,frlg,1,level-up,30,,,,,,,,,,
 51,frlgsw,1,level-up,30,,,,,,,,,,
+51,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 51,gs,1,level-up,30,,,,,,,,,,
 51,hgss,1,level-up,30,,,,,,,,,,
 51,oras,1,level-up,30,,,,,,,,,,
@@ -950,6 +996,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 52,e,1,level-up,18,,,,,,,,,,
 52,frlg,1,level-up,18,,,,,,,,,,
 52,frlgsw,1,level-up,18,,,,,,,,,,
+52,go,1,go-candy,,,,,,,,,,,"{""candy"":12,""candy_purified"":10}"
 52,gs,1,level-up,18,,,,,,,,,,
 52,hgss,1,level-up,18,,,,,,,,,,
 52,lgpe,1,level-up,18,,,,,,,,,,
@@ -971,6 +1018,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 53,e,1,level-up,15,,,,,,,,,,
 53,frlg,1,level-up,15,,,,,,,,,,
 53,frlgsw,1,level-up,15,,,,,,,,,,
+53,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 53,gs,1,level-up,15,,,,,,,,,,
 53,hgss,1,level-up,15,,,,,,,,,,
 53,oras,1,level-up,15,,,,,,,,,,
@@ -990,6 +1038,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 54,e,1,level-up,20,,,,,,,,,,
 54,frlg,1,level-up,20,,,,,,,,,,
 54,frlgsw,1,level-up,20,,,,,,,,,,
+54,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 54,gs,1,level-up,20,,,,,,,,,,
 54,hgss,1,level-up,20,,,,,,,,,,
 54,oras,1,level-up,20,,,,,,,,,,
@@ -1012,6 +1061,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 55,e,1,level-up,18,,,,,,,,,,
 55,frlg,1,level-up,18,,,,,,,,,,
 55,frlgsw,1,level-up,18,,,,,,,,,,
+55,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 55,gs,1,level-up,18,,,,,,,,,,
 55,hgss,1,level-up,18,,,,,,,,,,
 55,oras,1,level-up,18,,,,,,,,,,
@@ -1028,6 +1078,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 56,e,1,level-up,22,,,,,,,,,,
 56,frlg,1,level-up,22,,,,,,,,,,
 56,frlgsw,1,level-up,22,,,,,,,,,,
+56,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 56,gs,1,level-up,22,,,,,,,,,,
 56,hgss,1,level-up,22,,,,,,,,,,
 56,oras,1,level-up,22,,,,,,,,,,
@@ -1049,6 +1100,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 57,e,1,level-up,36,,,,,,,,,,
 57,frlg,1,level-up,36,,,,,,,,,,
 57,frlgsw,1,level-up,36,,,,,,,,,,
+57,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 57,gs,1,level-up,36,,,,,,,,,,
 57,hgss,1,level-up,36,,,,,,,,,,
 57,lgpe,1,level-up,36,,,,,,,,,,
@@ -1070,6 +1122,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 58,e,1,level-up,27,,,,,,,,,,
 58,frlg,1,level-up,27,,,,,,,,,,
 58,frlgsw,1,level-up,27,,,,,,,,,,
+58,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 58,gs,1,level-up,27,,,,,,,,,,
 58,hgss,1,level-up,27,,,,,,,,,,
 58,oras,1,level-up,27,,,,,,,,,,
@@ -1092,6 +1145,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 59,e,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 59,frlg,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 59,frlgsw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+59,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 59,gs,1,level-up,,,,,,,,,,,
 59,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 59,la,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -1117,6 +1171,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 60,e,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 60,frlg,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 60,frlgsw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+60,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 60,gs,1,level-up,,,,,,,,,,,
 60,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 60,la,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -1142,6 +1197,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 61,e,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 61,frlg,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 61,frlgsw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+61,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 61,gs,1,level-up,,,,,,,,,,,
 61,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 61,oras,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -1166,6 +1222,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 62,e,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 62,frlg,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 62,frlgsw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+62,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 62,gs,1,level-up,,,,,,,,,,,
 62,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 62,la,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -1182,6 +1239,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 63,bdsp,1,use-item,,107,,,,,,,,,
 63,bw,1,use-item,,107,,,,,,,,,
 63,dp,1,use-item,,107,,,,,,,,,
+63,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 63,hgss,1,use-item,,107,,,,,,,,,
 63,la,1,use-item,,107,,,,,,,,,
 63,oras,1,use-item,,107,,,,,,,,,
@@ -1200,6 +1258,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 64,e,1,level-up,25,,,,,,,,,,
 64,frlg,1,level-up,25,,,,,,,,,,
 64,frlgsw,1,level-up,25,,,,,,,,,,
+64,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 64,gs,1,level-up,25,,,,,,,,,,
 64,hgss,1,level-up,25,,,,,,,,,,
 64,oras,1,level-up,25,,,,,,,,,,
@@ -1219,6 +1278,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 65,e,1,level-up,15,,,,,,,,,,
 65,frlg,1,level-up,15,,,,,,,,,,
 65,frlgsw,1,level-up,15,,,,,,,,,,
+65,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 65,gs,1,level-up,15,,,,,,,,,,
 65,hgss,1,level-up,15,,,,,,,,,,
 65,oras,1,level-up,15,,,,,,,,,,
@@ -1240,6 +1300,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 66,e,1,level-up,30,,,,,,,,,,
 66,frlg,1,level-up,30,,,,,,,,,,
 66,frlgsw,1,level-up,30,,,,,,,,,,
+66,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 66,gs,1,level-up,30,,,,,,,,,,
 66,hgss,1,level-up,30,,,,,,,,,,
 66,oras,1,level-up,30,,,,,,,,,,
@@ -1261,6 +1322,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 67,e,1,level-up,18,,,,,,,,,,
 67,frlg,1,level-up,18,,,,,,,,,,
 67,frlgsw,1,level-up,18,,,,,,,,,,
+67,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 67,gs,1,level-up,18,,,,,,,,,,
 67,hgss,1,level-up,18,,,,,,,,,,
 67,oras,1,level-up,18,,,,,,,,,,
@@ -1283,6 +1345,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 68,e,1,level-up,18,,,,,,,,,,
 68,frlg,1,level-up,18,,,,,,,,,,
 68,frlgsw,1,level-up,18,,,,,,,,,,
+68,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 68,gs,1,level-up,18,,,,,,,,,,
 68,hgss,1,level-up,18,,,,,,,,,,
 68,oras,1,level-up,18,,,,,,,,,,
@@ -1302,6 +1365,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 69,e,1,level-up,27,,,,,,,,,,
 69,frlg,1,level-up,27,,,,,,,,,,
 69,frlgsw,1,level-up,27,,,,,,,,,,
+69,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 69,gs,1,level-up,27,,,,,,,,,,
 69,hgss,1,level-up,27,,,,,,,,,,
 69,oras,1,level-up,27,,,,,,,,,,
@@ -1321,6 +1385,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 70,e,1,level-up,20,,,,,,,,,,
 70,frlg,1,level-up,20,,,,,,,,,,
 70,frlgsw,1,level-up,20,,,,,,,,,,
+70,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 70,gs,1,level-up,20,,,,,,,,,,
 70,hgss,1,level-up,20,,,,,,,,,,
 70,lgpe,1,level-up,20,,,,,,,,,,
@@ -1332,6 +1397,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 70,usum,1,level-up,20,,,,,,,,,,
 70,xy,1,level-up,20,,,,,,,,,,
 70,y,1,level-up,20,,,,,,,,,,
+71,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 71,lgpe,1,level-up,20,,,,,,,,,,
 71,sm,1,level-up,20,,,,,,night,,,,
 71,usum,1,level-up,20,,,,,,night,,,,
@@ -1339,6 +1405,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 72,bdsp,1,level-up,,,,458,,,,,,,
 72,bw,1,level-up,,,,458,,,,,,,
 72,dp,1,level-up,,,,458,,,,,,,
+72,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 72,hgss,1,level-up,,,,458,,,,,,,
 72,la,1,level-up,,,,458,,,,,,,
 72,oras,1,level-up,,,,458,,,,,,,
@@ -1357,6 +1424,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 73,e,1,use-item,,80,,,,,,,,,
 73,frlg,1,use-item,,80,,,,,,,,,
 73,frlgsw,1,use-item,,80,,,,,,,,,
+73,go,1,go-candy,,80,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_SUN_STONE""}"
 73,gs,1,use-item,,80,,,,,,,,,
 73,hgss,1,use-item,,80,,,,,,,,,
 73,oras,1,use-item,,80,,,,,,,,,
@@ -1372,6 +1440,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 74,bdsp,1,level-up,,,,246,,,,,,,
 74,bw,1,level-up,,,,246,,,,,,,
 74,dp,1,level-up,,,,246,,,,,,,
+74,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 74,hgss,1,level-up,,,,246,,,,,,,
 74,la,1,level-up,,,,246,,,,,,,
 74,oras,1,level-up,,,,246,,,,,,,
@@ -1390,6 +1459,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 75,e,1,level-up,20,,,,,,,,,,
 75,frlg,1,level-up,20,,,,,,,,,,
 75,frlgsw,1,level-up,20,,,,,,,,,,
+75,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 75,gs,1,level-up,20,,,,,,,,,,
 75,hgss,1,level-up,20,,,,,,,,,,
 75,oras,1,level-up,20,,,,,,,,,,
@@ -1404,6 +1474,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 75,swisle,1,level-up,20,,,,,,,,,,
 75,usum,1,level-up,20,,,,,,,,,,
 75,xy,1,level-up,20,,,,,,,,,,
+76,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 76,sv,1,level-up,20,,,,,,,,,,
 76,svdisk,1,level-up,20,,,,,,,,,,
 76,svmask,1,level-up,20,,,,,,,,,,
@@ -1411,6 +1482,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 77,bdsp,1,use-item,,108,,,,,,,,,
 77,bw,1,use-item,,108,,,,,,,,,
 77,dp,1,use-item,,108,,,,,,,,,
+77,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 77,hgss,1,use-item,,108,,,,,,,,,
 77,la,1,use-item,,108,,,,,,,,,
 77,oras,1,use-item,,108,,,,,,,,,
@@ -1429,6 +1501,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 78,e,1,level-up,32,,,,,,,,,,
 78,frlg,1,level-up,32,,,,,,,,,,
 78,frlgsw,1,level-up,32,,,,,,,,,,
+78,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 78,gs,1,level-up,32,,,,,,,,,,
 78,hgss,1,level-up,32,,,,,,,,,,
 78,lgpe,1,level-up,32,,,,,,,,,,
@@ -1452,6 +1525,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 79,bdsp,1,use-item,,108,,,,,,,,,
 79,bw,1,use-item,,108,,,,,,,,,
 79,dp,1,use-item,,108,,,,,,,,,
+79,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 79,hgss,1,use-item,,108,,,,,,,,,
 79,la,1,use-item,,108,,,,,,,,,
 79,oras,1,use-item,,108,,,,,,,,,
@@ -1473,6 +1547,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 81,e,1,level-up,31,,,,,,,,,,
 81,frlg,1,level-up,31,,,,,,,,,,
 81,frlgsw,1,level-up,31,,,,,,,,,,
+81,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 81,gs,1,level-up,31,,,,,,,,,,
 81,hgss,1,level-up,31,,,,,,,,,,
 81,oras,1,level-up,31,,,,,,,,,,
@@ -1484,9 +1559,11 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 81,svmask,1,level-up,31,,,,,,,,,,
 81,usum,1,level-up,31,,,,,,,,,,
 81,xy,1,level-up,31,,,,,,,,,,
+82,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""likelihood_weight"":99}"
 82,sv,1,level-up,,,,887,,,,,,,"{""personality"":""ec%100!=0""}"
 82,svdisk,1,level-up,,,,887,,,,,,,"{""personality"":""ec%100!=0""}"
 82,svmask,1,level-up,,,,887,,,,,,,"{""personality"":""ec%100!=0""}"
+83,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""likelihood_weight"":1}"
 83,sv,1,level-up,,,,887,,,,,,,"{""personality"":""ec%100==0""}"
 83,svdisk,1,level-up,,,,887,,,,,,,"{""personality"":""ec%100==0""}"
 83,svmask,1,level-up,,,,887,,,,,,,"{""personality"":""ec%100==0""}"
@@ -1494,6 +1571,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 84,bdsp,1,level-up,,,304,,,,night,,,,
 84,bw,1,level-up,,,304,,,,night,,,,
 84,dp,1,level-up,,,304,,,,night,,,,
+84,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 84,hgss,1,level-up,,,304,,,,night,,,,
 84,la,1,tower,,,,,,,,,,,"{""tower"":""waters""}"
 84,oras,1,level-up,,,304,,,,night,,,,
@@ -1512,6 +1590,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 85,e,1,level-up,23,,,,,,,,,,
 85,frlg,1,level-up,23,,,,,,,,,,
 85,frlgsw,1,level-up,23,,,,,,,,,,
+85,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 85,gs,1,level-up,23,,,,,,,,,,
 85,hgss,1,level-up,23,,,,,,,,,,
 85,oras,1,level-up,23,,,,,,,,,,
@@ -1531,6 +1610,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 86,e,1,level-up,20,,,,,,,,,,
 86,frlg,1,level-up,20,,,,,,,,,,
 86,frlgsw,1,level-up,20,,,,,,,,,,
+86,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 86,gs,1,level-up,20,,,,,,,,,,
 86,hgss,1,level-up,20,,,,,,,,,,
 86,lgpe,1,level-up,20,,,,,,,,,,
@@ -1542,6 +1622,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 86,usum,1,level-up,20,,,,,,,,,,
 86,xy,1,level-up,20,,,,,,,,,,
 86,y,1,level-up,20,,,,,,,,,,
+87,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""quest"":[""OVERQWIL_EVOLUTION_QUEST""]}"
 87,la,1,strong-style,,,,,,,,,,,"{""times"":20,""use_move"":0}"
 87,sv,1,level-up,,,,839,,,,,,,
 87,svdisk,1,level-up,,,,839,,,,,,,
@@ -1552,6 +1633,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 88,bdsp,1,level-up,,,303,,,,night,,,,
 88,bw,1,level-up,,,303,,,,night,,,,
 88,dp,1,level-up,,,303,,,,night,,,,
+88,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 88,hgss,1,level-up,,,303,,,,night,,,,
 88,la,1,tower,,,,,,,,,,,"{""tower"":""waters""}"
 88,oras,1,level-up,,,303,,,,night,,,,
@@ -1565,6 +1647,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 88,swisle,1,level-up,,,303,,,,night,,,,
 88,usum,1,level-up,,,303,,,,night,,,,
 88,xy,1,level-up,,,303,,,,night,,,,
+89,go,1,go-candy,,,,,,,day,,,,"{""candy"":100,""candy_purified"":90,""quest"":[""SNEASLER_EVOLUTION_QUEST""]}"
 89,la,1,tower,,,,,,,,,,,"{""tower"":""darkness""}"
 89,sv,1,level-up,,,303,,,,day,,,,
 89,svdisk,1,level-up,,,303,,,,day,,,,
@@ -1577,6 +1660,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 90,e,1,level-up,30,,,,,,,,,,
 90,frlg,1,level-up,30,,,,,,,,,,
 90,frlgsw,1,level-up,30,,,,,,,,,,
+90,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 90,gs,1,level-up,30,,,,,,,,,,
 90,hgss,1,level-up,30,,,,,,,,,,
 90,la,1,level-up,,,,,,,,,,,
@@ -1589,6 +1673,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 90,svmask,1,level-up,30,,,,,,,,,,
 90,usum,1,level-up,30,,,,,,,,,,
 90,xy,1,level-up,30,,,,,,,,,,
+91,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""full_moon"":true}"
 91,la,1,use-item,,2231,,,,,,,,,"{""full_moon"":true}"
 92,b2w2,1,level-up,38,,,,,,,,,,
 92,bdsp,1,level-up,38,,,,,,,,,,
@@ -1598,6 +1683,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 92,e,1,level-up,38,,,,,,,,,,
 92,frlg,1,level-up,38,,,,,,,,,,
 92,frlgsw,1,level-up,38,,,,,,,,,,
+92,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 92,gs,1,level-up,38,,,,,,,,,,
 92,hgss,1,level-up,38,,,,,,,,,,
 92,oras,1,level-up,38,,,,,,,,,,
@@ -1617,6 +1703,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 93,e,1,level-up,33,,,,,,,,,,
 93,frlg,1,level-up,33,,,,,,,,,,
 93,frlgsw,1,level-up,33,,,,,,,,,,
+93,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 93,gs,1,level-up,33,,,,,,,,,,
 93,hgss,1,level-up,33,,,,,,,,,,
 93,la,1,level-up,,,,,,,,,,,
@@ -1636,6 +1723,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 94,bdsp,1,level-up,,,,246,,,,,,,
 94,bw,1,level-up,,,,246,,,,,,,
 94,dp,1,level-up,,,,246,,,,,,,
+94,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 94,hgss,1,level-up,,,,246,,,,,,,
 94,la,1,level-up,,,,246,,,,,,,
 94,oras,1,level-up,,,,246,,,,,,,
@@ -1649,6 +1737,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 94,swisle,1,level-up,,,,246,,,,,,,
 94,usum,1,level-up,,,,246,,,,,,,
 94,xy,1,level-up,,,,246,,,,,,,
+95,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 95,sw,1,level-up,38,,,,,,,,,,
 95,swcrown,1,level-up,38,,,,,,,,,,
 95,swisle,1,level-up,38,,,,,,,,,,
@@ -1660,6 +1749,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 96,e,1,level-up,25,,,,,,,,,,
 96,frlg,1,level-up,25,,,,,,,,,,
 96,frlgsw,1,level-up,25,,,,,,,,,,
+96,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 96,gs,1,level-up,25,,,,,,,,,,
 96,hgss,1,level-up,25,,,,,,,,,,
 96,la,1,level-up,,,,,,,,,,,
@@ -1680,6 +1770,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 97,e,1,level-up,24,,,,,,,,,,
 97,frlg,1,level-up,24,,,,,,,,,,
 97,frlgsw,1,level-up,24,,,,,,,,,,
+97,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 97,gs,1,level-up,24,,,,,,,,,,
 97,hgss,1,level-up,24,,,,,,,,,,
 97,oras,1,level-up,24,,,,,,,,,,
@@ -1701,6 +1792,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 98,e,1,level-up,22,,,,,,,,,,
 98,frlg,1,level-up,22,,,,,,,,,,
 98,frlgsw,1,level-up,22,,,,,,,,,,
+98,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 98,gs,1,level-up,22,,,,,,,,,,
 98,hgss,1,level-up,22,,,,,,,,,,
 98,lgpe,1,level-up,22,,,,,,,,,,
@@ -1725,6 +1817,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 99,e,1,level-up,25,,,,,,,,,,
 99,frlg,1,level-up,25,,,,,,,,,,
 99,frlgsw,1,level-up,25,,,,,,,,,,
+99,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 99,gs,1,level-up,25,,,,,,,,,,
 99,hgss,1,level-up,25,,,,,,,,,,
 99,oras,1,level-up,25,,,,,,,,,,
@@ -1740,6 +1833,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 100,bdsp,1,trade,,,301,,,,,,,,
 100,bw,1,trade,,,301,,,,,,,,
 100,dp,1,trade,,,301,,,,,,,,
+100,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 100,hgss,1,trade,,,301,,,,,,,,
 100,la,1,use-item,,301,,,,,,,,,
 100,oras,1,trade,,,301,,,,,,,,
@@ -1764,6 +1858,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 102,e,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk>def""}"
 102,frlg,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk>def""}"
 102,frlgsw,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk>def""}"
+102,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 102,gs,1,level-up,20,,,,,,,,,,
 102,hgss,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk>def""}"
 102,oras,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk>def""}"
@@ -1786,6 +1881,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 103,e,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk<def""}"
 103,frlg,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk<def""}"
 103,frlgsw,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk<def""}"
+103,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 103,gs,1,level-up,20,,,,,,,,,,
 103,hgss,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk<def""}"
 103,oras,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk<def""}"
@@ -1808,6 +1904,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 104,e,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk=def""}"
 104,frlg,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk=def""}"
 104,frlgsw,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk=def""}"
+104,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 104,gs,1,level-up,20,,,,,,,,,,
 104,hgss,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk=def""}"
 104,oras,1,level-up,20,,,,,,,,,,"{""relative_stats"":""atk=def""}"
@@ -1830,6 +1927,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 105,e,1,level-up,30,,,,,,,,,,
 105,frlg,1,level-up,30,,,,,,,,,,
 105,frlgsw,1,level-up,30,,,,,,,,,,
+105,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 105,gs,1,level-up,30,,,,,,,,,,
 105,hgss,1,level-up,30,,,,,,,,,,
 105,oras,1,level-up,30,,,,,,,,,,
@@ -1849,6 +1947,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 106,e,1,level-up,30,,,,,,,,,,
 106,frlg,1,level-up,30,,,,,,,,,,
 106,frlgsw,1,level-up,30,,,,,,,,,,
+106,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 106,gs,1,level-up,30,,,,,,,,,,
 106,hgss,1,level-up,30,,,,,,,,,,
 106,la,1,level-up,,,,,,,,,,,
@@ -1872,6 +1971,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 107,e,1,level-up,30,,,,,,,,,,
 107,frlg,1,level-up,30,,,,,,,,,,
 107,frlgsw,1,level-up,30,,,,,,,,,,
+107,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 107,gs,1,level-up,30,,,,,,,,,,
 107,hgss,1,level-up,30,,,,,,,,,,
 107,la,1,level-up,,,,,,,,,,,
@@ -1895,6 +1995,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 108,e,1,level-up,30,,,,,,,,,,
 108,frlg,1,level-up,30,,,,,,,,,,
 108,frlgsw,1,level-up,30,,,,,,,,,,
+108,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 108,gs,1,level-up,30,,,,,,,,,,
 108,hgss,1,level-up,30,,,,,,,,,,
 108,oras,1,level-up,30,,,,,,,,,,
@@ -1919,6 +2020,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 109,e,1,level-up,55,,,,,,,,,,
 109,frlg,1,level-up,55,,,,,,,,,,
 109,frlgsw,1,level-up,55,,,,,,,,,,
+109,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 109,gs,1,level-up,55,,,,,,,,,,
 109,hgss,1,level-up,55,,,,,,,,,,
 109,oras,1,level-up,55,,,,,,,,,,
@@ -1943,6 +2045,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 110,e,1,use-item,,83,,,,,,,,,
 110,frlg,1,use-item,,83,,,,,,,,,
 110,frlgsw,1,use-item,,83,,,,,,,,,
+110,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 110,gs,1,use-item,,83,,,,,,,,,
 110,hgss,1,use-item,,83,,,,,,,,,
 110,la,1,use-item,,83,,,,,,,,,
@@ -1972,6 +2075,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 112,e,1,level-up,16,,,,,,,,,,
 112,frlg,1,level-up,16,,,,,,,,,,
 112,frlgsw,1,level-up,16,,,,,,,,,,
+112,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 112,hgss,1,level-up,16,,,,,,,,,,
 112,oras,1,level-up,16,,,,,,,,,,
 112,pt,1,level-up,16,,,,,,,,,,
@@ -1994,6 +2098,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 113,e,1,level-up,36,,,,,,,,,,
 113,frlg,1,level-up,36,,,,,,,,,,
 113,frlgsw,1,level-up,36,,,,,,,,,,
+113,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 113,hgss,1,level-up,36,,,,,,,,,,
 113,oras,1,level-up,36,,,,,,,,,,
 113,pt,1,level-up,36,,,,,,,,,,
@@ -2016,6 +2121,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 114,e,1,level-up,16,,,,,,,,,,
 114,frlg,1,level-up,16,,,,,,,,,,
 114,frlgsw,1,level-up,16,,,,,,,,,,
+114,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 114,hgss,1,level-up,16,,,,,,,,,,
 114,oras,1,level-up,16,,,,,,,,,,
 114,pt,1,level-up,16,,,,,,,,,,
@@ -2038,6 +2144,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 115,e,1,level-up,36,,,,,,,,,,
 115,frlg,1,level-up,36,,,,,,,,,,
 115,frlgsw,1,level-up,36,,,,,,,,,,
+115,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 115,hgss,1,level-up,36,,,,,,,,,,
 115,oras,1,level-up,36,,,,,,,,,,
 115,pt,1,level-up,36,,,,,,,,,,
@@ -2060,6 +2167,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 116,e,1,level-up,16,,,,,,,,,,
 116,frlg,1,level-up,16,,,,,,,,,,
 116,frlgsw,1,level-up,16,,,,,,,,,,
+116,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 116,hgss,1,level-up,16,,,,,,,,,,
 116,oras,1,level-up,16,,,,,,,,,,
 116,pt,1,level-up,16,,,,,,,,,,
@@ -2082,6 +2190,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 117,e,1,level-up,36,,,,,,,,,,
 117,frlg,1,level-up,36,,,,,,,,,,
 117,frlgsw,1,level-up,36,,,,,,,,,,
+117,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 117,hgss,1,level-up,36,,,,,,,,,,
 117,oras,1,level-up,36,,,,,,,,,,
 117,pt,1,level-up,36,,,,,,,,,,
@@ -2104,6 +2213,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 118,e,1,level-up,18,,,,,,,,,,
 118,frlg,1,level-up,18,,,,,,,,,,
 118,frlgsw,1,level-up,18,,,,,,,,,,
+118,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 118,hgss,1,level-up,18,,,,,,,,,,
 118,oras,1,level-up,18,,,,,,,,,,
 118,pt,1,level-up,18,,,,,,,,,,
@@ -2121,6 +2231,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 119,e,1,level-up,20,,,,,,,,,,
 119,frlg,1,level-up,20,,,,,,,,,,
 119,frlgsw,1,level-up,20,,,,,,,,,,
+119,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 119,hgss,1,level-up,20,,,,,,,,,,
 119,oras,1,level-up,20,,,,,,,,,,
 119,pt,1,level-up,20,,,,,,,,,,
@@ -2131,9 +2242,11 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 119,swisle,1,level-up,20,,,,,,,,,,
 119,usum,1,level-up,20,,,,,,,,,,
 119,xy,1,level-up,20,,,,,,,,,,
+120,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 120,sw,1,level-up,20,,,,,,,,,,
 120,swcrown,1,level-up,20,,,,,,,,,,
 120,swisle,1,level-up,20,,,,,,,,,,
+121,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 121,sw,1,level-up,35,,,,,,night,,,,
 121,swcrown,1,level-up,35,,,,,,night,,,,
 121,swisle,1,level-up,35,,,,,,night,,,,
@@ -2144,6 +2257,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 122,e,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10<5""}"
 122,frlg,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10<5""}"
 122,frlgsw,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10<5""}"
+122,go,1,go-candy,,,,,,,,,,,"{""candy"":12}"
 122,hgss,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10<5""}"
 122,la,1,level-up,,,,,,,,,,,"{""personality"":""ec%10<5""}"
 122,oras,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10<5""}"
@@ -2159,6 +2273,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 123,e,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10>=5""}"
 123,frlg,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10>=5""}"
 123,frlgsw,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10>=5""}"
+123,go,1,go-candy,,,,,,,,,,,"{""candy"":12}"
 123,hgss,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10>=5""}"
 123,la,1,level-up,,,,,,,,,,,"{""personality"":""ec%10>=5""}"
 123,oras,1,level-up,7,,,,,,,,,,"{""personality"":""ec%10>=5""}"
@@ -2174,6 +2289,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 124,e,1,level-up,10,,,,,,,,,,
 124,frlg,1,level-up,10,,,,,,,,,,
 124,frlgsw,1,level-up,10,,,,,,,,,,
+124,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 124,hgss,1,level-up,10,,,,,,,,,,
 124,la,1,level-up,,,,,,,,,,,
 124,oras,1,level-up,10,,,,,,,,,,
@@ -2189,6 +2305,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 125,e,1,level-up,10,,,,,,,,,,
 125,frlg,1,level-up,10,,,,,,,,,,
 125,frlgsw,1,level-up,10,,,,,,,,,,
+125,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 125,hgss,1,level-up,10,,,,,,,,,,
 125,la,1,level-up,,,,,,,,,,,
 125,oras,1,level-up,10,,,,,,,,,,
@@ -2205,6 +2322,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 126,e,1,level-up,22,,,,,,,,,,
 126,frlg,1,level-up,22,,,,,,,,,,
 126,frlgsw,1,level-up,22,,,,,,,,,,
+126,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 126,gs,1,level-up,22,,,,,,,,,,
 126,hgss,1,level-up,22,,,,,,,,,,
 126,lgpe,1,level-up,22,,,,,,,,,,
@@ -2222,6 +2340,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 126,usum,1,level-up,22,,,,,,,,,,
 126,xy,1,level-up,22,,,,,,,,,,
 126,y,1,level-up,22,,,,,,,,,,
+127,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 127,lgpe,1,use-item,,885,,,,,,,,,
 127,sm,1,use-item,,885,,,,,,,,,
 127,sv,1,use-item,,885,,,,,,,,,
@@ -2238,6 +2357,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 128,e,1,level-up,14,,,,,,,,,,
 128,frlg,1,level-up,14,,,,,,,,,,
 128,frlgsw,1,level-up,14,,,,,,,,,,
+128,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 128,hgss,1,level-up,14,,,,,,,,,,
 128,oras,1,level-up,14,,,,,,,,,,
 128,pt,1,level-up,14,,,,,,,,,,
@@ -2258,6 +2378,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 129,e,1,use-item,,84,,,,,,,,,
 129,frlg,1,use-item,,84,,,,,,,,,
 129,frlgsw,1,use-item,,84,,,,,,,,,
+129,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 129,hgss,1,use-item,,84,,,,,,,,,
 129,oras,1,use-item,,84,,,,,,,,,
 129,pt,1,use-item,,84,,,,,,,,,
@@ -2278,6 +2399,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 130,e,1,level-up,14,,,,,,,,,,
 130,frlg,1,level-up,14,,,,,,,,,,
 130,frlgsw,1,level-up,14,,,,,,,,,,
+130,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 130,hgss,1,level-up,14,,,,,,,,,,
 130,oras,1,level-up,14,,,,,,,,,,
 130,pt,1,level-up,14,,,,,,,,,,
@@ -2298,6 +2420,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 131,e,1,use-item,,85,,,,,,,,,
 131,frlg,1,use-item,,85,,,,,,,,,
 131,frlgsw,1,use-item,,85,,,,,,,,,
+131,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 131,hgss,1,use-item,,85,,,,,,,,,
 131,oras,1,use-item,,85,,,,,,,,,
 131,pt,1,use-item,,85,,,,,,,,,
@@ -2318,6 +2441,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 132,e,1,level-up,22,,,,,,,,,,
 132,frlg,1,level-up,22,,,,,,,,,,
 132,frlgsw,1,level-up,22,,,,,,,,,,
+132,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 132,hgss,1,level-up,22,,,,,,,,,,
 132,oras,1,level-up,22,,,,,,,,,,
 132,pt,1,level-up,22,,,,,,,,,,
@@ -2332,6 +2456,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 133,e,1,level-up,25,,,,,,,,,,
 133,frlg,1,level-up,25,,,,,,,,,,
 133,frlgsw,1,level-up,25,,,,,,,,,,
+133,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 133,hgss,1,level-up,25,,,,,,,,,,
 133,oras,1,level-up,25,,,,,,,,,,
 133,pt,1,level-up,25,,,,,,,,,,
@@ -2352,6 +2477,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 134,e,1,level-up,20,,,,,,,,,,
 134,frlg,1,level-up,20,,,,,,,,,,
 134,frlgsw,1,level-up,20,,,,,,,,,,
+134,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 134,hgss,1,level-up,20,,,,,,,,,,
 134,la,1,level-up,,,,,,,,,,,
 134,oras,1,level-up,20,,,,,,,,,,
@@ -2375,6 +2501,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 135,e,1,level-up,30,,,,,,,,,,
 135,frlg,1,level-up,30,,,,,,,,,,
 135,frlgsw,1,level-up,30,,,,,,,,,,
+135,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 135,hgss,1,level-up,30,,,,,,,,,,
 135,la,1,level-up,,,,,,,,,,,
 135,oras,1,level-up,30,,,,,,,,,,
@@ -2395,6 +2522,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 136,bdsp,1,use-item,,109,,,,,,male,,,
 136,bw,1,use-item,,109,,,,,,male,,,
 136,dp,1,use-item,,109,,,,,,male,,,
+136,go,1,go-candy,,,,,,,,male,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 136,hgss,1,use-item,,109,,,,,,male,,,
 136,la,1,use-item,,109,,,,,,male,,,
 136,oras,1,use-item,,109,,,,,,male,,,
@@ -2417,6 +2545,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 137,e,1,level-up,22,,,,,,,,,,
 137,frlg,1,level-up,22,,,,,,,,,,
 137,frlgsw,1,level-up,22,,,,,,,,,,
+137,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 137,hgss,1,level-up,22,,,,,,,,,,
 137,oras,1,level-up,22,,,,,,,,,,
 137,pt,1,level-up,22,,,,,,,,,,
@@ -2434,6 +2563,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 138,e,1,level-up,23,,,,,,,,,,
 138,frlg,1,level-up,23,,,,,,,,,,
 138,frlgsw,1,level-up,23,,,,,,,,,,
+138,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 138,hgss,1,level-up,23,,,,,,,,,,
 138,oras,1,level-up,23,,,,,,,,,,
 138,pt,1,level-up,23,,,,,,,,,,
@@ -2451,6 +2581,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 139,e,1,level-up,18,,,,,,,,,,
 139,frlg,1,level-up,18,,,,,,,,,,
 139,frlgsw,1,level-up,18,,,,,,,,,,
+139,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 139,hgss,1,level-up,18,,,,,,,,,,
 139,oras,1,level-up,18,,,,,,,,,,
 139,pt,1,level-up,18,,,,,,,,,,
@@ -2468,6 +2599,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 140,e,1,level-up,36,,,,,,,,,,
 140,frlg,1,level-up,36,,,,,,,,,,
 140,frlgsw,1,level-up,36,,,,,,,,,,
+140,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 140,hgss,1,level-up,36,,,,,,,,,,
 140,oras,1,level-up,36,,,,,,,,,,
 140,pt,1,level-up,36,,,,,,,,,,
@@ -2486,6 +2618,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 141,e,1,level-up,16,,,,,,,,,,
 141,frlg,1,level-up,16,,,,,,,,,,
 141,frlgsw,1,level-up,16,,,,,,,,,,
+141,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 141,gs,1,level-up,16,,,,,,,,,,
 141,hgss,1,level-up,16,,,,,,,,,,
 141,lgpe,1,level-up,16,,,,,,,,,,
@@ -2507,6 +2640,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 142,e,1,level-up,20,,,,,,,,,,
 142,frlg,1,level-up,20,,,,,,,,,,
 142,frlgsw,1,level-up,20,,,,,,,,,,
+142,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 142,hgss,1,level-up,20,,,,,,,,,,
 142,oras,1,level-up,20,,,,,,,,,,
 142,pt,1,level-up,20,,,,,,,,,,
@@ -2541,6 +2675,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 144,e,1,level-up,20,,,,,,,,,,
 144,frlg,1,level-up,20,,,,,,,,,,
 144,frlgsw,1,level-up,20,,,,,,,,,,
+144,go,1,go-candy,,,,,,,,,,,"{""candy"":12,""candy_purified"":10}"
 144,hgss,1,level-up,20,,,,,,,,,,
 144,oras,1,level-up,20,,,,,,,,,,
 144,pt,1,level-up,20,,,,,,,,,,
@@ -2558,6 +2693,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 145,e,1,level-up,40,,,,,,,,,,
 145,frlg,1,level-up,40,,,,,,,,,,
 145,frlgsw,1,level-up,40,,,,,,,,,,
+145,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 145,hgss,1,level-up,40,,,,,,,,,,
 145,oras,1,level-up,40,,,,,,,,,,
 145,pt,1,level-up,40,,,,,,,,,,
@@ -2575,6 +2711,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 146,e,1,level-up,24,,,,,,,,,,
 146,frlg,1,level-up,24,,,,,,,,,,
 146,frlgsw,1,level-up,24,,,,,,,,,,
+146,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 146,hgss,1,level-up,24,,,,,,,,,,
 146,oras,1,level-up,24,,,,,,,,,,
 146,pt,1,level-up,24,,,,,,,,,,
@@ -2592,6 +2729,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 147,e,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 147,frlg,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 147,frlgsw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+147,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 147,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 147,oras,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 147,pt,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -2609,6 +2747,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 148,bdsp,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 148,bw,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 148,dp,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
+148,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""lure"":""ITEM_TROY_DISK_MAGNETIC""}"
 148,hgss,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 148,la,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 148,la,2,use-item,,83,,,,,,,,,
@@ -2628,6 +2767,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 149,e,1,use-item,,81,,,,,,,,,
 149,frlg,1,use-item,,81,,,,,,,,,
 149,frlgsw,1,use-item,,81,,,,,,,,,
+149,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 149,gs,1,use-item,,81,,,,,,,,,
 149,hgss,1,use-item,,81,,,,,,,,,
 149,lgpe,1,use-item,,81,,,,,,,,,
@@ -2649,6 +2789,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 150,e,1,use-item,,81,,,,,,,,,
 150,frlg,1,use-item,,81,,,,,,,,,
 150,frlgsw,1,use-item,,81,,,,,,,,,
+150,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 150,hgss,1,use-item,,81,,,,,,,,,
 150,oras,1,use-item,,81,,,,,,,,,
 150,pt,1,use-item,,81,,,,,,,,,
@@ -2663,6 +2804,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 151,e,1,level-up,32,,,,,,,,,,
 151,frlg,1,level-up,32,,,,,,,,,,
 151,frlgsw,1,level-up,32,,,,,,,,,,
+151,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 151,hgss,1,level-up,32,,,,,,,,,,
 151,oras,1,level-up,32,,,,,,,,,,
 151,pt,1,level-up,32,,,,,,,,,,
@@ -2682,6 +2824,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 152,e,1,level-up,42,,,,,,,,,,
 152,frlg,1,level-up,42,,,,,,,,,,
 152,frlgsw,1,level-up,42,,,,,,,,,,
+152,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 152,hgss,1,level-up,42,,,,,,,,,,
 152,oras,1,level-up,42,,,,,,,,,,
 152,pt,1,level-up,42,,,,,,,,,,
@@ -2701,6 +2844,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 153,e,1,level-up,37,,,,,,,,,,
 153,frlg,1,level-up,37,,,,,,,,,,
 153,frlgsw,1,level-up,37,,,,,,,,,,
+153,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 153,hgss,1,level-up,37,,,,,,,,,,
 153,oras,1,level-up,37,,,,,,,,,,
 153,pt,1,level-up,37,,,,,,,,,,
@@ -2720,6 +2864,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 154,e,1,level-up,26,,,,,,,,,,
 154,frlg,1,level-up,26,,,,,,,,,,
 154,frlgsw,1,level-up,26,,,,,,,,,,
+154,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 154,hgss,1,level-up,26,,,,,,,,,,
 154,oras,1,level-up,26,,,,,,,,,,
 154,pt,1,level-up,26,,,,,,,,,,
@@ -2736,6 +2881,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 155,bdsp,1,use-item,,107,,,,,,,,,
 155,bw,1,use-item,,107,,,,,,,,,
 155,dp,1,use-item,,107,,,,,,,,,
+155,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 155,hgss,1,use-item,,107,,,,,,,,,
 155,la,1,use-item,,107,,,,,,,,,
 155,oras,1,use-item,,107,,,,,,,,,
@@ -2755,6 +2901,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 156,e,1,level-up,26,,,,,,,,,,
 156,frlg,1,level-up,26,,,,,,,,,,
 156,frlgsw,1,level-up,26,,,,,,,,,,
+156,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 156,hgss,1,level-up,26,,,,,,,,,,
 156,oras,1,level-up,26,,,,,,,,,,
 156,pt,1,level-up,26,,,,,,,,,,
@@ -2774,6 +2921,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 157,e,1,level-up,30,,,,,,,,,,
 157,frlg,1,level-up,30,,,,,,,,,,
 157,frlgsw,1,level-up,30,,,,,,,,,,
+157,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 157,hgss,1,level-up,30,,,,,,,,,,
 157,oras,1,level-up,30,,,,,,,,,,
 157,pt,1,level-up,30,,,,,,,,,,
@@ -2794,6 +2942,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 158,e,1,level-up,16,,,,,,,,,,
 158,frlg,1,level-up,16,,,,,,,,,,
 158,frlgsw,1,level-up,16,,,,,,,,,,
+158,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 158,gs,1,level-up,16,,,,,,,,,,
 158,hgss,1,level-up,16,,,,,,,,,,
 158,lgpe,1,level-up,16,,,,,,,,,,
@@ -2815,6 +2964,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 159,e,1,level-up,40,,,,,,,,,,
 159,frlg,1,level-up,40,,,,,,,,,,
 159,frlgsw,1,level-up,40,,,,,,,,,,
+159,go,1,go-candy,,,,,,,,,,,"{""candy"":400,""candy_purified"":360}"
 159,hgss,1,level-up,40,,,,,,,,,,
 159,oras,1,level-up,40,,,,,,,,,,
 159,pt,1,level-up,40,,,,,,,,,,
@@ -2832,6 +2982,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 160,e,1,level-up,33,,,,,,,,,,
 160,frlg,1,level-up,33,,,,,,,,,,
 160,frlgsw,1,level-up,33,,,,,,,,,,
+160,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 160,hgss,1,level-up,33,,,,,,,,,,
 160,oras,1,level-up,33,,,,,,,,,,
 160,pt,1,level-up,33,,,,,,,,,,
@@ -2851,6 +3002,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 161,e,1,level-up,32,,,,,,,,,,
 161,frlg,1,level-up,32,,,,,,,,,,
 161,frlgsw,1,level-up,32,,,,,,,,,,
+161,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 161,hgss,1,level-up,32,,,,,,,,,,
 161,oras,1,level-up,32,,,,,,,,,,
 161,pt,1,level-up,32,,,,,,,,,,
@@ -2870,6 +3022,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 162,e,1,level-up,35,,,,,,,,,,
 162,frlg,1,level-up,35,,,,,,,,,,
 162,frlgsw,1,level-up,35,,,,,,,,,,
+162,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 162,hgss,1,level-up,35,,,,,,,,,,
 162,oras,1,level-up,35,,,,,,,,,,
 162,pt,1,level-up,35,,,,,,,,,,
@@ -2890,6 +3043,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 163,e,1,level-up,45,,,,,,,,,,
 163,frlg,1,level-up,45,,,,,,,,,,
 163,frlgsw,1,level-up,45,,,,,,,,,,
+163,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 163,hgss,1,level-up,45,,,,,,,,,,
 163,oras,1,level-up,45,,,,,,,,,,
 163,pt,1,level-up,45,,,,,,,,,,
@@ -2911,6 +3065,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 164,e,1,use-item,,81,,,,,,,,,
 164,frlg,1,use-item,,81,,,,,,,,,
 164,frlgsw,1,use-item,,81,,,,,,,,,
+164,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 164,gs,1,use-item,,81,,,,,,,,,
 164,hgss,1,use-item,,81,,,,,,,,,
 164,lgpe,1,use-item,,81,,,,,,,,,
@@ -2932,6 +3087,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 165,e,1,level-up,32,,,,,,,,,,
 165,frlg,1,level-up,32,,,,,,,,,,
 165,frlgsw,1,level-up,32,,,,,,,,,,
+165,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 165,hgss,1,level-up,32,,,,,,,,,,
 165,oras,1,level-up,32,,,,,,,,,,
 165,pt,1,level-up,32,,,,,,,,,,
@@ -2949,6 +3105,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 166,e,1,level-up,35,,,,,,,,,,
 166,frlg,1,level-up,35,,,,,,,,,,
 166,frlgsw,1,level-up,35,,,,,,,,,,
+166,go,1,go-candy,,,,,,,,,,,"{""candy"":400,""candy_purified"":360}"
 166,hgss,1,level-up,35,,,,,,,,,,
 166,oras,1,level-up,35,,,,,,,,,,
 166,pt,1,level-up,35,,,,,,,,,,
@@ -2971,6 +3128,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 167,e,1,level-up,30,,,,,,,,,,
 167,frlg,1,level-up,30,,,,,,,,,,
 167,frlgsw,1,level-up,30,,,,,,,,,,
+167,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 167,hgss,1,level-up,30,,,,,,,,,,
 167,la,1,level-up,,,,,,,,,,,
 167,oras,1,level-up,30,,,,,,,,,,
@@ -2992,6 +3150,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 168,e,1,level-up,30,,,,,,,,,,
 168,frlg,1,level-up,30,,,,,,,,,,
 168,frlgsw,1,level-up,30,,,,,,,,,,
+168,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 168,hgss,1,level-up,30,,,,,,,,,,
 168,oras,1,level-up,30,,,,,,,,,,
 168,pt,1,level-up,30,,,,,,,,,,
@@ -3012,6 +3171,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 169,e,1,level-up,36,,,,,,,,,,
 169,frlg,1,level-up,36,,,,,,,,,,
 169,frlgsw,1,level-up,36,,,,,,,,,,
+169,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 169,hgss,1,level-up,36,,,,,,,,,,
 169,oras,1,level-up,36,,,,,,,,,,
 169,pt,1,level-up,36,,,,,,,,,,
@@ -3029,6 +3189,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 170,e,1,level-up,40,,,,,,,,,,
 170,frlg,1,level-up,40,,,,,,,,,,
 170,frlgsw,1,level-up,40,,,,,,,,,,
+170,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 170,hgss,1,level-up,40,,,,,,,,,,
 170,oras,1,level-up,40,,,,,,,,,,
 170,pt,1,level-up,40,,,,,,,,,,
@@ -3046,6 +3207,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 171,e,1,level-up,40,,,,,,,,,,
 171,frlg,1,level-up,40,,,,,,,,,,
 171,frlgsw,1,level-up,40,,,,,,,,,,
+171,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 171,hgss,1,level-up,40,,,,,,,,,,
 171,oras,1,level-up,40,,,,,,,,,,
 171,pt,1,level-up,40,,,,,,,,,,
@@ -3065,6 +3227,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 172,e,1,level-up,,,,,,,,,,,"{""min_beauty"":170}"
 172,frlg,1,level-up,,,,,,,,,,,"{""min_beauty"":170}"
 172,frlgsw,1,level-up,,,,,,,,,,,"{""min_beauty"":170}"
+172,go,1,go-candy,,,,,,,,,,,"{""buddy_km"":20.0,""candy"":100,""candy_purified"":90,""quest"":[""MILOTIC_EVOLUTION_QUEST""]}"
 172,hgss,1,level-up,,,,,,,,,,,"{""min_beauty"":170}"
 172,oras,1,trade,,,580,,,,,,,,
 172,oras,2,level-up,,,,,,,,,,,"{""min_beauty"":170}"
@@ -3100,6 +3263,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 173,e,1,use-item,,81,,,,,,,,,
 173,frlg,1,use-item,,81,,,,,,,,,
 173,frlgsw,1,use-item,,81,,,,,,,,,
+173,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 173,gs,1,use-item,,81,,,,,,,,,
 173,hgss,1,use-item,,81,,,,,,,,,
 173,la,1,use-item,,81,,,,,,,,,
@@ -3127,6 +3291,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 174,e,1,level-up,37,,,,,,,,,,
 174,frlg,1,level-up,37,,,,,,,,,,
 174,frlgsw,1,level-up,37,,,,,,,,,,
+174,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 174,hgss,1,level-up,37,,,,,,,,,,
 174,oras,1,level-up,37,,,,,,,,,,
 174,pt,1,level-up,37,,,,,,,,,,
@@ -3146,6 +3311,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 175,e,1,level-up,37,,,,,,,,,,
 175,frlg,1,level-up,37,,,,,,,,,,
 175,frlgsw,1,level-up,37,,,,,,,,,,
+175,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 175,hgss,1,level-up,37,,,,,,,,,,
 175,la,1,level-up,,,,,,,,,,,
 175,oras,1,level-up,37,,,,,,,,,,
@@ -3164,6 +3330,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 176,bdsp,1,trade,,,302,,,,,,,,
 176,bw,1,trade,,,302,,,,,,,,
 176,dp,1,trade,,,302,,,,,,,,
+176,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 176,hgss,1,trade,,,302,,,,,,,,
 176,la,1,use-item,,302,,,,,,,,,
 176,oras,1,trade,,,302,,,,,,,,
@@ -3184,6 +3351,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 177,e,1,level-up,15,,,,,,,,,,
 177,frlg,1,level-up,15,,,,,,,,,,
 177,frlgsw,1,level-up,15,,,,,,,,,,
+177,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 177,hgss,1,level-up,15,,,,,,,,,,
 177,oras,1,level-up,15,,,,,,,,,,
 177,pt,1,level-up,15,,,,,,,,,,
@@ -3201,6 +3369,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 178,e,1,level-up,42,,,,,,,,,,
 178,frlg,1,level-up,42,,,,,,,,,,
 178,frlgsw,1,level-up,42,,,,,,,,,,
+178,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 178,hgss,1,level-up,42,,,,,,,,,,
 178,la,1,level-up,,,,,,,,,,,
 178,oras,1,level-up,42,,,,,,,,,,
@@ -3221,6 +3390,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 179,bdsp,1,use-item,,109,,,,,,female,,,
 179,bw,1,use-item,,109,,,,,,female,,,
 179,dp,1,use-item,,109,,,,,,female,,,
+179,go,1,go-candy,,,,,,,,female,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN4_EVOLUTION_STONE""}"
 179,hgss,1,use-item,,109,,,,,,female,,,
 179,la,1,use-item,,109,,,,,,female,,,
 179,oras,1,use-item,,109,,,,,,female,,,
@@ -3243,6 +3413,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 180,e,1,level-up,32,,,,,,,,,,
 180,frlg,1,level-up,32,,,,,,,,,,
 180,frlgsw,1,level-up,32,,,,,,,,,,
+180,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 180,hgss,1,level-up,32,,,,,,,,,,
 180,la,1,level-up,,,,,,,,,,,
 180,oras,1,level-up,32,,,,,,,,,,
@@ -3261,6 +3432,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 181,e,1,level-up,44,,,,,,,,,,
 181,frlg,1,level-up,44,,,,,,,,,,
 181,frlgsw,1,level-up,44,,,,,,,,,,
+181,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 181,hgss,1,level-up,44,,,,,,,,,,
 181,la,1,level-up,,,,,,,,,,,
 181,oras,1,level-up,44,,,,,,,,,,
@@ -3279,6 +3451,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 182,e,1,trade,,,203,,,,,,,,
 182,frlg,1,trade,,,203,,,,,,,,
 182,frlgsw,1,trade,,,203,,,,,,,,
+182,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 182,hgss,1,trade,,,203,,,,,,,,
 182,oras,1,trade,,,203,,,,,,,,
 182,pt,1,trade,,,203,,,,,,,,
@@ -3293,6 +3466,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 183,e,1,trade,,,204,,,,,,,,
 183,frlg,1,trade,,,204,,,,,,,,
 183,frlgsw,1,trade,,,204,,,,,,,,
+183,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 183,hgss,1,trade,,,204,,,,,,,,
 183,oras,1,trade,,,204,,,,,,,,
 183,pt,1,trade,,,204,,,,,,,,
@@ -3308,6 +3482,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 184,e,1,use-item,,82,,,,,,,,,
 184,frlg,1,use-item,,82,,,,,,,,,
 184,frlgsw,1,use-item,,82,,,,,,,,,
+184,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 184,gs,1,use-item,,82,,,,,,,,,
 184,hgss,1,use-item,,82,,,,,,,,,
 184,la,1,use-item,,82,,,,,,,,,
@@ -3326,6 +3501,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 184,usum,1,use-item,,82,,,,,,,,,
 184,xy,1,use-item,,82,,,,,,,,,
 184,y,1,use-item,,82,,,,,,,,,
+185,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 185,la,1,use-item,,885,,,,,,,,,
 185,lgpe,1,use-item,,885,,,,,,,,,
 185,sm,1,use-item,,885,,,,,,,,,
@@ -3343,6 +3519,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 186,e,1,level-up,30,,,,,,,,,,
 186,frlg,1,level-up,30,,,,,,,,,,
 186,frlgsw,1,level-up,30,,,,,,,,,,
+186,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 186,hgss,1,level-up,30,,,,,,,,,,
 186,oras,1,level-up,30,,,,,,,,,,
 186,pt,1,level-up,30,,,,,,,,,,
@@ -3365,6 +3542,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 187,e,1,level-up,50,,,,,,,,,,
 187,frlg,1,level-up,50,,,,,,,,,,
 187,frlgsw,1,level-up,50,,,,,,,,,,
+187,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 187,hgss,1,level-up,50,,,,,,,,,,
 187,oras,1,level-up,50,,,,,,,,,,
 187,pt,1,level-up,50,,,,,,,,,,
@@ -3387,6 +3565,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 188,e,1,level-up,20,,,,,,,,,,
 188,frlg,1,level-up,20,,,,,,,,,,
 188,frlgsw,1,level-up,20,,,,,,,,,,
+188,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 188,hgss,1,level-up,20,,,,,,,,,,
 188,oras,1,level-up,20,,,,,,,,,,
 188,pt,1,level-up,20,,,,,,,,,,
@@ -3409,6 +3588,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 189,e,1,level-up,45,,,,,,,,,,
 189,frlg,1,level-up,45,,,,,,,,,,
 189,frlgsw,1,level-up,45,,,,,,,,,,
+189,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 189,hgss,1,level-up,45,,,,,,,,,,
 189,oras,1,level-up,45,,,,,,,,,,
 189,pt,1,level-up,45,,,,,,,,,,
@@ -3428,6 +3608,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 190,bdsp,1,level-up,18,,,,,,,,,,
 190,bw,1,level-up,18,,,,,,,,,,
 190,dp,1,level-up,18,,,,,,,,,,
+190,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 190,hgss,1,level-up,18,,,,,,,,,,
 190,la,1,level-up,,,,,,,,,,,
 190,oras,1,level-up,18,,,,,,,,,,
@@ -3442,6 +3623,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 191,bdsp,1,level-up,32,,,,,,,,,,
 191,bw,1,level-up,32,,,,,,,,,,
 191,dp,1,level-up,32,,,,,,,,,,
+191,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 191,hgss,1,level-up,32,,,,,,,,,,
 191,la,1,level-up,,,,,,,,,,,
 191,oras,1,level-up,32,,,,,,,,,,
@@ -3460,6 +3642,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 192,e,1,use-item,,81,,,,,,,,,
 192,frlg,1,use-item,,81,,,,,,,,,
 192,frlgsw,1,use-item,,81,,,,,,,,,
+192,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 192,gs,1,use-item,,81,,,,,,,,,
 192,hgss,1,use-item,,81,,,,,,,,,
 192,lgpe,1,use-item,,81,,,,,,,,,
@@ -3483,6 +3666,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 193,bdsp,1,level-up,14,,,,,,,,,,
 193,bw,1,level-up,14,,,,,,,,,,
 193,dp,1,level-up,14,,,,,,,,,,
+193,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 193,hgss,1,level-up,14,,,,,,,,,,
 193,la,1,level-up,,,,,,,,,,,
 193,oras,1,level-up,14,,,,,,,,,,
@@ -3497,6 +3681,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 194,bdsp,1,level-up,36,,,,,,,,,,
 194,bw,1,level-up,36,,,,,,,,,,
 194,dp,1,level-up,36,,,,,,,,,,
+194,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 194,hgss,1,level-up,36,,,,,,,,,,
 194,la,1,level-up,,,,,,,,,,,
 194,oras,1,level-up,36,,,,,,,,,,
@@ -3511,6 +3696,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 195,bdsp,1,level-up,16,,,,,,,,,,
 195,bw,1,level-up,16,,,,,,,,,,
 195,dp,1,level-up,16,,,,,,,,,,
+195,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 195,hgss,1,level-up,16,,,,,,,,,,
 195,la,1,level-up,,,,,,,,,,,
 195,oras,1,level-up,16,,,,,,,,,,
@@ -3525,6 +3711,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 196,bdsp,1,level-up,36,,,,,,,,,,
 196,bw,1,level-up,36,,,,,,,,,,
 196,dp,1,level-up,36,,,,,,,,,,
+196,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 196,hgss,1,level-up,36,,,,,,,,,,
 196,la,1,level-up,,,,,,,,,,,
 196,oras,1,level-up,36,,,,,,,,,,
@@ -3539,6 +3726,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 197,bdsp,1,level-up,14,,,,,,,,,,
 197,bw,1,level-up,14,,,,,,,,,,
 197,dp,1,level-up,14,,,,,,,,,,
+197,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 197,hgss,1,level-up,14,,,,,,,,,,
 197,la,1,level-up,,,,,,,,,,,
 197,oras,1,level-up,14,,,,,,,,,,
@@ -3555,6 +3743,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 198,bdsp,1,level-up,34,,,,,,,,,,
 198,bw,1,level-up,34,,,,,,,,,,
 198,dp,1,level-up,34,,,,,,,,,,
+198,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 198,hgss,1,level-up,34,,,,,,,,,,
 198,la,1,level-up,,,,,,,,,,,
 198,oras,1,level-up,34,,,,,,,,,,
@@ -3571,6 +3760,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 199,bdsp,1,level-up,15,,,,,,,,,,
 199,bw,1,level-up,15,,,,,,,,,,
 199,dp,1,level-up,15,,,,,,,,,,
+199,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 199,hgss,1,level-up,15,,,,,,,,,,
 199,la,1,level-up,,,,,,,,,,,
 199,oras,1,level-up,15,,,,,,,,,,
@@ -3586,6 +3776,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 200,e,1,level-up,16,,,,,,,,,,
 200,frlg,1,level-up,16,,,,,,,,,,
 200,frlgsw,1,level-up,16,,,,,,,,,,
+200,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 200,gs,1,level-up,16,,,,,,,,,,
 200,hgss,1,level-up,16,,,,,,,,,,
 200,lgpe,1,level-up,16,,,,,,,,,,
@@ -3609,6 +3800,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 201,bdsp,1,level-up,10,,,,,,,,,,
 201,bw,1,level-up,10,,,,,,,,,,
 201,dp,1,level-up,10,,,,,,,,,,
+201,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 201,hgss,1,level-up,10,,,,,,,,,,
 201,la,1,level-up,,,,,,,,,,,
 201,oras,1,level-up,10,,,,,,,,,,
@@ -3623,6 +3815,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 202,bdsp,1,level-up,15,,,,,,,,,,
 202,bw,1,level-up,15,,,,,,,,,,
 202,dp,1,level-up,15,,,,,,,,,,
+202,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 202,hgss,1,level-up,15,,,,,,,,,,
 202,la,1,level-up,,,,,,,,,,,
 202,oras,1,level-up,15,,,,,,,,,,
@@ -3640,6 +3833,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 203,bdsp,1,level-up,30,,,,,,,,,,
 203,bw,1,level-up,30,,,,,,,,,,
 203,dp,1,level-up,30,,,,,,,,,,
+203,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 203,hgss,1,level-up,30,,,,,,,,,,
 203,la,1,level-up,,,,,,,,,,,
 203,oras,1,level-up,30,,,,,,,,,,
@@ -3657,6 +3851,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 204,bdsp,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 204,bw,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 204,dp,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
+204,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 204,hgss,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 204,la,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 204,oras,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
@@ -3673,6 +3868,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 205,bdsp,1,level-up,30,,,,,,,,,,
 205,bw,1,level-up,30,,,,,,,,,,
 205,dp,1,level-up,30,,,,,,,,,,
+205,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 205,hgss,1,level-up,30,,,,,,,,,,
 205,la,1,level-up,,,,,,,,,,,
 205,oras,1,level-up,30,,,,,,,,,,
@@ -3691,6 +3887,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 206,e,1,level-up,22,,,,,,,,,,
 206,frlg,1,level-up,22,,,,,,,,,,
 206,frlgsw,1,level-up,22,,,,,,,,,,
+206,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 206,gs,1,level-up,22,,,,,,,,,,
 206,hgss,1,level-up,22,,,,,,,,,,
 206,la,1,level-up,,,,,,,,,,,
@@ -3712,6 +3909,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 207,bdsp,1,level-up,30,,,,,,,,,,
 207,bw,1,level-up,30,,,,,,,,,,
 207,dp,1,level-up,30,,,,,,,,,,
+207,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 207,hgss,1,level-up,30,,,,,,,,,,
 207,la,1,level-up,,,,,,,,,,,
 207,oras,1,level-up,30,,,,,,,,,,
@@ -3726,6 +3924,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 208,bdsp,1,level-up,20,,,,,,,female,,,
 208,bw,1,level-up,20,,,,,,,female,,,
 208,dp,1,level-up,20,,,,,,,female,,,
+208,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
 208,hgss,1,level-up,20,,,,,,,female,,,
 208,la,1,level-up,,,,,,,,female,,,
 208,oras,1,level-up,20,,,,,,,female,,,
@@ -3737,6 +3936,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 209,bdsp,1,level-up,20,,,,,,,male,,,
 209,bw,1,level-up,20,,,,,,,male,,,
 209,dp,1,level-up,20,,,,,,,male,,,
+209,go,1,go-candy,,,,,,,,male,,,"{""candy"":50}"
 209,hgss,1,level-up,20,,,,,,,male,,,
 209,la,1,level-up,,,,,,,,male,,,
 209,oras,1,level-up,20,,,,,,,male,,,
@@ -3748,6 +3948,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 210,bdsp,1,level-up,20,,,,,,,female,,,
 210,bw,1,level-up,20,,,,,,,female,,,
 210,dp,1,level-up,20,,,,,,,female,,,
+210,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
 210,hgss,1,level-up,20,,,,,,,female,,,
 210,la,1,level-up,,,,,,,,female,,,
 210,oras,1,level-up,20,,,,,,,female,,,
@@ -3762,6 +3963,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 212,bdsp,1,level-up,20,,,,,,,female,,,
 212,bw,1,level-up,20,,,,,,,female,,,
 212,dp,1,level-up,20,,,,,,,female,,,
+212,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
 212,hgss,1,level-up,20,,,,,,,female,,,
 212,la,1,level-up,,,,,,,,female,,,
 212,oras,1,level-up,20,,,,,,,female,,,
@@ -3776,6 +3978,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 214,bdsp,1,level-up,21,,,,,,,female,,,
 214,bw,1,level-up,21,,,,,,,female,,,
 214,dp,1,level-up,21,,,,,,,female,,,
+214,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
 214,hgss,1,level-up,21,,,,,,,female,,,
 214,la,1,level-up,,,,,,,,female,,,
 214,oras,1,level-up,21,,,,,,,female,,,
@@ -3793,6 +3996,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 215,bdsp,1,level-up,26,,,,,,,,,,
 215,bw,1,level-up,26,,,,,,,,,,
 215,dp,1,level-up,26,,,,,,,,,,
+215,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 215,hgss,1,level-up,26,,,,,,,,,,
 215,la,1,level-up,,,,,,,,,,,
 215,oras,1,level-up,26,,,,,,,,,,
@@ -3811,6 +4015,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 216,e,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 216,frlg,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 216,frlgsw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+216,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 216,gs,1,level-up,,,,,,,,,,,
 216,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 216,la,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -3829,6 +4034,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 217,bdsp,1,level-up,25,,,,,,,,,,
 217,bw,1,level-up,25,,,,,,,,,,
 217,dp,1,level-up,25,,,,,,,,,,
+217,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 217,hgss,1,level-up,25,,,,,,,,,,
 217,la,1,level-up,,,,,,,,,,,
 217,oras,1,level-up,25,,,,,,,,,,
@@ -3843,6 +4049,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 218,bdsp,1,level-up,30,,,,,,,,,,
 218,bw,1,level-up,30,,,,,,,,,,
 218,dp,1,level-up,30,,,,,,,,,,
+218,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 218,hgss,1,level-up,30,,,,,,,,,,
 218,la,1,level-up,,,,,,,,,,,
 218,oras,1,level-up,30,,,,,,,,,,
@@ -3860,6 +4067,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 219,bdsp,1,level-up,30,,,,,,,,,,
 219,bw,1,level-up,30,,,,,,,,,,
 219,dp,1,level-up,30,,,,,,,,,,
+219,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 219,hgss,1,level-up,30,,,,,,,,,,
 219,la,1,level-up,,,,,,,,,,,
 219,oras,1,level-up,30,,,,,,,,,,
@@ -3877,6 +4085,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 220,bdsp,1,level-up,28,,,,,,,,,,
 220,bw,1,level-up,28,,,,,,,,,,
 220,dp,1,level-up,28,,,,,,,,,,
+220,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 220,hgss,1,level-up,28,,,,,,,,,,
 220,la,1,level-up,,,,,,,,,,,
 220,oras,1,level-up,28,,,,,,,,,,
@@ -3894,6 +4103,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 221,bdsp,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 221,bw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 221,dp,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+221,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 221,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 221,la,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 221,oras,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -3914,6 +4124,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 222,e,1,level-up,21,,,,,,,,,,
 222,frlg,1,level-up,21,,,,,,,,,,
 222,frlgsw,1,level-up,21,,,,,,,,,,
+222,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 222,gs,1,level-up,21,,,,,,,,,,
 222,hgss,1,level-up,21,,,,,,,,,,
 222,lgpe,1,level-up,21,,,,,,,,,,
@@ -3935,6 +4146,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 223,bdsp,1,level-up,38,,,,,,,,,,
 223,bw,1,level-up,38,,,,,,,,,,
 223,dp,1,level-up,38,,,,,,,,,,
+223,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 223,hgss,1,level-up,38,,,,,,,,,,
 223,la,1,level-up,,,,,,,,,,,
 223,oras,1,level-up,38,,,,,,,,,,
@@ -3946,6 +4158,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 224,bdsp,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 224,bw,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 224,dp,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
+224,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 224,hgss,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 224,la,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 224,oras,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
@@ -3962,6 +4175,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 225,bdsp,1,level-up,34,,,,,,,,,,
 225,bw,1,level-up,34,,,,,,,,,,
 225,dp,1,level-up,34,,,,,,,,,,
+225,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 225,hgss,1,level-up,34,,,,,,,,,,
 225,la,1,level-up,,,,,,,,,,,
 225,oras,1,level-up,34,,,,,,,,,,
@@ -3979,6 +4193,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 226,bdsp,1,level-up,33,,,,,,,,,,
 226,bw,1,level-up,33,,,,,,,,,,
 226,dp,1,level-up,33,,,,,,,,,,
+226,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 226,hgss,1,level-up,33,,,,,,,,,,
 226,la,1,level-up,,,,,,,,,,,
 226,oras,1,level-up,33,,,,,,,,,,
@@ -3996,6 +4211,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 227,bdsp,1,level-up,,,,102,,,,,,,
 227,bw,1,level-up,,,,102,,,,,,,
 227,dp,1,level-up,,,,102,,,,,,,
+227,go,1,go-candy,,,,,,,,,,,"{""buddy_km"":15.0,""candy"":50,""quest"":[""SUDOWOODO_EVOLUTION_QUEST""]}"
 227,hgss,1,level-up,,,,102,,,,,,,
 227,la,1,level-up,,,,102,,,,,,,
 227,oras,1,level-up,,,,102,,,,,,,
@@ -4013,6 +4229,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 228,bdsp,1,level-up,,,,102,,,,,,,
 228,bw,1,level-up,,,,102,,,,,,,
 228,dp,1,level-up,,,,102,,,,,,,
+228,go,1,go-candy,,,,,,,,,,,"{""buddy_km"":15.0,""candy"":50,""quest"":[""MR_MIME_EVOLUTION_QUEST""]}"
 228,hgss,1,level-up,,,,102,,,,,,,
 228,la,1,level-up,,,,102,,,,,,,
 228,oras,1,level-up,,,,102,,,,,,,
@@ -4033,6 +4250,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 230,e,1,use-item,,80,,,,,,,,,
 230,frlg,1,use-item,,80,,,,,,,,,
 230,frlgsw,1,use-item,,80,,,,,,,,,
+230,go,1,go-candy,,80,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_SUN_STONE""}"
 230,gs,1,use-item,,80,,,,,,,,,
 230,hgss,1,use-item,,80,,,,,,,,,
 230,oras,1,use-item,,80,,,,,,,,,
@@ -4055,6 +4273,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 231,e,1,use-item,,85,,,,,,,,,
 231,frlg,1,use-item,,85,,,,,,,,,
 231,frlgsw,1,use-item,,85,,,,,,,,,
+231,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 231,gs,1,use-item,,85,,,,,,,,,
 231,hgss,1,use-item,,85,,,,,,,,,
 231,lgpe,1,use-item,,85,,,,,,,,,
@@ -4076,6 +4295,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 232,bdsp,1,level-up,,,110,,,,day,,,,
 232,bw,1,level-up,,,110,,,,day,,,,
 232,dp,1,level-up,,,110,,,,day,,,,
+232,go,1,go-candy,,,,,,,,,,,"{""buddy_km"":15.0,""candy"":25,""quest"":[""CHANSEY_EVOLUTION_QUEST""]}"
 232,hgss,1,level-up,,,110,,,,day,,,,
 232,la,1,tower,,,,,,,,,,,"{""tower"":""darkness""}"
 232,oras,1,level-up,,,110,,,,day,,,,
@@ -4093,6 +4313,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 233,bdsp,1,level-up,24,,,,,,,,,,
 233,bw,1,level-up,24,,,,,,,,,,
 233,dp,1,level-up,24,,,,,,,,,,
+233,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 233,hgss,1,level-up,24,,,,,,,,,,
 233,la,1,level-up,,,,,,,,,,,
 233,oras,1,level-up,24,,,,,,,,,,
@@ -4112,6 +4333,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 234,bdsp,1,level-up,48,,,,,,,,,,
 234,bw,1,level-up,48,,,,,,,,,,
 234,dp,1,level-up,48,,,,,,,,,,
+234,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 234,hgss,1,level-up,48,,,,,,,,,,
 234,la,1,level-up,,,,,,,,,,,
 234,oras,1,level-up,48,,,,,,,,,,
@@ -4131,6 +4353,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 235,bdsp,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 235,bw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 235,dp,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+235,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 235,hgss,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 235,la,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 235,oras,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -4148,6 +4371,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 236,bdsp,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 236,bw,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 236,dp,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
+236,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 236,hgss,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 236,la,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
 236,oras,1,level-up,,,,,,,day,,,,"{""high_friendship"":true}"
@@ -4167,6 +4391,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 237,bdsp,1,level-up,34,,,,,,,,,,
 237,bw,1,level-up,34,,,,,,,,,,
 237,dp,1,level-up,34,,,,,,,,,,
+237,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 237,hgss,1,level-up,34,,,,,,,,,,
 237,la,1,level-up,,,,,,,,,,,
 237,oras,1,level-up,34,,,,,,,,,,
@@ -4186,6 +4411,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 238,bdsp,1,level-up,40,,,,,,,,,,
 238,bw,1,level-up,40,,,,,,,,,,
 238,dp,1,level-up,40,,,,,,,,,,
+238,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 238,hgss,1,level-up,40,,,,,,,,,,
 238,la,1,level-up,,,,,,,,,,,
 238,oras,1,level-up,40,,,,,,,,,,
@@ -4200,6 +4426,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 239,bdsp,1,level-up,37,,,,,,,,,,
 239,bw,1,level-up,37,,,,,,,,,,
 239,dp,1,level-up,37,,,,,,,,,,
+239,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 239,hgss,1,level-up,37,,,,,,,,,,
 239,la,1,level-up,,,,,,,,,,,
 239,oras,1,level-up,37,,,,,,,,,,
@@ -4217,6 +4444,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 240,bdsp,1,level-up,31,,,,,,,,,,
 240,bw,1,level-up,31,,,,,,,,,,
 240,dp,1,level-up,31,,,,,,,,,,
+240,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 240,hgss,1,level-up,31,,,,,,,,,,
 240,la,1,level-up,,,,,,,,,,,
 240,oras,1,level-up,31,,,,,,,,,,
@@ -4231,6 +4459,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 241,bdsp,1,level-up,,,,,,,,,,,"{""party_species"":223}"
 241,bw,1,level-up,,,,,,,,,,,"{""party_species"":223}"
 241,dp,1,level-up,,,,,,,,,,,"{""party_species"":223}"
+241,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 241,hgss,1,level-up,,,,,,,,,,,"{""party_species"":223}"
 241,la,1,level-up,,,,,,,,,,,"{""party_species"":223}"
 241,oras,1,level-up,,,,,,,,,,,"{""party_species"":223}"
@@ -4245,6 +4474,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 242,bdsp,1,level-up,40,,,,,,,,,,
 242,bw,1,level-up,40,,,,,,,,,,
 242,dp,1,level-up,40,,,,,,,,,,
+242,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 242,hgss,1,level-up,40,,,,,,,,,,
 242,la,1,level-up,,,,,,,,,,,
 242,oras,1,level-up,40,,,,,,,,,,
@@ -4268,6 +4498,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 243,e,1,level-up,24,,,,,,,,,,
 243,frlg,1,level-up,24,,,,,,,,,,
 243,frlgsw,1,level-up,24,,,,,,,,,,
+243,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 243,gs,1,level-up,24,,,,,,,,,,
 243,hgss,1,level-up,24,,,,,,,,,,
 243,la,1,level-up,,,,,,,,,,,
@@ -4288,6 +4519,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 244,e,1,level-up,31,,,,,,,,,,
 244,frlg,1,level-up,31,,,,,,,,,,
 244,frlgsw,1,level-up,31,,,,,,,,,,
+244,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 244,gs,1,level-up,31,,,,,,,,,,
 244,hgss,1,level-up,31,,,,,,,,,,
 244,lgpe,1,level-up,31,,,,,,,,,,
@@ -4304,6 +4536,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 244,y,1,level-up,31,,,,,,,,,,
 245,b2w2,1,level-up,17,,,,,,,,,,
 245,bw,1,level-up,17,,,,,,,,,,
+245,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 245,oras,1,level-up,17,,,,,,,,,,
 245,sm,1,level-up,17,,,,,,,,,,
 245,sv,1,level-up,17,,,,,,,,,,
@@ -4313,6 +4546,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 245,xy,1,level-up,17,,,,,,,,,,
 246,b2w2,1,level-up,36,,,,,,,,,,
 246,bw,1,level-up,36,,,,,,,,,,
+246,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 246,oras,1,level-up,36,,,,,,,,,,
 246,sm,1,level-up,36,,,,,,,,,,
 246,sv,1,level-up,36,,,,,,,,,,
@@ -4322,6 +4556,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 246,xy,1,level-up,36,,,,,,,,,,
 247,b2w2,1,level-up,17,,,,,,,,,,
 247,bw,1,level-up,17,,,,,,,,,,
+247,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 247,oras,1,level-up,17,,,,,,,,,,
 247,sm,1,level-up,17,,,,,,,,,,
 247,sv,1,level-up,17,,,,,,,,,,
@@ -4333,6 +4568,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 247,zadlc,1,level-up,,,,,,,,,,,
 248,b2w2,1,level-up,36,,,,,,,,,,
 248,bw,1,level-up,36,,,,,,,,,,
+248,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 248,oras,1,level-up,36,,,,,,,,,,
 248,sm,1,level-up,36,,,,,,,,,,
 248,sv,1,level-up,36,,,,,,,,,,
@@ -4350,6 +4586,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 249,e,1,level-up,36,,,,,,,,,,
 249,frlg,1,level-up,36,,,,,,,,,,
 249,frlgsw,1,level-up,36,,,,,,,,,,
+249,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 249,gs,1,level-up,36,,,,,,,,,,
 249,hgss,1,level-up,36,,,,,,,,,,
 249,lgpe,1,level-up,36,,,,,,,,,,
@@ -4377,6 +4614,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 250,e,1,level-up,26,,,,,,,,,,
 250,frlg,1,level-up,26,,,,,,,,,,
 250,frlgsw,1,level-up,26,,,,,,,,,,
+250,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 250,gs,1,level-up,26,,,,,,,,,,
 250,hgss,1,level-up,26,,,,,,,,,,
 250,lgpe,1,level-up,26,,,,,,,,,,
@@ -4394,6 +4632,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 250,usum,1,level-up,26,,,,,,,,,,
 250,xy,1,level-up,26,,,,,,,,,,
 250,y,1,level-up,26,,,,,,,,,,
+251,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 251,lgpe,1,level-up,26,,,,,,,,,,
 251,sm,1,level-up,26,,,,,,,,,,
 251,sv,1,level-up,26,,,,,,,,,,
@@ -4405,6 +4644,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 251,usum,1,level-up,26,,,,,,,,,,
 252,b2w2,1,level-up,17,,,,,,,,,,
 252,bw,1,level-up,17,,,,,,,,,,
+252,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 252,la,1,level-up,,,,,,,,,,,
 252,oras,1,level-up,17,,,,,,,,,,
 252,sm,1,level-up,17,,,,,,,,,,
@@ -4415,6 +4655,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 252,xy,1,level-up,17,,,,,,,,,,
 253,b2w2,1,level-up,36,,,,,,,,,,
 253,bw,1,level-up,36,,,,,,,,,,
+253,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 253,oras,1,level-up,36,,,,,,,,,,
 253,sm,1,level-up,36,,,,,,,,,,
 253,sv,1,level-up,36,,,,,,,,,,
@@ -4425,6 +4666,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 254,la,1,level-up,,,,,,,,,,,
 255,b2w2,1,level-up,20,,,,,,,,,,
 255,bw,1,level-up,20,,,,,,,,,,
+255,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 255,oras,1,level-up,20,,,,,,,,,,
 255,sm,1,level-up,20,,,,,,,,,,
 255,usum,1,level-up,20,,,,,,,,,,
@@ -4433,6 +4675,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 255,zadlc,1,level-up,,,,,,,,,,,
 256,b2w2,1,level-up,16,,,,,,,,,,
 256,bw,1,level-up,16,,,,,,,,,,
+256,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 256,oras,1,level-up,16,,,,,,,,,,
 256,sm,1,level-up,16,,,,,,,,,,
 256,sw,1,level-up,16,,,,,,,,,,
@@ -4442,6 +4685,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 256,xy,1,level-up,16,,,,,,,,,,
 257,b2w2,1,level-up,32,,,,,,,,,,
 257,bw,1,level-up,32,,,,,,,,,,
+257,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 257,oras,1,level-up,32,,,,,,,,,,
 257,sm,1,level-up,32,,,,,,,,,,
 257,sw,1,level-up,32,,,,,,,,,,
@@ -4451,6 +4695,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 257,xy,1,level-up,32,,,,,,,,,,
 258,b2w2,1,level-up,20,,,,,,,,,,
 258,bw,1,level-up,20,,,,,,,,,,
+258,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 258,oras,1,level-up,20,,,,,,,,,,
 258,sm,1,level-up,20,,,,,,,,,,
 258,sw,1,level-up,20,,,,,,,,,,
@@ -4462,6 +4707,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 258,zadlc,1,level-up,,,,,,,,,,,
 259,b2w2,1,use-item,,85,,,,,,,,,
 259,bw,1,use-item,,85,,,,,,,,,
+259,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_GEN5_EVOLUTION_STONE""}"
 259,oras,1,use-item,,85,,,,,,,,,
 259,sm,1,use-item,,85,,,,,,,,,
 259,usum,1,use-item,,85,,,,,,,,,
@@ -4470,6 +4716,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 259,zadlc,1,use-item,,85,,,,,,,,,
 260,b2w2,1,use-item,,82,,,,,,,,,
 260,bw,1,use-item,,82,,,,,,,,,
+260,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_GEN5_EVOLUTION_STONE""}"
 260,oras,1,use-item,,82,,,,,,,,,
 260,sm,1,use-item,,82,,,,,,,,,
 260,usum,1,use-item,,82,,,,,,,,,
@@ -4478,6 +4725,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 260,zadlc,1,use-item,,82,,,,,,,,,
 261,b2w2,1,use-item,,84,,,,,,,,,
 261,bw,1,use-item,,84,,,,,,,,,
+261,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_GEN5_EVOLUTION_STONE""}"
 261,oras,1,use-item,,84,,,,,,,,,
 261,sm,1,use-item,,84,,,,,,,,,
 261,usum,1,use-item,,84,,,,,,,,,
@@ -4486,6 +4734,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 261,zadlc,1,use-item,,84,,,,,,,,,
 262,b2w2,1,use-item,,81,,,,,,,,,
 262,bw,1,use-item,,81,,,,,,,,,
+262,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_GEN5_EVOLUTION_STONE""}"
 262,oras,1,use-item,,81,,,,,,,,,
 262,sm,1,use-item,,81,,,,,,,,,
 262,sw,1,use-item,,81,,,,,,,,,
@@ -4497,6 +4746,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 262,zadlc,1,use-item,,81,,,,,,,,,
 263,b2w2,1,level-up,21,,,,,,,,,,
 263,bw,1,level-up,21,,,,,,,,,,
+263,go,1,go-candy,,,,,,,,,,,"{""candy"":12,""candy_purified"":9}"
 263,oras,1,level-up,21,,,,,,,,,,
 263,sm,1,level-up,21,,,,,,,,,,
 263,sw,1,level-up,21,,,,,,,,,,
@@ -4512,6 +4762,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 264,e,1,level-up,28,,,,,,,,,,
 264,frlg,1,level-up,28,,,,,,,,,,
 264,frlgsw,1,level-up,28,,,,,,,,,,
+264,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 264,gs,1,level-up,28,,,,,,,,,,
 264,hgss,1,level-up,28,,,,,,,,,,
 264,lgpe,1,level-up,28,,,,,,,,,,
@@ -4531,6 +4782,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 264,y,1,level-up,28,,,,,,,,,,
 264,za,1,level-up,,,,,,,,,,,
 264,zadlc,1,level-up,,,,,,,,,,,
+265,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 265,lgpe,1,level-up,28,,,,,,,,,,
 265,sm,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 265,sv,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -4542,6 +4794,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 265,usum,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 265,za,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 265,zadlc,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+266,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 266,sv,1,level-up,28,,,,,,,,,,
 266,svdisk,1,level-up,28,,,,,,,,,,
 266,svmask,1,level-up,28,,,,,,,,,,
@@ -4552,6 +4805,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 266,zadlc,1,level-up,,,,,,,,,,,
 267,b2w2,1,level-up,32,,,,,,,,,,
 267,bw,1,level-up,32,,,,,,,,,,
+267,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 267,oras,1,level-up,32,,,,,,,,,,
 267,sm,1,level-up,32,,,,,,,,,,
 267,sw,1,level-up,32,,,,,,,,,,
@@ -4561,6 +4815,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 267,xy,1,level-up,32,,,,,,,,,,
 268,b2w2,1,level-up,27,,,,,,,,,,
 268,bw,1,level-up,27,,,,,,,,,,
+268,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 268,oras,1,level-up,27,,,,,,,,,,
 268,sm,1,level-up,27,,,,,,,,,,
 268,sv,1,level-up,27,,,,,,,,,,
@@ -4570,6 +4825,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 268,xy,1,level-up,27,,,,,,,,,,
 269,b2w2,1,level-up,25,,,,,,,,,,
 269,bw,1,level-up,25,,,,,,,,,,
+269,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 269,oras,1,level-up,25,,,,,,,,,,
 269,sm,1,level-up,25,,,,,,,,,,
 269,sw,1,level-up,25,,,,,,,,,,
@@ -4579,6 +4835,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 269,xy,1,level-up,25,,,,,,,,,,
 270,b2w2,1,trade,,,,,,,,,,,
 270,bw,1,trade,,,,,,,,,,,
+270,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""candy_purified"":180,""trade_free"":true}"
 270,oras,1,trade,,,,,,,,,,,
 270,sm,1,trade,,,,,,,,,,,
 270,sw,1,trade,,,,,,,,,,,
@@ -4588,6 +4845,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 270,xy,1,trade,,,,,,,,,,,
 271,b2w2,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 271,bw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+271,go,1,go-candy,,,,,,,,,,,"{""buddy_km"":1.0,""candy"":50,""quest"":[""SWOOBAT_EVOLUTION_QUEST""]}"
 271,oras,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 271,sm,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 271,sw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -4597,6 +4855,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 271,xy,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 272,b2w2,1,level-up,31,,,,,,,,,,
 272,bw,1,level-up,31,,,,,,,,,,
+272,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 272,oras,1,level-up,31,,,,,,,,,,
 272,sm,1,level-up,31,,,,,,,,,,
 272,sv,1,level-up,31,,,,,,,,,,
@@ -4611,6 +4870,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 272,zadlc,1,level-up,,,,,,,,,,,
 273,b2w2,1,level-up,25,,,,,,,,,,
 273,bw,1,level-up,25,,,,,,,,,,
+273,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":22}"
 273,oras,1,level-up,25,,,,,,,,,,
 273,sm,1,level-up,25,,,,,,,,,,
 273,sv,1,level-up,25,,,,,,,,,,
@@ -4623,6 +4883,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 273,xy,1,level-up,25,,,,,,,,,,
 274,b2w2,1,trade,,,,,,,,,,,
 274,bw,1,trade,,,,,,,,,,,
+274,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""candy_purified"":180,""trade_free"":true}"
 274,oras,1,trade,,,,,,,,,,,
 274,sm,1,trade,,,,,,,,,,,
 274,sv,1,trade,,,,,,,,,,,
@@ -4635,6 +4896,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 274,xy,1,trade,,,,,,,,,,,
 275,b2w2,1,level-up,25,,,,,,,,,,
 275,bw,1,level-up,25,,,,,,,,,,
+275,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 275,oras,1,level-up,25,,,,,,,,,,
 275,sm,1,level-up,25,,,,,,,,,,
 275,sw,1,level-up,25,,,,,,,,,,
@@ -4644,6 +4906,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 275,xy,1,level-up,25,,,,,,,,,,
 276,b2w2,1,level-up,36,,,,,,,,,,
 276,bw,1,level-up,36,,,,,,,,,,
+276,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 276,oras,1,level-up,36,,,,,,,,,,
 276,sm,1,level-up,36,,,,,,,,,,
 276,sw,1,level-up,36,,,,,,,,,,
@@ -4659,6 +4922,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 277,e,1,level-up,33,,,,,,,,,,
 277,frlg,1,level-up,33,,,,,,,,,,
 277,frlgsw,1,level-up,33,,,,,,,,,,
+277,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 277,gs,1,level-up,33,,,,,,,,,,
 277,hgss,1,level-up,33,,,,,,,,,,
 277,la,1,level-up,,,,,,,,,,,
@@ -4679,6 +4943,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 277,y,1,level-up,33,,,,,,,,,,
 278,b2w2,1,level-up,20,,,,,,,,,,
 278,bw,1,level-up,20,,,,,,,,,,
+278,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 278,oras,1,level-up,20,,,,,,,,,,
 278,sm,1,level-up,20,,,,,,,,,,
 278,sv,1,level-up,20,,,,,,,,,,
@@ -4688,6 +4953,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 278,xy,1,level-up,20,,,,,,,,,,
 279,b2w2,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 279,bw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+279,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 279,oras,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 279,sm,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 279,sv,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
@@ -4697,6 +4963,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 279,xy,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 280,b2w2,1,level-up,22,,,,,,,,,,
 280,bw,1,level-up,22,,,,,,,,,,
+280,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 280,oras,1,level-up,22,,,,,,,,,,
 280,sm,1,level-up,22,,,,,,,,,,
 280,sw,1,level-up,22,,,,,,,,,,
@@ -4708,6 +4975,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 280,zadlc,1,level-up,,,,,,,,,,,
 281,b2w2,1,level-up,30,,,,,,,,,,
 281,bw,1,level-up,30,,,,,,,,,,
+281,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 281,oras,1,level-up,30,,,,,,,,,,
 281,sm,1,level-up,30,,,,,,,,,,
 281,sw,1,level-up,30,,,,,,,,,,
@@ -4719,6 +4987,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 281,zadlc,1,level-up,,,,,,,,,,,
 282,b2w2,1,use-item,,80,,,,,,,,,
 282,bw,1,use-item,,80,,,,,,,,,
+282,go,1,go-candy,,80,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_SUN_STONE""}"
 282,oras,1,use-item,,80,,,,,,,,,
 282,sm,1,use-item,,80,,,,,,,,,
 282,sv,1,use-item,,80,,,,,,,,,
@@ -4731,6 +5000,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 282,xy,1,use-item,,80,,,,,,,,,
 283,b2w2,1,use-item,,80,,,,,,,,,
 283,bw,1,use-item,,80,,,,,,,,,
+283,go,1,go-candy,,80,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_SUN_STONE""}"
 283,oras,1,use-item,,80,,,,,,,,,
 283,sm,1,use-item,,80,,,,,,,,,
 283,sv,1,use-item,,80,,,,,,,,,
@@ -4752,6 +5022,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 286,svmask,1,recoil-damage,,,,,,,,female,,,"{""recoil_hp"":294}"
 287,b2w2,1,level-up,29,,,,,,,,,,
 287,bw,1,level-up,29,,,,,,,,,,
+287,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 287,oras,1,level-up,29,,,,,,,,,,
 287,sm,1,level-up,29,,,,,,,,,,
 287,sv,1,level-up,29,,,,,,,,,,
@@ -4766,6 +5037,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 287,zadlc,1,level-up,,,,,,,,,,,
 288,b2w2,1,level-up,40,,,,,,,,,,
 288,bw,1,level-up,40,,,,,,,,,,
+288,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 288,oras,1,level-up,40,,,,,,,,,,
 288,sm,1,level-up,40,,,,,,,,,,
 288,sv,1,level-up,40,,,,,,,,,,
@@ -4780,6 +5052,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 288,zadlc,1,level-up,,,,,,,,,,,
 289,b2w2,1,level-up,35,,,,,,,,,,
 289,bw,1,level-up,35,,,,,,,,,,
+289,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 289,oras,1,level-up,35,,,,,,,,,,
 289,sm,1,level-up,35,,,,,,,,,,
 289,sw,1,level-up,35,,,,,,,,,,
@@ -4787,11 +5060,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 289,swisle,1,level-up,35,,,,,,,,,,
 289,usum,1,level-up,35,,,,,,,,,,
 289,xy,1,level-up,35,,,,,,,,,,
+290,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 290,sw,1,use-item,,885,,,,,,,,,
 290,swcrown,1,use-item,,885,,,,,,,,,
 290,swisle,1,use-item,,885,,,,,,,,,
 291,b2w2,1,level-up,34,,,,,,,,,,
 291,bw,1,level-up,34,,,,,,,,,,
+291,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 291,oras,1,level-up,34,,,,,,,,,,
 291,sm,1,level-up,34,,,,,,,,,,
 291,sw,1,level-up,34,,,,,,,,,,
@@ -4801,6 +5076,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 291,xy,1,level-up,34,,,,,,,,,,
 292,b2w2,1,level-up,39,,,,,,,,,,
 292,bw,1,level-up,39,,,,,,,,,,
+292,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 292,oras,1,level-up,39,,,,,,,,,,
 292,sm,1,level-up,39,,,,,,,,,,
 292,sv,1,level-up,39,,,,,,,,,,
@@ -4821,6 +5097,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 293,e,1,level-up,28,,,,,,,,,,
 293,frlg,1,level-up,28,,,,,,,,,,
 293,frlgsw,1,level-up,28,,,,,,,,,,
+293,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 293,gs,1,level-up,28,,,,,,,,,,
 293,hgss,1,level-up,28,,,,,,,,,,
 293,lgpe,1,level-up,28,,,,,,,,,,
@@ -4839,6 +5116,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 293,zadlc,1,level-up,,,,,,,,,,,
 294,b2w2,1,level-up,34,,,,,,,,,,
 294,bw,1,level-up,34,,,,,,,,,,
+294,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 294,oras,1,level-up,34,,,,,,,,,,
 294,sm,1,level-up,34,,,,,,,,,,
 294,sw,1,level-up,34,,,,,,,,,,
@@ -4848,6 +5126,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 294,xy,1,level-up,34,,,,,,,,,,
 294,za,1,level-up,,,,,,,,,,,
 294,zadlc,1,level-up,,,,,,,,,,,
+295,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""quest"":[""RUNERIGUS_EVOLUTION_QUEST""]}"
 295,sw,1,take-damage,,,,,,,,,,,"{""hp_lost"":49}"
 295,swcrown,1,take-damage,,,,,,,,,,,"{""hp_lost"":49}"
 295,swisle,1,take-damage,,,,,,,,,,,"{""hp_lost"":49}"
@@ -4855,6 +5134,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 295,zadlc,1,take-damage,,,,,,,,,,,"{""hp_lost"":49}"
 296,b2w2,1,level-up,37,,,,,,,,,,
 296,bw,1,level-up,37,,,,,,,,,,
+296,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 296,oras,1,level-up,37,,,,,,,,,,
 296,sm,1,level-up,37,,,,,,,,,,
 296,sw,1,level-up,37,,,,,,,,,,
@@ -4864,6 +5144,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 296,xy,1,level-up,37,,,,,,,,,,
 297,b2w2,1,level-up,37,,,,,,,,,,
 297,bw,1,level-up,37,,,,,,,,,,
+297,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 297,oras,1,level-up,37,,,,,,,,,,
 297,sm,1,level-up,37,,,,,,,,,,
 297,sw,1,level-up,37,,,,,,,,,,
@@ -4873,6 +5154,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 297,xy,1,level-up,37,,,,,,,,,,
 298,b2w2,1,level-up,36,,,,,,,,,,
 298,bw,1,level-up,36,,,,,,,,,,
+298,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 298,oras,1,level-up,36,,,,,,,,,,
 298,sm,1,level-up,36,,,,,,,,,,
 298,sw,1,level-up,36,,,,,,,,,,
@@ -4882,6 +5164,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 298,xy,1,level-up,36,,,,,,,,,,
 298,za,1,level-up,,,,,,,,,,,
 298,zadlc,1,level-up,,,,,,,,,,,
+299,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""priority"":1,""quest"":[""ANNIHILAPE_EVOLUTION_QUEST""]}"
 299,sv,1,other,,,,,,,,,,,"{""times"":20,""use_move"":20}"
 299,svdisk,1,other,,,,,,,,,,,"{""times"":20,""use_move"":20}"
 299,svmask,1,other,,,,,,,,,,,"{""times"":20,""use_move"":20}"
@@ -4889,6 +5172,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 299,zadlc,1,other,,,,,,,,,,,"{""times"":20,""use_move"":20}"
 300,b2w2,1,level-up,30,,,,,,,,,,
 300,bw,1,level-up,30,,,,,,,,,,
+300,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 300,oras,1,level-up,30,,,,,,,,,,
 300,sm,1,level-up,30,,,,,,,,,,
 300,sv,1,level-up,30,,,,,,,,,,
@@ -4899,12 +5183,14 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 300,swisle,1,level-up,30,,,,,,,,,,
 300,usum,1,level-up,30,,,,,,,,,,
 300,xy,1,level-up,30,,,,,,,,,,
+301,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 301,la,1,level-up,,,,,,,,,,,
 301,sv,1,level-up,30,,,,,,,,,,
 301,svdisk,1,level-up,30,,,,,,,,,,
 301,svmask,1,level-up,30,,,,,,,,,,
 302,b2w2,1,use-item,,107,,,,,,,,,
 302,bw,1,use-item,,107,,,,,,,,,
+302,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""go_item"":""ITEM_GEN5_EVOLUTION_STONE""}"
 302,oras,1,use-item,,107,,,,,,,,,
 302,sm,1,use-item,,107,,,,,,,,,
 302,sv,1,use-item,,107,,,,,,,,,
@@ -4917,6 +5203,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 302,xy,1,use-item,,107,,,,,,,,,
 303,b2w2,1,level-up,32,,,,,,,,,,
 303,bw,1,level-up,32,,,,,,,,,,
+303,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 303,oras,1,level-up,32,,,,,,,,,,
 303,sm,1,level-up,32,,,,,,,,,,
 303,sv,1,level-up,32,,,,,,,,,,
@@ -4929,6 +5216,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 303,xy,1,level-up,32,,,,,,,,,,
 304,b2w2,1,level-up,41,,,,,,,,,,
 304,bw,1,level-up,41,,,,,,,,,,
+304,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 304,oras,1,level-up,41,,,,,,,,,,
 304,sm,1,level-up,41,,,,,,,,,,
 304,sv,1,level-up,41,,,,,,,,,,
@@ -4941,6 +5229,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 304,xy,1,level-up,41,,,,,,,,,,
 305,b2w2,1,level-up,32,,,,,,,,,,
 305,bw,1,level-up,32,,,,,,,,,,
+305,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 305,oras,1,level-up,32,,,,,,,,,,
 305,sm,1,level-up,32,,,,,,,,,,
 305,sv,1,level-up,32,,,,,,,,,,
@@ -4953,6 +5242,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 305,xy,1,level-up,32,,,,,,,,,,
 306,b2w2,1,level-up,41,,,,,,,,,,
 306,bw,1,level-up,41,,,,,,,,,,
+306,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 306,oras,1,level-up,41,,,,,,,,,,
 306,sm,1,level-up,41,,,,,,,,,,
 306,sv,1,level-up,41,,,,,,,,,,
@@ -4971,6 +5261,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 307,e,1,use-item,,82,,,,,,,,,
 307,frlg,1,use-item,,82,,,,,,,,,
 307,frlgsw,1,use-item,,82,,,,,,,,,
+307,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 307,gs,1,use-item,,82,,,,,,,,,
 307,hgss,1,use-item,,82,,,,,,,,,
 307,lgpe,1,use-item,,82,,,,,,,,,
@@ -4988,12 +5279,14 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 307,usum,1,use-item,,82,,,,,,,,,
 307,xy,1,use-item,,82,,,,,,,,,
 307,y,1,use-item,,82,,,,,,,,,
+308,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 308,la,1,use-item,,82,,,,,,,,,
 308,sv,1,use-item,,82,,,,,,,,,
 308,svdisk,1,use-item,,82,,,,,,,,,
 308,svmask,1,use-item,,82,,,,,,,,,
 309,b2w2,1,level-up,35,,,,,,,,,,
 309,bw,1,level-up,35,,,,,,,,,,
+309,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 309,oras,1,level-up,35,,,,,,,,,,
 309,sm,1,level-up,35,,,,,,,,,,
 309,sv,1,level-up,35,,,,,,,,,,
@@ -5003,6 +5296,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 309,xy,1,level-up,35,,,,,,,,,,
 310,b2w2,1,level-up,35,,,,,,,,,,
 310,bw,1,level-up,35,,,,,,,,,,
+310,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 310,oras,1,level-up,35,,,,,,,,,,
 310,sm,1,level-up,35,,,,,,,,,,
 310,sw,1,level-up,35,,,,,,,,,,
@@ -5014,6 +5308,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 310,zadlc,1,level-up,,,,,,,,,,,
 311,b2w2,1,level-up,47,,,,,,,,,,
 311,bw,1,level-up,47,,,,,,,,,,
+311,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 311,oras,1,level-up,47,,,,,,,,,,
 311,sm,1,level-up,47,,,,,,,,,,
 311,sw,1,level-up,47,,,,,,,,,,
@@ -5025,6 +5320,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 311,zadlc,1,level-up,,,,,,,,,,,
 312,b2w2,1,level-up,34,,,,,,,,,,
 312,bw,1,level-up,34,,,,,,,,,,
+312,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 312,oras,1,level-up,34,,,,,,,,,,
 312,sm,1,level-up,34,,,,,,,,,,
 312,sv,1,level-up,34,,,,,,,,,,
@@ -5034,6 +5330,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 312,xy,1,level-up,34,,,,,,,,,,
 313,b2w2,1,level-up,34,,,,,,,,,,
 313,bw,1,level-up,34,,,,,,,,,,
+313,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 313,oras,1,level-up,34,,,,,,,,,,
 313,sm,1,level-up,34,,,,,,,,,,
 313,sv,1,level-up,34,,,,,,,,,,
@@ -5043,6 +5340,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 313,xy,1,level-up,34,,,,,,,,,,
 314,b2w2,1,level-up,34,,,,,,,,,,
 314,bw,1,level-up,34,,,,,,,,,,
+314,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 314,oras,1,level-up,34,,,,,,,,,,
 314,sm,1,level-up,34,,,,,,,,,,
 314,sv,1,level-up,34,,,,,,,,,,
@@ -5052,6 +5350,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 314,xy,1,level-up,34,,,,,,,,,,
 315,b2w2,1,level-up,34,,,,,,,,,,
 315,bw,1,level-up,34,,,,,,,,,,
+315,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 315,oras,1,level-up,34,,,,,,,,,,
 315,sm,1,level-up,34,,,,,,,,,,
 315,sv,1,level-up,34,,,,,,,,,,
@@ -5061,6 +5360,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 315,xy,1,level-up,34,,,,,,,,,,
 316,b2w2,1,trade,,,,,,,,,,,"{""trade_with_species"":616}"
 316,bw,1,trade,,,,,,,,,,,"{""trade_with_species"":616}"
+316,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""candy_purified"":180,""trade_free"":true}"
 316,oras,1,trade,,,,,,,,,,,"{""trade_with_species"":616}"
 316,sm,1,trade,,,,,,,,,,,"{""trade_with_species"":616}"
 316,sw,1,trade,,,,,,,,,,,"{""trade_with_species"":616}"
@@ -5070,6 +5370,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 316,xy,1,trade,,,,,,,,,,,"{""trade_with_species"":616}"
 317,b2w2,1,level-up,39,,,,,,,,,,
 317,bw,1,level-up,39,,,,,,,,,,
+317,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 317,oras,1,level-up,39,,,,,,,,,,
 317,sm,1,level-up,39,,,,,,,,,,
 317,sv,1,level-up,39,,,,,,,,,,
@@ -5084,6 +5385,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 317,zadlc,1,level-up,,,,,,,,,,,
 318,b2w2,1,level-up,40,,,,,,,,,,
 318,bw,1,level-up,40,,,,,,,,,,
+318,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 318,oras,1,level-up,40,,,,,,,,,,
 318,sm,1,level-up,40,,,,,,,,,,
 318,sw,1,level-up,40,,,,,,,,,,
@@ -5093,6 +5395,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 318,xy,1,level-up,40,,,,,,,,,,
 319,b2w2,1,level-up,36,,,,,,,,,,
 319,bw,1,level-up,36,,,,,,,,,,
+319,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 319,oras,1,level-up,36,,,,,,,,,,
 319,sm,1,level-up,36,,,,,,,,,,
 319,sv,1,level-up,36,,,,,,,,,,
@@ -5105,6 +5408,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 319,xy,1,level-up,36,,,,,,,,,,
 320,b2w2,1,level-up,40,,,,,,,,,,
 320,bw,1,level-up,40,,,,,,,,,,
+320,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 320,oras,1,level-up,40,,,,,,,,,,
 320,sm,1,level-up,40,,,,,,,,,,
 320,sw,1,level-up,40,,,,,,,,,,
@@ -5114,6 +5418,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 320,xy,1,level-up,40,,,,,,,,,,
 321,b2w2,1,level-up,38,,,,,,,,,,
 321,bw,1,level-up,38,,,,,,,,,,
+321,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 321,oras,1,level-up,38,,,,,,,,,,
 321,sm,1,level-up,38,,,,,,,,,,
 321,sw,1,level-up,38,,,,,,,,,,
@@ -5129,6 +5434,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 322,e,1,level-up,25,,,,,,,,,,
 322,frlg,1,level-up,25,,,,,,,,,,
 322,frlgsw,1,level-up,25,,,,,,,,,,
+322,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 322,gs,1,level-up,25,,,,,,,,,,
 322,hgss,1,level-up,25,,,,,,,,,,
 322,lgpe,1,level-up,25,,,,,,,,,,
@@ -5148,6 +5454,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 322,y,1,level-up,25,,,,,,,,,,
 323,b2w2,1,level-up,49,,,,,,,,,,
 323,bw,1,level-up,49,,,,,,,,,,
+323,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 323,oras,1,level-up,49,,,,,,,,,,
 323,sm,1,level-up,49,,,,,,,,,,
 323,sw,1,level-up,49,,,,,,,,,,
@@ -5157,6 +5464,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 323,xy,1,level-up,49,,,,,,,,,,
 324,b2w2,1,level-up,39,,,,,,,,,,
 324,bw,1,level-up,39,,,,,,,,,,
+324,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 324,oras,1,level-up,39,,,,,,,,,,
 324,sm,1,level-up,39,,,,,,,,,,
 324,sv,1,level-up,39,,,,,,,,,,
@@ -5168,6 +5476,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 324,zadlc,1,level-up,,,,,,,,,,,
 325,b2w2,1,use-item,,83,,,,,,,,,
 325,bw,1,use-item,,83,,,,,,,,,
+325,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""go_item"":""ITEM_GEN5_EVOLUTION_STONE""}"
 325,oras,1,use-item,,83,,,,,,,,,
 325,sm,1,use-item,,83,,,,,,,,,
 325,sv,1,use-item,,83,,,,,,,,,
@@ -5179,6 +5488,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 325,zadlc,1,use-item,,83,,,,,,,,,
 326,b2w2,1,level-up,42,,,,,,,,,,
 326,bw,1,level-up,42,,,,,,,,,,
+326,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 326,oras,1,level-up,42,,,,,,,,,,
 326,sm,1,level-up,42,,,,,,,,,,
 326,sw,1,level-up,42,,,,,,,,,,
@@ -5188,6 +5498,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 326,xy,1,level-up,42,,,,,,,,,,
 327,b2w2,1,level-up,41,,,,,,,,,,
 327,bw,1,level-up,41,,,,,,,,,,
+327,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 327,oras,1,level-up,41,,,,,,,,,,
 327,sm,1,level-up,41,,,,,,,,,,
 327,sv,1,level-up,41,,,,,,,,,,
@@ -5202,6 +5513,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 327,zadlc,1,level-up,,,,,,,,,,,
 328,b2w2,1,use-item,,108,,,,,,,,,
 328,bw,1,use-item,,108,,,,,,,,,
+328,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_GEN5_EVOLUTION_STONE""}"
 328,oras,1,use-item,,108,,,,,,,,,
 328,sm,1,use-item,,108,,,,,,,,,
 328,sv,1,use-item,,108,,,,,,,,,
@@ -5222,6 +5534,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 329,e,1,trade,,,198,,,,,,,,
 329,frlg,1,trade,,,198,,,,,,,,
 329,frlgsw,1,trade,,,198,,,,,,,,
+329,go,1,go-candy,,198,,,,,,,,,"{""candy"":100,""candy_purified"":90,""go_item"":""ITEM_KINGS_ROCK""}"
 329,gs,1,trade,,,,,,,,,,,
 329,hgss,1,trade,,,198,,,,,,,,
 329,oras,1,trade,,,198,,,,,,,,
@@ -5244,6 +5557,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 330,e,1,use-item,,84,,,,,,,,,
 330,frlg,1,use-item,,84,,,,,,,,,
 330,frlgsw,1,use-item,,84,,,,,,,,,
+330,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 330,gs,1,use-item,,84,,,,,,,,,
 330,hgss,1,use-item,,84,,,,,,,,,
 330,lgpe,1,use-item,,84,,,,,,,,,
@@ -5263,6 +5577,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 330,y,1,use-item,,84,,,,,,,,,
 331,b2w2,1,level-up,38,,,,,,,,,,
 331,bw,1,level-up,38,,,,,,,,,,
+331,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 331,oras,1,level-up,38,,,,,,,,,,
 331,sm,1,level-up,38,,,,,,,,,,
 331,sv,1,level-up,38,,,,,,,,,,
@@ -5275,6 +5590,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 331,xy,1,level-up,38,,,,,,,,,,
 332,b2w2,1,level-up,48,,,,,,,,,,
 332,bw,1,level-up,48,,,,,,,,,,
+332,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 332,oras,1,level-up,48,,,,,,,,,,
 332,sm,1,level-up,48,,,,,,,,,,
 332,sv,1,level-up,48,,,,,,,,,,
@@ -5287,6 +5603,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 332,xy,1,level-up,48,,,,,,,,,,
 333,b2w2,1,level-up,37,,,,,,,,,,
 333,bw,1,level-up,37,,,,,,,,,,
+333,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 333,oras,1,level-up,37,,,,,,,,,,
 333,sm,1,level-up,37,,,,,,,,,,
 333,sv,1,level-up,37,,,,,,,,,,
@@ -5299,6 +5616,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 333,xy,1,level-up,37,,,,,,,,,,
 334,b2w2,1,trade,,,,,,,,,,,"{""trade_with_species"":588}"
 334,bw,1,trade,,,,,,,,,,,"{""trade_with_species"":588}"
+334,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""candy_purified"":180,""trade_free"":true}"
 334,oras,1,trade,,,,,,,,,,,"{""trade_with_species"":588}"
 334,sm,1,trade,,,,,,,,,,,"{""trade_with_species"":588}"
 334,sw,1,trade,,,,,,,,,,,"{""trade_with_species"":588}"
@@ -5308,6 +5626,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 334,xy,1,trade,,,,,,,,,,,"{""trade_with_species"":588}"
 335,b2w2,1,level-up,50,,,,,,,,,,
 335,bw,1,level-up,50,,,,,,,,,,
+335,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 335,oras,1,level-up,50,,,,,,,,,,
 335,sm,1,level-up,50,,,,,,,,,,
 335,sv,1,level-up,50,,,,,,,,,,
@@ -5320,6 +5639,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 335,xy,1,level-up,50,,,,,,,,,,
 336,b2w2,1,level-up,43,,,,,,,,,,
 336,bw,1,level-up,43,,,,,,,,,,
+336,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 336,oras,1,level-up,43,,,,,,,,,,
 336,sm,1,level-up,43,,,,,,,,,,
 336,sv,1,level-up,43,,,,,,,,,,
@@ -5334,6 +5654,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 336,zadlc,1,level-up,,,,,,,,,,,
 337,b2w2,1,level-up,52,,,,,,,,,,
 337,bw,1,level-up,52,,,,,,,,,,
+337,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 337,oras,1,level-up,52,,,,,,,,,,
 337,sm,1,level-up,52,,,,,,,,,,
 337,sv,1,level-up,52,,,,,,,,,,
@@ -5344,11 +5665,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 337,swisle,1,level-up,52,,,,,,,,,,
 337,usum,1,level-up,52,,,,,,,,,,
 337,xy,1,level-up,52,,,,,,,,,,
+338,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""quest"":[""BISHARP_KINGAMBIT_EVOLUTION_QUEST""]}"
 338,sv,1,other,,,,,,,,,,,"{""defeat_same_species_holding_leaders_crest"":3}"
 338,svdisk,1,other,,,,,,,,,,,"{""defeat_same_species_holding_leaders_crest"":3}"
 338,svmask,1,other,,,,,,,,,,,"{""defeat_same_species_holding_leaders_crest"":3}"
 339,b2w2,1,level-up,54,,,,,,,,,,
 339,bw,1,level-up,54,,,,,,,,,,
+339,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 339,oras,1,level-up,54,,,,,,,,,,
 339,sm,1,level-up,54,,,,,,,,,,
 339,sv,1,level-up,54,,,,,,,,,,
@@ -5362,6 +5685,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 340,la,1,level-up,,,,,,,,,,,
 341,b2w2,1,level-up,54,,,,,,,,,,
 341,bw,1,level-up,54,,,,,,,,,,
+341,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 341,oras,1,level-up,54,,,,,,,,,,
 341,sm,1,level-up,54,,,,,,,,,,
 341,sv,1,level-up,54,,,,,,,,,,
@@ -5380,6 +5704,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 342,e,1,level-up,16,,,,,,,,,,
 342,frlg,1,level-up,16,,,,,,,,,,
 342,frlgsw,1,level-up,16,,,,,,,,,,
+342,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 342,gs,1,level-up,16,,,,,,,,,,
 342,hgss,1,level-up,16,,,,,,,,,,
 342,la,1,level-up,,,,,,,,,,,
@@ -5399,6 +5724,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 342,zadlc,1,level-up,,,,,,,,,,,
 343,b2w2,1,level-up,50,,,,,,,,,,
 343,bw,1,level-up,50,,,,,,,,,,
+343,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 343,oras,1,level-up,50,,,,,,,,,,
 343,sm,1,level-up,50,,,,,,,,,,
 343,sv,1,level-up,50,,,,,,,,,,
@@ -5411,6 +5737,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 343,xy,1,level-up,50,,,,,,,,,,
 344,b2w2,1,level-up,64,,,,,,,,,,
 344,bw,1,level-up,64,,,,,,,,,,
+344,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 344,oras,1,level-up,64,,,,,,,,,,
 344,sm,1,level-up,64,,,,,,,,,,
 344,sv,1,level-up,64,,,,,,,,,,
@@ -5423,6 +5750,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 344,xy,1,level-up,64,,,,,,,,,,
 345,b2w2,1,level-up,59,,,,,,,,,,
 345,bw,1,level-up,59,,,,,,,,,,
+345,go,1,go-candy,,,,,,,,,,,"{""candy"":400}"
 345,oras,1,level-up,59,,,,,,,,,,
 345,sm,1,level-up,59,,,,,,,,,,
 345,sv,1,level-up,59,,,,,,,,,,
@@ -5441,6 +5769,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 346,e,1,trade,,,,,,,,,,,
 346,frlg,1,trade,,,,,,,,,,,
 346,frlgsw,1,trade,,,,,,,,,,,
+346,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""trade_free"":true}"
 346,gs,1,trade,,,,,,,,,,,
 346,hgss,1,trade,,,,,,,,,,,
 346,la,1,trade,,,,,,,,,,,
@@ -5459,6 +5788,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 346,y,1,trade,,,,,,,,,,,
 346,za,1,trade,,,,,,,,,,,
 346,zadlc,1,trade,,,,,,,,,,,
+347,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 347,oras,1,level-up,16,,,,,,,,,,
 347,sm,1,level-up,16,,,,,,,,,,
 347,sv,1,level-up,16,,,,,,,,,,
@@ -5468,6 +5798,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 347,xy,1,level-up,16,,,,,,,,,,
 347,za,1,level-up,,,,,,,,,,,
 347,zadlc,1,level-up,,,,,,,,,,,
+348,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 348,oras,1,level-up,36,,,,,,,,,,
 348,sm,1,level-up,36,,,,,,,,,,
 348,sv,1,level-up,36,,,,,,,,,,
@@ -5477,6 +5808,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 348,xy,1,level-up,36,,,,,,,,,,
 348,za,1,level-up,,,,,,,,,,,
 348,zadlc,1,level-up,,,,,,,,,,,
+349,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 349,oras,1,level-up,16,,,,,,,,,,
 349,sm,1,level-up,16,,,,,,,,,,
 349,sv,1,level-up,16,,,,,,,,,,
@@ -5486,6 +5818,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 349,xy,1,level-up,16,,,,,,,,,,
 349,za,1,level-up,,,,,,,,,,,
 349,zadlc,1,level-up,,,,,,,,,,,
+350,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 350,oras,1,level-up,36,,,,,,,,,,
 350,sm,1,level-up,36,,,,,,,,,,
 350,sv,1,level-up,36,,,,,,,,,,
@@ -5495,6 +5828,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 350,xy,1,level-up,36,,,,,,,,,,
 350,za,1,level-up,,,,,,,,,,,
 350,zadlc,1,level-up,,,,,,,,,,,
+351,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 351,oras,1,level-up,16,,,,,,,,,,
 351,sm,1,level-up,16,,,,,,,,,,
 351,sv,1,level-up,16,,,,,,,,,,
@@ -5504,6 +5838,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 351,xy,1,level-up,16,,,,,,,,,,
 351,za,1,level-up,,,,,,,,,,,
 351,zadlc,1,level-up,,,,,,,,,,,
+352,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 352,oras,1,level-up,36,,,,,,,,,,
 352,sm,1,level-up,36,,,,,,,,,,
 352,sv,1,level-up,36,,,,,,,,,,
@@ -5513,6 +5848,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 352,xy,1,level-up,36,,,,,,,,,,
 352,za,1,level-up,,,,,,,,,,,
 352,zadlc,1,level-up,,,,,,,,,,,
+353,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 353,oras,1,level-up,20,,,,,,,,,,
 353,sm,1,level-up,20,,,,,,,,,,
 353,sw,1,level-up,20,,,,,,,,,,
@@ -5530,6 +5866,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 354,e,1,level-up,28,,,,,,,,,,
 354,frlg,1,level-up,28,,,,,,,,,,
 354,frlgsw,1,level-up,28,,,,,,,,,,
+354,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 354,gs,1,level-up,28,,,,,,,,,,
 354,hgss,1,level-up,28,,,,,,,,,,
 354,la,1,level-up,,,,,,,,,,,
@@ -5547,6 +5884,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 354,y,1,level-up,28,,,,,,,,,,
 354,za,1,level-up,,,,,,,,,,,
 354,zadlc,1,level-up,,,,,,,,,,,
+355,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 355,oras,1,level-up,17,,,,,,,,,,
 355,sm,1,level-up,17,,,,,,,,,,
 355,sv,1,level-up,17,,,,,,,,,,
@@ -5559,6 +5897,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 355,xy,1,level-up,17,,,,,,,,,,
 355,za,1,level-up,,,,,,,,,,,
 355,zadlc,1,level-up,,,,,,,,,,,
+356,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 356,oras,1,level-up,35,,,,,,,,,,
 356,sm,1,level-up,35,,,,,,,,,,
 356,sv,1,level-up,35,,,,,,,,,,
@@ -5571,6 +5910,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 356,xy,1,level-up,35,,,,,,,,,,
 356,za,1,level-up,,,,,,,,,,,
 356,zadlc,1,level-up,,,,,,,,,,,
+357,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 357,oras,1,level-up,9,,,,,,,,,,
 357,sm,1,level-up,9,,,,,,,,,,
 357,sv,1,level-up,9,,,,,,,,,,
@@ -5580,6 +5920,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 357,xy,1,level-up,9,,,,,,,,,,
 357,za,1,level-up,,,,,,,,,,,
 357,zadlc,1,level-up,,,,,,,,,,,
+358,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 358,oras,1,level-up,9,,,,,,,,,,
 358,sm,1,level-up,9,,,,,,,,,,
 358,sv,1,level-up,9,,,,,,,,,,
@@ -5589,6 +5930,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 358,xy,1,level-up,9,,,,,,,,,,
 358,za,1,level-up,,,,,,,,,,,
 358,zadlc,1,level-up,,,,,,,,,,,
+359,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 359,oras,1,level-up,9,,,,,,,,,,
 359,sm,1,level-up,9,,,,,,,,,,
 359,sv,1,level-up,9,,,,,,,,,,
@@ -5598,6 +5940,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 359,xy,1,level-up,9,,,,,,,,,,
 359,za,1,level-up,,,,,,,,,,,
 359,zadlc,1,level-up,,,,,,,,,,,
+360,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 360,oras,1,level-up,9,,,,,,,,,,
 360,sm,1,level-up,9,,,,,,,,,,
 360,sv,1,level-up,9,,,,,,,,,,
@@ -5607,11 +5950,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 360,xy,1,level-up,9,,,,,,,,,,
 360,za,1,level-up,,,,,,,,,,,
 360,zadlc,1,level-up,,,,,,,,,,,
+361,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 361,sv,1,level-up,9,,,,,,,,,,
 361,svdisk,1,level-up,9,,,,,,,,,,
 361,svmask,1,level-up,9,,,,,,,,,,
 361,za,1,level-up,,,,,,,,,,,
 361,zadlc,1,level-up,,,,,,,,,,,
+362,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 362,oras,1,level-up,9,,,,,,,,,,
 362,sm,1,level-up,9,,,,,,,,,,
 362,sv,1,level-up,9,,,,,,,,,,
@@ -5621,6 +5966,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 362,xy,1,level-up,9,,,,,,,,,,
 362,za,1,level-up,,,,,,,,,,,
 362,zadlc,1,level-up,,,,,,,,,,,
+363,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 363,oras,1,level-up,9,,,,,,,,,,
 363,sm,1,level-up,9,,,,,,,,,,
 363,sv,1,level-up,9,,,,,,,,,,
@@ -5630,6 +5976,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 363,xy,1,level-up,9,,,,,,,,,,
 363,za,1,level-up,,,,,,,,,,,
 363,zadlc,1,level-up,,,,,,,,,,,
+364,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 364,oras,1,level-up,9,,,,,,,,,,
 364,sm,1,level-up,9,,,,,,,,,,
 364,sv,1,level-up,9,,,,,,,,,,
@@ -5639,6 +5986,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 364,xy,1,level-up,9,,,,,,,,,,
 364,za,1,level-up,,,,,,,,,,,
 364,zadlc,1,level-up,,,,,,,,,,,
+365,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 365,oras,1,level-up,9,,,,,,,,,,
 365,sm,1,level-up,9,,,,,,,,,,
 365,sv,1,level-up,9,,,,,,,,,,
@@ -5648,6 +5996,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 365,xy,1,level-up,9,,,,,,,,,,
 365,za,1,level-up,,,,,,,,,,,
 365,zadlc,1,level-up,,,,,,,,,,,
+366,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 366,oras,1,level-up,9,,,,,,,,,,
 366,sm,1,level-up,9,,,,,,,,,,
 366,sv,1,level-up,9,,,,,,,,,,
@@ -5657,6 +6006,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 366,xy,1,level-up,9,,,,,,,,,,
 366,za,1,level-up,,,,,,,,,,,
 366,zadlc,1,level-up,,,,,,,,,,,
+367,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 367,oras,1,level-up,9,,,,,,,,,,
 367,sm,1,level-up,9,,,,,,,,,,
 367,sv,1,level-up,9,,,,,,,,,,
@@ -5666,6 +6016,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 367,xy,1,level-up,9,,,,,,,,,,
 367,za,1,level-up,,,,,,,,,,,
 367,zadlc,1,level-up,,,,,,,,,,,
+368,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 368,oras,1,level-up,9,,,,,,,,,,
 368,sm,1,level-up,9,,,,,,,,,,
 368,sv,1,level-up,9,,,,,,,,,,
@@ -5675,6 +6026,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 368,xy,1,level-up,9,,,,,,,,,,
 368,za,1,level-up,,,,,,,,,,,
 368,zadlc,1,level-up,,,,,,,,,,,
+369,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 369,oras,1,level-up,9,,,,,,,,,,
 369,sm,1,level-up,9,,,,,,,,,,
 369,sv,1,level-up,9,,,,,,,,,,
@@ -5684,11 +6036,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 369,xy,1,level-up,9,,,,,,,,,,
 369,za,1,level-up,,,,,,,,,,,
 369,zadlc,1,level-up,,,,,,,,,,,
+370,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 370,sv,1,level-up,9,,,,,,,,,,
 370,svdisk,1,level-up,9,,,,,,,,,,
 370,svmask,1,level-up,9,,,,,,,,,,
 370,za,1,level-up,,,,,,,,,,,
 370,zadlc,1,level-up,,,,,,,,,,,
+371,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 371,oras,1,level-up,9,,,,,,,,,,
 371,sm,1,level-up,9,,,,,,,,,,
 371,sv,1,level-up,9,,,,,,,,,,
@@ -5698,6 +6052,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 371,xy,1,level-up,9,,,,,,,,,,
 371,za,1,level-up,,,,,,,,,,,
 371,zadlc,1,level-up,,,,,,,,,,,
+372,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 372,oras,1,level-up,9,,,,,,,,,,
 372,sm,1,level-up,9,,,,,,,,,,
 372,sv,1,level-up,9,,,,,,,,,,
@@ -5707,6 +6062,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 372,xy,1,level-up,9,,,,,,,,,,
 372,za,1,level-up,,,,,,,,,,,
 372,zadlc,1,level-up,,,,,,,,,,,
+373,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 373,oras,1,level-up,9,,,,,,,,,,
 373,sm,1,level-up,9,,,,,,,,,,
 373,sv,1,level-up,9,,,,,,,,,,
@@ -5716,6 +6072,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 373,xy,1,level-up,9,,,,,,,,,,
 373,za,1,level-up,,,,,,,,,,,
 373,zadlc,1,level-up,,,,,,,,,,,
+374,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 374,oras,1,level-up,9,,,,,,,,,,
 374,sm,1,level-up,9,,,,,,,,,,
 374,sv,1,level-up,9,,,,,,,,,,
@@ -5725,6 +6082,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 374,xy,1,level-up,9,,,,,,,,,,
 374,za,1,level-up,,,,,,,,,,,
 374,zadlc,1,level-up,,,,,,,,,,,
+375,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 375,oras,1,level-up,9,,,,,,,,,,
 375,sm,1,level-up,9,,,,,,,,,,
 375,sv,1,level-up,9,,,,,,,,,,
@@ -5734,6 +6092,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 375,xy,1,level-up,9,,,,,,,,,,
 375,za,1,level-up,,,,,,,,,,,
 375,zadlc,1,level-up,,,,,,,,,,,
+376,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 376,oras,1,level-up,9,,,,,,,,,,
 376,sm,1,level-up,9,,,,,,,,,,
 376,sv,1,level-up,9,,,,,,,,,,
@@ -5743,6 +6102,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 376,xy,1,level-up,9,,,,,,,,,,
 376,za,1,level-up,,,,,,,,,,,
 376,zadlc,1,level-up,,,,,,,,,,,
+377,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 377,oras,1,level-up,12,,,,,,,,,,
 377,sm,1,level-up,12,,,,,,,,,,
 377,sv,1,level-up,12,,,,,,,,,,
@@ -5752,6 +6112,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 377,xy,1,level-up,12,,,,,,,,,,
 377,za,1,level-up,,,,,,,,,,,
 377,zadlc,1,level-up,,,,,,,,,,,
+378,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 378,oras,1,level-up,12,,,,,,,,,,
 378,sm,1,level-up,12,,,,,,,,,,
 378,sv,1,level-up,12,,,,,,,,,,
@@ -5761,6 +6122,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 378,xy,1,level-up,12,,,,,,,,,,
 378,za,1,level-up,,,,,,,,,,,
 378,zadlc,1,level-up,,,,,,,,,,,
+379,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 379,oras,1,level-up,12,,,,,,,,,,
 379,sm,1,level-up,12,,,,,,,,,,
 379,sv,1,level-up,12,,,,,,,,,,
@@ -5770,6 +6132,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 379,xy,1,level-up,12,,,,,,,,,,
 379,za,1,level-up,,,,,,,,,,,
 379,zadlc,1,level-up,,,,,,,,,,,
+380,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 380,oras,1,level-up,12,,,,,,,,,,
 380,sm,1,level-up,12,,,,,,,,,,
 380,sv,1,level-up,12,,,,,,,,,,
@@ -5779,11 +6142,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 380,xy,1,level-up,12,,,,,,,,,,
 380,za,1,level-up,,,,,,,,,,,
 380,zadlc,1,level-up,,,,,,,,,,,
+381,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 381,sv,1,level-up,12,,,,,,,,,,
 381,svdisk,1,level-up,12,,,,,,,,,,
 381,svmask,1,level-up,12,,,,,,,,,,
 381,za,1,level-up,,,,,,,,,,,
 381,zadlc,1,level-up,,,,,,,,,,,
+382,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 382,oras,1,level-up,12,,,,,,,,,,
 382,sm,1,level-up,12,,,,,,,,,,
 382,sv,1,level-up,12,,,,,,,,,,
@@ -5793,6 +6158,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 382,xy,1,level-up,12,,,,,,,,,,
 382,za,1,level-up,,,,,,,,,,,
 382,zadlc,1,level-up,,,,,,,,,,,
+383,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 383,oras,1,level-up,12,,,,,,,,,,
 383,sm,1,level-up,12,,,,,,,,,,
 383,sv,1,level-up,12,,,,,,,,,,
@@ -5802,6 +6168,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 383,xy,1,level-up,12,,,,,,,,,,
 383,za,1,level-up,,,,,,,,,,,
 383,zadlc,1,level-up,,,,,,,,,,,
+384,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 384,oras,1,level-up,12,,,,,,,,,,
 384,sm,1,level-up,12,,,,,,,,,,
 384,sv,1,level-up,12,,,,,,,,,,
@@ -5811,6 +6178,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 384,xy,1,level-up,12,,,,,,,,,,
 384,za,1,level-up,,,,,,,,,,,
 384,zadlc,1,level-up,,,,,,,,,,,
+385,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 385,oras,1,level-up,12,,,,,,,,,,
 385,sm,1,level-up,12,,,,,,,,,,
 385,sv,1,level-up,12,,,,,,,,,,
@@ -5820,6 +6188,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 385,xy,1,level-up,12,,,,,,,,,,
 385,za,1,level-up,,,,,,,,,,,
 385,zadlc,1,level-up,,,,,,,,,,,
+386,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 386,oras,1,level-up,12,,,,,,,,,,
 386,sm,1,level-up,12,,,,,,,,,,
 386,sv,1,level-up,12,,,,,,,,,,
@@ -5829,6 +6198,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 386,xy,1,level-up,12,,,,,,,,,,
 386,za,1,level-up,,,,,,,,,,,
 386,zadlc,1,level-up,,,,,,,,,,,
+387,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 387,oras,1,level-up,12,,,,,,,,,,
 387,sm,1,level-up,12,,,,,,,,,,
 387,sv,1,level-up,12,,,,,,,,,,
@@ -5838,6 +6208,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 387,xy,1,level-up,12,,,,,,,,,,
 387,za,1,level-up,,,,,,,,,,,
 387,zadlc,1,level-up,,,,,,,,,,,
+388,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 388,oras,1,level-up,12,,,,,,,,,,
 388,sm,1,level-up,12,,,,,,,,,,
 388,sv,1,level-up,12,,,,,,,,,,
@@ -5847,6 +6218,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 388,xy,1,level-up,12,,,,,,,,,,
 388,za,1,level-up,,,,,,,,,,,
 388,zadlc,1,level-up,,,,,,,,,,,
+389,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 389,oras,1,level-up,12,,,,,,,,,,
 389,sm,1,level-up,12,,,,,,,,,,
 389,sv,1,level-up,12,,,,,,,,,,
@@ -5856,11 +6228,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 389,xy,1,level-up,12,,,,,,,,,,
 389,za,1,level-up,,,,,,,,,,,
 389,zadlc,1,level-up,,,,,,,,,,,
+390,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 390,sv,1,level-up,12,,,,,,,,,,
 390,svdisk,1,level-up,12,,,,,,,,,,
 390,svmask,1,level-up,12,,,,,,,,,,
 390,za,1,level-up,,,,,,,,,,,
 390,zadlc,1,level-up,,,,,,,,,,,
+391,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 391,oras,1,level-up,12,,,,,,,,,,
 391,sm,1,level-up,12,,,,,,,,,,
 391,sv,1,level-up,12,,,,,,,,,,
@@ -5870,6 +6244,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 391,xy,1,level-up,12,,,,,,,,,,
 391,za,1,level-up,,,,,,,,,,,
 391,zadlc,1,level-up,,,,,,,,,,,
+392,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 392,oras,1,level-up,12,,,,,,,,,,
 392,sm,1,level-up,12,,,,,,,,,,
 392,sv,1,level-up,12,,,,,,,,,,
@@ -5879,6 +6254,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 392,xy,1,level-up,12,,,,,,,,,,
 392,za,1,level-up,,,,,,,,,,,
 392,zadlc,1,level-up,,,,,,,,,,,
+393,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 393,oras,1,level-up,12,,,,,,,,,,
 393,sm,1,level-up,12,,,,,,,,,,
 393,sv,1,level-up,12,,,,,,,,,,
@@ -5888,6 +6264,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 393,xy,1,level-up,12,,,,,,,,,,
 393,za,1,level-up,,,,,,,,,,,
 393,zadlc,1,level-up,,,,,,,,,,,
+394,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 394,oras,1,level-up,12,,,,,,,,,,
 394,sm,1,level-up,12,,,,,,,,,,
 394,sv,1,level-up,12,,,,,,,,,,
@@ -5897,6 +6274,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 394,xy,1,level-up,12,,,,,,,,,,
 394,za,1,level-up,,,,,,,,,,,
 394,zadlc,1,level-up,,,,,,,,,,,
+395,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 395,oras,1,level-up,12,,,,,,,,,,
 395,sm,1,level-up,12,,,,,,,,,,
 395,sv,1,level-up,12,,,,,,,,,,
@@ -5906,6 +6284,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 395,xy,1,level-up,12,,,,,,,,,,
 395,za,1,level-up,,,,,,,,,,,
 395,zadlc,1,level-up,,,,,,,,,,,
+396,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 396,oras,1,level-up,12,,,,,,,,,,
 396,sm,1,level-up,12,,,,,,,,,,
 396,sv,1,level-up,12,,,,,,,,,,
@@ -5915,6 +6294,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 396,xy,1,level-up,12,,,,,,,,,,
 396,za,1,level-up,,,,,,,,,,,
 396,zadlc,1,level-up,,,,,,,,,,,
+397,go,1,go-candy,,,,,,,,male,,,"{""candy"":50}"
 397,oras,1,level-up,35,,,,,,,,,,
 397,sm,1,level-up,35,,,,,,,,,,
 397,sv,1,level-up,35,,,,,,,,,,
@@ -5924,6 +6304,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 397,xy,1,level-up,35,,,,,,,,,,
 397,za,1,level-up,,,,,,,,,,,
 397,zadlc,1,level-up,,,,,,,,,,,
+398,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 398,oras,1,level-up,19,,,,,,,,,,
 398,sm,1,level-up,19,,,,,,,,,,
 398,sv,1,level-up,19,,,,,,,,,,
@@ -5933,6 +6314,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 398,xy,1,level-up,19,,,,,,,,,,
 398,za,1,level-up,,,,,,,,,,,
 398,zadlc,1,level-up,,,,,,,,,,,
+399,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 399,oras,1,level-up,19,,,,,,,,,,
 399,sm,1,level-up,19,,,,,,,,,,
 399,sv,1,level-up,19,,,,,,,,,,
@@ -5942,6 +6324,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 399,xy,1,level-up,19,,,,,,,,,,
 399,za,1,level-up,,,,,,,,,,,
 399,zadlc,1,level-up,,,,,,,,,,,
+400,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 400,oras,1,level-up,19,,,,,,,,,,
 400,sm,1,level-up,19,,,,,,,,,,
 400,sv,1,level-up,19,,,,,,,,,,
@@ -5951,6 +6334,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 400,xy,1,level-up,19,,,,,,,,,,
 400,za,1,level-up,,,,,,,,,,,
 400,zadlc,1,level-up,,,,,,,,,,,
+401,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 401,oras,1,level-up,19,,,,,,,,,,
 401,sm,1,level-up,19,,,,,,,,,,
 401,sv,1,level-up,19,,,,,,,,,,
@@ -5960,6 +6344,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 401,xy,1,level-up,19,,,,,,,,,,
 401,za,1,level-up,,,,,,,,,,,
 401,zadlc,1,level-up,,,,,,,,,,,
+402,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 402,oras,1,level-up,19,,,,,,,,,,
 402,sm,1,level-up,19,,,,,,,,,,
 402,sv,1,level-up,19,,,,,,,,,,
@@ -5977,6 +6362,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 403,e,1,trade,,,,,,,,,,,
 403,frlg,1,trade,,,,,,,,,,,
 403,frlgsw,1,trade,,,,,,,,,,,
+403,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""trade_free"":true}"
 403,gs,1,trade,,,,,,,,,,,
 403,hgss,1,trade,,,,,,,,,,,
 403,la,1,trade,,,,,,,,,,,
@@ -5995,6 +6381,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 403,y,1,trade,,,,,,,,,,,
 403,za,1,trade,,,,,,,,,,,
 403,zadlc,1,trade,,,,,,,,,,,
+404,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""quest"":[""FLORGES_EVOLUTION_QUEST""]}"
 404,oras,1,use-item,,107,,,,,,,,,
 404,sm,1,use-item,,107,,,,,,,,,
 404,sv,1,use-item,,107,,,,,,,,,
@@ -6004,6 +6391,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 404,xy,1,use-item,,107,,,,,,,,,
 404,za,1,use-item,,107,,,,,,,,,
 404,zadlc,1,use-item,,107,,,,,,,,,
+405,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""quest"":[""FLORGES_EVOLUTION_QUEST""]}"
 405,oras,1,use-item,,107,,,,,,,,,
 405,sm,1,use-item,,107,,,,,,,,,
 405,sv,1,use-item,,107,,,,,,,,,
@@ -6013,6 +6401,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 405,xy,1,use-item,,107,,,,,,,,,
 405,za,1,use-item,,107,,,,,,,,,
 405,zadlc,1,use-item,,107,,,,,,,,,
+406,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""quest"":[""FLORGES_EVOLUTION_QUEST""]}"
 406,oras,1,use-item,,107,,,,,,,,,
 406,sm,1,use-item,,107,,,,,,,,,
 406,sv,1,use-item,,107,,,,,,,,,
@@ -6022,6 +6411,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 406,xy,1,use-item,,107,,,,,,,,,
 406,za,1,use-item,,107,,,,,,,,,
 406,zadlc,1,use-item,,107,,,,,,,,,
+407,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""quest"":[""FLORGES_EVOLUTION_QUEST""]}"
 407,oras,1,use-item,,107,,,,,,,,,
 407,sm,1,use-item,,107,,,,,,,,,
 407,sv,1,use-item,,107,,,,,,,,,
@@ -6031,6 +6421,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 407,xy,1,use-item,,107,,,,,,,,,
 407,za,1,use-item,,107,,,,,,,,,
 407,zadlc,1,use-item,,107,,,,,,,,,
+408,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""quest"":[""FLORGES_EVOLUTION_QUEST""]}"
 408,oras,1,use-item,,107,,,,,,,,,
 408,sm,1,use-item,,107,,,,,,,,,
 408,sv,1,use-item,,107,,,,,,,,,
@@ -6040,6 +6431,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 408,xy,1,use-item,,107,,,,,,,,,
 408,za,1,use-item,,107,,,,,,,,,
 408,zadlc,1,use-item,,107,,,,,,,,,
+409,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 409,oras,1,level-up,32,,,,,,,,,,
 409,sm,1,level-up,32,,,,,,,,,,
 409,sv,1,level-up,32,,,,,,,,,,
@@ -6049,6 +6441,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 409,xy,1,level-up,32,,,,,,,,,,
 409,za,1,level-up,,,,,,,,,,,
 409,zadlc,1,level-up,,,,,,,,,,,
+410,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""quest"":[""PANCHAM_EVOLUTION_QUEST""]}"
 410,oras,1,level-up,32,,,,,,,,,,"{""party_type"":""dark""}"
 410,sm,1,level-up,32,,,,,,,,,,"{""party_type"":""dark""}"
 410,sw,1,level-up,32,,,,,,,,,,"{""party_type"":""dark""}"
@@ -6058,6 +6451,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 410,xy,1,level-up,32,,,,,,,,,,"{""party_type"":""dark""}"
 410,za,1,level-up,,,,,,,,,,,"{""party_type"":""dark""}"
 410,zadlc,1,level-up,,,,,,,,,,,"{""party_type"":""dark""}"
+411,go,1,go-candy,,,,,,,,male,,,"{""candy"":50}"
 411,oras,1,level-up,25,,,,,,,male,,,
 411,sm,1,level-up,25,,,,,,,male,,,
 411,sv,1,level-up,25,,,,,,,male,,,
@@ -6070,6 +6464,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 411,xy,1,level-up,25,,,,,,,male,,,
 411,za,1,level-up,,,,,,,,male,,,
 411,zadlc,1,level-up,,,,,,,,male,,,
+412,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
 412,oras,1,level-up,25,,,,,,,female,,,
 412,sm,1,level-up,25,,,,,,,female,,,
 412,sv,1,level-up,25,,,,,,,female,,,
@@ -6082,6 +6477,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 412,xy,1,level-up,25,,,,,,,female,,,
 412,za,1,level-up,,,,,,,,female,,,
 412,zadlc,1,level-up,,,,,,,,female,,,
+413,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 413,oras,1,level-up,35,,,,,,,,,,
 413,sm,1,level-up,35,,,,,,,,,,
 413,sw,1,level-up,35,,,,,,,,,,
@@ -6091,6 +6487,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 413,xy,1,level-up,35,,,,,,,,,,
 413,za,1,level-up,,,,,,,,,,,
 413,zadlc,1,level-up,,,,,,,,,,,
+414,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 414,oras,1,use-item,,108,,,,,,,,,
 414,sm,1,use-item,,108,,,,,,,,,
 414,sw,1,use-item,,108,,,,,,,,,
@@ -6100,6 +6497,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 414,xy,1,use-item,,108,,,,,,,,,
 414,za,1,use-item,,108,,,,,,,,,
 414,zadlc,1,use-item,,108,,,,,,,,,
+415,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""quest"":[""SPRITZEE_EVOLUTION_QUEST""]}"
 415,oras,1,trade,,,687,,,,,,,,
 415,sm,1,trade,,,687,,,,,,,,
 415,sw,1,trade,,,687,,,,,,,,
@@ -6109,6 +6507,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 415,xy,1,trade,,,687,,,,,,,,
 415,za,1,trade,,,687,,,,,,,,
 415,zadlc,1,trade,,,687,,,,,,,,
+416,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""quest"":[""SWIRLIX_EVOLUTION_QUEST""]}"
 416,oras,1,trade,,,686,,,,,,,,
 416,sm,1,trade,,,686,,,,,,,,
 416,sw,1,trade,,,686,,,,,,,,
@@ -6118,6 +6517,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 416,xy,1,trade,,,686,,,,,,,,
 416,za,1,trade,,,686,,,,,,,,
 416,zadlc,1,trade,,,686,,,,,,,,
+417,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""upside_down"":true}"
 417,oras,1,level-up,30,,,,,,,,,,"{""upside_down"":true}"
 417,sm,1,level-up,30,,,,,,,,,,"{""upside_down"":true}"
 417,sv,1,level-up,30,,,,,,,,,,"{""upside_down"":true}"
@@ -6130,6 +6530,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 417,xy,1,level-up,30,,,,,,,,,,"{""upside_down"":true}"
 417,za,1,level-up,,,,,,,,,,,"{""upside_down"":true}"
 417,zadlc,1,level-up,,,,,,,,,,,"{""upside_down"":true}"
+418,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 418,oras,1,level-up,39,,,,,,,,,,
 418,sm,1,level-up,39,,,,,,,,,,
 418,sw,1,level-up,39,,,,,,,,,,
@@ -6147,6 +6548,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 419,e,1,level-up,21,,,,,,,,,,
 419,frlg,1,level-up,21,,,,,,,,,,
 419,frlgsw,1,level-up,21,,,,,,,,,,
+419,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 419,gs,1,level-up,21,,,,,,,,,,
 419,hgss,1,level-up,21,,,,,,,,,,
 419,lgpe,1,level-up,21,,,,,,,,,,
@@ -6163,6 +6565,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 419,y,1,level-up,21,,,,,,,,,,
 419,za,1,level-up,,,,,,,,,,,
 419,zadlc,1,level-up,,,,,,,,,,,
+420,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 420,oras,1,level-up,48,,,,,,,,,,
 420,sm,1,level-up,48,,,,,,,,,,
 420,sv,1,level-up,48,,,,,,,,,,
@@ -6175,6 +6578,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 420,xy,1,level-up,48,,,,,,,,,,
 420,za,1,level-up,,,,,,,,,,,
 420,zadlc,1,level-up,,,,,,,,,,,
+421,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 421,oras,1,level-up,37,,,,,,,,,,
 421,sm,1,level-up,37,,,,,,,,,,
 421,sv,1,level-up,37,,,,,,,,,,
@@ -6187,6 +6591,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 421,xy,1,level-up,37,,,,,,,,,,
 421,za,1,level-up,,,,,,,,,,,
 421,zadlc,1,level-up,,,,,,,,,,,
+422,go,1,go-candy,,80,,,,,,,,,"{""candy"":50,""candy_purified"":45,""go_item"":""ITEM_SUN_STONE""}"
 422,oras,1,use-item,,80,,,,,,,,,
 422,sm,1,use-item,,80,,,,,,,,,
 422,sw,1,use-item,,80,,,,,,,,,
@@ -6196,6 +6601,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 422,xy,1,use-item,,80,,,,,,,,,
 422,za,1,use-item,,80,,,,,,,,,
 422,zadlc,1,use-item,,80,,,,,,,,,
+423,go,1,go-candy,,,,,,,day,,,,"{""candy"":50,""candy_purified"":45}"
 423,oras,1,level-up,39,,,,,,day,,,,
 423,sm,1,level-up,39,,,,,,day,,,,
 423,sw,1,level-up,39,,,,,,day,,,,
@@ -6205,6 +6611,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 423,xy,1,level-up,39,,,,,,day,,,,
 423,za,1,level-up,,,,,,,day,,,,
 423,zadlc,1,level-up,,,,,,,day,,,,
+424,go,1,go-candy,,,,,,,night,,,,"{""candy"":50,""candy_purified"":45}"
 424,oras,1,level-up,39,,,,,,night,,,,
 424,sm,1,level-up,39,,,,,,night,,,,
 424,sw,1,level-up,39,,,,,,night,,,,
@@ -6222,6 +6629,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 425,e,1,level-up,16,,,,,,,,,,
 425,frlg,1,level-up,16,,,,,,,,,,
 425,frlgsw,1,level-up,16,,,,,,,,,,
+425,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 425,gs,1,level-up,16,,,,,,,,,,
 425,hgss,1,level-up,16,,,,,,,,,,
 425,lgpe,1,level-up,16,,,,,,,,,,
@@ -6249,6 +6657,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 426,e,1,use-item,,85,,,,,,,,,
 426,frlg,1,use-item,,85,,,,,,,,,
 426,frlgsw,1,use-item,,85,,,,,,,,,
+426,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 426,gs,1,use-item,,85,,,,,,,,,
 426,hgss,1,use-item,,85,,,,,,,,,
 426,lgpe,1,use-item,,85,,,,,,,,,
@@ -6265,6 +6674,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 426,y,1,use-item,,85,,,,,,,,,
 426,za,1,use-item,,85,,,,,,,,,
 426,zadlc,1,use-item,,85,,,,,,,,,
+427,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 427,oras,1,level-up,40,,,,,,,,,,
 427,sm,1,level-up,40,,,,,,,,,,
 427,sv,1,level-up,40,,,,,,,,,,
@@ -6278,6 +6688,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 427,za,1,level-up,,,,,,,,,,,
 427,zadlc,1,level-up,,,,,,,,,,,
 428,la,1,level-up,,,,,,,,,,,
+429,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""lure"":""ITEM_TROY_DISK_RAINY""}"
 429,oras,1,level-up,50,,,,,,,,,,
 429,sm,1,level-up,50,,,,,,,,,,"{""overworld_rain"":true}"
 429,sv,1,level-up,50,,,,,,,,,,"{""overworld_rain"":true}"
@@ -6290,12 +6701,14 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 429,xy,1,level-up,50,,,,,,,,,,
 429,za,1,level-up,,,,,,,,,,,"{""overworld_rain"":true}"
 429,zadlc,1,level-up,,,,,,,,,,,"{""overworld_rain"":true}"
+430,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""lure"":""ITEM_TROY_DISK_RAINY""}"
 430,la,1,level-up,,,,,,,,,,,"{""overworld_rain"":true}"
 430,sv,1,level-up,50,,,,,,,,,,"{""overworld_rain"":true}"
 430,svdisk,1,level-up,50,,,,,,,,,,"{""overworld_rain"":true}"
 430,svmask,1,level-up,50,,,,,,,,,,"{""overworld_rain"":true}"
 430,za,1,level-up,,,,,,,,,,,"{""overworld_rain"":true}"
 430,zadlc,1,level-up,,,,,,,,,,,"{""overworld_rain"":true}"
+431,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""candy_purified"":180,""trade_free"":true}"
 431,oras,1,trade,,,,,,,,,,,
 431,sm,1,trade,,,,,,,,,,,
 431,sv,1,trade,,,,,,,,,,,
@@ -6308,6 +6721,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 431,xy,1,trade,,,,,,,,,,,
 431,za,1,trade,,,,,,,,,,,
 431,zadlc,1,trade,,,,,,,,,,,
+432,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""trade_free"":true}"
 432,oras,1,trade,,,,,,,,,,,
 432,sm,1,trade,,,,,,,,,,,
 432,sw,1,trade,,,,,,,,,,,
@@ -6317,6 +6731,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 432,xy,1,trade,,,,,,,,,,,
 432,za,1,trade,,,,,,,,,,,
 432,zadlc,1,trade,,,,,,,,,,,
+433,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""trade_free"":true}"
 433,oras,1,trade,,,,,,,,,,,
 433,sm,1,trade,,,,,,,,,,,
 433,sw,1,trade,,,,,,,,,,,
@@ -6326,6 +6741,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 433,xy,1,trade,,,,,,,,,,,
 433,za,1,trade,,,,,,,,,,,
 433,zadlc,1,trade,,,,,,,,,,,
+434,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""trade_free"":true}"
 434,oras,1,trade,,,,,,,,,,,
 434,sm,1,trade,,,,,,,,,,,
 434,sw,1,trade,,,,,,,,,,,
@@ -6335,6 +6751,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 434,xy,1,trade,,,,,,,,,,,
 434,za,1,trade,,,,,,,,,,,
 434,zadlc,1,trade,,,,,,,,,,,
+435,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""trade_free"":true}"
 435,oras,1,trade,,,,,,,,,,,
 435,sm,1,trade,,,,,,,,,,,
 435,sw,1,trade,,,,,,,,,,,
@@ -6344,6 +6761,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 435,xy,1,trade,,,,,,,,,,,
 435,za,1,trade,,,,,,,,,,,
 435,zadlc,1,trade,,,,,,,,,,,
+436,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 436,oras,1,level-up,37,,,,,,,,,,
 436,sm,1,level-up,37,,,,,,,,,,
 436,sv,1,level-up,37,,,,,,,,,,
@@ -6357,6 +6775,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 436,za,1,level-up,,,,,,,,,,,
 436,zadlc,1,level-up,,,,,,,,,,,
 437,la,1,level-up,,,,,,,,,,,
+438,go,1,go-candy,,,,,,,,,,,"{""candy"":400,""candy_purified"":360}"
 438,oras,1,level-up,48,,,,,,,,,,
 438,sm,1,level-up,48,,,,,,,,,,
 438,sv,1,level-up,48,,,,,,,,,,
@@ -6377,6 +6796,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 439,e,1,level-up,30,,,,,,,,,,
 439,frlg,1,level-up,30,,,,,,,,,,
 439,frlgsw,1,level-up,30,,,,,,,,,,
+439,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 439,gs,1,level-up,30,,,,,,,,,,
 439,hgss,1,level-up,30,,,,,,,,,,
 439,la,1,level-up,,,,,,,,,,,
@@ -6395,6 +6815,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 439,usum,1,level-up,30,,,,,,,,,,
 439,xy,1,level-up,30,,,,,,,,,,
 439,y,1,level-up,30,,,,,,,,,,
+440,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 440,la,1,level-up,,,,,,,,,,,
 440,sm,1,level-up,17,,,,,,,,,,
 440,sv,1,level-up,17,,,,,,,,,,
@@ -6404,6 +6825,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 440,swcrown,1,level-up,17,,,,,,,,,,
 440,swisle,1,level-up,17,,,,,,,,,,
 440,usum,1,level-up,17,,,,,,,,,,
+441,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 441,sm,1,level-up,34,,,,,,,,,,
 441,sv,1,level-up,34,,,,,,,,,,
 441,svdisk,1,level-up,34,,,,,,,,,,
@@ -6413,6 +6835,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 441,swisle,1,level-up,34,,,,,,,,,,
 441,usum,1,level-up,34,,,,,,,,,,
 442,la,1,level-up,,,,,,,,,,,
+443,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 443,sm,1,level-up,17,,,,,,,,,,
 443,sv,1,level-up,17,,,,,,,,,,
 443,svdisk,1,level-up,17,,,,,,,,,,
@@ -6421,6 +6844,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 443,swcrown,1,level-up,17,,,,,,,,,,
 443,swisle,1,level-up,17,,,,,,,,,,
 443,usum,1,level-up,17,,,,,,,,,,
+444,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 444,sm,1,level-up,34,,,,,,,,,,
 444,sv,1,level-up,34,,,,,,,,,,
 444,svdisk,1,level-up,34,,,,,,,,,,
@@ -6429,6 +6853,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 444,swcrown,1,level-up,34,,,,,,,,,,
 444,swisle,1,level-up,34,,,,,,,,,,
 444,usum,1,level-up,34,,,,,,,,,,
+445,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 445,sm,1,level-up,17,,,,,,,,,,
 445,sv,1,level-up,17,,,,,,,,,,
 445,svdisk,1,level-up,17,,,,,,,,,,
@@ -6437,6 +6862,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 445,swcrown,1,level-up,17,,,,,,,,,,
 445,swisle,1,level-up,17,,,,,,,,,,
 445,usum,1,level-up,17,,,,,,,,,,
+446,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 446,sm,1,level-up,34,,,,,,,,,,
 446,sv,1,level-up,34,,,,,,,,,,
 446,svdisk,1,level-up,34,,,,,,,,,,
@@ -6445,21 +6871,25 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 446,swcrown,1,level-up,34,,,,,,,,,,
 446,swisle,1,level-up,34,,,,,,,,,,
 446,usum,1,level-up,34,,,,,,,,,,
+447,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 447,sm,1,level-up,14,,,,,,,,,,
 447,sv,1,level-up,14,,,,,,,,,,
 447,svdisk,1,level-up,14,,,,,,,,,,
 447,svmask,1,level-up,14,,,,,,,,,,
 447,usum,1,level-up,14,,,,,,,,,,
+448,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 448,sm,1,level-up,28,,,,,,,,,,
 448,sv,1,level-up,28,,,,,,,,,,
 448,svdisk,1,level-up,28,,,,,,,,,,
 448,svmask,1,level-up,28,,,,,,,,,,
 448,usum,1,level-up,28,,,,,,,,,,
+449,go,1,go-candy,,,,,,,day,,,,"{""candy"":50}"
 449,sm,1,level-up,20,,,,,,day,,,,
 449,sv,1,level-up,20,,,,,,day,,,,
 449,svdisk,1,level-up,20,,,,,,day,,,,
 449,svmask,1,level-up,20,,,,,,day,,,,
 449,usum,1,level-up,20,,,,,,day,,,,
+450,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 450,sm,1,level-up,20,,,,,,,,,,
 450,sv,1,level-up,20,,,,,,,,,,
 450,svdisk,1,level-up,20,,,,,,,,,,
@@ -6468,6 +6898,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 450,swcrown,1,level-up,20,,,,,,,,,,
 450,swisle,1,level-up,20,,,,,,,,,,
 450,usum,1,level-up,20,,,,,,,,,,
+451,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""lure"":""ITEM_TROY_DISK_MAGNETIC""}"
 451,sm,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 451,sv,1,use-item,,83,,,,,,,,,
 451,svdisk,1,use-item,,83,,,,,,,,,
@@ -6476,6 +6907,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 451,swcrown,1,use-item,,83,,,,,,,,,
 451,swisle,1,use-item,,83,,,,,,,,,
 451,usum,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
+452,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""lure"":""ITEM_TROY_DISK_GLACIAL""}"
 452,sm,1,level-up,,,,,,,,,,,"{""location"":""mount-lanakila""}"
 452,sv,1,use-item,,885,,,,,,,,,
 452,sv,2,level-up,,,,,,,,,,,"{""location"":""mount-lanakila""}"
@@ -6496,6 +6928,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 453,e,1,level-up,25,,,,,,,,,,
 453,frlg,1,level-up,25,,,,,,,,,,
 453,frlgsw,1,level-up,25,,,,,,,,,,
+453,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 453,gs,1,level-up,25,,,,,,,,,,
 453,hgss,1,level-up,25,,,,,,,,,,
 453,la,1,level-up,,,,,,,,,,,
@@ -6511,12 +6944,14 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 453,usum,1,level-up,25,,,,,,,,,,
 453,xy,1,level-up,25,,,,,,,,,,
 453,y,1,level-up,25,,,,,,,,,,
+454,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 454,lgpe,1,level-up,25,,,,,,,,,,
 454,sm,1,level-up,25,,,,,,,,,,
 454,sv,1,level-up,25,,,,,,,,,,
 454,svdisk,1,level-up,25,,,,,,,,,,
 454,svmask,1,level-up,25,,,,,,,,,,
 454,usum,1,level-up,25,,,,,,,,,,
+455,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 455,sm,1,level-up,25,,,,,,,,,,
 455,sv,1,level-up,25,,,,,,,,,,
 455,svdisk,1,level-up,25,,,,,,,,,,
@@ -6525,6 +6960,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 455,swcrown,1,level-up,25,,,,,,,,,,
 455,swisle,1,level-up,25,,,,,,,,,,
 455,usum,1,level-up,25,,,,,,,,,,
+456,go,1,go-candy,,,,,,,day,,,,"{""candy"":50,""priority"":10}"
 456,sm,1,level-up,25,,,,,,day,,,,"{""version"":32}"
 456,sv,1,level-up,25,,,,,,day,,,,
 456,svdisk,1,level-up,25,,,,,,day,,,,
@@ -6533,6 +6969,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 456,swcrown,1,level-up,25,,,,,,day,,,,
 456,swisle,1,level-up,25,,,,,,day,,,,
 456,usum,1,level-up,25,,,,,,day,,,,"{""version"":32}"
+457,go,1,go-candy,,,,,,,night,,,,"{""candy"":50,""priority"":10}"
 457,sm,1,level-up,25,,,,,,night,,,,"{""version"":33}"
 457,sv,1,level-up,25,,,,,,night,,,,
 457,svdisk,1,level-up,25,,,,,,night,,,,
@@ -6541,6 +6978,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 457,swcrown,1,level-up,25,,,,,,night,,,,
 457,swisle,1,level-up,25,,,,,,night,,,,
 457,usum,1,level-up,25,,,,,,night,,,,"{""version"":33}"
+458,go,1,go-candy,,,,,,,dusk,,,,"{""candy"":50,""priority"":10}"
 458,sv,1,level-up,25,,,,,,dusk,,,,
 458,svdisk,1,level-up,25,,,,,,dusk,,,,
 458,svmask,1,level-up,25,,,,,,dusk,,,,
@@ -6548,6 +6986,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 458,swcrown,1,level-up,25,,,,,,dusk,,,,
 458,swisle,1,level-up,25,,,,,,dusk,,,,
 458,usum,1,level-up,25,,,,,,dusk,,,,
+459,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 459,sm,1,level-up,38,,,,,,,,,,
 459,sv,1,level-up,38,,,,,,,,,,
 459,svdisk,1,level-up,38,,,,,,,,,,
@@ -6556,6 +6995,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 459,swcrown,1,level-up,38,,,,,,,,,,
 459,swisle,1,level-up,38,,,,,,,,,,
 459,usum,1,level-up,38,,,,,,,,,,
+460,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 460,sm,1,level-up,30,,,,,,,,,,
 460,sv,1,level-up,30,,,,,,,,,,
 460,svdisk,1,level-up,30,,,,,,,,,,
@@ -6572,6 +7012,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 461,e,1,trade,,,,,,,,,,,
 461,frlg,1,trade,,,,,,,,,,,
 461,frlgsw,1,trade,,,,,,,,,,,
+461,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""trade_free"":true}"
 461,gs,1,trade,,,,,,,,,,,
 461,hgss,1,trade,,,,,,,,,,,
 461,la,1,trade,,,,,,,,,,,
@@ -6588,12 +7029,14 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 461,usum,1,trade,,,,,,,,,,,
 461,xy,1,trade,,,,,,,,,,,
 461,y,1,trade,,,,,,,,,,,
+462,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""trade_free"":true}"
 462,lgpe,1,trade,,,,,,,,,,,
 462,sm,1,trade,,,,,,,,,,,
 462,sv,1,trade,,,,,,,,,,,
 462,svdisk,1,trade,,,,,,,,,,,
 462,svmask,1,trade,,,,,,,,,,,
 462,usum,1,trade,,,,,,,,,,,
+463,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 463,sm,1,level-up,22,,,,,,,,,,
 463,sv,1,level-up,22,,,,,,,,,,
 463,svdisk,1,level-up,22,,,,,,,,,,
@@ -6602,6 +7045,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 463,swcrown,1,level-up,22,,,,,,,,,,
 463,swisle,1,level-up,22,,,,,,,,,,
 463,usum,1,level-up,22,,,,,,,,,,
+464,go,1,go-candy,,,,,,,day,,,,"{""candy"":50,""candy_purified"":45}"
 464,sm,1,level-up,34,,,,,,day,,,,
 464,sv,1,level-up,34,,,,,,day,,,,
 464,svdisk,1,level-up,34,,,,,,day,,,,
@@ -6610,11 +7054,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 464,swcrown,1,level-up,34,,,,,,day,,,,
 464,swisle,1,level-up,34,,,,,,day,,,,
 464,usum,1,level-up,34,,,,,,day,,,,
+465,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 465,sm,1,level-up,24,,,,,,,,,,
 465,sw,1,level-up,24,,,,,,,,,,
 465,swcrown,1,level-up,24,,,,,,,,,,
 465,swisle,1,level-up,24,,,,,,,,,,
 465,usum,1,level-up,24,,,,,,,,,,
+466,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
 466,sm,1,level-up,33,,,,,,,female,,,
 466,sv,1,level-up,33,,,,,,,female,,,
 466,svdisk,1,level-up,33,,,,,,,female,,,
@@ -6623,11 +7069,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 466,swcrown,1,level-up,33,,,,,,,female,,,
 466,swisle,1,level-up,33,,,,,,,female,,,
 466,usum,1,level-up,33,,,,,,,female,,,
+467,go,1,go-candy,,,,,,,,,,,"{""candy"":400,""candy_purified"":360}"
 467,sm,1,level-up,27,,,,,,,,,,
 467,sw,1,level-up,27,,,,,,,,,,
 467,swcrown,1,level-up,27,,,,,,,,,,
 467,swisle,1,level-up,27,,,,,,,,,,
 467,usum,1,level-up,27,,,,,,,,,,
+468,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 468,sm,1,level-up,18,,,,,,,,,,
 468,sv,1,level-up,18,,,,,,,,,,
 468,svdisk,1,level-up,18,,,,,,,,,,
@@ -6636,6 +7084,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 468,swcrown,1,level-up,18,,,,,,,,,,
 468,swisle,1,level-up,18,,,,,,,,,,
 468,usum,1,level-up,18,,,,,,,,,,
+469,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 469,sm,1,level-up,,,,23,,,,,,,
 469,sv,1,level-up,,,,23,,,,,,,
 469,svdisk,1,level-up,,,,23,,,,,,,
@@ -6644,6 +7093,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 469,swcrown,1,level-up,,,,23,,,,,,,
 469,swisle,1,level-up,,,,23,,,,,,,
 469,usum,1,level-up,,,,23,,,,,,,
+470,go,1,go-candy,,,,,,,,,,,"{""candy"":400,""candy_purified"":360}"
 470,sm,1,level-up,30,,,,,,,,,,
 470,sw,1,level-up,30,,,,,,,,,,
 470,swcrown,1,level-up,30,,,,,,,,,,
@@ -6651,6 +7101,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 470,usum,1,level-up,30,,,,,,,,,,
 470,za,1,level-up,,,,,,,,,,,
 470,zadlc,1,level-up,,,,,,,,,,,
+471,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 471,sm,1,level-up,42,,,,,,,,,,
 471,sv,1,level-up,42,,,,,,,,,,
 471,svdisk,1,level-up,42,,,,,,,,,,
@@ -6669,6 +7120,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 472,e,1,level-up,40,,,,,,,,,,
 472,frlg,1,level-up,40,,,,,,,,,,
 472,frlgsw,1,level-up,40,,,,,,,,,,
+472,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 472,gs,1,level-up,40,,,,,,,,,,
 472,hgss,1,level-up,40,,,,,,,,,,
 472,la,1,level-up,,,,,,,,,,,
@@ -6684,14 +7136,17 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 472,usum,1,level-up,40,,,,,,,,,,
 472,xy,1,level-up,40,,,,,,,,,,
 472,y,1,level-up,40,,,,,,,,,,
+473,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 473,sw,1,level-up,40,,,,,,,,,,
 473,swcrown,1,level-up,40,,,,,,,,,,
 473,swisle,1,level-up,40,,,,,,,,,,
+474,go,1,go-candy,,,,,,,,,,,"{""candy"":200}"
 474,sm,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 474,sw,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 474,swcrown,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 474,swisle,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
 474,usum,1,level-up,,,,,,,,,,,"{""high_friendship"":true}"
+475,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 475,sm,1,level-up,35,,,,,,,,,,
 475,sv,1,level-up,35,,,,,,,,,,
 475,svdisk,1,level-up,35,,,,,,,,,,
@@ -6700,6 +7155,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 475,swcrown,1,level-up,35,,,,,,,,,,
 475,swisle,1,level-up,35,,,,,,,,,,
 475,usum,1,level-up,35,,,,,,,,,,
+476,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 476,sm,1,level-up,45,,,,,,,,,,
 476,sv,1,level-up,45,,,,,,,,,,
 476,svdisk,1,level-up,45,,,,,,,,,,
@@ -6708,6 +7164,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 476,swcrown,1,level-up,45,,,,,,,,,,
 476,swisle,1,level-up,45,,,,,,,,,,
 476,usum,1,level-up,45,,,,,,,,,,
+477,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 477,sm,1,level-up,43,,,,,,,,,,
 477,sv,1,level-up,43,,,,,,,,,,
 477,svdisk,1,level-up,43,,,,,,,,,,
@@ -6724,6 +7181,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 478,e,1,trade,,,198,,,,,,,,
 478,frlg,1,trade,,,198,,,,,,,,
 478,frlgsw,1,trade,,,198,,,,,,,,
+478,go,1,go-candy,,198,,,,,,,,,"{""candy"":50,""candy_purified"":45,""go_item"":""ITEM_KINGS_ROCK""}"
 478,gs,1,trade,,,,,,,,,,,
 478,hgss,1,trade,,,198,,,,,,,,
 478,oras,1,trade,,,198,,,,,,,,
@@ -6748,6 +7206,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 479,e,1,level-up,37,,,,,,,,,,
 479,frlg,1,level-up,37,,,,,,,,,,
 479,frlgsw,1,level-up,37,,,,,,,,,,
+479,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 479,gs,1,level-up,37,,,,,,,,,,
 479,hgss,1,level-up,37,,,,,,,,,,
 479,lgpe,1,level-up,37,,,,,,,,,,
@@ -6767,6 +7226,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 479,y,1,level-up,37,,,,,,,,,,
 479,za,1,level-up,,,,,,,,,,,
 479,zadlc,1,level-up,,,,,,,,,,,
+480,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""priority"":1,""quest"":[""SLOWKING_G_EVOLUTION_QUEST""]}"
 480,sv,1,use-item,,1643,,,,,,,,,
 480,svdisk,1,use-item,,1643,,,,,,,,,
 480,svmask,1,use-item,,1643,,,,,,,,,
@@ -6775,6 +7235,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 480,swisle,1,use-item,,1643,,,,,,,,,
 480,za,1,use-item,,1643,,,,,,,,,
 480,zadlc,1,use-item,,1643,,,,,,,,,
+481,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""priority"":1,""quest"":[""SLOWBRO_G_EVOLUTION_QUEST""]}"
 481,sv,1,use-item,,1633,,,,,,,,,
 481,svdisk,1,use-item,,1633,,,,,,,,,
 481,svmask,1,use-item,,1633,,,,,,,,,
@@ -6783,6 +7244,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 481,swisle,1,use-item,,1633,,,,,,,,,
 481,za,1,use-item,,1633,,,,,,,,,
 481,zadlc,1,use-item,,1633,,,,,,,,,
+482,go,1,go-candy,,,,,,,day,,,,"{""candy"":100,""priority"":10}"
 482,sm,1,level-up,53,,,,,,,,,,"{""version"":32}"
 482,sv,1,level-up,53,,,,,,,,,,"{""version"":50}"
 482,svdisk,1,level-up,53,,,,,,,,,,"{""version"":50}"
@@ -6791,6 +7253,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 482,swcrown,1,level-up,53,,,,,,,,,,"{""version"":44}"
 482,swisle,1,level-up,53,,,,,,,,,,"{""version"":44}"
 482,usum,1,level-up,53,,,,,,,,,,"{""version"":32}"
+483,go,1,go-candy,,,,,,,night,,,,"{""candy"":100,""priority"":10}"
 483,sm,1,level-up,53,,,,,,,,,,"{""version"":33}"
 483,sv,1,level-up,53,,,,,,,,,,"{""version"":51}"
 483,svdisk,1,level-up,53,,,,,,,,,,"{""version"":51}"
@@ -6807,6 +7270,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 484,e,1,level-up,36,,,,,,,,,,
 484,frlg,1,level-up,36,,,,,,,,,,
 484,frlgsw,1,level-up,36,,,,,,,,,,
+484,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 484,gs,1,level-up,36,,,,,,,,,,
 484,hgss,1,level-up,36,,,,,,,,,,
 484,lgpe,1,level-up,36,,,,,,,,,,
@@ -6826,6 +7290,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 484,y,1,level-up,36,,,,,,,,,,
 484,za,1,level-up,,,,,,,,,,,
 484,zadlc,1,level-up,,,,,,,,,,,
+485,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""quest"":[""NAGANADEL_EVOLUTION_QUEST""]}"
 485,sw,1,level-up,,,,406,,,,,,,
 485,swcrown,1,level-up,,,,406,,,,,,,
 485,swisle,1,level-up,,,,406,,,,,,,
@@ -6838,6 +7303,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 486,e,1,level-up,30,,,,,,,,,,
 486,frlg,1,level-up,30,,,,,,,,,,
 486,frlgsw,1,level-up,30,,,,,,,,,,
+486,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 486,gs,1,level-up,30,,,,,,,,,,
 486,hgss,1,level-up,30,,,,,,,,,,
 486,la,1,level-up,,,,,,,,,,,
@@ -6856,42 +7322,49 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 486,usum,1,level-up,30,,,,,,,,,,
 486,xy,1,level-up,30,,,,,,,,,,
 486,y,1,level-up,30,,,,,,,,,,
+487,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 487,sv,1,level-up,16,,,,,,,,,,
 487,svdisk,1,level-up,16,,,,,,,,,,
 487,svmask,1,level-up,16,,,,,,,,,,
 487,sw,1,level-up,16,,,,,,,,,,
 487,swcrown,1,level-up,16,,,,,,,,,,
 487,swisle,1,level-up,16,,,,,,,,,,
+488,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 488,sv,1,level-up,35,,,,,,,,,,
 488,svdisk,1,level-up,35,,,,,,,,,,
 488,svmask,1,level-up,35,,,,,,,,,,
 488,sw,1,level-up,35,,,,,,,,,,
 488,swcrown,1,level-up,35,,,,,,,,,,
 488,swisle,1,level-up,35,,,,,,,,,,
+489,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 489,sv,1,level-up,16,,,,,,,,,,
 489,svdisk,1,level-up,16,,,,,,,,,,
 489,svmask,1,level-up,16,,,,,,,,,,
 489,sw,1,level-up,16,,,,,,,,,,
 489,swcrown,1,level-up,16,,,,,,,,,,
 489,swisle,1,level-up,16,,,,,,,,,,
+490,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 490,sv,1,level-up,35,,,,,,,,,,
 490,svdisk,1,level-up,35,,,,,,,,,,
 490,svmask,1,level-up,35,,,,,,,,,,
 490,sw,1,level-up,35,,,,,,,,,,
 490,swcrown,1,level-up,35,,,,,,,,,,
 490,swisle,1,level-up,35,,,,,,,,,,
+491,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 491,sv,1,level-up,16,,,,,,,,,,
 491,svdisk,1,level-up,16,,,,,,,,,,
 491,svmask,1,level-up,16,,,,,,,,,,
 491,sw,1,level-up,16,,,,,,,,,,
 491,swcrown,1,level-up,16,,,,,,,,,,
 491,swisle,1,level-up,16,,,,,,,,,,
+492,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 492,sv,1,level-up,35,,,,,,,,,,
 492,svdisk,1,level-up,35,,,,,,,,,,
 492,svmask,1,level-up,35,,,,,,,,,,
 492,sw,1,level-up,35,,,,,,,,,,
 492,swcrown,1,level-up,35,,,,,,,,,,
 492,swisle,1,level-up,35,,,,,,,,,,
+493,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 493,sv,1,level-up,24,,,,,,,,,,
 493,svdisk,1,level-up,24,,,,,,,,,,
 493,svmask,1,level-up,24,,,,,,,,,,
@@ -6903,6 +7376,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 494,bdsp,2,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 494,bw,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 494,dp,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
+494,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""lure"":""ITEM_TROY_DISK_MAGNETIC""}"
 494,hgss,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 494,la,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 494,la,2,use-item,,83,,,,,,,,,
@@ -6917,6 +7391,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 494,swisle,1,use-item,,83,,,,,,,,,
 494,usum,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
 494,xy,1,level-up,,,,,,,,,,,"{""location"":""magnetic-field""}"
+495,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 495,sv,1,level-up,18,,,,,,,,,,
 495,svdisk,1,level-up,18,,,,,,,,,,
 495,svmask,1,level-up,18,,,,,,,,,,
@@ -6925,6 +7400,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 495,swisle,1,level-up,18,,,,,,,,,,
 495,za,1,level-up,,,,,,,,,,,
 495,zadlc,1,level-up,,,,,,,,,,,
+496,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90}"
 496,sv,1,level-up,38,,,,,,,,,,
 496,svdisk,1,level-up,38,,,,,,,,,,
 496,svmask,1,level-up,38,,,,,,,,,,
@@ -6933,43 +7409,53 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 496,swisle,1,level-up,38,,,,,,,,,,
 496,za,1,level-up,,,,,,,,,,,
 496,zadlc,1,level-up,,,,,,,,,,,
+497,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 497,sw,1,level-up,10,,,,,,,,,,
 497,swcrown,1,level-up,10,,,,,,,,,,
 497,swisle,1,level-up,10,,,,,,,,,,
+498,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 498,sw,1,level-up,30,,,,,,,,,,
 498,swcrown,1,level-up,30,,,,,,,,,,
 498,swisle,1,level-up,30,,,,,,,,,,
+499,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 499,sw,1,level-up,18,,,,,,,,,,
 499,swcrown,1,level-up,18,,,,,,,,,,
 499,swisle,1,level-up,18,,,,,,,,,,
 499,za,1,level-up,,,,,,,,,,,
 499,zadlc,1,level-up,,,,,,,,,,,
+500,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 500,sw,1,level-up,20,,,,,,,,,,
 500,swcrown,1,level-up,20,,,,,,,,,,
 500,swisle,1,level-up,20,,,,,,,,,,
+501,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45,""quest"":[""SIRFETCHD_EVOLUTION_QUEST""]}"
 501,sw,1,three-critical-hits,,,,,,,,,,,
 501,swcrown,1,three-critical-hits,,,,,,,,,,,
 501,swisle,1,three-critical-hits,,,,,,,,,,,
 501,za,1,three-critical-hits,,,,,,,,,,,
 501,zadlc,1,three-critical-hits,,,,,,,,,,,
+502,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 502,sw,1,level-up,24,,,,,,,,,,
 502,swcrown,1,level-up,24,,,,,,,,,,
 502,swisle,1,level-up,24,,,,,,,,,,
+503,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 503,sv,1,level-up,22,,,,,,,,,,
 503,svdisk,1,level-up,22,,,,,,,,,,
 503,svmask,1,level-up,22,,,,,,,,,,
 503,sw,1,level-up,22,,,,,,,,,,
 503,swcrown,1,level-up,22,,,,,,,,,,
 503,swisle,1,level-up,22,,,,,,,,,,
+504,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 504,sw,1,level-up,25,,,,,,,,,,
 504,swcrown,1,level-up,25,,,,,,,,,,
 504,swisle,1,level-up,25,,,,,,,,,,
+505,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 505,sv,1,level-up,18,,,,,,,,,,
 505,svdisk,1,level-up,18,,,,,,,,,,
 505,svmask,1,level-up,18,,,,,,,,,,
 505,sw,1,level-up,18,,,,,,,,,,
 505,swcrown,1,level-up,18,,,,,,,,,,
 505,swisle,1,level-up,18,,,,,,,,,,
+506,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 506,sv,1,level-up,34,,,,,,,,,,
 506,svdisk,1,level-up,34,,,,,,,,,,
 506,svmask,1,level-up,34,,,,,,,,,,
@@ -6984,6 +7470,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 507,e,1,level-up,31,,,,,,,,,,
 507,frlg,1,level-up,31,,,,,,,,,,
 507,frlgsw,1,level-up,31,,,,,,,,,,
+507,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 507,gs,1,level-up,31,,,,,,,,,,
 507,hgss,1,level-up,31,,,,,,,,,,
 507,lgpe,1,level-up,31,,,,,,,,,,
@@ -6998,33 +7485,39 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 507,usum,1,level-up,31,,,,,,,,,,
 507,xy,1,level-up,31,,,,,,,,,,
 507,y,1,level-up,31,,,,,,,,,,
+508,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""go_item"":""ITEM_OTHER_EVOLUTION_STONE_MAPLE_C"",""go_item_cost"":20}"
 508,sv,1,use-item,,2109,,,,,,,,,
 508,svdisk,1,use-item,,2109,,,,,,,,,
 508,svmask,1,use-item,,2109,,,,,,,,,
+509,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""go_item"":""ITEM_OTHER_EVOLUTION_STONE_MAPLE_B"",""go_item_cost"":20}"
 509,sv,1,use-item,,1175,,,,,,,,,
 509,svdisk,1,use-item,,1175,,,,,,,,,
 509,svmask,1,use-item,,1175,,,,,,,,,
 509,sw,1,use-item,,1175,,,,,,,,,
 509,swcrown,1,use-item,,1175,,,,,,,,,
 509,swisle,1,use-item,,1175,,,,,,,,,
+510,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""go_item"":""ITEM_OTHER_EVOLUTION_STONE_MAPLE_A"",""go_item_cost"":20}"
 510,sv,1,use-item,,1174,,,,,,,,,
 510,svdisk,1,use-item,,1174,,,,,,,,,
 510,svmask,1,use-item,,1174,,,,,,,,,
 510,sw,1,use-item,,1174,,,,,,,,,
 510,swcrown,1,use-item,,1174,,,,,,,,,
 510,swisle,1,use-item,,1174,,,,,,,,,
+511,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 511,sv,1,level-up,36,,,,,,,,,,
 511,svdisk,1,level-up,36,,,,,,,,,,
 511,svmask,1,level-up,36,,,,,,,,,,
 511,sw,1,level-up,36,,,,,,,,,,
 511,swcrown,1,level-up,36,,,,,,,,,,
 511,swisle,1,level-up,36,,,,,,,,,,
+512,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 512,sv,1,level-up,26,,,,,,,,,,
 512,svdisk,1,level-up,26,,,,,,,,,,
 512,svmask,1,level-up,26,,,,,,,,,,
 512,sw,1,level-up,26,,,,,,,,,,
 512,swcrown,1,level-up,26,,,,,,,,,,
 512,swisle,1,level-up,26,,,,,,,,,,
+513,go,1,go-candy,,,,,,,,,,,"{""candy"":400}"
 513,sv,1,level-up,30,,,,,,,,,,"{""nature"":""amped""}"
 513,svdisk,1,level-up,30,,,,,,,,,,"{""nature"":""amped""}"
 513,svmask,1,level-up,30,,,,,,,,,,"{""nature"":""amped""}"
@@ -7033,6 +7526,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 513,swisle,1,level-up,30,,,,,,,,,,"{""nature"":""amped""}"
 513,za,1,level-up,,,,,,,,,,,"{""nature"":""amped""}"
 513,zadlc,1,level-up,,,,,,,,,,,"{""nature"":""amped""}"
+514,go,1,go-candy,,,,,,,,,,,"{""candy"":400}"
 514,sv,1,level-up,30,,,,,,,,,,"{""nature"":""low-key""}"
 514,svdisk,1,level-up,30,,,,,,,,,,"{""nature"":""low-key""}"
 514,svmask,1,level-up,30,,,,,,,,,,"{""nature"":""low-key""}"
@@ -7041,38 +7535,45 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 514,swisle,1,level-up,30,,,,,,,,,,"{""nature"":""low-key""}"
 514,za,1,level-up,,,,,,,,,,,"{""nature"":""low-key""}"
 514,zadlc,1,level-up,,,,,,,,,,,"{""nature"":""low-key""}"
+515,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 515,sw,1,level-up,28,,,,,,,,,,
 515,swcrown,1,level-up,28,,,,,,,,,,
 515,swisle,1,level-up,28,,,,,,,,,,
+516,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 516,sw,1,level-up,,,,269,,,,,,,
 516,swcrown,1,level-up,,,,269,,,,,,,
 516,swisle,1,level-up,,,,269,,,,,,,
 516,za,1,level-up,,,,269,,,,,,,
 516,zadlc,1,level-up,,,,269,,,,,,,
+517,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 517,sv,1,use-item,,1311,,,,,,,,,
 517,svdisk,1,use-item,,1311,,,,,,,,,
 517,svmask,1,use-item,,1311,,,,,,,,,
 517,sw,1,use-item,,1311,,,,,,,,,
 517,swcrown,1,use-item,,1311,,,,,,,,,
 517,swisle,1,use-item,,1311,,,,,,,,,
+518,go,1,go-candy,,,,,,,,,,,"{""candy"":400}"
 518,sv,1,use-item,,1312,,,,,,,,,
 518,svdisk,1,use-item,,1312,,,,,,,,,
 518,svmask,1,use-item,,1312,,,,,,,,,
 518,sw,1,use-item,,1312,,,,,,,,,
 518,swcrown,1,use-item,,1312,,,,,,,,,
 518,swisle,1,use-item,,1312,,,,,,,,,
+519,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 519,sv,1,level-up,32,,,,,,,,,,
 519,svdisk,1,level-up,32,,,,,,,,,,
 519,svmask,1,level-up,32,,,,,,,,,,
 519,sw,1,level-up,32,,,,,,,,,,
 519,swcrown,1,level-up,32,,,,,,,,,,
 519,swisle,1,level-up,32,,,,,,,,,,
+520,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 520,sv,1,level-up,42,,,,,,,,,,
 520,svdisk,1,level-up,42,,,,,,,,,,
 520,svmask,1,level-up,42,,,,,,,,,,
 520,sw,1,level-up,42,,,,,,,,,,
 520,swcrown,1,level-up,42,,,,,,,,,,
 520,swisle,1,level-up,42,,,,,,,,,,
+521,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 521,sv,1,level-up,32,,,,,,,,,,
 521,svdisk,1,level-up,32,,,,,,,,,,
 521,svmask,1,level-up,32,,,,,,,,,,
@@ -7087,6 +7588,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 522,e,1,level-up,34,,,,,,,,,,
 522,frlg,1,level-up,34,,,,,,,,,,
 522,frlgsw,1,level-up,34,,,,,,,,,,
+522,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 522,gs,1,level-up,34,,,,,,,,,,
 522,hgss,1,level-up,34,,,,,,,,,,
 522,lgpe,1,level-up,34,,,,,,,,,,
@@ -7101,12 +7603,14 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 522,usum,1,level-up,34,,,,,,,,,,
 522,xy,1,level-up,34,,,,,,,,,,
 522,y,1,level-up,34,,,,,,,,,,
+523,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 523,sv,1,level-up,42,,,,,,,,,,
 523,svdisk,1,level-up,42,,,,,,,,,,
 523,svmask,1,level-up,42,,,,,,,,,,
 523,sw,1,level-up,42,,,,,,,,,,
 523,swcrown,1,level-up,42,,,,,,,,,,
 523,swisle,1,level-up,42,,,,,,,,,,
+524,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 524,sv,1,spin,,,,,,,,,,,"{""spin"":0}"
 524,svdisk,1,spin,,,,,,,,,,,"{""spin"":0}"
 524,svmask,1,spin,,,,,,,,,,,"{""spin"":0}"
@@ -7161,12 +7665,14 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 532,sw,1,spin,,,,,,,,,,,"{""spin"":0}"
 532,swcrown,1,spin,,,,,,,,,,,"{""spin"":0}"
 532,swisle,1,spin,,,,,,,,,,,"{""spin"":0}"
+533,go,1,go-candy,,,,,,,night,,,,"{""candy"":400,""quest"":[""SNOM_FROSMOTH_EVOLUTION_QUEST""]}"
 533,sv,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 533,svdisk,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 533,svmask,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 533,sw,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 533,swcrown,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
 533,swisle,1,level-up,,,,,,,night,,,,"{""high_friendship"":true}"
+534,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 534,sv,1,level-up,34,,,,,,,,,,
 534,svdisk,1,level-up,34,,,,,,,,,,
 534,svmask,1,level-up,34,,,,,,,,,,
@@ -7181,6 +7687,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 535,e,1,level-up,38,,,,,,,,,,
 535,frlg,1,level-up,38,,,,,,,,,,
 535,frlgsw,1,level-up,38,,,,,,,,,,
+535,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 535,gs,1,level-up,38,,,,,,,,,,
 535,hgss,1,level-up,38,,,,,,,,,,
 535,lgpe,1,level-up,38,,,,,,,,,,
@@ -7195,6 +7702,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 535,usum,1,level-up,38,,,,,,,,,,
 535,xy,1,level-up,38,,,,,,,,,,
 535,y,1,level-up,38,,,,,,,,,,
+536,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 536,lgpe,1,level-up,38,,,,,,,,,,
 536,sm,1,level-up,38,,,,,,,,,,
 536,sv,1,level-up,38,,,,,,,,,,
@@ -7204,18 +7712,21 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 537,sv,1,use-item,,2232,,,,,,,,,
 537,svdisk,1,use-item,,2232,,,,,,,,,
 537,svmask,1,use-item,,2232,,,,,,,,,
+538,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 538,sv,1,level-up,50,,,,,,,,,,
 538,svdisk,1,level-up,50,,,,,,,,,,
 538,svmask,1,level-up,50,,,,,,,,,,
 538,sw,1,level-up,50,,,,,,,,,,
 538,swcrown,1,level-up,50,,,,,,,,,,
 538,swisle,1,level-up,50,,,,,,,,,,
+539,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 539,sv,1,level-up,60,,,,,,,,,,
 539,svdisk,1,level-up,60,,,,,,,,,,
 539,svmask,1,level-up,60,,,,,,,,,,
 539,sw,1,level-up,60,,,,,,,,,,
 539,swcrown,1,level-up,60,,,,,,,,,,
 539,swisle,1,level-up,60,,,,,,,,,,
+540,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""priority"":1,""quest"":[""KUBFU_SINGLE_STRIKE_EVOLUTION_QUEST""]}"
 540,sv,1,tower,,,,,,,,,,,"{""tower"":""darkness""}"
 540,sv,2,use-item,,1675,,,,,,,,,
 540,svdisk,1,tower,,,,,,,,,,,"{""tower"":""darkness""}"
@@ -7225,6 +7736,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 540,sw,1,tower,,,,,,,,,,,"{""tower"":""darkness""}"
 540,swcrown,1,tower,,,,,,,,,,,"{""tower"":""darkness""}"
 540,swisle,1,tower,,,,,,,,,,,"{""tower"":""darkness""}"
+541,go,1,go-candy,,,,,,,,,,,"{""candy"":200,""priority"":1,""quest"":[""KUBFU_RAPID_STRIKE_EVOLUTION_QUEST""]}"
 541,sv,1,tower,,,,,,,,,,,"{""tower"":""waters""}"
 541,sv,2,use-item,,1676,,,,,,,,,
 541,svdisk,1,tower,,,,,,,,,,,"{""tower"":""waters""}"
@@ -7242,6 +7754,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 542,e,1,use-item,,84,,,,,,,,,
 542,frlg,1,use-item,,84,,,,,,,,,
 542,frlgsw,1,use-item,,84,,,,,,,,,
+542,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 542,gs,1,use-item,,84,,,,,,,,,
 542,hgss,1,use-item,,84,,,,,,,,,
 542,lgpe,1,use-item,,84,,,,,,,,,
@@ -7259,33 +7772,43 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 542,usum,1,use-item,,84,,,,,,,,,
 542,xy,1,use-item,,84,,,,,,,,,
 542,y,1,use-item,,84,,,,,,,,,
+543,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 543,sv,1,level-up,16,,,,,,,,,,
 543,svdisk,1,level-up,16,,,,,,,,,,
 543,svmask,1,level-up,16,,,,,,,,,,
+544,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 544,sv,1,level-up,36,,,,,,,,,,
 544,svdisk,1,level-up,36,,,,,,,,,,
 544,svmask,1,level-up,36,,,,,,,,,,
+545,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 545,sv,1,level-up,16,,,,,,,,,,
 545,svdisk,1,level-up,16,,,,,,,,,,
 545,svmask,1,level-up,16,,,,,,,,,,
+546,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 546,sv,1,level-up,36,,,,,,,,,,
 546,svdisk,1,level-up,36,,,,,,,,,,
 546,svmask,1,level-up,36,,,,,,,,,,
+547,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 547,sv,1,level-up,16,,,,,,,,,,
 547,svdisk,1,level-up,16,,,,,,,,,,
 547,svmask,1,level-up,16,,,,,,,,,,
+548,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 548,sv,1,level-up,36,,,,,,,,,,
 548,svdisk,1,level-up,36,,,,,,,,,,
 548,svmask,1,level-up,36,,,,,,,,,,
+549,go,1,go-candy,,,,,,,,male,,,"{""candy"":50}"
 549,sv,1,level-up,18,,,,,,,male,,,
 549,svdisk,1,level-up,18,,,,,,,male,,,
 549,svmask,1,level-up,18,,,,,,,male,,,
+550,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
 550,sv,1,level-up,18,,,,,,,female,,,
 550,svdisk,1,level-up,18,,,,,,,female,,,
 550,svmask,1,level-up,18,,,,,,,female,,,
+551,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 551,sv,1,level-up,15,,,,,,,,,,
 551,svdisk,1,level-up,15,,,,,,,,,,
 551,svmask,1,level-up,15,,,,,,,,,,
+552,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 552,sv,1,level-up,24,,,,,,,,,,
 552,svdisk,1,level-up,24,,,,,,,,,,
 552,svmask,1,level-up,24,,,,,,,,,,
@@ -7297,6 +7820,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 553,e,1,level-up,25,,,,,,,,,,
 553,frlg,1,level-up,25,,,,,,,,,,
 553,frlgsw,1,level-up,25,,,,,,,,,,
+553,go,1,go-candy,,,,,,,,,,,"{""candy"":25,""candy_purified"":22}"
 553,gs,1,level-up,25,,,,,,,,,,
 553,hgss,1,level-up,25,,,,,,,,,,
 553,la,1,level-up,,,,,,,,,,,
@@ -7317,26 +7841,33 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 553,y,1,level-up,25,,,,,,,,,,
 553,za,1,level-up,,,,,,,,,,,
 553,zadlc,1,level-up,,,,,,,,,,,
+554,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 554,sv,1,level-up,18,,,,,,,,,,
 554,svdisk,1,level-up,18,,,,,,,,,,
 554,svmask,1,level-up,18,,,,,,,,,,
+555,go,1,go-candy,,,,,,,,,,,"{""buddy_km"":25.0,""candy"":100,""quest"":[""PAWMOT_EVOLUTION_QUEST""]}"
 555,sv,1,walk,,,,,,,,,,,"{""steps"":1000}"
 555,svdisk,1,walk,,,,,,,,,,,"{""steps"":1000}"
 555,svmask,1,walk,,,,,,,,,,,"{""steps"":1000}"
+556,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""likelihood_weight"":99}"
 556,sv,1,level-up,25,,,,,,,,,,"{""in_battle"":true,""personality"":""ec%100!=0""}"
 556,svdisk,1,level-up,25,,,,,,,,,,"{""in_battle"":true,""personality"":""ec%100!=0""}"
 556,svmask,1,level-up,25,,,,,,,,,,"{""in_battle"":true,""personality"":""ec%100!=0""}"
+557,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""likelihood_weight"":1}"
 557,sv,1,level-up,25,,,,,,,,,,"{""in_battle"":true,""personality"":""ec%100==0""}"
 557,svdisk,1,level-up,25,,,,,,,,,,"{""in_battle"":true,""personality"":""ec%100==0""}"
 557,svmask,1,level-up,25,,,,,,,,,,"{""in_battle"":true,""personality"":""ec%100==0""}"
+558,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 558,sv,1,level-up,26,,,,,,,,,,
 558,svdisk,1,level-up,26,,,,,,,,,,
 558,svmask,1,level-up,26,,,,,,,,,,
 558,za,1,level-up,,,,,,,,,,,
 558,zadlc,1,level-up,,,,,,,,,,,
+559,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 559,sv,1,level-up,25,,,,,,,,,,
 559,svdisk,1,level-up,25,,,,,,,,,,
 559,svmask,1,level-up,25,,,,,,,,,,
+560,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 560,sv,1,level-up,35,,,,,,,,,,
 560,svdisk,1,level-up,35,,,,,,,,,,
 560,svmask,1,level-up,35,,,,,,,,,,
@@ -7348,6 +7879,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 561,e,1,trade,,,,,,,,,,,
 561,frlg,1,trade,,,,,,,,,,,
 561,frlgsw,1,trade,,,,,,,,,,,
+561,go,1,go-candy,,,,,,,,,,,"{""candy"":100,""candy_purified"":90,""trade_free"":true}"
 561,gs,1,trade,,,,,,,,,,,
 561,hgss,1,trade,,,,,,,,,,,
 561,la,1,trade,,,,,,,,,,,
@@ -7369,45 +7901,55 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 561,y,1,trade,,,,,,,,,,,
 561,za,1,trade,,,,,,,,,,,
 561,zadlc,1,trade,,,,,,,,,,,
+562,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 562,sv,1,level-up,24,,,,,,,,,,
 562,svdisk,1,level-up,24,,,,,,,,,,
 562,svmask,1,level-up,24,,,,,,,,,,
 562,za,1,level-up,,,,,,,,,,,
 562,zadlc,1,level-up,,,,,,,,,,,
+563,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 563,sv,1,level-up,38,,,,,,,,,,
 563,svdisk,1,level-up,38,,,,,,,,,,
 563,svmask,1,level-up,38,,,,,,,,,,
 563,za,1,level-up,,,,,,,,,,,
 563,zadlc,1,level-up,,,,,,,,,,,
+564,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""priority"":1,""quest"":[""CHARCADET_ARMAROUGE_EVOLUTION_QUEST""]}"
 564,sv,1,use-item,,2045,,,,,,,,,
 564,svdisk,1,use-item,,2045,,,,,,,,,
 564,svmask,1,use-item,,2045,,,,,,,,,
 564,za,1,use-item,,2045,,,,,,,,,
 564,zadlc,1,use-item,,2045,,,,,,,,,
+565,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""priority"":1,""quest"":[""CHARCADET_CERULEDGE_EVOLUTION_QUEST""]}"
 565,sv,1,use-item,,1677,,,,,,,,,
 565,svdisk,1,use-item,,1677,,,,,,,,,
 565,svmask,1,use-item,,1677,,,,,,,,,
 565,za,1,use-item,,1677,,,,,,,,,
 565,zadlc,1,use-item,,1677,,,,,,,,,
+566,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 566,sv,1,use-item,,83,,,,,,,,,
 566,svdisk,1,use-item,,83,,,,,,,,,
 566,svmask,1,use-item,,83,,,,,,,,,
+567,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 567,sv,1,level-up,25,,,,,,,,,,
 567,svdisk,1,level-up,25,,,,,,,,,,
 567,svmask,1,level-up,25,,,,,,,,,,
+568,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 568,sv,1,level-up,30,,,,,,,,,,
 568,svdisk,1,level-up,30,,,,,,,,,,
 568,svmask,1,level-up,30,,,,,,,,,,
 568,za,1,level-up,,,,,,,,,,,
 568,zadlc,1,level-up,,,,,,,,,,,
+569,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 569,sv,1,level-up,28,,,,,,,,,,
 569,svdisk,1,level-up,28,,,,,,,,,,
 569,svmask,1,level-up,28,,,,,,,,,,
 569,za,1,level-up,,,,,,,,,,,
 569,zadlc,1,level-up,,,,,,,,,,,
+570,go,1,go-candy,,,,,,,,,,,"{""buddy_km"":20.0,""candy"":50,""quest"":[""BRAMBLEGHAST_EVOLUTION_QUEST""]}"
 570,sv,1,walk,,,,,,,,,,,"{""steps"":1000}"
 570,svdisk,1,walk,,,,,,,,,,,"{""steps"":1000}"
 570,svmask,1,walk,,,,,,,,,,,"{""steps"":1000}"
+571,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 571,sv,1,level-up,30,,,,,,,,,,
 571,svdisk,1,level-up,30,,,,,,,,,,
 571,svmask,1,level-up,30,,,,,,,,,,
@@ -7419,6 +7961,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 572,e,1,trade,,,210,,,,,,,,
 572,frlg,1,trade,,,210,,,,,,,,
 572,frlgsw,1,trade,,,210,,,,,,,,
+572,go,1,go-candy,,210,,,,,,,,,"{""candy"":50,""candy_purified"":45,""go_item"":""ITEM_METAL_COAT""}"
 572,gs,1,trade,,,,,,,,,,,
 572,hgss,1,trade,,,210,,,,,,,,
 572,la,1,use-item,,210,,,,,,,,,
@@ -7433,22 +7976,27 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 572,xy,1,trade,,,210,,,,,,,,
 572,za,1,trade,,,210,,,,,,,,
 572,zadlc,1,trade,,,210,,,,,,,,
+573,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 573,sv,1,use-item,,82,,,,,,,,,
 573,svdisk,1,use-item,,82,,,,,,,,,
 573,svmask,1,use-item,,82,,,,,,,,,
 573,za,1,use-item,,82,,,,,,,,,
 573,zadlc,1,use-item,,82,,,,,,,,,
+574,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 574,sv,1,walk,,,,,,,,,,,"{""steps"":1000}"
 574,svdisk,1,walk,,,,,,,,,,,"{""steps"":1000}"
 574,svmask,1,walk,,,,,,,,,,,"{""steps"":1000}"
+575,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 575,sv,1,level-up,35,,,,,,,,,,
 575,svdisk,1,level-up,35,,,,,,,,,,
 575,svmask,1,level-up,35,,,,,,,,,,
+576,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 576,sv,1,level-up,24,,,,,,,,,,
 576,svdisk,1,level-up,24,,,,,,,,,,
 576,svmask,1,level-up,24,,,,,,,,,,
 576,za,1,level-up,,,,,,,,,,,
 576,zadlc,1,level-up,,,,,,,,,,,
+577,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 577,sv,1,level-up,38,,,,,,,,,,
 577,svdisk,1,level-up,38,,,,,,,,,,
 577,svmask,1,level-up,38,,,,,,,,,,
@@ -7462,6 +8010,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 578,e,1,level-up,26,,,,,,,,,,
 578,frlg,1,level-up,26,,,,,,,,,,
 578,frlgsw,1,level-up,26,,,,,,,,,,
+578,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 578,gs,1,level-up,26,,,,,,,,,,
 578,hgss,1,level-up,26,,,,,,,,,,
 578,lgpe,1,level-up,26,,,,,,,,,,
@@ -7476,25 +8025,31 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 578,usum,1,level-up,26,,,,,,,,,,
 578,xy,1,level-up,26,,,,,,,,,,
 578,y,1,level-up,26,,,,,,,,,,
+579,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 579,sv,1,level-up,26,,,,,,,,,,
 579,svdisk,1,level-up,26,,,,,,,,,,
 579,svmask,1,level-up,26,,,,,,,,,,
+580,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 580,sv,1,level-up,38,,,,,,,,,,"{""location"":""union-circle""}"
 580,svdisk,1,level-up,38,,,,,,,,,,"{""location"":""union-circle""}"
 580,svmask,1,level-up,38,,,,,,,,,,"{""location"":""union-circle""}"
+581,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 581,sv,1,level-up,40,,,,,,,,,,
 581,svdisk,1,level-up,40,,,,,,,,,,
 581,svmask,1,level-up,40,,,,,,,,,,
+582,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 582,sv,1,level-up,35,,,,,,,,,,
 582,svdisk,1,level-up,35,,,,,,,,,,
 582,svmask,1,level-up,35,,,,,,,,,,
 582,za,1,level-up,,,,,,,,,,,
 582,zadlc,1,level-up,,,,,,,,,,,
+583,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 583,sv,1,level-up,30,,,,,,night,,,,
 583,svdisk,1,level-up,30,,,,,,night,,,,
 583,svmask,1,level-up,30,,,,,,night,,,,
 583,za,1,level-up,,,,,,,night,,,,
 583,zadlc,1,level-up,,,,,,,night,,,,
+584,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
 584,sv,1,use-item,,885,,,,,,,,,
 584,svdisk,1,use-item,,885,,,,,,,,,
 584,svmask,1,use-item,,885,,,,,,,,,
@@ -7506,6 +8061,7 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 585,e,1,level-up,28,,,,,,,,,,
 585,frlg,1,level-up,28,,,,,,,,,,
 585,frlgsw,1,level-up,28,,,,,,,,,,
+585,go,1,go-candy,,,,,,,,,,,"{""candy"":50,""candy_purified"":45}"
 585,gs,1,level-up,28,,,,,,,,,,
 585,hgss,1,level-up,28,,,,,,,,,,
 585,lgpe,1,level-up,28,,,,,,,,,,
@@ -7520,11 +8076,13 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 585,usum,1,level-up,28,,,,,,,,,,
 585,xy,1,level-up,28,,,,,,,,,,
 585,y,1,level-up,28,,,,,,,,,,
+586,go,1,go-candy,,,,,,,,,,,"{""candy"":25}"
 586,sv,1,level-up,35,,,,,,,,,,
 586,svdisk,1,level-up,35,,,,,,,,,,
 586,svmask,1,level-up,35,,,,,,,,,,
 586,za,1,level-up,,,,,,,,,,,
 586,zadlc,1,level-up,,,,,,,,,,,
+587,go,1,go-candy,,,,,,,,,,,"{""candy"":100}"
 587,sv,1,level-up,54,,,,,,,,,,
 587,svdisk,1,level-up,54,,,,,,,,,,
 587,svmask,1,level-up,54,,,,,,,,,,
@@ -7535,8 +8093,17 @@ evolution_id,game_id,variant,trigger,min_level,item_id,held_item_id,known_move_i
 588,svmask,1,level-up,,,,,,,,,,,"{""collect"":999}"
 588,za,1,level-up,,,,,,,,,,,"{""collect"":999}"
 588,zadlc,1,level-up,,,,,,,,,,,"{""collect"":999}"
+589,go,1,go-candy,,,,,,,,,,,"{""go_item"":""ITEM_OTHER_EVOLUTION_STONE_A"",""go_item_cost"":999}"
 589,sv,1,level-up,,,,,,,,,,,"{""collect"":999}"
 589,svdisk,1,level-up,,,,,,,,,,,"{""collect"":999}"
 589,svmask,1,level-up,,,,,,,,,,,"{""collect"":999}"
 589,za,1,level-up,,,,,,,,,,,"{""collect"":999}"
 589,zadlc,1,level-up,,,,,,,,,,,"{""collect"":999}"
+590,go,1,go-candy,,,,,,,,male,,,"{""candy"":50}"
+591,go,1,go-candy,,,,,,,,male,,,"{""candy"":50}"
+592,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
+593,go,1,go-candy,,,,,,,,,,,"{""candy"":50}"
+594,go,1,go-candy,,,,,,,,female,,,"{""candy"":50}"
+595,go,1,go-candy,,,,,,,,,,,"{""go_item"":""ITEM_BEANS"",""go_item_cost"":200}"
+596,go,1,go-candy,,,,,,,,,,,"{""go_item"":""ITEM_BEANS"",""go_item_cost"":50}"
+597,go,1,go-candy,,,,,,,,,,,"{""candy"":400}"

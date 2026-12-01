@@ -588,3 +588,11 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 1506,evolution,[98],*,71,"[""23"",""24""]",1
 1507,evolution,[99],*,71,"[""231"",""232""]",1
 1508,evolution,[9],*,71,"[""102"",""103-alola""]",1
+594812,evolution,[590],*,1064,"{""form"":null,""from"":""V0412_POKEMON_BURMY_SANDY"",""to"":""MOTHIM""}",1
+594813,evolution,[591],*,1064,"{""form"":null,""from"":""V0412_POKEMON_BURMY_TRASH"",""to"":""MOTHIM""}",1
+594814,evolution,[592],*,1064,"{""form"":""CHERRIM_SUNNY"",""from"":""V0420_POKEMON_CHERUBI_NORMAL"",""to"":""CHERRIM""}",1
+594815,evolution,[593],*,1064,"{""form"":""JELLICENT_FEMALE"",""from"":""V0592_POKEMON_FRILLISH_FEMALE"",""to"":""JELLICENT""}",1
+594816,evolution,[594],*,1064,"{""form"":""PYROAR_FEMALE"",""from"":""V0667_POKEMON_LITLEO_NORMAL"",""to"":""PYROAR""}",1
+594817,evolution,[595],*,1064,"{""form"":""ZYGARDE_COMPLETE"",""from"":""V0718_POKEMON_ZYGARDE_FIFTY_PERCENT"",""to"":""ZYGARDE""}",1
+594818,evolution,[596],*,1064,"{""form"":""ZYGARDE_FIFTY_PERCENT"",""from"":""V0718_POKEMON_ZYGARDE_TEN_PERCENT"",""to"":""ZYGARDE""}",1
+594819,evolution,[597],*,1064,"{""form"":""MELMETAL_NORMAL"",""from"":""V0808_POKEMON_MELTAN_NORMAL"",""to"":""MELMETAL""}",1
