@@ -15,6 +15,7 @@ Photo du GAME_MASTER du **2026-11-30** (miroir alexelgt, relu sur le miroir Poke
 | go_move_stats | 350 |
 | go_pokemon | 1394 |
 | go_power_up_cost | 98 |
+| go_release | 3548 |
 | go_setting | 16 |
 | go_trade_cost | 24 |
 | raid_tier | 13 |
@@ -297,6 +298,70 @@ Les tables des jeux principaux (type_chart 1/2/6) ne sont pas encore remplies : 
 - **IV minimum contestés** : combats Dynamax (Pokémon GO Wiki 10, Bulbapedia ne liste aucun plancher), Super Méga-Raids (11 contre aucun), récompenses de Ligue de combat (10 contre aucun), échange entre simples amis (Bulbapedia seul). Rien de publié ; un troisième avis réglerait la question.
 - **Chance d'obtenir un chanceux selon l'âge du Pokémon** : Bulbapedia 5 / 10 / 25 / 75 %, Pokémon GO Wiki 5 / 10 / 15 / 20 %. Seuls les 5 % de la première année sont publiés.
 - **Échange chanceux** : Serebii dit 10/10/10, Bulbapedia et le Pokémon GO Wiki 12/12/12 : 12 retenu (majority).
-- **Sous-lot 4b-2** (sorties, formes présentes dans GO, chromatiques datés, Obscur / Purifié disponibles, release_status) : pas dans cette release.
 - **Échangeable / transférable et legacy** : déjà publiés au lot 4a (GAME_MASTER ; legacy confirmé par Bulbapedia ET le Pokémon GO Wiki).
+
+# Lot 4b-2 : sorties GO, chromatiques, Obscur et Purifié
+
+Le GAME_MASTER a des gabarits pour des espèces pas encore sorties (Phione, Arceus…) : il ne décide pas du `release_status`. Une forme n'est publiée que si deux sources au moins (Bulbapedia, Pokémon GO Wiki, Poképédia ; Serebii vote la présence) s'accordent sur « sorti » ou « pas sorti ». Une date n'est inscrite que si deux sources donnent le même jour ; sinon `released_on` reste vide et l'écart est ouvert.
+
+`go_release` : 3548 lignes.
+
+| variante | lignes | dont datées | sorties sans date | pas encore sorties |
+|---|---|---|---|---|
+| mega | 64 | 62 | 2 | 0 |
+| normal | 1152 | 1126 | 26 | 0 |
+| purified | 484 | 482 | 2 | 0 |
+| shadow | 484 | 482 | 2 | 0 |
+| shadow-shiny | 182 | 0 | 182 | 0 |
+| shiny | 1182 | 1049 | 133 | 0 |
+
+## Chromatiques face au Pokédex
+
+Formes chromatiques sorties : pokedata 1182, Pokédex (champ `sh`, méthodes d'obtention) 1063. Communes : 950.
+Seulement dans le Pokédex (113) : 3-female, 3-gmax, 6-gmax, 9-gmax, 12-female, 12-gmax, 19-female, 20-female, 25-female, 25-gmax, 26-female, 41-female, 42-female, 44-female, 45-female, 52-gmax, 64-female, 65-female, 68-gmax, 84-female, 85-female, 94-gmax, 97-female, 99-gmax, 111-female, 112-female, 118-female, 119-female, 123-female, 129-female, 130-female, 131-gmax, 133-female, 143-gmax, 154-female, 165-female, 166-female, 178-female, 185-female, 186-female, 190-female, 194-female, 195-female, 198-female, 202-female, 203-female, 207-female, 208-female, 212-female, 214-female, 215-female, 217-female, 221-female, 224-female, 229-female, 232-female, 255-female, 256-female, 257-female, 267-female, 269-female, 272-female, 274-female, 275-female, 307-female, 308-female, 315-female, 316-female, 317-female, 322-female, 323-female, 332-female, 350-female, 369-female, 396-female, 397-female, 398-female, 399-female, 400-female, 401-female ….
+Seulement dans pokedata (232) : 52-galar, 58-hisui, 59-hisui, 77-galar, 78-galar, 79-galar, 80-galar, 83-galar, 100-hisui, 101-hisui, 110-galar, 122-galar, 128-paldea-aqua-breed, 128-paldea-blaze-breed, 128-paldea-combat-breed, 144-galar, 145-galar, 146-galar, 157-hisui, 194-paldea, 199-galar, 201-b, 201-c, 201-d, 201-e, 201-exclamation, 201-f, 201-g, 201-h, 201-i, 201-j, 201-k, 201-l, 201-m, 201-n, 201-o, 201-p, 201-q, 201-question, 201-r, 201-s, 201-t, 201-u, 201-v, 201-w, 201-x, 201-y, 201-z, 211-hisui, 215-hisui, 222-galar, 263-galar, 264-galar, 351-rainy, 351-snowy, 351-sunny, 386-attack, 386-defense, 386-speed, 412-sandy, 412-trash, 413-sandy, 413-trash, 421-sunshine, 422-east, 423-east, 479-wash, 483-origin, 484-origin, 487-origin, 492-sky, 503-hisui, 549-hisui, 550-blue-striped, 550-white-striped, 554-galar, 555-galar-standard, 562-galar, 585-autumn, 585-summer ….
+Le Pokédex recopie souvent le bloc chromatique sur des Méga, Gigamax ou formes de sexe sans gabarit propre. pokedata ne date un chromatique que si deux wikis donnent le même jour (1049 dates retenues, 133 sortis sans date).
+
+## Obscur face au Pokédex
+
+Formes Obscures sorties : pokedata 484, Pokédex (shadow.json, 484 formes, deux sources déjà exigées). Communes : 484. Dates différentes sur les formes communes : 25.
+- 23 : 2020-07-09 (Pokédex 2020-06-10)
+- 24 : 2020-07-09 (Pokédex 2020-06-10)
+- 29 : 2020-07-10 (Pokédex 2020-02-03)
+- 30 : 2020-07-10 (Pokédex 2020-06-10)
+- 31 : 2020-07-10 (Pokédex 2020-06-10)
+- 32 : 2020-07-10 (Pokédex 2020-06-10)
+- 33 : 2020-07-10 (Pokédex 2020-06-10)
+- 34 : 2020-07-10 (Pokédex 2020-06-10)
+- 66 : 2020-07-10 (Pokédex 2020-06-10)
+- 67 : 2020-07-10 (Pokédex 2020-06-10)
+- 68 : 2020-07-10 (Pokédex 2020-06-10)
+- 109 : 2020-07-09 (Pokédex 2020-06-10)
+- 110 : 2020-07-09 (Pokédex 2020-06-10)
+- 144 : 2019-11-07 (Pokédex 2019-11-05)
+- 150 : 2020-07-26 (Pokédex 2020-06-26)
+- 200 : 2020-02-03 (Pokédex 2019-11-07)
+- 204 : 2020-07-10 (Pokédex 2020-06-10)
+- 205 : 2020-07-10 (Pokédex 2020-06-10)
+- 207 : 2020-07-10 (Pokédex 2020-06-10)
+- 213 : 2020-07-10 (Pokédex 2020-06-10)
+- 245 : 2020-07-10 (Pokédex 2020-06-10)
+- 429 : 2020-02-03 (Pokédex 2019-11-07)
+- 434 : 2020-07-10 (Pokédex 2020-06-10)
+- 435 : 2020-07-10 (Pokédex 2020-06-10)
+- 472 : 2020-07-10 (Pokédex 2020-06-10)
+Seulement dans le Pokédex (0) : aucune.
+Seulement dans pokedata (0) : aucune.
+
+## Écarts du lot 4b-2
+
+| table : règle | nombre |
+|---|---|
+| go_release:majority | 567 |
+| go_release:open | 347 |
+
+- **Dates non retenues** (347) : deux sources ou plus disent que la forme est sortie, mais pas le même jour. `released_on` reste vide, `release_status` = released. Beaucoup d'écarts d'un jour (31 janvier / 1er février).
+- **Dynamax / Gigamax** : pas dans ce sous-lot (les variantes existent dans le schéma, les pages sont identifiées).
+- **Costumes et formes d'événements** : lot 4c, sauf les rares formes déjà dans `form` (ex. 25-rock-star) si deux sources les datent.
+- **Phione, Manaphy, Arceus, formes Zen de Darumacho, Meloetta Danse**, encore listés « non sortis » par les wikis alors que le GAME_MASTER a un gabarit : `not-released` quand deux wikis le disent, rien de publié sinon.
 

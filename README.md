@@ -59,6 +59,7 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/go/cpm.json` | CPM par demi-niveau (1 à 55), coûts de montée en niveau (poussière, bonbons, bonbons XL), constantes |
 | `api/v1/go/trade.json` | Niveaux d'amitié, coûts d'échange, IV minimum par origine, chanceux |
 | `api/v1/go/raids.json` | Paliers de raid GO : PV du boss, durée |
+| `api/v1/go/releases.json` | Sorties GO : formes présentes, chromatiques, Obscur, Purifié |
 | `api/v1/type/charts.json` | Tables des types (pour l'instant celle de Pokémon GO) |
 | `api/v1/type/index.json`, `game/index.json`, `game/{id}.json` | référentiels (`game/{id}.json` : règles et verrous de chromatiques) |
 | `api/v1/search/{lang}.json` | index de recherche `[nom normalisé, nom, id]` |

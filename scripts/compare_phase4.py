@@ -252,7 +252,63 @@ if B:
     w("- **IV minimum contestés** : combats Dynamax (Pokémon GO Wiki 10, Bulbapedia ne liste aucun plancher), Super Méga-Raids (11 contre aucun), récompenses de Ligue de combat (10 contre aucun), échange entre simples amis (Bulbapedia seul). Rien de publié ; un troisième avis réglerait la question.")
     w("- **Chance d'obtenir un chanceux selon l'âge du Pokémon** : Bulbapedia 5 / 10 / 25 / 75 %, Pokémon GO Wiki 5 / 10 / 15 / 20 %. Seuls les 5 % de la première année sont publiés.")
     w("- **Échange chanceux** : Serebii dit 10/10/10, Bulbapedia et le Pokémon GO Wiki 12/12/12 : 12 retenu (majority).")
-    w("- **Sous-lot 4b-2** (sorties, formes présentes dans GO, chromatiques datés, Obscur / Purifié disponibles, release_status) : pas dans cette release.")
     w("- **Échangeable / transférable et legacy** : déjà publiés au lot 4a (GAME_MASTER ; legacy confirmé par Bulbapedia ET le Pokémon GO Wiki).")
+    w("")
+
+# =============================================================================== lot 4b-2
+B2 = det.get("lot4b2")
+if B2:
+    w("# Lot 4b-2 : sorties GO, chromatiques, Obscur et Purifié\n")
+    w("Le GAME_MASTER a des gabarits pour des espèces pas encore sorties (Phione, Arceus…) : il ne décide pas du `release_status`. "
+      "Une forme n'est publiée que si deux sources au moins (Bulbapedia, Pokémon GO Wiki, Poképédia ; Serebii vote la présence) "
+      "s'accordent sur « sorti » ou « pas sorti ». Une date n'est inscrite que si deux sources donnent le même jour ; sinon `released_on` reste vide et l'écart est ouvert.\n")
+    n = lambda t: q(f"SELECT COUNT(*) c FROM {t}")[0]["c"]
+    w(f"`go_release` : {n('go_release')} lignes.\n")
+    w("| variante | lignes | dont datées | sorties sans date | pas encore sorties |\n|---|---|---|---|---|")
+    vars_ = sorted(set(B2.get("rows", {})) | set(B2.get("dated", {})) | set(B2.get("not_released", {})))
+    for v in vars_:
+        w(f"| {v} | {B2.get('rows', {}).get(v, 0)} | {B2.get('dated', {}).get(v, 0)} | {B2.get('undated', {}).get(v, 0)} | {B2.get('not_released', {}).get(v, 0)} |")
+    w("")
+    # shiny vs Pokédex sh field (presence, not date — the Pokédex has methods, not dates)
+    ours_sh = {r["form_id"] for r in q("SELECT form_id FROM go_release WHERE variant='shiny' AND release_status='released'")}
+    px_sh = {f for f, g_ in px.items() if g_.get("sh")}
+    only_px = sorted(px_sh - ours_sh, key=lambda f: (int(f.split("-")[0]), f))
+    only_us = sorted(ours_sh - px_sh, key=lambda f: (int(f.split("-")[0]), f))
+    w("## Chromatiques face au Pokédex\n")
+    w(f"Formes chromatiques sorties : pokedata {len(ours_sh)}, Pokédex (champ `sh`, méthodes d'obtention) {len(px_sh)}. "
+      f"Communes : {len(ours_sh & px_sh)}.")
+    w(f"Seulement dans le Pokédex ({len(only_px)}) : " + (", ".join(only_px[:80]) + (" …" if len(only_px) > 80 else "") if only_px else "aucune") + ".")
+    w(f"Seulement dans pokedata ({len(only_us)}) : " + (", ".join(only_us[:80]) + (" …" if len(only_us) > 80 else "") if only_us else "aucune") + ".")
+    w("Le Pokédex recopie souvent le bloc chromatique sur des Méga, Gigamax ou formes de sexe sans gabarit propre. "
+      "pokedata ne date un chromatique que si deux wikis donnent le même jour ("
+      + str(B2.get("dated", {}).get("shiny", 0)) + " dates retenues, "
+      + str(B2.get("undated", {}).get("shiny", 0)) + " sortis sans date).\n")
+    # shadow vs shadow.json
+    ours_sd = {r["form_id"]: r["released_on"] for r in q("SELECT form_id, released_on FROM go_release WHERE variant='shadow' AND release_status='released'")}
+    try:
+        shx = json.loads((PX / "shadow.json").read_text("utf-8")).get("s", {})
+    except Exception:
+        shx = {}
+    both = sorted(set(ours_sd) & set(shx), key=lambda f: (int(str(f).split("-")[0]), str(f)))
+    dd = [f"{f} : {ours_sd[f]} (Pokédex {shx[f].get('d') if isinstance(shx[f], dict) else shx[f]})"
+          for f in both if isinstance(shx.get(f), dict) and ours_sd[f] and shx[f].get("d") and ours_sd[f] != shx[f]["d"]]
+    w("## Obscur face au Pokédex\n")
+    w(f"Formes Obscures sorties : pokedata {len(ours_sd)}, Pokédex (shadow.json, {len(shx)} formes, deux sources déjà exigées). "
+      f"Communes : {len(both)}. Dates différentes sur les formes communes : {len(dd)}.")
+    if dd:
+        w("\n".join(f"- {x}" for x in dd[:30]) + ("\n- …" if len(dd) > 30 else ""))
+    only_px_s = sorted(set(shx) - set(ours_sd), key=lambda f: (int(str(f).split("-")[0]), str(f)))
+    only_us_s = sorted(set(ours_sd) - set(shx), key=lambda f: (int(str(f).split("-")[0]), str(f)))
+    w(f"Seulement dans le Pokédex ({len(only_px_s)}) : " + (", ".join(map(str, only_px_s[:40])) + (" …" if len(only_px_s) > 40 else "") if only_px_s else "aucune") + ".")
+    w(f"Seulement dans pokedata ({len(only_us_s)}) : " + (", ".join(only_us_s[:40]) + (" …" if len(only_us_s) > 40 else "") if only_us_s else "aucune") + ".\n")
+    w("## Écarts du lot 4b-2\n")
+    w("| table : règle | nombre |\n|---|---|")
+    for k, v in sorted(B2.get("discrepancies", {}).items()): w(f"| {k} | {v} |")
+    w("")
+    w(f"- **Dates non retenues** ({B2.get('open', {}).get('released_on', 0)}) : deux sources ou plus disent que la forme est sortie, mais pas le même jour. "
+      "`released_on` reste vide, `release_status` = released. Beaucoup d'écarts d'un jour (31 janvier / 1er février).")
+    w("- **Dynamax / Gigamax** : pas dans ce sous-lot (les variantes existent dans le schéma, les pages sont identifiées).")
+    w("- **Costumes et formes d'événements** : lot 4c, sauf les rares formes déjà dans `form` (ex. 25-rock-star) si deux sources les datent.")
+    w("- **Phione, Manaphy, Arceus, formes Zen de Darumacho, Meloetta Danse**, encore listés « non sortis » par les wikis alors que le GAME_MASTER a un gabarit : `not-released` quand deux wikis le disent, rien de publié sinon.")
     w("")
 print("\n".join(L))

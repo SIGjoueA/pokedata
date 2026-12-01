@@ -739,7 +739,7 @@ for aid, slug, gen in ab_rows:
 out["external_id"] = (["entity_type", "entity_id", "system", "value"], ext)
 
 # ----------------------------------------------------------------------------- later phases (same namespace, same rules)
-PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b").split(",") if p]
+PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2").split(",") if p]
 for _ph in PHASES:
     exec(compile(open(ROOT / f"scripts/phases/phase{_ph}.py", encoding="utf-8").read(), f"phase{_ph}.py", "exec"), globals())
 PHASE_LABEL = os.environ.get("PHASE_LABEL", "Phase " + (PHASES[-1] if PHASES else "1"))
@@ -830,7 +830,7 @@ if changed:
                                                                   ("availability", "lignes de disponibilité"),
                                                                   ("go_pokemon", "formes GO"), ("go_move", "attaques GO"), ("go_learnset", "lignes de movesets GO"),
                                                                   ("go_trade_cost", "coûts d'échange GO"), ("go_iv_floor", "planchers d'IV GO"),
-                                                                  ("raid_tier", "paliers de raid"), ("type_efficacy", "multiplicateurs de types")] if t in out)
+                                                                  ("raid_tier", "paliers de raid"), ("type_efficacy", "multiplicateurs de types"), ("go_release", "sorties GO")] if t in out)
                 + f"{len(tr_rows)} traductions ; {len(set(discreps))} écarts notés ; {changed} données (re)vérifiées.", canon(stats)])
     out["update_log"] = (["id", "started_at", "finished_at", "kind", "trigger", "data_version", "schema_version", "git_commit", "summary", "stats"], log)
     items = [[update_id, t, "*", "*", "verify", None, str(n), None] for t, n in sorted(changed_by_table.items())]

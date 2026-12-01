@@ -473,3 +473,13 @@ Script : `scripts/phases/phase4b.py`, après `phase4.py` (même espace de noms).
 - **API.** `go/trade.json` (amitié, coûts, IV minimum, chanceux, échange à distance, questions ouvertes), `go/raids.json`, `type/charts.json`.
 
 Sous-lot 4b-2, à venir : `go_release` (sorties, formes présentes, chromatiques datés quand deux sources concordent, Obscur / Purifié, release_status).
+
+## 26. Phase 4, lot 4b-2 : sorties GO (schéma 1.4.0, données 2026.12.01.2)
+
+Script : `scripts/phases/phase4b2.py` (parseurs dans `scripts/phases/go_release_lib.py`), après le lot 4b-1. Pages : `fetch_go.py go4b2`.
+
+- **Table.** `go_release` (form_id, variant, released_on, release_status, …). Variantes de ce lot : `normal`, `shiny`, `mega`, `shadow`, `shadow-shiny`, `purified`. Dynamax / Gigamax et costumes : plus tard.
+- **Présence.** Deux sources au moins parmi Bulbapedia, le Pokémon GO Wiki, Poképédia (Serebii vote la présence, rarement la date). Le GAME_MASTER a des gabarits pour des espèces pas encore sorties : il ne décide pas du statut.
+- **Dates.** Inscrites seulement si deux sources donnent le même jour. Sinon `released_on` est vide, `release_status` = released, écart ouvert.
+- **Purifié.** Toute forme Obscure confirmée peut être purifiée (même date que l'Obscur, note explicite).
+- **API.** `releases` dans `pokemon/{id}/go.json`, et `go/releases.json`.

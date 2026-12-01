@@ -431,6 +431,19 @@ def main():
             if r["conditions"]: o.update(json.loads(r["conditions"]))
             go_evo[r["from_form_id"]].append(o)
         form_sp = {r["id"]: r["species_id"] for r in q("SELECT id, species_id FROM form")}
+        go_rel = collections.defaultdict(list)
+        for r in q("SELECT * FROM go_release ORDER BY form_id, variant"):
+            k_ = rk(r["form_id"], r["variant"])
+            if okv("go_release", k_):
+                o = {"variant": r["variant"], "release_status": r["release_status"],
+                     **({"released_on": r["released_on"]} if r["released_on"] else {}),
+                     **({"regional": True} if r["is_regional"] else {}),
+                     **({"region": r["region_note"]} if r["region_note"] else {}),
+                     **({"methods": json.loads(r["methods"])} if r["methods"] else {})}
+                st = status("go_release", k_)
+                if st and st != "game-data":
+                    o["verification"] = st
+                go_rel[r["form_id"]].append(o)
         gpk = {}
         for r in q("SELECT * FROM go_pokemon WHERE valid_to IS NULL ORDER BY form_id"):
             if not okv("go_pokemon", rk(r["form_id"], r["valid_from"])):
@@ -468,6 +481,7 @@ def main():
             for fid, o in sorted(fo.items(), key=lambda kv: (len(kv[0]), kv[0])):
                 forms_go[fid] = {**o, "moves": learn.get(fid, {"fast": [], "charged": []}),
                                  **({"evolutions": go_evo[fid]} if fid in go_evo else {}),
+                                 **({"releases": go_rel[fid]} if fid in go_rel else {}),
                                  **({"open_questions": ls_disc[fid]} if fid in ls_disc else {})}
             write(f"pokemon/{sid}/go.json", {"species_id": sid, "snapshot": snap, "forms": forms_go})
             cpf = {}
@@ -542,7 +556,14 @@ def main():
                            **({"rules": json.loads(r["rules"])} if r["rules"] else {}), **vst("raid_tier", k_)})
         if rt:
             write("go/raids.json", {"snapshot": snap, "tiers": rt, "open_questions": opn.get("raid_tier", [])})
-        go_counts.update({"go_trade_costs": sum(len(v) for v in tc.values()), "go_iv_floors": len(ivf), "go_raid_tiers": len(rt)})
+        go_counts.update({"go_trade_costs": sum(len(v) for v in tc.values()), "go_iv_floors": len(ivf), "go_raid_tiers": len(rt),
+                          "go_releases": sum(len(v) for v in go_rel.values())})
+        rel_out = [{"form_id": fid, "releases": v} for fid, v in sorted(go_rel.items(), key=lambda kv: (int(kv[0].split("-")[0]), kv[0]))]
+        write("go/releases.json", {"snapshot": snap, "counts": {var: sum(1 for rs in go_rel.values() for r in rs if r["variant"]==var)
+                                                                for var in sorted({r["variant"] for rs in go_rel.values() for r in rs})},
+                                   "forms": rel_out})
+        go_index["counts"] = go_counts
+        go_index.setdefault("files", {})["releases"] = "go/releases.json"
         write("go/index.json", go_index)
 
     # type charts (lot 4b: only the GO chart so far; mainline charts come later)
@@ -619,7 +640,7 @@ def main():
                              "pokemon_locations": "pokemon/{id}/locations.json",
                              "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
                              "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
-                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "type_charts": "type/charts.json",
+                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_releases": "go/releases.json", "type_charts": "type/charts.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

@@ -114,6 +114,27 @@ GO4B_BULBA = ["Trade (GO)", "Individual values", "Raid Battle (GO)", "Shadow Rai
 GO4B_FANDOM = ["Trading", "Lucky Pokémon", "Combat Power", "Raid Battle", "Weather", "Shadow Pokémon", "Friends"]
 GO4B_SEREBII = ["trades", "luckypokemon", "raidbattles", "research", "friends", "shadowpokemon"]
 
+POKEPEDIA_API, POKEPEDIA_WIKI = "https://www.pokepedia.fr/api.php", "https://www.pokepedia.fr/"
+
+GO4B2_BULBA = [
+    "List of Pokémon by availability in Pokémon GO",
+    "List of Shiny Pokémon in Pokémon GO",
+    "List of Shadow Pokémon in Pokémon GO",
+]
+GO4B2_FANDOM = [
+    "List of Shiny Pokémon",
+    "List of Shiny Pokémon release dates",
+    "List of Shadow Pokémon",
+    "List of Shadow Pokémon by release date",
+    "Region-exclusive Pokémon",
+] + [f"List of Pokémon forms by release date/{y}" for y in range(2016, 2027)]
+GO4B2_POKEPEDIA = [
+    "Chronologie d'ajout des Pokémon dans Pokémon GO",
+    "Chronologie d'ajout des Pokémon chromatiques dans Pokémon GO",
+    "Liste des différents Pokémon disponibles dans Pokémon GO",
+]
+GO4B2_SEREBII = ["shiny", "shadowpokemon"]
+
 
 def html_text(h):
     import html as H
@@ -123,6 +144,24 @@ def html_text(h):
     t = H.unescape(re.sub(r"<[^>]+>", "", h))
     t = re.sub(r"[ \t\r]+", " ", t)
     return re.sub(r"\n\s*\n+", "\n", t).strip()
+
+
+def go4b2(m):
+    """Lot 4b-2: release dates, shiny, Shadow/Purified, regionals."""
+    for t, (final, rev, text) in mw(BULBA_API, GO4B2_BULBA, 3).items():
+        save(m, f"bulbapedia-go:page:{t}", "bulbapedia", f"page-{t}", final, rev, text, BULBA_WIKI)
+    for t, (final, rev, text) in mw(FANDOM_API, GO4B2_FANDOM, 5).items():
+        save(m, f"pogowiki:page:{t}", "pogowiki", f"page-{t}", final, rev, text, FANDOM_WIKI)
+    for t, (final, rev, text) in mw(POKEPEDIA_API, GO4B2_POKEPEDIA, 3).items():
+        save(m, f"pokepedia-go:page:{t}", "pokepedia", f"page-{t}", final, rev, text, POKEPEDIA_WIKI)
+    for pg in GO4B2_SEREBII:
+        time.sleep(1)
+        url = f"https://www.serebii.net/pokemongo/{pg}.shtml"
+        txt = html_text(http_get(url).decode("latin-1"))
+        fn = GO / "serebii" / f"{pg}.txt"; fn.parent.mkdir(parents=True, exist_ok=True); fn.write_text(txt, "utf-8")
+        m[f"serebii-go:{pg}"] = {"source_id": "serebii", "revision": None, "retrieved_at": NOW, "path": str(fn.relative_to(ROOT)),
+                                 "url": url, "sha256": sha256_bytes(txt.encode()), "title": pg}
+    print("go4b2", len(GO4B2_BULBA), len(GO4B2_FANDOM), len(GO4B2_POKEPEDIA), len(GO4B2_SEREBII))
 
 
 def go4b(m):
@@ -147,4 +186,5 @@ if __name__ == "__main__":
     if "gm" in steps: gm(m); save_manifest(m)
     if "wikis" in steps: wikis(m)
     if "go4b" in steps: go4b(m)
+    if "go4b2" in steps: go4b2(m)
     save_manifest(m)

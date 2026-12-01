@@ -325,6 +325,25 @@ class Api(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         self.assertTrue({"go_trade", "go_raids", "type_charts"} <= set(ep))
 
+    def test_phase4b2_go_release(self):
+        db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        q = lambda s_, *a: db.execute(s_, a).fetchall()
+        self.assertEqual(q("SELECT released_on, release_status FROM go_release WHERE form_id='1' AND variant='normal'"),
+                         [("2016-07-06", "released")])
+        self.assertEqual(q("SELECT released_on, release_status FROM go_release WHERE form_id='129' AND variant='shiny'"),
+                         [("2017-03-22", "released")])
+        self.assertEqual(q("SELECT released_on, release_status FROM go_release WHERE form_id='1' AND variant='shadow'"),
+                         [("2019-07-22", "released")])
+        self.assertEqual(q("SELECT release_status FROM go_release WHERE form_id='1' AND variant='purified'"), [("released",)])
+        n, v = q("SELECT COUNT(*) FROM go_release")[0][0], q("SELECT COUNT(*) FROM verification WHERE table_name='go_release' AND status IN ('game-data','majority','unanimous','manual')")[0][0]
+        self.assertTrue(n > 1000 and n == v, (n, v))
+        rel = json.loads((API / "go" / "releases.json").read_text("utf-8"))
+        self.assertTrue(rel["counts"]["normal"] > 1000 and rel["counts"]["shiny"] > 1000 and rel["counts"]["shadow"] > 400)
+        p = json.loads((API / "pokemon" / "1" / "go.json").read_text("utf-8"))
+        vars_ = {r["variant"]: r for r in p["forms"]["1"]["releases"]}
+        self.assertEqual(vars_["normal"]["released_on"], "2016-07-06")
+        self.assertIn("go_releases", json.loads((API / "index.json").read_text("utf-8"))["endpoints"])
+
     def test_search(self):
         s = json.loads((API / "search" / "fr.json").read_text("utf-8"))
         self.assertIn(["pikachu", "Pikachu", 25], s)

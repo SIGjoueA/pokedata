@@ -422,6 +422,5 @@ P4["counts"].update({t: len(out[t][1]) for t in ("go_learnset", "go_move", "go_m
                                                     "go_setting", "raid_tier", "type_efficacy")})
 json.dump(P4, open(ROOT / "reports/phase4-details.json", "w"), ensure_ascii=False, indent=1, sort_keys=True, default=list)
 print("phase4b", json.dumps(P4["lot4b"], ensure_ascii=False, default=list))
-if os.environ.get("P4B_DRY"):
-    for t_ in ("go_friendship_level", "go_trade_cost", "go_iv_floor", "raid_tier"): print(t_, out[t_][1])
-    print("extra_set", extra_set); sys.exit(0)
+if os.environ.get("P4B_DRY") and "4b2" not in PHASES:
+    sys.exit(0)
