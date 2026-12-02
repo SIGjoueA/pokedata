@@ -4388,6 +4388,26 @@ item,110,name,ja,,,まんまるいし,1
 item,110,name,ko,,,동글동글돌,1
 item,110,name,zh-Hans,,,浑圆之石,1
 item,110,name,zh-Hant,,,渾圓之石,1
+item,112,name,de,,,Adamant-Orb,1
+item,112,name,en,,,Adamant Orb,1
+item,112,name,es,,,Diamansfera,1
+item,112,name,es-419,,,Diamansfera,1
+item,112,name,fr,,,Orbe Adamant,1
+item,112,name,it,,,Adamasfera,1
+item,112,name,ja,,,こんごうだま,1
+item,112,name,ko,,,금강옥,1
+item,112,name,zh-Hans,,,金刚宝珠,1
+item,112,name,zh-Hant,,,金剛寶珠,1
+item,113,name,de,,,Weiß-Orb,1
+item,113,name,en,,,Lustrous Orb,1
+item,113,name,es,,,Lustresfera,1
+item,113,name,es-419,,,Lustroesfera,1
+item,113,name,fr,,,Orbe Perlé,1
+item,113,name,it,,,Splendisfera,1
+item,113,name,ja,,,しらたま,1
+item,113,name,ko,,,백옥,1
+item,113,name,zh-Hans,,,白玉宝珠,1
+item,113,name,zh-Hant,,,白玉寶珠,1
 item,126,name,de,,,Amrenabeere,1
 item,126,name,en,,,Cheri Berry,1
 item,126,name,es,,,Baya Zreza,1
@@ -4738,6 +4758,16 @@ item,199,name,ja,,,ぎんのこな,1
 item,199,name,ko,,,은빛가루,1
 item,199,name,zh-Hans,,,银粉,1
 item,199,name,zh-Hant,,,銀粉,1
+item,202,name,de,,,Seelentau,1
+item,202,name,en,,,Soul Dew,1
+item,202,name,es,,,Rocío Bondad,1
+item,202,name,es-419,,,Rocío Bondad,1
+item,202,name,fr,,,Rosée Âme,1
+item,202,name,it,,,Cuorugiada,1
+item,202,name,ja,,,こころのしずく,1
+item,202,name,ko,,,마음의물방울,1
+item,202,name,zh-Hans,,,心之水滴,1
+item,202,name,zh-Hant,,,心之水滴,1
 item,203,name,de,,,Abysszahn,1
 item,203,name,en,,,Deep Sea Tooth,1
 item,203,name,es,,,Diente Marino,1
@@ -4808,6 +4838,16 @@ item,212,name,ja,,,りゅうのウロコ,1
 item,212,name,ko,,,용의비늘,1
 item,212,name,zh-Hans,,,龙之鳞片,1
 item,212,name,zh-Hant,,,龍之鱗片,1
+item,213,name,de,,,Kugelblitz,1
+item,213,name,en,,,Light Ball,1
+item,213,name,es,,,Bola Luminosa,1
+item,213,name,es-419,,,Bola Luminosa,1
+item,213,name,fr,,,Balle Lumière,1
+item,213,name,it,,,Elettropalla,1
+item,213,name,ja,,,でんきだま,1
+item,213,name,ko,,,전기구슬,1
+item,213,name,zh-Hans,,,电气球,1
+item,213,name,zh-Hant,,,電氣球,1
 item,214,name,de,,,Pudersand,1
 item,214,name,en,,,Soft Sand,1
 item,214,name,es,,,Arena Fina,1
@@ -4968,6 +5008,36 @@ item,231,name,ja,,,うしおのおこう,1
 item,231,name,ko,,,바닷물향로,1
 item,231,name,zh-Hans,,,海潮薰香,1
 item,231,name,zh-Hant,,,海潮薰香,1
+item,233,name,de,,,Lucky Punch,1
+item,233,name,en,,,Lucky Punch,1
+item,233,name,es,,,Puño Suerte,1
+item,233,name,es-419,,,Puño Suerte,1
+item,233,name,fr,,,Poing Chance,1
+item,233,name,it,,,Fortunpugno,1
+item,233,name,ja,,,ラッキーパンチ,1
+item,233,name,ko,,,럭키펀치,1
+item,233,name,zh-Hans,,,吉利拳,1
+item,233,name,zh-Hant,,,吉利拳,1
+item,235,name,de,,,Kampfknochen,1
+item,235,name,en,,,Thick Club,1
+item,235,name,es,,,Hueso Grueso,1
+item,235,name,es-419,,,Hueso Grueso,1
+item,235,name,fr,,,Masse Os,1
+item,235,name,it,,,Osso spesso,1
+item,235,name,ja,,,ふといホネ,1
+item,235,name,ko,,,굵은뼈,1
+item,235,name,zh-Hans,,,粗骨头,1
+item,235,name,zh-Hant,,,粗骨頭,1
+item,236,name,de,,,Lauchstange,1
+item,236,name,en,,,Leek,1
+item,236,name,es,,,Puerro,1
+item,236,name,es-419,,,Puerro,1
+item,236,name,fr,,,Poireau,1
+item,236,name,it,,,Porro,1
+item,236,name,ja,,,ながねぎ,1
+item,236,name,ko,,,대파,1
+item,236,name,zh-Hans,,,大葱,1
+item,236,name,zh-Hant,,,大蔥,1
 item,242,name,de,,,Großlinse,1
 item,242,name,en,,,Wide Lens,1
 item,242,name,es,,,Lupa,1
@@ -4978,6 +5048,36 @@ item,242,name,ja,,,こうかくレンズ,1
 item,242,name,ko,,,광각렌즈,1
 item,242,name,zh-Hans,,,广角镜,1
 item,242,name,zh-Hant,,,廣角鏡,1
+item,243,name,de,,,Muskelband,1
+item,243,name,en,,,Muscle Band,1
+item,243,name,es,,,Cinta Fuerte,1
+item,243,name,es-419,,,Cinta Fuerte,1
+item,243,name,fr,,,Bandeau Muscle,1
+item,243,name,it,,,Muscolbanda,1
+item,243,name,ja,,,ちからのハチマキ,1
+item,243,name,ko,,,힘의머리띠,1
+item,243,name,zh-Hans,,,力量头带,1
+item,243,name,zh-Hant,,,力量頭帶,1
+item,244,name,de,,,Schlaubrille,1
+item,244,name,en,,,Wise Glasses,1
+item,244,name,es,,,Gafas Especiales,1
+item,244,name,es-419,,,Lentes Especiales,1
+item,244,name,fr,,,Lunettes Sages,1
+item,244,name,it,,,Saviocchiali,1
+item,244,name,ja,,,ものしりメガネ,1
+item,244,name,ko,,,박식안경,1
+item,244,name,zh-Hans,,,博识眼镜,1
+item,244,name,zh-Hant,,,博識眼鏡,1
+item,245,name,de,,,Expertengurt,1
+item,245,name,en,,,Expert Belt,1
+item,245,name,es,,,Cinturón de Experto,1
+item,245,name,es-419,,,Cinturón de Experto,1
+item,245,name,fr,,,Ceinture Pro,1
+item,245,name,it,,,Abilcintura,1
+item,245,name,ja,,,たつじんのおび,1
+item,245,name,ko,,,달인의띠,1
+item,245,name,zh-Hans,,,达人带,1
+item,245,name,zh-Hant,,,達人帶,1
 item,247,name,de,,,Leben-Orb,1
 item,247,name,en,,,Life Orb,1
 item,247,name,es,,,Vidasfera,1
@@ -5008,6 +5108,16 @@ item,250,name,ja,,,かえんだま,1
 item,250,name,ko,,,화염구슬,1
 item,250,name,zh-Hans,,,火焰宝珠,1
 item,250,name,zh-Hant,,,火焰寶珠,1
+item,251,name,de,,,Flottstaub,1
+item,251,name,en,,,Quick Powder,1
+item,251,name,es,,,Polvo Veloz,1
+item,251,name,es-419,,,Polvo Velocidad,1
+item,251,name,fr,,,Poudre Vite,1
+item,251,name,it,,,Velopolvere,1
+item,251,name,ja,,,スピードパウダー,1
+item,251,name,ko,,,스피드파우더,1
+item,251,name,zh-Hans,,,速度粉,1
+item,251,name,zh-Hant,,,速度粉,1
 item,252,name,de,,,Fokusgurt,1
 item,252,name,en,,,Focus Sash,1
 item,252,name,es,,,Banda Aguante,1
@@ -5028,6 +5138,56 @@ item,255,name,ja,,,くろいてっきゅう,1
 item,255,name,ko,,,검은철구,1
 item,255,name,zh-Hans,,,黑色铁球,1
 item,255,name,zh-Hant,,,黑色鐵球,1
+item,258,name,de,,,Giftschleim,1
+item,258,name,en,,,Black Sludge,1
+item,258,name,es,,,Lodo Negro,1
+item,258,name,es-419,,,Lodo Negro,1
+item,258,name,fr,,,Boue Noire,1
+item,258,name,it,,,Fangopece,1
+item,258,name,ja,,,くろいヘドロ,1
+item,258,name,ko,,,검은오물,1
+item,258,name,zh-Hans,,,黑色污泥,1
+item,258,name,zh-Hant,,,黑色污泥,1
+item,259,name,de,,,Eisbrocken,1
+item,259,name,en,,,Icy Rock,1
+item,259,name,es,,,Roca Helada,1
+item,259,name,es-419,,,Roca Helada,1
+item,259,name,fr,,,Roche Glace,1
+item,259,name,it,,,Rocciafredda,1
+item,259,name,ja,,,つめたいいわ,1
+item,259,name,ko,,,차가운바위,1
+item,259,name,zh-Hans,,,冰冷岩石,1
+item,259,name,zh-Hant,,,冰冷岩石,1
+item,260,name,de,,,Glattbrocken,1
+item,260,name,en,,,Smooth Rock,1
+item,260,name,es,,,Roca Suave,1
+item,260,name,es-419,,,Roca Suave,1
+item,260,name,fr,,,Roche Lisse,1
+item,260,name,it,,,Roccialiscia,1
+item,260,name,ja,,,さらさらいわ,1
+item,260,name,ko,,,보송보송바위,1
+item,260,name,zh-Hans,,,沙沙岩石,1
+item,260,name,zh-Hant,,,沙沙岩石,1
+item,261,name,de,,,Heißbrocken,1
+item,261,name,en,,,Heat Rock,1
+item,261,name,es,,,Roca Calor,1
+item,261,name,es-419,,,Roca Calor,1
+item,261,name,fr,,,Roche Chaude,1
+item,261,name,it,,,Rocciacalda,1
+item,261,name,ja,,,あついいわ,1
+item,261,name,ko,,,뜨거운바위,1
+item,261,name,zh-Hans,,,炽热岩石,1
+item,261,name,zh-Hant,,,熾熱岩石,1
+item,262,name,de,,,Nassbrocken,1
+item,262,name,en,,,Damp Rock,1
+item,262,name,es,,,Roca Lluvia,1
+item,262,name,es-419,,,Roca Lluvia,1
+item,262,name,fr,,,Roche Humide,1
+item,262,name,it,,,Rocciaumida,1
+item,262,name,ja,,,しめったいわ,1
+item,262,name,ko,,,축축한바위,1
+item,262,name,zh-Hans,,,潮湿岩石,1
+item,262,name,zh-Hant,,,潮濕岩石,1
 item,264,name,de,,,Wahlschal,1
 item,264,name,en,,,Choice Scarf,1
 item,264,name,es,,,Pañuelo Elección,1
@@ -5378,6 +5538,16 @@ item,304,name,ja,,,するどいキバ,1
 item,304,name,ko,,,예리한이빨,1
 item,304,name,zh-Hans,,,锐利之牙,1
 item,304,name,zh-Hant,,,銳利之牙,1
+item,442,name,de,,,Platinum-Orb,1
+item,442,name,en,,,Griseous Orb,1
+item,442,name,es,,,Griseosfera,1
+item,442,name,es-419,,,Griseoesfera,1
+item,442,name,fr,,,Orbe Platiné,1
+item,442,name,it,,,Grigiosfera,1
+item,442,name,ja,,,はっきんだま,1
+item,442,name,ko,,,백금옥,1
+item,442,name,zh-Hans,,,白金宝珠,1
+item,442,name,zh-Hant,,,白金寶珠,1
 item,580,name,de,,,Schönschuppe,1
 item,580,name,en,,,Prism Scale,1
 item,580,name,es,,,Escama Bella,1
@@ -5428,6 +5598,186 @@ item,589,name,ja,,,じゅうでんち,1
 item,589,name,ko,,,충전지,1
 item,589,name,zh-Hans,,,充电电池,1
 item,589,name,zh-Hant,,,充電電池,1
+item,591,name,de,,,Feuerjuwel,1
+item,591,name,en,,,Fire Gem,1
+item,591,name,es,,,Gema Fuego,1
+item,591,name,es-419,,,Gema Fuego,1
+item,591,name,fr,,,Joyau Feu,1
+item,591,name,it,,,Bijoufuoco,1
+item,591,name,ja,,,ほのおのジュエル,1
+item,591,name,ko,,,불꽃주얼,1
+item,591,name,zh-Hans,,,火之宝石,1
+item,591,name,zh-Hant,,,火之寶石,1
+item,592,name,de,,,Wasserjuwel,1
+item,592,name,en,,,Water Gem,1
+item,592,name,es,,,Gema Agua,1
+item,592,name,es-419,,,Gema Agua,1
+item,592,name,fr,,,Joyau Eau,1
+item,592,name,it,,,Bijouacqua,1
+item,592,name,ja,,,みずのジュエル,1
+item,592,name,ko,,,물주얼,1
+item,592,name,zh-Hans,,,水之宝石,1
+item,592,name,zh-Hant,,,水之寶石,1
+item,593,name,de,,,Elektrojuwel,1
+item,593,name,en,,,Electric Gem,1
+item,593,name,es,,,Gema Eléctrico,1
+item,593,name,es-419,,,Gema Eléctrico,1
+item,593,name,fr,,,Joyau Électrik,1
+item,593,name,it,,,Bijouelettro,1
+item,593,name,ja,,,でんきのジュエル,1
+item,593,name,ko,,,전기주얼,1
+item,593,name,zh-Hans,,,电之宝石,1
+item,593,name,zh-Hant,,,電之寶石,1
+item,594,name,de,,,Pflanzenjuwel,1
+item,594,name,en,,,Grass Gem,1
+item,594,name,es,,,Gema Planta,1
+item,594,name,es-419,,,Gema Planta,1
+item,594,name,fr,,,Joyau Plante,1
+item,594,name,it,,,Bijouerba,1
+item,594,name,ja,,,くさのジュエル,1
+item,594,name,ko,,,풀주얼,1
+item,594,name,zh-Hans,,,草之宝石,1
+item,594,name,zh-Hant,,,草之寶石,1
+item,595,name,de,,,Eisjuwel,1
+item,595,name,en,,,Ice Gem,1
+item,595,name,es,,,Gema Hielo,1
+item,595,name,es-419,,,Gema Hielo,1
+item,595,name,fr,,,Joyau Glace,1
+item,595,name,it,,,Bijoughiaccio,1
+item,595,name,ja,,,こおりのジュエル,1
+item,595,name,ko,,,얼음주얼,1
+item,595,name,zh-Hans,,,冰之宝石,1
+item,595,name,zh-Hant,,,冰之寶石,1
+item,596,name,de,,,Kampfjuwel,1
+item,596,name,en,,,Fighting Gem,1
+item,596,name,es,,,Gema Lucha,1
+item,596,name,es-419,,,Gema Pelea,1
+item,596,name,fr,,,Joyau Combat,1
+item,596,name,it,,,Bijoulotta,1
+item,596,name,ja,,,かくとうジュエル,1
+item,596,name,ko,,,격투주얼,1
+item,596,name,zh-Hans,,,格斗宝石,1
+item,596,name,zh-Hant,,,格鬥寶石,1
+item,597,name,de,,,Giftjuwel,1
+item,597,name,en,,,Poison Gem,1
+item,597,name,es,,,Gema Veneno,1
+item,597,name,es-419,,,Gema Veneno,1
+item,597,name,fr,,,Joyau Poison,1
+item,597,name,it,,,Bijouveleno,1
+item,597,name,ja,,,どくのジュエル,1
+item,597,name,ko,,,독주얼,1
+item,597,name,zh-Hans,,,毒之宝石,1
+item,597,name,zh-Hant,,,毒之寶石,1
+item,598,name,de,,,Bodenjuwel,1
+item,598,name,en,,,Ground Gem,1
+item,598,name,es,,,Gema Tierra,1
+item,598,name,es-419,,,Gema Tierra,1
+item,598,name,fr,,,Joyau Sol,1
+item,598,name,it,,,Bijouterra,1
+item,598,name,ja,,,じめんのジュエル,1
+item,598,name,ko,,,땅주얼,1
+item,598,name,zh-Hans,,,地面宝石,1
+item,598,name,zh-Hant,,,地面寶石,1
+item,599,name,de,,,Flugjuwel,1
+item,599,name,en,,,Flying Gem,1
+item,599,name,es,,,Gema Volador,1
+item,599,name,es-419,,,Gema Volador,1
+item,599,name,fr,,,Joyau Vol,1
+item,599,name,it,,,Bijouvolante,1
+item,599,name,ja,,,ひこうのジュエル,1
+item,599,name,ko,,,비행주얼,1
+item,599,name,zh-Hans,,,飞行宝石,1
+item,599,name,zh-Hant,,,飛行寶石,1
+item,600,name,de,,,Psychojuwel,1
+item,600,name,en,,,Psychic Gem,1
+item,600,name,es,,,Gema Psíquico,1
+item,600,name,es-419,,,Gema Psíquico,1
+item,600,name,fr,,,Joyau Psy,1
+item,600,name,it,,,Bijoupsico,1
+item,600,name,ja,,,エスパージュエル,1
+item,600,name,ko,,,에스퍼주얼,1
+item,600,name,zh-Hans,,,超能力宝石,1
+item,600,name,zh-Hant,,,超能力寶石,1
+item,601,name,de,,,Käferjuwel,1
+item,601,name,en,,,Bug Gem,1
+item,601,name,es,,,Gema Bicho,1
+item,601,name,es-419,,,Gema Insecto,1
+item,601,name,fr,,,Joyau Insecte,1
+item,601,name,it,,,Bijoucoleottero,1
+item,601,name,ja,,,むしのジュエル,1
+item,601,name,ko,,,벌레주얼,1
+item,601,name,zh-Hans,,,虫之宝石,1
+item,601,name,zh-Hant,,,蟲之寶石,1
+item,602,name,de,,,Gesteinsjuwel,1
+item,602,name,en,,,Rock Gem,1
+item,602,name,es,,,Gema Roca,1
+item,602,name,es-419,,,Gema Roca,1
+item,602,name,fr,,,Joyau Roche,1
+item,602,name,it,,,Bijouroccia,1
+item,602,name,ja,,,いわのジュエル,1
+item,602,name,ko,,,바위주얼,1
+item,602,name,zh-Hans,,,岩石宝石,1
+item,602,name,zh-Hant,,,岩石寶石,1
+item,603,name,de,,,Geisterjuwel,1
+item,603,name,en,,,Ghost Gem,1
+item,603,name,es,,,Gema Fantasma,1
+item,603,name,es-419,,,Gema Fantasma,1
+item,603,name,fr,,,Joyau Spectre,1
+item,603,name,it,,,Bijouspettro,1
+item,603,name,ja,,,ゴーストジュエル,1
+item,603,name,ko,,,고스트주얼,1
+item,603,name,zh-Hans,,,幽灵宝石,1
+item,603,name,zh-Hant,,,幽靈寶石,1
+item,604,name,de,,,Unlichtjuwel,1
+item,604,name,en,,,Dark Gem,1
+item,604,name,es,,,Gema Siniestro,1
+item,604,name,es-419,,,Gema Siniestro,1
+item,604,name,fr,,,Joyau Ténèbres,1
+item,604,name,it,,,Bijoubuio,1
+item,604,name,ja,,,あくのジュエル,1
+item,604,name,ko,,,악주얼,1
+item,604,name,zh-Hans,,,恶之宝石,1
+item,604,name,zh-Hant,,,惡之寶石,1
+item,605,name,de,,,Stahljuwel,1
+item,605,name,en,,,Steel Gem,1
+item,605,name,es,,,Gema Acero,1
+item,605,name,es-419,,,Gema Acero,1
+item,605,name,fr,,,Joyau Acier,1
+item,605,name,it,,,Bijouacciaio,1
+item,605,name,ja,,,はがねのジュエル,1
+item,605,name,ko,,,강철주얼,1
+item,605,name,zh-Hans,,,钢之宝石,1
+item,605,name,zh-Hant,,,鋼之寶石,1
+item,668,name,de,,,Drakojuwel,1
+item,668,name,en,,,Dragon Gem,1
+item,668,name,es,,,Gema Dragón,1
+item,668,name,es-419,,,Gema Dragón,1
+item,668,name,fr,,,Joyau Dragon,1
+item,668,name,it,,,Bijoudrago,1
+item,668,name,ja,,,ドラゴンジュエル,1
+item,668,name,ko,,,드래곤주얼,1
+item,668,name,zh-Hans,,,龙之宝石,1
+item,668,name,zh-Hant,,,龍之寶石,1
+item,669,name,de,,,Normaljuwel,1
+item,669,name,en,,,Normal Gem,1
+item,669,name,es,,,Gema Normal,1
+item,669,name,es-419,,,Gema Normal,1
+item,669,name,fr,,,Joyau Normal,1
+item,669,name,it,,,Bijounormale,1
+item,669,name,ja,,,ノーマルジュエル,1
+item,669,name,ko,,,노말주얼,1
+item,669,name,zh-Hans,,,一般宝石,1
+item,669,name,zh-Hant,,,一般寶石,1
+item,682,name,de,,,Schwächenschutz,1
+item,682,name,en,,,Weakness Policy,1
+item,682,name,es,,,Seguro de Debilidad,1
+item,682,name,es-419,,,Seguro de Debilidad,1
+item,682,name,fr,,,Vulné-Assurance,1
+item,682,name,it,,,Vulneropolizza,1
+item,682,name,ja,,,じゃくてんほけん,1
+item,682,name,ko,,,약점보험,1
+item,682,name,zh-Hans,,,弱点保险,1
+item,682,name,zh-Hant,,,弱點保險,1
 item,683,name,de,,,Offensivweste,1
 item,683,name,en,,,Assault Vest,1
 item,683,name,es,,,Chaleco Asalto,1
@@ -5488,6 +5838,16 @@ item,689,name,ja,,,ゆきだま,1
 item,689,name,ko,,,눈덩이,1
 item,689,name,zh-Hans,,,雪球,1
 item,689,name,zh-Hant,,,雪球,1
+item,731,name,de,,,Feenjuwel,1
+item,731,name,en,,,Fairy Gem,1
+item,731,name,es,,,Gema Hada,1
+item,731,name,es-419,,,Gema Hada,1
+item,731,name,fr,,,Joyau Fée,1
+item,731,name,it,,,Bijoufolletto,1
+item,731,name,ja,,,ようせいジュエル,1
+item,731,name,ko,,,페어리주얼,1
+item,731,name,zh-Hans,,,妖精宝石,1
+item,731,name,zh-Hant,,,妖精寶石,1
 item,885,name,de,,,Eisstein,1
 item,885,name,en,,,Ice Stone,1
 item,885,name,es,,,Piedra Hielo,1

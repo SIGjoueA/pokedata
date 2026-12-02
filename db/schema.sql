@@ -1,5 +1,5 @@
 -- =============================================================================
--- pokedata : schéma SQLite v1 (1.5.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 le 02/12/2026)
+-- pokedata : schéma SQLite v1 (1.6.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026)
 -- =============================================================================
 -- Projet de fans non officiel. Pokémon et tous les noms, textes et données de
 -- jeu associés © Nintendo, Creatures Inc., GAME FREAK inc. et The Pokémon
@@ -731,7 +731,8 @@ CREATE INDEX move_variant_link_variant ON move_variant_link(variant_move_id);
 -- copiée d'un wiki ; les descriptions de jeu restent dans translation (field
 -- 'effect', textes du jeu). Un talent ou un objet dont l'effet ne se range pas
 -- dans ce vocabulaire n'a pas de ligne (on n'invente pas de code).
--- Ces tables sont créées en 1.5.0 mais vides : leur remplissage est le lot 5e.
+-- Ces tables sont créées en 1.5.0 (remplies au lot 5e) ; 1.6.0 (migration 0007) y ajoute la condition structurée (condition_kind, condition_field_effect_id,
+-- condition_ref, condition_value : voir db/migrations/0007_effect_condition.sql et docs/plan.md § 34).
 --
 -- effect (quoi)       : stat_mult, stat_stage, damage_mult, power_mult,
 --   accuracy_mult, crit_stage, priority_change, type_immunity, type_resist,
@@ -763,8 +764,19 @@ CREATE TABLE ability_effect (
   status_id  TEXT REFERENCES status_condition(id),
   field_effect_id TEXT REFERENCES field_effect(id),
   value      REAL,
-  unit       TEXT CHECK (unit IS NULL OR unit IN ('multiplier','stages','fraction','percent','turns','flag'))
-) STRICT;
+  unit       TEXT CHECK (unit IS NULL OR unit IN ('multiplier','stages','fraction','percent','turns','flag')) ,
+  condition_kind TEXT CHECK (condition_kind IS NULL OR condition_kind IN (
+    'weather','terrain','move_category','move_type','effectiveness','hp_at_most','hp_at_least','species','form','holder_type','contact')),
+  condition_field_effect_id TEXT REFERENCES field_effect(id),
+  condition_ref TEXT,
+  condition_value REAL CHECK (
+    (condition_kind IS NULL AND condition_field_effect_id IS NULL AND condition_ref IS NULL AND condition_value IS NULL)
+    OR (condition_kind IN ('weather','terrain') AND condition_field_effect_id IS NOT NULL AND condition_ref IS NULL AND condition_value IS NULL)
+    OR (condition_kind = 'move_category' AND condition_field_effect_id IS NULL AND condition_ref IN ('physical','special','status') AND condition_value IS NULL)
+    OR (condition_kind = 'effectiveness' AND condition_field_effect_id IS NULL AND condition_ref IN ('super-effective','not-very-effective') AND condition_value IS NULL)
+    OR (condition_kind IN ('move_type','holder_type','species','form') AND condition_field_effect_id IS NULL AND condition_ref IS NOT NULL AND condition_value IS NULL)
+    OR (condition_kind IN ('hp_at_most','hp_at_least') AND condition_field_effect_id IS NULL AND condition_ref IS NULL AND condition_value > 0 AND condition_value <= 1)
+    OR (condition_kind = 'contact' AND condition_field_effect_id IS NULL AND condition_ref IS NULL AND condition_value IS NULL))) STRICT;
 CREATE UNIQUE INDEX ability_effect_key ON ability_effect(
   ability_id, game_id, effect, trigger, target, IFNULL(stat,''), IFNULL(type_id,''), IFNULL(status_id,''), IFNULL(field_effect_id,''));
 CREATE INDEX ability_effect_lookup ON ability_effect(ability_id, game_id);
@@ -785,8 +797,19 @@ CREATE TABLE item_effect (
   type_id TEXT REFERENCES type(id),
   status_id TEXT REFERENCES status_condition(id),
   value   REAL,
-  unit    TEXT CHECK (unit IS NULL OR unit IN ('multiplier','stages','fraction','percent','turns','flag'))
-) STRICT;
+  unit    TEXT CHECK (unit IS NULL OR unit IN ('multiplier','stages','fraction','percent','turns','flag')) ,
+  condition_kind TEXT CHECK (condition_kind IS NULL OR condition_kind IN (
+    'weather','terrain','move_category','move_type','effectiveness','hp_at_most','hp_at_least','species','form','holder_type','contact')),
+  condition_field_effect_id TEXT REFERENCES field_effect(id),
+  condition_ref TEXT,
+  condition_value REAL CHECK (
+    (condition_kind IS NULL AND condition_field_effect_id IS NULL AND condition_ref IS NULL AND condition_value IS NULL)
+    OR (condition_kind IN ('weather','terrain') AND condition_field_effect_id IS NOT NULL AND condition_ref IS NULL AND condition_value IS NULL)
+    OR (condition_kind = 'move_category' AND condition_field_effect_id IS NULL AND condition_ref IN ('physical','special','status') AND condition_value IS NULL)
+    OR (condition_kind = 'effectiveness' AND condition_field_effect_id IS NULL AND condition_ref IN ('super-effective','not-very-effective') AND condition_value IS NULL)
+    OR (condition_kind IN ('move_type','holder_type','species','form') AND condition_field_effect_id IS NULL AND condition_ref IS NOT NULL AND condition_value IS NULL)
+    OR (condition_kind IN ('hp_at_most','hp_at_least') AND condition_field_effect_id IS NULL AND condition_ref IS NULL AND condition_value > 0 AND condition_value <= 1)
+    OR (condition_kind = 'contact' AND condition_field_effect_id IS NULL AND condition_ref IS NULL AND condition_value IS NULL))) STRICT;
 CREATE UNIQUE INDEX item_effect_key ON item_effect(
   item_id, game_id, effect, trigger, target, IFNULL(stat,''), IFNULL(type_id,''), IFNULL(status_id,''));
 CREATE INDEX item_effect_lookup ON item_effect(item_id, game_id);

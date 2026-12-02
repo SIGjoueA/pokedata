@@ -42,12 +42,13 @@ def main():
     jobs = [(a, b, c.replace("\u2019", "'"), d_.replace("\u2019", "'"), e) for a, b, c, d_, e in jobs]
     for site, api, base, idx in (("bulbapedia", "https://bulbapedia.bulbagarden.net/w/api.php", "https://bulbapedia.bulbagarden.net/wiki/", 2),
                                  ("pokepedia", "https://www.pokepedia.fr/api.php", "https://www.pokepedia.fr/", 3)):
-        titles = [j[idx] for j in jobs]
-        plain = {j[idx]: j[idx][:-len(" (talent)")] for j in jobs if idx == 3 and j[0] == "ability"}   # Pokepedia: « X (talent) » only when X is ambiguous
+        jobs_ = [j for j in jobs if not (f"{site}:effects:{j[0]}:{j[1]}" in m and (d / f"{site}_{j[0]}_{j[1]}.wiki").exists())]   # lot 5e2 : only the new pages
+        titles = [j[idx] for j in jobs_]
+        plain = {j[idx]: j[idx][:-len(" (talent)")] for j in jobs_ if idx == 3 and j[0] == "ability"}   # Pokepedia: « X (talent) » only when X is ambiguous
         got = mw_batch(api, titles + sorted(set(plain.values())))
         for t, pl in plain.items():
             if t not in got and pl in got: got[t] = got[pl]
-        for j in jobs:
+        for j in jobs_:
             t = j[idx]
             if t not in got:
                 print("MISSING", site, j[0], j[1], t); continue

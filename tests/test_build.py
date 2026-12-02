@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.5.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.6.0")
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -409,7 +409,7 @@ class Battle(unittest.TestCase):
         return json.loads(r[0][0]) if r else None
 
     def test_schema_1_5_tables(self):
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.5.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.6.0")
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are filled by lot 5e (see Phase5eEffects)
@@ -704,7 +704,7 @@ class Phase5dPvp(unittest.TestCase):
 
 
 class Phase5eEffects(unittest.TestCase):
-    """Phase 5, lot 5e: structured effects of abilities and held items (schema 1.5.0, no schema change)."""
+    """Phase 5, lots 5e and 5e2: structured effects of abilities and held items, with a structured condition (schema 1.6.0)."""
 
     def setUp(self):
         self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
@@ -724,10 +724,10 @@ class Phase5eEffects(unittest.TestCase):
                 self.q("SELECT e.* FROM item_effect e JOIN item a ON a.id=e.item_id WHERE a.slug=? ORDER BY e.id", slug)]
 
     def test_counts_and_foreign_keys(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect"), 112)
-        self.assertEqual(self.one("SELECT COUNT(DISTINCT ability_id) FROM ability_effect"), 92)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_effect"), 107)
-        self.assertEqual(self.one("SELECT COUNT(DISTINCT item_id) FROM item_effect"), 100)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect"), 144)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT ability_id) FROM ability_effect"), 115)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_effect"), 151)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT item_id) FROM item_effect"), 138)
         self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect e LEFT JOIN ability a ON a.id=e.ability_id WHERE a.id IS NULL"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_effect e LEFT JOIN item a ON a.id=e.item_id WHERE a.id IS NULL"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect WHERE game_id<>'sv'"), 0)
@@ -750,24 +750,64 @@ class Phase5eEffects(unittest.TestCase):
     def test_no_single_source_row_and_open_questions(self):
         self.assertEqual(self.one("""SELECT COUNT(*) FROM verification WHERE table_name IN ('ability_effect','item_effect')
                                       AND status NOT IN ('unanimous','majority')"""), 0)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name IN ('ability_effect','item_effect')"), 219)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open' AND table_name IN ('ability_effect','item_effect')"), 16)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name IN ('ability_effect','item_effect')"), 295)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open' AND table_name IN ('ability_effect','item_effect')"), 19)
         # an effect that fewer than two sources confirm has no row
-        self.assertEqual(self.ab("flare-boost"), [])
+        self.assertEqual(self.ab("as-one-glastrier"), [])
         self.assertEqual(self.it("figy-berry"), [])
 
+    def cond(self, table, col, slug):
+        owner = "ability" if table == "ability_effect" else "item"
+        return [(r["effect"], r["stat"], r["type_id"], r["value"], r["condition_kind"], r["condition_field_effect_id"], r["condition_ref"], r["condition_value"]) for r in
+                self.q(f"SELECT e.* FROM {table} e JOIN {owner} a ON a.id=e.{col} WHERE a.slug=? ORDER BY e.id", slug)]
+
+    def test_conditions(self):
+        c = lambda t, s_: self.cond(t, "ability_id" if t == "ability_effect" else "item_id", s_)
+        self.assertEqual(c("ability_effect", "chlorophyll"), [("stat_mult", "spe", None, 2.0, "weather", "sun", None, None)])
+        self.assertEqual(c("ability_effect", "surge-surfer"), [("stat_mult", "spe", None, 2.0, "terrain", "electric-terrain", None, None)])
+        self.assertEqual(c("ability_effect", "multiscale"), [("damage_mult", None, None, 0.5, "hp_at_least", None, None, 1.0)])
+        self.assertEqual(c("ability_effect", "tinted-lens"), [("damage_mult", None, None, 2.0, "effectiveness", None, "not-very-effective", None)])
+        self.assertEqual(c("ability_effect", "flare-boost"), [("power_mult", None, None, 1.5, "move_category", None, "special", None)])
+        self.assertEqual(c("ability_effect", "blaze")[0][4:], ("hp_at_most", None, None, 1 / 3))
+        self.assertEqual(c("item_effect", "damp-rock"), [("weather_extend", None, None, 3.0, "weather", "rain", None, None)])
+        self.assertEqual(c("item_effect", "expert-belt"), [("damage_mult", None, None, 1.2, "effectiveness", None, "super-effective", None)])
+        self.assertEqual(c("item_effect", "light-ball")[0][4:], ("species", None, "25", None))
+        self.assertEqual(c("item_effect", "thick-club"), [("stat_mult", "atk", None, 2.0, "species", None, "104,105", None)])
+        self.assertEqual(c("item_effect", "black-sludge"), [("hp_fraction_heal", None, None, 0.0625, "holder_type", None, "poison", None)])
+        self.assertEqual(c("item_effect", "fire-gem"), [("power_mult", None, "fire", 1.3, None, None, None, None)])
+        # unconditional rows keep a NULL condition (the 4 columns all NULL)
+        self.assertEqual(c("ability_effect", "intimidate")[0][4:], (None, None, None, None))
+        self.assertEqual(c("item_effect", "choice-band")[0][4:], (None, None, None, None))
+        for t in ("ability_effect", "item_effect"):
+            self.assertEqual(self.one(f"SELECT COUNT(*) FROM {t} WHERE condition_kind IS NULL AND (condition_field_effect_id IS NOT NULL OR condition_ref IS NOT NULL OR condition_value IS NOT NULL)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect WHERE condition_kind IS NOT NULL"), 42)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_effect WHERE condition_kind IS NOT NULL"), 27)
+
+    def test_condition_references(self):
+        for t in ("ability_effect", "item_effect"):
+            self.assertEqual(self.one(f"SELECT COUNT(*) FROM {t} WHERE condition_kind IN ('move_type','holder_type') AND condition_ref NOT IN (SELECT id FROM type)"), 0)
+            for r in self.q(f"SELECT condition_ref FROM {t} WHERE condition_kind='species'"):
+                for sid in r[0].split(","):
+                    self.assertEqual(self.one("SELECT COUNT(*) FROM species WHERE id=?", int(sid)), 1)
+        # the CHECKs close the vocabulary
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.db.execute("UPDATE ability_effect SET condition_kind='moon' WHERE id=1")
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.db.execute("UPDATE item_effect SET condition_kind='move_category', condition_ref='fire' WHERE id=1")
+        self.db.rollback()
+
     def test_held_items_added(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 140)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 176)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item i LEFT JOIN translation t ON t.entity_type='item' AND t.entity_id=CAST(i.id AS TEXT) AND t.field='name' AND t.language_id='en' WHERE t.text IS NULL"), 0)
         self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='item' AND field='name' AND language_id='en' AND entity_id=(SELECT CAST(id AS TEXT) FROM item WHERE slug='choice-band')"), "Choice Band")
 
     def test_endpoints(self):
         ab = json.loads((API / "battle" / "abilities.json").read_text("utf-8"))
         it = json.loads((API / "battle" / "items.json").read_text("utf-8"))
-        self.assertEqual(ab["counts"], {"abilities_total": 307, "abilities_with_effects": 92, "effects": 112})
-        self.assertEqual(it["counts"], {"items_with_effects": 100, "effects": 107})
-        self.assertEqual(len(ab["open_questions"]), 5)
-        self.assertEqual(len(it["open_questions"]), 11)
+        self.assertEqual(ab["counts"], {"abilities_total": 307, "abilities_with_effects": 115, "effects": 144, "conditional_effects": 42})
+        self.assertEqual(it["counts"], {"items_with_effects": 138, "effects": 151, "conditional_effects": 27})
+        self.assertEqual(len(ab["open_questions"]), 7)
+        self.assertEqual(len(it["open_questions"]), 12)
         intim = next(a for a in ab["abilities"] if a["slug"] == "intimidate")
         self.assertEqual(intim["effects"][0]["value"], -1.0)
         self.assertEqual(intim["names"]["fr"], "Intimidation")
@@ -868,4 +908,4 @@ class Phase5cRaids(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7"):
             self.assertIn(k, ep)
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.5.0")
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.6.0")

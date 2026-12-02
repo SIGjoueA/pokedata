@@ -1,23 +1,47 @@
 {
- "abilities_candidates": 104,
+ "abilities_candidates": 133,
  "abilities_total": 307,
- "abilities_with_effects": 92,
- "discrepancies_added": 47,
- "items_added": 96,
- "items_candidates": 106,
- "items_with_effects": 100,
+ "abilities_with_effects": 115,
+ "conditional_rows": {
+  "ability_effect": 42,
+  "item_effect": 27
+ },
+ "conditions": {
+  "contact": 2,
+  "effectiveness": 7,
+  "holder_type": 1,
+  "hp_at_least": 4,
+  "hp_at_most": 6,
+  "move_category": 10,
+  "move_type": 2,
+  "species": 16,
+  "terrain": 3,
+  "weather": 18
+ },
+ "control_generation_ix": {
+  "false_confirmed": 28,
+  "mutants": 374
+ },
+ "control_whole_section": {
+  "false_confirmed": 29,
+  "mutants": 374
+ },
+ "discrepancies_added": 69,
+ "items_added": 132,
+ "items_candidates": 145,
+ "items_with_effects": 138,
  "notes": [],
  "open": {
-  "ability_effect": 5,
-  "item_effect": 11
+  "ability_effect": 7,
+  "item_effect": 12
  },
  "published": {
-  "ability_effect": 112,
-  "item_effect": 107
+  "ability_effect": 144,
+  "item_effect": 151
  },
  "rows": {
-  "ability_effect": 112,
-  "item_effect": 107
+  "ability_effect": 144,
+  "item_effect": 151
  },
  "skipped": {
   "ability-not-in-sv": [
@@ -28,13 +52,18 @@
    "aerilate",
    "iron-barbs",
    "zen-mode",
-   "stance-change"
+   "stance-change",
+   "flower-gift",
+   "neuroforce",
+   "defeatist",
+   "schooling",
+   "power-construct"
   ]
  },
  "sources": {
   "0": 2,
-  "1": 14,
-  "2": 40,
-  "3": 179
+  "1": 17,
+  "2": 83,
+  "3": 212
  }
 }

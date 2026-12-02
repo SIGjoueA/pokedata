@@ -124513,3 +124513,723 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 700326,translation,"[""item"",""689"",""name"",""zh-Hans"",null,null]",text,76,"""雪球""",1
 700327,translation,"[""item"",""689"",""name"",""zh-Hant"",null,null]",text,73,"""雪球""",1
 700328,translation,"[""item"",""689"",""name"",""zh-Hant"",null,null]",text,76,"""雪球""",1
+701203,translation,"[""item"",""112"",""name"",""de"",null,null]",text,73,"""Adamant-Orb""",1
+701204,translation,"[""item"",""112"",""name"",""de"",null,null]",text,76,"""Adamant-Orb""",1
+701205,translation,"[""item"",""112"",""name"",""en"",null,null]",text,73,"""Adamant Orb""",1
+701206,translation,"[""item"",""112"",""name"",""en"",null,null]",text,76,"""Adamant Orb""",1
+701207,translation,"[""item"",""112"",""name"",""es"",null,null]",text,73,"""Diamansfera""",1
+701208,translation,"[""item"",""112"",""name"",""es"",null,null]",text,76,"""Diamansfera""",1
+701209,translation,"[""item"",""112"",""name"",""es-419"",null,null]",text,73,"""Diamansfera""",1
+701210,translation,"[""item"",""112"",""name"",""es-419"",null,null]",text,76,"""Diamansfera""",1
+701211,translation,"[""item"",""112"",""name"",""fr"",null,null]",text,73,"""Orbe Adamant""",1
+701212,translation,"[""item"",""112"",""name"",""fr"",null,null]",text,76,"""Orbe Adamant""",1
+701213,translation,"[""item"",""112"",""name"",""it"",null,null]",text,73,"""Adamasfera""",1
+701214,translation,"[""item"",""112"",""name"",""it"",null,null]",text,76,"""Adamasfera""",1
+701215,translation,"[""item"",""112"",""name"",""ja"",null,null]",text,73,"""こんごうだま""",1
+701216,translation,"[""item"",""112"",""name"",""ja"",null,null]",text,76,"""こんごうだま""",1
+701217,translation,"[""item"",""112"",""name"",""ko"",null,null]",text,73,"""금강옥""",1
+701218,translation,"[""item"",""112"",""name"",""ko"",null,null]",text,76,"""금강옥""",1
+701219,translation,"[""item"",""112"",""name"",""zh-Hans"",null,null]",text,73,"""金刚宝珠""",1
+701220,translation,"[""item"",""112"",""name"",""zh-Hans"",null,null]",text,76,"""金刚宝珠""",1
+701221,translation,"[""item"",""112"",""name"",""zh-Hant"",null,null]",text,73,"""金剛寶珠""",1
+701222,translation,"[""item"",""112"",""name"",""zh-Hant"",null,null]",text,76,"""金剛寶珠""",1
+701223,translation,"[""item"",""113"",""name"",""de"",null,null]",text,73,"""Weiß-Orb""",1
+701224,translation,"[""item"",""113"",""name"",""de"",null,null]",text,76,"""Weiß-Orb""",1
+701225,translation,"[""item"",""113"",""name"",""en"",null,null]",text,73,"""Lustrous Orb""",1
+701226,translation,"[""item"",""113"",""name"",""en"",null,null]",text,76,"""Lustrous Orb""",1
+701227,translation,"[""item"",""113"",""name"",""es"",null,null]",text,73,"""Lustresfera""",1
+701228,translation,"[""item"",""113"",""name"",""es"",null,null]",text,76,"""Lustresfera""",1
+701229,translation,"[""item"",""113"",""name"",""es-419"",null,null]",text,73,"""Lustroesfera""",1
+701230,translation,"[""item"",""113"",""name"",""es-419"",null,null]",text,76,"""Lustresfera""",0
+701231,translation,"[""item"",""113"",""name"",""fr"",null,null]",text,73,"""Orbe Perlé""",1
+701232,translation,"[""item"",""113"",""name"",""fr"",null,null]",text,76,"""Orbe Perlé""",1
+701233,translation,"[""item"",""113"",""name"",""it"",null,null]",text,73,"""Splendisfera""",1
+701234,translation,"[""item"",""113"",""name"",""it"",null,null]",text,76,"""Splendisfera""",1
+701235,translation,"[""item"",""113"",""name"",""ja"",null,null]",text,73,"""しらたま""",1
+701236,translation,"[""item"",""113"",""name"",""ja"",null,null]",text,76,"""しらたま""",1
+701237,translation,"[""item"",""113"",""name"",""ko"",null,null]",text,73,"""백옥""",1
+701238,translation,"[""item"",""113"",""name"",""ko"",null,null]",text,76,"""백옥""",1
+701239,translation,"[""item"",""113"",""name"",""zh-Hans"",null,null]",text,73,"""白玉宝珠""",1
+701240,translation,"[""item"",""113"",""name"",""zh-Hans"",null,null]",text,76,"""白玉宝珠""",1
+701241,translation,"[""item"",""113"",""name"",""zh-Hant"",null,null]",text,73,"""白玉寶珠""",1
+701242,translation,"[""item"",""113"",""name"",""zh-Hant"",null,null]",text,76,"""白玉寶珠""",1
+701243,translation,"[""item"",""202"",""name"",""de"",null,null]",text,73,"""Seelentau""",1
+701244,translation,"[""item"",""202"",""name"",""de"",null,null]",text,76,"""Seelentau""",1
+701245,translation,"[""item"",""202"",""name"",""en"",null,null]",text,73,"""Soul Dew""",1
+701246,translation,"[""item"",""202"",""name"",""en"",null,null]",text,76,"""Soul Dew""",1
+701247,translation,"[""item"",""202"",""name"",""es"",null,null]",text,73,"""Rocío Bondad""",1
+701248,translation,"[""item"",""202"",""name"",""es"",null,null]",text,76,"""Rocío Bondad""",1
+701249,translation,"[""item"",""202"",""name"",""es-419"",null,null]",text,73,"""Rocío Bondad""",1
+701250,translation,"[""item"",""202"",""name"",""es-419"",null,null]",text,76,"""Rocío Bondad""",1
+701251,translation,"[""item"",""202"",""name"",""fr"",null,null]",text,73,"""Rosée Âme""",1
+701252,translation,"[""item"",""202"",""name"",""fr"",null,null]",text,76,"""Rosée Âme""",1
+701253,translation,"[""item"",""202"",""name"",""it"",null,null]",text,73,"""Cuorugiada""",1
+701254,translation,"[""item"",""202"",""name"",""it"",null,null]",text,76,"""Cuorugiada""",1
+701255,translation,"[""item"",""202"",""name"",""ja"",null,null]",text,73,"""こころのしずく""",1
+701256,translation,"[""item"",""202"",""name"",""ja"",null,null]",text,76,"""こころのしずく""",1
+701257,translation,"[""item"",""202"",""name"",""ko"",null,null]",text,73,"""마음의물방울""",1
+701258,translation,"[""item"",""202"",""name"",""ko"",null,null]",text,76,"""마음의물방울""",1
+701259,translation,"[""item"",""202"",""name"",""zh-Hans"",null,null]",text,73,"""心之水滴""",1
+701260,translation,"[""item"",""202"",""name"",""zh-Hans"",null,null]",text,76,"""心之水滴""",1
+701261,translation,"[""item"",""202"",""name"",""zh-Hant"",null,null]",text,73,"""心之水滴""",1
+701262,translation,"[""item"",""202"",""name"",""zh-Hant"",null,null]",text,76,"""心之水滴""",1
+701263,translation,"[""item"",""213"",""name"",""de"",null,null]",text,73,"""Kugelblitz""",1
+701264,translation,"[""item"",""213"",""name"",""de"",null,null]",text,76,"""Kugelblitz""",1
+701265,translation,"[""item"",""213"",""name"",""en"",null,null]",text,73,"""Light Ball""",1
+701266,translation,"[""item"",""213"",""name"",""en"",null,null]",text,76,"""Light Ball""",1
+701267,translation,"[""item"",""213"",""name"",""es"",null,null]",text,73,"""Bola Luminosa""",1
+701268,translation,"[""item"",""213"",""name"",""es"",null,null]",text,76,"""Bola Luminosa""",1
+701269,translation,"[""item"",""213"",""name"",""es-419"",null,null]",text,73,"""Bola Luminosa""",1
+701270,translation,"[""item"",""213"",""name"",""es-419"",null,null]",text,76,"""Bola Luminosa""",1
+701271,translation,"[""item"",""213"",""name"",""fr"",null,null]",text,73,"""Balle Lumière""",1
+701272,translation,"[""item"",""213"",""name"",""fr"",null,null]",text,76,"""Balle Lumière""",1
+701273,translation,"[""item"",""213"",""name"",""it"",null,null]",text,73,"""Elettropalla""",1
+701274,translation,"[""item"",""213"",""name"",""it"",null,null]",text,76,"""Elettropalla""",1
+701275,translation,"[""item"",""213"",""name"",""ja"",null,null]",text,73,"""でんきだま""",1
+701276,translation,"[""item"",""213"",""name"",""ja"",null,null]",text,76,"""でんきだま""",1
+701277,translation,"[""item"",""213"",""name"",""ko"",null,null]",text,73,"""전기구슬""",1
+701278,translation,"[""item"",""213"",""name"",""ko"",null,null]",text,76,"""전기구슬""",1
+701279,translation,"[""item"",""213"",""name"",""zh-Hans"",null,null]",text,73,"""电气球""",1
+701280,translation,"[""item"",""213"",""name"",""zh-Hans"",null,null]",text,76,"""电气球""",1
+701281,translation,"[""item"",""213"",""name"",""zh-Hant"",null,null]",text,73,"""電氣球""",1
+701282,translation,"[""item"",""213"",""name"",""zh-Hant"",null,null]",text,76,"""電氣球""",1
+701283,translation,"[""item"",""233"",""name"",""de"",null,null]",text,73,"""Lucky Punch""",1
+701284,translation,"[""item"",""233"",""name"",""de"",null,null]",text,76,"""Lucky Punch""",1
+701285,translation,"[""item"",""233"",""name"",""en"",null,null]",text,73,"""Lucky Punch""",1
+701286,translation,"[""item"",""233"",""name"",""en"",null,null]",text,76,"""Lucky Punch""",1
+701287,translation,"[""item"",""233"",""name"",""es"",null,null]",text,73,"""Puño Suerte""",1
+701288,translation,"[""item"",""233"",""name"",""es"",null,null]",text,76,"""Puño Suerte""",1
+701289,translation,"[""item"",""233"",""name"",""es-419"",null,null]",text,73,"""Puño Suerte""",1
+701290,translation,"[""item"",""233"",""name"",""es-419"",null,null]",text,76,"""Puño Suerte""",1
+701291,translation,"[""item"",""233"",""name"",""fr"",null,null]",text,73,"""Poing Chance""",1
+701292,translation,"[""item"",""233"",""name"",""fr"",null,null]",text,76,"""Poing Chance""",1
+701293,translation,"[""item"",""233"",""name"",""it"",null,null]",text,73,"""Fortunpugno""",1
+701294,translation,"[""item"",""233"",""name"",""it"",null,null]",text,76,"""Fortunpugno""",1
+701295,translation,"[""item"",""233"",""name"",""ja"",null,null]",text,73,"""ラッキーパンチ""",1
+701296,translation,"[""item"",""233"",""name"",""ja"",null,null]",text,76,"""ラッキーパンチ""",1
+701297,translation,"[""item"",""233"",""name"",""ko"",null,null]",text,73,"""럭키펀치""",1
+701298,translation,"[""item"",""233"",""name"",""ko"",null,null]",text,76,"""럭키펀치""",1
+701299,translation,"[""item"",""233"",""name"",""zh-Hans"",null,null]",text,73,"""吉利拳""",1
+701300,translation,"[""item"",""233"",""name"",""zh-Hans"",null,null]",text,76,"""吉利拳""",1
+701301,translation,"[""item"",""233"",""name"",""zh-Hant"",null,null]",text,73,"""吉利拳""",1
+701302,translation,"[""item"",""233"",""name"",""zh-Hant"",null,null]",text,76,"""吉利拳""",1
+701303,translation,"[""item"",""235"",""name"",""de"",null,null]",text,73,"""Kampfknochen""",1
+701304,translation,"[""item"",""235"",""name"",""de"",null,null]",text,76,"""Kampfknochen""",1
+701305,translation,"[""item"",""235"",""name"",""en"",null,null]",text,73,"""Thick Club""",1
+701306,translation,"[""item"",""235"",""name"",""en"",null,null]",text,76,"""Thick Club""",1
+701307,translation,"[""item"",""235"",""name"",""es"",null,null]",text,73,"""Hueso Grueso""",1
+701308,translation,"[""item"",""235"",""name"",""es"",null,null]",text,76,"""Hueso Grueso""",1
+701309,translation,"[""item"",""235"",""name"",""es-419"",null,null]",text,73,"""Hueso Grueso""",1
+701310,translation,"[""item"",""235"",""name"",""es-419"",null,null]",text,76,"""Hueso Grueso""",1
+701311,translation,"[""item"",""235"",""name"",""fr"",null,null]",text,73,"""Masse Os""",1
+701312,translation,"[""item"",""235"",""name"",""fr"",null,null]",text,76,"""Masse Os""",1
+701313,translation,"[""item"",""235"",""name"",""it"",null,null]",text,73,"""Osso spesso""",1
+701314,translation,"[""item"",""235"",""name"",""it"",null,null]",text,76,"""Ossospesso""",0
+701315,translation,"[""item"",""235"",""name"",""ja"",null,null]",text,73,"""ふといホネ""",1
+701316,translation,"[""item"",""235"",""name"",""ja"",null,null]",text,76,"""ふといホネ""",1
+701317,translation,"[""item"",""235"",""name"",""ko"",null,null]",text,73,"""굵은뼈""",1
+701318,translation,"[""item"",""235"",""name"",""ko"",null,null]",text,76,"""굵은뼈""",1
+701319,translation,"[""item"",""235"",""name"",""zh-Hans"",null,null]",text,73,"""粗骨头""",1
+701320,translation,"[""item"",""235"",""name"",""zh-Hans"",null,null]",text,76,"""粗骨头""",1
+701321,translation,"[""item"",""235"",""name"",""zh-Hant"",null,null]",text,73,"""粗骨頭""",1
+701322,translation,"[""item"",""235"",""name"",""zh-Hant"",null,null]",text,76,"""粗骨頭""",1
+701323,translation,"[""item"",""236"",""name"",""de"",null,null]",text,73,"""Lauchstange""",1
+701324,translation,"[""item"",""236"",""name"",""de"",null,null]",text,76,"""Lauchstange""",1
+701325,translation,"[""item"",""236"",""name"",""en"",null,null]",text,73,"""Leek""",1
+701326,translation,"[""item"",""236"",""name"",""en"",null,null]",text,76,"""Leek""",1
+701327,translation,"[""item"",""236"",""name"",""es"",null,null]",text,73,"""Puerro""",1
+701328,translation,"[""item"",""236"",""name"",""es"",null,null]",text,76,"""Puerro""",1
+701329,translation,"[""item"",""236"",""name"",""es-419"",null,null]",text,73,"""Puerro""",1
+701330,translation,"[""item"",""236"",""name"",""es-419"",null,null]",text,76,"""Puerro""",1
+701331,translation,"[""item"",""236"",""name"",""fr"",null,null]",text,73,"""Poireau""",1
+701332,translation,"[""item"",""236"",""name"",""fr"",null,null]",text,76,"""Poireau""",1
+701333,translation,"[""item"",""236"",""name"",""it"",null,null]",text,73,"""Porro""",1
+701334,translation,"[""item"",""236"",""name"",""it"",null,null]",text,76,"""Gambo""",0
+701335,translation,"[""item"",""236"",""name"",""ja"",null,null]",text,73,"""ながねぎ""",1
+701336,translation,"[""item"",""236"",""name"",""ja"",null,null]",text,76,"""ながねぎ""",1
+701337,translation,"[""item"",""236"",""name"",""ko"",null,null]",text,73,"""대파""",1
+701338,translation,"[""item"",""236"",""name"",""ko"",null,null]",text,76,"""대파""",1
+701339,translation,"[""item"",""236"",""name"",""zh-Hans"",null,null]",text,73,"""大葱""",1
+701340,translation,"[""item"",""236"",""name"",""zh-Hans"",null,null]",text,76,"""大葱""",1
+701341,translation,"[""item"",""236"",""name"",""zh-Hant"",null,null]",text,73,"""大蔥""",1
+701342,translation,"[""item"",""236"",""name"",""zh-Hant"",null,null]",text,76,"""大蔥""",1
+701343,translation,"[""item"",""243"",""name"",""de"",null,null]",text,73,"""Muskelband""",1
+701344,translation,"[""item"",""243"",""name"",""de"",null,null]",text,76,"""Muskelband""",1
+701345,translation,"[""item"",""243"",""name"",""en"",null,null]",text,73,"""Muscle Band""",1
+701346,translation,"[""item"",""243"",""name"",""en"",null,null]",text,76,"""Muscle Band""",1
+701347,translation,"[""item"",""243"",""name"",""es"",null,null]",text,73,"""Cinta Fuerte""",1
+701348,translation,"[""item"",""243"",""name"",""es"",null,null]",text,76,"""Cinta Fuerte""",1
+701349,translation,"[""item"",""243"",""name"",""es-419"",null,null]",text,73,"""Cinta Fuerte""",1
+701350,translation,"[""item"",""243"",""name"",""es-419"",null,null]",text,76,"""Cinta Fuerte""",1
+701351,translation,"[""item"",""243"",""name"",""fr"",null,null]",text,73,"""Bandeau Muscle""",1
+701352,translation,"[""item"",""243"",""name"",""fr"",null,null]",text,76,"""Bandeau Muscle""",1
+701353,translation,"[""item"",""243"",""name"",""it"",null,null]",text,73,"""Muscolbanda""",1
+701354,translation,"[""item"",""243"",""name"",""it"",null,null]",text,76,"""Muscolbanda""",1
+701355,translation,"[""item"",""243"",""name"",""ja"",null,null]",text,73,"""ちからのハチマキ""",1
+701356,translation,"[""item"",""243"",""name"",""ja"",null,null]",text,76,"""ちからのハチマキ""",1
+701357,translation,"[""item"",""243"",""name"",""ko"",null,null]",text,73,"""힘의머리띠""",1
+701358,translation,"[""item"",""243"",""name"",""ko"",null,null]",text,76,"""힘의머리띠""",1
+701359,translation,"[""item"",""243"",""name"",""zh-Hans"",null,null]",text,73,"""力量头带""",1
+701360,translation,"[""item"",""243"",""name"",""zh-Hans"",null,null]",text,76,"""力量头带""",1
+701361,translation,"[""item"",""243"",""name"",""zh-Hant"",null,null]",text,73,"""力量頭帶""",1
+701362,translation,"[""item"",""243"",""name"",""zh-Hant"",null,null]",text,76,"""力量頭帶""",1
+701363,translation,"[""item"",""244"",""name"",""de"",null,null]",text,73,"""Schlaubrille""",1
+701364,translation,"[""item"",""244"",""name"",""de"",null,null]",text,76,"""Schlaubrille""",1
+701365,translation,"[""item"",""244"",""name"",""en"",null,null]",text,73,"""Wise Glasses""",1
+701366,translation,"[""item"",""244"",""name"",""en"",null,null]",text,76,"""Wise Glasses""",1
+701367,translation,"[""item"",""244"",""name"",""es"",null,null]",text,73,"""Gafas Especiales""",1
+701368,translation,"[""item"",""244"",""name"",""es"",null,null]",text,76,"""Gafas Especiales""",1
+701369,translation,"[""item"",""244"",""name"",""es-419"",null,null]",text,73,"""Lentes Especiales""",1
+701370,translation,"[""item"",""244"",""name"",""es-419"",null,null]",text,76,"""Lentes Especiales""",1
+701371,translation,"[""item"",""244"",""name"",""fr"",null,null]",text,73,"""Lunettes Sages""",1
+701372,translation,"[""item"",""244"",""name"",""fr"",null,null]",text,76,"""Lunettes Sages""",1
+701373,translation,"[""item"",""244"",""name"",""it"",null,null]",text,73,"""Saviocchiali""",1
+701374,translation,"[""item"",""244"",""name"",""it"",null,null]",text,76,"""Saviocchiali""",1
+701375,translation,"[""item"",""244"",""name"",""ja"",null,null]",text,73,"""ものしりメガネ""",1
+701376,translation,"[""item"",""244"",""name"",""ja"",null,null]",text,76,"""ものしりメガネ""",1
+701377,translation,"[""item"",""244"",""name"",""ko"",null,null]",text,73,"""박식안경""",1
+701378,translation,"[""item"",""244"",""name"",""ko"",null,null]",text,76,"""박식안경""",1
+701379,translation,"[""item"",""244"",""name"",""zh-Hans"",null,null]",text,73,"""博识眼镜""",1
+701380,translation,"[""item"",""244"",""name"",""zh-Hans"",null,null]",text,76,"""博识眼镜""",1
+701381,translation,"[""item"",""244"",""name"",""zh-Hant"",null,null]",text,73,"""博識眼鏡""",1
+701382,translation,"[""item"",""244"",""name"",""zh-Hant"",null,null]",text,76,"""博識眼鏡""",1
+701383,translation,"[""item"",""245"",""name"",""de"",null,null]",text,73,"""Expertengurt""",1
+701384,translation,"[""item"",""245"",""name"",""de"",null,null]",text,76,"""Expertengurt""",1
+701385,translation,"[""item"",""245"",""name"",""en"",null,null]",text,73,"""Expert Belt""",1
+701386,translation,"[""item"",""245"",""name"",""en"",null,null]",text,76,"""Expert Belt""",1
+701387,translation,"[""item"",""245"",""name"",""es"",null,null]",text,73,"""Cinturón de Experto""",1
+701388,translation,"[""item"",""245"",""name"",""es"",null,null]",text,76,"""Cinta Experto""",0
+701389,translation,"[""item"",""245"",""name"",""es-419"",null,null]",text,73,"""Cinturón de Experto""",1
+701390,translation,"[""item"",""245"",""name"",""es-419"",null,null]",text,76,"""Cinta Experto""",0
+701391,translation,"[""item"",""245"",""name"",""fr"",null,null]",text,73,"""Ceinture Pro""",1
+701392,translation,"[""item"",""245"",""name"",""fr"",null,null]",text,76,"""Ceinture Pro""",1
+701393,translation,"[""item"",""245"",""name"",""it"",null,null]",text,73,"""Abilcintura""",1
+701394,translation,"[""item"",""245"",""name"",""it"",null,null]",text,76,"""Abilcintura""",1
+701395,translation,"[""item"",""245"",""name"",""ja"",null,null]",text,73,"""たつじんのおび""",1
+701396,translation,"[""item"",""245"",""name"",""ja"",null,null]",text,76,"""たつじんのおび""",1
+701397,translation,"[""item"",""245"",""name"",""ko"",null,null]",text,73,"""달인의띠""",1
+701398,translation,"[""item"",""245"",""name"",""ko"",null,null]",text,76,"""달인의띠""",1
+701399,translation,"[""item"",""245"",""name"",""zh-Hans"",null,null]",text,73,"""达人带""",1
+701400,translation,"[""item"",""245"",""name"",""zh-Hans"",null,null]",text,76,"""达人带""",1
+701401,translation,"[""item"",""245"",""name"",""zh-Hant"",null,null]",text,73,"""達人帶""",1
+701402,translation,"[""item"",""245"",""name"",""zh-Hant"",null,null]",text,76,"""達人帶""",1
+701403,translation,"[""item"",""251"",""name"",""de"",null,null]",text,73,"""Flottstaub""",1
+701404,translation,"[""item"",""251"",""name"",""de"",null,null]",text,76,"""Flottstaub""",1
+701405,translation,"[""item"",""251"",""name"",""en"",null,null]",text,73,"""Quick Powder""",1
+701406,translation,"[""item"",""251"",""name"",""en"",null,null]",text,76,"""Quick Powder""",1
+701407,translation,"[""item"",""251"",""name"",""es"",null,null]",text,73,"""Polvo Veloz""",1
+701408,translation,"[""item"",""251"",""name"",""es"",null,null]",text,76,"""Polvo Veloz""",1
+701409,translation,"[""item"",""251"",""name"",""es-419"",null,null]",text,73,"""Polvo Velocidad""",1
+701410,translation,"[""item"",""251"",""name"",""es-419"",null,null]",text,76,"""Polvo Veloz""",0
+701411,translation,"[""item"",""251"",""name"",""fr"",null,null]",text,73,"""Poudre Vite""",1
+701412,translation,"[""item"",""251"",""name"",""fr"",null,null]",text,76,"""Poudre Vite""",1
+701413,translation,"[""item"",""251"",""name"",""it"",null,null]",text,73,"""Velopolvere""",1
+701414,translation,"[""item"",""251"",""name"",""it"",null,null]",text,76,"""Velopolvere""",1
+701415,translation,"[""item"",""251"",""name"",""ja"",null,null]",text,73,"""スピードパウダー""",1
+701416,translation,"[""item"",""251"",""name"",""ja"",null,null]",text,76,"""スピードパウダー""",1
+701417,translation,"[""item"",""251"",""name"",""ko"",null,null]",text,73,"""스피드파우더""",1
+701418,translation,"[""item"",""251"",""name"",""ko"",null,null]",text,76,"""스피드파우더""",1
+701419,translation,"[""item"",""251"",""name"",""zh-Hans"",null,null]",text,73,"""速度粉""",1
+701420,translation,"[""item"",""251"",""name"",""zh-Hans"",null,null]",text,76,"""速度粉""",1
+701421,translation,"[""item"",""251"",""name"",""zh-Hant"",null,null]",text,73,"""速度粉""",1
+701422,translation,"[""item"",""251"",""name"",""zh-Hant"",null,null]",text,76,"""速度粉""",1
+701423,translation,"[""item"",""258"",""name"",""de"",null,null]",text,73,"""Giftschleim""",1
+701424,translation,"[""item"",""258"",""name"",""de"",null,null]",text,76,"""Giftschleim""",1
+701425,translation,"[""item"",""258"",""name"",""en"",null,null]",text,73,"""Black Sludge""",1
+701426,translation,"[""item"",""258"",""name"",""en"",null,null]",text,76,"""Black Sludge""",1
+701427,translation,"[""item"",""258"",""name"",""es"",null,null]",text,73,"""Lodo Negro""",1
+701428,translation,"[""item"",""258"",""name"",""es"",null,null]",text,76,"""Lodo Negro""",1
+701429,translation,"[""item"",""258"",""name"",""es-419"",null,null]",text,73,"""Lodo Negro""",1
+701430,translation,"[""item"",""258"",""name"",""es-419"",null,null]",text,76,"""Lodo Negro""",1
+701431,translation,"[""item"",""258"",""name"",""fr"",null,null]",text,73,"""Boue Noire""",1
+701432,translation,"[""item"",""258"",""name"",""fr"",null,null]",text,76,"""Boue Noire""",1
+701433,translation,"[""item"",""258"",""name"",""it"",null,null]",text,73,"""Fangopece""",1
+701434,translation,"[""item"",""258"",""name"",""it"",null,null]",text,76,"""Fangopece""",1
+701435,translation,"[""item"",""258"",""name"",""ja"",null,null]",text,73,"""くろいヘドロ""",1
+701436,translation,"[""item"",""258"",""name"",""ja"",null,null]",text,76,"""くろいヘドロ""",1
+701437,translation,"[""item"",""258"",""name"",""ko"",null,null]",text,73,"""검은오물""",1
+701438,translation,"[""item"",""258"",""name"",""ko"",null,null]",text,76,"""검은오물""",1
+701439,translation,"[""item"",""258"",""name"",""zh-Hans"",null,null]",text,73,"""黑色污泥""",1
+701440,translation,"[""item"",""258"",""name"",""zh-Hans"",null,null]",text,76,"""黑色污泥""",1
+701441,translation,"[""item"",""258"",""name"",""zh-Hant"",null,null]",text,73,"""黑色污泥""",1
+701442,translation,"[""item"",""258"",""name"",""zh-Hant"",null,null]",text,76,"""黑色污泥""",1
+701443,translation,"[""item"",""259"",""name"",""de"",null,null]",text,73,"""Eisbrocken""",1
+701444,translation,"[""item"",""259"",""name"",""de"",null,null]",text,76,"""Eisbrocken""",1
+701445,translation,"[""item"",""259"",""name"",""en"",null,null]",text,73,"""Icy Rock""",1
+701446,translation,"[""item"",""259"",""name"",""en"",null,null]",text,76,"""Icy Rock""",1
+701447,translation,"[""item"",""259"",""name"",""es"",null,null]",text,73,"""Roca Helada""",1
+701448,translation,"[""item"",""259"",""name"",""es"",null,null]",text,76,"""Roca Helada""",1
+701449,translation,"[""item"",""259"",""name"",""es-419"",null,null]",text,73,"""Roca Helada""",1
+701450,translation,"[""item"",""259"",""name"",""es-419"",null,null]",text,76,"""Roca Helada""",1
+701451,translation,"[""item"",""259"",""name"",""fr"",null,null]",text,73,"""Roche Glace""",1
+701452,translation,"[""item"",""259"",""name"",""fr"",null,null]",text,76,"""Roche Glace""",1
+701453,translation,"[""item"",""259"",""name"",""it"",null,null]",text,73,"""Rocciafredda""",1
+701454,translation,"[""item"",""259"",""name"",""it"",null,null]",text,76,"""Rocciafredda""",1
+701455,translation,"[""item"",""259"",""name"",""ja"",null,null]",text,73,"""つめたいいわ""",1
+701456,translation,"[""item"",""259"",""name"",""ja"",null,null]",text,76,"""つめたいいわ""",1
+701457,translation,"[""item"",""259"",""name"",""ko"",null,null]",text,73,"""차가운바위""",1
+701458,translation,"[""item"",""259"",""name"",""ko"",null,null]",text,76,"""차가운바위""",1
+701459,translation,"[""item"",""259"",""name"",""zh-Hans"",null,null]",text,73,"""冰冷岩石""",1
+701460,translation,"[""item"",""259"",""name"",""zh-Hans"",null,null]",text,76,"""冰冷岩石""",1
+701461,translation,"[""item"",""259"",""name"",""zh-Hant"",null,null]",text,73,"""冰冷岩石""",1
+701462,translation,"[""item"",""259"",""name"",""zh-Hant"",null,null]",text,76,"""冰冷岩石""",1
+701463,translation,"[""item"",""260"",""name"",""de"",null,null]",text,73,"""Glattbrocken""",1
+701464,translation,"[""item"",""260"",""name"",""de"",null,null]",text,76,"""Glattbrocken""",1
+701465,translation,"[""item"",""260"",""name"",""en"",null,null]",text,73,"""Smooth Rock""",1
+701466,translation,"[""item"",""260"",""name"",""en"",null,null]",text,76,"""Smooth Rock""",1
+701467,translation,"[""item"",""260"",""name"",""es"",null,null]",text,73,"""Roca Suave""",1
+701468,translation,"[""item"",""260"",""name"",""es"",null,null]",text,76,"""Roca Suave""",1
+701469,translation,"[""item"",""260"",""name"",""es-419"",null,null]",text,73,"""Roca Suave""",1
+701470,translation,"[""item"",""260"",""name"",""es-419"",null,null]",text,76,"""Roca Suave""",1
+701471,translation,"[""item"",""260"",""name"",""fr"",null,null]",text,73,"""Roche Lisse""",1
+701472,translation,"[""item"",""260"",""name"",""fr"",null,null]",text,76,"""Roche Lisse""",1
+701473,translation,"[""item"",""260"",""name"",""it"",null,null]",text,73,"""Roccialiscia""",1
+701474,translation,"[""item"",""260"",""name"",""it"",null,null]",text,76,"""Roccialiscia""",1
+701475,translation,"[""item"",""260"",""name"",""ja"",null,null]",text,73,"""さらさらいわ""",1
+701476,translation,"[""item"",""260"",""name"",""ja"",null,null]",text,76,"""さらさらいわ""",1
+701477,translation,"[""item"",""260"",""name"",""ko"",null,null]",text,73,"""보송보송바위""",1
+701478,translation,"[""item"",""260"",""name"",""ko"",null,null]",text,76,"""보송보송바위""",1
+701479,translation,"[""item"",""260"",""name"",""zh-Hans"",null,null]",text,73,"""沙沙岩石""",1
+701480,translation,"[""item"",""260"",""name"",""zh-Hans"",null,null]",text,76,"""沙沙岩石""",1
+701481,translation,"[""item"",""260"",""name"",""zh-Hant"",null,null]",text,73,"""沙沙岩石""",1
+701482,translation,"[""item"",""260"",""name"",""zh-Hant"",null,null]",text,76,"""沙沙岩石""",1
+701483,translation,"[""item"",""261"",""name"",""de"",null,null]",text,73,"""Heißbrocken""",1
+701484,translation,"[""item"",""261"",""name"",""de"",null,null]",text,76,"""Heißbrocken""",1
+701485,translation,"[""item"",""261"",""name"",""en"",null,null]",text,73,"""Heat Rock""",1
+701486,translation,"[""item"",""261"",""name"",""en"",null,null]",text,76,"""Heat Rock""",1
+701487,translation,"[""item"",""261"",""name"",""es"",null,null]",text,73,"""Roca Calor""",1
+701488,translation,"[""item"",""261"",""name"",""es"",null,null]",text,76,"""Roca Calor""",1
+701489,translation,"[""item"",""261"",""name"",""es-419"",null,null]",text,73,"""Roca Calor""",1
+701490,translation,"[""item"",""261"",""name"",""es-419"",null,null]",text,76,"""Roca Calor""",1
+701491,translation,"[""item"",""261"",""name"",""fr"",null,null]",text,73,"""Roche Chaude""",1
+701492,translation,"[""item"",""261"",""name"",""fr"",null,null]",text,76,"""Roche Chaude""",1
+701493,translation,"[""item"",""261"",""name"",""it"",null,null]",text,73,"""Rocciacalda""",1
+701494,translation,"[""item"",""261"",""name"",""it"",null,null]",text,76,"""Rocciacalda""",1
+701495,translation,"[""item"",""261"",""name"",""ja"",null,null]",text,73,"""あついいわ""",1
+701496,translation,"[""item"",""261"",""name"",""ja"",null,null]",text,76,"""あついいわ""",1
+701497,translation,"[""item"",""261"",""name"",""ko"",null,null]",text,73,"""뜨거운바위""",1
+701498,translation,"[""item"",""261"",""name"",""ko"",null,null]",text,76,"""뜨거운바위""",1
+701499,translation,"[""item"",""261"",""name"",""zh-Hans"",null,null]",text,73,"""炽热岩石""",1
+701500,translation,"[""item"",""261"",""name"",""zh-Hans"",null,null]",text,76,"""炽热岩石""",1
+701501,translation,"[""item"",""261"",""name"",""zh-Hant"",null,null]",text,73,"""熾熱岩石""",1
+701502,translation,"[""item"",""261"",""name"",""zh-Hant"",null,null]",text,76,"""熾熱岩石""",1
+701503,translation,"[""item"",""262"",""name"",""de"",null,null]",text,73,"""Nassbrocken""",1
+701504,translation,"[""item"",""262"",""name"",""de"",null,null]",text,76,"""Nassbrocken""",1
+701505,translation,"[""item"",""262"",""name"",""en"",null,null]",text,73,"""Damp Rock""",1
+701506,translation,"[""item"",""262"",""name"",""en"",null,null]",text,76,"""Damp Rock""",1
+701507,translation,"[""item"",""262"",""name"",""es"",null,null]",text,73,"""Roca Lluvia""",1
+701508,translation,"[""item"",""262"",""name"",""es"",null,null]",text,76,"""Roca Lluvia""",1
+701509,translation,"[""item"",""262"",""name"",""es-419"",null,null]",text,73,"""Roca Lluvia""",1
+701510,translation,"[""item"",""262"",""name"",""es-419"",null,null]",text,76,"""Roca Lluvia""",1
+701511,translation,"[""item"",""262"",""name"",""fr"",null,null]",text,73,"""Roche Humide""",1
+701512,translation,"[""item"",""262"",""name"",""fr"",null,null]",text,76,"""Roche Humide""",1
+701513,translation,"[""item"",""262"",""name"",""it"",null,null]",text,73,"""Rocciaumida""",1
+701514,translation,"[""item"",""262"",""name"",""it"",null,null]",text,76,"""Rocciaumida""",1
+701515,translation,"[""item"",""262"",""name"",""ja"",null,null]",text,73,"""しめったいわ""",1
+701516,translation,"[""item"",""262"",""name"",""ja"",null,null]",text,76,"""しめったいわ""",1
+701517,translation,"[""item"",""262"",""name"",""ko"",null,null]",text,73,"""축축한바위""",1
+701518,translation,"[""item"",""262"",""name"",""ko"",null,null]",text,76,"""축축한바위""",1
+701519,translation,"[""item"",""262"",""name"",""zh-Hans"",null,null]",text,73,"""潮湿岩石""",1
+701520,translation,"[""item"",""262"",""name"",""zh-Hans"",null,null]",text,76,"""潮湿岩石""",1
+701521,translation,"[""item"",""262"",""name"",""zh-Hant"",null,null]",text,73,"""潮濕岩石""",1
+701522,translation,"[""item"",""262"",""name"",""zh-Hant"",null,null]",text,76,"""潮濕岩石""",1
+701523,translation,"[""item"",""442"",""name"",""de"",null,null]",text,73,"""Platinum-Orb""",1
+701524,translation,"[""item"",""442"",""name"",""de"",null,null]",text,76,"""Platinum-Orb""",1
+701525,translation,"[""item"",""442"",""name"",""en"",null,null]",text,73,"""Griseous Orb""",1
+701526,translation,"[""item"",""442"",""name"",""en"",null,null]",text,76,"""Griseous Orb""",1
+701527,translation,"[""item"",""442"",""name"",""es"",null,null]",text,73,"""Griseosfera""",1
+701528,translation,"[""item"",""442"",""name"",""es"",null,null]",text,76,"""Griseosfera""",1
+701529,translation,"[""item"",""442"",""name"",""es-419"",null,null]",text,73,"""Griseoesfera""",1
+701530,translation,"[""item"",""442"",""name"",""es-419"",null,null]",text,76,"""Griseosfera""",0
+701531,translation,"[""item"",""442"",""name"",""fr"",null,null]",text,73,"""Orbe Platiné""",1
+701532,translation,"[""item"",""442"",""name"",""fr"",null,null]",text,76,"""Orbe Platiné""",1
+701533,translation,"[""item"",""442"",""name"",""it"",null,null]",text,73,"""Grigiosfera""",1
+701534,translation,"[""item"",""442"",""name"",""it"",null,null]",text,76,"""Grigiosfera""",1
+701535,translation,"[""item"",""442"",""name"",""ja"",null,null]",text,73,"""はっきんだま""",1
+701536,translation,"[""item"",""442"",""name"",""ja"",null,null]",text,76,"""はっきんだま""",1
+701537,translation,"[""item"",""442"",""name"",""ko"",null,null]",text,73,"""백금옥""",1
+701538,translation,"[""item"",""442"",""name"",""ko"",null,null]",text,76,"""백금옥""",1
+701539,translation,"[""item"",""442"",""name"",""zh-Hans"",null,null]",text,73,"""白金宝珠""",1
+701540,translation,"[""item"",""442"",""name"",""zh-Hans"",null,null]",text,76,"""白金宝珠""",1
+701541,translation,"[""item"",""442"",""name"",""zh-Hant"",null,null]",text,73,"""白金寶珠""",1
+701542,translation,"[""item"",""442"",""name"",""zh-Hant"",null,null]",text,76,"""白金寶珠""",1
+701543,translation,"[""item"",""591"",""name"",""de"",null,null]",text,73,"""Feuerjuwel""",1
+701544,translation,"[""item"",""591"",""name"",""de"",null,null]",text,76,"""Feuerjuwel""",1
+701545,translation,"[""item"",""591"",""name"",""en"",null,null]",text,73,"""Fire Gem""",1
+701546,translation,"[""item"",""591"",""name"",""en"",null,null]",text,76,"""Fire Gem""",1
+701547,translation,"[""item"",""591"",""name"",""es"",null,null]",text,73,"""Gema Fuego""",1
+701548,translation,"[""item"",""591"",""name"",""es"",null,null]",text,76,"""Gema Fuego""",1
+701549,translation,"[""item"",""591"",""name"",""es-419"",null,null]",text,73,"""Gema Fuego""",1
+701550,translation,"[""item"",""591"",""name"",""es-419"",null,null]",text,76,"""Gema Fuego""",1
+701551,translation,"[""item"",""591"",""name"",""fr"",null,null]",text,73,"""Joyau Feu""",1
+701552,translation,"[""item"",""591"",""name"",""fr"",null,null]",text,76,"""Joyau Feu""",1
+701553,translation,"[""item"",""591"",""name"",""it"",null,null]",text,73,"""Bijoufuoco""",1
+701554,translation,"[""item"",""591"",""name"",""it"",null,null]",text,76,"""Bijoufuoco""",1
+701555,translation,"[""item"",""591"",""name"",""ja"",null,null]",text,73,"""ほのおのジュエル""",1
+701556,translation,"[""item"",""591"",""name"",""ja"",null,null]",text,76,"""ほのおのジュエル""",1
+701557,translation,"[""item"",""591"",""name"",""ko"",null,null]",text,73,"""불꽃주얼""",1
+701558,translation,"[""item"",""591"",""name"",""ko"",null,null]",text,76,"""불꽃주얼""",1
+701559,translation,"[""item"",""591"",""name"",""zh-Hans"",null,null]",text,73,"""火之宝石""",1
+701560,translation,"[""item"",""591"",""name"",""zh-Hans"",null,null]",text,76,"""火之宝石""",1
+701561,translation,"[""item"",""591"",""name"",""zh-Hant"",null,null]",text,73,"""火之寶石""",1
+701562,translation,"[""item"",""591"",""name"",""zh-Hant"",null,null]",text,76,"""火之寶石""",1
+701563,translation,"[""item"",""592"",""name"",""de"",null,null]",text,73,"""Wasserjuwel""",1
+701564,translation,"[""item"",""592"",""name"",""de"",null,null]",text,76,"""Wasserjuwel""",1
+701565,translation,"[""item"",""592"",""name"",""en"",null,null]",text,73,"""Water Gem""",1
+701566,translation,"[""item"",""592"",""name"",""en"",null,null]",text,76,"""Water Gem""",1
+701567,translation,"[""item"",""592"",""name"",""es"",null,null]",text,73,"""Gema Agua""",1
+701568,translation,"[""item"",""592"",""name"",""es"",null,null]",text,76,"""Gema Agua""",1
+701569,translation,"[""item"",""592"",""name"",""es-419"",null,null]",text,73,"""Gema Agua""",1
+701570,translation,"[""item"",""592"",""name"",""es-419"",null,null]",text,76,"""Gema Agua""",1
+701571,translation,"[""item"",""592"",""name"",""fr"",null,null]",text,73,"""Joyau Eau""",1
+701572,translation,"[""item"",""592"",""name"",""fr"",null,null]",text,76,"""Joyau Eau""",1
+701573,translation,"[""item"",""592"",""name"",""it"",null,null]",text,73,"""Bijouacqua""",1
+701574,translation,"[""item"",""592"",""name"",""it"",null,null]",text,76,"""Bijouacqua""",1
+701575,translation,"[""item"",""592"",""name"",""ja"",null,null]",text,73,"""みずのジュエル""",1
+701576,translation,"[""item"",""592"",""name"",""ja"",null,null]",text,76,"""みずのジュエル""",1
+701577,translation,"[""item"",""592"",""name"",""ko"",null,null]",text,73,"""물주얼""",1
+701578,translation,"[""item"",""592"",""name"",""ko"",null,null]",text,76,"""물주얼""",1
+701579,translation,"[""item"",""592"",""name"",""zh-Hans"",null,null]",text,73,"""水之宝石""",1
+701580,translation,"[""item"",""592"",""name"",""zh-Hans"",null,null]",text,76,"""水之宝石""",1
+701581,translation,"[""item"",""592"",""name"",""zh-Hant"",null,null]",text,73,"""水之寶石""",1
+701582,translation,"[""item"",""592"",""name"",""zh-Hant"",null,null]",text,76,"""水之寶石""",1
+701583,translation,"[""item"",""593"",""name"",""de"",null,null]",text,73,"""Elektrojuwel""",1
+701584,translation,"[""item"",""593"",""name"",""de"",null,null]",text,76,"""Elektrojuwel""",1
+701585,translation,"[""item"",""593"",""name"",""en"",null,null]",text,73,"""Electric Gem""",1
+701586,translation,"[""item"",""593"",""name"",""en"",null,null]",text,76,"""Electric Gem""",1
+701587,translation,"[""item"",""593"",""name"",""es"",null,null]",text,73,"""Gema Eléctrico""",1
+701588,translation,"[""item"",""593"",""name"",""es"",null,null]",text,76,"""Gema Eléctrica""",0
+701589,translation,"[""item"",""593"",""name"",""es-419"",null,null]",text,73,"""Gema Eléctrico""",1
+701590,translation,"[""item"",""593"",""name"",""es-419"",null,null]",text,76,"""Gema Eléctrica""",0
+701591,translation,"[""item"",""593"",""name"",""fr"",null,null]",text,73,"""Joyau Électrik""",1
+701592,translation,"[""item"",""593"",""name"",""fr"",null,null]",text,76,"""Joyau Électrik""",1
+701593,translation,"[""item"",""593"",""name"",""it"",null,null]",text,73,"""Bijouelettro""",1
+701594,translation,"[""item"",""593"",""name"",""it"",null,null]",text,76,"""Bijouelettro""",1
+701595,translation,"[""item"",""593"",""name"",""ja"",null,null]",text,73,"""でんきのジュエル""",1
+701596,translation,"[""item"",""593"",""name"",""ja"",null,null]",text,76,"""でんきのジュエル""",1
+701597,translation,"[""item"",""593"",""name"",""ko"",null,null]",text,73,"""전기주얼""",1
+701598,translation,"[""item"",""593"",""name"",""ko"",null,null]",text,76,"""전기주얼""",1
+701599,translation,"[""item"",""593"",""name"",""zh-Hans"",null,null]",text,73,"""电之宝石""",1
+701600,translation,"[""item"",""593"",""name"",""zh-Hans"",null,null]",text,76,"""电之宝石""",1
+701601,translation,"[""item"",""593"",""name"",""zh-Hant"",null,null]",text,73,"""電之寶石""",1
+701602,translation,"[""item"",""593"",""name"",""zh-Hant"",null,null]",text,76,"""電之寶石""",1
+701603,translation,"[""item"",""594"",""name"",""de"",null,null]",text,73,"""Pflanzenjuwel""",1
+701604,translation,"[""item"",""594"",""name"",""de"",null,null]",text,76,"""Pflanzenjuwel""",1
+701605,translation,"[""item"",""594"",""name"",""en"",null,null]",text,73,"""Grass Gem""",1
+701606,translation,"[""item"",""594"",""name"",""en"",null,null]",text,76,"""Grass Gem""",1
+701607,translation,"[""item"",""594"",""name"",""es"",null,null]",text,73,"""Gema Planta""",1
+701608,translation,"[""item"",""594"",""name"",""es"",null,null]",text,76,"""Gema Planta""",1
+701609,translation,"[""item"",""594"",""name"",""es-419"",null,null]",text,73,"""Gema Planta""",1
+701610,translation,"[""item"",""594"",""name"",""es-419"",null,null]",text,76,"""Gema Planta""",1
+701611,translation,"[""item"",""594"",""name"",""fr"",null,null]",text,73,"""Joyau Plante""",1
+701612,translation,"[""item"",""594"",""name"",""fr"",null,null]",text,76,"""Joyau Plante""",1
+701613,translation,"[""item"",""594"",""name"",""it"",null,null]",text,73,"""Bijouerba""",1
+701614,translation,"[""item"",""594"",""name"",""it"",null,null]",text,76,"""Bijouerba""",1
+701615,translation,"[""item"",""594"",""name"",""ja"",null,null]",text,73,"""くさのジュエル""",1
+701616,translation,"[""item"",""594"",""name"",""ja"",null,null]",text,76,"""くさのジュエル""",1
+701617,translation,"[""item"",""594"",""name"",""ko"",null,null]",text,73,"""풀주얼""",1
+701618,translation,"[""item"",""594"",""name"",""ko"",null,null]",text,76,"""풀주얼""",1
+701619,translation,"[""item"",""594"",""name"",""zh-Hans"",null,null]",text,73,"""草之宝石""",1
+701620,translation,"[""item"",""594"",""name"",""zh-Hans"",null,null]",text,76,"""草之宝石""",1
+701621,translation,"[""item"",""594"",""name"",""zh-Hant"",null,null]",text,73,"""草之寶石""",1
+701622,translation,"[""item"",""594"",""name"",""zh-Hant"",null,null]",text,76,"""草之寶石""",1
+701623,translation,"[""item"",""595"",""name"",""de"",null,null]",text,73,"""Eisjuwel""",1
+701624,translation,"[""item"",""595"",""name"",""de"",null,null]",text,76,"""Eisjuwel""",1
+701625,translation,"[""item"",""595"",""name"",""en"",null,null]",text,73,"""Ice Gem""",1
+701626,translation,"[""item"",""595"",""name"",""en"",null,null]",text,76,"""Ice Gem""",1
+701627,translation,"[""item"",""595"",""name"",""es"",null,null]",text,73,"""Gema Hielo""",1
+701628,translation,"[""item"",""595"",""name"",""es"",null,null]",text,76,"""Gema Hielo""",1
+701629,translation,"[""item"",""595"",""name"",""es-419"",null,null]",text,73,"""Gema Hielo""",1
+701630,translation,"[""item"",""595"",""name"",""es-419"",null,null]",text,76,"""Gema Hielo""",1
+701631,translation,"[""item"",""595"",""name"",""fr"",null,null]",text,73,"""Joyau Glace""",1
+701632,translation,"[""item"",""595"",""name"",""fr"",null,null]",text,76,"""Joyau Glace""",1
+701633,translation,"[""item"",""595"",""name"",""it"",null,null]",text,73,"""Bijoughiaccio""",1
+701634,translation,"[""item"",""595"",""name"",""it"",null,null]",text,76,"""Bijoughiaccio""",1
+701635,translation,"[""item"",""595"",""name"",""ja"",null,null]",text,73,"""こおりのジュエル""",1
+701636,translation,"[""item"",""595"",""name"",""ja"",null,null]",text,76,"""こおりのジュエル""",1
+701637,translation,"[""item"",""595"",""name"",""ko"",null,null]",text,73,"""얼음주얼""",1
+701638,translation,"[""item"",""595"",""name"",""ko"",null,null]",text,76,"""얼음주얼""",1
+701639,translation,"[""item"",""595"",""name"",""zh-Hans"",null,null]",text,73,"""冰之宝石""",1
+701640,translation,"[""item"",""595"",""name"",""zh-Hans"",null,null]",text,76,"""冰之宝石""",1
+701641,translation,"[""item"",""595"",""name"",""zh-Hant"",null,null]",text,73,"""冰之寶石""",1
+701642,translation,"[""item"",""595"",""name"",""zh-Hant"",null,null]",text,76,"""冰之寶石""",1
+701643,translation,"[""item"",""596"",""name"",""de"",null,null]",text,73,"""Kampfjuwel""",1
+701644,translation,"[""item"",""596"",""name"",""de"",null,null]",text,76,"""Kampfjuwel""",1
+701645,translation,"[""item"",""596"",""name"",""en"",null,null]",text,73,"""Fighting Gem""",1
+701646,translation,"[""item"",""596"",""name"",""en"",null,null]",text,76,"""Fighting Gem""",1
+701647,translation,"[""item"",""596"",""name"",""es"",null,null]",text,73,"""Gema Lucha""",1
+701648,translation,"[""item"",""596"",""name"",""es"",null,null]",text,76,"""Gema Lucha""",1
+701649,translation,"[""item"",""596"",""name"",""es-419"",null,null]",text,73,"""Gema Pelea""",1
+701650,translation,"[""item"",""596"",""name"",""es-419"",null,null]",text,76,"""Gema Lucha""",0
+701651,translation,"[""item"",""596"",""name"",""fr"",null,null]",text,73,"""Joyau Combat""",1
+701652,translation,"[""item"",""596"",""name"",""fr"",null,null]",text,76,"""Joyau Combat""",1
+701653,translation,"[""item"",""596"",""name"",""it"",null,null]",text,73,"""Bijoulotta""",1
+701654,translation,"[""item"",""596"",""name"",""it"",null,null]",text,76,"""Bijoulotta""",1
+701655,translation,"[""item"",""596"",""name"",""ja"",null,null]",text,73,"""かくとうジュエル""",1
+701656,translation,"[""item"",""596"",""name"",""ja"",null,null]",text,76,"""かくとうジュエル""",1
+701657,translation,"[""item"",""596"",""name"",""ko"",null,null]",text,73,"""격투주얼""",1
+701658,translation,"[""item"",""596"",""name"",""ko"",null,null]",text,76,"""격투주얼""",1
+701659,translation,"[""item"",""596"",""name"",""zh-Hans"",null,null]",text,73,"""格斗宝石""",1
+701660,translation,"[""item"",""596"",""name"",""zh-Hans"",null,null]",text,76,"""格斗宝石""",1
+701661,translation,"[""item"",""596"",""name"",""zh-Hant"",null,null]",text,73,"""格鬥寶石""",1
+701662,translation,"[""item"",""596"",""name"",""zh-Hant"",null,null]",text,76,"""格鬥寶石""",1
+701663,translation,"[""item"",""597"",""name"",""de"",null,null]",text,73,"""Giftjuwel""",1
+701664,translation,"[""item"",""597"",""name"",""de"",null,null]",text,76,"""Giftjuwel""",1
+701665,translation,"[""item"",""597"",""name"",""en"",null,null]",text,73,"""Poison Gem""",1
+701666,translation,"[""item"",""597"",""name"",""en"",null,null]",text,76,"""Poison Gem""",1
+701667,translation,"[""item"",""597"",""name"",""es"",null,null]",text,73,"""Gema Veneno""",1
+701668,translation,"[""item"",""597"",""name"",""es"",null,null]",text,76,"""Gema Veneno""",1
+701669,translation,"[""item"",""597"",""name"",""es-419"",null,null]",text,73,"""Gema Veneno""",1
+701670,translation,"[""item"",""597"",""name"",""es-419"",null,null]",text,76,"""Gema Veneno""",1
+701671,translation,"[""item"",""597"",""name"",""fr"",null,null]",text,73,"""Joyau Poison""",1
+701672,translation,"[""item"",""597"",""name"",""fr"",null,null]",text,76,"""Joyau Poison""",1
+701673,translation,"[""item"",""597"",""name"",""it"",null,null]",text,73,"""Bijouveleno""",1
+701674,translation,"[""item"",""597"",""name"",""it"",null,null]",text,76,"""Bijouveleno""",1
+701675,translation,"[""item"",""597"",""name"",""ja"",null,null]",text,73,"""どくのジュエル""",1
+701676,translation,"[""item"",""597"",""name"",""ja"",null,null]",text,76,"""どくのジュエル""",1
+701677,translation,"[""item"",""597"",""name"",""ko"",null,null]",text,73,"""독주얼""",1
+701678,translation,"[""item"",""597"",""name"",""ko"",null,null]",text,76,"""독주얼""",1
+701679,translation,"[""item"",""597"",""name"",""zh-Hans"",null,null]",text,73,"""毒之宝石""",1
+701680,translation,"[""item"",""597"",""name"",""zh-Hans"",null,null]",text,76,"""毒之宝石""",1
+701681,translation,"[""item"",""597"",""name"",""zh-Hant"",null,null]",text,73,"""毒之寶石""",1
+701682,translation,"[""item"",""597"",""name"",""zh-Hant"",null,null]",text,76,"""毒之寶石""",1
+701683,translation,"[""item"",""598"",""name"",""de"",null,null]",text,73,"""Bodenjuwel""",1
+701684,translation,"[""item"",""598"",""name"",""de"",null,null]",text,76,"""Bodenjuwel""",1
+701685,translation,"[""item"",""598"",""name"",""en"",null,null]",text,73,"""Ground Gem""",1
+701686,translation,"[""item"",""598"",""name"",""en"",null,null]",text,76,"""Ground Gem""",1
+701687,translation,"[""item"",""598"",""name"",""es"",null,null]",text,73,"""Gema Tierra""",1
+701688,translation,"[""item"",""598"",""name"",""es"",null,null]",text,76,"""Gema Tierra""",1
+701689,translation,"[""item"",""598"",""name"",""es-419"",null,null]",text,73,"""Gema Tierra""",1
+701690,translation,"[""item"",""598"",""name"",""es-419"",null,null]",text,76,"""Gema Tierra""",1
+701691,translation,"[""item"",""598"",""name"",""fr"",null,null]",text,73,"""Joyau Sol""",1
+701692,translation,"[""item"",""598"",""name"",""fr"",null,null]",text,76,"""Joyau Sol""",1
+701693,translation,"[""item"",""598"",""name"",""it"",null,null]",text,73,"""Bijouterra""",1
+701694,translation,"[""item"",""598"",""name"",""it"",null,null]",text,76,"""Bijouterra""",1
+701695,translation,"[""item"",""598"",""name"",""ja"",null,null]",text,73,"""じめんのジュエル""",1
+701696,translation,"[""item"",""598"",""name"",""ja"",null,null]",text,76,"""じめんのジュエル""",1
+701697,translation,"[""item"",""598"",""name"",""ko"",null,null]",text,73,"""땅주얼""",1
+701698,translation,"[""item"",""598"",""name"",""ko"",null,null]",text,76,"""땅주얼""",1
+701699,translation,"[""item"",""598"",""name"",""zh-Hans"",null,null]",text,73,"""地面宝石""",1
+701700,translation,"[""item"",""598"",""name"",""zh-Hans"",null,null]",text,76,"""地面宝石""",1
+701701,translation,"[""item"",""598"",""name"",""zh-Hant"",null,null]",text,73,"""地面寶石""",1
+701702,translation,"[""item"",""598"",""name"",""zh-Hant"",null,null]",text,76,"""地面寶石""",1
+701703,translation,"[""item"",""599"",""name"",""de"",null,null]",text,73,"""Flugjuwel""",1
+701704,translation,"[""item"",""599"",""name"",""de"",null,null]",text,76,"""Flugjuwel""",1
+701705,translation,"[""item"",""599"",""name"",""en"",null,null]",text,73,"""Flying Gem""",1
+701706,translation,"[""item"",""599"",""name"",""en"",null,null]",text,76,"""Flying Gem""",1
+701707,translation,"[""item"",""599"",""name"",""es"",null,null]",text,73,"""Gema Volador""",1
+701708,translation,"[""item"",""599"",""name"",""es"",null,null]",text,76,"""Gema Voladora""",0
+701709,translation,"[""item"",""599"",""name"",""es-419"",null,null]",text,73,"""Gema Volador""",1
+701710,translation,"[""item"",""599"",""name"",""es-419"",null,null]",text,76,"""Gema Voladora""",0
+701711,translation,"[""item"",""599"",""name"",""fr"",null,null]",text,73,"""Joyau Vol""",1
+701712,translation,"[""item"",""599"",""name"",""fr"",null,null]",text,76,"""Joyau Vol""",1
+701713,translation,"[""item"",""599"",""name"",""it"",null,null]",text,73,"""Bijouvolante""",1
+701714,translation,"[""item"",""599"",""name"",""it"",null,null]",text,76,"""Bijouvolante""",1
+701715,translation,"[""item"",""599"",""name"",""ja"",null,null]",text,73,"""ひこうのジュエル""",1
+701716,translation,"[""item"",""599"",""name"",""ja"",null,null]",text,76,"""ひこうのジュエル""",1
+701717,translation,"[""item"",""599"",""name"",""ko"",null,null]",text,73,"""비행주얼""",1
+701718,translation,"[""item"",""599"",""name"",""ko"",null,null]",text,76,"""비행주얼""",1
+701719,translation,"[""item"",""599"",""name"",""zh-Hans"",null,null]",text,73,"""飞行宝石""",1
+701720,translation,"[""item"",""599"",""name"",""zh-Hans"",null,null]",text,76,"""飞行宝石""",1
+701721,translation,"[""item"",""599"",""name"",""zh-Hant"",null,null]",text,73,"""飛行寶石""",1
+701722,translation,"[""item"",""599"",""name"",""zh-Hant"",null,null]",text,76,"""飛行寶石""",1
+701723,translation,"[""item"",""600"",""name"",""de"",null,null]",text,73,"""Psychojuwel""",1
+701724,translation,"[""item"",""600"",""name"",""de"",null,null]",text,76,"""Psychojuwel""",1
+701725,translation,"[""item"",""600"",""name"",""en"",null,null]",text,73,"""Psychic Gem""",1
+701726,translation,"[""item"",""600"",""name"",""en"",null,null]",text,76,"""Psychic Gem""",1
+701727,translation,"[""item"",""600"",""name"",""es"",null,null]",text,73,"""Gema Psíquico""",1
+701728,translation,"[""item"",""600"",""name"",""es"",null,null]",text,76,"""Gema Psíquica""",0
+701729,translation,"[""item"",""600"",""name"",""es-419"",null,null]",text,73,"""Gema Psíquico""",1
+701730,translation,"[""item"",""600"",""name"",""es-419"",null,null]",text,76,"""Gema Psíquica""",0
+701731,translation,"[""item"",""600"",""name"",""fr"",null,null]",text,73,"""Joyau Psy""",1
+701732,translation,"[""item"",""600"",""name"",""fr"",null,null]",text,76,"""Joyau Psy""",1
+701733,translation,"[""item"",""600"",""name"",""it"",null,null]",text,73,"""Bijoupsico""",1
+701734,translation,"[""item"",""600"",""name"",""it"",null,null]",text,76,"""Bijoupsico""",1
+701735,translation,"[""item"",""600"",""name"",""ja"",null,null]",text,73,"""エスパージュエル""",1
+701736,translation,"[""item"",""600"",""name"",""ja"",null,null]",text,76,"""エスパージュエル""",1
+701737,translation,"[""item"",""600"",""name"",""ko"",null,null]",text,73,"""에스퍼주얼""",1
+701738,translation,"[""item"",""600"",""name"",""ko"",null,null]",text,76,"""에스퍼주얼""",1
+701739,translation,"[""item"",""600"",""name"",""zh-Hans"",null,null]",text,73,"""超能力宝石""",1
+701740,translation,"[""item"",""600"",""name"",""zh-Hans"",null,null]",text,76,"""超能力宝石""",1
+701741,translation,"[""item"",""600"",""name"",""zh-Hant"",null,null]",text,73,"""超能力寶石""",1
+701742,translation,"[""item"",""600"",""name"",""zh-Hant"",null,null]",text,76,"""超能力寶石""",1
+701743,translation,"[""item"",""601"",""name"",""de"",null,null]",text,73,"""Käferjuwel""",1
+701744,translation,"[""item"",""601"",""name"",""de"",null,null]",text,76,"""Käferjuwel""",1
+701745,translation,"[""item"",""601"",""name"",""en"",null,null]",text,73,"""Bug Gem""",1
+701746,translation,"[""item"",""601"",""name"",""en"",null,null]",text,76,"""Bug Gem""",1
+701747,translation,"[""item"",""601"",""name"",""es"",null,null]",text,73,"""Gema Bicho""",1
+701748,translation,"[""item"",""601"",""name"",""es"",null,null]",text,76,"""Gema Bicho""",1
+701749,translation,"[""item"",""601"",""name"",""es-419"",null,null]",text,73,"""Gema Insecto""",1
+701750,translation,"[""item"",""601"",""name"",""es-419"",null,null]",text,76,"""Gema Bicho""",0
+701751,translation,"[""item"",""601"",""name"",""fr"",null,null]",text,73,"""Joyau Insecte""",1
+701752,translation,"[""item"",""601"",""name"",""fr"",null,null]",text,76,"""Joyau Insecte""",1
+701753,translation,"[""item"",""601"",""name"",""it"",null,null]",text,73,"""Bijoucoleottero""",1
+701754,translation,"[""item"",""601"",""name"",""it"",null,null]",text,76,"""Bijoucoleottero""",1
+701755,translation,"[""item"",""601"",""name"",""ja"",null,null]",text,73,"""むしのジュエル""",1
+701756,translation,"[""item"",""601"",""name"",""ja"",null,null]",text,76,"""むしのジュエル""",1
+701757,translation,"[""item"",""601"",""name"",""ko"",null,null]",text,73,"""벌레주얼""",1
+701758,translation,"[""item"",""601"",""name"",""ko"",null,null]",text,76,"""벌레주얼""",1
+701759,translation,"[""item"",""601"",""name"",""zh-Hans"",null,null]",text,73,"""虫之宝石""",1
+701760,translation,"[""item"",""601"",""name"",""zh-Hans"",null,null]",text,76,"""虫之宝石""",1
+701761,translation,"[""item"",""601"",""name"",""zh-Hant"",null,null]",text,73,"""蟲之寶石""",1
+701762,translation,"[""item"",""601"",""name"",""zh-Hant"",null,null]",text,76,"""蟲之寶石""",1
+701763,translation,"[""item"",""602"",""name"",""de"",null,null]",text,73,"""Gesteinsjuwel""",1
+701764,translation,"[""item"",""602"",""name"",""de"",null,null]",text,76,"""Gesteinsjuwel""",1
+701765,translation,"[""item"",""602"",""name"",""en"",null,null]",text,73,"""Rock Gem""",1
+701766,translation,"[""item"",""602"",""name"",""en"",null,null]",text,76,"""Rock Gem""",1
+701767,translation,"[""item"",""602"",""name"",""es"",null,null]",text,73,"""Gema Roca""",1
+701768,translation,"[""item"",""602"",""name"",""es"",null,null]",text,76,"""Gema Roca""",1
+701769,translation,"[""item"",""602"",""name"",""es-419"",null,null]",text,73,"""Gema Roca""",1
+701770,translation,"[""item"",""602"",""name"",""es-419"",null,null]",text,76,"""Gema Roca""",1
+701771,translation,"[""item"",""602"",""name"",""fr"",null,null]",text,73,"""Joyau Roche""",1
+701772,translation,"[""item"",""602"",""name"",""fr"",null,null]",text,76,"""Joyau Roche""",1
+701773,translation,"[""item"",""602"",""name"",""it"",null,null]",text,73,"""Bijouroccia""",1
+701774,translation,"[""item"",""602"",""name"",""it"",null,null]",text,76,"""Bijouroccia""",1
+701775,translation,"[""item"",""602"",""name"",""ja"",null,null]",text,73,"""いわのジュエル""",1
+701776,translation,"[""item"",""602"",""name"",""ja"",null,null]",text,76,"""いわのジュエル""",1
+701777,translation,"[""item"",""602"",""name"",""ko"",null,null]",text,73,"""바위주얼""",1
+701778,translation,"[""item"",""602"",""name"",""ko"",null,null]",text,76,"""바위주얼""",1
+701779,translation,"[""item"",""602"",""name"",""zh-Hans"",null,null]",text,73,"""岩石宝石""",1
+701780,translation,"[""item"",""602"",""name"",""zh-Hans"",null,null]",text,76,"""岩石宝石""",1
+701781,translation,"[""item"",""602"",""name"",""zh-Hant"",null,null]",text,73,"""岩石寶石""",1
+701782,translation,"[""item"",""602"",""name"",""zh-Hant"",null,null]",text,76,"""岩石寶石""",1
+701783,translation,"[""item"",""603"",""name"",""de"",null,null]",text,73,"""Geisterjuwel""",1
+701784,translation,"[""item"",""603"",""name"",""de"",null,null]",text,76,"""Geisterjuwel""",1
+701785,translation,"[""item"",""603"",""name"",""en"",null,null]",text,73,"""Ghost Gem""",1
+701786,translation,"[""item"",""603"",""name"",""en"",null,null]",text,76,"""Ghost Gem""",1
+701787,translation,"[""item"",""603"",""name"",""es"",null,null]",text,73,"""Gema Fantasma""",1
+701788,translation,"[""item"",""603"",""name"",""es"",null,null]",text,76,"""Gema Fantasma""",1
+701789,translation,"[""item"",""603"",""name"",""es-419"",null,null]",text,73,"""Gema Fantasma""",1
+701790,translation,"[""item"",""603"",""name"",""es-419"",null,null]",text,76,"""Gema Fantasma""",1
+701791,translation,"[""item"",""603"",""name"",""fr"",null,null]",text,73,"""Joyau Spectre""",1
+701792,translation,"[""item"",""603"",""name"",""fr"",null,null]",text,76,"""Joyau Spectre""",1
+701793,translation,"[""item"",""603"",""name"",""it"",null,null]",text,73,"""Bijouspettro""",1
+701794,translation,"[""item"",""603"",""name"",""it"",null,null]",text,76,"""Bijouspettro""",1
+701795,translation,"[""item"",""603"",""name"",""ja"",null,null]",text,73,"""ゴーストジュエル""",1
+701796,translation,"[""item"",""603"",""name"",""ja"",null,null]",text,76,"""ゴーストジュエル""",1
+701797,translation,"[""item"",""603"",""name"",""ko"",null,null]",text,73,"""고스트주얼""",1
+701798,translation,"[""item"",""603"",""name"",""ko"",null,null]",text,76,"""고스트주얼""",1
+701799,translation,"[""item"",""603"",""name"",""zh-Hans"",null,null]",text,73,"""幽灵宝石""",1
+701800,translation,"[""item"",""603"",""name"",""zh-Hans"",null,null]",text,76,"""幽灵宝石""",1
+701801,translation,"[""item"",""603"",""name"",""zh-Hant"",null,null]",text,73,"""幽靈寶石""",1
+701802,translation,"[""item"",""603"",""name"",""zh-Hant"",null,null]",text,76,"""幽靈寶石""",1
+701803,translation,"[""item"",""604"",""name"",""de"",null,null]",text,73,"""Unlichtjuwel""",1
+701804,translation,"[""item"",""604"",""name"",""de"",null,null]",text,76,"""Unlichtjuwel""",1
+701805,translation,"[""item"",""604"",""name"",""en"",null,null]",text,73,"""Dark Gem""",1
+701806,translation,"[""item"",""604"",""name"",""en"",null,null]",text,76,"""Dark Gem""",1
+701807,translation,"[""item"",""604"",""name"",""es"",null,null]",text,73,"""Gema Siniestro""",1
+701808,translation,"[""item"",""604"",""name"",""es"",null,null]",text,76,"""Gema Siniestra""",0
+701809,translation,"[""item"",""604"",""name"",""es-419"",null,null]",text,73,"""Gema Siniestro""",1
+701810,translation,"[""item"",""604"",""name"",""es-419"",null,null]",text,76,"""Gema Siniestra""",0
+701811,translation,"[""item"",""604"",""name"",""fr"",null,null]",text,73,"""Joyau Ténèbres""",1
+701812,translation,"[""item"",""604"",""name"",""fr"",null,null]",text,76,"""Joyau Ténèbres""",1
+701813,translation,"[""item"",""604"",""name"",""it"",null,null]",text,73,"""Bijoubuio""",1
+701814,translation,"[""item"",""604"",""name"",""it"",null,null]",text,76,"""Bijoubuio""",1
+701815,translation,"[""item"",""604"",""name"",""ja"",null,null]",text,73,"""あくのジュエル""",1
+701816,translation,"[""item"",""604"",""name"",""ja"",null,null]",text,76,"""あくのジュエル""",1
+701817,translation,"[""item"",""604"",""name"",""ko"",null,null]",text,73,"""악주얼""",1
+701818,translation,"[""item"",""604"",""name"",""ko"",null,null]",text,76,"""악주얼""",1
+701819,translation,"[""item"",""604"",""name"",""zh-Hans"",null,null]",text,73,"""恶之宝石""",1
+701820,translation,"[""item"",""604"",""name"",""zh-Hans"",null,null]",text,76,"""恶之宝石""",1
+701821,translation,"[""item"",""604"",""name"",""zh-Hant"",null,null]",text,73,"""惡之寶石""",1
+701822,translation,"[""item"",""604"",""name"",""zh-Hant"",null,null]",text,76,"""惡之寶石""",1
+701823,translation,"[""item"",""605"",""name"",""de"",null,null]",text,73,"""Stahljuwel""",1
+701824,translation,"[""item"",""605"",""name"",""de"",null,null]",text,76,"""Stahljuwel""",1
+701825,translation,"[""item"",""605"",""name"",""en"",null,null]",text,73,"""Steel Gem""",1
+701826,translation,"[""item"",""605"",""name"",""en"",null,null]",text,76,"""Steel Gem""",1
+701827,translation,"[""item"",""605"",""name"",""es"",null,null]",text,73,"""Gema Acero""",1
+701828,translation,"[""item"",""605"",""name"",""es"",null,null]",text,76,"""Gema Acero""",1
+701829,translation,"[""item"",""605"",""name"",""es-419"",null,null]",text,73,"""Gema Acero""",1
+701830,translation,"[""item"",""605"",""name"",""es-419"",null,null]",text,76,"""Gema Acero""",1
+701831,translation,"[""item"",""605"",""name"",""fr"",null,null]",text,73,"""Joyau Acier""",1
+701832,translation,"[""item"",""605"",""name"",""fr"",null,null]",text,76,"""Joyau Acier""",1
+701833,translation,"[""item"",""605"",""name"",""it"",null,null]",text,73,"""Bijouacciaio""",1
+701834,translation,"[""item"",""605"",""name"",""it"",null,null]",text,76,"""Bijouacciaio""",1
+701835,translation,"[""item"",""605"",""name"",""ja"",null,null]",text,73,"""はがねのジュエル""",1
+701836,translation,"[""item"",""605"",""name"",""ja"",null,null]",text,76,"""はがねのジュエル""",1
+701837,translation,"[""item"",""605"",""name"",""ko"",null,null]",text,73,"""강철주얼""",1
+701838,translation,"[""item"",""605"",""name"",""ko"",null,null]",text,76,"""강철주얼""",1
+701839,translation,"[""item"",""605"",""name"",""zh-Hans"",null,null]",text,73,"""钢之宝石""",1
+701840,translation,"[""item"",""605"",""name"",""zh-Hans"",null,null]",text,76,"""钢之宝石""",1
+701841,translation,"[""item"",""605"",""name"",""zh-Hant"",null,null]",text,73,"""鋼之寶石""",1
+701842,translation,"[""item"",""605"",""name"",""zh-Hant"",null,null]",text,76,"""鋼之寶石""",1
+701843,translation,"[""item"",""668"",""name"",""de"",null,null]",text,73,"""Drakojuwel""",1
+701844,translation,"[""item"",""668"",""name"",""de"",null,null]",text,76,"""Drakojuwel""",1
+701845,translation,"[""item"",""668"",""name"",""en"",null,null]",text,73,"""Dragon Gem""",1
+701846,translation,"[""item"",""668"",""name"",""en"",null,null]",text,76,"""Dragon Gem""",1
+701847,translation,"[""item"",""668"",""name"",""es"",null,null]",text,73,"""Gema Dragón""",1
+701848,translation,"[""item"",""668"",""name"",""es"",null,null]",text,76,"""Gema Dragón""",1
+701849,translation,"[""item"",""668"",""name"",""es-419"",null,null]",text,73,"""Gema Dragón""",1
+701850,translation,"[""item"",""668"",""name"",""es-419"",null,null]",text,76,"""Gema Dragón""",1
+701851,translation,"[""item"",""668"",""name"",""fr"",null,null]",text,73,"""Joyau Dragon""",1
+701852,translation,"[""item"",""668"",""name"",""fr"",null,null]",text,76,"""Joyau Dragon""",1
+701853,translation,"[""item"",""668"",""name"",""it"",null,null]",text,73,"""Bijoudrago""",1
+701854,translation,"[""item"",""668"",""name"",""it"",null,null]",text,76,"""Bijoudrago""",1
+701855,translation,"[""item"",""668"",""name"",""ja"",null,null]",text,73,"""ドラゴンジュエル""",1
+701856,translation,"[""item"",""668"",""name"",""ja"",null,null]",text,76,"""ドラゴンジュエル""",1
+701857,translation,"[""item"",""668"",""name"",""ko"",null,null]",text,73,"""드래곤주얼""",1
+701858,translation,"[""item"",""668"",""name"",""ko"",null,null]",text,76,"""드래곤주얼""",1
+701859,translation,"[""item"",""668"",""name"",""zh-Hans"",null,null]",text,73,"""龙之宝石""",1
+701860,translation,"[""item"",""668"",""name"",""zh-Hans"",null,null]",text,76,"""龙之宝石""",1
+701861,translation,"[""item"",""668"",""name"",""zh-Hant"",null,null]",text,73,"""龍之寶石""",1
+701862,translation,"[""item"",""668"",""name"",""zh-Hant"",null,null]",text,76,"""龍之寶石""",1
+701863,translation,"[""item"",""669"",""name"",""de"",null,null]",text,73,"""Normaljuwel""",1
+701864,translation,"[""item"",""669"",""name"",""de"",null,null]",text,76,"""Normaljuwel""",1
+701865,translation,"[""item"",""669"",""name"",""en"",null,null]",text,73,"""Normal Gem""",1
+701866,translation,"[""item"",""669"",""name"",""en"",null,null]",text,76,"""Normal Gem""",1
+701867,translation,"[""item"",""669"",""name"",""es"",null,null]",text,73,"""Gema Normal""",1
+701868,translation,"[""item"",""669"",""name"",""es"",null,null]",text,76,"""Gema Normal""",1
+701869,translation,"[""item"",""669"",""name"",""es-419"",null,null]",text,73,"""Gema Normal""",1
+701870,translation,"[""item"",""669"",""name"",""es-419"",null,null]",text,76,"""Gema Normal""",1
+701871,translation,"[""item"",""669"",""name"",""fr"",null,null]",text,73,"""Joyau Normal""",1
+701872,translation,"[""item"",""669"",""name"",""fr"",null,null]",text,76,"""Joyau Normal""",1
+701873,translation,"[""item"",""669"",""name"",""it"",null,null]",text,73,"""Bijounormale""",1
+701874,translation,"[""item"",""669"",""name"",""it"",null,null]",text,76,"""Bijounormale""",1
+701875,translation,"[""item"",""669"",""name"",""ja"",null,null]",text,73,"""ノーマルジュエル""",1
+701876,translation,"[""item"",""669"",""name"",""ja"",null,null]",text,76,"""ノーマルジュエル""",1
+701877,translation,"[""item"",""669"",""name"",""ko"",null,null]",text,73,"""노말주얼""",1
+701878,translation,"[""item"",""669"",""name"",""ko"",null,null]",text,76,"""노말주얼""",1
+701879,translation,"[""item"",""669"",""name"",""zh-Hans"",null,null]",text,73,"""一般宝石""",1
+701880,translation,"[""item"",""669"",""name"",""zh-Hans"",null,null]",text,76,"""一般宝石""",1
+701881,translation,"[""item"",""669"",""name"",""zh-Hant"",null,null]",text,73,"""一般寶石""",1
+701882,translation,"[""item"",""669"",""name"",""zh-Hant"",null,null]",text,76,"""一般寶石""",1
+701883,translation,"[""item"",""682"",""name"",""de"",null,null]",text,73,"""Schwächenschutz""",1
+701884,translation,"[""item"",""682"",""name"",""de"",null,null]",text,76,"""Schwächenschutz""",1
+701885,translation,"[""item"",""682"",""name"",""en"",null,null]",text,73,"""Weakness Policy""",1
+701886,translation,"[""item"",""682"",""name"",""en"",null,null]",text,76,"""Weakness Policy""",1
+701887,translation,"[""item"",""682"",""name"",""es"",null,null]",text,73,"""Seguro de Debilidad""",1
+701888,translation,"[""item"",""682"",""name"",""es"",null,null]",text,76,"""Seguro Debilidad""",0
+701889,translation,"[""item"",""682"",""name"",""es-419"",null,null]",text,73,"""Seguro de Debilidad""",1
+701890,translation,"[""item"",""682"",""name"",""es-419"",null,null]",text,76,"""Seguro Debilidad""",0
+701891,translation,"[""item"",""682"",""name"",""fr"",null,null]",text,73,"""Vulné-Assurance""",1
+701892,translation,"[""item"",""682"",""name"",""fr"",null,null]",text,76,"""Vulné-Assurance""",1
+701893,translation,"[""item"",""682"",""name"",""it"",null,null]",text,73,"""Vulneropolizza""",1
+701894,translation,"[""item"",""682"",""name"",""it"",null,null]",text,76,"""Vulneropolizza""",1
+701895,translation,"[""item"",""682"",""name"",""ja"",null,null]",text,73,"""じゃくてんほけん""",1
+701896,translation,"[""item"",""682"",""name"",""ja"",null,null]",text,76,"""じゃくてんほけん""",1
+701897,translation,"[""item"",""682"",""name"",""ko"",null,null]",text,73,"""약점보험""",1
+701898,translation,"[""item"",""682"",""name"",""ko"",null,null]",text,76,"""약점보험""",1
+701899,translation,"[""item"",""682"",""name"",""zh-Hans"",null,null]",text,73,"""弱点保险""",1
+701900,translation,"[""item"",""682"",""name"",""zh-Hans"",null,null]",text,76,"""弱点保险""",1
+701901,translation,"[""item"",""682"",""name"",""zh-Hant"",null,null]",text,73,"""弱點保險""",1
+701902,translation,"[""item"",""682"",""name"",""zh-Hant"",null,null]",text,76,"""弱點保險""",1
+701903,translation,"[""item"",""731"",""name"",""de"",null,null]",text,73,"""Feenjuwel""",1
+701904,translation,"[""item"",""731"",""name"",""de"",null,null]",text,76,"""Feenjuwel""",1
+701905,translation,"[""item"",""731"",""name"",""en"",null,null]",text,73,"""Fairy Gem""",1
+701906,translation,"[""item"",""731"",""name"",""en"",null,null]",text,76,"""Fairy Gem""",1
+701907,translation,"[""item"",""731"",""name"",""es"",null,null]",text,73,"""Gema Hada""",1
+701908,translation,"[""item"",""731"",""name"",""es"",null,null]",text,76,"""Gema Hada""",1
+701909,translation,"[""item"",""731"",""name"",""es-419"",null,null]",text,73,"""Gema Hada""",1
+701910,translation,"[""item"",""731"",""name"",""es-419"",null,null]",text,76,"""Gema Hada""",1
+701911,translation,"[""item"",""731"",""name"",""fr"",null,null]",text,73,"""Joyau Fée""",1
+701912,translation,"[""item"",""731"",""name"",""fr"",null,null]",text,76,"""Joyau Fée""",1
+701913,translation,"[""item"",""731"",""name"",""it"",null,null]",text,73,"""Bijoufolletto""",1
+701914,translation,"[""item"",""731"",""name"",""it"",null,null]",text,76,"""Bijoufolletto""",1
+701915,translation,"[""item"",""731"",""name"",""ja"",null,null]",text,73,"""ようせいジュエル""",1
+701916,translation,"[""item"",""731"",""name"",""ja"",null,null]",text,76,"""ようせいジュエル""",1
+701917,translation,"[""item"",""731"",""name"",""ko"",null,null]",text,73,"""페어리주얼""",1
+701918,translation,"[""item"",""731"",""name"",""ko"",null,null]",text,76,"""페어리주얼""",1
+701919,translation,"[""item"",""731"",""name"",""zh-Hans"",null,null]",text,73,"""妖精宝石""",1
+701920,translation,"[""item"",""731"",""name"",""zh-Hans"",null,null]",text,76,"""妖精宝石""",1
+701921,translation,"[""item"",""731"",""name"",""zh-Hant"",null,null]",text,73,"""妖精寶石""",1
+701922,translation,"[""item"",""731"",""name"",""zh-Hant"",null,null]",text,76,"""妖精寶石""",1

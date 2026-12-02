@@ -781,11 +781,15 @@ def main():
         def _eff(table, idcol):
             res = collections.defaultdict(list)
             for r in q(f"SELECT * FROM {table} ORDER BY {idcol}, id"):
-                key = (rk(r[idcol], r["game_id"], r["effect"], r["trigger"], r["target"], r["stat"] or "", r["type_id"] or "", r["status_id"] or "", r["field_effect_id"] or "")
+                _cv = "" if r["condition_value"] is None else f"{r['condition_value']:g}"
+                _cd = (r["condition_kind"] or "", r["condition_field_effect_id"] or "", r["condition_ref"] or "", _cv)
+                key = (rk(r[idcol], r["game_id"], r["effect"], r["trigger"], r["target"], r["stat"] or "", r["type_id"] or "", r["status_id"] or "", r["field_effect_id"] or "", *_cd)
                        if table == "ability_effect" else
-                       rk(r[idcol], r["game_id"], r["effect"], r["trigger"], r["target"], r["stat"] or "", r["type_id"] or "", r["status_id"] or ""))
+                       rk(r[idcol], r["game_id"], r["effect"], r["trigger"], r["target"], r["stat"] or "", r["type_id"] or "", r["status_id"] or "", *_cd))
                 if not okv(table, key): continue
                 e5 = {k: r[k] for k in ("game_id", "effect", "trigger", "target", "stat", "type_id", "status_id", "field_effect_id", "value", "unit") if k in r.keys() and r[k] is not None}
+                if r["condition_kind"]:
+                    e5["condition"] = {k2: r[c2] for k2, c2 in (("kind", "condition_kind"), ("field_effect_id", "condition_field_effect_id"), ("ref", "condition_ref"), ("value", "condition_value")) if r[c2] is not None}
                 e5["status"] = status(table, key)
                 res[r[idcol]].append(e5)
             return res
@@ -796,12 +800,14 @@ def main():
             it_list = [{"id": r["id"], "slug": r["slug"], "category": r["category"], "names": names[("item", str(r["id"]))], "effects": it_eff[r["id"]]}
                        for r in q("SELECT * FROM item ORDER BY id") if r["id"] in it_eff]
             n_ab = db.execute("SELECT COUNT(*) FROM ability").fetchone()[0]
-            vocab = "effets structurés (effect, trigger, target, stat, type_id, status_id, field_effect_id, value, unit) pour le jeu sv ; aucun texte de wiki ; seuls les effets confirmés par deux encyclopédies sur trois sont publiés ; les conditions qui ne tiennent pas dans le vocabulaire (météo, terrain, catégorie de capacité, seuil de PV autre que le tiers, espèce) n'ont pas de ligne"
+            vocab = "effets structurés (effect, trigger, target, stat, type_id, status_id, field_effect_id, value, unit) pour le jeu sv, avec une condition facultative (schéma 1.6.0) : condition = {kind, field_effect_id | ref | value} ; kind ∈ weather, terrain (field_effect_id), move_category (ref physical|special|status), effectiveness (ref super-effective|not-very-effective), move_type, holder_type (ref = type), species (ref = ids d'espèces séparés par des virgules), form, hp_at_most, hp_at_least (value = fraction des PV max), contact ; sans condition = toujours ; aucun texte de wiki ; seuls les effets confirmés par deux encyclopédies sur trois sont publiés ; ce qui ne tient pas dans ce vocabulaire n'a pas de ligne"
             write("battle/abilities.json", {"snapshot": bsnap, "game_id": "sv", "note": vocab,
-                                            "counts": {"abilities_with_effects": len(ab_list), "abilities_total": n_ab, "effects": sum(len(a["effects"]) for a in ab_list)},
+                                            "counts": {"abilities_with_effects": len(ab_list), "abilities_total": n_ab, "effects": sum(len(a["effects"]) for a in ab_list),
+                                                       "conditional_effects": sum(1 for a in ab_list for x in a["effects"] if "condition" in x)},
                                             "abilities": ab_list, "open_questions": oq5e["ability_effect"]})
             write("battle/items.json", {"snapshot": bsnap, "game_id": "sv", "note": vocab,
-                                        "counts": {"items_with_effects": len(it_list), "effects": sum(len(a["effects"]) for a in it_list)},
+                                        "counts": {"items_with_effects": len(it_list), "effects": sum(len(a["effects"]) for a in it_list),
+                                                   "conditional_effects": sum(1 for a in it_list for x in a["effects"] if "condition" in x)},
                                         "items": it_list, "open_questions": oq5e["item_effect"]})
             _b5e = {"abilities": "battle/abilities.json", "items": "battle/items.json"}
             _c5e = {"ability_effects": sum(len(a["effects"]) for a in ab_list), "abilities_with_effects": len(ab_list),
