@@ -311,4 +311,65 @@ if B2:
     w("- **Costumes et formes d'événements** : lot 4c, sauf les rares formes déjà dans `form` (ex. 25-rock-star) si deux sources les datent.")
     w("- **Phione, Manaphy, Arceus, formes Zen de Darumacho, Meloetta Danse**, encore listés « non sortis » par les wikis alors que le GAME_MASTER a un gabarit : `not-released` quand deux wikis le disent, rien de publié sinon.")
     w("")
+
+# =============================================================================== lot 4c
+C4 = det.get("lot4c")
+if C4:
+    w("# Lot 4c : costumes et formes d'événement GO\n")
+    w("114 formes ajoutées dans `form` (`introduced_game_id='go'`, aucune ligne `form_game`) : "
+      "111 costumes (`category='go-costume'`), plus `249-apex`, `250-apex` et `150-armored` (`category='event'`). "
+      "Une date de sortie ou un chromatique n'est inscrit que si deux wikis donnent le même jour ; un nom, seulement si deux wikis donnent le même texte. "
+      "Les costumes du Pokédex sans gabarit dans le GAME_MASTER actuel ne deviennent pas des lignes : ils vont en discrepancy.\n")
+    w("## Ce qui est chargé\n")
+    w("| table | lignes |\n|---|---|")
+    w(f"| form (go-costume / event) | {C4.get('form',{}).get('go-costume',0)} / {C4.get('form',{}).get('event',0)} |")
+    w(f"| go_pokemon (ces formes) | {sum(C4.get('go_pokemon',{}).values())} |")
+    w(f"| go_costume | {C4.get('go_costume',{}).get('rows',0)} (first_seen {C4.get('go_costume',{}).get('first_seen',0)}, shiny=1 {C4.get('go_costume',{}).get('shiny_1',0)}) |")
+    w(f"| go_learnset (ces formes) | {sum(v for k,v in C4.get('learnset',{}).items() if not str(k).startswith('shadow') and not str(k).startswith('purified'))} normales/élite + 4 attaques Apex « + » |")
+    w("")
+    w("| variante | lignes | dont datées | sorties sans date |\n|---|---|---|---|")
+    for k in sorted(set(C4.get("rows",{})) | set(C4.get("dated",{})) | set(C4.get("undated",{}))):
+        w(f"| {k} | {C4.get('rows',{}).get(k,0)} | {C4.get('dated',{}).get(k,0)} | {C4.get('undated',{}).get(k,0)} |")
+    w("")
+    lk = C4.get("links", {})
+    w("## Identifiants et liaison aux wikis\n")
+    w(f"Sur 111 gabarits costumes, {lk.get('linked',0)} sont rattachés à un code Bulbapedia "
+      f"(exact {lk.get('rules',{}).get('exact',0)}, préfixe {lk.get('rules',{}).get('prefix',0)}, "
+      f"année {lk.get('rules',{}).get('year',0)}, année+libellé {lk.get('rules',{}).get('year-label',0)}). "
+      "Les autres prennent un id dérivé du suffixe GAME_MASTER. L'id du Pokédex est repris quand il correspond.")
+    w(f"Noms anglais publiés (deux wikis d'accord) : {C4.get('names',{}).get('en:published',0)} ; "
+      f"désaccord de libellé : {C4.get('names',{}).get('en:disagree',0)} ; "
+      f"une seule source : {C4.get('names',{}).get('one-source',0)} ; "
+      f"sans liaison wiki : {C4.get('names',{}).get('no-link',0)}. "
+      "Le français de Poképédia n'a pas de second avis : non publié.\n")
+    try:
+        pxc = json.loads((PX / "costumes.json").read_text("utf-8"))
+        px_ids = {c["id"] for lst in pxc.get("s", {}).values() for c in lst}
+    except Exception:
+        pxc, px_ids = {}, set()
+    ours = {r["id"] for r in q("SELECT id FROM form WHERE category='go-costume'")}
+    only_px = sorted(px_ids - ours, key=lambda f: (int(f.split("-")[0]), f))
+    only_us = sorted(ours - px_ids, key=lambda f: (int(f.split("-")[0]), f))
+    w("## Face au Pokédex (`costumes.json`)\n")
+    w(f"Costumes : pokedata {len(ours)}, Pokédex {len(px_ids)} (v={pxc.get('v') if px_ids else '?'}). Communs : {len(ours & px_ids)}.")
+    w(f"Seulement dans le Pokédex ({len(only_px)}) : ces entrées n'ont pas de gabarit dans le GAME_MASTER actuel et sont consignées en discrepancy "
+      f"({C4.get('pokedex_without_template',{}).get('in_bulbapedia',0)} encore listées par Bulbapedia, "
+      f"{C4.get('pokedex_without_template',{}).get('pokedex_only',0)} seulement dans le Pokédex). "
+      + (", ".join(only_px[:40]) + (" …" if len(only_px) > 40 else "") if only_px else "aucune") + ".")
+    w(f"Seulement dans pokedata ({len(only_us)}) : gabarits récents (surtout 2024–2026) encore absents de `costumes.json`. "
+      + (", ".join(only_us[:40]) + (" …" if len(only_us) > 40 else "") if only_us else "aucune") + ".")
+    w(f"Chromatiques du Pokédex (`sh=1`) non retenus faute de deux sources : {C4.get('pokedex_shiny',{}).get('unconfirmed',0)} "
+      f"(consignés en discrepancy sur `go_costume.shiny`).\n")
+    w("## Apex et Mewtwo armuré\n")
+    w("- `249-apex` / `250-apex` : mêmes stats que la forme de base, purification 5 000 / 5, `AEROBLAST_PLUS` / `SACRED_FIRE_PLUS` (shadow-only) et versions `PLUS_PLUS` (purified-only). "
+      "Sortie Obscure retenue au **2022-02-26** (Pokémon GO Wiki et Poképédia). Bulbapedia date Lugia Apex au 2022-03-26 (fin de quête) : écart consigné, date non suivie.")
+    w("- `150-armored` : stats propres (Atk 182, Def 278, Sta 214), sortie normale le 2019-07-10.")
+    w("- Pas d'attaques shadow-only / purified-only sur les costumes (seulement les deux Apex).\n")
+    w("## Écarts du lot 4c\n")
+    w("| table : règle | nombre |\n|---|---|")
+    for k, v in sorted(C4.get("discrepancies", {}).items()): w(f"| {k} | {v} |")
+    w("")
+    w("- **Évolutions GO des costumes** : 17 gabarits ont une branche d'évolution dans le GAME_MASTER ; reportées (voir `docs/plan.md`).")
+    w("- **Autres gabarits `_S`** (Raikou, Entei, Suicune, Latias, Latios), motifs Spinda, Minior météore générique et Gimmighoul pièce : hors de ce lot.")
+    w("")
 print("\n".join(L))

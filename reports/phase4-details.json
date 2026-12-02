@@ -1,15 +1,17 @@
 {
  "counts": {
   "evolution_method_go": 567,
+  "form_go": 114,
+  "go_costume": 111,
   "go_cp_multiplier": 109,
   "go_friendship_level": 6,
   "go_iv_floor": 16,
-  "go_learnset": 8932,
+  "go_learnset": 9710,
   "go_move": 350,
   "go_move_stats": 350,
-  "go_pokemon": 1394,
+  "go_pokemon": 1508,
   "go_power_up_cost": 98,
-  "go_release": 3548,
+  "go_release": 3637,
   "go_setting": 16,
   "go_trade_cost": 24,
   "raid_tier": 13,
@@ -22250,6 +22252,1553 @@
    "table": "raid_tier"
   }
  ],
+ "lot4c": {
+  "apex": {
+   "bulbapedia": {
+    "249": "2022-03-26",
+    "250": "2022-02-26"
+   },
+   "pogowiki": {
+    "Ho-Oh": "2022-02-26",
+    "Lugia": "2022-02-26"
+   },
+   "pokepedia": {
+    "Ho-Oh": "2022-02-26",
+    "Lugia": "2022-02-26"
+   }
+  },
+  "dated": {
+   "normal:event": 1,
+   "normal:go-costume": 42,
+   "purified:event": 2,
+   "shadow:event": 2,
+   "shiny:go-costume": 38
+  },
+  "discrepancies": {
+   "go_costume:game-data": 3,
+   "go_costume:open": 274,
+   "go_release:majority": 8,
+   "go_release:open": 4,
+   "translation:open": 24
+  },
+  "discrepancy_items": [
+   {
+    "column": "*",
+    "note": null,
+    "row": "[\"10-gofest2026\",\"normal\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "*",
+    "note": null,
+    "row": "[\"10-gofest2026\",\"shiny\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "*",
+    "note": null,
+    "row": "[\"249-apex\",\"shadow\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "*",
+    "note": "toute forme Obscure confirmée peut être purifiée",
+    "row": "[\"249-apex\",\"purified\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "released_on",
+    "note": "sorti, date non retenue : les sources ne concordent pas sur le jour",
+    "row": "[\"25-gotour2024akari\",\"normal\"]",
+    "rule": "open",
+    "table": "go_release"
+   },
+   {
+    "column": "released_on",
+    "note": "sorti, date non retenue : les sources ne concordent pas sur le jour",
+    "row": "[\"25-gotour2024akari\",\"shiny\"]",
+    "rule": "open",
+    "table": "go_release"
+   },
+   {
+    "column": "released_on",
+    "note": "sorti, date non retenue : les sources ne concordent pas sur le jour",
+    "row": "[\"25-wcs2025\",\"normal\"]",
+    "rule": "open",
+    "table": "go_release"
+   },
+   {
+    "column": "released_on",
+    "note": "sorti, date non retenue : les sources ne concordent pas sur le jour",
+    "row": "[\"25-wcs2025\",\"shiny\"]",
+    "rule": "open",
+    "table": "go_release"
+   },
+   {
+    "column": "*",
+    "note": null,
+    "row": "[\"302-costume2020\",\"normal\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "*",
+    "note": null,
+    "row": "[\"302-costume2020\",\"shiny\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "*",
+    "note": null,
+    "row": "[\"94-costume2020\",\"normal\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "*",
+    "note": null,
+    "row": "[\"94-costume2020\",\"shiny\"]",
+    "rule": "majority",
+    "table": "go_release"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"1-fall2019\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"10-gofest2026\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"131-costume2020\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"150-armored\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"196-dayscarf\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"197-nightscarf\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"225-winter2020\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"25-gofest2022\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"25-kariyushi\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"25-wcs2022\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"25-wcs2023\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"25-wcs2024\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"25-winter2020\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"302-costume2020\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"4-fall2019\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"4-friede\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"5-friede\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"6-friede\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"613-winter2020\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"7-fall2019\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"79-y2020\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"80-y2021\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"870-train\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   },
+   {
+    "column": "text",
+    "note": "deux wikis, deux libellés : non publié",
+    "row": "[\"form\",\"94-costume2020\",\"form_name\",\"en\",null,null]",
+    "rule": "open",
+    "table": "translation"
+   }
+  ],
+  "form": {
+   "event": 3,
+   "go-costume": 111
+  },
+  "forms": {
+   "1-fall2019": {
+    "category": "go-costume",
+    "code": "Fall2019",
+    "event_key": "Fall2019",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0001_POKEMON_BULBASAUR_FALL_2019"
+   },
+   "10-gofest2026": {
+    "category": "go-costume",
+    "code": "GOFest2026",
+    "event_key": "GOFest2026",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0010_POKEMON_CATERPIE_GOFEST_2026"
+   },
+   "131-costume2020": {
+    "category": "go-costume",
+    "code": "Costume2020",
+    "event_key": "Costume2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0131_POKEMON_LAPRAS_COSTUME_2020"
+   },
+   "132-spring2026a": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Spring2026A",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0132_POKEMON_DITTO_SPRING_2026_A"
+   },
+   "132-spring2026b": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Spring2026B",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0132_POKEMON_DITTO_SPRING_2026_B"
+   },
+   "133-gofest2024mtiara": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2024Mtiara",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0133_POKEMON_EEVEE_GOFEST_2024_MTIARA"
+   },
+   "133-gofest2024stiara": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2024Stiara",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0133_POKEMON_EEVEE_GOFEST_2024_STIARA"
+   },
+   "142-satchel": {
+    "category": "go-costume",
+    "code": "Satchel",
+    "event_key": "Satchel",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0142_POKEMON_AERODACTYL_SUMMER_2023"
+   },
+   "143-jacket": {
+    "category": "go-costume",
+    "code": "Jacket",
+    "event_key": "Jacket",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0143_POKEMON_SNORLAX_WILDAREA_2024"
+   },
+   "150-armored": {
+    "category": "event",
+    "code": "A",
+    "event_key": null,
+    "id_from": "plan",
+    "link": "exact",
+    "template": "V0150_POKEMON_MEWTWO_A"
+   },
+   "169-tophat": {
+    "category": "go-costume",
+    "code": "TopHat",
+    "event_key": "TopHat",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0169_POKEMON_CROBAT_HALLOWEEN_2026_01"
+   },
+   "185-holiday2025": {
+    "category": "go-costume",
+    "code": "Holiday2025",
+    "event_key": "Holiday2025",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0185_POKEMON_SUDOWOODO_WINTER_2025"
+   },
+   "196-dayscarf": {
+    "category": "go-costume",
+    "code": "DayScarf",
+    "event_key": "DayScarf",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0196_POKEMON_ESPEON_GOFEST_2024_SSCARF"
+   },
+   "197-nightscarf": {
+    "category": "go-costume",
+    "code": "NightScarf",
+    "event_key": "NightScarf",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0197_POKEMON_UMBREON_GOFEST_2024_MSCARF"
+   },
+   "199-y2022": {
+    "category": "go-costume",
+    "code": "Y2022",
+    "event_key": "Y2022",
+    "id_from": "pokedex",
+    "link": "year-label",
+    "template": "V0199_POKEMON_SLOWKING_2022"
+   },
+   "222-spring2026": {
+    "category": "go-costume",
+    "code": "GSunglasses",
+    "event_key": "Spring2026",
+    "id_from": "gm-suffix",
+    "link": "year",
+    "template": "V0222_POKEMON_CORSOLA_SPRING_2026"
+   },
+   "225-winter2020": {
+    "category": "go-costume",
+    "code": "Winter2020",
+    "event_key": "Winter2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0225_POKEMON_DELIBIRD_WINTER_2020"
+   },
+   "249-apex": {
+    "category": "event",
+    "code": null,
+    "event_key": null,
+    "id_from": "plan",
+    "link": null,
+    "template": "V0249_POKEMON_LUGIA_S"
+   },
+   "25-adventurehat2020": {
+    "category": "go-costume",
+    "code": "AdventureHat2020",
+    "event_key": "AdventureHat2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_ADVENTURE_HAT_2020"
+   },
+   "25-anniversary2026": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Anniversary2026",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026"
+   },
+   "25-anniversary2026malaysia01": {
+    "category": "go-costume",
+    "code": "Anniversary2026Malaysia01",
+    "event_key": "Anniversary2026Malaysia01",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_MALAYSIA_01"
+   },
+   "25-anniversary2026philippine01": {
+    "category": "go-costume",
+    "code": "Anniversary2026Philippine01",
+    "event_key": "Anniversary2026Philippine01",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_PHILIPPINE_01"
+   },
+   "25-anniversary2026singapore01": {
+    "category": "go-costume",
+    "code": "Anniversary2026Singapore01",
+    "event_key": "Anniversary2026Singapore01",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_SINGAPORE_01"
+   },
+   "25-anniversary2026taiwan01": {
+    "category": "go-costume",
+    "code": "Anniversary2026Taiwan01",
+    "event_key": "Anniversary2026Taiwan01",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_ANNIVERSARY_2026_TAIWAN_01"
+   },
+   "25-bb2026": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Bb2026",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_BB_2026"
+   },
+   "25-copy2019": {
+    "category": "go-costume",
+    "code": "Copy2019",
+    "event_key": "Copy2019",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_COPY_2019"
+   },
+   "25-costume2": {
+    "category": "go-costume",
+    "code": "Costume2",
+    "event_key": "Costume2",
+    "id_from": "pokedex",
+    "link": "prefix",
+    "template": "V0025_POKEMON_PIKACHU_COSTUME_2020"
+   },
+   "25-diwali2024": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Diwali2024",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_DIWALI_2024"
+   },
+   "25-doctor": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Doctor",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_DOCTOR"
+   },
+   "25-fall2019": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Fall2019",
+    "id_from": "pokedex",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_FALL_2019"
+   },
+   "25-flying01": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Flying01",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_FLYING_01"
+   },
+   "25-flying02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Flying02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_FLYING_02"
+   },
+   "25-flying03": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Flying03",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_FLYING_03"
+   },
+   "25-flying04": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Flying04",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_FLYING_04"
+   },
+   "25-flying5thanniv": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Flying5thAnniv",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_FLYING_5TH_ANNIV"
+   },
+   "25-flyingokinawa": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "FlyingOkinawa",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_FLYING_OKINAWA"
+   },
+   "25-fossil": {
+    "category": "go-costume",
+    "code": "Fossil",
+    "event_key": "Fossil",
+    "id_from": "pokedex",
+    "link": "prefix",
+    "template": "V0025_POKEMON_PIKACHU_FOSSIL_2026"
+   },
+   "25-glasshelmet2026": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GlassHelmet2026",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GLASS_HELMET_2026"
+   },
+   "25-gofest2022": {
+    "category": "go-costume",
+    "code": "GOFest2022",
+    "event_key": "GOFest2022",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2022"
+   },
+   "25-gofest2024mtiara": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2024Mtiara",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2024_MTIARA"
+   },
+   "25-gofest2024stiara": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2024Stiara",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2024_STIARA"
+   },
+   "25-gofest2025gogglesblue": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2025GogglesBlue",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2025_GOGGLES_BLUE"
+   },
+   "25-gofest2025gogglesred": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2025GogglesRed",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2025_GOGGLES_RED"
+   },
+   "25-gofest2025gogglesyellow": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2025GogglesYellow",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2025_GOGGLES_YELLOW"
+   },
+   "25-gofest2025monocleblue": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2025MonocleBlue",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2025_MONOCLE_BLUE"
+   },
+   "25-gofest2025monoclered": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2025MonocleRed",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2025_MONOCLE_RED"
+   },
+   "25-gofest2025monocleyellow": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2025MonocleYellow",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2025_MONOCLE_YELLOW"
+   },
+   "25-gofest2026capblue": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2026CapBlue",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2026_CAP_BLUE"
+   },
+   "25-gofest2026capred": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2026CapRed",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2026_CAP_RED"
+   },
+   "25-gofest2026capyellow": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GOFest2026CapYellow",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOFEST_2026_CAP_YELLOW"
+   },
+   "25-gotour2024a02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2024A02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2024_A_02"
+   },
+   "25-gotour2024akari": {
+    "category": "go-costume",
+    "code": "GoTour2024Akari",
+    "event_key": "GoTour2024Akari",
+    "id_from": "pokedex",
+    "link": "prefix",
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2024_A"
+   },
+   "25-gotour2024b": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2024B",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2024_B"
+   },
+   "25-gotour2024b02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2024B02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2024_B_02"
+   },
+   "25-gotour2025a": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2025A",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2025_A"
+   },
+   "25-gotour2025a02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2025A02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2025_A_02"
+   },
+   "25-gotour2025b": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2025B",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2025_B"
+   },
+   "25-gotour2025b02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2025B02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2025_B_02"
+   },
+   "25-gotour2026a": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2026A",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2026_A"
+   },
+   "25-gotour2026a02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2026A02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2026_A_02"
+   },
+   "25-gotour2026b": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2026B",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2026_B"
+   },
+   "25-gotour2026b02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2026B02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2026_B_02"
+   },
+   "25-gotour2026c02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "GoTour2026C02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2026_C_02"
+   },
+   "25-gotour2026calem": {
+    "category": "go-costume",
+    "code": "GoTour2026Calem",
+    "event_key": "GoTour2026Calem",
+    "id_from": "pokedex",
+    "link": "prefix",
+    "template": "V0025_POKEMON_PIKACHU_GOTOUR_2026_C"
+   },
+   "25-halloween2026": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Halloween2026",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_HALLOWEEN_2026"
+   },
+   "25-horizons": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Horizons",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_HORIZONS"
+   },
+   "25-jeju": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Jeju",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_JEJU"
+   },
+   "25-k2026a01": {
+    "category": "go-costume",
+    "code": "K2026A01",
+    "event_key": "K2026A01",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_K_2026_A_01"
+   },
+   "25-kariyushi": {
+    "category": "go-costume",
+    "code": "Kariyushi",
+    "event_key": "Kariyushi",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_KARIYUSHI"
+   },
+   "25-kurta": {
+    "category": "go-costume",
+    "code": "Kurta",
+    "event_key": "Kurta",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_KURTA"
+   },
+   "25-pxp2026": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Pxp2026",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_PXP_2026"
+   },
+   "25-summer2023a": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Summer2023A",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_SUMMER_2023_A"
+   },
+   "25-summer2023b": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Summer2023B",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_SUMMER_2023_B"
+   },
+   "25-summer2023c": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Summer2023C",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_SUMMER_2023_C"
+   },
+   "25-summer2023d": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Summer2023D",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_SUMMER_2023_D"
+   },
+   "25-summer2023e": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Summer2023E",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_SUMMER_2023_E"
+   },
+   "25-tshirt01": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Tshirt01",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_TSHIRT_01"
+   },
+   "25-tshirt02": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Tshirt02",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_TSHIRT_02"
+   },
+   "25-tshirt03": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Tshirt03",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_TSHIRT_03"
+   },
+   "25-visor2026": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Visor2026",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_VISOR_2026"
+   },
+   "25-vs2019": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "Vs2019",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0025_POKEMON_PIKACHU_VS_2019"
+   },
+   "25-wcs2022": {
+    "category": "go-costume",
+    "code": "WCS2022",
+    "event_key": "WCS2022",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_WCS_2022"
+   },
+   "25-wcs2023": {
+    "category": "go-costume",
+    "code": "WCS2023",
+    "event_key": "WCS2023",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_WCS_2023"
+   },
+   "25-wcs2024": {
+    "category": "go-costume",
+    "code": "WCS2024",
+    "event_key": "WCS2024",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_WCS_2024"
+   },
+   "25-wcs2025": {
+    "category": "go-costume",
+    "code": "WCS2025",
+    "event_key": "WCS2025",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_WCS_2025"
+   },
+   "25-wcs2026": {
+    "category": "go-costume",
+    "code": "WCS2026",
+    "event_key": "WCS2026",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_WCS_2026"
+   },
+   "25-winter2020": {
+    "category": "go-costume",
+    "code": "Winter2020",
+    "event_key": "Winter2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0025_POKEMON_PIKACHU_WINTER_2020"
+   },
+   "250-apex": {
+    "category": "event",
+    "code": null,
+    "event_key": null,
+    "id_from": "plan",
+    "link": null,
+    "template": "V0250_POKEMON_HO_OH_S"
+   },
+   "3-copy2019": {
+    "category": "go-costume",
+    "code": "Copy2019",
+    "event_key": "Copy2019",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0003_POKEMON_VENUSAUR_COPY_2019"
+   },
+   "302-costume2020": {
+    "category": "go-costume",
+    "code": "Costume2020",
+    "event_key": "Costume2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0302_POKEMON_SABLEYE_COSTUME_2020"
+   },
+   "4-fall2019": {
+    "category": "go-costume",
+    "code": "Fall2019",
+    "event_key": "Fall2019",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0004_POKEMON_CHARMANDER_FALL_2019"
+   },
+   "4-friede": {
+    "category": "go-costume",
+    "code": "Friede",
+    "event_key": "Friede",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0004_POKEMON_CHARMANDER_GOGGLES_2026"
+   },
+   "41-tophat": {
+    "category": "go-costume",
+    "code": "TopHat",
+    "event_key": "TopHat",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0041_POKEMON_ZUBAT_HALLOWEEN_2026_01"
+   },
+   "42-tophat": {
+    "category": "go-costume",
+    "code": "TopHat",
+    "event_key": "TopHat",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0042_POKEMON_GOLBAT_HALLOWEEN_2026_01"
+   },
+   "5-friede": {
+    "category": "go-costume",
+    "code": "Friede",
+    "event_key": "Friede",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0005_POKEMON_CHARMELEON_GOGGLES_2026"
+   },
+   "54-swimring": {
+    "category": "go-costume",
+    "code": "SwimRing",
+    "event_key": "SwimRing",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0054_POKEMON_PSYDUCK_SWIM_2025"
+   },
+   "6-copy2019": {
+    "category": "go-costume",
+    "code": "Copy2019",
+    "event_key": "Copy2019",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0006_POKEMON_CHARIZARD_COPY_2019"
+   },
+   "6-friede": {
+    "category": "go-costume",
+    "code": "Friede",
+    "event_key": "Friede",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0006_POKEMON_CHARIZARD_GOGGLES_2026"
+   },
+   "613-winter2020": {
+    "category": "go-costume",
+    "code": "Winter2020",
+    "event_key": "Winter2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0613_POKEMON_CUBCHOO_WINTER_2020"
+   },
+   "614-winter2020": {
+    "category": "go-costume",
+    "code": "Winter2020",
+    "event_key": "Winter2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0614_POKEMON_BEARTIC_WINTER_2020"
+   },
+   "68-jacket": {
+    "category": "go-costume",
+    "code": "Jacket",
+    "event_key": "Jacket",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0068_POKEMON_MACHAMP_WILDAREA_2026_01"
+   },
+   "7-fall2019": {
+    "category": "go-costume",
+    "code": "Fall2019",
+    "event_key": "Fall2019",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0007_POKEMON_SQUIRTLE_FALL_2019"
+   },
+   "737-holiday2025": {
+    "category": "go-costume",
+    "code": "Holiday2025",
+    "event_key": "Holiday2025",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0737_POKEMON_CHARJABUG_WINTER_2025"
+   },
+   "738-holiday2025": {
+    "category": "go-costume",
+    "code": "Holiday2025",
+    "event_key": "Holiday2025",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0738_POKEMON_VIKAVOLT_WINTER_2025"
+   },
+   "760-cape": {
+    "category": "go-costume",
+    "code": "Cape",
+    "event_key": "Cape",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0760_POKEMON_BEWEAR_WILDAREA_2025"
+   },
+   "79-y2020": {
+    "category": "go-costume",
+    "code": "Y2020",
+    "event_key": "Y2020",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0079_POKEMON_SLOWPOKE_2020"
+   },
+   "80-y2021": {
+    "category": "go-costume",
+    "code": "Y2021",
+    "event_key": "Y2021",
+    "id_from": "pokedex",
+    "link": "year-label",
+    "template": "V0080_POKEMON_SLOWBRO_2021"
+   },
+   "854-ahalloween202601": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "AHalloween202601",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0854_POKEMON_SINISTEA_A_HALLOWEEN_2026_01"
+   },
+   "854-phalloween202601": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "PHalloween202601",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0854_POKEMON_SINISTEA_P_HALLOWEEN_2026_01"
+   },
+   "855-ahalloween202601": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "AHalloween202601",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0855_POKEMON_POLTEAGEIST_A_HALLOWEEN_2026_01"
+   },
+   "855-phalloween202601": {
+    "category": "go-costume",
+    "code": null,
+    "event_key": "PHalloween202601",
+    "id_from": "gm-suffix",
+    "link": null,
+    "template": "V0855_POKEMON_POLTEAGEIST_P_HALLOWEEN_2026_01"
+   },
+   "870-train": {
+    "category": "go-costume",
+    "code": "Train",
+    "event_key": "Train",
+    "id_from": "pokedex",
+    "link": "year",
+    "template": "V0870_POKEMON_FALINKS_GOFEST_2025_TRAIN_CONDUCTOR"
+   },
+   "9-copy2019": {
+    "category": "go-costume",
+    "code": "Copy2019",
+    "event_key": "Copy2019",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0009_POKEMON_BLASTOISE_COPY_2019"
+   },
+   "94-costume2020": {
+    "category": "go-costume",
+    "code": "Costume2020",
+    "event_key": "Costume2020",
+    "id_from": "pokedex",
+    "link": "exact",
+    "template": "V0094_POKEMON_GENGAR_COSTUME_2020"
+   }
+  },
+  "go_costume": {
+   "first_seen": 42,
+   "rows": 111,
+   "shiny_1": 40
+  },
+  "go_pokemon": {
+   "event": 3,
+   "go-costume": 111
+  },
+  "id_from": {
+   "gm-suffix": 57,
+   "plan": 3,
+   "pokedex": 54
+  },
+  "learnset": {
+   "elite": 163,
+   "normal": 611,
+   "purified-only:AEROBLAST_PLUS_PLUS": 1,
+   "purified-only:SACRED_FIRE_PLUS_PLUS": 1,
+   "shadow-only:AEROBLAST_PLUS": 1,
+   "shadow-only:SACRED_FIRE_PLUS": 1
+  },
+  "links": {
+   "fandom_codes_linked": 232,
+   "gm_costumes": 111,
+   "linked": 54,
+   "pokepedia_normal_linked": 192,
+   "pokepedia_shiny_linked": 192,
+   "rules": {
+    "exact": 30,
+    "prefix": 4,
+    "year": 19,
+    "year-label": 2
+   }
+  },
+  "names": {
+   "en:disagree": 24,
+   "en:published": 21,
+   "fr:single-source (Poképédia)": 37,
+   "no-link": 59,
+   "one-source": 10
+  },
+  "no_decision": {
+   "normal": 10,
+   "shiny": 15
+  },
+  "open": {
+   "released_on": 4
+  },
+  "pokedex_shiny": {
+   "unconfirmed": 11
+  },
+  "pokedex_without_template": {
+   "in_bulbapedia": 258,
+   "pokedex_only": 5,
+   "total": 263
+  },
+  "pokedex_without_template_ids": [
+   "1-jan2020",
+   "1-v20",
+   "2-jul2025",
+   "2-visor",
+   "3-jul2025",
+   "3-visor",
+   "4-jan2020",
+   "4-spring2020",
+   "5-jan2020",
+   "5-visor",
+   "6-jan2020",
+   "6-visor",
+   "7-jan2020",
+   "7-spring2020",
+   "7-summer2018",
+   "8-jul2023",
+   "8-summer2018",
+   "8-visor",
+   "9-jul2023",
+   "9-summer2018",
+   "9-visor",
+   "12-fashion2021",
+   "20-jan2020",
+   "25-amethyst",
+   "25-anniversary",
+   "25-anniversary2022",
+   "25-april2020",
+   "25-aquamarine",
+   "25-astronaut",
+   "25-baseballjersey",
+   "25-bluegoggles",
+   "25-bluemonocle",
+   "25-capelet",
+   "25-captain",
+   "25-cosmog",
+   "25-ethan",
+   "25-fall2018",
+   "25-fall2023",
+   "25-feb2019",
+   "25-fly",
+   "25-fly5",
+   "25-flygreen",
+   "25-flyokinawa",
+   "25-flyorange",
+   "25-flypurple",
+   "25-flyred",
+   "25-gofest2021",
+   "25-gofest2022finale",
+   "25-gotour2023brendan",
+   "25-gotour2023may",
+   "25-gotour2024dawn",
+   "25-gotour2024lucas",
+   "25-gotour2024rei",
+   "25-gotour2025hilbert",
+   "25-gotour2025hilda",
+   "25-gotour2025nate",
+   "25-gotour2025rosa",
+   "25-gotour2026serena",
+   "25-halloween2017",
+   "25-halloween2021",
+   "25-hoenn2020",
+   "25-holiday2016",
+   "25-holiday2023",
+   "25-indonesiajersey",
+   "25-instincthat",
+   "25-jan2020",
+   "25-jan2023",
+   "25-johto2020",
+   "25-kanto2020",
+   "25-leaf",
+   "25-li",
+   "25-lyra",
+   "25-malachite",
+   "25-marathonvisor",
+   "25-may2019",
+   "25-moon",
+   "25-mystichat",
+   "25-november2018",
+   "25-o",
+   "25-phd",
+   "25-po",
+   "25-pyrite",
+   "25-quartz",
+   "25-red",
+   "25-redgoggles",
+   "25-redmonocle",
+   "25-ro",
+   "25-safari2020",
+   "25-saree",
+   "25-sinnoh2020",
+   "25-spring2023",
+   "25-summer2018",
+   "25-sun",
+   "25-tcg",
+   "25-tshirtbatik",
+   "25-tshirtblue",
+   "25-tshirtgreen",
+   "25-tshirtpurple",
+   "25-valorhat",
+   "25-w",
+   "25-willow",
+   "25-winter2018",
+   "25-yellowgoggles",
+   "25-yellowmonocle",
+   "26-anniversary",
+   "26-costume2",
+   "26-fall2018",
+   "26-feb2019",
+   "26-halloween2017",
+   "26-holiday2016",
+   "26-holiday2023",
+   "26-november2018",
+   "26-o",
+   "26-spring2023",
+   "26-summer2018",
+   "26-w",
+   "26-winter2018",
+   "31-crown",
+   "33-jan2020",
+   "34-crown",
+   "37-halloween2022",
+   "38-halloween2022",
+   "39-ribbon",
+   "40-ribbon",
+   "50-fashion2022",
+   "51-fashion2022",
+   "54-holiday2023",
+   "55-holiday2023",
+   "77-gofest2021",
+   "77-valor",
+   "78-valor",
+   "79-hat",
+   "88-party",
+   "89-party",
+   "94-fall2023",
+   "94-halloween2022",
+   "94-jan2020",
+   "104-fall2023",
+   "105-fall2023",
+   "113-november2018",
+   "125-instinct",
+   "131-mystic",
+   "132-pokopiacap",
+   "132-pokopiahat",
+   "133-explorer",
+   "133-holiday2022",
+   "133-jan2020",
+   "133-moon",
+   "133-november2018",
+   "133-spring2023",
+   "133-sun",
+   "134-explorer",
+   "134-holiday2022",
+   "134-november2018",
+   "134-spring2023",
+   "135-explorer",
+   "135-holiday2022",
+   "135-november2018",
+   "135-spring2023",
+   "136-explorer",
+   "136-holiday2022",
+   "136-november2018",
+   "136-spring2023",
+   "143-gofest2022",
+   "143-sleep",
+   "149-fashion2023",
+   "163-jan2022",
+   "164-jan2022",
+   "172-anniversary",
+   "172-costume2",
+   "172-halloween2017",
+   "172-holiday2016",
+   "172-november2018",
+   "172-o",
+   "172-spring2023",
+   "172-summer2018",
+   "172-winter2018",
+   "175-april2020",
+   "176-april2022",
+   "194-fashion2023",
+   "195-fashion2023",
+   "196-explorer",
+   "196-holiday2022",
+   "196-november2018",
+   "196-spring2023",
+   "197-explorer",
+   "197-holiday2022",
+   "197-november2018",
+   "197-spring2023",
+   "202-jan2020",
+   "215-fashion2021",
+   "216-halloween",
+   "217-halloween",
+   "234-winter2018",
+   "238-fashion2020",
+   "239-instinct",
+   "242-november2018",
+   "263-gofest2021",
+   "265-jan2020",
+   "281-fashion2020",
+   "282-gofest2021",
+   "287-visor",
+   "288-visor",
+   "289-visor",
+   "330-gofest2021",
+   "355-diademuertos2022",
+   "356-diademuertos2022",
+   "359-fashion2022",
+   "363-holiday2021",
+   "387-gems1",
+   "387-gems2",
+   "390-gems1",
+   "390-gems2",
+   "393-gems1",
+   "393-gems2",
+   "393-halloween2021",
+   "403-fashion2020",
+   "426-halloween2021",
+   "427-april2020",
+   "428-april2022",
+   "440-november2018",
+   "453-fashion2020",
+   "454-fashion2022",
+   "466-instinct",
+   "468-april2022",
+   "470-explorer",
+   "470-holiday2022",
+   "470-november2018",
+   "470-spring2023",
+   "471-explorer",
+   "471-holiday2021",
+   "471-holiday2022",
+   "471-november2018",
+   "471-spring2023",
+   "477-diademuertos2022",
+   "522-fashion2021",
+   "546-crown",
+   "547-crown",
+   "572-fashion2025",
+   "573-fashion2025",
+   "656-halloween",
+   "657-halloween",
+   "658-halloween",
+   "700-explorer",
+   "700-holiday2022",
+   "700-november2018",
+   "700-spring2023",
+   "702-holiday2024",
+   "710-halloween2022",
+   "711-halloween2022",
+   "714-halloween",
+   "715-halloween",
+   "722-halloween",
+   "723-halloween",
+   "724-halloween",
+   "831-holiday2024",
+   "832-holiday2024",
+   "854-bow",
+   "855-bow",
+   "901-halloween",
+   "907-horizons2025",
+   "999-anniversary10",
+   "999-anniversary9"
+  ],
+  "rows": {
+   "normal:event": 1,
+   "normal:go-costume": 44,
+   "purified:event": 2,
+   "shadow:event": 2,
+   "shiny:go-costume": 40
+  },
+  "stats_cross": {
+   "pokeminers:absent": 14,
+   "pokeminers:ok": 100
+  },
+  "stats_differ_from_base": {
+   "150-armored": 1,
+   "222-spring2026": 1
+  },
+  "status": {
+   "majority": 21,
+   "unanimous": 68
+  },
+  "undated": {
+   "normal:go-costume": 2,
+   "shiny:go-costume": 2
+  }
+ },
  "mapping": {
   "duplicate": 1024,
   "mapped": 1330,

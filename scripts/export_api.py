@@ -445,6 +445,8 @@ def main():
                     o["verification"] = st
                 go_rel[r["form_id"]].append(o)
         gpk = {}
+        gcos = {r["form_id"]: r for r in q("SELECT * FROM go_costume") if okv("go_costume", rk(r["form_id"]))}       # lot 4c
+        fcat = {r["id"]: r["category"] for r in q("SELECT id, category FROM form")}
         for r in q("SELECT * FROM go_pokemon WHERE valid_to IS NULL ORDER BY form_id"):
             if not okv("go_pokemon", rk(r["form_id"], r["valid_from"])):
                 continue
@@ -468,6 +470,12 @@ def main():
                 else:
                     o["mega"].pop("mega_move", None)
             elif ex: o["extra"] = ex
+            if fcat.get(r["form_id"]) in ("go-costume", "event"):       # lot 4c: forms that exist only in Pokémon GO
+                o["form_category"] = fcat[r["form_id"]]
+            if r["form_id"] in gcos:
+                c_ = gcos[r["form_id"]]
+                o["costume"] = {k_: c_[k_] for k_ in ("event_key", "first_seen") if c_[k_] is not None}
+                if c_["shiny"] is not None: o["costume"]["shiny"] = bool(c_["shiny"])
             gpk[r["form_id"]] = o
         by_sp = collections.defaultdict(dict)
         for fid, o in gpk.items():
@@ -564,6 +572,23 @@ def main():
                                    "forms": rel_out})
         go_index["counts"] = go_counts
         go_index.setdefault("files", {})["releases"] = "go/releases.json"
+        # lot 4c: event costumes (forms of category 'go-costume'), Apex Shadow and Armored Mewtwo (category 'event')
+        cos_out = []
+        for fid, o in sorted(gpk.items(), key=lambda kv: (kv[1]["species_id"], kv[0])):
+            if "form_category" not in o: continue
+            e_ = {"form_id": fid, "species_id": o["species_id"], "category": o["form_category"], "template_id": o["template_id"],
+                  **({"form_names": texts[("form", fid)]["form_name"]} if texts[("form", fid)].get("form_name") else {}),
+                  **o.get("costume", {}), **({"releases": go_rel[fid]} if fid in go_rel else {})}
+            cos_out.append(e_)
+        cos_open = [{"row": json.loads(r["row_key"]), "note": r["note"], "sources": [a_.get("value") for a_ in json.loads(r["alternatives"] or "[]")]}
+                    for r in q("SELECT * FROM discrepancy WHERE table_name='go_costume' AND rule='open' AND closed_update_id IS NULL ORDER BY id")]
+        if cos_out:
+            write("go/costumes.json", {"snapshot": snap, "counts": {"forms": len(cos_out), "costumes": sum(1 for e_ in cos_out if e_["category"] == "go-costume"),
+                                                                    "event_forms": sum(1 for e_ in cos_out if e_["category"] == "event")},
+                                       "note": "formes propres à GO ; first_seen et shiny ne figurent que si deux sources s'accordent ; open_questions = costumes du Pokédex sans gabarit dans le GAME_MASTER",
+                                       "forms": cos_out, "open_questions": cos_open})
+            go_index["files"]["costumes"] = "go/costumes.json"
+            go_counts["go_costume_forms"] = len(cos_out)
         write("go/index.json", go_index)
 
     # type charts (lot 4b: only the GO chart so far; mainline charts come later)
@@ -640,7 +665,7 @@ def main():
                              "pokemon_locations": "pokemon/{id}/locations.json",
                              "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
                              "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
-                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_releases": "go/releases.json", "type_charts": "type/charts.json",
+                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "type_charts": "type/charts.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

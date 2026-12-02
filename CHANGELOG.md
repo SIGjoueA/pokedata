@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.02 — Phase 4, lot 4c : formes GO d'événement (costumes), Apex Obscur, Mewtwo armuré (schéma 1.4.0)
+
+- Type : release · schéma 1.4.0 · 2026-12-02T05:38:57Z → 2026-12-02T05:38:57Z (UTC)
+- Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 920 capacités, 7817 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 120 multiplicateurs de types, 3637 sorties GO, 61083 traductions ; 6025 écarts notés ; 1227 données (re)vérifiées.
+- Statuts de vérification : disputed 87, game-data 257769, majority 3434, manual 484, single-source 3, unanimous 49722
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61083, discrepancy 6025
+
 ## 2026.12.01.2 — Phase 4, lot 4b-2 : sorties, chromatiques, Obscur et Purifié (schéma 1.4.0)
 
 - Type : release · schéma 1.4.0 · 2026-12-01T21:00:38Z → 2026-12-01T21:00:38Z (UTC)

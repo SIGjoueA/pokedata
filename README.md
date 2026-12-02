@@ -10,9 +10,9 @@ Base de données Pokémon ouverte, vérifiée et multilingue (ja, en, fr, de, it
 
 ## Contenu
 
-Espèces (1025) et formes (1588) pour chaque jeu du périmètre (Rouge/Bleu → Légendes Z-A et leurs DLC), avec types, statistiques, talents, taille, poids, taux de capture, EV, groupes d'œufs, sexe, croissance, et les noms officiels dans chaque langue où le jeu est sorti (`game_language`). Évolutions, Pokédex régionaux, catégories ; capacités (valeurs par jeu, CT/CS/DT, noms et descriptions de jeu) ; movesets par jeu et par méthode ; lieux, rencontres, disponibilité par version et règles de chromatiques (phase 3, publiée par lots : générations 1 à 9). Pokémon GO (phase 4, lot 4a, schéma 1.4.0) : stats, types, PC max, attaques PvE et PvP, movesets (normales, élite, legacy), évolutions, CPM et coûts de montée en niveau, d'après une photo datée du GAME_MASTER.
+Espèces (1025) et formes (1702) pour chaque jeu du périmètre (Rouge/Bleu → Légendes Z-A et leurs DLC), avec types, statistiques, talents, taille, poids, taux de capture, EV, groupes d'œufs, sexe, croissance, et les noms officiels dans chaque langue où le jeu est sorti (`game_language`). Évolutions, Pokédex régionaux, catégories ; capacités (valeurs par jeu, CT/CS/DT, noms et descriptions de jeu) ; movesets par jeu et par méthode ; lieux, rencontres, disponibilité par version et règles de chromatiques (phase 3, publiée par lots : générations 1 à 9). Pokémon GO (phase 4, lots 4a à 4c, schéma 1.4.0) : stats, types, PC max, attaques PvE et PvP, movesets (normales, élite, legacy), évolutions, CPM et coûts de montée en niveau, sorties et chromatiques, mécaniques (échanges, amitié, planchers d'IV, raids, table des types GO), et 114 formes propres à GO (111 costumes, formes Obscures Apex de Lugia et Ho-Oh, Mewtwo armuré), d'après une photo datée du GAME_MASTER.
 
-Prévu ensuite : GO lot 4b (sorties, chromatiques, Obscurs, échanges, planchers d'IV), objets, tables des types, combats. Voir [`docs/plan.md`](docs/plan.md).
+Prévu ensuite : objets, tables des types des jeux principaux, combats. Voir [`docs/plan.md`](docs/plan.md).
 
 ## Vérification
 
@@ -60,6 +60,7 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/go/trade.json` | Niveaux d'amitié, coûts d'échange, IV minimum par origine, chanceux |
 | `api/v1/go/raids.json` | Paliers de raid GO : PV du boss, durée |
 | `api/v1/go/releases.json` | Sorties GO : formes présentes, chromatiques, Obscur, Purifié |
+| `api/v1/go/costumes.json` | Formes propres à GO : 111 costumes, Apex Lugia / Ho-Oh, Mewtwo armuré (noms, première sortie et chromatique seulement si deux sources s'accordent) |
 | `api/v1/type/charts.json` | Tables des types (pour l'instant celle de Pokémon GO) |
 | `api/v1/type/index.json`, `game/index.json`, `game/{id}.json` | référentiels (`game/{id}.json` : règles et verrous de chromatiques) |
 | `api/v1/search/{lang}.json` | index de recherche `[nom normalisé, nom, id]` |

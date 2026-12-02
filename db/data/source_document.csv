@@ -3152,3 +3152,6 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 3151,pogowiki,https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2024 (oldid 188239),188239,2026-12-01T21:00:38Z,9daa9753e5f779a2c4f4773dad39fb0b006c5c548b960481229bbf038341af21
 3152,pogowiki,https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2025 (oldid 191805),191805,2026-12-01T21:00:38Z,5a11f537021c04a0a57a2ed52e35a2410576ad82858df08584acc6f753373f9e
 3153,pogowiki,https://pokemongo.fandom.com/wiki/List_of_Pok%C3%A9mon_forms_by_release_date/2026 (oldid 192221),192221,2026-12-01T21:00:38Z,0374868baf91e54ef962440a849aeabede93fbafc97d5c1781dc415fa3d3868b
+3154,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Event_Pok%C3%A9mon_%28GO%29 (oldid 4655366),4655366,2026-12-02T05:38:57Z,d5bea7f19538dbb9bd875f8d69b47bf41ef8ef34e169a9a544db93f24c33504f
+3155,pogowiki,https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date (oldid 191168),191168,2026-12-02T05:38:57Z,8e0a855b0f68b4954be50cecc0720a0d36706718e401bac41ff5076c4b2d6505
+3156,pogowiki,https://pokemongo.fandom.com/wiki/Event_Pok%C3%A9mon (oldid 191916),191916,2026-12-02T05:38:57Z,4e120eb7d14b7a806ec60b9b747aae63d0f1f4fa653e1cdbcceb98dc86f9ab6e

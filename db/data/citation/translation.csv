@@ -120939,3 +120939,45 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 588161,translation,"[""location"",""wistful-fields"",""name"",""zh-Hans"",null,null]",text,1020,"""藤花原""",1
 588162,translation,"[""location"",""wistful-fields"",""name"",""zh-Hant"",""svmask"",null]",text,1020,"""藤花原""",1
 588163,translation,"[""location"",""wistful-fields"",""name"",""zh-Hant"",null,null]",text,1020,"""藤花原""",1
+637245,translation,"[""form"",""142-satchel"",""form_name"",""en"",null,null]",text,3154,"""Satchel""",1
+637246,translation,"[""form"",""142-satchel"",""form_name"",""en"",null,null]",text,3156,"""Satchel""",1
+637247,translation,"[""form"",""143-jacket"",""form_name"",""en"",null,null]",text,3154,"""Studded Jacket""",1
+637248,translation,"[""form"",""143-jacket"",""form_name"",""en"",null,null]",text,3156,"""Studded jacket""",1
+637249,translation,"[""form"",""169-tophat"",""form_name"",""en"",null,null]",text,3154,"""Top hat""",1
+637250,translation,"[""form"",""169-tophat"",""form_name"",""en"",null,null]",text,3156,"""Top hat""",1
+637251,translation,"[""form"",""185-holiday2025"",""form_name"",""en"",null,null]",text,3154,"""Holiday Attire""",1
+637252,translation,"[""form"",""185-holiday2025"",""form_name"",""en"",null,null]",text,3156,"""Holiday attire""",1
+637253,translation,"[""form"",""222-spring2026"",""form_name"",""en"",null,null]",text,3154,"""Pink Sunglasses""",1
+637254,translation,"[""form"",""222-spring2026"",""form_name"",""en"",null,null]",text,3156,"""Pink sunglasses""",1
+637255,translation,"[""form"",""25-adventurehat2020"",""form_name"",""en"",null,null]",text,3154,"""Explorer""",1
+637256,translation,"[""form"",""25-adventurehat2020"",""form_name"",""en"",null,null]",text,3156,"""Explorer""",1
+637257,translation,"[""form"",""25-copy2019"",""form_name"",""en"",null,null]",text,3154,"""Clone""",1
+637258,translation,"[""form"",""25-copy2019"",""form_name"",""en"",null,null]",text,3156,"""Clone""",1
+637259,translation,"[""form"",""25-gotour2024akari"",""form_name"",""en"",null,null]",text,3154,"""Akari's kerchief""",1
+637260,translation,"[""form"",""25-gotour2024akari"",""form_name"",""en"",null,null]",text,3156,"""Akari's Kerchief""",1
+637261,translation,"[""form"",""25-gotour2026calem"",""form_name"",""en"",null,null]",text,3154,"""Calem's hat""",1
+637262,translation,"[""form"",""25-gotour2026calem"",""form_name"",""en"",null,null]",text,3156,"""Calem's hat""",1
+637263,translation,"[""form"",""25-kurta"",""form_name"",""en"",null,null]",text,3154,"""Kurta""",1
+637264,translation,"[""form"",""25-kurta"",""form_name"",""en"",null,null]",text,3156,"""Kurta""",1
+637265,translation,"[""form"",""25-wcs2025"",""form_name"",""en"",null,null]",text,3154,"""Varsity Jacket""",1
+637266,translation,"[""form"",""25-wcs2025"",""form_name"",""en"",null,null]",text,3156,"""Varsity jacket""",1
+637267,translation,"[""form"",""3-copy2019"",""form_name"",""en"",null,null]",text,3154,"""Clone""",1
+637268,translation,"[""form"",""3-copy2019"",""form_name"",""en"",null,null]",text,3156,"""Clone""",1
+637269,translation,"[""form"",""41-tophat"",""form_name"",""en"",null,null]",text,3154,"""Top hat""",1
+637270,translation,"[""form"",""41-tophat"",""form_name"",""en"",null,null]",text,3156,"""Top hat""",1
+637271,translation,"[""form"",""42-tophat"",""form_name"",""en"",null,null]",text,3154,"""Top hat""",1
+637272,translation,"[""form"",""42-tophat"",""form_name"",""en"",null,null]",text,3156,"""Top hat""",1
+637273,translation,"[""form"",""54-swimring"",""form_name"",""en"",null,null]",text,3154,"""Swim Ring""",1
+637274,translation,"[""form"",""54-swimring"",""form_name"",""en"",null,null]",text,3156,"""Swim ring""",1
+637275,translation,"[""form"",""6-copy2019"",""form_name"",""en"",null,null]",text,3154,"""Clone""",1
+637276,translation,"[""form"",""6-copy2019"",""form_name"",""en"",null,null]",text,3156,"""Clone""",1
+637277,translation,"[""form"",""68-jacket"",""form_name"",""en"",null,null]",text,3154,"""Modern Jacket""",1
+637278,translation,"[""form"",""68-jacket"",""form_name"",""en"",null,null]",text,3156,"""Modern jacket""",1
+637279,translation,"[""form"",""737-holiday2025"",""form_name"",""en"",null,null]",text,3154,"""Holiday Attire""",1
+637280,translation,"[""form"",""737-holiday2025"",""form_name"",""en"",null,null]",text,3156,"""Holiday attire""",1
+637281,translation,"[""form"",""738-holiday2025"",""form_name"",""en"",null,null]",text,3154,"""Holiday Attire""",1
+637282,translation,"[""form"",""738-holiday2025"",""form_name"",""en"",null,null]",text,3156,"""Holiday attire""",1
+637283,translation,"[""form"",""760-cape"",""form_name"",""en"",null,null]",text,3154,"""Wilderness Cape""",1
+637284,translation,"[""form"",""760-cape"",""form_name"",""en"",null,null]",text,3156,"""Wilderness cape""",1
+637285,translation,"[""form"",""9-copy2019"",""form_name"",""en"",null,null]",text,3154,"""Clone""",1
+637286,translation,"[""form"",""9-copy2019"",""form_name"",""en"",null,null]",text,3156,"""Clone""",1

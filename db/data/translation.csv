@@ -3299,6 +3299,8 @@ form,122-galar,form_name,ja,,,ガラルのすがた,1
 form,122-galar,form_name,ko,,,가라르의 모습,1
 form,122-galar,form_name,zh-Hans,,,伽勒尔的样子,1
 form,122-galar,form_name,zh-Hant,,,伽勒爾的樣子,1
+form,142-satchel,form_name,en,,,Satchel,0
+form,143-jacket,form_name,en,,,Studded Jacket,0
 form,144-galar,form_name,ja,,,ガラルのすがた,1
 form,144-galar,form_name,ko,,,가라르의 모습,1
 form,144-galar,form_name,zh-Hans,,,伽勒尔的样子,1
@@ -3314,6 +3316,8 @@ form,146-galar,form_name,zh-Hant,,,伽勒爾的樣子,1
 form,157-hisui,form_name,ja,,,ヒスイのすがた,1
 form,157-hisui,form_name,zh-Hans,,,洗翠的样子,1
 form,157-hisui,form_name,zh-Hant,,,洗翠的樣子,1
+form,169-tophat,form_name,en,,,Top hat,0
+form,185-holiday2025,form_name,en,,,Holiday Attire,0
 form,19-alola,form_name,ja,,,アローラのすがた,1
 form,19-alola,form_name,ko,,,알로라의 모습,1
 form,19-alola,form_name,zh-Hans,,,阿罗拉的样子,1
@@ -3554,10 +3558,15 @@ form,222-galar,form_name,ja,,,ガラルのすがた,1
 form,222-galar,form_name,ko,,,가라르의 모습,1
 form,222-galar,form_name,zh-Hans,,,伽勒尔的样子,1
 form,222-galar,form_name,zh-Hant,,,伽勒爾的樣子,1
+form,222-spring2026,form_name,en,,,Pink Sunglasses,0
+form,25-adventurehat2020,form_name,en,,,Explorer,0
 form,25-alola-cap,form_name,ja,,,アローラキャップ,1
 form,25-alola-cap,form_name,ko,,,알로라캡,1
 form,25-alola-cap,form_name,zh-Hans,,,阿罗拉帽子,1
 form,25-alola-cap,form_name,zh-Hant,,,阿羅拉帽子,1
+form,25-copy2019,form_name,en,,,Clone,0
+form,25-gotour2024akari,form_name,en,,,Akari's kerchief,0
+form,25-gotour2026calem,form_name,en,,,Calem's hat,0
 form,25-hoenn-cap,form_name,ja,,,ホウエンキャップ,1
 form,25-hoenn-cap,form_name,ko,,,호연캡,1
 form,25-hoenn-cap,form_name,zh-Hans,,,丰缘帽子,1
@@ -3566,6 +3575,7 @@ form,25-kalos-cap,form_name,ja,,,カロスキャップ,1
 form,25-kalos-cap,form_name,ko,,,칼로스캡,1
 form,25-kalos-cap,form_name,zh-Hans,,,卡洛斯帽子,1
 form,25-kalos-cap,form_name,zh-Hant,,,卡洛斯帽子,1
+form,25-kurta,form_name,en,,,Kurta,0
 form,25-original-cap,form_name,ja,,,オリジナルキャップ,1
 form,25-original-cap,form_name,ko,,,오리지널캡,1
 form,25-original-cap,form_name,zh-Hans,,,初始帽子,1
@@ -3586,6 +3596,7 @@ form,25-unova-cap,form_name,ja,,,イッシュキャップ,1
 form,25-unova-cap,form_name,ko,,,하나캡,1
 form,25-unova-cap,form_name,zh-Hans,,,合众帽子,1
 form,25-unova-cap,form_name,zh-Hant,,,合眾帽子,1
+form,25-wcs2025,form_name,en,,,Varsity Jacket,0
 form,25-world-cap,form_name,de,,,Weltreise-Kappe,1
 form,25-world-cap,form_name,fr,,,Casquette Monde,1
 form,25-world-cap,form_name,ja,,,ワールドキャップ,1
@@ -3612,6 +3623,7 @@ form,28-alola,form_name,ja,,,アローラのすがた,1
 form,28-alola,form_name,ko,,,알로라의 모습,1
 form,28-alola,form_name,zh-Hans,,,阿罗拉的样子,1
 form,28-alola,form_name,zh-Hant,,,阿羅拉的樣子,1
+form,3-copy2019,form_name,en,,,Clone,0
 form,351-rainy,form_name,ja,,,あまみずのすがた,1
 form,351-rainy,form_name,ko,,,빗방울의 모습,1
 form,351-rainy,form_name,zh-Hans,,,雨水的样子,1
@@ -3644,6 +3656,7 @@ form,386-speed,form_name,ja,,,スピードフォルム,1
 form,386-speed,form_name,ko,,,스피드폼,1
 form,386-speed,form_name,zh-Hans,,,速度形态,1
 form,386-speed,form_name,zh-Hant,,,速度形態,1
+form,41-tophat,form_name,en,,,Top hat,0
 form,412-sandy,form_name,de,,,Sandumhang,1
 form,412-sandy,form_name,ja,,,すなちのミノ,1
 form,412-sandy,form_name,ko,,,모래땅도롱,1
@@ -3664,6 +3677,7 @@ form,413-trash,form_name,ja,,,ゴミのミノ,1
 form,413-trash,form_name,ko,,,슈레도롱,1
 form,413-trash,form_name,zh-Hans,,,垃圾蓑衣,1
 form,413-trash,form_name,zh-Hant,,,垃圾蓑衣,1
+form,42-tophat,form_name,en,,,Top hat,0
 form,421-sunshine,form_name,ja,,,ポジフォルム,1
 form,421-sunshine,form_name,ko,,,포지폼,1
 form,421-sunshine,form_name,zh-Hans,,,晴天形态,1
@@ -3766,6 +3780,7 @@ form,53-alola,form_name,ja,,,アローラのすがた,1
 form,53-alola,form_name,ko,,,알로라의 모습,1
 form,53-alola,form_name,zh-Hans,,,阿罗拉的样子,1
 form,53-alola,form_name,zh-Hant,,,阿羅拉的樣子,1
+form,54-swimring,form_name,en,,,Swim Ring,0
 form,549-hisui,form_name,ja,,,ヒスイのすがた,1
 form,549-hisui,form_name,zh-Hans,,,洗翠的样子,1
 form,549-hisui,form_name,zh-Hant,,,洗翠的樣子,1
@@ -3825,6 +3840,7 @@ form,586-winter,form_name,zh-Hant,,,冬天的樣子,1
 form,59-hisui,form_name,ja,,,ヒスイのすがた,1
 form,59-hisui,form_name,zh-Hans,,,洗翠的样子,1
 form,59-hisui,form_name,zh-Hant,,,洗翠的樣子,1
+form,6-copy2019,form_name,en,,,Clone,0
 form,618-galar,form_name,ja,,,ガラルのすがた,1
 form,618-galar,form_name,ko,,,가라르의 모습,1
 form,618-galar,form_name,zh-Hans,,,伽勒尔的样子,1
@@ -3971,6 +3987,7 @@ form,676-star,form_name,ja,,,スターカット,1
 form,676-star,form_name,ko,,,스타컷,1
 form,676-star,form_name,zh-Hans,,,星形造型,1
 form,676-star,form_name,zh-Hant,,,星形造型,1
+form,68-jacket,form_name,en,,,Modern Jacket,0
 form,681-blade,form_name,ja,,,ブレードフォルム,1
 form,681-blade,form_name,ko,,,블레이드폼,1
 form,681-blade,form_name,zh-Hans,,,刀剑形态,1
@@ -4001,6 +4018,8 @@ form,720-unbound,form_name,zh-Hant,,,解放胡帕,1
 form,724-hisui,form_name,ja,,,ヒスイのすがた,1
 form,724-hisui,form_name,zh-Hans,,,洗翠的样子,1
 form,724-hisui,form_name,zh-Hant,,,洗翠的樣子,1
+form,737-holiday2025,form_name,en,,,Holiday Attire,0
+form,738-holiday2025,form_name,en,,,Holiday Attire,0
 form,74-alola,form_name,ja,,,アローラのすがた,1
 form,74-alola,form_name,ko,,,알로라의 모습,1
 form,74-alola,form_name,zh-Hans,,,阿罗拉的样子,1
@@ -4040,6 +4059,7 @@ form,76-alola,form_name,ja,,,アローラのすがた,1
 form,76-alola,form_name,ko,,,알로라의 모습,1
 form,76-alola,form_name,zh-Hans,,,阿罗拉的样子,1
 form,76-alola,form_name,zh-Hant,,,阿羅拉的樣子,1
+form,760-cape,form_name,en,,,Wilderness Cape,0
 form,77-galar,form_name,ja,,,ガラルのすがた,1
 form,77-galar,form_name,ko,,,가라르의 모습,1
 form,77-galar,form_name,zh-Hans,,,伽勒尔的样子,1
@@ -4239,6 +4259,7 @@ form,898-shadow,form_name,ja,,,こくばじょうのすがた,1
 form,898-shadow,form_name,ko,,,흑마 탄 모습,1
 form,898-shadow,form_name,zh-Hans,,,骑黑马的样子,1
 form,898-shadow,form_name,zh-Hant,,,騎黑馬的樣子,1
+form,9-copy2019,form_name,en,,,Clone,0
 form,901-bloodmoon,form_name,de,,,Blutmond,1
 form,901-bloodmoon,form_name,en,,,Bloodmoon,1
 form,901-bloodmoon,form_name,es,,,Luna Carmesí,1

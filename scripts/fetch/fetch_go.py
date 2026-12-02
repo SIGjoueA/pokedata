@@ -4,6 +4,7 @@
   bulbapedia  « List of Pokémon by base stats (GO) », « List of moves in Pokémon GO », and the {{Spindata/GO}} blocks of
               every species page (only these blocks are kept: the fingerprint covers the useful content)
   pogowiki    Pokémon GO Wiki (Fandom): « Possible attacks » section of every species page (moves, removed / event moves)
+  go4c        lot 4c: Bulbapedia « Event Pokémon (GO) », Pokémon GO Wiki « List of Event Pokémon by release date » + « Event Pokémon »
   go4b        lot 4b pages (trades, friendship, IV floors, lucky, raids, Shadow): Bulbapedia and Pokémon GO Wiki (wikitext),
               Serebii (HTML reduced to text: the fingerprint covers the text)
 Polite: MediaWiki API, 1 request/second, small batches, identifiable User-Agent.
@@ -136,6 +137,10 @@ GO4B2_POKEPEDIA = [
 GO4B2_SEREBII = ["shiny", "shadowpokemon"]
 
 
+GO4C_BULBA = ["Event Pokémon (GO)"]
+GO4C_FANDOM = ["List of Event Pokémon by release date", "Event Pokémon"]
+
+
 def html_text(h):
     import html as H
     h = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<!--.*?-->", "", h)
@@ -164,6 +169,15 @@ def go4b2(m):
     print("go4b2", len(GO4B2_BULBA), len(GO4B2_FANDOM), len(GO4B2_POKEPEDIA), len(GO4B2_SEREBII))
 
 
+def go4c(m):
+    """Lot 4c: event costumes (Bulbapedia event list, Pokémon GO Wiki event release dates; Poképédia chronology comes from go4b2)."""
+    for t, (final, rev, text) in mw(BULBA_API, GO4C_BULBA, 3).items():
+        save(m, f"bulbapedia-go:page:{t}", "bulbapedia", f"page-{t}", final, rev, text, BULBA_WIKI)
+    for t, (final, rev, text) in mw(FANDOM_API, GO4C_FANDOM, 3).items():
+        save(m, f"pogowiki:page:{t}", "pogowiki", f"page-{t}", final, rev, text, FANDOM_WIKI)
+    print("go4c", len(GO4C_BULBA), len(GO4C_FANDOM))
+
+
 def go4b(m):
     for t, (final, rev, text) in mw(BULBA_API, GO4B_BULBA, 6).items():
         save(m, f"bulbapedia-go:page:{t}", "bulbapedia", f"page-{t}", final, rev, text, BULBA_WIKI)
@@ -187,4 +201,5 @@ if __name__ == "__main__":
     if "wikis" in steps: wikis(m)
     if "go4b" in steps: go4b(m)
     if "go4b2" in steps: go4b2(m)
+    if "go4c" in steps: go4c(m)
     save_manifest(m)

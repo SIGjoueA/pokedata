@@ -344,6 +344,45 @@ class Api(unittest.TestCase):
         self.assertEqual(vars_["normal"]["released_on"], "2016-07-06")
         self.assertIn("go_releases", json.loads((API / "index.json").read_text("utf-8"))["endpoints"])
 
+    def test_phase4c_go_forms(self):
+        db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        q = lambda s_, *a: db.execute(s_, a).fetchall()
+        n = q("SELECT category, COUNT(*) FROM form WHERE introduced_game_id='go' GROUP BY 1")
+        self.assertEqual(dict(n), {"go-costume": 111, "event": 3})
+        self.assertEqual(q("SELECT COUNT(*) FROM form_game WHERE form_id IN (SELECT id FROM form WHERE introduced_game_id='go')")[0][0], 0)
+        self.assertEqual(q("SELECT COUNT(*) FROM go_costume")[0][0], 111)
+        self.assertEqual(q("SELECT COUNT(*) FROM go_pokemon WHERE form_id IN (SELECT id FROM form WHERE introduced_game_id='go')")[0][0], 114)
+        self.assertEqual(q("SELECT base_atk, base_def, base_sta FROM go_pokemon WHERE form_id='150-armored' AND valid_to IS NULL")[0],
+                         (182, 278, 214))
+        self.assertEqual(q("SELECT purify_stardust, purify_candy FROM go_pokemon WHERE form_id='249-apex' AND valid_to IS NULL")[0],
+                         (5000, 5))
+        self.assertEqual(q("SELECT go_move_id, status FROM go_learnset WHERE form_id='249-apex' AND go_move_id LIKE '%PLUS%' ORDER BY 1"),
+                         [("AEROBLAST_PLUS", "shadow-only"), ("AEROBLAST_PLUS_PLUS", "purified-only")])
+        self.assertEqual(q("SELECT go_move_id, status FROM go_learnset WHERE form_id='250-apex' AND go_move_id LIKE '%PLUS%' ORDER BY 1"),
+                         [("SACRED_FIRE_PLUS", "shadow-only"), ("SACRED_FIRE_PLUS_PLUS", "purified-only")])
+        self.assertFalse(q("SELECT 1 FROM go_learnset WHERE form_id IN (SELECT form_id FROM go_costume) AND status IN ('shadow-only','purified-only')"))
+        self.assertEqual(q("SELECT released_on, release_status FROM go_release WHERE form_id='249-apex' AND variant='shadow'"),
+                         [("2022-02-26", "released")])
+        alt = q("SELECT alternatives FROM discrepancy WHERE table_name='go_release' AND row_key=?",
+                '["249-apex","shadow"]')[0][0]
+        self.assertIn("2022-03-26", alt)
+        self.assertTrue(q("SELECT 1 FROM form WHERE id='25-anniversary2026' AND category='go-costume'"))
+        self.assertFalse(q("SELECT 1 FROM go_pokemon WHERE form_id='25-anniversary' AND template_id='V0025_POKEMON_PIKACHU_ANNIVERSARY_2026'"))
+        v = q("SELECT COUNT(*) FROM verification WHERE table_name='form' AND row_key LIKE '%-apex%' AND status IN ('game-data','majority','unanimous','manual')")[0][0]
+        self.assertTrue(v >= 2, v)
+        cos = json.loads((API / "go" / "costumes.json").read_text("utf-8"))
+        self.assertEqual(cos["counts"]["forms"], 114)
+        self.assertEqual(cos["counts"]["costumes"], 111)
+        self.assertIn("249-apex", {f["form_id"] for f in cos["forms"]})
+        pkm = json.loads((API / "go" / "pokemon.json").read_text("utf-8"))
+        ids = {o["form_id"] for o in pkm}
+        self.assertTrue({"1-fall2019", "150-armored", "249-apex", "250-apex"} <= ids)
+        go = json.loads((API / "pokemon" / "249" / "go.json").read_text("utf-8"))
+        self.assertIn("249-apex", go["forms"])
+        self.assertIn("AEROBLAST_PLUS", [m["id"] for m in go["forms"]["249-apex"]["moves"]["charged"]])
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertIn("go_costumes", idx["endpoints"])
+
     def test_search(self):
         s = json.loads((API / "search" / "fr.json").read_text("utf-8"))
         self.assertIn(["pikachu", "Pikachu", 25], s)

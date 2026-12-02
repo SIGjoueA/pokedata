@@ -449,14 +449,14 @@ Schéma validé le 01/12/2026, migration `db/migrations/0005_go.sql` (ajouts seu
 
 Règles (`scripts/phases/phase4.py`, téléchargement `scripts/fetch/fetch_go.py`) :
 - **Sources.** GAME_MASTER (miroir alexelgt, rang 1, empreinte sha256 et commit dans `source_document`). Relu sur le miroir PokeMiners, plus ancien : un écart y est un rééquilibrage, noté `game-data`. Contrôles : Bulbapedia (liste des stats GO, liste des attaques GO, blocs `{{Spindata/GO}}` des fiches d'espèce) et Pokémon GO Wiki (Fandom, rang 2, sections « Possible attacks »). Serebii et Poképédia ne distinguent pas les attaques legacy ; ils ne sont pas lus pour ce lot.
-- **Gabarits → formes.** Le gabarit à forme explicite (`…_ALTERED`, `…_PLANT`) passe avant `…_NORMAL`, qui passe avant le gabarit nu. Quelques alias écrits à la main (Zygarde, Necrozma, Shellos / Gastrodon, Hoopa, Zacian / Zamazenta, Gimmighoul Marche…). Costumes et motifs non repris (lot 4c). Les Méga et Primo viennent des `tempEvoOverrides` (stats, types, énergie Méga dans `extra`) et n'ont pas de moveset propre.
+- **Gabarits → formes.** Le gabarit à forme explicite (`…_ALTERED`, `…_PLANT`) passe avant `…_NORMAL`, qui passe avant le gabarit nu. Quelques alias écrits à la main (Zygarde, Necrozma, Shellos / Gastrodon, Hoopa, Zacian / Zamazenta, Gimmighoul Marche…). Costumes, formes Apex et Mewtwo armuré : lot 4c (données 2026.12.02). Motifs Spinda, Minior météore générique et Gimmighoul pièce : toujours non repris. Les Méga et Primo viennent des `tempEvoOverrides` (stats, types, énergie Méga dans `extra`) et n'ont pas de moveset propre.
 - **Statuts.** Stats, coûts, attaques, CPM : `game-data`. Les CPM des demi-niveaux sont calculés (`cpm.half_level_rule`). Les coûts par demi-niveau viennent de `POKEMON_UPGRADE_SETTINGS` (bonbons XL à partir du niveau 40).
 - **Movesets.** `normal` et `elite` viennent du GAME_MASTER (`game-data`). `legacy` : attaque de la liste élite ou absente du GAME_MASTER que Bulbapedia ET le Pokémon GO Wiki disent retirée du pool, vérification `majority`. L'appartenance à la liste élite reste dans la citation. Si un seul wiki dit « retirée » : reste `elite`, discrepancy `open`. Une attaque du GAME_MASTER absente des wikis est gardée (discrepancy `game-data`). Frustration et Retour : lot 4b.
 - **Évolutions.** `evolution_method` avec le jeu `go` et le déclencheur `go-candy`. Moment de la journée et sexe dans les colonnes. Bonbons, objet GO, leurre, km de copain, quête, échange gratuit, pleine lune… dans `conditions`. Les paires d'évolution qui n'existent que dans GO sont ajoutées à `evolution`.
 - **API.** `go/index.json`, `go/pokemon.json`, `pokemon/{id}/go.json`, `pokemon/{id}/go-cp.json` (35 combinaisons d'IV à 91 % ou plus, niveaux 15 à 51, et fourchette min–max par demi-niveau), `go/moves.json`, `go/move/{id}.json`, `go/cpm.json`.
 - **Rapport.** `reports/phase4-go.md` (comparaison au Pokédex), détail dans `reports/phase4-details.json`.
 
-Laissé de côté, en attente de décision (aucune ligne) : les attaques de Queulorior (`SMEARGLE_MOVES_SETTINGS`) ; les attaques données par un changement de forme (`formChanges.moveReassignment` : Kyurem, Necrozma, Zacian / Zamazenta, Dialga / Palkia Originels) ; Mewtwo Armure (forme absente de `form`, lot 4c).
+Laissé de côté, en attente de décision (aucune ligne) : les attaques de Queulorior (`SMEARGLE_MOVES_SETTINGS`) ; les attaques données par un changement de forme (`formChanges.moveReassignment` : Kyurem, Necrozma, Zacian / Zamazenta, Dialga / Palkia Originels) ; Mewtwo Armure : lot 4c (`150-armored`).
 
 ## 25. Phase 4, lot 4b-1 : mécaniques GO (schéma 1.4.0, données 2026.12.01.1)
 
@@ -478,8 +478,23 @@ Sous-lot 4b-2, à venir : `go_release` (sorties, formes présentes, chromatiques
 
 Script : `scripts/phases/phase4b2.py` (parseurs dans `scripts/phases/go_release_lib.py`), après le lot 4b-1. Pages : `fetch_go.py go4b2`.
 
-- **Table.** `go_release` (form_id, variant, released_on, release_status, …). Variantes de ce lot : `normal`, `shiny`, `mega`, `shadow`, `shadow-shiny`, `purified`. Dynamax / Gigamax et costumes : plus tard.
+- **Table.** `go_release` (form_id, variant, released_on, release_status, …). Variantes de ce lot : `normal`, `shiny`, `mega`, `shadow`, `shadow-shiny`, `purified`. Dynamax / Gigamax : plus tard. Costumes, Apex et Mewtwo armuré : lot 4c (données 2026.12.02).
 - **Présence.** Deux sources au moins parmi Bulbapedia, le Pokémon GO Wiki, Poképédia (Serebii vote la présence, rarement la date). Le GAME_MASTER a des gabarits pour des espèces pas encore sorties : il ne décide pas du statut.
 - **Dates.** Inscrites seulement si deux sources donnent le même jour. Sinon `released_on` est vide, `release_status` = released, écart ouvert.
 - **Purifié.** Toute forme Obscure confirmée peut être purifiée (même date que l'Obscur, note explicite).
 - **API.** `releases` dans `pokemon/{id}/go.json`, et `go/releases.json`.
+
+## 27. Phase 4, lot 4c : costumes et formes d'événement GO (schéma 1.4.0, données 2026.12.02)
+
+Script : `scripts/phases/phase4c.py` (parseurs dans `scripts/phases/costume_lib.py`), après le lot 4b-2. Pages : `fetch_go.py go4c` (Bulbapedia « Event Pokémon (GO) », Pokémon GO Wiki « List of Event Pokémon by release date » et « Event Pokémon ») ; chronologies Poképédia déjà chargées au lot 4b-2.
+
+- **Formes.** 114 lignes ajoutées dans `form`, `introduced_game_id='go'`, aucune ligne `form_game` : 111 costumes (`category='go-costume'`), `249-apex`, `250-apex` et `150-armored` (`category='event'`). L'id du Pokédex (`costumes.json`) est repris quand la correspondance avec le gabarit GAME_MASTER est unique ; sinon l'id est dérivé du suffixe du gabarit (`25-gofest2026capred`).
+- **Détail costume.** `go_costume` (event_key, first_seen, shiny) uniquement pour les 111 costumes. `first_seen` et `shiny` ne sont remplis que si deux wikis s'accordent.
+- **Stats et attaques.** Une ligne `go_pokemon` par forme (stats du gabarit ; Mewtwo armuré a des stats propres, 182/278/214). Learnset `normal` / `elite` du GAME_MASTER. `AEROBLAST_PLUS` / `SACRED_FIRE_PLUS` (shadow-only) et versions `PLUS_PLUS` (purified-only) uniquement sur les deux formes Apex. Pas d'attaques Obscur / Purifié sur les costumes.
+- **Sorties.** `go_release` (normal / shiny pour les costumes et Mewtwo armuré ; shadow / purified pour les Apex). Date publiée seulement si deux sources donnent le même jour. Lugia Apex : 2022-02-26 retenu (Pokémon GO Wiki + Poképédia) ; Bulbapedia 2022-03-26 consigné en écart.
+- **Noms.** `translation.form_name` dans une langue seulement si deux wikis donnent le même texte. En pratique, anglais seulement (Bulbapedia + Pokémon GO Wiki) ; le français de Poképédia n'a pas de second avis.
+- **Pokédex.** Les costumes de `costumes.json` absents du GAME_MASTER actuel vont en discrepancy, sans ligne `form`. Un `shiny=1` du Pokédex non confirmé par deux wikis est aussi consigné, la colonne reste vide.
+- **API.** `go/costumes.json` ; les formes figurent aussi dans `go/pokemon.json` et `pokemon/{id}/go.json` (`form_category`, `costume`).
+
+Reporté : les évolutions GO des costumes (17 gabarits ont une `evolutionBranch` dans le GAME_MASTER). Hors lot : les cinq autres gabarits `_S` (Raikou, Entei, Suicune, Latias, Latios), les 20 motifs Spinda, le Minior météore générique et les Gimmighoul « pièce ».
+

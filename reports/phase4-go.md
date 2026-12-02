@@ -7,15 +7,17 @@ Photo du GAME_MASTER du **2026-11-30** (miroir alexelgt, relu sur le miroir Poke
 | table | lignes |
 |---|---|
 | evolution_method_go | 567 |
+| form_go | 114 |
+| go_costume | 111 |
 | go_cp_multiplier | 109 |
 | go_friendship_level | 6 |
 | go_iv_floor | 16 |
-| go_learnset | 8932 |
+| go_learnset | 9710 |
 | go_move | 350 |
 | go_move_stats | 350 |
-| go_pokemon | 1394 |
+| go_pokemon | 1508 |
 | go_power_up_cost | 98 |
-| go_release | 3548 |
+| go_release | 3637 |
 | go_setting | 16 |
 | go_trade_cost | 24 |
 | raid_tier | 13 |
@@ -26,14 +28,14 @@ Movesets : 7542 normales, 215 élite, 119 legacy. Formes non reprises (costumes,
 
 ## Couverture des formes
 
-- Formes avec données GO : pokedata 1394 (1330 formes + 64 Méga/Primo), Pokédex 1452.
-- Seulement dans le Pokédex (115) : 3-female, 3-gmax, 6-gmax, 9-gmax, 12-female, 12-gmax, 19-female, 20-female, 25-female, 25-gmax, 26-female, 41-female, 42-female, 44-female, 45-female, 52-gmax, 64-female, 65-female, 68-gmax, 84-female, 85-female, 94-gmax, 97-female, 99-gmax, 111-female, 112-female, 118-female, 119-female, 123-female, 129-female, 130-female, 131-gmax, 133-female, 143-gmax, 150-armored, 154-female, 165-female, 166-female, 178-female, 185-female, 186-female, 190-female, 194-female, 195-female, 198-female, 202-female, 203-female, 207-female, 208-female, 212-female, 214-female, 215-female, 217-female, 221-female, 224-female, 229-female, 232-female, 255-female, 256-female, 257-female, 267-female, 269-female, 272-female, 274-female, 275-female, 307-female, 308-female, 315-female, 316-female, 317-female, 322-female, 323-female, 332-female, 350-female, 369-female, 396-female, 397-female, 398-female, 399-female, 400-female ….
-- Seulement dans pokedata (57) : 25-pop-star, 25-rock-star, 201-exclamation, 201-question, 555-galar-zen, 664-archipelago, 664-continental, 664-elegant, 664-fancy, 664-garden, 664-high-plains, 664-jungle, 664-marine, 664-meadow, 664-modern, 664-monsoon, 664-ocean, 664-poke-ball, 664-polar, 664-river, 664-sandstorm, 664-savanna, 664-sun, 664-tundra, 665-archipelago, 665-continental, 665-elegant, 665-fancy, 665-garden, 665-high-plains, 665-jungle, 665-marine, 665-meadow, 665-modern, 665-monsoon, 665-ocean, 665-poke-ball, 665-polar, 665-river, 665-sandstorm, 665-savanna, 665-sun, 665-tundra, 666-poke-ball, 744-own-tempo, 774-blue-meteor, 774-green-meteor, 774-indigo-meteor, 774-orange-meteor, 774-violet-meteor, 774-yellow-meteor, 801-original, 854-antique, 855-antique, 890-eternamax, 898-ice, 898-shadow.
+- Formes avec données GO : pokedata 1508 (1444 formes + 64 Méga/Primo), Pokédex 1452.
+- Seulement dans le Pokédex (114) : 3-female, 3-gmax, 6-gmax, 9-gmax, 12-female, 12-gmax, 19-female, 20-female, 25-female, 25-gmax, 26-female, 41-female, 42-female, 44-female, 45-female, 52-gmax, 64-female, 65-female, 68-gmax, 84-female, 85-female, 94-gmax, 97-female, 99-gmax, 111-female, 112-female, 118-female, 119-female, 123-female, 129-female, 130-female, 131-gmax, 133-female, 143-gmax, 154-female, 165-female, 166-female, 178-female, 185-female, 186-female, 190-female, 194-female, 195-female, 198-female, 202-female, 203-female, 207-female, 208-female, 212-female, 214-female, 215-female, 217-female, 221-female, 224-female, 229-female, 232-female, 255-female, 256-female, 257-female, 267-female, 269-female, 272-female, 274-female, 275-female, 307-female, 308-female, 315-female, 316-female, 317-female, 322-female, 323-female, 332-female, 350-female, 369-female, 396-female, 397-female, 398-female, 399-female, 400-female, 401-female ….
+- Seulement dans pokedata (170) : 1-fall2019, 3-copy2019, 4-fall2019, 4-friede, 5-friede, 6-copy2019, 6-friede, 7-fall2019, 9-copy2019, 10-gofest2026, 25-adventurehat2020, 25-anniversary2026, 25-anniversary2026malaysia01, 25-anniversary2026philippine01, 25-anniversary2026singapore01, 25-anniversary2026taiwan01, 25-bb2026, 25-copy2019, 25-costume2, 25-diwali2024, 25-doctor, 25-fall2019, 25-flying01, 25-flying02, 25-flying03, 25-flying04, 25-flying5thanniv, 25-flyingokinawa, 25-fossil, 25-glasshelmet2026, 25-gofest2022, 25-gofest2024mtiara, 25-gofest2024stiara, 25-gofest2025gogglesblue, 25-gofest2025gogglesred, 25-gofest2025gogglesyellow, 25-gofest2025monocleblue, 25-gofest2025monoclered, 25-gofest2025monocleyellow, 25-gofest2026capblue, 25-gofest2026capred, 25-gofest2026capyellow, 25-gotour2024a02, 25-gotour2024akari, 25-gotour2024b, 25-gotour2024b02, 25-gotour2025a, 25-gotour2025a02, 25-gotour2025b, 25-gotour2025b02, 25-gotour2026a, 25-gotour2026a02, 25-gotour2026b, 25-gotour2026b02, 25-gotour2026c02, 25-gotour2026calem, 25-halloween2026, 25-horizons, 25-jeju, 25-k2026a01, 25-kariyushi, 25-kurta, 25-pop-star, 25-pxp2026, 25-rock-star, 25-summer2023a, 25-summer2023b, 25-summer2023c, 25-summer2023d, 25-summer2023e, 25-tshirt01, 25-tshirt02, 25-tshirt03, 25-visor2026, 25-vs2019, 25-wcs2022, 25-wcs2023, 25-wcs2024, 25-wcs2025, 25-wcs2026 ….
   Le Pokédex recopie les stats GO sur des formes qui n'ont pas de gabarit propre (Gigamax, formes cosmétiques) ; pokedata ne met une ligne que là où le GAME_MASTER a un gabarit.
 
 ## Stats, types et PC max
 
-Sur 1337 formes communes : 1337 stats identiques, 0 différentes ; 0 écarts de type ; 0 écarts de PC max (niv. 50/51, 15/15/15).
+Sur 1338 formes communes : 1338 stats identiques, 0 différentes ; 0 écarts de type ; 0 écarts de PC max (niv. 50/51, 15/15/15).
 
 Distance de copain : 0 écarts. Coût de la 2e attaque chargée : 0 écarts.
 
@@ -47,7 +49,7 @@ Distance de copain : 0 écarts. Coût de la 2e attaque chargée : 0 écarts.
 
 ## Movesets
 
-Sur 1273 formes communes (hors Méga) : 1247 movesets identiques ; 10 avec un pool normal différent, 16 avec une liste élite/legacy différente. Le Pokédex mélange élite et legacy dans fe/ce ; pokedata les sépare (legacy = retirée du pool, attesté par Bulbapedia et le Pokémon GO Wiki). Frustration et Retour (Obscur/Purifié) ne sont pas dans 4a.
+Sur 1274 formes communes (hors Méga) : 1248 movesets identiques ; 10 avec un pool normal différent, 16 avec une liste élite/legacy différente. Le Pokédex mélange élite et legacy dans fe/ce ; pokedata les sépare (legacy = retirée du pool, attesté par Bulbapedia et le Pokémon GO Wiki). Frustration et Retour (Obscur/Purifié) ne sont pas dans 4a.
 
 - 61 — élite/legacy en plus côté pokedata : SCALD_BLASTOISE
 - 88 — élite/legacy en plus côté pokedata : ACID_FAST
@@ -260,7 +262,7 @@ Les seules attaques du GAME_MASTER nommées *_PLUS (AEROBLAST_PLUS, AEROBLAST_PL
 
 ## Obscur et Purifié
 
-Frustration / Retour : pokedata 528 formes, Pokédex 659 formes (champs shm / pum). Seulement dans le Pokédex : 132 — 3-female, 3-gmax, 3-mega, 6-gmax, 6-mega-x, 6-mega-y, 9-gmax, 9-mega, 12-female, 12-gmax, 15-mega, 18-mega, 19-female, 20-female, 41-female, 42-female, 44-female, 45-female, 52-gmax, 64-female, 65-female, 65-mega, 68-gmax, 71-mega, 80-mega, 94-gmax, 94-mega, 97-female, 99-gmax, 111-female, 112-female, 115-mega, 121-mega, 123-female, 127-mega, 129-female, 130-female, 130-mega, 131-gmax, 142-mega, 143-gmax, 149-mega, 150-mega-x, 150-mega-y, 154-female, 165-female, 166-female, 178-female, 181-mega, 185-female, 186-female, 190-female, 194-female, 195-female, 198-female, 202-female, 203-female, 207-female, 208-female, 208-mega …. Seulement dans pokedata : 1 — 555-galar-zen.
+Frustration / Retour : pokedata 530 formes, Pokédex 659 formes (champs shm / pum). Seulement dans le Pokédex : 132 — 3-female, 3-gmax, 3-mega, 6-gmax, 6-mega-x, 6-mega-y, 9-gmax, 9-mega, 12-female, 12-gmax, 15-mega, 18-mega, 19-female, 20-female, 41-female, 42-female, 44-female, 45-female, 52-gmax, 64-female, 65-female, 65-mega, 68-gmax, 71-mega, 80-mega, 94-gmax, 94-mega, 97-female, 99-gmax, 111-female, 112-female, 115-mega, 121-mega, 123-female, 127-mega, 129-female, 130-female, 130-mega, 131-gmax, 142-mega, 143-gmax, 149-mega, 150-mega-x, 150-mega-y, 154-female, 165-female, 166-female, 178-female, 181-mega, 185-female, 186-female, 190-female, 194-female, 195-female, 198-female, 202-female, 203-female, 207-female, 208-female, 208-mega …. Seulement dans pokedata : 3 — 249-apex, 250-apex, 555-galar-zen.
 Les formes du Pokédex en plus sont surtout des Méga (le Pokédex recopie le bloc de la forme de base) et des formes sans gabarit propre. La disponibilité Obscur / Purifié elle-même (go_release shadow / purified) vient au sous-lot 4b-2.
 
 ## Table des types GO
@@ -304,7 +306,7 @@ Les tables des jeux principaux (type_chart 1/2/6) ne sont pas encore remplies : 
 
 Le GAME_MASTER a des gabarits pour des espèces pas encore sorties (Phione, Arceus…) : il ne décide pas du `release_status`. Une forme n'est publiée que si deux sources au moins (Bulbapedia, Pokémon GO Wiki, Poképédia ; Serebii vote la présence) s'accordent sur « sorti » ou « pas sorti ». Une date n'est inscrite que si deux sources donnent le même jour ; sinon `released_on` reste vide et l'écart est ouvert.
 
-`go_release` : 3548 lignes.
+`go_release` : 3637 lignes.
 
 | variante | lignes | dont datées | sorties sans date | pas encore sorties |
 |---|---|---|---|---|
@@ -317,14 +319,14 @@ Le GAME_MASTER a des gabarits pour des espèces pas encore sorties (Phione, Arce
 
 ## Chromatiques face au Pokédex
 
-Formes chromatiques sorties : pokedata 1182, Pokédex (champ `sh`, méthodes d'obtention) 1063. Communes : 950.
+Formes chromatiques sorties : pokedata 1222, Pokédex (champ `sh`, méthodes d'obtention) 1063. Communes : 950.
 Seulement dans le Pokédex (113) : 3-female, 3-gmax, 6-gmax, 9-gmax, 12-female, 12-gmax, 19-female, 20-female, 25-female, 25-gmax, 26-female, 41-female, 42-female, 44-female, 45-female, 52-gmax, 64-female, 65-female, 68-gmax, 84-female, 85-female, 94-gmax, 97-female, 99-gmax, 111-female, 112-female, 118-female, 119-female, 123-female, 129-female, 130-female, 131-gmax, 133-female, 143-gmax, 154-female, 165-female, 166-female, 178-female, 185-female, 186-female, 190-female, 194-female, 195-female, 198-female, 202-female, 203-female, 207-female, 208-female, 212-female, 214-female, 215-female, 217-female, 221-female, 224-female, 229-female, 232-female, 255-female, 256-female, 257-female, 267-female, 269-female, 272-female, 274-female, 275-female, 307-female, 308-female, 315-female, 316-female, 317-female, 322-female, 323-female, 332-female, 350-female, 369-female, 396-female, 397-female, 398-female, 399-female, 400-female, 401-female ….
-Seulement dans pokedata (232) : 52-galar, 58-hisui, 59-hisui, 77-galar, 78-galar, 79-galar, 80-galar, 83-galar, 100-hisui, 101-hisui, 110-galar, 122-galar, 128-paldea-aqua-breed, 128-paldea-blaze-breed, 128-paldea-combat-breed, 144-galar, 145-galar, 146-galar, 157-hisui, 194-paldea, 199-galar, 201-b, 201-c, 201-d, 201-e, 201-exclamation, 201-f, 201-g, 201-h, 201-i, 201-j, 201-k, 201-l, 201-m, 201-n, 201-o, 201-p, 201-q, 201-question, 201-r, 201-s, 201-t, 201-u, 201-v, 201-w, 201-x, 201-y, 201-z, 211-hisui, 215-hisui, 222-galar, 263-galar, 264-galar, 351-rainy, 351-snowy, 351-sunny, 386-attack, 386-defense, 386-speed, 412-sandy, 412-trash, 413-sandy, 413-trash, 421-sunshine, 422-east, 423-east, 479-wash, 483-origin, 484-origin, 487-origin, 492-sky, 503-hisui, 549-hisui, 550-blue-striped, 550-white-striped, 554-galar, 555-galar-standard, 562-galar, 585-autumn, 585-summer ….
+Seulement dans pokedata (272) : 1-fall2019, 4-fall2019, 4-friede, 5-friede, 6-friede, 7-fall2019, 10-gofest2026, 25-adventurehat2020, 25-gofest2022, 25-gotour2024akari, 25-gotour2026calem, 25-kariyushi, 25-kurta, 25-wcs2022, 25-wcs2023, 25-wcs2024, 25-wcs2025, 25-winter2020, 41-tophat, 42-tophat, 52-galar, 54-swimring, 58-hisui, 59-hisui, 68-jacket, 77-galar, 78-galar, 79-galar, 79-y2020, 80-galar, 80-y2021, 83-galar, 94-costume2020, 100-hisui, 101-hisui, 110-galar, 122-galar, 128-paldea-aqua-breed, 128-paldea-blaze-breed, 128-paldea-combat-breed, 131-costume2020, 142-satchel, 143-jacket, 144-galar, 145-galar, 146-galar, 157-hisui, 169-tophat, 185-holiday2025, 194-paldea, 196-dayscarf, 197-nightscarf, 199-galar, 201-b, 201-c, 201-d, 201-e, 201-exclamation, 201-f, 201-g, 201-h, 201-i, 201-j, 201-k, 201-l, 201-m, 201-n, 201-o, 201-p, 201-q, 201-question, 201-r, 201-s, 201-t, 201-u, 201-v, 201-w, 201-x, 201-y, 201-z ….
 Le Pokédex recopie souvent le bloc chromatique sur des Méga, Gigamax ou formes de sexe sans gabarit propre. pokedata ne date un chromatique que si deux wikis donnent le même jour (1049 dates retenues, 133 sortis sans date).
 
 ## Obscur face au Pokédex
 
-Formes Obscures sorties : pokedata 484, Pokédex (shadow.json, 484 formes, deux sources déjà exigées). Communes : 484. Dates différentes sur les formes communes : 25.
+Formes Obscures sorties : pokedata 486, Pokédex (shadow.json, 484 formes, deux sources déjà exigées). Communes : 484. Dates différentes sur les formes communes : 25.
 - 23 : 2020-07-09 (Pokédex 2020-06-10)
 - 24 : 2020-07-09 (Pokédex 2020-06-10)
 - 29 : 2020-07-10 (Pokédex 2020-02-03)
@@ -351,7 +353,7 @@ Formes Obscures sorties : pokedata 484, Pokédex (shadow.json, 484 formes, deux 
 - 435 : 2020-07-10 (Pokédex 2020-06-10)
 - 472 : 2020-07-10 (Pokédex 2020-06-10)
 Seulement dans le Pokédex (0) : aucune.
-Seulement dans pokedata (0) : aucune.
+Seulement dans pokedata (2) : 249-apex, 250-apex.
 
 ## Écarts du lot 4b-2
 
@@ -364,4 +366,56 @@ Seulement dans pokedata (0) : aucune.
 - **Dynamax / Gigamax** : pas dans ce sous-lot (les variantes existent dans le schéma, les pages sont identifiées).
 - **Costumes et formes d'événements** : lot 4c, sauf les rares formes déjà dans `form` (ex. 25-rock-star) si deux sources les datent.
 - **Phione, Manaphy, Arceus, formes Zen de Darumacho, Meloetta Danse**, encore listés « non sortis » par les wikis alors que le GAME_MASTER a un gabarit : `not-released` quand deux wikis le disent, rien de publié sinon.
+
+# Lot 4c : costumes et formes d'événement GO
+
+114 formes ajoutées dans `form` (`introduced_game_id='go'`, aucune ligne `form_game`) : 111 costumes (`category='go-costume'`), plus `249-apex`, `250-apex` et `150-armored` (`category='event'`). Une date de sortie ou un chromatique n'est inscrit que si deux wikis donnent le même jour ; un nom, seulement si deux wikis donnent le même texte. Les costumes du Pokédex sans gabarit dans le GAME_MASTER actuel ne deviennent pas des lignes : ils vont en discrepancy.
+
+## Ce qui est chargé
+
+| table | lignes |
+|---|---|
+| form (go-costume / event) | 111 / 3 |
+| go_pokemon (ces formes) | 114 |
+| go_costume | 111 (first_seen 42, shiny=1 40) |
+| go_learnset (ces formes) | 774 normales/élite + 4 attaques Apex « + » |
+
+| variante | lignes | dont datées | sorties sans date |
+|---|---|---|---|
+| normal:event | 1 | 1 | 0 |
+| normal:go-costume | 44 | 42 | 2 |
+| purified:event | 2 | 2 | 0 |
+| shadow:event | 2 | 2 | 0 |
+| shiny:go-costume | 40 | 38 | 2 |
+
+## Identifiants et liaison aux wikis
+
+Sur 111 gabarits costumes, 54 sont rattachés à un code Bulbapedia (exact 30, préfixe 4, année 19, année+libellé 2). Les autres prennent un id dérivé du suffixe GAME_MASTER. L'id du Pokédex est repris quand il correspond.
+Noms anglais publiés (deux wikis d'accord) : 21 ; désaccord de libellé : 24 ; une seule source : 10 ; sans liaison wiki : 59. Le français de Poképédia n'a pas de second avis : non publié.
+
+## Face au Pokédex (`costumes.json`)
+
+Costumes : pokedata 111, Pokédex 317 (v=2026-11-23). Communs : 54.
+Seulement dans le Pokédex (263) : ces entrées n'ont pas de gabarit dans le GAME_MASTER actuel et sont consignées en discrepancy (258 encore listées par Bulbapedia, 5 seulement dans le Pokédex). 1-jan2020, 1-v20, 2-jul2025, 2-visor, 3-jul2025, 3-visor, 4-jan2020, 4-spring2020, 5-jan2020, 5-visor, 6-jan2020, 6-visor, 7-jan2020, 7-spring2020, 7-summer2018, 8-jul2023, 8-summer2018, 8-visor, 9-jul2023, 9-summer2018, 9-visor, 12-fashion2021, 20-jan2020, 25-amethyst, 25-anniversary, 25-anniversary2022, 25-april2020, 25-aquamarine, 25-astronaut, 25-baseballjersey, 25-bluegoggles, 25-bluemonocle, 25-capelet, 25-captain, 25-cosmog, 25-ethan, 25-fall2018, 25-fall2023, 25-feb2019, 25-fly ….
+Seulement dans pokedata (57) : gabarits récents (surtout 2024–2026) encore absents de `costumes.json`. 25-anniversary2026, 25-bb2026, 25-diwali2024, 25-doctor, 25-flying01, 25-flying02, 25-flying03, 25-flying04, 25-flying5thanniv, 25-flyingokinawa, 25-glasshelmet2026, 25-gofest2024mtiara, 25-gofest2024stiara, 25-gofest2025gogglesblue, 25-gofest2025gogglesred, 25-gofest2025gogglesyellow, 25-gofest2025monocleblue, 25-gofest2025monoclered, 25-gofest2025monocleyellow, 25-gofest2026capblue, 25-gofest2026capred, 25-gofest2026capyellow, 25-gotour2024a02, 25-gotour2024b, 25-gotour2024b02, 25-gotour2025a, 25-gotour2025a02, 25-gotour2025b, 25-gotour2025b02, 25-gotour2026a, 25-gotour2026a02, 25-gotour2026b, 25-gotour2026b02, 25-gotour2026c02, 25-halloween2026, 25-horizons, 25-jeju, 25-pxp2026, 25-summer2023a, 25-summer2023b ….
+Chromatiques du Pokédex (`sh=1`) non retenus faute de deux sources : 11 (consignés en discrepancy sur `go_costume.shiny`).
+
+## Apex et Mewtwo armuré
+
+- `249-apex` / `250-apex` : mêmes stats que la forme de base, purification 5 000 / 5, `AEROBLAST_PLUS` / `SACRED_FIRE_PLUS` (shadow-only) et versions `PLUS_PLUS` (purified-only). Sortie Obscure retenue au **2022-02-26** (Pokémon GO Wiki et Poképédia). Bulbapedia date Lugia Apex au 2022-03-26 (fin de quête) : écart consigné, date non suivie.
+- `150-armored` : stats propres (Atk 182, Def 278, Sta 214), sortie normale le 2019-07-10.
+- Pas d'attaques shadow-only / purified-only sur les costumes (seulement les deux Apex).
+
+## Écarts du lot 4c
+
+| table : règle | nombre |
+|---|---|
+| go_costume:game-data | 3 |
+| go_costume:open | 274 |
+| go_release:majority | 8 |
+| go_release:open | 4 |
+| translation:open | 24 |
+
+- **Évolutions GO des costumes** : 17 gabarits ont une branche d'évolution dans le GAME_MASTER ; reportées (voir `docs/plan.md`).
+- **Autres gabarits `_S`** (Raikou, Entei, Suicune, Latias, Latios), motifs Spinda, Minior météore générique et Gimmighoul pièce : hors de ce lot.
 
