@@ -63,6 +63,7 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/raid/tiers.json` | Paliers : Téra (Paldea, Septentria, Terra-Dôme), max-raid (Épée/Bouclier), raids et Combats Max GO |
 | `api/v1/raid/bosses.json` | 930 boss Téra (1–6★, distribution, 7★) issus de PKHeX |
 | `api/v1/raid/tera7.json` | Boss Téra 7★ ; dates uniquement si deux sources s'accordent |
+| `api/v1/raid/dens.json` | Antres Dynamax d'Épée/Bouclier (Zone Sauvage, Île Isolarmure, Couronneige), Antres Dynamax (Max Lair) et cristaux ; taux et lieux seulement si Serebii et Bulbapedia s'accordent |
 | `api/v1/go/pvp.json` | Ligues PvP de GO (Super, Hyper, Master), boucliers, minuteurs ; la priorité de l'attaque chargée reste non publiée |
 | `api/v1/battle/constants/go-pvp.json` | Vue des constantes `pvp.*` du jeu `go` |
 | `api/v1/battle/abilities.json` | Effets de combat structurés des talents (jeu `sv`), avec une condition facultative (météo, terrain, catégorie, type, efficacité, PV, espèce, contact ; schéma 1.6.0) ; seuls les effets confirmés par deux sources sont publiés |

@@ -122,3 +122,15 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 697570,raid_tier,"[""sw"",""5"",""max-raid""]",*,4242,"{""max_kos"":4,""max_turns"":10}",1
 697571,raid_tier,"[""sw"",""5"",""max-raid""]",*,4243,"{""max_kos"":4,""max_turns"":10}",1
 697572,raid_tier,"[""sw"",""5"",""max-raid""]",*,4244,"{""max_kos"":4,""max_turns"":10}",1
+714767,raid_tier,"[""swcrown"",""1"",""max-raid""]",*,5227,"{""bosses"":85,""game"":""swcrown"",""tier"":""1""}",1
+714768,raid_tier,"[""swcrown"",""2"",""max-raid""]",*,5227,"{""bosses"":160,""game"":""swcrown"",""tier"":""2""}",1
+714769,raid_tier,"[""swcrown"",""3"",""max-raid""]",*,5227,"{""bosses"":236,""game"":""swcrown"",""tier"":""3""}",1
+714770,raid_tier,"[""swcrown"",""4"",""max-raid""]",*,5227,"{""bosses"":287,""game"":""swcrown"",""tier"":""4""}",1
+714771,raid_tier,"[""swcrown"",""5"",""max-raid""]",*,5227,"{""bosses"":285,""game"":""swcrown"",""tier"":""5""}",1
+714772,raid_tier,"[""swcrown"",""crystal"",""max-raid""]",*,5227,"{""bosses"":13,""game"":""swcrown"",""tier"":""crystal""}",1
+714773,raid_tier,"[""swcrown"",""lair"",""max-raid""]",*,5227,"{""bosses"":273,""game"":""swcrown"",""tier"":""lair""}",1
+714774,raid_tier,"[""swisle"",""1"",""max-raid""]",*,5227,"{""bosses"":93,""game"":""swisle"",""tier"":""1""}",1
+714775,raid_tier,"[""swisle"",""2"",""max-raid""]",*,5227,"{""bosses"":189,""game"":""swisle"",""tier"":""2""}",1
+714776,raid_tier,"[""swisle"",""3"",""max-raid""]",*,5227,"{""bosses"":294,""game"":""swisle"",""tier"":""3""}",1
+714777,raid_tier,"[""swisle"",""4"",""max-raid""]",*,5227,"{""bosses"":347,""game"":""swisle"",""tier"":""4""}",1
+714778,raid_tier,"[""swisle"",""5"",""max-raid""]",*,5227,"{""bosses"":351,""game"":""swisle"",""tier"":""5""}",1

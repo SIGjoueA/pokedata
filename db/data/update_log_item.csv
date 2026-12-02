@@ -152,3 +152,5 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 25,item,*,*,verify,,36,
 25,item_effect,*,*,verify,,151,
 25,translation,*,*,verify,,360,
+26,raid_boss,*,*,verify,,4926,
+26,raid_tier,*,*,verify,,12,

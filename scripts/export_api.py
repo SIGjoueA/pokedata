@@ -826,7 +826,7 @@ def main():
     def _vst(table, k_):
         st_ = status(table, k_)
         return {"verification": st_} if st_ and st_ != "game-data" else {}
-    rtiers, rboss, tera7 = [], [], []
+    rtiers, rboss, tera7, rden = [], [], [], []
     for r in q("SELECT * FROM raid_tier ORDER BY game_id, kind, tier"):
         k_ = rk(r["game_id"], r["tier"], r["kind"])
         if okv("raid_tier", k_):
@@ -842,6 +842,8 @@ def main():
              **{c: r[c] for c in ("version_id", "location_id", "tera_type_id", "rate_pct", "start_at", "end_at") if r[c] is not None},
              **({"moves": json.loads(r["moves"])} if r["moves"] else {}),
              **({"extra": json.loads(r["extra"])} if r["extra"] else {}), **_vst("raid_boss", k_)}
+        if r["kind"] == "max-raid":
+            rden.append(o); continue
         rboss.append(o)
         if r["tier"] == "7" and r["kind"] == "tera-raid":
             tera7.append(o)
@@ -857,9 +859,32 @@ def main():
                                    "bosses": rboss, "open_questions": [o for o in oq_raid if o["table"] == "raid_boss"]})
         write("raid/tera7.json", {"note": "boss Tera 7 (Mightiest / redoutables) ; fenetres dans extra.windows quand plusieurs sont confirmees",
                                   "bosses": tera7})
+    ndens = 0
+    if rden:
+        # lot 5c-2 : Sword/Shield dens, grouped by Serebii den number (den_table) ; Max Lair and crystals in their own lists
+        grp, lair, crystal = {}, [], []
+        for o in rden:
+            ex = dict(o.get("extra") or {})
+            slim = {c: o[c] for c in ("id", "form_id", "version_id", "rate_pct", "is_gigantamax", "shiny_possible", "moves", "verification") if c in o}
+            if o["tier"] in ("lair", "crystal"):
+                slim.update({k_: v_ for k_, v_ in ex.items() if k_ in ("level", "ability", "flawless_ivs", "dynamax_level", "gender", "shiny")})
+                if "location_id" in o: slim["location_id"] = o["location_id"]
+                (lair if o["tier"] == "lair" else crystal).append(slim)
+                continue
+            g_ = grp.setdefault(ex["den_table"], {"den": ex["den_table"], "game_id": o["game_id"], "pool": ex.get("pool"),
+                                                  "location_ids": ex.get("locations") or ([o["location_id"]] if "location_id" in o else []), "bosses": []})
+            slim["stars"] = int(o["tier"])
+            slim.update({k_: v_ for k_, v_ in ex.items() if k_ in ("ability", "flawless_ivs", "dynamax_level")})
+            g_["bosses"].append(slim)
+        dens = [grp[k_] for k_ in sorted(grp)]
+        ndens = len(dens)
+        write("raid/dens.json", {"note": "antres Dynamax d'Epee/Bouclier (Zone Sauvage, Ile Isolarmure, Couronneige) ; especes, formes, etoiles et Gigamax depuis PKHeX ; "
+                                         "taux et lieux publies seulement quand Serebii et Bulbapedia s'accordent ; Antres Dynamax (Max Lair) et cristaux depuis PKHeX",
+                                 "dens": dens, "max_lair": lair, "crystals": crystal,
+                                 "open_questions": [o for o in oq_raid if o["table"] == "raid_boss" and o["row"] and o["row"][0] == "den"]})
     if rtiers or rboss:
-        write("raid/index.json", {"files": {"tiers": "raid/tiers.json", "bosses": "raid/bosses.json", "tera7": "raid/tera7.json", "go_raids": "go/raids.json"},
-                                  "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7)}})
+        write("raid/index.json", {"files": {"tiers": "raid/tiers.json", "bosses": "raid/bosses.json", "tera7": "raid/tera7.json", "dens": "raid/dens.json", "go_raids": "go/raids.json"},
+                                  "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7), "den_tables": ndens, "den_bosses": len(rden)}})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
               "translations": db.execute("SELECT COUNT(*) FROM translation").fetchone()[0],
               "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist),
@@ -868,7 +893,7 @@ def main():
               "machines": db.execute("SELECT COUNT(*) FROM machine").fetchone()[0],
               "learnset_forms": len(lsets), "learnset_rows": nls,
               "locations": len(locs), "location_games": len(loc_games), "encounters": nenc,
-              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), "raid_tiers": len(rtiers), "raid_bosses": len(rboss), "raid_tera7": len(tera7), **go_counts}
+              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), "raid_tiers": len(rtiers), "raid_bosses": len(rboss), "raid_tera7": len(tera7), "raid_dens": ndens, "raid_den_bosses": len(rden), **go_counts}
     write("index.json", {"api_version": "v1", "schema_version": meta["schema_version"], "data_version": dv,
                          "generated_at": meta["generated_at"], "license": {"code": "MIT", "notice": meta["license_notice"]},
                          "counts": counts, "download": dl,
@@ -889,7 +914,7 @@ def main():
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json", "battle_constants_go_pvp": "battle/constants/go-pvp.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
                              "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json", "battle_abilities": "battle/abilities.json", "battle_items": "battle/items.json",
-                             "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json",
+                             "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json", "raid_dens": "raid/dens.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

@@ -599,3 +599,15 @@ Migration `0007_effect_condition.sql` (validée par le propriétaire du projet :
 - **Ce qui ne rentre pas dans la condition (non publié).** Drapeaux de capacités (poing, morsure, pulsation : Iron Fist, Strong Jaw, Mega Launcher, Tough Claws), puissance ≤ 60 (Technician), « joue après la cible » (Zoom Lens), type du porteur « pas Poison » (dégâts de la Black Sludge), Eviolite (non évolué), Gale Wings, Prolongateur de terrain (index unique), et les deux talents As One (les pages décrivent une combinaison de talents, pas un effet chiffré).
 - **Reporté.** Les autres talents et objets, les autres jeux, la condition dans l'index unique, les drapeaux de capacités.
 
+## 35. Phase 5, lot 5c-2 : antres Dynamax d'Épée/Bouclier (schéma 1.6.0, données 2026.12.02.8)
+
+Pas de nouvelle table : les boss vont dans `raid_boss` (kind `max-raid`, déjà au schéma 1.5.0) et les paliers manquants dans `raid_tier`. Le schéma reste en 1.6.0.
+
+- **Données du jeu (PKHeX, `Encounters8Nest`).** Espèce, forme, étoiles (MinRank–MaxRank, 1–5★), version (Épée / Bouclier), Gigamax, talent, IV parfaits, niveau Dynamax, numéro de table (`NestIndex` + 1, aligné sur les « Den N » de Serebii). 4 640 lignes pour les tables 1–197 (Zone Sauvage `sw` 1–93, Île Isolarmure `swisle` 99–157, Couronneige `swcrown` 158–197). Les tables 94 à 98 n'ont aucune entrée dans PKHeX.
+- **Antres Dynamax de la Couronneige (Max Lair).** 273 lignes, jeu `swcrown`, palier `lair`, lieu `max-lair`, depuis `DynAdv_SWSH`. Sans taux (données du jeu seulement).
+- **Cristaux de la Couronneige.** 13 lignes, palier `crystal`, depuis `Crystal_SWSH`.
+- **Taux et lieux.** Absents de PKHeX. Un taux n'est publié que si Serebii et Bulbapedia donnent le même total par (espèce, étoiles). 3 959 lignes ont un `rate_pct`. Quand la somme est d'accord mais que plusieurs entrées (talent / IV) se partagent ce total sans répartition identifiable, `rate_pct` reste vide et un écart `open` est consigné (83 tables, 553 entrées PKHeX). Un lieu n'est publié que s'il figure chez les deux ; un seul lieu d'accord va dans `location_id`, plusieurs dans `extra.locations`. Poképédia n'a pas de pages d'antres : elle ne vote pas.
+- **Paliers.** 12 lignes `raid_tier` ajoutées (`swisle` 1–5★, `swcrown` 1–5★, `lair` et `crystal`). Les 1–5★ de `sw` existaient déjà (10 tours, 4 K.O.). Règles, niveaux, PV et boucliers des nouveaux paliers restent vides (reportés).
+- **Couverture.** 197 pages Serebii (Den 1 à 197). 512 blocs Bulbapedia (`<Lieu>/Dens`), dont 187 tables rapprochées et 6 blocs sans correspondance. 10 tables absentes de Bulbapedia (une seule source, lieux et taux non publiés). Pages `/Dens` absentes : Watchtower Lair, Master Dojo, Tower Summit, Lakeside Cave, Roaring-Sea Caves, Freezington.
+- **Endpoint.** `raid/dens.json` (antres groupées par numéro de table, plus `max_lair` et `crystals`), listé dans `raid/index.json` et `index.json`. `raid/bosses.json` reste limité aux 930 boss Téra.
+- **Reporté.** Antres de distribution (`EncounterStatic8ND`, Dist_SW / Dist_SH). Niveaux, PV et boucliers des paliers max-raid (déjà reportés au lot 5c-1).

@@ -1,0 +1,231 @@
+{
+ "bulbapedia_blocks": 512,
+ "bulbapedia_unmatched_blocks": 6,
+ "discrepancies_added": 257,
+ "notes": [
+  "Pokepedia n'a pas de pages d'antres Dynamax : seules Serebii et Bulbapedia votent pour les taux et les lieux.",
+  "Antres de distribution (EncounterStatic8ND / Dist_SW, Dist_SH) reportees."
+ ],
+ "open": {
+  "locations-one-source": 79,
+  "rate-split-unknown": 83,
+  "rates-differ": 85,
+  "table-one-source": 10
+ },
+ "pkhex_vs_sources": {
+  "no rate for this star in Serebii": 6,
+  "rate sum confirmed but split between entries unknown": 553
+ },
+ "raid_boss_total": 5856,
+ "rate_confirmed_rows": 3959,
+ "rows": {
+  "sw/1": 378,
+  "sw/2": 400,
+  "sw/3": 459,
+  "sw/4": 471,
+  "sw/5": 605,
+  "swcrown/1": 85,
+  "swcrown/2": 160,
+  "swcrown/3": 236,
+  "swcrown/4": 287,
+  "swcrown/5": 285,
+  "swcrown/crystal": 13,
+  "swcrown/lair": 273,
+  "swisle/1": 93,
+  "swisle/2": 189,
+  "swisle/3": 294,
+  "swisle/4": 347,
+  "swisle/5": 351
+ },
+ "serebii_pages": 197,
+ "tables": {
+  "raid_tier": 12
+ },
+ "tables_total": 197,
+ "tables_with_two_sources": 187,
+ "unmapped": [],
+ "unmatched_blocks": [
+  [
+   "Giant's Bed",
+   "C",
+   "common",
+   [
+    [
+     0.7435897435897436,
+     174
+    ],
+    [
+     0.125,
+     192
+    ]
+   ]
+  ],
+  [
+   "Giant's Bed",
+   "K",
+   "common",
+   [
+    [
+     0.7435897435897436,
+     174
+    ],
+    [
+     0.125,
+     192
+    ]
+   ]
+  ],
+  [
+   "Giant's Bed",
+   "R",
+   "common",
+   [
+    [
+     0.7777777777777778,
+     178
+    ],
+    [
+     0.13333333333333333,
+     192
+    ]
+   ]
+  ],
+  [
+   "Giant's Bed",
+   "R",
+   "rare",
+   [
+    [
+     0.6904761904761905,
+     179
+    ],
+    [
+     0.13953488372093023,
+     193
+    ]
+   ]
+  ],
+  [
+   "Giant's Seat",
+   "E",
+   "rare",
+   [
+    [
+     0.9523809523809523,
+     84
+    ],
+    [
+     0.8095238095238095,
+     45
+    ]
+   ]
+  ],
+  [
+   "Stepping-Stone Sea",
+   "E",
+   "rare",
+   [
+    [
+     0.7857142857142857,
+     118
+    ],
+    [
+     0.13953488372093023,
+     153
+    ]
+   ]
+  ]
+ ],
+ "unmatched_examples": [
+  [
+   "Giant's Bed",
+   "C",
+   "common",
+   [
+    [
+     0.74,
+     174
+    ],
+    [
+     0.12,
+     192
+    ]
+   ]
+  ],
+  [
+   "Giant's Bed",
+   "K",
+   "common",
+   [
+    [
+     0.74,
+     174
+    ],
+    [
+     0.12,
+     192
+    ]
+   ]
+  ],
+  [
+   "Giant's Bed",
+   "R",
+   "common",
+   [
+    [
+     0.78,
+     178
+    ],
+    [
+     0.13,
+     192
+    ]
+   ]
+  ],
+  [
+   "Giant's Bed",
+   "R",
+   "rare",
+   [
+    [
+     0.69,
+     179
+    ],
+    [
+     0.14,
+     193
+    ]
+   ]
+  ],
+  [
+   "Giant's Seat",
+   "E",
+   "rare",
+   [
+    [
+     0.95,
+     84
+    ],
+    [
+     0.81,
+     45
+    ]
+   ]
+  ],
+  [
+   "Stepping-Stone Sea",
+   "E",
+   "rare",
+   [
+    [
+     0.79,
+     118
+    ],
+    [
+     0.14,
+     153
+    ]
+   ]
+  ]
+ ]
+}
