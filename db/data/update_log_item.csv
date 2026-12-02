@@ -132,3 +132,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 19,type_chart,*,*,verify,,3,
 19,type_chart_game,*,*,verify,,29,
 19,type_efficacy,*,*,verify,,312,
+20,move,*,*,verify,,33,
+20,move_effect_stat,*,*,verify,,1018,
+20,move_game,*,*,verify,,26276,
+20,move_variant_link,*,*,verify,,4683,
+20,translation,*,*,verify,,98,

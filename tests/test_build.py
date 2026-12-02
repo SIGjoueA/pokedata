@@ -413,8 +413,9 @@ class Battle(unittest.TestCase):
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are not filled by lot 5a (lot 5e), nor are move variants
-        for t in ("ability_effect", "item_effect", "move_variant_link"):
+        for t in ("ability_effect", "item_effect"):
             self.assertEqual(self.one(f"SELECT COUNT(*) FROM {t}"), 0, t)
+        self.assertGreater(self.one("SELECT COUNT(*) FROM move_variant_link"), 0)
         d = self.db
         d.execute("PRAGMA foreign_keys = OFF")
         with self.assertRaises(sqlite3.IntegrityError):    # the vocabulary is closed (CHECK), no free text
@@ -522,6 +523,93 @@ class Battle(unittest.TestCase):
         eps = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("battle_index", "battle_constants", "battle_constants_game", "battle_field_effects", "battle_status", "battle_natures"):
             self.assertIn(k, eps)
+
+
+
+class Phase5bBattleMoves(unittest.TestCase):
+    """Phase 5, lot 5b: flags, move_effect_stat, G-Max 20001-20033, variant links (schema 1.5.0)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.db.row_factory = sqlite3.Row
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_gmax_reserved_ids(self):
+        rows = self.q("SELECT id, slug, kind, generation_id FROM move WHERE kind='gmax' ORDER BY id")
+        self.assertEqual(len(rows), 33)
+        self.assertEqual(rows[0]["id"], 20001)
+        self.assertEqual(rows[-1]["id"], 20033)
+        self.assertEqual([r["id"] for r in rows], list(range(20001, 20034)))
+        self.assertTrue(all(r["generation_id"] == 8 for r in rows))
+        vine = next(r for r in rows if r["slug"] == "g-max-vine-lash")
+        self.assertEqual(vine["id"], 20027)
+
+    def test_gmax_form_id_required(self):
+        d = self.q("SELECT COUNT(*) n FROM move_variant_link WHERE kind='gmax' AND (form_id IS NULL OR form_id='')")[0]["n"]
+        self.assertEqual(d, 0)
+        zf = self.q("SELECT COUNT(*) n FROM move_variant_link WHERE kind IN ('z','max') AND form_id IS NOT NULL AND form_id!=''")[0]["n"]
+        self.assertEqual(zf, 0)
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.db.execute("INSERT INTO move_variant_link (game_id, base_move_id, variant_move_id, kind) VALUES ('sw', 1, 20001, 'gmax')")
+        self.db.rollback()
+
+    def test_unique_z_slot_and_thunderbolt(self):
+        dups = self.q("""SELECT game_id, base_move_id, COUNT(*) n FROM move_variant_link
+                         WHERE kind='z' GROUP BY game_id, base_move_id HAVING n>1""")
+        self.assertEqual(dups, [])
+        # typé Z kept for Thunderbolt (special → 647); exclusives 700 and 719 not published
+        typ = self.q("SELECT variant_move_id FROM move_variant_link WHERE base_move_id=85 AND kind='z' AND game_id='sm'")
+        self.assertEqual([r["variant_move_id"] for r in typ], [647])
+        excl = self.q("SELECT COUNT(*) n FROM move_variant_link WHERE variant_move_id IN (700, 719)")[0]["n"]
+        self.assertEqual(excl, 0)
+
+    def test_flamethrower_and_swords_dance(self):
+        ft = self.q("SELECT flags, makes_contact, target, effect_chance FROM move_game WHERE move_id=53 AND game_id='sv'")[0]
+        self.assertEqual(json.loads(ft["flags"]), ["protect"])
+        self.assertEqual(ft["makes_contact"], 0)
+        self.assertEqual(ft["target"], "selected-pokemon")
+        self.assertEqual(ft["effect_chance"], 10)
+        # gen 1: contact mechanic not yet introduced, no flags
+        rb = self.q("SELECT flags, makes_contact FROM move_game WHERE move_id=53 AND game_id='rb'")[0]
+        self.assertFalse(rb["flags"])
+        es = self.q("SELECT target, effect, amount, chance_pct FROM move_effect_stat WHERE move_id=53 AND game_id='sv'")
+        self.assertEqual([(r["target"], r["effect"], r["chance_pct"]) for r in es], [("target", "burn", 10)])
+        sd = self.q("SELECT target, effect, amount, chance_pct FROM move_effect_stat WHERE move_id=14 AND game_id='sv'")
+        self.assertEqual([(r["target"], r["effect"], r["amount"], r["chance_pct"]) for r in sd], [("user", "atk", 2, 100)])
+
+    def test_typed_z_kind_and_vine_lash_link(self):
+        self.assertEqual(self.q("SELECT kind FROM move WHERE id=623")[0]["kind"], "z")
+        self.assertEqual(self.q("SELECT kind FROM move WHERE id=657")[0]["kind"], "z")
+        links = self.q("SELECT form_id FROM move_variant_link WHERE variant_move_id=20027 AND game_id='sw'")
+        self.assertTrue(links)
+        self.assertEqual({r["form_id"] for r in links}, {"3-gmax"})
+
+    def test_api_5b(self):
+        gmax = json.loads((API / "battle" / "gmax.json").read_text("utf-8"))
+        self.assertEqual(gmax["count"], 33)
+        self.assertEqual(gmax["id_range"], {"from": 20001, "to": 20033})
+        vine = next(m for m in gmax["moves"] if m["id"] == 20027)
+        self.assertEqual(vine["slug"], "g-max-vine-lash")
+        self.assertIn("3-gmax", vine["forms"])
+        self.assertEqual(vine["names"].get("fr"), "Fouet G-Max")
+        var = json.loads((API / "battle" / "variants.json").read_text("utf-8"))
+        self.assertGreaterEqual(var["counts"]["gmax"], 1)
+        self.assertTrue(all("form_id" in x for x in var["links"] if x["kind"]=="gmax"))
+        fl = json.loads((API / "move" / "53.json").read_text("utf-8"))
+        self.assertIn("protect", fl["games"]["sv"].get("flags") or [])
+        self.assertEqual(fl["games"]["sv"].get("makes_contact"), False)
+        self.assertTrue(any(e["effect"]=="burn" and e["chance_pct"]==10 for e in fl.get("effects") or [] if e["game_id"]=="sv"))
+        thunder = json.loads((API / "move" / "85.json").read_text("utf-8"))
+        zsm = [v for v in thunder.get("variants") or [] if v["kind"]=="z" and v["game_id"]=="sm"]
+        self.assertEqual([v["variant_move_id"] for v in zsm], [647])
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertIn("battle_gmax", idx["endpoints"])
+        self.assertIn("battle_variants", idx["endpoints"])
+        bidx = json.loads((API / "battle" / "index.json").read_text("utf-8"))
+        self.assertEqual(bidx["counts"]["gmax_moves"], 33)
 
 
 if __name__ == "__main__":

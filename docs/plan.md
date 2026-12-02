@@ -531,3 +531,15 @@ Validation : plan et schéma proposés le 02/12/2026, options **A** (altération
 **API.** `battle/index.json`, `battle/constants.json`, `battle/constants/{game_id}.json`, `battle/field-effects.json`, `battle/status.json`, `battle/natures.json` ; `type/charts.json` contient désormais les quatre tables. Rapport : `reports/phase5-battle.md`.
 
 Reportés : liens Z / Max / G-Max (`move_variant_link`, vide), talents et objets (lot 5e, après 5d), raids Max / Téra / GO détaillés, formats de combat.
+
+## 29. Phase 5, lot 5b : drapeaux, effets de stats, G-Max, liens Z/Max/G-Max (schéma 1.5.0, données 2026.12.02.2)
+
+Le schéma 1.5.0 n'est pas modifié. Le lot remplit `move_game.flags` / `target` / `makes_contact` / `effect_chance`, `move_effect_stat`, et `move_variant_link` (Z typé, Z exclusif, Max, G-Max).
+
+**Identifiants G-Max (plage réservée, pas une nouvelle table).** PKHeX et les dumps de jeu n'attribuent pas de numéro officiel aux capacités G-Max (la liste Bulbapedia « List of G-Max Moves » recommence à 1 ; PokeAPI non plus). Les 33 capacités uniques reçoivent les identifiants **20001–20033**, dans l'ordre de cette liste, hors des numéros officiels 1–920 et des Shadow 10001–10018. Les 34 formes Gigamax sont couvertes : les deux formes de Salarsen partagent Choc G-Max (20013). Les lignes vont dans `move` (`kind=gmax`), `move_game` (jeux `sw`, `swisle`, `swcrown`), `translation` et `move_variant_link` (`form_id` obligatoire pour `kind=gmax`). Alias `external_id` : systèmes `showdown` et `gmax-reserved-index`.
+
+**Z exclusifs et Tonnerre.** Les Z exclusifs rentrent dans le schéma comme unique lien `z` de la capacité de base (`form_id` interdit pour `kind=z`). Exception : Tonnerre (85) a deux Z exclusifs (700 Stoked Sparksurfer, 719 10,000,000 Volt Thunderbolt). L'index unique et le CHECK interdisent de les stocker sans changer la structure : ils restent en écart `open` ; le Z typé (647) est conservé. Un `form_id` (ou une autre clé) devra être validé plus tard. Gardien d'Alola (698) n'a pas été confirmé sur Poképédia au moment de l'import : non publié.
+
+**Règle de publication.** Données du jeu d'abord ; sinon 2 des 3 encyclopédies. Showdown / PokeAPI : amorce sans voix. Drapeaux et noms d'une seule source : non publiés. Noms G-Max : ja/en/fr lorsqu'ils concordent. `extra` Légendes Arceus / Z-A : pas de dump au schéma clair, laissé vide.
+
+**API.** `battle/gmax.json`, `battle/variants.json` ; `move/{id}.json` enrichi (flags, cible, contact, effets, variantes). Rapport : `reports/phase5b-battle.md`.

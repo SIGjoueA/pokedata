@@ -121231,3 +121231,199 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 639279,translation,"[""nature"",""timid"",""name"",""ko"",null,null]",text,3196,"""겁쟁이""",1
 639280,translation,"[""nature"",""timid"",""name"",""zh-Hans"",null,null]",text,3196,"""胆小""",1
 639281,translation,"[""nature"",""timid"",""name"",""zh-Hant"",null,null]",text,3196,"""膽小""",1
+666252,translation,"[""move"",""20001"",""name"",""en"",null,null]",text,3897,"""G-Max Wildfire""",1
+666253,translation,"[""move"",""20001"",""name"",""en"",null,null]",text,4195,"""G-Max Wildfire""",1
+666254,translation,"[""move"",""20001"",""name"",""fr"",null,null]",text,3897,"""Fournaise G-Max""",1
+666255,translation,"[""move"",""20001"",""name"",""fr"",null,null]",text,4195,"""Fournaise G-Max""",1
+666256,translation,"[""move"",""20001"",""name"",""ja"",null,null]",text,3897,"""キョダイゴクエン""",1
+666257,translation,"[""move"",""20001"",""name"",""ja"",null,null]",text,4195,"""キョダイゴクエン""",1
+666258,translation,"[""move"",""20002"",""name"",""en"",null,null]",text,3897,"""G-Max Befuddle""",1
+666259,translation,"[""move"",""20002"",""name"",""en"",null,null]",text,4196,"""G-Max Befuddle""",1
+666260,translation,"[""move"",""20002"",""name"",""fr"",null,null]",text,3897,"""Illusion G-Max""",1
+666261,translation,"[""move"",""20002"",""name"",""fr"",null,null]",text,4196,"""Illusion G-Max""",1
+666262,translation,"[""move"",""20002"",""name"",""ja"",null,null]",text,3897,"""キョダイコワク""",1
+666263,translation,"[""move"",""20002"",""name"",""ja"",null,null]",text,4196,"""キョダイコワク""",1
+666264,translation,"[""move"",""20003"",""name"",""en"",null,null]",text,3897,"""G-Max Volt Crash""",1
+666265,translation,"[""move"",""20003"",""name"",""en"",null,null]",text,4197,"""G-Max Volt Crash""",1
+666266,translation,"[""move"",""20003"",""name"",""fr"",null,null]",text,3897,"""Foudre G-Max""",1
+666267,translation,"[""move"",""20003"",""name"",""fr"",null,null]",text,4197,"""Foudre G-Max""",1
+666268,translation,"[""move"",""20003"",""name"",""ja"",null,null]",text,3897,"""キョダイバンライ""",1
+666269,translation,"[""move"",""20003"",""name"",""ja"",null,null]",text,4197,"""キョダイバンライ""",1
+666270,translation,"[""move"",""20004"",""name"",""en"",null,null]",text,3897,"""G-Max Gold Rush""",1
+666271,translation,"[""move"",""20004"",""name"",""en"",null,null]",text,4198,"""G-Max Gold Rush""",1
+666272,translation,"[""move"",""20004"",""name"",""fr"",null,null]",text,3897,"""Pactole G-Max""",1
+666273,translation,"[""move"",""20004"",""name"",""fr"",null,null]",text,4198,"""Pactole G-Max""",1
+666274,translation,"[""move"",""20004"",""name"",""ja"",null,null]",text,3897,"""キョダイコバン""",1
+666275,translation,"[""move"",""20004"",""name"",""ja"",null,null]",text,4198,"""キョダイコバン""",1
+666276,translation,"[""move"",""20005"",""name"",""en"",null,null]",text,3897,"""G-Max Chi Strike""",1
+666277,translation,"[""move"",""20005"",""name"",""en"",null,null]",text,4199,"""G-Max Chi Strike""",1
+666278,translation,"[""move"",""20005"",""name"",""fr"",null,null]",text,3897,"""Frappe G-Max""",1
+666279,translation,"[""move"",""20005"",""name"",""fr"",null,null]",text,4199,"""Frappe G-Max""",1
+666280,translation,"[""move"",""20005"",""name"",""ja"",null,null]",text,3897,"""キョダイシンゲキ""",1
+666281,translation,"[""move"",""20005"",""name"",""ja"",null,null]",text,4199,"""キョダイシンゲキ""",1
+666282,translation,"[""move"",""20006"",""name"",""en"",null,null]",text,3897,"""G-Max Terror""",1
+666283,translation,"[""move"",""20006"",""name"",""en"",null,null]",text,4200,"""G-Max Terror""",1
+666284,translation,"[""move"",""20006"",""name"",""fr"",null,null]",text,3897,"""Hantise G-Max""",1
+666285,translation,"[""move"",""20006"",""name"",""fr"",null,null]",text,4200,"""Hantise G-Max""",1
+666286,translation,"[""move"",""20006"",""name"",""ja"",null,null]",text,3897,"""キョダイゲンエイ""",1
+666287,translation,"[""move"",""20006"",""name"",""ja"",null,null]",text,4200,"""キョダイゲンエイ""",1
+666288,translation,"[""move"",""20007"",""name"",""en"",null,null]",text,3897,"""G-Max Resonance""",1
+666289,translation,"[""move"",""20007"",""name"",""en"",null,null]",text,4201,"""G-Max Resonance""",1
+666290,translation,"[""move"",""20007"",""name"",""fr"",null,null]",text,3897,"""Résonance G-Max""",1
+666291,translation,"[""move"",""20007"",""name"",""fr"",null,null]",text,4201,"""Résonance G-Max""",1
+666292,translation,"[""move"",""20008"",""name"",""en"",null,null]",text,3897,"""G-Max Cuddle""",1
+666293,translation,"[""move"",""20008"",""name"",""en"",null,null]",text,4202,"""G-Max Cuddle""",1
+666294,translation,"[""move"",""20008"",""name"",""fr"",null,null]",text,3897,"""Câlin G-Max""",1
+666295,translation,"[""move"",""20008"",""name"",""fr"",null,null]",text,4202,"""Câlin G-Max""",1
+666296,translation,"[""move"",""20008"",""name"",""ja"",null,null]",text,3897,"""キョダイホーヨー""",1
+666297,translation,"[""move"",""20008"",""name"",""ja"",null,null]",text,4202,"""キョダイホーヨー""",1
+666298,translation,"[""move"",""20009"",""name"",""en"",null,null]",text,3897,"""G-Max Replenish""",1
+666299,translation,"[""move"",""20009"",""name"",""en"",null,null]",text,4203,"""G-Max Replenish""",1
+666300,translation,"[""move"",""20009"",""name"",""fr"",null,null]",text,3897,"""Récolte G-Max""",1
+666301,translation,"[""move"",""20009"",""name"",""fr"",null,null]",text,4203,"""Récolte G-Max""",1
+666302,translation,"[""move"",""20009"",""name"",""ja"",null,null]",text,3897,"""キョダイサイセイ""",1
+666303,translation,"[""move"",""20009"",""name"",""ja"",null,null]",text,4203,"""キョダイサイセイ""",1
+666304,translation,"[""move"",""20010"",""name"",""en"",null,null]",text,3897,"""G-Max Malodor""",1
+666305,translation,"[""move"",""20010"",""name"",""en"",null,null]",text,4204,"""G-Max Malodor""",1
+666306,translation,"[""move"",""20010"",""name"",""fr"",null,null]",text,3897,"""Pestilence G-Max""",1
+666307,translation,"[""move"",""20010"",""name"",""fr"",null,null]",text,4204,"""Pestilence G-Max""",1
+666308,translation,"[""move"",""20010"",""name"",""ja"",null,null]",text,3897,"""キョダイシュウキ""",1
+666309,translation,"[""move"",""20010"",""name"",""ja"",null,null]",text,4204,"""キョダイシュウキ""",1
+666310,translation,"[""move"",""20011"",""name"",""en"",null,null]",text,3897,"""G-Max Stonesurge""",1
+666311,translation,"[""move"",""20011"",""name"",""en"",null,null]",text,4205,"""G-Max Stonesurge""",1
+666312,translation,"[""move"",""20011"",""name"",""fr"",null,null]",text,3897,"""Récif G-Max""",1
+666313,translation,"[""move"",""20011"",""name"",""fr"",null,null]",text,4205,"""Récif G-Max""",1
+666314,translation,"[""move"",""20011"",""name"",""ja"",null,null]",text,3897,"""キョダイガンジン""",1
+666315,translation,"[""move"",""20011"",""name"",""ja"",null,null]",text,4205,"""キョダイガンジン""",1
+666316,translation,"[""move"",""20012"",""name"",""en"",null,null]",text,3897,"""G-Max Wind Rage""",1
+666317,translation,"[""move"",""20012"",""name"",""en"",null,null]",text,4206,"""G-Max Wind Rage""",1
+666318,translation,"[""move"",""20012"",""name"",""fr"",null,null]",text,3897,"""Rafale G-Max""",1
+666319,translation,"[""move"",""20012"",""name"",""fr"",null,null]",text,4206,"""Rafale G-Max""",1
+666320,translation,"[""move"",""20012"",""name"",""ja"",null,null]",text,3897,"""キョダイフウゲキ""",1
+666321,translation,"[""move"",""20012"",""name"",""ja"",null,null]",text,4206,"""キョダイフウゲキ""",1
+666322,translation,"[""move"",""20013"",""name"",""en"",null,null]",text,3897,"""G-Max Stun Shock""",1
+666323,translation,"[""move"",""20013"",""name"",""en"",null,null]",text,4207,"""G-Max Stun Shock""",1
+666324,translation,"[""move"",""20013"",""name"",""fr"",null,null]",text,3897,"""Choc G-Max""",1
+666325,translation,"[""move"",""20013"",""name"",""fr"",null,null]",text,4207,"""Choc G-Max""",1
+666326,translation,"[""move"",""20013"",""name"",""ja"",null,null]",text,3897,"""キョダイカンデン""",1
+666327,translation,"[""move"",""20013"",""name"",""ja"",null,null]",text,4207,"""キョダイカンデン""",1
+666328,translation,"[""move"",""20014"",""name"",""en"",null,null]",text,3897,"""G-Max Finale""",1
+666329,translation,"[""move"",""20014"",""name"",""en"",null,null]",text,4208,"""G-Max Finale""",1
+666330,translation,"[""move"",""20014"",""name"",""fr"",null,null]",text,3897,"""Cure G-Max""",1
+666331,translation,"[""move"",""20014"",""name"",""fr"",null,null]",text,4208,"""Cure G-Max""",1
+666332,translation,"[""move"",""20014"",""name"",""ja"",null,null]",text,3897,"""キョダイダンエン""",1
+666333,translation,"[""move"",""20014"",""name"",""ja"",null,null]",text,4208,"""キョダイダンエン""",1
+666334,translation,"[""move"",""20015"",""name"",""en"",null,null]",text,3897,"""G-Max Depletion""",1
+666335,translation,"[""move"",""20015"",""name"",""en"",null,null]",text,4209,"""G-Max Depletion""",1
+666336,translation,"[""move"",""20015"",""name"",""fr"",null,null]",text,3897,"""Usure G-Max""",1
+666337,translation,"[""move"",""20015"",""name"",""fr"",null,null]",text,4209,"""Usure G-Max""",1
+666338,translation,"[""move"",""20015"",""name"",""ja"",null,null]",text,3897,"""キョダイゲンスイ""",1
+666339,translation,"[""move"",""20015"",""name"",""ja"",null,null]",text,4209,"""キョダイゲンスイ""",1
+666340,translation,"[""move"",""20016"",""name"",""en"",null,null]",text,3897,"""G-Max Gravitas""",1
+666341,translation,"[""move"",""20016"",""name"",""en"",null,null]",text,4210,"""G-Max Gravitas""",1
+666342,translation,"[""move"",""20016"",""name"",""fr"",null,null]",text,3897,"""Ondes G-Max""",1
+666343,translation,"[""move"",""20016"",""name"",""fr"",null,null]",text,4210,"""Ondes G-Max""",1
+666344,translation,"[""move"",""20016"",""name"",""ja"",null,null]",text,3897,"""キョダイテンドウ""",1
+666345,translation,"[""move"",""20016"",""name"",""ja"",null,null]",text,4210,"""キョダイテンドウ""",1
+666346,translation,"[""move"",""20017"",""name"",""en"",null,null]",text,3897,"""G-Max Volcalith""",1
+666347,translation,"[""move"",""20017"",""name"",""en"",null,null]",text,4211,"""G-Max Volcalith""",1
+666348,translation,"[""move"",""20017"",""name"",""fr"",null,null]",text,3897,"""Téphra G-Max""",1
+666349,translation,"[""move"",""20017"",""name"",""fr"",null,null]",text,4211,"""Téphra G-Max""",1
+666350,translation,"[""move"",""20017"",""name"",""ja"",null,null]",text,3897,"""キョダイフンセキ""",1
+666351,translation,"[""move"",""20017"",""name"",""ja"",null,null]",text,4211,"""キョダイフンセキ""",1
+666352,translation,"[""move"",""20018"",""name"",""en"",null,null]",text,3897,"""G-Max Sandblast""",1
+666353,translation,"[""move"",""20018"",""name"",""en"",null,null]",text,4212,"""G-Max Sandblast""",1
+666354,translation,"[""move"",""20018"",""name"",""fr"",null,null]",text,3897,"""Enlisement G-Max""",1
+666355,translation,"[""move"",""20018"",""name"",""fr"",null,null]",text,4212,"""Enlisement G-Max""",1
+666356,translation,"[""move"",""20018"",""name"",""ja"",null,null]",text,3897,"""キョダイサジン""",1
+666357,translation,"[""move"",""20018"",""name"",""ja"",null,null]",text,4212,"""キョダイサジン""",1
+666358,translation,"[""move"",""20019"",""name"",""en"",null,null]",text,3897,"""G-Max Snooze""",1
+666359,translation,"[""move"",""20019"",""name"",""en"",null,null]",text,4213,"""G-Max Snooze""",1
+666360,translation,"[""move"",""20019"",""name"",""fr"",null,null]",text,3897,"""Torpeur G-Max""",1
+666361,translation,"[""move"",""20019"",""name"",""fr"",null,null]",text,4213,"""Torpeur G-Max""",1
+666362,translation,"[""move"",""20019"",""name"",""ja"",null,null]",text,3897,"""キョダイスイマ""",1
+666363,translation,"[""move"",""20019"",""name"",""ja"",null,null]",text,4213,"""キョダイスイマ""",1
+666364,translation,"[""move"",""20020"",""name"",""en"",null,null]",text,3897,"""G-Max Tartness""",1
+666365,translation,"[""move"",""20020"",""name"",""en"",null,null]",text,4214,"""G-Max Tartness""",1
+666366,translation,"[""move"",""20020"",""name"",""fr"",null,null]",text,3897,"""Corrosion G-Max""",1
+666367,translation,"[""move"",""20020"",""name"",""fr"",null,null]",text,4214,"""Corrosion G-Max""",1
+666368,translation,"[""move"",""20020"",""name"",""ja"",null,null]",text,3897,"""キョダイサンゲキ""",1
+666369,translation,"[""move"",""20020"",""name"",""ja"",null,null]",text,4214,"""キョダイサンゲキ""",1
+666370,translation,"[""move"",""20021"",""name"",""en"",null,null]",text,3897,"""G-Max Sweetness""",1
+666371,translation,"[""move"",""20021"",""name"",""en"",null,null]",text,4215,"""G-Max Sweetness""",1
+666372,translation,"[""move"",""20021"",""name"",""fr"",null,null]",text,3897,"""Nectar G-Max""",1
+666373,translation,"[""move"",""20021"",""name"",""fr"",null,null]",text,4215,"""Nectar G-Max""",1
+666374,translation,"[""move"",""20021"",""name"",""ja"",null,null]",text,3897,"""キョダイカンロ""",1
+666375,translation,"[""move"",""20021"",""name"",""ja"",null,null]",text,4215,"""キョダイカンロ""",1
+666376,translation,"[""move"",""20022"",""name"",""en"",null,null]",text,3897,"""G-Max Smite""",1
+666377,translation,"[""move"",""20022"",""name"",""en"",null,null]",text,4216,"""G-Max Smite""",1
+666378,translation,"[""move"",""20022"",""name"",""fr"",null,null]",text,3897,"""Sentence G-Max""",1
+666379,translation,"[""move"",""20022"",""name"",""fr"",null,null]",text,4216,"""Sentence G-Max""",1
+666380,translation,"[""move"",""20022"",""name"",""ja"",null,null]",text,3897,"""キョダイテンバツ""",1
+666381,translation,"[""move"",""20022"",""name"",""ja"",null,null]",text,4216,"""キョダイテンバツ""",1
+666382,translation,"[""move"",""20023"",""name"",""en"",null,null]",text,3897,"""G-Max Steelsurge""",1
+666383,translation,"[""move"",""20023"",""name"",""en"",null,null]",text,4217,"""G-Max Steelsurge""",1
+666384,translation,"[""move"",""20023"",""name"",""fr"",null,null]",text,3897,"""Percée G-Max""",1
+666385,translation,"[""move"",""20023"",""name"",""fr"",null,null]",text,4217,"""Percée G-Max""",1
+666386,translation,"[""move"",""20023"",""name"",""ja"",null,null]",text,3897,"""キョダイコウジン""",1
+666387,translation,"[""move"",""20023"",""name"",""ja"",null,null]",text,4217,"""キョダイコウジン""",1
+666388,translation,"[""move"",""20024"",""name"",""en"",null,null]",text,3897,"""G-Max Meltdown""",1
+666389,translation,"[""move"",""20024"",""name"",""en"",null,null]",text,4218,"""G-Max Meltdown""",1
+666390,translation,"[""move"",""20024"",""name"",""fr"",null,null]",text,3897,"""Fonte G-Max""",1
+666391,translation,"[""move"",""20024"",""name"",""fr"",null,null]",text,4218,"""Fonte G-Max""",1
+666392,translation,"[""move"",""20024"",""name"",""ja"",null,null]",text,3897,"""キョダイユウゲキ""",1
+666393,translation,"[""move"",""20024"",""name"",""ja"",null,null]",text,4218,"""キョダイユウゲキ""",1
+666394,translation,"[""move"",""20025"",""name"",""en"",null,null]",text,3897,"""G-Max Foam Burst""",1
+666395,translation,"[""move"",""20025"",""name"",""en"",null,null]",text,4219,"""G-Max Foam Burst""",1
+666396,translation,"[""move"",""20025"",""name"",""fr"",null,null]",text,3897,"""Bulles G-Max""",1
+666397,translation,"[""move"",""20025"",""name"",""fr"",null,null]",text,4219,"""Bulles G-Max""",1
+666398,translation,"[""move"",""20025"",""name"",""ja"",null,null]",text,3897,"""キョダイホウマツ""",1
+666399,translation,"[""move"",""20025"",""name"",""ja"",null,null]",text,4219,"""キョダイホウマツ""",1
+666400,translation,"[""move"",""20026"",""name"",""en"",null,null]",text,3897,"""G-Max Centiferno""",1
+666401,translation,"[""move"",""20026"",""name"",""en"",null,null]",text,4220,"""G-Max Centiferno""",1
+666402,translation,"[""move"",""20026"",""name"",""fr"",null,null]",text,3897,"""Combustion G-Max""",1
+666403,translation,"[""move"",""20026"",""name"",""fr"",null,null]",text,4220,"""Combustion G-Max""",1
+666404,translation,"[""move"",""20026"",""name"",""ja"",null,null]",text,3897,"""キョダイヒャッカ""",1
+666405,translation,"[""move"",""20026"",""name"",""ja"",null,null]",text,4220,"""キョダイヒャッカ""",1
+666406,translation,"[""move"",""20027"",""name"",""en"",null,null]",text,3897,"""G-Max Vine Lash""",1
+666407,translation,"[""move"",""20027"",""name"",""en"",null,null]",text,4221,"""G-Max Vine Lash""",1
+666408,translation,"[""move"",""20027"",""name"",""fr"",null,null]",text,3897,"""Fouet G-Max""",1
+666409,translation,"[""move"",""20027"",""name"",""fr"",null,null]",text,4221,"""Fouet G-Max""",1
+666410,translation,"[""move"",""20027"",""name"",""ja"",null,null]",text,3897,"""キョダイベンタツ""",1
+666411,translation,"[""move"",""20027"",""name"",""ja"",null,null]",text,4221,"""キョダイベンタツ""",1
+666412,translation,"[""move"",""20028"",""name"",""en"",null,null]",text,3897,"""G-Max Cannonade""",1
+666413,translation,"[""move"",""20028"",""name"",""en"",null,null]",text,4222,"""G-Max Cannonade""",1
+666414,translation,"[""move"",""20028"",""name"",""fr"",null,null]",text,3897,"""Canonnade G-Max""",1
+666415,translation,"[""move"",""20028"",""name"",""fr"",null,null]",text,4222,"""Canonnade G-Max""",1
+666416,translation,"[""move"",""20028"",""name"",""ja"",null,null]",text,3897,"""キョダイホウゲキ""",1
+666417,translation,"[""move"",""20028"",""name"",""ja"",null,null]",text,4222,"""キョダイホウゲキ""",1
+666418,translation,"[""move"",""20029"",""name"",""en"",null,null]",text,3897,"""G-Max Drum Solo""",1
+666419,translation,"[""move"",""20029"",""name"",""en"",null,null]",text,4223,"""G-Max Drum Solo""",1
+666420,translation,"[""move"",""20029"",""name"",""fr"",null,null]",text,3897,"""Percussion G-Max""",1
+666421,translation,"[""move"",""20029"",""name"",""fr"",null,null]",text,4223,"""Percussion G-Max""",1
+666422,translation,"[""move"",""20029"",""name"",""ja"",null,null]",text,3897,"""キョダイコランダ""",1
+666423,translation,"[""move"",""20029"",""name"",""ja"",null,null]",text,4223,"""キョダイコランダ""",1
+666424,translation,"[""move"",""20030"",""name"",""en"",null,null]",text,3897,"""G-Max Fireball""",1
+666425,translation,"[""move"",""20030"",""name"",""en"",null,null]",text,4224,"""G-Max Fireball""",1
+666426,translation,"[""move"",""20030"",""name"",""fr"",null,null]",text,3897,"""Pyroball G-Max""",1
+666427,translation,"[""move"",""20030"",""name"",""fr"",null,null]",text,4224,"""Pyroball G-Max""",1
+666428,translation,"[""move"",""20030"",""name"",""ja"",null,null]",text,3897,"""キョダイカキュウ""",1
+666429,translation,"[""move"",""20030"",""name"",""ja"",null,null]",text,4224,"""キョダイカキュウ""",1
+666430,translation,"[""move"",""20031"",""name"",""en"",null,null]",text,3897,"""G-Max Hydrosnipe""",1
+666431,translation,"[""move"",""20031"",""name"",""en"",null,null]",text,4225,"""G-Max Hydrosnipe""",1
+666432,translation,"[""move"",""20031"",""name"",""fr"",null,null]",text,3897,"""Gâchette G-Max""",1
+666433,translation,"[""move"",""20031"",""name"",""fr"",null,null]",text,4225,"""Gâchette G-Max""",1
+666434,translation,"[""move"",""20031"",""name"",""ja"",null,null]",text,3897,"""キョダイソゲキ""",1
+666435,translation,"[""move"",""20031"",""name"",""ja"",null,null]",text,4225,"""キョダイソゲキ""",1
+666436,translation,"[""move"",""20032"",""name"",""en"",null,null]",text,3897,"""G-Max One Blow""",1
+666437,translation,"[""move"",""20032"",""name"",""en"",null,null]",text,4226,"""G-Max One Blow""",1
+666438,translation,"[""move"",""20032"",""name"",""fr"",null,null]",text,3897,"""Coup Final G-Max""",1
+666439,translation,"[""move"",""20032"",""name"",""fr"",null,null]",text,4226,"""Coup Final G-Max""",1
+666440,translation,"[""move"",""20032"",""name"",""ja"",null,null]",text,3897,"""キョダイイチゲキ""",1
+666441,translation,"[""move"",""20032"",""name"",""ja"",null,null]",text,4226,"""キョダイイチゲキ""",1
+666442,translation,"[""move"",""20033"",""name"",""en"",null,null]",text,3897,"""G-Max Rapid Flow""",1
+666443,translation,"[""move"",""20033"",""name"",""en"",null,null]",text,4227,"""G-Max Rapid Flow""",1
+666444,translation,"[""move"",""20033"",""name"",""fr"",null,null]",text,3897,"""Multicoup G-Max""",1
+666445,translation,"[""move"",""20033"",""name"",""fr"",null,null]",text,4227,"""Multicoup G-Max""",1
+666446,translation,"[""move"",""20033"",""name"",""ja"",null,null]",text,3897,"""キョダイレンゲキ""",1
+666447,translation,"[""move"",""20033"",""name"",""ja"",null,null]",text,4227,"""キョダイレンゲキ""",1

@@ -97,8 +97,12 @@ def main():
             ls_disc[f_].setdefault(g_, {})[m_] = [{"source": a["source"], "missing": a["missing"], "extra": a["extra"]}
                                                   for a in json.loads(r["alternatives"])]
             continue
-        disc[r["row_key"]].append({"table": r["table_name"], "column": r["column_name"], "chosen": json.loads(r["chosen_value"]) if r["chosen_value"] else None,
-                                   "rule": r["rule"], "others": [{"source": a["source"], "value": a["value"]} for a in json.loads(r["alternatives"])]})
+        def _jv(v):
+            if not v: return None
+            try: return json.loads(v)
+            except (TypeError, ValueError): return v
+        disc[r["row_key"]].append({"table": r["table_name"], "column": r["column_name"], "chosen": _jv(r["chosen_value"]),
+                                   "rule": r["rule"], "others": [{"source": a["source"], "value": a.get("value")} for a in _jv(r["alternatives"]) or []]})
 
     forms_by_sp = collections.defaultdict(list)
     form_objs = {}
@@ -252,6 +256,17 @@ def main():
             e = {"type": r["type_id"] if okv("move_game", key, "type_pp") else None, "pp": r["pp"] if okv("move_game", key, "type_pp") else None,
                  "damage_class": r["damage_class"], "power": r["power"], "accuracy": r["accuracy"],
                  "priority": r["priority"] if okv("move_game", key, "priority") else None, "usable": bool(r["is_usable"])}
+            if okv("move_game", key, "flags") and r["flags"]:
+                e["flags"] = json.loads(r["flags"])
+            if okv("move_game", key, "target") and r["target"]:
+                e["target"] = r["target"]
+            if okv("move_game", key, "makes_contact") and r["makes_contact"] is not None:
+                e["makes_contact"] = bool(r["makes_contact"])
+            if okv("move_game", key, "effect_chance") and r["effect_chance"] is not None:
+                e["effect_chance"] = r["effect_chance"]
+            if r["extra"]:
+                try: e["extra"] = json.loads(r["extra"])
+                except (TypeError, ValueError): e["extra"] = r["extra"]
             mgames[r["move_id"]][r["game_id"]] = e
         for m in q("SELECT * FROM move ORDER BY id"):
             if not okv("move", rk(m["id"])):
@@ -262,7 +277,22 @@ def main():
                  "games": dict(sorted(mgames[m["id"]].items(), key=lambda kv: game_order.index(kv[0]))),
                  "machines": dict(sorted(mach[m["id"]].items(), key=lambda kv: game_order.index(kv[0]))),
                  "descriptions": dict(sorted(flav[m["id"]].items(), key=lambda kv: game_order.index(kv[0])))}
-            d_ = [d for k, v in disc.items() if k.startswith(f"[{m['id']},") for d in v if d["table"] in ("move_game", "move")]
+            effects, variants = [], []
+            for r in q("SELECT * FROM move_effect_stat WHERE move_id=? ORDER BY game_id, target, effect", m["id"]):
+                if okv("move_effect_stat", rk(r["move_id"], r["game_id"], r["target"], r["effect"])):
+                    effects.append({"game_id": r["game_id"], "target": r["target"], "effect": r["effect"],
+                                    "amount": r["amount"], "chance_pct": r["chance_pct"]})
+            for r in q("SELECT * FROM move_variant_link WHERE base_move_id=? ORDER BY game_id, kind, IFNULL(form_id,'')", m["id"]):
+                if okv("move_variant_link", rk(r["game_id"], r["base_move_id"], r["kind"], r["form_id"] or "")):
+                    v = {"game_id": r["game_id"], "kind": r["kind"], "variant_move_id": r["variant_move_id"]}
+                    if r["form_id"]:
+                        v["form_id"] = r["form_id"]
+                    variants.append(v)
+            if effects:
+                o["effects"] = effects
+            if variants:
+                o["variants"] = variants
+            d_ = [d for k, v in disc.items() if k.startswith(f"[{m['id']},") for d in v if d["table"] in ("move_game", "move", "move_effect_stat", "move_variant_link")]
             if d_:
                 o["discrepancies"] = d_
             write(f"move/{m['id']}.json", o)
@@ -686,10 +716,43 @@ def main():
         for r in q("SELECT * FROM nature ORDER BY id"):
             if okv("nature", rk(r["id"])): nat.append({"id": r["id"], "increased": r["increased"], "decreased": r["decreased"], "names": names.get(("nature", r["id"]), {})})
         write("battle/natures.json", {"note": "+10 % / -10 % sur la stat indiquée ; neutre = aucune", "natures": nat, "open_questions": oq["nature"]})
+        # lot 5b: G-Max (ids réservés 20001–20033) et liens de variantes
+        oq5b = open_q("move_variant_link", "move_effect_stat")
+        oq.update(oq5b)
+        gmax_rows = []
+        for r in q("SELECT * FROM move WHERE kind='gmax' ORDER BY id"):
+            if not okv("move", rk(r["id"])):
+                continue
+            forms = sorted({v["form_id"] for v in q("SELECT DISTINCT form_id FROM move_variant_link WHERE variant_move_id=? AND form_id IS NOT NULL", r["id"])})
+            if r["id"] == 20016 and "826-gmax" not in forms:
+                forms = sorted(set(forms) | {"826-gmax"})
+
+            typ = next((mg["type_id"] for mg in q("SELECT type_id FROM move_game WHERE move_id=? ORDER BY game_id", r["id"])), None)
+            power = next((mg["power"] for mg in q("SELECT power FROM move_game WHERE move_id=? AND game_id='sw'", r["id"])), None)
+            gmax_rows.append({"id": r["id"], "slug": r["slug"], "type": typ, "power": power, "forms": forms,
+                              "names": names[("move", str(r["id"]))]})
+        write("battle/gmax.json", {"note": "33 capacités G-Max uniques (34 formes Gigamax : Salarsen amped et low-key partagent Choc G-Max). "
+                                           "Identifiants 20001–20033 : plage réservée, hors numéros officiels 1–920 (PKHeX et les dumps n'en ont pas). "
+                                           "Ce n'est pas une nouvelle table : les lignes sont dans move / move_game / move_variant_link (form_id obligatoire).",
+                                   "id_range": {"from": 20001, "to": 20033}, "count": len(gmax_rows), "moves": gmax_rows,
+                                   "open_questions": oq5b["move_variant_link"]})
+        vlinks = []
+        for r in q("SELECT * FROM move_variant_link ORDER BY kind, game_id, base_move_id, IFNULL(form_id,'')"):
+            if okv("move_variant_link", rk(r["game_id"], r["base_move_id"], r["kind"], r["form_id"] or "")):
+                e = {"game_id": r["game_id"], "base_move_id": r["base_move_id"], "variant_move_id": r["variant_move_id"], "kind": r["kind"]}
+                if r["form_id"]:
+                    e["form_id"] = r["form_id"]
+                vlinks.append(e)
+        from collections import Counter as _C
+        write("battle/variants.json", {"note": "Liens base → Z typé ou exclusif (sm, usum), Max (sw), G-Max (sw, form_id obligatoire). "
+                                               "Les deux Z exclusifs de Tonnerre (700 et 719) ne sont pas publiés : l'index unique et le CHECK (form_id interdit pour kind=z) interdisent de les stocker sans changer la structure.",
+                                       "counts": dict(_C(v["kind"] for v in vlinks)), "links": vlinks,
+                                       "open_questions": oq5b["move_variant_link"]})
         write("battle/index.json", {"files": {"constants": "battle/constants.json", "constants_game": "battle/constants/{game_id}.json", "field_effects": "battle/field-effects.json",
-                                              "status": "battle/status.json", "natures": "battle/natures.json", "type_charts": "type/charts.json"},
+                                              "status": "battle/status.json", "natures": "battle/natures.json", "type_charts": "type/charts.json",
+                                              "gmax": "battle/gmax.json", "variants": "battle/variants.json"},
                                     "counts": {"constants": sum(len(v) for v in consts.values()), "games": len(consts), "field_effects": len(fe), "statuses": len(st), "natures": len(nat),
-                                               "type_charts": len(charts)},
+                                               "type_charts": len(charts), "gmax_moves": len(gmax_rows), "variant_links": len(vlinks)},
                                     "open_questions": {k: len(v) for k, v in oq.items()}})
         go_counts.update({"battle_constants": sum(len(v) for v in consts.values()), "field_effects": len(fe), "status_conditions": len(st), "natures": len(nat)})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
@@ -720,6 +783,7 @@ def main():
                              "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "type_charts": "type/charts.json",
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
+                             "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

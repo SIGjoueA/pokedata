@@ -1839,3 +1839,69 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 183757,move,[99],*,115,1,1
 183758,move,[9],*,103,1,1
 183759,move,[9],*,115,1,1
+640256,move,[20001],*,3897,"""Fournaise G-Max""",1
+640257,move,[20001],*,4195,"""G-Max Wildfire""",1
+640258,move,[20002],*,3897,"""Illusion G-Max""",1
+640259,move,[20002],*,4196,"""G-Max Befuddle""",1
+640260,move,[20003],*,3897,"""Foudre G-Max""",1
+640261,move,[20003],*,4197,"""G-Max Volt Crash""",1
+640262,move,[20004],*,3897,"""Pactole G-Max""",1
+640263,move,[20004],*,4198,"""G-Max Gold Rush""",1
+640264,move,[20005],*,3897,"""Frappe G-Max""",1
+640265,move,[20005],*,4199,"""G-Max Chi Strike""",1
+640266,move,[20006],*,3897,"""Hantise G-Max""",1
+640267,move,[20006],*,4200,"""G-Max Terror""",1
+640268,move,[20007],*,3897,"""Résonance G-Max""",1
+640269,move,[20007],*,4201,"""G-Max Resonance""",1
+640270,move,[20008],*,3897,"""Câlin G-Max""",1
+640271,move,[20008],*,4202,"""G-Max Cuddle""",1
+640272,move,[20009],*,3897,"""Récolte G-Max""",1
+640273,move,[20009],*,4203,"""G-Max Replenish""",1
+640274,move,[20010],*,3897,"""Pestilence G-Max""",1
+640275,move,[20010],*,4204,"""G-Max Malodor""",1
+640276,move,[20011],*,3897,"""Récif G-Max""",1
+640277,move,[20011],*,4205,"""G-Max Stonesurge""",1
+640278,move,[20012],*,3897,"""Rafale G-Max""",1
+640279,move,[20012],*,4206,"""G-Max Wind Rage""",1
+640280,move,[20013],*,3897,"""Choc G-Max""",1
+640281,move,[20013],*,4207,"""G-Max Stun Shock""",1
+640282,move,[20014],*,3897,"""Cure G-Max""",1
+640283,move,[20014],*,4208,"""G-Max Finale""",1
+640284,move,[20015],*,3897,"""Usure G-Max""",1
+640285,move,[20015],*,4209,"""G-Max Depletion""",1
+640286,move,[20016],*,3897,"""Ondes G-Max""",1
+640287,move,[20016],*,4210,"""G-Max Gravitas""",1
+640288,move,[20017],*,3897,"""Téphra G-Max""",1
+640289,move,[20017],*,4211,"""G-Max Volcalith""",1
+640290,move,[20018],*,3897,"""Enlisement G-Max""",1
+640291,move,[20018],*,4212,"""G-Max Sandblast""",1
+640292,move,[20019],*,3897,"""Torpeur G-Max""",1
+640293,move,[20019],*,4213,"""G-Max Snooze""",1
+640294,move,[20020],*,3897,"""Corrosion G-Max""",1
+640295,move,[20020],*,4214,"""G-Max Tartness""",1
+640296,move,[20021],*,3897,"""Nectar G-Max""",1
+640297,move,[20021],*,4215,"""G-Max Sweetness""",1
+640298,move,[20022],*,3897,"""Sentence G-Max""",1
+640299,move,[20022],*,4216,"""G-Max Smite""",1
+640300,move,[20023],*,3897,"""Percée G-Max""",1
+640301,move,[20023],*,4217,"""G-Max Steelsurge""",1
+640302,move,[20024],*,3897,"""Fonte G-Max""",1
+640303,move,[20024],*,4218,"""G-Max Meltdown""",1
+640304,move,[20025],*,3897,"""Bulles G-Max""",1
+640305,move,[20025],*,4219,"""G-Max Foam Burst""",1
+640306,move,[20026],*,3897,"""Combustion G-Max""",1
+640307,move,[20026],*,4220,"""G-Max Centiferno""",1
+640308,move,[20027],*,3897,"""Fouet G-Max""",1
+640309,move,[20027],*,4221,"""G-Max Vine Lash""",1
+640310,move,[20028],*,3897,"""Canonnade G-Max""",1
+640311,move,[20028],*,4222,"""G-Max Cannonade""",1
+640312,move,[20029],*,3897,"""Percussion G-Max""",1
+640313,move,[20029],*,4223,"""G-Max Drum Solo""",1
+640314,move,[20030],*,3897,"""Pyroball G-Max""",1
+640315,move,[20030],*,4224,"""G-Max Fireball""",1
+640316,move,[20031],*,3897,"""Gâchette G-Max""",1
+640317,move,[20031],*,4225,"""G-Max Hydrosnipe""",1
+640318,move,[20032],*,3897,"""Coup Final G-Max""",1
+640319,move,[20032],*,4226,"""G-Max One Blow""",1
+640320,move,[20033],*,3897,"""Multicoup G-Max""",1
+640321,move,[20033],*,4227,"""G-Max Rapid Flow""",1

@@ -1,0 +1,47 @@
+{
+ "counts": {
+  "gmax_moves": 33,
+  "move": 953,
+  "move_effect_stat": 1018,
+  "move_game": 7916,
+  "move_variant_link": 4683
+ },
+ "discrepancies": {
+  "move_effect_stat:open": 282,
+  "move_game:open": 186,
+  "move_variant_link:open": 2,
+  "translation:open": 1
+ },
+ "exclusive_z_parsed": 17,
+ "links_by_kind": {
+  "gmax": 3206,
+  "max": 669,
+  "z": 808
+ },
+ "missing_pages": [],
+ "notes": [
+  "identifiants G-Max : plage réservée 20001–20033 (hors numéros officiels 1–920 et Shadow 10001–10018), ordre de la liste Bulbapedia List of G-Max Moves ; documenté en plan §29 et README ; ce n'est pas une nouvelle table"
+ ],
+ "open": {
+  "exclusive_z": 1,
+  "exclusive_z_conflict": 2,
+  "flags": 186,
+  "gmax_names": 1,
+  "move_effect_stat": 282
+ },
+ "pages": {
+  "bulbapedia": 920,
+  "pokepedia": 920
+ },
+ "published": {
+  "move": 33,
+  "move.kind_fix": 18,
+  "move_effect_stat": 1018,
+  "move_game.effect_chance": 306,
+  "move_game.flags": 6023,
+  "move_game.gmax": 99,
+  "move_game.makes_contact": 5931,
+  "move_game.target": 6257,
+  "move_variant_link": 4683
+ }
+}

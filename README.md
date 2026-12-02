@@ -67,10 +67,14 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/battle/field-effects.json` | Météo, terrains, salles, Gravité et météos GO : multiplicateurs par jeu |
 | `api/v1/battle/status.json` | Altérations d'état et effets chiffrés par jeu |
 | `api/v1/battle/natures.json` | 25 natures : stats modifiées, noms en 10 langues |
+| `api/v1/battle/gmax.json` | 33 capacités G-Max (ids réservés 20001–20033, hors numéros officiels ; 34 formes Gigamax) |
+| `api/v1/battle/variants.json` | Liens capacité de base → Z typé ou exclusif, Max, G-Max (`form_id` obligatoire pour un G-Max) |
 | `api/v1/type/index.json`, `game/index.json`, `game/{id}.json` | référentiels (`game/{id}.json` : règles et verrous de chromatiques) |
 | `api/v1/search/{lang}.json` | index de recherche `[nom normalisé, nom, id]` |
 | `api/v1/meta/{sources,changelog,verification,languages}.json` | provenance, journal, statuts |
 | `api/v1/download.json` | lien vers la base SQLite de la version courante |
+
+Les capacités G-Max n'ont pas de numéro officiel dans PKHeX ni dans les dumps : elles utilisent la plage d'identifiants réservée **20001–20033** (ce n'est pas une nouvelle table ; voir le plan §29).
 
 Les fichiers de données ne contiennent ni date ni numéro de version (seul `index.json` en a), pour que chaque mise à jour ne modifie que ce qui a réellement changé.
 
