@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.02.6 — Phase 5, lot 5e : effets de combat des talents et des objets tenus (ability_effect, item_effect, schéma 1.5.0)
+
+- Type : release · schéma 1.5.0 · 2026-12-02T16:48:36Z → 2026-12-02T16:48:36Z (UTC)
+- Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 8565 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 43 paliers de raid, 930 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3637 sorties GO, 62979 traductions ; 6709 écarts notés ; 1275 données (re)vérifiées.
+- Statuts de vérification : disputed 87, game-data 261362, majority 3572, manual 556, single-source 3, unanimous 87059
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 140, move 953, move_game 8565, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 62979, discrepancy 6709, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1074, move_variant_link 4944, raid_tier 43, raid_boss 930
+
 ## 2026.12.02.5 — Phase 5, lot 5d : ligues PvP de GO (Super, Hyper, Master), boucliers et priorité des attaques chargées (schéma 1.5.0)
 
 - Type : release · schéma 1.5.0 · 2026-12-02T16:06:59Z → 2026-12-02T16:06:59Z (UTC)

@@ -776,11 +776,43 @@ def main():
                                                "Les deux Z exclusifs de Tonnerre (700 et 719) ne sont pas publiés : l'index unique et le CHECK (form_id interdit pour kind=z) interdisent de les stocker sans changer la structure.",
                                        "counts": dict(_C(v["kind"] for v in vlinks)), "links": vlinks,
                                        "open_questions": oq5b["move_variant_link"]})
+        # lot 5e: structured effects of abilities and held items
+        oq5e = open_q("ability_effect", "item_effect")
+        def _eff(table, idcol):
+            res = collections.defaultdict(list)
+            for r in q(f"SELECT * FROM {table} ORDER BY {idcol}, id"):
+                key = (rk(r[idcol], r["game_id"], r["effect"], r["trigger"], r["target"], r["stat"] or "", r["type_id"] or "", r["status_id"] or "", r["field_effect_id"] or "")
+                       if table == "ability_effect" else
+                       rk(r[idcol], r["game_id"], r["effect"], r["trigger"], r["target"], r["stat"] or "", r["type_id"] or "", r["status_id"] or ""))
+                if not okv(table, key): continue
+                e5 = {k: r[k] for k in ("game_id", "effect", "trigger", "target", "stat", "type_id", "status_id", "field_effect_id", "value", "unit") if k in r.keys() and r[k] is not None}
+                e5["status"] = status(table, key)
+                res[r[idcol]].append(e5)
+            return res
+        ab_eff, it_eff = _eff("ability_effect", "ability_id"), _eff("item_effect", "item_id")
+        if ab_eff or it_eff:
+            ab_list = [{"id": r["id"], "slug": r["slug"], "names": names[("ability", str(r["id"]))], "effects": ab_eff[r["id"]]}
+                       for r in q("SELECT * FROM ability ORDER BY id") if r["id"] in ab_eff]
+            it_list = [{"id": r["id"], "slug": r["slug"], "category": r["category"], "names": names[("item", str(r["id"]))], "effects": it_eff[r["id"]]}
+                       for r in q("SELECT * FROM item ORDER BY id") if r["id"] in it_eff]
+            n_ab = db.execute("SELECT COUNT(*) FROM ability").fetchone()[0]
+            vocab = "effets structurés (effect, trigger, target, stat, type_id, status_id, field_effect_id, value, unit) pour le jeu sv ; aucun texte de wiki ; seuls les effets confirmés par deux encyclopédies sur trois sont publiés ; les conditions qui ne tiennent pas dans le vocabulaire (météo, terrain, catégorie de capacité, seuil de PV autre que le tiers, espèce) n'ont pas de ligne"
+            write("battle/abilities.json", {"snapshot": bsnap, "game_id": "sv", "note": vocab,
+                                            "counts": {"abilities_with_effects": len(ab_list), "abilities_total": n_ab, "effects": sum(len(a["effects"]) for a in ab_list)},
+                                            "abilities": ab_list, "open_questions": oq5e["ability_effect"]})
+            write("battle/items.json", {"snapshot": bsnap, "game_id": "sv", "note": vocab,
+                                        "counts": {"items_with_effects": len(it_list), "effects": sum(len(a["effects"]) for a in it_list)},
+                                        "items": it_list, "open_questions": oq5e["item_effect"]})
+            _b5e = {"abilities": "battle/abilities.json", "items": "battle/items.json"}
+            _c5e = {"ability_effects": sum(len(a["effects"]) for a in ab_list), "abilities_with_effects": len(ab_list),
+                    "item_effects": sum(len(a["effects"]) for a in it_list), "items_with_effects": len(it_list)}
+        else:
+            _b5e, _c5e = {}, {}
         write("battle/index.json", {"files": {"constants": "battle/constants.json", "constants_game": "battle/constants/{game_id}.json", "field_effects": "battle/field-effects.json",
                                               "status": "battle/status.json", "natures": "battle/natures.json", "type_charts": "type/charts.json",
-                                              "gmax": "battle/gmax.json", "variants": "battle/variants.json"},
+                                              "gmax": "battle/gmax.json", "variants": "battle/variants.json", **_b5e},
                                     "counts": {"constants": sum(len(v) for v in consts.values()), "games": len(consts), "field_effects": len(fe), "statuses": len(st), "natures": len(nat),
-                                               "type_charts": len(charts), "gmax_moves": len(gmax_rows), "variant_links": len(vlinks)},
+                                               "type_charts": len(charts), "gmax_moves": len(gmax_rows), "variant_links": len(vlinks), **_c5e},
                                     "open_questions": {k: len(v) for k, v in oq.items()}})
         go_counts.update({"battle_constants": sum(len(v) for v in consts.values()), "field_effects": len(fe), "status_conditions": len(st), "natures": len(nat)})
 
@@ -850,7 +882,7 @@ def main():
                              "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_pvp": "go/pvp.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "type_charts": "type/charts.json",
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json", "battle_constants_go_pvp": "battle/constants/go-pvp.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
-                             "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json",
+                             "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json", "battle_abilities": "battle/abilities.json", "battle_items": "battle/items.json",
                              "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})

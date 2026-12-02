@@ -412,9 +412,7 @@ class Battle(unittest.TestCase):
         self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.5.0")
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
-        # abilities and items are not filled by lot 5a (lot 5e), nor are move variants
-        for t in ("ability_effect", "item_effect"):
-            self.assertEqual(self.one(f"SELECT COUNT(*) FROM {t}"), 0, t)
+        # abilities and items are filled by lot 5e (see Phase5eEffects)
         self.assertGreater(self.one("SELECT COUNT(*) FROM move_variant_link"), 0)
         d = self.db
         d.execute("PRAGMA foreign_keys = OFF")
@@ -703,6 +701,80 @@ class Phase5dPvp(unittest.TestCase):
         self.assertEqual(sum(1 for m in mv.values() if m["kind"] == "fast" and "pvp" in m), 81)
         one = json.loads((self.api / "go" / "move" / "FIRE_SPIN_FAST.json").read_text("utf-8"))
         self.assertEqual(one["pvp"]["turns"], 3)
+
+
+class Phase5eEffects(unittest.TestCase):
+    """Phase 5, lot 5e: structured effects of abilities and held items (schema 1.5.0, no schema change)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.db.row_factory = sqlite3.Row
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.db.execute(s, a).fetchone()[0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def ab(self, slug):
+        return [(r["effect"], r["trigger"], r["target"], r["stat"], r["type_id"], r["status_id"], r["field_effect_id"], r["value"], r["unit"]) for r in
+                self.q("SELECT e.* FROM ability_effect e JOIN ability a ON a.id=e.ability_id WHERE a.slug=? ORDER BY e.id", slug)]
+
+    def it(self, slug):
+        return [(r["effect"], r["trigger"], r["target"], r["stat"], r["type_id"], r["status_id"], r["value"], r["unit"]) for r in
+                self.q("SELECT e.* FROM item_effect e JOIN item a ON a.id=e.item_id WHERE a.slug=? ORDER BY e.id", slug)]
+
+    def test_counts_and_foreign_keys(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect"), 112)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT ability_id) FROM ability_effect"), 92)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_effect"), 107)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT item_id) FROM item_effect"), 100)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect e LEFT JOIN ability a ON a.id=e.ability_id WHERE a.id IS NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_effect e LEFT JOIN item a ON a.id=e.item_id WHERE a.id IS NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect WHERE game_id<>'sv'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect WHERE effect IN ('weather_set','terrain_set') AND field_effect_id IS NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability_effect WHERE effect NOT IN ('weather_set','terrain_set') AND field_effect_id IS NOT NULL"), 0)
+
+    def test_key_abilities(self):
+        self.assertEqual(self.ab("intimidate"), [("stat_stage", "on_switch_in", "all_opponents", "atk", None, None, None, -1.0, "stages")])
+        self.assertEqual(self.ab("huge-power"), [("stat_mult", "passive", "self", "atk", None, None, None, 2.0, "multiplier")])
+        self.assertEqual(self.ab("drizzle"), [("weather_set", "on_switch_in", "field", None, None, None, "rain", None, None)])
+        self.assertEqual(self.ab("static"), [("status_inflict", "on_contact", "opponent", None, None, "paralysis", None, 30.0, "percent")])
+        self.assertIn(("type_immunity", "passive", "self", None, "ground", None, None, None, None), self.ab("levitate"))
+
+    def test_key_items(self):
+        self.assertEqual(self.it("choice-band"), [("stat_mult", "passive", "self", "atk", None, None, 1.5, "multiplier")])
+        self.assertEqual(self.it("leftovers"), [("hp_fraction_heal", "on_turn_end", "self", None, None, None, 0.0625, "fraction")])
+        self.assertEqual(self.it("charcoal"), [("power_mult", "on_attack", "self", None, "fire", None, 1.2, "multiplier")])
+        self.assertEqual(self.it("life-orb")[0][:2], ("damage_mult", "on_attack"))
+
+    def test_no_single_source_row_and_open_questions(self):
+        self.assertEqual(self.one("""SELECT COUNT(*) FROM verification WHERE table_name IN ('ability_effect','item_effect')
+                                      AND status NOT IN ('unanimous','majority')"""), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name IN ('ability_effect','item_effect')"), 219)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open' AND table_name IN ('ability_effect','item_effect')"), 16)
+        # an effect that fewer than two sources confirm has no row
+        self.assertEqual(self.ab("flare-boost"), [])
+        self.assertEqual(self.it("figy-berry"), [])
+
+    def test_held_items_added(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 140)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item i LEFT JOIN translation t ON t.entity_type='item' AND t.entity_id=CAST(i.id AS TEXT) AND t.field='name' AND t.language_id='en' WHERE t.text IS NULL"), 0)
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='item' AND field='name' AND language_id='en' AND entity_id=(SELECT CAST(id AS TEXT) FROM item WHERE slug='choice-band')"), "Choice Band")
+
+    def test_endpoints(self):
+        ab = json.loads((API / "battle" / "abilities.json").read_text("utf-8"))
+        it = json.loads((API / "battle" / "items.json").read_text("utf-8"))
+        self.assertEqual(ab["counts"], {"abilities_total": 307, "abilities_with_effects": 92, "effects": 112})
+        self.assertEqual(it["counts"], {"items_with_effects": 100, "effects": 107})
+        self.assertEqual(len(ab["open_questions"]), 5)
+        self.assertEqual(len(it["open_questions"]), 11)
+        intim = next(a for a in ab["abilities"] if a["slug"] == "intimidate")
+        self.assertEqual(intim["effects"][0]["value"], -1.0)
+        self.assertEqual(intim["names"]["fr"], "Intimidation")
+        idx = json.loads((API / "battle" / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["files"]["abilities"], "battle/abilities.json")
+        ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
+        self.assertIn("battle_abilities", ep); self.assertIn("battle_items", ep)
 
 
 if __name__ == "__main__":

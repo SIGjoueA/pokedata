@@ -16,8 +16,8 @@ Règle : données du jeu d'abord (PKHeX, GAME_MASTER) ; sinon 2 des 3 encyclopé
 | status_condition | 9 |
 | status_condition_effect | 192 |
 | move_variant_link | 4944 |
-| ability_effect | 0 |
-| item_effect | 0 |
+| ability_effect | 112 |
+| item_effect | 107 |
 | translation (natures, 10 langues) | 250 |
 
 `move_variant_link`, `ability_effect` et `item_effect` sont créées et vides (talents et objets : lot 5e).

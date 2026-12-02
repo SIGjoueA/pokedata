@@ -1,0 +1,40 @@
+{
+ "abilities_candidates": 104,
+ "abilities_total": 307,
+ "abilities_with_effects": 92,
+ "discrepancies_added": 47,
+ "items_added": 96,
+ "items_candidates": 106,
+ "items_with_effects": 100,
+ "notes": [],
+ "open": {
+  "ability_effect": 5,
+  "item_effect": 11
+ },
+ "published": {
+  "ability_effect": 112,
+  "item_effect": 107
+ },
+ "rows": {
+  "ability_effect": 112,
+  "item_effect": 107
+ },
+ "skipped": {
+  "ability-not-in-sv": [
+   "gorilla-tactics",
+   "steelworker",
+   "normalize",
+   "refrigerate",
+   "aerilate",
+   "iron-barbs",
+   "zen-mode",
+   "stance-change"
+  ]
+ },
+ "sources": {
+  "0": 2,
+  "1": 14,
+  "2": 40,
+  "3": 179
+ }
+}
