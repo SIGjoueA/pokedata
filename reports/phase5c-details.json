@@ -1,0 +1,59 @@
+{
+ "bulba_max_doc": true,
+ "dates": {
+  "dup": 6,
+  "published": 50
+ },
+ "notes": [],
+ "open": {
+  "boss_cpm": 4,
+  "boss_hp": 4,
+  "boss_level,boss_hp,rules.shield": 5,
+  "rules.hp_multiplier_exceptions": 1,
+  "rules.shield": 7,
+  "rules.xp_reward": 1,
+  "start_at,end_at": 6,
+  "time_limit_s": 5
+ },
+ "open_total": 50,
+ "pokepedia_tera_doc": true,
+ "published": {
+  "raid_boss": 930,
+  "raid_tier": 30
+ },
+ "raid_boss_count": 930,
+ "raid_tier_added": 30,
+ "tiers": {
+  "go-max-1": 1,
+  "go-max-2": 1,
+  "go-max-3": 1,
+  "go-max-4": 1,
+  "go-max-5": 1,
+  "go-max-6": 1,
+  "sv-1": 1,
+  "sv-2": 1,
+  "sv-3": 1,
+  "sv-4": 1,
+  "sv-5": 1,
+  "sv-6": 1,
+  "sv-7": 1,
+  "svdisk-1": 1,
+  "svdisk-2": 1,
+  "svdisk-3": 1,
+  "svdisk-4": 1,
+  "svdisk-5": 1,
+  "svdisk-6": 1,
+  "svmask-1": 1,
+  "svmask-2": 1,
+  "svmask-3": 1,
+  "svmask-4": 1,
+  "svmask-5": 1,
+  "svmask-6": 1,
+  "sw-1": 1,
+  "sw-2": 1,
+  "sw-3": 1,
+  "sw-4": 1,
+  "sw-5": 1
+ },
+ "unmapped": []
+}

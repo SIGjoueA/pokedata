@@ -635,3 +635,93 @@ class Phase5bBattleMoves(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Phase5cRaids(unittest.TestCase):
+    """Phase 5, lot 5c-1: raid tiers and 930 Tera bosses (schema 1.5.0)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.db.row_factory = sqlite3.Row
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.db.execute(s, a).fetchone()[0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_boss_count_and_fk(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss"), 930)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='tera-raid'"), 930)
+        self.assertEqual(self.one("""SELECT COUNT(*) FROM raid_boss b
+            LEFT JOIN raid_tier t ON t.game_id=b.game_id AND t.tier=b.tier AND t.kind=b.kind
+            WHERE t.game_id IS NULL"""), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE form_id IS NULL OR form_id=''"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss b LEFT JOIN form f ON f.id=b.form_id WHERE f.id IS NULL"), 0)
+
+    def test_tiers(self):
+        # Paldea 1-7, Kitakami and Blueberry 1-6, Sword/Shield max-raid 1-5, GO max-battle 1-6, plus the 13 existing GO rows
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='sv' AND kind='tera-raid'"), 7)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='svmask' AND kind='tera-raid'"), 6)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='svdisk' AND kind='tera-raid'"), 6)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='sw' AND kind='max-raid'"), 5)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='go' AND kind='go-max-battle'"), 6)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='go' AND kind IN ('go-raid','go-shadow-raid')"), 13)
+        r = self.q("SELECT boss_level, rules FROM raid_tier WHERE game_id='sv' AND tier='6' AND kind='tera-raid'")[0]
+        self.assertEqual(r["boss_level"], 90)
+        rules = json.loads(r["rules"])
+        self.assertEqual(rules["hp_multiplier"], 25)
+        self.assertEqual(rules["catch_level"], 75)
+        self.assertEqual(rules["league_points"], 1800)
+        r7 = json.loads(self.q("SELECT rules FROM raid_tier WHERE game_id='sv' AND tier='7' AND kind='tera-raid'")[0]["rules"])
+        self.assertEqual(r7["hp_multiplier"], 30)
+        r5 = json.loads(self.q("SELECT rules FROM raid_tier WHERE game_id='sv' AND tier='5' AND kind='tera-raid'")[0]["rules"])
+        self.assertEqual(r5["shield"], {"non_tera": 0.2, "tera_other": 0.35, "tera_same": 0.75})
+        self.assertEqual(r5["league_points"], 1600)
+        # Kitakami 5-star: no published shield (Bulbapedia only)
+        rkm = json.loads(self.q("SELECT rules FROM raid_tier WHERE game_id='svmask' AND tier='5' AND kind='tera-raid'")[0]["rules"])
+        self.assertNotIn("shield", rkm)
+        sw = json.loads(self.q("SELECT rules FROM raid_tier WHERE game_id='sw' AND tier='1' AND kind='max-raid'")[0]["rules"])
+        self.assertEqual((sw["max_turns"], sw["max_kos"]), (10, 4))
+        go = json.loads(self.q("SELECT rules FROM raid_tier WHERE game_id='go' AND tier='1' AND kind='go-max-battle'")[0]["rules"])
+        self.assertEqual(go["mp_cost"], 250)
+        self.assertEqual(go["xp_reward"], 5000)
+        # HP / time of Max Battles are single-source: not published
+        row = self.q("SELECT boss_hp, boss_cpm, time_limit_s FROM raid_tier WHERE game_id='go' AND tier='1' AND kind='go-max-battle'")[0]
+        self.assertTrue(row["boss_hp"] is None and row["boss_cpm"] is None and row["time_limit_s"] is None)
+
+    def test_venusaur_and_duplicate_dates(self):
+        v = self.q("SELECT form_id, tera_type_id, start_at, end_at, shiny_possible, extra FROM raid_boss WHERE form_id='3' AND tera_type_id='ground' AND tier='7'")
+        self.assertEqual(len(v), 1)
+        self.assertEqual(v[0]["shiny_possible"], 0)
+        self.assertTrue(v[0]["start_at"])
+        extra = json.loads(v[0]["extra"] or "{}")
+        self.assertTrue(extra.get("windows"))
+        # Pikachu Water, Roaring Moon Dragon, Iron Valiant Fairy: PKHeX duplicates, no dates
+        for fid, tera in (("25", "water"), ("1005", "dragon"), ("1006", "fairy")):
+            rows = self.q("SELECT id, start_at, end_at FROM raid_boss WHERE form_id=? AND tera_type_id=? AND tier='7'", fid, tera)
+            self.assertGreaterEqual(len(rows), 2, (fid, tera))
+            self.assertTrue(all(r["start_at"] is None and r["end_at"] is None for r in rows), (fid, tera))
+        self.assertGreater(self.one("""SELECT COUNT(*) FROM discrepancy WHERE table_name='raid_boss' AND rule='open'
+                                       AND column_name LIKE '%start_at%'"""), 0)
+        # 7-star x30 vs Pokepedia x25 is recorded
+        self.assertGreater(self.one("""SELECT COUNT(*) FROM discrepancy WHERE table_name='raid_tier'
+                                       AND row_key=json_array('sv','7','tera-raid') AND column_name LIKE '%hp_multiplier%'"""), 0)
+
+    def test_verification_and_api(self):
+        n = self.one("SELECT COUNT(*) FROM raid_tier")
+        v = self.one("SELECT COUNT(*) FROM verification WHERE table_name='raid_tier' AND status IN ('game-data','majority','unanimous','manual')")
+        self.assertEqual(n, v)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss b WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='raid_boss' AND v.row_key=json_array(b.id) AND v.status IN ('game-data','majority','unanimous','manual'))"), 0)
+        idx = json.loads((API / "raid" / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["counts"]["bosses"], 930)
+        self.assertEqual(idx["counts"]["tera7"], 56)
+        tiers = json.loads((API / "raid" / "tiers.json").read_text("utf-8"))
+        self.assertTrue(any(t["game_id"]=="sv" and t["tier"]=="7" and t["rules"]["hp_multiplier"]==30 for t in tiers["tiers"]))
+        t7 = json.loads((API / "raid" / "tera7.json").read_text("utf-8"))
+        self.assertEqual(len(t7["bosses"]), 56)
+        go = json.loads((API / "go" / "raids.json").read_text("utf-8"))
+        self.assertTrue(any(t["kind"]=="go-max-battle" and t["tier"]=="1" and t["rules"]["mp_cost"]==250 for t in go["tiers"]))
+        ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
+        for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7"):
+            self.assertIn(k, ep)
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.5.0")

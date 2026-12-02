@@ -3,47 +3,54 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.02.4 — Phase 5, lot 5c-1 : paliers max-raid et tera-raid, boss Téra 1–7 et Combats Max GO (schéma 1.5.0)
+
+- Type : release · schéma 1.5.0 · 2026-12-02T12:48:05Z → 2026-12-02T12:48:05Z (UTC)
+- Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 8565 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 43 paliers de raid, 930 boss de raid, 432 multiplicateurs de types, 345 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3637 sorties GO, 62019 traductions ; 6658 écarts notés ; 960 données (re)vérifiées.
+- Statuts de vérification : disputed 87, game-data 260285, majority 3531, manual 556, single-source 3, unanimous 86880
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 953, move_game 8565, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 62019, discrepancy 6658, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1074, move_variant_link 4944, raid_tier 43, raid_boss 930
+
 ## 2026.12.02.3 — Correction : capacités Psy manquantes dans move_game (Gen III–VIII, liste Serebii psychict.shtml) et liens Z/Max/G-Max associés (schéma 1.5.0)
 
 - Type : release · schéma 1.5.0 · 2026-12-02T12:07:37Z → 2026-12-02T12:07:37Z (UTC)
 - Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 8565 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 432 multiplicateurs de types, 345 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3637 sorties GO, 62019 traductions ; 6608 écarts notés ; 5546 données (re)vérifiées.
 - Statuts de vérification : disputed 87, game-data 259355, majority 3509, manual 556, single-source 3, unanimous 86872
-- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 953, move_game 8565, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 62019, discrepancy 6608, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1074, move_variant_link 4944
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 953, move_game 8565, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 62019, discrepancy 6608, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1074, move_variant_link 4944, raid_tier 13
 
 ## 2026.12.02.2 — Phase 5, lot 5b : drapeaux de capacités, effets de stats, G-Max, liens Z/Max/G-Max (schéma 1.5.0)
 
 - Type : release · schéma 1.5.0 · 2026-12-02T11:51:47Z → 2026-12-02T11:51:47Z (UTC)
 - Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 7916 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 432 multiplicateurs de types, 345 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3637 sorties GO, 61431 traductions ; 6568 écarts notés ; 32108 données (re)vérifiées.
 - Statuts de vérification : disputed 87, game-data 258057, majority 3486, manual 556, single-source 3, unanimous 82787
-- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 953, move_game 7916, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61431, discrepancy 6568, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1018, move_variant_link 4683
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 953, move_game 7916, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61431, discrepancy 6568, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1018, move_variant_link 4683, raid_tier 13
 
 ## 2026.12.02.1 — Phase 5, lot 5a : fondations du combat (types, constantes, météo, terrains, natures, altérations ; schéma 1.5.0)
 
 - Type : release · schéma 1.5.0 · 2026-12-02T06:25:12Z → 2026-12-02T06:25:12Z (UTC)
 - Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 920 capacités, 7817 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 432 multiplicateurs de types, 345 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3637 sorties GO, 61333 traductions ; 6097 écarts notés ; 1351 données (re)vérifiées.
 - Statuts de vérification : disputed 87, game-data 258057, majority 3486, manual 538, single-source 3, unanimous 50679
-- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61333, discrepancy 6097, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_variant_link 0
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61333, discrepancy 6097, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_variant_link 0, raid_tier 13
 
 ## 2026.12.02 — Phase 4, lot 4c : formes GO d'événement (costumes), Apex Obscur, Mewtwo armuré (schéma 1.4.0)
 
 - Type : release · schéma 1.4.0 · 2026-12-02T05:38:57Z → 2026-12-02T05:38:57Z (UTC)
 - Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 920 capacités, 7817 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 120 multiplicateurs de types, 3637 sorties GO, 61083 traductions ; 6025 écarts notés ; 1227 données (re)vérifiées.
 - Statuts de vérification : disputed 87, game-data 257769, majority 3434, manual 484, single-source 3, unanimous 49722
-- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61083, discrepancy 6025, type_efficacy 120
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61083, discrepancy 6025, type_efficacy 120, raid_tier 13
 
 ## 2026.12.01.2 — Phase 4, lot 4b-2 : sorties, chromatiques, Obscur et Purifié (schéma 1.4.0)
 
 - Type : release · schéma 1.4.0 · 2026-12-01T21:00:38Z → 2026-12-01T21:00:38Z (UTC)
 - Import et vérification : 1025 espèces, 1588 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 920 capacités, 7817 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1394 formes GO, 350 attaques GO, 8932 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 120 multiplicateurs de types, 3548 sorties GO, 61062 traductions ; 5712 écarts notés ; 3548 données (re)vérifiées.
 - Statuts de vérification : disputed 87, game-data 256696, majority 3369, manual 484, single-source 3, unanimous 49633
-- Lignes : species 1025, form 1588, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61062, discrepancy 5712, type_efficacy 120
+- Lignes : species 1025, form 1588, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61062, discrepancy 5712, type_efficacy 120, raid_tier 13
 
 ## 2026.12.01.1 — Phase 4, lot 4b-1 : mécaniques Pokémon GO (schéma 1.4.0)
 
 - Type : release · schéma 1.4.0 · 2026-12-01T16:36:54Z → 2026-12-01T16:36:54Z (UTC)
 - Import et vérification : 1025 espèces, 1588 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 920 capacités, 7817 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1394 formes GO, 350 attaques GO, 8932 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 120 multiplicateurs de types, 61062 traductions ; 4798 écarts notés ; 1300 données (re)vérifiées.
 - Statuts de vérification : disputed 87, game-data 256696, majority 1770, manual 484, single-source 3, unanimous 47684
-- Lignes : species 1025, form 1588, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61062, discrepancy 4798, type_efficacy 120
+- Lignes : species 1025, form 1588, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 920, move_game 7817, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 61062, discrepancy 4798, type_efficacy 120, raid_tier 13
 
 ## 2026.12.01 — Phase 4, lot 4a : Pokémon GO (schéma 1.4.0)
 

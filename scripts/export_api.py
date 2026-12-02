@@ -593,7 +593,7 @@ def main():
                 rt.append({"tier": r["tier"], "kind": r["kind"], **{c: r[c] for c in ("boss_level", "boss_hp", "boss_cpm", "time_limit_s") if r[c] is not None},
                            **({"rules": json.loads(r["rules"])} if r["rules"] else {}), **vst("raid_tier", k_)})
         if rt:
-            write("go/raids.json", {"snapshot": snap, "tiers": rt, "open_questions": opn.get("raid_tier", [])})
+            write("go/raids.json", {"snapshot": snap, "tiers": rt, "open_questions": [o for o in opn.get("raid_tier", []) if (o.get("row") or [None])[0]=="go"]})
         go_counts.update({"go_trade_costs": sum(len(v) for v in tc.values()), "go_iv_floors": len(ivf), "go_raid_tiers": len(rt),
                           "go_releases": sum(len(v) for v in go_rel.values())})
         rel_out = [{"form_id": fid, "releases": v} for fid, v in sorted(go_rel.items(), key=lambda kv: (int(kv[0].split("-")[0]), kv[0]))]
@@ -755,6 +755,45 @@ def main():
                                                "type_charts": len(charts), "gmax_moves": len(gmax_rows), "variant_links": len(vlinks)},
                                     "open_questions": {k: len(v) for k, v in oq.items()}})
         go_counts.update({"battle_constants": sum(len(v) for v in consts.values()), "field_effects": len(fe), "status_conditions": len(st), "natures": len(nat)})
+
+    # lot 5c-1: raid tiers and Tera bosses
+    def _vst(table, k_):
+        st_ = status(table, k_)
+        return {"verification": st_} if st_ and st_ != "game-data" else {}
+    rtiers, rboss, tera7 = [], [], []
+    for r in q("SELECT * FROM raid_tier ORDER BY game_id, kind, tier"):
+        k_ = rk(r["game_id"], r["tier"], r["kind"])
+        if okv("raid_tier", k_):
+            rtiers.append({"game_id": r["game_id"], "tier": r["tier"], "kind": r["kind"],
+                           **{c: r[c] for c in ("boss_level", "boss_hp", "boss_cpm", "time_limit_s") if r[c] is not None},
+                           **({"rules": json.loads(r["rules"])} if r["rules"] else {}), **_vst("raid_tier", k_)})
+    for r in q("SELECT * FROM raid_boss ORDER BY id"):
+        k_ = rk(r["id"])
+        if not okv("raid_boss", k_):
+            continue
+        o = {"id": r["id"], "game_id": r["game_id"], "tier": r["tier"], "kind": r["kind"], "form_id": r["form_id"],
+             "is_gigantamax": bool(r["is_gigantamax"]), "shiny_possible": r["shiny_possible"],
+             **{c: r[c] for c in ("version_id", "location_id", "tera_type_id", "rate_pct", "start_at", "end_at") if r[c] is not None},
+             **({"moves": json.loads(r["moves"])} if r["moves"] else {}),
+             **({"extra": json.loads(r["extra"])} if r["extra"] else {}), **_vst("raid_boss", k_)}
+        rboss.append(o)
+        if r["tier"] == "7" and r["kind"] == "tera-raid":
+            tera7.append(o)
+    oq_raid = []
+    for r in q("SELECT * FROM discrepancy WHERE table_name IN ('raid_tier','raid_boss') AND rule='open'"):
+        oq_raid.append({"table": r["table_name"], "row": json.loads(r["row_key"]), "column": r["column_name"], "note": r["note"],
+                        "values": [{"source": a.get("source"), "value": a.get("value")} for a in json.loads(r["alternatives"] or "[]")]})
+    if rtiers:
+        write("raid/tiers.json", {"note": "paliers max-raid, tera-raid, raids GO et Combats Max GO ; les faits d'une seule source ne sont pas publies",
+                                  "tiers": rtiers, "open_questions": [o for o in oq_raid if o["table"] == "raid_tier"]})
+    if rboss:
+        write("raid/bosses.json", {"note": "boss Tera 1-6, distribution et 7 depuis PKHeX ; dates 7 uniquement si 2 sources s'accordent",
+                                   "bosses": rboss, "open_questions": [o for o in oq_raid if o["table"] == "raid_boss"]})
+        write("raid/tera7.json", {"note": "boss Tera 7 (Mightiest / redoutables) ; fenetres dans extra.windows quand plusieurs sont confirmees",
+                                  "bosses": tera7})
+    if rtiers or rboss:
+        write("raid/index.json", {"files": {"tiers": "raid/tiers.json", "bosses": "raid/bosses.json", "tera7": "raid/tera7.json", "go_raids": "go/raids.json"},
+                                  "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7)}})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
               "translations": db.execute("SELECT COUNT(*) FROM translation").fetchone()[0],
               "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist),
@@ -763,7 +802,7 @@ def main():
               "machines": db.execute("SELECT COUNT(*) FROM machine").fetchone()[0],
               "learnset_forms": len(lsets), "learnset_rows": nls,
               "locations": len(locs), "location_games": len(loc_games), "encounters": nenc,
-              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), **go_counts}
+              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), "raid_tiers": len(rtiers), "raid_bosses": len(rboss), "raid_tera7": len(tera7), **go_counts}
     write("index.json", {"api_version": "v1", "schema_version": meta["schema_version"], "data_version": dv,
                          "generated_at": meta["generated_at"], "license": {"code": "MIT", "notice": meta["license_notice"]},
                          "counts": counts, "download": dl,
@@ -784,6 +823,7 @@ def main():
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
                              "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json",
+                             "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

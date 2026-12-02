@@ -549,3 +549,13 @@ Le schéma 1.5.0 n'est pas modifié. Le lot remplit `move_game.flags` / `target`
 Pas de changement de schéma. Cause : à partir de la Gen. III, Serebii nomme la liste du type Psy `psychict.shtml` (parce que `psychic.shtml` est la page de la capacité Psychic). Le collecteur ne prenait que `psychic.shtml` / `type/psychic.shtml`, donc **aucune** capacité Psy n'était dans les attackdex Gen. III à IX. Sans source de rang 2, `move_game` omettait toutes les capacités Psy pour rs, frlg, e, dp, pt, hgss, bw, b2w2, xy, oras, sm, usum et sw (rb, y, gs, c et sv n'étaient pas touchés : listes RBY/GS déjà au bon URL, sv s'appuie aussi sur Poképédia).
 
 Correction : le collecteur accepte `{type}t.shtml`, les listes sont rechargées, l'import (y compris le lot 5b) recrée les lignes `move_game` à partir de PKHeX (types, PP) plus Serebii, et les liens Z typé 648/649, Max Psy (769) et G-Max Gravitas (20016, forme `826-gmax`). Effet collatéral attendu : les listes DP corrigent aussi la précision factice « 100 » des capacités de statut Gen. I–III (repli déjà prévu dans `serebii_move`), ce qui débloque 8 capacités Psy de statut sur rb, y, gs et c ; quelques lignes sv absentes (dont Barrier, complètement manquante) réapparaissent. Les learnsets ne sont pas modifiés.
+
+## 31. Phase 5, lot 5c-1 : paliers et boss de raid (schéma 1.5.0, données 2026.12.02.4)
+
+Tables `raid_tier` et `raid_boss` (déjà au schéma 1.5.0). Pas de nouvelle table. Les antres Épée/Bouclier restent reportées (lot 5c-2).
+
+- Boss Téra 1–6★, de distribution et 7★ : 930 lignes depuis PKHeX (`EncounterTera9`, `EncounterDist9`, `EncounterMight9`).
+- Paliers Téra : Paldea 1–7★, Septentria et Terra-Dôme 1–6★. Niveau en combat, niveau à la capture, multiplicateur de PV et Points de Ligue : 2 sources sur 3. Multiplicateur 7★ : ×30 (Serebii + Bulbapedia), écart Poképédia ×25. Exceptions par boss : seulement si deux sources s'accordent (aucune publiée). Bouclier 5★ de Paldea : ×0,2 / ×0,35 / ×0,75 (Bulbapedia + Serebii) ; les autres boucliers, une seule source, restent ouverts.
+- Dates des 7★ : une fenêtre n'est publiée que si deux sources donnent les mêmes bornes. Les trois doublons PKHeX (Pikachu Eau, Roaring Moon Dragon, Iron Valiant Fée) n'ont pas de date, écart `open`.
+- Paliers max-raid (Épée/Bouclier, 1–5★) : 10 tours et 4 K.O. (trois sources). Niveaux, PV et boucliers reportés avec les antres.
+- Combats Max GO (paliers 1–6) : coût en particules, et XP quand deux sources s'accordent. PV, CPM et durée : Bulbapedia seule, non publiés. Les 13 paliers GO déjà publiés ne sont pas modifiés.

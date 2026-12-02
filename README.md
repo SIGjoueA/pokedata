@@ -58,7 +58,11 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/go/moves.json`, `go/move/{id}.json` | attaques GO : valeurs PvE et PvP, capacité équivalente de la série principale, Pokémon qui l'apprennent |
 | `api/v1/go/cpm.json` | CPM par demi-niveau (1 à 55), coûts de montée en niveau (poussière, bonbons, bonbons XL), constantes |
 | `api/v1/go/trade.json` | Niveaux d'amitié, coûts d'échange, IV minimum par origine, chanceux |
-| `api/v1/go/raids.json` | Paliers de raid GO : PV du boss, durée |
+| `api/v1/go/raids.json` | Paliers de raid GO et Combats Max : PV du boss, durée, coûts en particules |
+| `api/v1/raid/index.json` | Index des paliers et boss de raid (Téra, max-raid, GO) |
+| `api/v1/raid/tiers.json` | Paliers : Téra (Paldea, Septentria, Terra-Dôme), max-raid (Épée/Bouclier), raids et Combats Max GO |
+| `api/v1/raid/bosses.json` | 930 boss Téra (1–6★, distribution, 7★) issus de PKHeX |
+| `api/v1/raid/tera7.json` | Boss Téra 7★ ; dates uniquement si deux sources s'accordent |
 | `api/v1/go/releases.json` | Sorties GO : formes présentes, chromatiques, Obscur, Purifié |
 | `api/v1/go/costumes.json` | Formes propres à GO : 111 costumes, Apex Lugia / Ho-Oh, Mewtwo armuré (noms, première sortie et chromatique seulement si deux sources s'accordent) |
 | `api/v1/type/charts.json` | Tables des types : `gen1`, `gen2-5`, `gen6+` et celle de Pokémon GO |

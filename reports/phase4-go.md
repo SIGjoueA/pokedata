@@ -226,7 +226,7 @@ Tout ce qui est dans le GAME_MASTER est pris tel quel (game-data). Le reste pass
 | go_friendship_level | 6 | niveaux 0 à 5, GAME_MASTER |
 | go_trade_cost | 24 | 3 game-data, 4 majority, 17 unanimous |
 | go_iv_floor | 16 | 1 game-data, 13 majority, 2 unanimous |
-| raid_tier | 13 | 13 majority |
+| raid_tier | 43 | 13 majority |
 | go_setting (ajouts) | 3 | lucky.powerup_stardust_discount (GM), lucky.trade_chance_base (2 wikis), trade.remote (GM) |
 | type_efficacy (table GO) | 120 | couples ≠ 1 de la table « go », GAME_MASTER |
 
