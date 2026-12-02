@@ -9,7 +9,7 @@ Règle : données du jeu d'abord (PKHeX, GAME_MASTER) ; sinon 2 des 3 encyclopé
 | type_chart | 4 |
 | type_chart_game | 30 |
 | type_efficacy | 432 |
-| battle_constant | 345 |
+| battle_constant | 367 |
 | field_effect | 20 |
 | field_effect_modifier | 166 |
 | nature | 25 |

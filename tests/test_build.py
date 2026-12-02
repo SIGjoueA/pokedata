@@ -633,6 +633,78 @@ class Phase5bBattleMoves(unittest.TestCase):
         self.assertEqual(bidx["counts"]["gmax_moves"], 33)
 
 
+class Phase5dPvp(unittest.TestCase):
+    """Phase 5, lot 5d: GO PvP leagues, shields and charged priority (schema 1.5.0, no new table)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.db.row_factory = sqlite3.Row
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.db.execute(s, a).fetchone()[0]
+        self.api = API
+
+    def tearDown(self):
+        self.db.close()
+
+    def const(self, key):
+        return self.one("SELECT value FROM battle_constant WHERE game_id='go' AND key=?", key)
+
+    def test_no_new_table(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name LIKE '%pvp%' AND name NOT LIKE 'go_%'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM game WHERE id='go-pvp'"), 0)
+
+    def test_league_caps(self):
+        self.assertEqual(self.const("pvp.league.great.max_cp"), "1500")
+        self.assertEqual(self.const("pvp.league.ultra.max_cp"), "2500")
+        self.assertEqual(self.const("pvp.league.master.max_cp"), "10000")
+        self.assertEqual(self.const("pvp.league.ultra.unlock_min_cp"), "1500")
+        self.assertEqual(self.const("pvp.league.master.unlock_min_cp"), "2500")
+        for lg in ("great", "ultra", "master"):
+            self.assertEqual(self.const(f"pvp.league.{lg}.team_size"), "3")
+
+    def test_banned_species_exist(self):
+        for lg in ("great", "ultra", "master"):
+            ids = json.loads(self.const(f"pvp.league.{lg}.banned_species"))
+            self.assertIn(132, ids); self.assertIn(292, ids)
+            for i in ids:
+                self.assertEqual(self.one("SELECT COUNT(*) FROM species WHERE id=?", i), 1)
+        self.assertEqual(len(json.loads(self.const("pvp.league.great.banned_species"))), 16)
+
+    def test_shields_majority_and_cmp_open(self):
+        self.assertEqual(self.const("pvp.shields_per_battle"), "2")
+        v = self.one("SELECT status FROM verification WHERE table_name='battle_constant' AND row_key=json_array('go','pvp.shields_per_battle')")
+        self.assertEqual(v, "majority")
+        self.assertEqual(self.q("SELECT 1 FROM battle_constant WHERE key LIKE 'pvp.charged_priority%'"), [])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='battle_constant' AND rule='open' AND row_key=json_array('go','pvp.charged_priority')"), 1)
+
+    def test_every_pvp_constant_is_verified(self):
+        self.assertEqual(self.one("""SELECT COUNT(*) FROM battle_constant c LEFT JOIN verification v
+            ON v.table_name='battle_constant' AND v.row_key=json_array(c.game_id, c.key)
+            WHERE c.game_id='go' AND c.key LIKE 'pvp.%' AND v.row_key IS NULL"""), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM battle_constant WHERE game_id='go' AND key LIKE 'pvp.%'"), 26)
+
+    def test_endpoints(self):
+        p = json.loads((self.api / "go" / "pvp.json").read_text("utf-8"))
+        self.assertEqual(p["leagues"]["great"]["max_cp"], 1500)
+        self.assertEqual(p["leagues"]["ultra"]["max_cp"], 2500)
+        self.assertEqual(p["leagues"]["master"]["max_cp"], 10000)
+        self.assertEqual(p["shields_per_battle"], 2)
+        self.assertEqual([o["row"][1] for o in p["open_questions"]], ["pvp.charged_priority"])
+        v = json.loads((self.api / "battle" / "constants" / "go-pvp.json").read_text("utf-8"))
+        self.assertEqual(v["game_id"], "go-pvp")
+        self.assertTrue(all(k.startswith("pvp.") for k in v["constants"]))
+        self.assertEqual(len(v["constants"]), 26)
+        idx = json.loads((self.api / "index.json").read_text("utf-8"))
+        self.assertIn("go_pvp", idx["endpoints"])
+
+    def test_pvp_move_stats_exposed(self):
+        mv = {m["id"]: m for m in json.loads((self.api / "go" / "moves.json").read_text("utf-8"))}
+        self.assertEqual(mv["FIRE_SPIN_FAST"]["pvp"], {"energy": 10, "power": 11, "turns": 3})
+        self.assertEqual(sum(1 for m in mv.values() if m["kind"] == "fast" and "pvp" in m), 81)
+        one = json.loads((self.api / "go" / "move" / "FIRE_SPIN_FAST.json").read_text("utf-8"))
+        self.assertEqual(one["pvp"]["turns"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()
 

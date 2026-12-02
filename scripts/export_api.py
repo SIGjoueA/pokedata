@@ -619,6 +619,34 @@ def main():
                                        "forms": cos_out, "open_questions": cos_open})
             go_index["files"]["costumes"] = "go/costumes.json"
             go_counts["go_costume_forms"] = len(cos_out)
+        # lot 5d: GO PvP leagues, shields and charged priority (battle_constant, game_id='go', keys 'pvp.*')
+        def _jv5(v):
+            try: return json.loads(v)
+            except (TypeError, ValueError): return v
+        pv = {}
+        for r in q("SELECT * FROM battle_constant WHERE game_id='go' AND key LIKE 'pvp.%' ORDER BY key"):
+            if okv("battle_constant", rk(r["game_id"], r["key"])):
+                pv[r["key"]] = {"value": _jv5(r["value"]), **({"unit": r["unit"]} if r["unit"] else {}), **({"note": r["note"]} if r["note"] else {}),
+                                "status": status("battle_constant", rk(r["game_id"], r["key"]))}
+        if pv:
+            lg5 = {}
+            for k_, v_ in pv.items():
+                if k_.startswith("pvp.league."):
+                    _, _, lname, prop = k_.split(".", 3)
+                    lg5.setdefault(lname, {})[prop] = v_["value"]
+            pv_open = [{"row": json.loads(r["row_key"]), "claimed": _jv5(r["chosen_value"]), "sources": json.loads(r["alternatives"]), "note": r["note"]}
+                       for r in q("SELECT * FROM discrepancy WHERE table_name='battle_constant' AND rule='open' AND row_key LIKE '%\"pvp.%' ORDER BY id")]
+            pv_moves = {k_: n_ for k_, n_ in q("SELECT m.kind, COUNT(DISTINCT s.go_move_id) FROM go_move_stats s JOIN go_move m ON m.id=s.go_move_id WHERE s.valid_to IS NULL AND s.pvp_power IS NOT NULL GROUP BY m.kind")}
+            write("go/pvp.json", {"snapshot": snap, "note": "ligues PvP de GO : plafonds, conditions et règles depuis le GAME_MASTER ; boucliers : 2 sources sur 3 ; la priorité de l'attaque chargée (CMP) n'est pas publiée (une seule source, voir open_questions) ; énergie, tours et puissance PvP de chaque capacité : go/moves.json et go/move/{id}.json (champ pvp)",
+                                  "leagues": lg5,
+                                  "shields_per_battle": pv.get("pvp.shields_per_battle", {}).get("value"),
+                                  "timings": {k_[4:]: v_["value"] for k_, v_ in pv.items() if k_ in ("pvp.round_seconds", "pvp.quick_swap_cooldown_seconds", "pvp.faint_swap_seconds")},
+                                  "stat_stages": {k_[len("pvp.stat_stage."):]: v_["value"] for k_, v_ in pv.items() if k_.startswith("pvp.stat_stage.")},
+                                  "moves": {"with_pvp_stats": pv_moves, "endpoints": {"list": "go/moves.json", "one": "go/move/{id}.json"}},
+                                  "constants": pv, "open_questions": pv_open})
+            write("battle/constants/go-pvp.json", {"game_id": "go-pvp", "view_of": "go", "note": "vue des constantes pvp.* du jeu go (go-pvp n'est pas une ligne de la table game)", "constants": pv})
+            go_index.setdefault("files", {})["pvp"] = "go/pvp.json"
+            go_counts["go_pvp_constants"] = len(pv); go_counts["go_pvp_leagues"] = len(lg5)
         write("go/index.json", go_index)
 
     # type charts (lot 4b: only the GO chart so far; mainline charts come later)
@@ -819,8 +847,8 @@ def main():
                              "pokemon_locations": "pokemon/{id}/locations.json",
                              "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
                              "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
-                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "type_charts": "type/charts.json",
-                             "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json",
+                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_pvp": "go/pvp.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "type_charts": "type/charts.json",
+                             "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json", "battle_constants_go_pvp": "battle/constants/go-pvp.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
                              "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json",
                              "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json",

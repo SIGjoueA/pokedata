@@ -143,3 +143,4 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 21,translation,*,*,verify,,588,
 22,raid_boss,*,*,verify,,930,
 22,raid_tier,*,*,verify,,30,
+23,battle_constant,*,*,verify,,22,

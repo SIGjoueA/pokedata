@@ -559,3 +559,16 @@ Tables `raid_tier` et `raid_boss` (déjà au schéma 1.5.0). Pas de nouvelle tab
 - Dates des 7★ : une fenêtre n'est publiée que si deux sources donnent les mêmes bornes. Les trois doublons PKHeX (Pikachu Eau, Roaring Moon Dragon, Iron Valiant Fée) n'ont pas de date, écart `open`.
 - Paliers max-raid (Épée/Bouclier, 1–5★) : 10 tours et 4 K.O. (trois sources). Niveaux, PV et boucliers reportés avec les antres.
 - Combats Max GO (paliers 1–6) : coût en particules, et XP quand deux sources s'accordent. PV, CPM et durée : Bulbapedia seule, non publiés. Les 13 paliers GO déjà publiés ne sont pas modifiés.
+
+## 32. Phase 5, lot 5d : ligues PvP de GO (schéma 1.5.0, données 2026.12.02.5)
+
+Pas de nouvelle table : tout est dans `battle_constant`, avec `game_id='go'` et des clés `pvp.*` (comme les clés `pvp.*` du lot 5a). `go-pvp` n'est pas une ligne de `game` (clé étrangère de `battle_constant`) : la vue `battle/constants/go-pvp.json` n'existe que comme endpoint.
+
+- Ligues Super, Hyper et Master : plafond de PC (1500 / 2500 / 10000), PC minimum de déblocage (Hyper 1500, Master 2500 avec 3 Pokémon), taille d'équipe (3), espèces interdites et Méga-Évolutions autorisées viennent des gabarits `COMBAT_LEAGUE_DEFAULT_*` du GAME_MASTER (données du jeu). Les wikis servent de contrôle : leurs écarts sont consignés (Master « sans limite » côté wikis contre 10000 dans le jeu ; durée du combat 4 minutes côté Pokémon GO Wiki contre 270 s dans le jeu).
+- Minuteurs et paliers de stats de combat : `COMBAT_SETTINGS` et `COMBAT_STAT_STAGE_SETTINGS` (manche 270 s, changement 45 s, remplacement après K.O. 12 s, paliers −4 à +4).
+- Boucliers : 2 par combat, retenu parce que Bulbapedia et le Pokémon GO Wiki sont d'accord ; Serebii parle d'un nombre fini sans le donner (écart consigné, pas une voix contre).
+- Priorité de l'attaque chargée (CMP) : seule Bulbapedia la décrit (Attaque la plus haute d'abord, égalité tirée au hasard) ; ni le Pokémon GO Wiki, ni Serebii, ni le GAME_MASTER ne la confirment. Non publiée, écart `open` `pvp.charged_priority`.
+- Poképédia n'a aucune page sur les combats de GO : les trois voix sont Bulbapedia, Serebii et le Pokémon GO Wiki, comme pour les autres mécaniques GO (lot 4b).
+- Énergie, puissance et tours des capacités PvP : déjà dans `go_move_stats` (lot 4a) et exposés par `go/moves.json` et `go/move/{id}.json` (champ `pvp`) ; contrôle contre `pvp-moves.json` du Pokédex dans `reports/phase5d-pvp.md`.
+- Endpoints : `go/pvp.json` et `battle/constants/go-pvp.json`.
+- Reporté : saisons et classements de la Ligue de Combat GO, coupes et formats spéciaux (Petite Coupe, Premier, Remix, Méga), règles de CP des Méga-Évolutions, dégâts des boucliers et IA des PNJ.

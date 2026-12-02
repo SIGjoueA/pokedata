@@ -1,0 +1,35 @@
+{
+ "discrepancies_added": 4,
+ "notes": [],
+ "open": {},
+ "published": {
+  "battle_constant": 22
+ },
+ "rows_added": {
+  "battle_constant": 22
+ },
+ "wiki_caps": {
+  "great": {
+   "bulbapedia": "1,500",
+   "pogowiki": "1,500"
+  },
+  "master": {
+   "bulbapedia": "No limit",
+   "pogowiki": "No limit"
+  },
+  "ultra": {
+   "bulbapedia": "2,500",
+   "pogowiki": "2,500"
+  }
+ },
+ "wiki_unlock": {
+  "master": {
+   "bulbapedia": 2500,
+   "pogowiki": 2500
+  },
+  "ultra": {
+   "bulbapedia": 1500,
+   "pogowiki": 1500
+  }
+ }
+}

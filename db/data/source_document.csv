@@ -4424,3 +4424,9 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 4430,pokepedia,https://www.pokepedia.fr/Cristal_de_raid_%C3%A9v%C3%A9nementiel_90 (oldid 3590452),3590452,2026-12-02T12:48:05Z,da28ca63cfedb0807bc32d14e41150bc97712cddb7eb1bd04126e7d16b0313c0
 4431,pokepedia,https://www.pokepedia.fr/Cristal_de_raid_%C3%A9v%C3%A9nementiel_91 (oldid 3591006),3591006,2026-12-02T12:48:05Z,7ab1a5e2a60670bca6fd4be42ecd8367e4d426734ec7c27361b66fd56056cb8f
 4432,pokepedia,https://www.pokepedia.fr/Cristal_de_raid_%C3%A9v%C3%A9nementiel_92 (oldid 3596339),3596339,2026-12-02T12:48:05Z,ace04bff9f12a0156a9dc26a5a163fa90a34c276d19dedb3349ed3d8c600b118
+4433,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Trainer_Battle_%28GO%29 (oldid 4557781),4557781,2026-12-02T16:06:59Z,affce3a799cc04248784b8b515246004c05a251c46c09e2d4384927ca3ce4201
+4434,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/GO_Battle_League (oldid 4671594),4671594,2026-12-02T16:06:59Z,08a5c8163405cb3135b9b345a69d6f1975d66d136ba140c659368a4b7d49f22e
+4435,pogowiki,https://pokemongo.fandom.com/wiki/Trainer_Battle (oldid 191199),191199,2026-12-02T16:06:59Z,8fb65b8d66728f4845d667de669224e77bf1d0411f2b7b180e07c825fb916dcc
+4436,pogowiki,https://pokemongo.fandom.com/wiki/GO_Battle_League (oldid 190469),190469,2026-12-02T16:06:59Z,1dfea3ce45f839c656ac2c65de1409184804f118256f65515261d9a86c80f67d
+4437,serebii,https://www.serebii.net/pokemongo/trainerbattles.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T16:06:59Z,b427ae2ebb3ad6e63640a7cf125302561d61fe17772c9732bdef5f63c9dd8909
+4438,serebii,https://www.serebii.net/pokemongo/gobattleleague.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T16:06:59Z,7e40ffcb23970471e3196570ce204847ee9cc683d416278aff93b31199feb42a

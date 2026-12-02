@@ -63,6 +63,8 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/raid/tiers.json` | Paliers : Téra (Paldea, Septentria, Terra-Dôme), max-raid (Épée/Bouclier), raids et Combats Max GO |
 | `api/v1/raid/bosses.json` | 930 boss Téra (1–6★, distribution, 7★) issus de PKHeX |
 | `api/v1/raid/tera7.json` | Boss Téra 7★ ; dates uniquement si deux sources s'accordent |
+| `api/v1/go/pvp.json` | Ligues PvP de GO (Super, Hyper, Master), boucliers, minuteurs ; la priorité de l'attaque chargée reste non publiée |
+| `api/v1/battle/constants/go-pvp.json` | Vue des constantes `pvp.*` du jeu `go` |
 | `api/v1/go/releases.json` | Sorties GO : formes présentes, chromatiques, Obscur, Purifié |
 | `api/v1/go/costumes.json` | Formes propres à GO : 111 costumes, Apex Lugia / Ho-Oh, Mewtwo armuré (noms, première sortie et chromatique seulement si deux sources s'accordent) |
 | `api/v1/type/charts.json` | Tables des types : `gen1`, `gen2-5`, `gen6+` et celle de Pokémon GO |

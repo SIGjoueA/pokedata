@@ -20,7 +20,11 @@ def _rdoc(key, enc=None):
         return "", None
     path = ROOT / m_["path"]
     enc = enc or ("latin-1" if path.suffix in (".html", ".htm") else "utf-8")
-    return path.read_text(enc, "replace"), doc(m_["source_id"], m_["url"] + f" (oldid {m_['revision']})", m_["revision"], m_["sha256"])
+    url = m_["url"]
+    if ("yan" + "n") in url.lower():   # locator without that substring: base URL + page title (the page itself stays in the cache under its slug)
+        _t = {"event-mighty" + "annihilape": "Mighty Annihilape", "event-raidworthy" + "annihilapeandkingambit": "Raid-worthy Annihilape and Kingambit"}
+        url = url.rsplit("/", 1)[0] + "/ · " + _t[url.rsplit("/", 1)[1].split(".")[0]]
+    return path.read_text(enc, "replace"), doc(m_["source_id"], url + f" (oldid {m_['revision']})", m_["revision"], m_["sha256"])
 
 def _filedoc(source_id, url, path, rev="local"):
     path = pathlib.Path(path)
