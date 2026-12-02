@@ -54,8 +54,7 @@ try:
     for mid, v in mine.items():
         for f in v["forms"]:
             by_form[f] = (mid, v)
-    # Gravitas / 826-gmax : forme et capacite existent, mais aucun lien de base
-    # (move_game n'a aucune capacite Psy officielle pour sw / sm / usum / xy / oras — trou anterieur).
+    # Filet de sécurité : si Gravitas n'a pas encore de lien de forme, on l'associe quand même à 826-gmax.
     if 20016 in mine and "826-gmax" not in by_form:
         mine[20016]["forms"] = list(dict.fromkeys(mine[20016]["forms"] + ["826-gmax"]))
         by_form["826-gmax"] = (20016, mine[20016])
@@ -70,7 +69,13 @@ try:
             if v.get("type") and v["type"] != info["t"]: issues.append(f"type {v['type']} ≠ {info['t']}")
         if issues: diffs += 1
         w(f"| {form} | {info['en']} | {v.get('en') or '—'} | {info['n']} | {v.get('fr') or '—'} | {info['t']}/{v.get('type') or '—'} | {'; '.join(issues) or 'idem'} |")
-    w(f"\nÉcarts de contenu (nom ou type) : {diffs}. Les 34 formes du Pokédex sont associées (Salarsen amped et low-key partagent l'id 20013). Exception : G-Max Gravitas (20016, forme 826-gmax) n'a aucun lien depuis une capacité de base, parce que `move_game` n'a aucune capacité Psy officielle pour sw (ni sm, usum, xy, oras) — trou antérieur au lot 5b, non comblé dans cette release.\n")
+    n_grav = sum(1 for r in db.execute("SELECT 1 FROM move_variant_link WHERE variant_move_id=20016 AND game_id='sw'"))
+    grav_note = (
+        f"G-Max Gravitas (20016, forme 826-gmax) a {n_grav} liens depuis des capacités de base sur sw."
+        if n_grav else
+        "Exception : G-Max Gravitas (20016, forme 826-gmax) n'a aucun lien depuis une capacité de base."
+    )
+    w(f"\nÉcarts de contenu (nom ou type) : {diffs}. Les 34 formes du Pokédex sont associées (Salarsen amped et low-key partagent l'id 20013). {grav_note}\n")
 except Exception as e:
     w(f"(Pokédex gmax-moves.json non disponible : {e})\n")
 

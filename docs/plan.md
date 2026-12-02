@@ -543,3 +543,9 @@ Le schéma 1.5.0 n'est pas modifié. Le lot remplit `move_game.flags` / `target`
 **Règle de publication.** Données du jeu d'abord ; sinon 2 des 3 encyclopédies. Showdown / PokeAPI : amorce sans voix. Drapeaux et noms d'une seule source : non publiés. Noms G-Max : ja/en/fr lorsqu'ils concordent. `extra` Légendes Arceus / Z-A : pas de dump au schéma clair, laissé vide.
 
 **API.** `battle/gmax.json`, `battle/variants.json` ; `move/{id}.json` enrichi (flags, cible, contact, effets, variantes). Rapport : `reports/phase5b-battle.md`.
+
+## 30. Correction des capacités Psy manquantes (données 2026.12.02.3)
+
+Pas de changement de schéma. Cause : à partir de la Gen. III, Serebii nomme la liste du type Psy `psychict.shtml` (parce que `psychic.shtml` est la page de la capacité Psychic). Le collecteur ne prenait que `psychic.shtml` / `type/psychic.shtml`, donc **aucune** capacité Psy n'était dans les attackdex Gen. III à IX. Sans source de rang 2, `move_game` omettait toutes les capacités Psy pour rs, frlg, e, dp, pt, hgss, bw, b2w2, xy, oras, sm, usum et sw (rb, y, gs, c et sv n'étaient pas touchés : listes RBY/GS déjà au bon URL, sv s'appuie aussi sur Poképédia).
+
+Correction : le collecteur accepte `{type}t.shtml`, les listes sont rechargées, l'import (y compris le lot 5b) recrée les lignes `move_game` à partir de PKHeX (types, PP) plus Serebii, et les liens Z typé 648/649, Max Psy (769) et G-Max Gravitas (20016, forme `826-gmax`). Effet collatéral attendu : les listes DP corrigent aussi la précision factice « 100 » des capacités de statut Gen. I–III (repli déjà prévu dans `serebii_move`), ce qui débloque 8 capacités Psy de statut sur rb, y, gs et c ; quelques lignes sv absentes (dont Barrier, complètement manquante) réapparaissent. Les learnsets ne sont pas modifiés.

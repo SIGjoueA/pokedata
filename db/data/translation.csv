@@ -24478,6 +24478,17 @@ move,59,name,ja,,,ふぶき,1
 move,59,name,ko,,,눈보라,1
 move,59,name,zh-Hans,,,暴风雪,1
 move,59,name,zh-Hant,,,暴風雪,1
+move,60,flavor,en,b2w2,,The target is attacked with a peculiar ray. It may also cause confusion.,1
+move,60,flavor,en,bw,,The target is attacked with a peculiar ray. It may also cause confusion.,1
+move,60,flavor,en,dp,,The foe is attacked with a peculiar ray. It may also leave the target confused.,1
+move,60,flavor,en,e,,Fires a peculiar ray that may confuse the foe.,1
+move,60,flavor,en,hgss,,The foe is attacked with a peculiar ray. It may also leave the target confused.,1
+move,60,flavor,en,pt,,The foe is attacked with a peculiar ray. It may also leave the target confused.,1
+move,60,flavor,en,rs,,Fires a peculiar ray that may confuse the foe.,1
+move,60,flavor,en,sm,,The target is attacked with a peculiar ray. This may also leave the target confused.,1
+move,60,flavor,en,sv,,The target is attacked with a peculiar ray. This may also confuse the target.,1
+move,60,flavor,en,sw,,The target is attacked with a peculiar ray. This may also leave the target confused.,1
+move,60,flavor,en,usum,,The target is attacked with a peculiar ray. This may also leave the target confused.,1
 move,60,flavor,fr,bdsp,,Un étrange rayon frappe l’ennemi. Peut aussi le rendre confus.,1
 move,60,flavor,fr,la,,Un étrange rayon frappe l’ennemi. Peut aussi le rendre confus.,1
 move,60,flavor,fr,sv,,"Un étrange rayon frappe la cible, ce qui peut aussi la rendre confuse.",1
@@ -25317,6 +25328,17 @@ move,92,name,ja,,,どくどく,1
 move,92,name,ko,,,맹독,1
 move,92,name,zh-Hans,,,剧毒,1
 move,92,name,zh-Hant,,,劇毒,1
+move,93,flavor,en,b2w2,,The target is hit by a weak telekinetic force. It may also leave the target confused.,1
+move,93,flavor,en,bw,,The target is hit by a weak telekinetic force. It may also leave the target confused.,1
+move,93,flavor,en,dp,,The foe is hit by a weak telekinetic force. It may also leave the foe confused.,1
+move,93,flavor,en,e,,A psychic attack that may cause confusion.,1
+move,93,flavor,en,hgss,,The foe is hit by a weak telekinetic force. It may also leave the foe confused.,1
+move,93,flavor,en,pt,,The foe is hit by a weak telekinetic force. It may also leave the foe confused.,1
+move,93,flavor,en,rs,,A psychic attack that may cause confusion.,1
+move,93,flavor,en,sm,,The target is hit by a weak telekinetic force. This may also confuse the target.,1
+move,93,flavor,en,sv,,The target is hit with a weak telekinetic force to inflict damage. This may also confuse the target.,1
+move,93,flavor,en,sw,,The target is hit by a weak telekinetic force. This may also confuse the target.,1
+move,93,flavor,en,usum,,The target is hit by a weak telekinetic force. This may also confuse the target.,1
 move,93,flavor,fr,bdsp,,Une faible vague télékinétique frappe l’ennemi. Peut aussi le plonger dans la confusion.,1
 move,93,flavor,fr,la,,Une faible vague télékinétique frappe l’ennemi.,1
 move,93,flavor,fr,sv,,"Une faible vague télékinétique frappe la cible, ce qui peut aussi la plonger dans la confusion.",1
@@ -25332,6 +25354,17 @@ move,93,name,ja,,,ねんりき,1
 move,93,name,ko,,,염동력,1
 move,93,name,zh-Hans,,,念力,1
 move,93,name,zh-Hant,,,念力,1
+move,94,flavor,en,b2w2,,The target is hit by a strong telekinetic force. It may also reduce the target’s Sp. Def stat.,1
+move,94,flavor,en,bw,,The target is hit by a strong telekinetic force. It may also reduce the target’s Sp. Def stat.,1
+move,94,flavor,en,dp,,The foe is hit by a strong telekinetic force. It may also reduce the foe’s Sp. Def stat.,1
+move,94,flavor,en,e,,A powerful psychic attack that may lower SP. DEF.,1
+move,94,flavor,en,hgss,,The foe is hit by a strong telekinetic force. It may also reduce the foe’s Sp. Def stat.,1
+move,94,flavor,en,pt,,The foe is hit by a strong telekinetic force. It may also reduce the foe’s Sp. Def stat.,1
+move,94,flavor,en,rs,,A powerful psychic attack that may lower SP. DEF.,1
+move,94,flavor,en,sm,,The target is hit by a strong telekinetic force. This may also lower the target’s Sp. Def stat.,1
+move,94,flavor,en,sv,,The target is hit with a strong telekinetic force to inflict damage. This may also lower the target’s Sp. Def stat.,1
+move,94,flavor,en,sw,,The target is hit by a strong telekinetic force. This may also lower the target’s Sp. Def stat.,1
+move,94,flavor,en,usum,,The target is hit by a strong telekinetic force. This may also lower the target’s Sp. Def stat.,1
 move,94,flavor,fr,bdsp,,Une puissante force télékinétique frappe l’ennemi. Peut aussi faire baisser sa Défense Spéciale.,1
 move,94,flavor,fr,la,,Une puissante vague télékinétique frappe l’ennemi. Peut aussi baisser la puissance défensive de la cible.,1
 move,94,flavor,fr,sv,,"Une puissante force télékinétique frappe la cible, ce qui peut aussi faire baisser sa Défense Spéciale.",1
@@ -25347,6 +25380,19 @@ move,94,name,ja,,,サイコキネシス,1
 move,94,name,ko,,,사이코키네시스,1
 move,94,name,zh-Hans,,,精神强念,1
 move,94,name,zh-Hant,,,精神強念,1
+move,95,flavor,en,b2w2,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,bw,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,dp,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,e,,A hypnotizing move that may induce sleep.,1
+move,95,flavor,en,hgss,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,oras,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,pt,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,rs,,A hypnotizing move that may induce sleep.,1
+move,95,flavor,en,sm,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,sv,,The user employs hypnotic suggestion to make the target fall asleep.,1
+move,95,flavor,en,sw,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,usum,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
+move,95,flavor,en,xy,,The user employs hypnotic suggestion to make the target fall into a deep sleep.,1
 move,95,flavor,fr,bdsp,,Le lanceur hypnotise l’ennemi pour le plonger dans un profond sommeil.,1
 move,95,flavor,fr,la,,Le lanceur hypnotise l’ennemi pour le plonger dans un état de somnolence.,1
 move,95,flavor,fr,sv,,Le lanceur hypnotise la cible pour la plonger dans un profond sommeil.,1
@@ -25362,6 +25408,18 @@ move,95,name,ja,,,さいみんじゅつ,1
 move,95,name,ko,,,최면술,1
 move,95,name,zh-Hans,,,催眠术,1
 move,95,name,zh-Hant,,,催眠術,1
+move,96,flavor,en,b2w2,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,bw,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,dp,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,e,,Meditates in a peaceful fashion to raise ATTACK.,1
+move,96,flavor,en,hgss,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,oras,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,pt,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,rs,,Meditates in a peaceful fashion to raise ATTACK.,1
+move,96,flavor,en,sm,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,96,flavor,en,usum,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
+move,96,flavor,en,xy,,The user meditates to awaken the power deep within its body and raise its Attack stat.,1
 move,96,name,de,,,Meditation,1
 move,96,name,en,,,Meditate,1
 move,96,name,es,,,Meditación,1
@@ -25372,6 +25430,17 @@ move,96,name,ja,,,ヨガのポーズ,1
 move,96,name,ko,,,요가포즈,1
 move,96,name,zh-Hans,,,瑜伽姿势,1
 move,96,name,zh-Hant,,,瑜伽姿勢,1
+move,97,flavor,en,b2w2,,The user relaxes and lightens its body to move faster. It sharply boosts the Speed stat.,1
+move,97,flavor,en,bw,,The user relaxes and lightens its body to move faster. It sharply boosts the Speed stat.,1
+move,97,flavor,en,dp,,The user relaxes and lightens its body to move faster. It sharply boosts the Speed stat.,1
+move,97,flavor,en,e,,Relaxes the body to sharply boost SPEED.,1
+move,97,flavor,en,hgss,,The user relaxes and lightens its body to move faster. It sharply boosts the Speed stat.,1
+move,97,flavor,en,pt,,The user relaxes and lightens its body to move faster. It sharply boosts the Speed stat.,1
+move,97,flavor,en,rs,,Relaxes the body to sharply boost SPEED.,1
+move,97,flavor,en,sm,,The user relaxes and lightens its body to move faster. This sharply raises the Speed stat.,1
+move,97,flavor,en,sv,,The user relaxes and lightens its body to move faster. This sharply boosts its Speed stat.,1
+move,97,flavor,en,sw,,The user relaxes and lightens its body to move faster. This sharply raises the Speed stat.,1
+move,97,flavor,en,usum,,The user relaxes and lightens its body to move faster. This sharply raises the Speed stat.,1
 move,97,flavor,fr,bdsp,,Le lanceur se relaxe et allège son corps pour beaucoup augmenter sa Vitesse.,1
 move,97,flavor,fr,la,,Le lanceur se relaxe et allège son corps pour beaucoup augmenter sa Vitesse.,1
 move,97,flavor,fr,sv,,Le lanceur se relaxe et allège son corps pour beaucoup augmenter sa Vitesse.,1
@@ -25435,6 +25504,17 @@ move,99,name,ja,,,いかり,1
 move,99,name,ko,,,분노,1
 move,99,name,zh-Hans,,,愤怒,1
 move,99,name,zh-Hant,,,憤怒,1
+move,100,flavor,en,b2w2,,Use it to flee from any wild Pokémon. It can also warp to the last Pokémon Center visited.,1
+move,100,flavor,en,bw,,Use it to flee from any wild Pokémon. It can also warp to the last Pokémon Center visited.,1
+move,100,flavor,en,e,,A psychic move for fleeing from battle instantly.,1
+move,100,flavor,en,hgss,,Use it to flee from any wild Pokémon. It can also warp to the last Pokémon Center visited.,1
+move,100,flavor,en,oras,,Use it to flee from any wild Pokémon. It can also warp to the last Pokémon Center visited.,1
+move,100,flavor,en,rs,,A psychic move for fleeing from battle instantly.,1
+move,100,flavor,en,sm,,Use it to flee from any wild Pokémon.,1
+move,100,flavor,en,sv,,"The user switches places with a party Pokémon in waiting, if any. If a wild Pokémon uses this move, it flees.",1
+move,100,flavor,en,sw,,"The user switches places with a party Pokémon in waiting, if any. If a wild Pokémon uses this move, it flees.",1
+move,100,flavor,en,usum,,Use it to flee from any wild Pokémon.,1
+move,100,flavor,en,xy,,Use it to flee from any wild Pokémon. It can also warp to the last Pokémon Center visited.,1
 move,100,flavor,fr,bdsp,,"Le Pokémon change de place avec un autre de l’équipe. Si un Pokémon sauvage l’utilise, celui-ci fuit le combat. Peut vous téléporter au dernier Centre Pokémon visité.",1
 move,100,flavor,fr,la,,"Permet de changer de place avec un autre Pokémon si vous en avez d’autres. Quand cette capacité est utilisée par un Pokémon sauvage, celui-ci fuit le combat.",1
 move,100,flavor,fr,sv,,"Permet de changer de place avec un autre Pokémon de l’équipe s’il y en a. Quand cette capacité est utilisée par un Pokémon sauvage, celui-ci fuit le combat.",1
@@ -25742,6 +25822,18 @@ move,111,name,ja,,,まるくなる,1
 move,111,name,ko,,,웅크리기,1
 move,111,name,zh-Hans,,,变圆,1
 move,111,name,zh-Hant,,,變圓,1
+move,112,flavor,en,b2w2,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,bw,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,dp,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,e,,Creates a barrier that sharply raises DEFENSE.,1
+move,112,flavor,en,hgss,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,oras,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,pt,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,rs,,Creates a barrier that sharply raises DEFENSE.,1
+move,112,flavor,en,sm,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,112,flavor,en,usum,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
+move,112,flavor,en,xy,,The user throws up a sturdy wall that sharply raises its Defense stat.,1
 move,112,name,de,,,Barriere,1
 move,112,name,en,,,Barrier,1
 move,112,name,es,,,Barrera,1
@@ -25752,6 +25844,17 @@ move,112,name,ja,,,バリアー,1
 move,112,name,ko,,,배리어,1
 move,112,name,zh-Hans,,,屏障,1
 move,112,name,zh-Hant,,,屏障,1
+move,113,flavor,en,b2w2,,A wondrous wall of light is put up to suppress damage from special attacks for five turns.,1
+move,113,flavor,en,bw,,A wondrous wall of light is put up to suppress damage from special attacks for five turns.,1
+move,113,flavor,en,dp,,A wondrous wall of light is put up to suppress damage from special attacks for five turns.,1
+move,113,flavor,en,e,,Creates a wall of light that lowers SP. ATK damage.,1
+move,113,flavor,en,hgss,,A wondrous wall of light is put up to suppress damage from special attacks for five turns.,1
+move,113,flavor,en,pt,,A wondrous wall of light is put up to suppress damage from special attacks for five turns.,1
+move,113,flavor,en,rs,,Creates a wall of light that lowers SP. ATK damage.,1
+move,113,flavor,en,sm,,A wondrous wall of light is put up to reduce damage from special attacks for five turns.,1
+move,113,flavor,en,sv,,A wondrous wall of light is put up to reduce damage from special moves for five turns.,1
+move,113,flavor,en,sw,,A wondrous wall of light is put up to reduce damage from special attacks for five turns.,1
+move,113,flavor,en,usum,,A wondrous wall of light is put up to reduce damage from special attacks for five turns.,1
 move,113,flavor,fr,sv,,Crée un fabuleux mur de lumière qui réduit les dégâts causés par les capacités spéciales pendant cinq tours.,1
 move,113,flavor,fr,sw,,Crée un fabuleux mur de lumière qui réduit les dégâts causés par les capacités spéciales pendant cinq tours.,1
 move,113,flavor,fr,za,,Crée de fabuleux murs de lumière qui réduisent les dégâts causés par les attaques spéciales pendant un certain temps. L’effet persiste même si le lanceur est remplacé.,1
@@ -25793,6 +25896,17 @@ move,114,name,ja,,,くろいきり,1
 move,114,name,ko,,,흑안개,1
 move,114,name,zh-Hans,,,黑雾,1
 move,114,name,zh-Hant,,,黑霧,1
+move,115,flavor,en,b2w2,,A wondrous wall of light is put up to suppress damage from physical attacks for five turns.,1
+move,115,flavor,en,bw,,A wondrous wall of light is put up to suppress damage from physical attacks for five turns.,1
+move,115,flavor,en,dp,,A wondrous wall of light is put up to suppress damage from physical attacks for five turns.,1
+move,115,flavor,en,e,,Creates a wall of light that weakens physical attacks.,1
+move,115,flavor,en,hgss,,A wondrous wall of light is put up to suppress damage from physical attacks for five turns.,1
+move,115,flavor,en,pt,,A wondrous wall of light is put up to suppress damage from physical attacks for five turns.,1
+move,115,flavor,en,rs,,Creates a wall of light that weakens physical attacks.,1
+move,115,flavor,en,sm,,A wondrous wall of light is put up to reduce damage from physical attacks for five turns.,1
+move,115,flavor,en,sv,,A wondrous wall of light is put up to reduce damage from physical moves for five turns.,1
+move,115,flavor,en,sw,,A wondrous wall of light is put up to reduce damage from physical attacks for five turns.,1
+move,115,flavor,en,usum,,A wondrous wall of light is put up to reduce damage from physical attacks for five turns.,1
 move,115,flavor,fr,sv,,Crée un fabuleux mur de lumière qui réduit les dégâts causés par les capacités physiques pendant cinq tours.,1
 move,115,flavor,fr,sw,,Crée un fabuleux mur de lumière qui réduit les dégâts causés par les capacités physiques pendant cinq tours.,1
 move,115,flavor,fr,za,,Crée de fabuleux murs de lumière qui réduisent les dégâts causés par les attaques physiques pendant un certain temps. L’effet persiste même si le lanceur est remplacé.,1
@@ -26206,6 +26320,18 @@ move,132,name,ja,,,からみつく,1
 move,132,name,ko,,,휘감기,1
 move,132,name,zh-Hans,,,缠绕,1
 move,132,name,zh-Hant,,,纏繞,1
+move,133,flavor,en,b2w2,,The user temporarily empties its mind to forget its concerns. It sharply raises the user’s Sp. Def stat.,1
+move,133,flavor,en,bw,,The user temporarily empties its mind to forget its concerns. It sharply raises the user’s Sp. Def stat.,1
+move,133,flavor,en,dp,,The user temporarily empties its mind to forget its concerns. It sharply raises the user’s Sp. Def stat.,1
+move,133,flavor,en,e,,Forgets about something and sharply raises SP. DEF.,1
+move,133,flavor,en,frlg,,Forgets about something and sharply raises SP. DEF.,1
+move,133,flavor,en,hgss,,The user temporarily empties its mind to forget its concerns. It sharply raises the user’s Sp. Def stat.,1
+move,133,flavor,en,pt,,The user temporarily empties its mind to forget its concerns. It sharply raises the user’s Sp. Def stat.,1
+move,133,flavor,en,rs,,Forgets about something and sharply raises SP. DEF.,1
+move,133,flavor,en,sm,,The user temporarily empties its mind to forget its concerns. This sharply raises the user’s Sp. Def stat.,1
+move,133,flavor,en,sv,,The user temporarily empties its mind to forget its concerns. This sharply boosts the user’s Sp. Def stat.,1
+move,133,flavor,en,sw,,The user temporarily empties its mind to forget its concerns. This sharply raises the user’s Sp. Def stat.,1
+move,133,flavor,en,usum,,The user temporarily empties its mind to forget its concerns. This sharply raises the user’s Sp. Def stat.,1
 move,133,flavor,fr,bdsp,,Le lanceur fait le vide dans son esprit pour oublier ses soucis. Augmente beaucoup sa Défense Spéciale.,1
 move,133,flavor,fr,la,,Le lanceur fait le vide dans son esprit pour oublier ses soucis. Augmente beaucoup sa Défense Spéciale.,1
 move,133,flavor,fr,sv,,Le lanceur fait le vide dans son esprit pour oublier ses soucis. Augmente beaucoup sa Défense Spéciale.,1
@@ -26221,6 +26347,16 @@ move,133,name,ja,,,ドわすれ,1
 move,133,name,ko,,,망각술,1
 move,133,name,zh-Hans,,,瞬间失忆,1
 move,133,name,zh-Hant,,,瞬間失憶,1
+move,134,flavor,en,b2w2,,The user distracts the target by bending a spoon. It lowers the target’s accuracy.,1
+move,134,flavor,en,bw,,The user distracts the target by bending a spoon. It lowers the target’s accuracy.,1
+move,134,flavor,en,dp,,The user distracts the foe by bending a spoon. It may lower the target’s accuracy.,1
+move,134,flavor,en,e,,Distracts the foe. May lower accuracy.,1
+move,134,flavor,en,hgss,,The user distracts the foe by bending a spoon. It may lower the target’s accuracy.,1
+move,134,flavor,en,pt,,The user distracts the foe by bending a spoon. It may lower the target’s accuracy.,1
+move,134,flavor,en,rs,,Distracts the foe. May lower accuracy.,1
+move,134,flavor,en,sm,,The user distracts the target by bending a spoon. This lowers the target’s accuracy.,1
+move,134,flavor,en,sw,,The user distracts the target by bending a spoon. This lowers the target’s accuracy.,1
+move,134,flavor,en,usum,,The user distracts the target by bending a spoon. This lowers the target’s accuracy.,1
 move,134,flavor,fr,bdsp,,"Le lanceur distrait l’ennemi en pliant une cuillère, ce qui baisse sa Précision.",1
 move,134,name,de,,,Psykraft,1
 move,134,name,en,,,Kinesis,1
@@ -26307,6 +26443,17 @@ move,137,name,ja,,,へびにらみ,1
 move,137,name,ko,,,뱀눈초리,1
 move,137,name,zh-Hans,,,大蛇瞪眼,1
 move,137,name,zh-Hant,,,大蛇瞪眼,1
+move,138,flavor,en,b2w2,,The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal the user’s HP.,1
+move,138,flavor,en,bw,,The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal the user’s HP.,1
+move,138,flavor,en,dp,,An attack that works only on a sleeping foe. It absorbs half the damage caused to heal the user’s HP.,1
+move,138,flavor,en,e,,Takes one half the damage inflicted on a sleeping foe.,1
+move,138,flavor,en,hgss,,An attack that works only on a sleeping foe. It absorbs half the damage caused to heal the user’s HP.,1
+move,138,flavor,en,pt,,An attack that works only on a sleeping foe. It absorbs half the damage caused to heal the user’s HP.,1
+move,138,flavor,en,rs,,Takes one half the damage inflicted on a sleeping foe.,1
+move,138,flavor,en,sm,,The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal its own HP.,1
+move,138,flavor,en,sv,,The user eats the dreams of a sleeping target. The user’s HP is restored by up to half the damage taken by the target.,1
+move,138,flavor,en,sw,,The user eats the dreams of a sleeping target. The user’s HP is restored by half the damage taken by the target.,1
+move,138,flavor,en,usum,,The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal its own HP.,1
 move,138,flavor,fr,bdsp,,Le lanceur mange le rêve de l’ennemi endormi et récupère en PV la moitié des dégâts infligés.,1
 move,138,flavor,fr,la,,Le lanceur mange le rêve de l’ennemi endormi et récupère en PV la moitié des dégâts infligés.,1
 move,138,flavor,fr,sv,,Le lanceur mange le rêve de la cible endormie et récupère en PV la moitié des dégâts infligés.,1
@@ -26559,6 +26706,18 @@ move,148,name,ja,,,フラッシュ,1
 move,148,name,ko,,,플래시,1
 move,148,name,zh-Hans,,,闪光,1
 move,148,name,zh-Hant,,,閃光,1
+move,149,flavor,en,b2w2,,The target is attacked with an odd psychic wave. The attack varies in intensity.,1
+move,149,flavor,en,bw,,The target is attacked with an odd psychic wave. The attack varies in intensity.,1
+move,149,flavor,en,dp,,"The foe is attacked with an odd, hot energy wave. The attack varies in intensity.",1
+move,149,flavor,en,e,,Attacks with a psychic wave of varying intensity.,1
+move,149,flavor,en,hgss,,"The foe is attacked with an odd, hot energy wave. The attack varies in intensity.",1
+move,149,flavor,en,oras,,The target is attacked with an odd psychic wave. The attack varies in intensity.,1
+move,149,flavor,en,pt,,"The foe is attacked with an odd, hot energy wave. The attack varies in intensity.",1
+move,149,flavor,en,rs,,Attacks with a psychic wave of varying intensity.,1
+move,149,flavor,en,sm,,The target is attacked with an odd psychic wave. The attack varies in intensity.,1
+move,149,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,149,flavor,en,usum,,The target is attacked with an odd psychic wave. The attack varies in intensity.,1
+move,149,flavor,en,xy,,The target is attacked with an odd psychic wave. The attack varies in intensity.,1
 move,149,name,de,,,Psywelle,1
 move,149,name,en,,,Psywave,1
 move,149,name,es,,,Psicoonda,1
@@ -26728,6 +26887,17 @@ move,155,name,ja,,,ホネブーメラン,1
 move,155,name,ko,,,뼈다귀부메랑,1
 move,155,name,zh-Hans,,,骨头回力镖,1
 move,155,name,zh-Hant,,,骨頭回力鏢,1
+move,156,flavor,en,b2w2,,The user goes to sleep for two turns. It fully restores the user’s HP and heals any status problem.,1
+move,156,flavor,en,bw,,The user goes to sleep for two turns. It fully restores the user’s HP and heals any status problem.,1
+move,156,flavor,en,dp,,The user goes to sleep for two turns. It fully restores the user’s HP and heals any status problem.,1
+move,156,flavor,en,e,,"The user sleeps for 2 turns, restoring HP and status.",1
+move,156,flavor,en,hgss,,The user goes to sleep for two turns. It fully restores the user’s HP and heals any status problem.,1
+move,156,flavor,en,pt,,The user goes to sleep for two turns. It fully restores the user’s HP and heals any status problem.,1
+move,156,flavor,en,rs,,"The user sleeps for 2 turns, restoring HP and status.",1
+move,156,flavor,en,sm,,The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.,1
+move,156,flavor,en,sv,,The user goes to sleep for two turns. This fully restores the user’s HP and cures any status conditions.,1
+move,156,flavor,en,sw,,The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.,1
+move,156,flavor,en,usum,,The user goes to sleep for two turns. This fully restores the user’s HP and heals any status conditions.,1
 move,156,flavor,fr,la,,Le lanceur regagne ses PV mais se retrouve plongé dans un état de somnolence.,1
 move,156,flavor,fr,sv,,"Le lanceur regagne tous ses PV et ses altérations de statut sont soignées, puis il dort pendant deux tours.",1
 move,156,flavor,fr,sw,,"Le lanceur regagne tous ses PV et soigne ses altérations de statut, puis il dort pendant deux tours.",1
@@ -28868,6 +29038,19 @@ move,242,name,ja,,,かみくだく,1
 move,242,name,ko,,,깨물어부수기,1
 move,242,name,zh-Hans,,,咬碎,1
 move,242,name,zh-Hant,,,咬碎,1
+move,243,flavor,en,b2w2,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,bw,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,dp,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,e,,Counters the foe’s special attack at double the power.,1
+move,243,flavor,en,hgss,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,oras,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,pt,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,rs,,Counters the foe’s special attack at double the power.,1
+move,243,flavor,en,sm,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,sv,,"A retaliatory attack that counters any special move, inflicting double the damage taken.",1
+move,243,flavor,en,sw,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,usum,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
+move,243,flavor,en,xy,,"A retaliation move that counters any special attack, inflicting double the damage taken.",1
 move,243,flavor,fr,bdsp,,Une riposte qui contre n’importe quelle capacité spéciale en infligeant le double des dégâts subis.,1
 move,243,flavor,fr,la,,Une riposte qui contre n’importe quelle capacité spéciale en infligeant le double des dégâts subis.,1
 move,243,flavor,fr,sv,,Une riposte qui contre n’importe quelle capacité spéciale en infligeant le double des dégâts subis.,1
@@ -28980,6 +29163,19 @@ move,247,name,ja,,,シャドーボール,1
 move,247,name,ko,,,섀도볼,1
 move,247,name,zh-Hans,,,暗影球,1
 move,247,name,zh-Hant,,,暗影球,1
+move,248,flavor,en,b2w2,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
+move,248,flavor,en,bw,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
+move,248,flavor,en,dp,,"Two turns after this move is used, the foe is attacked with a hunk of psychic energy.",1
+move,248,flavor,en,e,,Heightens inner power to strike 2 turns later.,1
+move,248,flavor,en,hgss,,"Two turns after this move is used, the foe is attacked with a hunk of psychic energy.",1
+move,248,flavor,en,oras,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
+move,248,flavor,en,pt,,"Two turns after this move is used, the foe is attacked with a hunk of psychic energy.",1
+move,248,flavor,en,rs,,Heightens inner power to strike 2 turns later.,1
+move,248,flavor,en,sm,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
+move,248,flavor,en,sv,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
+move,248,flavor,en,sw,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
+move,248,flavor,en,usum,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
+move,248,flavor,en,xy,,"Two turns after this move is used, a hunk of psychic energy attacks the target.",1
 move,248,flavor,fr,bdsp,,De l’énergie psychique vient frapper l’ennemi deux tours après l’utilisation de cette capacité.,1
 move,248,flavor,fr,la,,De l’énergie psychique vient frapper l’ennemi deux tours après l’utilisation de cette capacité.,1
 move,248,flavor,fr,sv,,De l’énergie psychique vient frapper la cible deux tours après l’utilisation de cette capacité.,1
@@ -29536,6 +29732,19 @@ move,270,name,ja,,,てだすけ,1
 move,270,name,ko,,,도우미,1
 move,270,name,zh-Hans,,,帮助,1
 move,270,name,zh-Hant,,,幫助,1
+move,271,flavor,en,b2w2,,The user catches the target off guard and swaps its held item with its own.,1
+move,271,flavor,en,bw,,The user catches the target off guard and swaps its held item with its own.,1
+move,271,flavor,en,dp,,The user catches the foe off guard and swaps the foe’s held item with its own.,1
+move,271,flavor,en,e,,Tricks the foe into trading held items.,1
+move,271,flavor,en,hgss,,The user catches the foe off guard and swaps the foe’s held item with its own.,1
+move,271,flavor,en,oras,,The user catches the target off guard and swaps its held item with its own.,1
+move,271,flavor,en,pt,,The user catches the foe off guard and swaps the foe’s held item with its own.,1
+move,271,flavor,en,rs,,Tricks the foe into trading held items.,1
+move,271,flavor,en,sm,,The user catches the target off guard and swaps its held item with its own.,1
+move,271,flavor,en,sv,,The user catches the target off guard and swaps the target’s held item with its own.,1
+move,271,flavor,en,sw,,The user catches the target off guard and swaps its held item with its own.,1
+move,271,flavor,en,usum,,The user catches the target off guard and swaps its held item with its own.,1
+move,271,flavor,en,xy,,The user catches the target off guard and swaps its held item with its own.,1
 move,271,flavor,fr,bdsp,,Le lanceur prend la cible au dépourvu et l’oblige à échanger son objet contre le sien.,1
 move,271,flavor,fr,la,,Le lanceur prend la cible au dépourvu et l’oblige à échanger son objet contre le sien.,1
 move,271,flavor,fr,sv,,Le lanceur prend la cible au dépourvu et l’oblige à échanger son objet contre le sien.,1
@@ -29550,6 +29759,19 @@ move,271,name,ja,,,トリック,1
 move,271,name,ko,,,트릭,1
 move,271,name,zh-Hans,,,戏法,1
 move,271,name,zh-Hant,,,戲法,1
+move,272,flavor,en,b2w2,,"The user mimics the target completely, copying the target’s natural Ability.",1
+move,272,flavor,en,bw,,"The user mimics the target completely, copying the target’s natural Ability.",1
+move,272,flavor,en,dp,,"The user mimics the foe completely, copying the foe’s natural ability.",1
+move,272,flavor,en,e,,Mimics the target and copies its special ability.,1
+move,272,flavor,en,hgss,,"The user mimics the foe completely, copying the foe’s natural ability.",1
+move,272,flavor,en,oras,,"The user mimics the target completely, copying the target’s natural Ability.",1
+move,272,flavor,en,pt,,"The user mimics the foe completely, copying the foe’s natural ability.",1
+move,272,flavor,en,rs,,Mimics the target and copies its special ability.,1
+move,272,flavor,en,sm,,"The user mimics the target completely, copying the target’s natural Ability.",1
+move,272,flavor,en,sv,,"The user mimics the target completely, copying the target’s Ability.",1
+move,272,flavor,en,sw,,"The user mimics the target completely, copying the target’s Ability.",1
+move,272,flavor,en,usum,,"The user mimics the target completely, copying the target’s natural Ability.",1
+move,272,flavor,en,xy,,"The user mimics the target completely, copying the target’s natural Ability.",1
 move,272,flavor,fr,bdsp,,Imite la cible et copie son talent.,1
 move,272,flavor,fr,la,,Imite la cible et copie son talent.,1
 move,272,flavor,fr,sv,,Imite la cible et copie son talent.,1
@@ -29664,6 +29886,18 @@ move,276,name,ja,,,ばかぢから,1
 move,276,name,ko,,,엄청난힘,1
 move,276,name,zh-Hans,,,蛮力,1
 move,276,name,zh-Hant,,,蠻力,1
+move,277,flavor,en,b2w2,,A barrier reflects back to the target moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,bw,,A barrier reflects back to the target moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,dp,,A barrier reflects back to the foe moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,e,,Reflects special effects back to the attacker.,1
+move,277,flavor,en,hgss,,A barrier reflects back to the foe moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,oras,,A barrier reflects back to the target moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,pt,,A barrier reflects back to the foe moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,rs,,Reflects special effects back to the attacker.,1
+move,277,flavor,en,sm,,A barrier reflects back to the target moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,sw,,Moves like Leech Seed and moves that inflict status conditions are blocked by a barrier and reflected back to the user of those moves.,1
+move,277,flavor,en,usum,,A barrier reflects back to the target moves like Leech Seed and moves that damage status.,1
+move,277,flavor,en,xy,,A barrier reflects back to the target moves like Leech Seed and moves that damage status.,1
 move,277,flavor,fr,bdsp,,Une barrière qui renvoie les capacités comme Vampigraine et celles affectant le statut et les stats.,1
 move,277,flavor,fr,sw,,Une barrière qui renvoie les capacités comme Vampigraine et celles affectant le statut et les stats.,1
 move,277,name,de,,,Magiemantel,1
@@ -29853,6 +30087,19 @@ move,284,name,ja,,,ふんか,1
 move,284,name,ko,,,분화,1
 move,284,name,zh-Hans,,,喷火,1
 move,284,name,zh-Hant,,,噴火,1
+move,285,flavor,en,b2w2,,The user employs its psychic power to exchange Abilities with the target.,1
+move,285,flavor,en,bw,,The user employs its psychic power to exchange Abilities with the target.,1
+move,285,flavor,en,dp,,The user employs its psychic power to exchange abilities with the foe.,1
+move,285,flavor,en,e,,The user swaps special abilities with the target.,1
+move,285,flavor,en,hgss,,The user employs its psychic power to exchange abilities with the foe.,1
+move,285,flavor,en,oras,,The user employs its psychic power to exchange Abilities with the target.,1
+move,285,flavor,en,pt,,The user employs its psychic power to exchange abilities with the foe.,1
+move,285,flavor,en,rs,,The user swaps special abilities with the target.,1
+move,285,flavor,en,sm,,The user employs its psychic power to exchange Abilities with the target.,1
+move,285,flavor,en,sv,,The user employs its psychic power to exchange Abilities with the target.,1
+move,285,flavor,en,sw,,The user employs its psychic power to exchange Abilities with the target.,1
+move,285,flavor,en,usum,,The user employs its psychic power to exchange Abilities with the target.,1
+move,285,flavor,en,xy,,The user employs its psychic power to exchange Abilities with the target.,1
 move,285,flavor,fr,bdsp,,Le lanceur utilise ses pouvoirs psychiques pour échanger son talent avec la cible.,1
 move,285,flavor,fr,la,,Le lanceur utilise ses pouvoirs psychiques pour échanger son talent avec la cible.,1
 move,285,flavor,fr,sv,,Le lanceur utilise ses pouvoirs psychiques pour échanger son talent avec la cible.,1
@@ -29867,6 +30114,17 @@ move,285,name,ja,,,スキルスワップ,1
 move,285,name,ko,,,스킬스왑,1
 move,285,name,zh-Hans,,,特性互换,1
 move,285,name,zh-Hant,,,特性互換,1
+move,286,flavor,en,b2w2,,"If the opponents know any move also known by the user, the opponents are prevented from using it.",1
+move,286,flavor,en,bw,,"If the opponents know any move also known by the user, the opponents are prevented from using it.",1
+move,286,flavor,en,dp,,"If the foe knows any move also known by the user, the foe is prevented from using it.",1
+move,286,flavor,en,e,,Prevents foes from using moves known by the user.,1
+move,286,flavor,en,hgss,,"If the foe knows any move also known by the user, the foe is prevented from using it.",1
+move,286,flavor,en,pt,,"If the foe knows any move also known by the user, the foe is prevented from using it.",1
+move,286,flavor,en,rs,,Prevents foes from using moves known by the user.,1
+move,286,flavor,en,sm,,"If opposing Pokémon know any move also known by the user, they are prevented from using it.",1
+move,286,flavor,en,sv,,"If opposing Pokémon know any move also known by the user, they are prevented from using it.",1
+move,286,flavor,en,sw,,"If opposing Pokémon know any move also known by the user, they are prevented from using it.",1
+move,286,flavor,en,usum,,"If opposing Pokémon know any move also known by the user, they are prevented from using it.",1
 move,286,flavor,fr,bdsp,,"Si l’ennemi et le lanceur ont des capacités en commun, l’ennemi ne pourra pas les utiliser.",1
 move,286,flavor,fr,la,,"Si l’ennemi et le lanceur ont des capacités en commun, l’ennemi ne pourra pas les utiliser.",1
 move,286,flavor,fr,sv,,"Si la cible et le lanceur ont des capacités en commun, la cible ne pourra pas les utiliser.",1
@@ -30056,6 +30314,17 @@ move,294,name,ja,,,ほたるび,1
 move,294,name,ko,,,반딧불,1
 move,294,name,zh-Hans,,,萤火,1
 move,294,name,zh-Hant,,,螢火,1
+move,295,flavor,en,b2w2,,The user lets loose a damaging burst of light. It may also reduce the target’s Sp. Def stat.,1
+move,295,flavor,en,bw,,The user lets loose a damaging burst of light. It may also reduce the target’s Sp. Def stat.,1
+move,295,flavor,en,dp,,The user looses a damaging burst of light. It may also reduce the target’s Sp. Def stat.,1
+move,295,flavor,en,e,,Attacks with a burst of light. May lower SP. DEF.,1
+move,295,flavor,en,hgss,,The user looses a damaging burst of light. It may also reduce the target’s Sp. Def stat.,1
+move,295,flavor,en,pt,,The user looses a damaging burst of light. It may also reduce the target’s Sp. Def stat.,1
+move,295,flavor,en,rs,,Attacks with a burst of light. May lower SP. DEF.,1
+move,295,flavor,en,sm,,The user lets loose a damaging burst of light. This may also lower the target’s Sp. Def stat.,1
+move,295,flavor,en,sv,,The user lets loose a damaging burst of light. This may also lower the target’s Sp. Def stat.,1
+move,295,flavor,en,sw,,The user lets loose a damaging burst of light. This may also lower the target’s Sp. Def stat.,1
+move,295,flavor,en,usum,,The user lets loose a damaging burst of light. This may also lower the target’s Sp. Def stat.,1
 move,295,flavor,fr,bdsp,,Le lanceur libère un éclair lumineux. Peut aussi baisser la Défense Spéciale de l’ennemi.,1
 move,295,flavor,fr,sw,,Le lanceur libère un éclair lumineux. Peut aussi baisser la Défense Spéciale de l’ennemi.,1
 move,295,name,de,,,Scheinwerfer,1
@@ -30068,6 +30337,17 @@ move,295,name,ja,,,ラスターパージ,1
 move,295,name,ko,,,러스터퍼지,1
 move,295,name,zh-Hans,,,洁净光芒,1
 move,295,name,zh-Hant,,,潔淨光芒,1
+move,296,flavor,en,b2w2,,A mistlike flurry of down envelops and damages the target. It may also lower the target’s Sp. Atk.,1
+move,296,flavor,en,bw,,A mistlike flurry of down envelops and damages the target. It may also lower the target’s Sp. Atk.,1
+move,296,flavor,en,dp,,A mistlike flurry of down envelops and damages the foe. It may also lower the target’s Sp. Atk.,1
+move,296,flavor,en,e,,Attacks with a flurry of down. May lower SP. ATK.,1
+move,296,flavor,en,hgss,,A mistlike flurry of down envelops and damages the foe. It may also lower the target’s Sp. Atk.,1
+move,296,flavor,en,pt,,A mistlike flurry of down envelops and damages the foe. It may also lower the target’s Sp. Atk.,1
+move,296,flavor,en,rs,,Attacks with a flurry of down. May lower SP. ATK.,1
+move,296,flavor,en,sm,,A mist-like flurry of down envelops and damages the target. This may also lower the target’s Sp. Atk stat.,1
+move,296,flavor,en,sv,,A mist-like flurry of down envelops and damages the target. This may also lower the target’s Sp. Atk stat.,1
+move,296,flavor,en,sw,,A mist-like flurry of down envelops and damages the target. This may also lower the target’s Sp. Atk stat.,1
+move,296,flavor,en,usum,,A mist-like flurry of down envelops and damages the target. This may also lower the target’s Sp. Atk stat.,1
 move,296,name,de,,,Nebelball,1
 move,296,name,en,,,Mist Ball,1
 move,296,name,es,,,Bola Neblina,1
@@ -30680,6 +30960,19 @@ move,321,name,ja,,,くすぐる,1
 move,321,name,ko,,,간지르기,1
 move,321,name,zh-Hans,,,挠痒,1
 move,321,name,zh-Hant,,,搔癢,1
+move,322,flavor,en,b2w2,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,bw,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,dp,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,e,,Raises DEFENSE and SP. DEF with a mystic power.,1
+move,322,flavor,en,hgss,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,oras,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,pt,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,rs,,Raises DEFENSE and SP. DEF with a mystic power.,1
+move,322,flavor,en,sm,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,sv,,The user absorbs a mystical power from space to boost its Defense and Sp. Def stats.,1
+move,322,flavor,en,sw,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,usum,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
+move,322,flavor,en,xy,,The user absorbs a mystical power from space to raise its Defense and Sp. Def stats.,1
 move,322,flavor,fr,bdsp,,Le lanceur absorbe un pouvoir mystique spatial qui augmente sa Défense et sa Défense Spéciale.,1
 move,322,flavor,fr,la,,Le lanceur absorbe un pouvoir mystique spatial qui augmente sa Défense et sa Défense Spéciale.,1
 move,322,flavor,fr,sv,,Le lanceur absorbe un pouvoir mystique spatial qui augmente sa Défense et sa Défense Spéciale.,1
@@ -30765,6 +31058,17 @@ move,325,name,ja,,,シャドーパンチ,1
 move,325,name,ko,,,섀도펀치,1
 move,325,name,zh-Hans,,,暗影拳,1
 move,325,name,zh-Hant,,,暗影拳,1
+move,326,flavor,en,b2w2,,"The user attacks with an odd, unseeable power. It may also make the target flinch.",1
+move,326,flavor,en,bw,,"The user attacks with an odd, unseeable power. It may also make the target flinch.",1
+move,326,flavor,en,dp,,"The user attacks with an odd, unseeable power. It may also make the foe flinch.",1
+move,326,flavor,en,e,,Attacks with a peculiar power. May cause flinching.,1
+move,326,flavor,en,hgss,,"The user attacks with an odd, unseeable power. It may also make the foe flinch.",1
+move,326,flavor,en,pt,,"The user attacks with an odd, unseeable power. It may also make the foe flinch.",1
+move,326,flavor,en,rs,,Attacks with a peculiar power. May cause flinching.,1
+move,326,flavor,en,sm,,"The user attacks with an odd, unseeable power. This may also make the target flinch.",1
+move,326,flavor,en,sv,,"The user attacks with an odd, unseeable power. This may also make the target flinch.",1
+move,326,flavor,en,sw,,"The user attacks with an odd, unseeable power. This may also make the target flinch.",1
+move,326,flavor,en,usum,,"The user attacks with an odd, unseeable power. This may also make the target flinch.",1
 move,326,flavor,fr,bdsp,,Le lanceur attaque avec un pouvoir étrange et invisible. Peut aussi apeurer l’ennemi.,1
 move,326,flavor,fr,la,,Le lanceur attaque avec un pouvoir étrange et invisible.,1
 move,326,flavor,fr,sv,,Le lanceur attaque avec un pouvoir étrange et invisible qui peut aussi apeurer la cible.,1
@@ -31292,6 +31596,19 @@ move,346,name,ja,,,みずあそび,1
 move,346,name,ko,,,물놀이,1
 move,346,name,zh-Hans,,,玩水,1
 move,346,name,zh-Hant,,,玩水,1
+move,347,flavor,en,b2w2,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,bw,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,dp,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,e,,Raises SP. ATK and SP. DEF by focusing the mind.,1
+move,347,flavor,en,hgss,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,oras,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,pt,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,rs,,Raises SP. ATK and SP. DEF by focusing the mind.,1
+move,347,flavor,en,sm,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,sv,,The user quietly focuses its mind and calms its spirit to boost its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,sw,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,usum,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
+move,347,flavor,en,xy,,The user quietly focuses its mind and calms its spirit to raise its Sp. Atk and Sp. Def stats.,1
 move,347,flavor,fr,bdsp,,Le lanceur se concentre et fait le vide dans son esprit pour augmenter son Attaque Spéciale et sa Défense Spéciale.,1
 move,347,flavor,fr,la,,Le lanceur fait le vide dans son esprit pour faire augmenter sa puissance offensive et défensive.,1
 move,347,flavor,fr,sv,,Le lanceur se concentre et fait le vide dans son esprit pour augmenter son Attaque Spéciale et sa Défense Spéciale.,1
@@ -31462,6 +31779,16 @@ move,353,name,ja,,,はめつのねがい,1
 move,353,name,ko,,,파멸의소원,1
 move,353,name,zh-Hans,,,破灭之愿,1
 move,353,name,zh-Hant,,,破滅之願,1
+move,354,flavor,en,b2w2,,The user attacks the target at full power. The attack’s recoil harshly reduces the user’s Sp. Atk stat.,1
+move,354,flavor,en,bw,,The user attacks the target at full power. The attack’s recoil harshly reduces the user’s Sp. Atk stat.,1
+move,354,flavor,en,dp,,The user attacks the foe at full power. The attack’s recoil sharply reduces the user’s Sp. Atk stat.,1
+move,354,flavor,en,e,,"Allows a full-power attack, but sharply lowers SP. ATK.",1
+move,354,flavor,en,hgss,,The user attacks the foe at full power. The attack’s recoil sharply reduces the user’s Sp. Atk stat.,1
+move,354,flavor,en,pt,,The user attacks the foe at full power. The attack’s recoil sharply reduces the user’s Sp. Atk stat.,1
+move,354,flavor,en,rs,,"Allows a full-power attack, but sharply lowers SP. ATK.",1
+move,354,flavor,en,sm,,The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.,1
+move,354,flavor,en,sv,,The user attacks the target with all its might. The recoil from this move harshly lowers the user’s Sp. Atk stat.,1
+move,354,flavor,en,usum,,The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.,1
 move,354,flavor,fr,bdsp,,Attaque l’ennemi à pleine puissance. Le contrecoup baisse beaucoup l’Attaque Spéciale du lanceur.,1
 move,354,flavor,fr,sv,,"Le lanceur attaque la cible à pleine puissance, mais le contrecoup baisse beaucoup l’Attaque Spéciale du lanceur.",1
 move,354,name,de,,,Psyschub,1
@@ -31499,6 +31826,17 @@ move,355,name,ja,,,はねやすめ,1
 move,355,name,ko,,,날개쉬기,1
 move,355,name,zh-Hans,,,羽栖,1
 move,355,name,zh-Hant,,,羽棲,1
+move,356,flavor,en,b2w2,,"Gravity is intensified for five turns, making moves involving flying unusable and negating Levitate.",1
+move,356,flavor,en,bw,,"Gravity is intensified for five turns, making moves involving flying unusable and negating Levitate.",1
+move,356,flavor,en,dp,,"Gravity is intensified for five turns, making moves involving flying unusable and negating Levitation.",1
+move,356,flavor,en,hgss,,"Gravity is intensified for five turns, making moves involving flying unusable and negating Levitation.",1
+move,356,flavor,en,oras,,"Gravity is intensified for five turns, making moves involving flying unusable and negating Levitate.",1
+move,356,flavor,en,pt,,"Gravity is intensified for five turns, making moves involving flying unusable and negating Levitation.",1
+move,356,flavor,en,sm,,Enables Flying-type Pokémon or Pokémon with the Levitate Ability to be hit by Ground-type moves. Flying moves can’t be used.,1
+move,356,flavor,en,sv,,Enables Flying types or Pokémon with the Levitate Ability to be hit by Ground-type moves for five turns. Moves that involve flying can’t be used.,1
+move,356,flavor,en,sw,,This move enables Flying-type Pokémon or Pokémon with the Levitate Ability to be hit by Ground-type moves. Moves that involve flying can’t be used.,1
+move,356,flavor,en,usum,,Enables Flying-type Pokémon or Pokémon with the Levitate Ability to be hit by Ground-type moves. Flying moves can’t be used.,1
+move,356,flavor,en,xy,,"Gravity is intensified for five turns, making moves involving flying unusable and negating Levitate.",1
 move,356,flavor,fr,bdsp,,"Pendant cinq tours, les Pokémon Vol ou qui ont Lévitation deviennent sensibles aux capacités Sol, et les capacités volantes deviennent inutilisables.",1
 move,356,flavor,fr,la,,"Pendant cinq tours, les Pokémon Vol ou qui ont Lévitation deviennent sensibles aux capacités Sol, et les capacités volantes deviennent inutilisables.",1
 move,356,flavor,fr,sv,,"Pendant cinq tours, les Pokémon Vol ou qui ont Lévitation deviennent sensibles aux capacités Sol, et les capacités volantes deviennent inutilisables.",1
@@ -31513,6 +31851,13 @@ move,356,name,ja,,,じゅうりょく,1
 move,356,name,ko,,,중력,1
 move,356,name,zh-Hans,,,重力,1
 move,356,name,zh-Hant,,,重力,1
+move,357,flavor,en,b2w2,,Enables a Dark-type target to be hit by Psychic-type attacks. It also enables an evasive target to be hit.,1
+move,357,flavor,en,bw,,Enables a Dark-type target to be hit by Psychic-type attacks. It also enables an evasive target to be hit.,1
+move,357,flavor,en,hgss,,Enables the user to hit a Dark type with any type of move. It also enables the user to hit an evasive foe.,1
+move,357,flavor,en,pt,,Enables the user to hit a Dark type with any type of move. It also enables the user to hit an evasive foe.,1
+move,357,flavor,en,sm,,Enables a Dark-type target to be hit by Psychic-type attacks. This also enables an evasive target to be hit.,1
+move,357,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,357,flavor,en,usum,,Enables a Dark-type target to be hit by Psychic-type attacks. This also enables an evasive target to be hit.,1
 move,357,name,de,,,Wunderauge,1
 move,357,name,en,,,Miracle Eye,1
 move,357,name,es,,,Gran Ojo,1
@@ -31581,6 +31926,15 @@ move,360,name,ja,,,ジャイロボール,1
 move,360,name,ko,,,자이로볼,1
 move,360,name,zh-Hans,,,陀螺球,1
 move,360,name,zh-Hant,,,陀螺球,1
+move,361,flavor,en,b2w2,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status cured.",1
+move,361,flavor,en,bw,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status cured.",1
+move,361,flavor,en,dp,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status cured.",1
+move,361,flavor,en,hgss,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status cured.",1
+move,361,flavor,en,pt,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status cured.",1
+move,361,flavor,en,sm,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status conditions cured.",1
+move,361,flavor,en,sv,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status conditions cured.",1
+move,361,flavor,en,sw,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status conditions cured.",1
+move,361,flavor,en,usum,,"The user faints. In return, the Pokémon taking its place will have its HP restored and status conditions cured.",1
 move,361,flavor,fr,bdsp,,Le lanceur tombe K.O. pour soigner les PV et le statut du Pokémon qui passe après lui.,1
 move,361,flavor,fr,la,,Le lanceur tombe K.O. pour soigner les PV et le statut du Pokémon qui passe après lui.,1
 move,361,flavor,fr,sv,,Le lanceur tombe K.O. pour soigner les altérations de statut et les PV du Pokémon qui viendra le remplacer sur le terrain.,1
@@ -31880,6 +32234,14 @@ move,374,name,ja,,,なげつける,1
 move,374,name,ko,,,내던지기,1
 move,374,name,zh-Hans,,,投掷,1
 move,374,name,zh-Hant,,,投擲,1
+move,375,flavor,en,b2w2,,"Using its psychic power of suggestion, the user transfers its status problems to the target.",1
+move,375,flavor,en,bw,,"Using its psychic power of suggestion, the user transfers its status problems to the target.",1
+move,375,flavor,en,dp,,"Using its psychic power of suggestion, the user transfers its status problems to the target.",1
+move,375,flavor,en,hgss,,"Using its psychic power of suggestion, the user transfers its status problems to the target.",1
+move,375,flavor,en,pt,,"Using its psychic power of suggestion, the user transfers its status problems to the target.",1
+move,375,flavor,en,sm,,"Using its psychic power of suggestion, the user transfers its status conditions to the target.",1
+move,375,flavor,en,sw,,"Using its psychic power of suggestion, the user transfers its status conditions to the target.",1
+move,375,flavor,en,usum,,"Using its psychic power of suggestion, the user transfers its status conditions to the target.",1
 move,375,flavor,fr,bdsp,,Le lanceur transfère ses altérations de statut à l’ennemi grâce à son pouvoir de suggestion.,1
 move,375,flavor,fr,sw,,Le lanceur transfère ses problèmes de statut à l’ennemi grâce à son pouvoir de suggestion.,1
 move,375,name,de,,,Psybann,1
@@ -31910,6 +32272,16 @@ move,376,name,ja,,,きりふだ,1
 move,376,name,ko,,,마지막수단,1
 move,376,name,zh-Hans,,,王牌,1
 move,376,name,zh-Hant,,,王牌,1
+move,377,flavor,en,b2w2,,"For five turns, the user prevents the opposing team from using any moves, Abilities, or held items that recover HP.",1
+move,377,flavor,en,bw,,"For five turns, the user prevents the opposing team from using any moves, Abilities, or held items that recover HP.",1
+move,377,flavor,en,dp,,The user prevents the foe from using any HP-recovery moves for five turns.,1
+move,377,flavor,en,hgss,,The user prevents the foe from using any HP-recovery moves for five turns.,1
+move,377,flavor,en,oras,,"For five turns, the user prevents the opposing team from using any moves, Abilities, or held items that recover HP.",1
+move,377,flavor,en,pt,,The user prevents the foe from using any HP-recovery moves for five turns.,1
+move,377,flavor,en,sm,,"For five turns, the user prevents the opposing team from using any moves, Abilities, or held items that recover HP.",1
+move,377,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,377,flavor,en,usum,,"For five turns, the user prevents the opposing team from using any moves, Abilities, or held items that recover HP.",1
+move,377,flavor,en,xy,,"For five turns, the user prevents the opposing team from using any moves, Abilities, or held items that recover HP.",1
 move,377,flavor,fr,za,,Le lanceur empêche la cible de récupérer des PV à l’aide de capacités ou d’objets pendant un certain temps.,1
 move,377,name,de,,,Heilblockade,1
 move,377,name,en,,,Heal Block,1
@@ -31939,6 +32311,17 @@ move,378,name,ja,,,しぼりとる,1
 move,378,name,ko,,,쥐어짜기,1
 move,378,name,zh-Hans,,,绞紧,1
 move,378,name,zh-Hant,,,絞緊,1
+move,379,flavor,en,b2w2,,The user employs its psychic power to switch its Attack with its Defense stat.,1
+move,379,flavor,en,bw,,The user employs its psychic power to switch its Attack with its Defense stat.,1
+move,379,flavor,en,dp,,The user employs its psychic power to switch its Attack with its Defense stat.,1
+move,379,flavor,en,hgss,,The user employs its psychic power to switch its Attack with its Defense stat.,1
+move,379,flavor,en,oras,,The user employs its psychic power to switch its Attack with its Defense stat.,1
+move,379,flavor,en,pt,,The user employs its psychic power to switch its Attack with its Defense stat.,1
+move,379,flavor,en,sm,,The user employs its psychic power to switch its Attack stat with its Defense stat.,1
+move,379,flavor,en,sv,,The user employs its psychic power to switch its Attack stat with its Defense stat.,1
+move,379,flavor,en,sw,,The user employs its psychic power to switch its Attack stat with its Defense stat.,1
+move,379,flavor,en,usum,,The user employs its psychic power to switch its Attack stat with its Defense stat.,1
+move,379,flavor,en,xy,,The user employs its psychic power to switch its Attack with its Defense stat.,1
 move,379,flavor,fr,bdsp,,Le lanceur utilise ses pouvoirs psychiques pour échanger sa Défense et son Attaque.,1
 move,379,flavor,fr,la,,Le lanceur utilise ses pouvoirs psychiques pour échanger sa Défense et son Attaque.,1
 move,379,flavor,fr,sv,,Le lanceur utilise ses pouvoirs psychiques pour échanger sa Défense et son Attaque.,1
@@ -32041,6 +32424,15 @@ move,383,name,ja,,,まねっこ,1
 move,383,name,ko,,,흉내쟁이,1
 move,383,name,zh-Hans,,,仿效,1
 move,383,name,zh-Hant,,,仿效,1
+move,384,flavor,en,b2w2,,The user employs its psychic power to switch changes to its Attack and Sp. Atk with the target.,1
+move,384,flavor,en,bw,,The user employs its psychic power to switch changes to its Attack and Sp. Atk with the target.,1
+move,384,flavor,en,dp,,The user employs its psychic power to switch changes to its Attack and Sp. Atk with the foe.,1
+move,384,flavor,en,hgss,,The user employs its psychic power to switch changes to its Attack and Sp. Atk with the foe.,1
+move,384,flavor,en,pt,,The user employs its psychic power to switch changes to its Attack and Sp. Atk with the foe.,1
+move,384,flavor,en,sm,,The user employs its psychic power to switch changes to its Attack and Sp. Atk stats with the target.,1
+move,384,flavor,en,sv,,The user employs its psychic power to switch changes to its Attack and Sp. Atk stats with the target.,1
+move,384,flavor,en,sw,,The user employs its psychic power to switch changes to its Attack and Sp. Atk stats with the target.,1
+move,384,flavor,en,usum,,The user employs its psychic power to switch changes to its Attack and Sp. Atk stats with the target.,1
 move,384,flavor,fr,bdsp,,Pouvoir qui échange les modifications de l’Attaque Spéciale et de l’Attaque du lanceur avec la cible.,1
 move,384,flavor,fr,la,,Pouvoir qui échange les modifications de l’Attaque Spéciale et de l’Attaque du lanceur avec la cible.,1
 move,384,flavor,fr,sv,,Le lanceur utilise un pouvoir psychique qui échange les changements de son Attaque et de son Attaque Spéciale avec celles de la cible.,1
@@ -32055,6 +32447,15 @@ move,384,name,ja,,,パワースワップ,1
 move,384,name,ko,,,파워스왑,1
 move,384,name,zh-Hans,,,力量互换,1
 move,384,name,zh-Hant,,,力量互換,1
+move,385,flavor,en,b2w2,,The user employs its psychic power to switch changes to its Defense and Sp. Def with the target.,1
+move,385,flavor,en,bw,,The user employs its psychic power to switch changes to its Defense and Sp. Def with the target.,1
+move,385,flavor,en,dp,,The user employs its psychic power to switch changes to its Defense and Sp. Def with the foe.,1
+move,385,flavor,en,hgss,,The user employs its psychic power to switch changes to its Defense and Sp. Def with the foe.,1
+move,385,flavor,en,pt,,The user employs its psychic power to switch changes to its Defense and Sp. Def with the foe.,1
+move,385,flavor,en,sm,,The user employs its psychic power to switch changes to its Defense and Sp. Def stats with the target.,1
+move,385,flavor,en,sv,,The user employs its psychic power to switch changes to its Defense and Sp. Def stats with the target.,1
+move,385,flavor,en,sw,,The user employs its psychic power to switch changes to its Defense and Sp. Def stats with the target.,1
+move,385,flavor,en,usum,,The user employs its psychic power to switch changes to its Defense and Sp. Def stats with the target.,1
 move,385,flavor,fr,bdsp,,Pouvoir qui échange les modifications de la Défense Spéciale et de la Défense avec la cible.,1
 move,385,flavor,fr,la,,Pouvoir qui échange les modifications de la Défense Spéciale et de la Défense avec la cible.,1
 move,385,flavor,fr,sv,,Le lanceur utilise un pouvoir psychique qui échange les changements de sa Défense et de sa Défense Spéciale avec celles de la cible.,1
@@ -32181,6 +32582,16 @@ move,390,name,ja,,,どくびし,1
 move,390,name,ko,,,독압정,1
 move,390,name,zh-Hans,,,毒菱,1
 move,390,name,zh-Hant,,,毒菱,1
+move,391,flavor,en,b2w2,,The user employs its psychic power to switch stat changes with the target.,1
+move,391,flavor,en,bw,,The user employs its psychic power to switch stat changes with the target.,1
+move,391,flavor,en,dp,,The user employs its psychic power to switch stat changes with the foe.,1
+move,391,flavor,en,hgss,,The user employs its psychic power to switch stat changes with the foe.,1
+move,391,flavor,en,oras,,The user employs its psychic power to switch stat changes with the target.,1
+move,391,flavor,en,pt,,The user employs its psychic power to switch stat changes with the foe.,1
+move,391,flavor,en,sm,,The user employs its psychic power to switch stat changes with the target.,1
+move,391,flavor,en,sv,,The user employs its psychic power to switch stat changes with the target.,1
+move,391,flavor,en,usum,,The user employs its psychic power to switch stat changes with the target.,1
+move,391,flavor,en,xy,,The user employs its psychic power to switch stat changes with the target.,1
 move,391,flavor,fr,bdsp,,Le lanceur utilise un pouvoir psychique pour échanger ses changements de stats avec la cible.,1
 move,391,flavor,fr,sv,,Le lanceur utilise un pouvoir psychique pour échanger ses changements de stats avec la cible.,1
 move,391,name,de,,,Statustausch,1
@@ -33029,6 +33440,17 @@ move,426,name,ja,,,どろばくだん,1
 move,426,name,ko,,,진흙폭탄,1
 move,426,name,zh-Hans,,,泥巴炸弹,1
 move,426,name,zh-Hant,,,泥巴炸彈,1
+move,427,flavor,en,b2w2,,The user tears at the target with blades formed by psychic power. Critical hits land more easily.,1
+move,427,flavor,en,bw,,The user tears at the target with blades formed by psychic power. Critical hits land more easily.,1
+move,427,flavor,en,dp,,The user tears at the foe with blades formed by psychic power. It has a high critical-hit ratio.,1
+move,427,flavor,en,hgss,,The user tears at the foe with blades formed by psychic power. It has a high critical-hit ratio.,1
+move,427,flavor,en,oras,,The user tears at the target with blades formed by psychic power. Critical hits land more easily.,1
+move,427,flavor,en,pt,,The user tears at the foe with blades formed by psychic power. It has a high critical-hit ratio.,1
+move,427,flavor,en,sm,,The user tears at the target with blades formed by psychic power. Critical hits land more easily.,1
+move,427,flavor,en,sv,,The user tears at the target with blades formed by psychic power. This move has a heightened chance of landing a critical hit.,1
+move,427,flavor,en,sw,,The user tears at the target with blades formed by psychic power. Critical hits land more easily.,1
+move,427,flavor,en,usum,,The user tears at the target with blades formed by psychic power. Critical hits land more easily.,1
+move,427,flavor,en,xy,,The user tears at the target with blades formed by psychic power. Critical hits land more easily.,1
 move,427,flavor,fr,bdsp,,Le lanceur entaille l’ennemi grâce à des lames faites d’énergie psychique. Taux de critiques élevé.,1
 move,427,flavor,fr,la,,Le lanceur entaille l’ennemi grâce à des lames faites d’énergie psychique. Taux de critiques élevé.,1
 move,427,flavor,fr,sv,,Le lanceur entaille la cible grâce à des lames faites d’énergie psychique. Taux de critiques élevé.,1
@@ -33044,6 +33466,15 @@ move,427,name,ja,,,サイコカッター,1
 move,427,name,ko,,,사이코커터,1
 move,427,name,zh-Hans,,,精神利刃,1
 move,427,name,zh-Hant,,,精神利刃,1
+move,428,flavor,en,b2w2,,The user focuses its willpower to its head and attacks the target. It may also make the target flinch.,1
+move,428,flavor,en,bw,,The user focuses its willpower to its head and attacks the target. It may also make the target flinch.,1
+move,428,flavor,en,dp,,The user focuses its willpower to its head and rams the foe. It may also make the target flinch.,1
+move,428,flavor,en,hgss,,The user focuses its willpower to its head and rams the foe. It may also make the target flinch.,1
+move,428,flavor,en,pt,,The user focuses its willpower to its head and rams the foe. It may also make the target flinch.,1
+move,428,flavor,en,sm,,The user focuses its willpower to its head and attacks the target. This may also make the target flinch.,1
+move,428,flavor,en,sv,,The user focuses its willpower to its head and attacks the target. This may also make the target flinch.,1
+move,428,flavor,en,sw,,The user focuses its willpower to its head and attacks the target. This may also make the target flinch.,1
+move,428,flavor,en,usum,,The user focuses its willpower to its head and attacks the target. This may also make the target flinch.,1
 move,428,name,de,,,Zen-Kopfstoß,1
 move,428,name,en,,,Zen Headbutt,1
 move,428,name,es,,,Cabezazo Zen,1
@@ -33135,6 +33566,17 @@ move,432,name,ja,,,きりばらい,1
 move,432,name,ko,,,안개제거,1
 move,432,name,zh-Hans,,,清除浓雾,1
 move,432,name,zh-Hant,,,清除濃霧,1
+move,433,flavor,en,b2w2,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,bw,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,dp,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,hgss,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,oras,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,pt,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,sm,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,sv,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,sw,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,usum,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
+move,433,flavor,en,xy,,The user creates a bizarre area in which slower Pokémon get to move first for five turns.,1
 move,433,flavor,fr,bdsp,,Le lanceur crée une zone mystérieuse où les Pokémon les plus lents frappent en priorité pendant cinq tours.,1
 move,433,flavor,fr,la,,Le lanceur crée une zone mystérieuse où les Pokémon les plus lents frappent en priorité pendant cinq tours.,1
 move,433,flavor,fr,sv,,Le lanceur crée une zone mystérieuse où les Pokémon les plus lents frappent en priorité pendant cinq tours.,1
@@ -33765,6 +34207,17 @@ move,460,name,ja,,,あくうせつだん,1
 move,460,name,ko,,,공간절단,1
 move,460,name,zh-Hans,,,亚空裂斩,1
 move,460,name,zh-Hant,,,亞空裂斬,1
+move,461,flavor,en,b2w2,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,bw,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,dp,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,hgss,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,oras,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,pt,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,sm,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,sv,,"The user faints. In return, the Pokémon taking its place will have its HP and PP restored and its status conditions cured.",1
+move,461,flavor,en,sw,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,usum,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
+move,461,flavor,en,xy,,"The user faints. In return, the Pokémon taking its place will have its status and HP fully restored.",1
 move,461,flavor,fr,bdsp,,Le lanceur tombe K.O. pour soigner le statut et les PV du Pokémon qui prendra sa place au combat.,1
 move,461,flavor,fr,la,,Le lanceur tombe K.O. pour soigner le statut et les PV du Pokémon qui prendra sa place au combat.,1
 move,461,flavor,fr,sv,,Le lanceur tombe K.O. pour soigner totalement le Pokémon qui prendra sa place au combat.,1
@@ -33957,6 +34410,12 @@ move,469,name,ja,,,ワイドガード,1
 move,469,name,ko,,,와이드가드,1
 move,469,name,zh-Hans,,,广域防守,1
 move,469,name,zh-Hant,,,廣域防守,1
+move,470,flavor,en,b2w2,,The user employs its psychic power to average its Defense and Sp. Def stats with those of its target’s.,1
+move,470,flavor,en,bw,,The user employs its psychic power to average its Defense and Sp. Def stats with those of its target’s.,1
+move,470,flavor,en,sm,,The user employs its psychic power to average its Defense and Sp. Def stats with those of the target.,1
+move,470,flavor,en,sv,,The user employs its psychic power to average its Defense and Sp. Def stats with those of the target.,1
+move,470,flavor,en,sw,,The user employs its psychic power to average its Defense and Sp. Def stats with those of the target.,1
+move,470,flavor,en,usum,,The user employs its psychic power to average its Defense and Sp. Def stats with those of the target.,1
 move,470,flavor,fr,bdsp,,Additionne la Défense et la Défense Spéciale du lanceur et de sa cible et les redistribue équitablement entre les deux.,1
 move,470,flavor,fr,la,,Additionne la Défense et la Défense Spéciale du lanceur et de sa cible et les redistribue équitablement entre les deux.,1
 move,470,flavor,fr,sv,,Additionne la Défense et la Défense Spéciale du lanceur et de sa cible et les redistribue équitablement entre les deux.,1
@@ -33971,6 +34430,12 @@ move,470,name,ja,,,ガードシェア,1
 move,470,name,ko,,,가드셰어,1
 move,470,name,zh-Hans,,,防守平分,1
 move,470,name,zh-Hant,,,防守平分,1
+move,471,flavor,en,b2w2,,The user employs its psychic power to average its Attack and Sp. Atk stats with those of the target’s.,1
+move,471,flavor,en,bw,,The user employs its psychic power to average its Attack and Sp. Atk stats with those of the target’s.,1
+move,471,flavor,en,sm,,The user employs its psychic power to average its Attack and Sp. Atk stats with those of the target.,1
+move,471,flavor,en,sv,,The user employs its psychic power to average its Attack and Sp. Atk stats with those of the target.,1
+move,471,flavor,en,sw,,The user employs its psychic power to average its Attack and Sp. Atk stats with those of the target.,1
+move,471,flavor,en,usum,,The user employs its psychic power to average its Attack and Sp. Atk stats with those of the target.,1
 move,471,flavor,fr,bdsp,,Additionne l’Attaque Spéciale et l’Attaque du lanceur et de sa cible et les redistribue équitablement entre les deux.,1
 move,471,flavor,fr,la,,Additionne l’Attaque Spéciale et l’Attaque du lanceur et de sa cible et les redistribue équitablement entre les deux.,1
 move,471,flavor,fr,sv,,Additionne l’Attaque Spéciale et l’Attaque du lanceur et de sa cible et les redistribue équitablement entre les deux.,1
@@ -33985,6 +34450,14 @@ move,471,name,ja,,,パワーシェア,1
 move,471,name,ko,,,파워셰어,1
 move,471,name,zh-Hans,,,力量平分,1
 move,471,name,zh-Hant,,,力量平分,1
+move,472,flavor,en,b2w2,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
+move,472,flavor,en,bw,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
+move,472,flavor,en,oras,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
+move,472,flavor,en,sm,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
+move,472,flavor,en,sv,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
+move,472,flavor,en,sw,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
+move,472,flavor,en,usum,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
+move,472,flavor,en,xy,,The user creates a bizarre area in which Pokémon’s Defense and Sp. Def stats are swapped for five turns.,1
 move,472,flavor,fr,bdsp,,Le lanceur crée une zone mystérieuse où la Défense et la Défense Spéciale de tous les Pokémon sont inversées pendant cinq tours.,1
 move,472,flavor,fr,la,,Le lanceur crée une zone mystérieuse où la Défense et la Défense Spéciale de tous les Pokémon sont inversées pendant cinq tours.,1
 move,472,flavor,fr,sv,,Le lanceur crée une zone mystérieuse où la Défense et la Défense Spéciale de tous les Pokémon sont inversées pendant cinq tours.,1
@@ -33999,6 +34472,14 @@ move,472,name,ja,,,ワンダールーム,1
 move,472,name,ko,,,원더룸,1
 move,472,name,zh-Hans,,,奇妙空间,1
 move,472,name,zh-Hant,,,奇妙空間,1
+move,473,flavor,en,b2w2,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,473,flavor,en,bw,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,473,flavor,en,oras,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,473,flavor,en,sm,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,473,flavor,en,sv,,The user materializes an odd psychic wave to attack the target. This move deals physical damage.,1
+move,473,flavor,en,sw,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,473,flavor,en,usum,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,473,flavor,en,xy,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
 move,473,flavor,fr,bdsp,,Le lanceur matérialise des ondes mystérieuses qu’il projette sur l’ennemi. Inflige des dégâts physiques.,1
 move,473,flavor,fr,la,,Le lanceur matérialise des ondes mystérieuses qu’il projette sur l’ennemi. Inflige des dégâts physiques.,1
 move,473,flavor,fr,sv,,"Le lanceur matérialise des ondes mystérieuses qu’il projette sur la cible, ce qui inflige des dégâts physiques à celle-ci.",1
@@ -34075,6 +34556,13 @@ move,476,name,ja,,,いかりのこな,1
 move,476,name,ko,,,분노가루,1
 move,476,name,zh-Hans,,,愤怒粉,1
 move,476,name,zh-Hant,,,憤怒粉,1
+move,477,flavor,en,b2w2,,The user makes the target float with its psychic power. The target is easier to hit for three turns.,1
+move,477,flavor,en,bw,,The user makes the target float with its psychic power. The target is easier to hit for three turns.,1
+move,477,flavor,en,oras,,The user makes the target float with its psychic power. The target is easier to hit for three turns.,1
+move,477,flavor,en,sm,,The user makes the target float with its psychic power. The target is easier to hit for three turns.,1
+move,477,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,477,flavor,en,usum,,The user makes the target float with its psychic power. The target is easier to hit for three turns.,1
+move,477,flavor,en,xy,,The user makes the target float with its psychic power. The target is easier to hit for three turns.,1
 move,477,name,de,,,Telekinese,1
 move,477,name,en,,,Telekinesis,1
 move,477,name,es,,,Telequinesis,1
@@ -34085,6 +34573,14 @@ move,477,name,ja,,,テレキネシス,1
 move,477,name,ko,,,텔레키네시스,1
 move,477,name,zh-Hans,,,意念移物,1
 move,477,name,zh-Hant,,,意念移物,1
+move,478,flavor,en,b2w2,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
+move,478,flavor,en,bw,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
+move,478,flavor,en,oras,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
+move,478,flavor,en,sm,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
+move,478,flavor,en,sv,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
+move,478,flavor,en,sw,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
+move,478,flavor,en,usum,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
+move,478,flavor,en,xy,,The user creates a bizarre area in which Pokémon’s held items lose their effects for five turns.,1
 move,478,flavor,fr,bdsp,,Le lanceur crée une zone mystérieuse où les objets tenus par tous les Pokémon n’ont plus aucun effet pendant cinq tours.,1
 move,478,flavor,fr,la,,Le lanceur crée une zone mystérieuse où les objets tenus par tous les Pokémon n’ont plus aucun effet pendant cinq tours.,1
 move,478,flavor,fr,sv,,Le lanceur crée une zone mystérieuse où les objets tenus par tous les Pokémon n’ont plus aucun effet pendant cinq tours.,1
@@ -34216,6 +34712,13 @@ move,484,name,ja,,,ヘビーボンバー,1
 move,484,name,ko,,,헤비봄버,1
 move,484,name,zh-Hans,,,重磅冲撞,1
 move,484,name,zh-Hant,,,重磅衝撞,1
+move,485,flavor,en,b2w2,,"Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it.",1
+move,485,flavor,en,bw,,"Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it.",1
+move,485,flavor,en,oras,,"Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it.",1
+move,485,flavor,en,sm,,"Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it.",1
+move,485,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,485,flavor,en,usum,,"Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it.",1
+move,485,flavor,en,xy,,"Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it.",1
 move,485,name,de,,,Synchrolärm,1
 move,485,name,en,,,Synchronoise,1
 move,485,name,es,,,Sincrorruido,1
@@ -34518,6 +35021,12 @@ move,499,name,ja,,,クリアスモッグ,1
 move,499,name,ko,,,클리어스모그,1
 move,499,name,zh-Hans,,,清除之烟,1
 move,499,name,zh-Hant,,,清除之煙,1
+move,500,flavor,en,b2w2,,"The user attacks the target with stored power. The more the user’s stats are raised, the greater the damage.",1
+move,500,flavor,en,bw,,"The user attacks the target with stored power. The more the user’s stats are raised, the greater the damage.",1
+move,500,flavor,en,sm,,"The user attacks the target with stored power. The more the user’s stats are raised, the greater the move’s power.",1
+move,500,flavor,en,sv,,"The user attacks the target with stored power. The more the user’s stats are boosted, the greater the move’s power.",1
+move,500,flavor,en,sw,,"The user attacks the target with stored power. The more the user’s stats are raised, the greater the move’s power.",1
+move,500,flavor,en,usum,,"The user attacks the target with stored power. The more the user’s stats are raised, the greater the move’s power.",1
 move,500,flavor,fr,bdsp,,"Le lanceur attaque l’ennemi avec une force accumulée. Plus les stats du lanceur sont augmentées, plus le coup est efficace.",1
 move,500,flavor,fr,la,,"Le lanceur attaque l’ennemi avec une force accumulée. Plus les stats du lanceur sont augmentées, plus le coup est efficace.",1
 move,500,flavor,fr,sv,,"Le lanceur attaque la cible avec une force cumulée. Plus les stats du lanceur sont augmentées, plus la puissance de cette capacité augmente.",1
@@ -34552,6 +35061,12 @@ move,501,name,ja,,,ファストガード,1
 move,501,name,ko,,,패스트가드,1
 move,501,name,zh-Hans,,,快速防守,1
 move,501,name,zh-Hant,,,快速防守,1
+move,502,flavor,en,b2w2,,The user teleports using a strange power and switches its place with one of its allies.,1
+move,502,flavor,en,bw,,The user teleports using a strange power and switches its place with one of its allies.,1
+move,502,flavor,en,sm,,The user teleports using a strange power and switches places with one of its allies.,1
+move,502,flavor,en,sv,,The user teleports using a strange power and switches places with one of its allies. This move’s chance of failing rises if it is used in succession.,1
+move,502,flavor,en,sw,,The user teleports using a strange power and switches places with one of its allies.,1
+move,502,flavor,en,usum,,The user teleports using a strange power and switches places with one of its allies.,1
 move,502,flavor,fr,bdsp,,Le lanceur se téléporte à l’aide d’un pouvoir mystérieux. Il échange sa place avec celle d’un allié sur le terrain.,1
 move,502,flavor,fr,la,,Le lanceur se téléporte à l’aide d’un pouvoir mystérieux. Il échange sa place avec celle d’un allié sur le terrain.,1
 move,502,flavor,fr,sv,,Le lanceur se téléporte à l’aide d’un pouvoir mystérieux. Il échange sa place avec celle d’un allié sur le terrain. Peut échouer si utilisée plusieurs fois de suite.,1
@@ -34607,6 +35122,14 @@ move,504,name,ja,,,からをやぶる,1
 move,504,name,ko,,,껍질깨기,1
 move,504,name,zh-Hans,,,破壳,1
 move,504,name,zh-Hant,,,破殼,1
+move,505,flavor,en,b2w2,,The user emits a healing pulse which restores the target’s HP by up to half of its max HP.,1
+move,505,flavor,en,bw,,The user emits a healing pulse which restores the target’s HP by up to half of its max HP.,1
+move,505,flavor,en,oras,,The user emits a healing pulse which restores the target’s HP by up to half of its max HP.,1
+move,505,flavor,en,sm,,The user emits a healing pulse that restores the target’s HP by up to half of its max HP.,1
+move,505,flavor,en,sv,,The user emits a healing pulse that restores the target’s HP by up to half its max HP.,1
+move,505,flavor,en,sw,,The user emits a healing pulse that restores the target’s HP by up to half of its max HP.,1
+move,505,flavor,en,usum,,The user emits a healing pulse that restores the target’s HP by up to half of its max HP.,1
+move,505,flavor,en,xy,,The user emits a healing pulse which restores the target’s HP by up to half of its max HP.,1
 move,505,flavor,fr,bdsp,,Une aura de bien-être fait récupérer la moitié de ses PV max à la cible.,1
 move,505,flavor,fr,la,,Une aura de bien-être fait récupérer la moitié de ses PV max à la cible.,1
 move,505,flavor,fr,sv,,Le lanceur projette une aura de bien-être qui fait récupérer la moitié de ses PV max à la cible.,1
@@ -35116,6 +35639,11 @@ move,530,name,ja,,,ダブルチョップ,1
 move,530,name,ko,,,더블촙,1
 move,530,name,zh-Hans,,,二连劈,1
 move,530,name,zh-Hant,,,二連劈,1
+move,531,flavor,en,b2w2,,The user unleashes a vicious blow after its cute act makes the target less wary. It may also make the target flinch.,1
+move,531,flavor,en,bw,,The user unleashes a vicious blow after its cute act makes the target less wary. It may also make the target flinch.,1
+move,531,flavor,en,sm,,The user unleashes a vicious blow after its cute act makes the target less wary. This may also make the target flinch.,1
+move,531,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,531,flavor,en,usum,,The user unleashes a vicious blow after its cute act makes the target less wary. This may also make the target flinch.,1
 move,531,name,de,,,Herzstempel,1
 move,531,name,en,,,Heart Stamp,1
 move,531,name,es,,,Arrumaco,1
@@ -35280,6 +35808,14 @@ move,539,name,ja,,,ナイトバースト,1
 move,539,name,ko,,,나이트버스트,1
 move,539,name,zh-Hans,,,暗黑爆破,1
 move,539,name,zh-Hant,,,暗黑爆破,1
+move,540,flavor,en,b2w2,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,540,flavor,en,bw,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,540,flavor,en,oras,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,540,flavor,en,sm,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,540,flavor,en,sv,,The user materializes an odd psychic wave to attack the target. This move deals physical damage.,1
+move,540,flavor,en,sw,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,540,flavor,en,usum,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
+move,540,flavor,en,xy,,The user materializes an odd psychic wave to attack the target. This attack does physical damage.,1
 move,540,flavor,fr,bdsp,,Le lanceur matérialise des ondes mystérieuses qu’il projette sur l’ennemi. Inflige des dégâts physiques.,1
 move,540,flavor,fr,la,,Le lanceur matérialise des ondes mystérieuses qu’il projette sur l’ennemi. Inflige des dégâts physiques.,1
 move,540,flavor,fr,sv,,"Le lanceur matérialise des ondes mystérieuses qu’il projette sur la cible, ce qui inflige des dégâts physiques à celle-ci.",1
@@ -36247,6 +36783,12 @@ move,592,name,ja,,,スチームバースト,1
 move,592,name,ko,,,스팀버스트,1
 move,592,name,zh-Hans,,,蒸汽爆炸,1
 move,592,name,zh-Hant,,,蒸汽爆炸,1
+move,593,flavor,en,oras,,"Using a hyperspace hole, the user appears right next to the target and strikes. This also hits a target using Protect or Detect.",1
+move,593,flavor,en,sm,,"Using a hyperspace hole, the user appears right next to the target and strikes. This also hits a target using a move such as Protect or Detect.",1
+move,593,flavor,en,sv,,"Using a hyperspace hole, the user appears right next to the target and strikes. This attack can hit a target using a move such as Protect or Detect.",1
+move,593,flavor,en,sw,,"Using a hyperspace hole, the user appears right next to the target and strikes. This also hits a target using a move such as Protect or Detect.",1
+move,593,flavor,en,usum,,"Using a hyperspace hole, the user appears right next to the target and strikes. This also hits a target using a move such as Protect or Detect.",1
+move,593,flavor,en,xy,,"Using a hyperspace hole, the user appears right next to the target and strikes. This also hits a target using Protect or Detect.",1
 move,593,flavor,fr,la,,Crée une faille dimensionnelle pour attaquer soudainement l’ennemi de côté. Ignore même les capacités comme Abri ou Détection.,1
 move,593,flavor,fr,sv,,Le lanceur crée une faille dimensionnelle pour attaquer soudainement la cible de côté. Ignore même les capacités comme Abri ou Détection.,1
 move,593,flavor,fr,sw,,Crée une faille dimensionnelle pour attaquer soudainement l’ennemi de côté. Ignore même les capacités comme Abri ou Détection.,1
@@ -37416,6 +37958,10 @@ move,677,name,ja,,,アンカーショット,1
 move,677,name,ko,,,앵커샷,1
 move,677,name,zh-Hans,,,掷锚,1
 move,677,name,zh-Hant,,,擲錨,1
+move,678,flavor,en,sm,,This protects Pokémon on the ground from priority moves and powers up Psychic-type moves for five turns.,1
+move,678,flavor,en,sv,,This protects Pokémon on the ground from priority moves and powers up Psychic-type moves for five turns.,1
+move,678,flavor,en,sw,,This protects Pokémon on the ground from priority moves and powers up Psychic-type moves for five turns.,1
+move,678,flavor,en,usum,,This protects Pokémon on the ground from priority moves and powers up Psychic-type moves for five turns.,1
 move,678,flavor,fr,sv,,"Pendant cinq tours, les Pokémon au sol ne peuvent plus subir d’attaques prioritaires et la puissance des capacités de type Psy augmente.",1
 move,678,flavor,fr,sw,,"Pendant cinq tours, les Pokémon au sol ne peuvent plus subir d’attaques prioritaires et la puissance des capacités de type Psy augmente.",1
 move,678,name,de,,,Psychofeld,1
@@ -37492,6 +38038,10 @@ move,682,name,ja,,,もえつきる,1
 move,682,name,ko,,,불사르기,1
 move,682,name,zh-Hans,,,燃尽,1
 move,682,name,zh-Hant,,,燃盡,1
+move,683,flavor,en,sm,,The user exchanges Speed stats with the target.,1
+move,683,flavor,en,sv,,The user exchanges Speed stats with the target.,1
+move,683,flavor,en,sw,,The user exchanges Speed stats with the target.,1
+move,683,flavor,en,usum,,The user exchanges Speed stats with the target.,1
 move,683,flavor,fr,sv,,Intervertit la Vitesse du lanceur et celle de la cible.,1
 move,683,flavor,fr,sw,,Intervertit la Vitesse du lanceur et celle de la cible.,1
 move,683,name,de,,,Initiativetausch,1
@@ -37581,6 +38131,10 @@ move,688,name,ja,,,トロピカルキック,1
 move,688,name,ko,,,트로피컬킥,1
 move,688,name,zh-Hans,,,热带踢,1
 move,688,name,zh-Hant,,,熱帶踢,1
+move,689,flavor,en,sm,,The user instructs the target to use the target’s last move again.,1
+move,689,flavor,en,sv,,The user instructs the target to reuse the move last used by the target.,1
+move,689,flavor,en,sw,,The user instructs the target to use the target’s last move again.,1
+move,689,flavor,en,usum,,The user instructs the target to use the target’s last move again.,1
 move,689,flavor,fr,sv,,Force la cible à lancer immédiatement la dernière capacité qu’elle a utilisée.,1
 move,689,flavor,fr,sw,,Force la cible à lancer immédiatement la dernière capacité qu’elle a utilisée.,1
 move,689,name,de,,,Kommando,1
@@ -37770,6 +38324,9 @@ move,702,name,ja,,,ナインエボルブースト,1
 move,702,name,ko,,,나인이볼부스트,1
 move,702,name,zh-Hans,,,九彩升华齐聚顶,1
 move,702,name,zh-Hant,,,九彩昇華齊聚頂,1
+move,703,flavor,en,sm,,"After obtaining Z-Power, the user, Mew, attacks the target with full force. The terrain will be charged with psychic energy.",1
+move,703,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,703,flavor,en,usum,,"After obtaining Z-Power, the user, Mew, attacks the target with full force. The terrain will be charged with psychic energy.",1
 move,703,name,de,,,Supernova des Ursprungs,1
 move,703,name,en,,,Genesis Supernova,1
 move,703,name,es,,,Supernova Original,1
@@ -37811,6 +38368,10 @@ move,705,name,ja,,,フルールカノン,1
 move,705,name,ko,,,플뢰르캐논,1
 move,705,name,zh-Hans,,,花朵加农炮,1
 move,705,name,zh-Hant,,,花朵加農炮,1
+move,706,flavor,en,sm,,The user bites the target with its psychic capabilities. This can also destroy Light Screen and Reflect.,1
+move,706,flavor,en,sv,,"The user attacks by biting the target with its psychic capabilities. This move can also break barriers, such as Light Screen and Reflect.",1
+move,706,flavor,en,sw,,The user bites the target with its psychic capabilities. This can also destroy Light Screen and Reflect.,1
+move,706,flavor,en,usum,,The user bites the target with its psychic capabilities. This can also destroy Light Screen and Reflect.,1
 move,706,flavor,fr,sw,,Le lanceur mord la cible avec ses pouvoirs psychiques. Brise aussi les barrières comme Mur Lumière et Protection.,1
 move,706,flavor,fr,za,,Le lanceur mord la cible avec ses pouvoirs psychiques. Brise aussi les barrières comme Mur Lumière et Protection.,1
 move,706,name,de,,,Psychobeißer,1
@@ -37888,6 +38449,10 @@ move,710,name,ja,,,アクアブレイク,1
 move,710,name,ko,,,아쿠아브레이크,1
 move,710,name,zh-Hans,,,水流裂破,1
 move,710,name,zh-Hant,,,水流裂破,1
+move,711,flavor,en,sm,,The user shoots powerful lasers using the power of a prism. The user can’t move on the next turn.,1
+move,711,flavor,en,sv,,The user shoots powerful lasers using the power of a prism. The user can’t move on the next turn.,1
+move,711,flavor,en,sw,,The user shoots powerful lasers using the power of a prism. The user can’t move on the next turn.,1
+move,711,flavor,en,usum,,The user shoots powerful lasers using the power of a prism. The user can’t move on the next turn.,1
 move,711,flavor,fr,sw,,"Le lanceur utilise la puissance d’un prisme pour envoyer un laser destructeur, mais il doit se reposer au tour suivant.",1
 move,711,name,de,,,Prisma-Laser,1
 move,711,name,en,,,Prismatic Laser,1
@@ -38032,6 +38597,8 @@ move,721,name,ja,,,プラズマフィスト,1
 move,721,name,ko,,,플라스마피스트,1
 move,721,name,zh-Hans,,,等离子闪电拳,1
 move,721,name,zh-Hant,,,等離子閃電拳,1
+move,722,flavor,en,sw,,The user attacks a target with a pillar of light. This move inflicts Attack or Sp. Atk damage—whichever stat is higher for the user.,1
+move,722,flavor,en,usum,,The user attacks a target with a pillar of light. This move inflicts Attack or Sp. Atk damage—whichever stat is higher for the user.,1
 move,722,flavor,fr,sw,,"Le lanceur fait jaillir un pilier de lumière. Compare l’Attaque et l’Attaque Spéciale, et utilise celle qui infligera le plus de dégâts.",1
 move,722,name,de,,,Photonen-Geysir,1
 move,722,name,en,,,Photon Geyser,1
@@ -38043,6 +38610,8 @@ move,722,name,ja,,,フォトンゲイザー,1
 move,722,name,ko,,,포톤가이저,1
 move,722,name,zh-Hans,,,光子喷涌,1
 move,722,name,zh-Hant,,,光子噴湧,1
+move,723,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,723,flavor,en,usum,,"This attack inflicts Attack or Sp. Atk damage— whichever stat is higher for the user, Necrozma. This move ignores the target’s Ability.",1
 move,723,name,de,,,Licht des Erlöschens,1
 move,723,name,en,,,Light That Burns the Sky,1
 move,723,name,es,,,Fotodestrucción Apocalíptica,1
@@ -38188,6 +38757,7 @@ move,735,name,ja,,,めらめらバーン,1
 move,735,name,ko,,,이글이글번,1
 move,735,name,zh-Hans,,,熊熊火爆,1
 move,735,name,zh-Hant,,,熊熊火爆,1
+move,736,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
 move,736,name,de,,,Pulsieraura,1
 move,736,name,en,,,Glitzy Glow,1
 move,736,name,es,,,Espeaura,1
@@ -38361,6 +38931,8 @@ move,749,name,ja,,,タールショット,1
 move,749,name,ko,,,타르샷,1
 move,749,name,zh-Hans,,,沥青射击,1
 move,749,name,zh-Hant,,,瀝青射擊,1
+move,750,flavor,en,sv,,The user scatters a cloud of magic powder that changes the target’s type to Psychic.,1
+move,750,flavor,en,sw,,The user scatters a cloud of magic powder that changes the target to Psychic type.,1
 move,750,flavor,fr,sv,,Le lanceur recouvre sa cible d’une poudre magique qui change son type en Psy.,1
 move,750,flavor,fr,sw,,Le lanceur recouvre sa cible d’une poudre magique qui change son type en Psy.,1
 move,750,name,de,,,Magiepuder,1
@@ -38591,6 +39163,7 @@ move,768,name,ja,,,ダイドラグーン,1
 move,768,name,ko,,,다이드라군,1
 move,768,name,zh-Hans,,,极巨龙骑,1
 move,768,name,zh-Hant,,,極巨龍騎,1
+move,769,flavor,en,sw,,This is a Psychic-type attack Dynamax Pokémon use. The user turns the ground into Psychic Terrain for five turns.,1
 move,769,name,de,,,Dyna-Kinese,1
 move,769,name,en,,,Max Mindstorm,1
 move,769,name,es,,,Maxionda,1
@@ -38959,6 +39532,8 @@ move,796,name,ja,,,てっていこうせん,1
 move,796,name,ko,,,철제광선,1
 move,796,name,zh-Hans,,,铁蹄光线,1
 move,796,name,zh-Hant,,,鐵蹄光線,1
+move,797,flavor,en,sv,,"The user attacks the target with its psychic power. When the ground is Psychic Terrain, this move’s power is boosted and it damages all opposing Pokémon.",1
+move,797,flavor,en,sw,,The user attacks the target with its psychic power. This move’s power goes up and damages all opposing Pokémon on Psychic Terrain.,1
 move,797,flavor,fr,sv,,"Le lanceur attaque la cible avec ses pouvoirs psychiques. Si un champ psychique est actif, la puissance de cette capacité augmente et elle touche tous les ennemis.",1
 move,797,flavor,fr,sw,,"Le lanceur attaque la cible avec ses pouvoirs psychiques. Si un Champ Psychique est actif, la puissance de cette capacité augmente et elle touche tous les ennemis.",1
 move,797,name,de,,,Flächenmacht,1
@@ -39285,6 +39860,8 @@ move,820,name,ja,,,ドラゴンエナジー,1
 move,820,name,ko,,,드래곤에너지,1
 move,820,name,zh-Hans,,,巨龙威能,1
 move,820,name,zh-Hant,,,巨龍威能,1
+move,821,flavor,en,sv,,The user shoots its psychic power from its eyes to attack. This may also leave the target frozen.,1
+move,821,flavor,en,sw,,The user shoots its psychic power from its eyes to attack. This may also leave the target frozen.,1
 move,821,flavor,fr,sv,,Les yeux du lanceur tirent des rayons psychiques qui attaquent la cible et peuvent aussi la geler.,1
 move,821,flavor,fr,sw,,Les yeux du lanceur tirent des rayons psychiques. Peut aussi geler l’ennemi.,1
 move,821,name,de,,,Eisiger Blick,1
@@ -39351,6 +39928,8 @@ move,825,name,ja,,,アストラルビット,1
 move,825,name,ko,,,아스트랄비트,1
 move,825,name,zh-Hans,,,星碎,1
 move,825,name,zh-Hant,,,星碎,1
+move,826,flavor,en,sv,,The user attacks with its tremendous psychic power. This also drains 3 PP from the move last used by the target.,1
+move,826,flavor,en,sw,,The user attacks with its tremendous psychic power. This also removes 3 PP from the target’s last move.,1
 move,826,flavor,fr,sv,,Le lanceur attaque avec de puissants pouvoirs psychiques et retire 3 PP de la dernière capacité utilisée par la cible.,1
 move,826,flavor,fr,sw,,Le lanceur attaque avec de puissants pouvoirs psychiques et retire 3 PP de la dernière capacité de l’ennemi.,1
 move,826,name,de,,,Schauderspruch,1
@@ -39375,6 +39954,7 @@ move,827,name,ja,,,フェイタルクロー,1
 move,827,name,ko,,,페이탈클로,1
 move,827,name,zh-Hans,,,克命爪,1
 move,827,name,zh-Hant,,,剋命爪,1
+move,828,flavor,en,sv,,"Cloaking itself in psychic energy, the user slams into the target. This also boosts the user’s Defense stat.",1
 move,828,flavor,fr,la,,Le lanceur s’enveloppe d’énergie psychique et frappe sa cible de plein fouet. Peut aussi augmenter la puissance défensive du lanceur.,1
 move,828,flavor,fr,sv,,Le lanceur s’enveloppe d’énergie psychique et frappe sa cible de plein fouet. Cela augmente également la Défense du lanceur.,1
 move,828,name,de,,,Barrierenstoß,1
@@ -39426,6 +40006,7 @@ move,831,name,ja,,,はるのあらし,1
 move,831,name,ko,,,봄의폭풍,1
 move,831,name,zh-Hans,,,阳春风暴,1
 move,831,name,zh-Hant,,,陽春風暴,1
+move,832,flavor,en,sv,,The user attacks by emitting a mysterious power. This also boosts the user’s Sp. Atk stat.,1
 move,832,flavor,fr,la,,"Le lanceur utilise un pouvoir mystique pour se renforcer. S’il excelle en attaque, sa puissance offensive augmente. S’il excelle en défense, sa puissance défensive augmente.",1
 move,832,flavor,fr,sv,,Le lanceur attaque en libérant un pouvoir mystique. Cela augmente également son Attaque Spéciale.,1
 move,832,name,de,,,Mythenkraft,1
@@ -39530,6 +40111,7 @@ move,839,name,ja,,,どくばりセンボン,1
 move,839,name,ko,,,독침천발,1
 move,839,name,zh-Hans,,,毒千针,1
 move,839,name,zh-Hant,,,毒千針,1
+move,840,flavor,en,sv,,The user slashes the target with aura-enriched wings. This also boosts the user’s Speed stat. This move has a heightened chance of landing a critical hit.,1
 move,840,flavor,fr,la,,Le lanceur entaille l’ennemi avec ses ailes renforcées par une aura psychique. Taux de critiques élevé. Avance la position du lanceur dans l’ordre d’action.,1
 move,840,flavor,fr,sv,,Le lanceur entaille la cible avec ses ailes renforcées par une émanation psychique. Taux de critiques élevé. Cela augmente la Vitesse du lanceur.,1
 move,840,name,de,,,Auraschwingen,1
@@ -39645,6 +40227,7 @@ move,848,name,ja,,,ねっさのあらし,1
 move,848,name,ko,,,열사의폭풍,1
 move,848,name,zh-Hans,,,热沙风暴,1
 move,848,name,zh-Hant,,,熱沙風暴,1
+move,849,flavor,en,sv,,"The user receives a blessing from the crescent moon, restoring HP and curing status conditions for itself and its ally Pokémon currently in the battle.",1
 move,849,flavor,fr,la,,Le lanceur soigne ses altérations de statut et récupère des PV. Les attaques de la cible deviennent plus faciles à esquiver.,1
 move,849,flavor,fr,sv,,Le lanceur adresse une prière à la lune pour restaurer les PV et soigner ses altérations de statut ainsi que celles de ses alliés.,1
 move,849,name,de,,,Lunargebet,1
@@ -39657,6 +40240,7 @@ move,849,name,ja,,,みかづきのいのり,1
 move,849,name,ko,,,초승달의기도,1
 move,849,name,zh-Hans,,,新月祈祷,1
 move,849,name,zh-Hant,,,新月祈禱,1
+move,850,flavor,en,sv,,"The user lifts its spirits, curing its own status conditions and boosting its Sp. Atk and Sp. Def stats.",1
 move,850,flavor,fr,la,,Le lanceur fait preuve de bravoure pour soigner ses altérations de statut et augmenter sa puissance offensive et défensive.,1
 move,850,flavor,fr,sv,,Le lanceur fait preuve de bravoure pour soigner ses altérations de statut et augmenter son Attaque Spéciale ainsi que sa Défense Spéciale.,1
 move,850,name,de,,,Mutschub,1
@@ -39713,6 +40297,7 @@ move,854,name,ja,,,おはかまいり,1
 move,854,name,ko,,,성묘,1
 move,854,name,zh-Hans,,,扫墓,1
 move,854,name,zh-Hant,,,掃墓,1
+move,855,flavor,en,sv,,The user attacks by unleashing a peculiar light that even affects the mind. This also harshly lowers the target’s Sp. Def stat.,1
 move,855,flavor,fr,sv,,Le lanceur attaque en émettant une étrange lumière qui ébranle l’esprit de la cible. Cela baisse beaucoup la Défense Spéciale de la cible.,1
 move,855,name,de,,,Lichteinschlag,1
 move,855,name,en,,,Lumina Crash,1
@@ -39946,6 +40531,7 @@ move,874,name,ja,,,ゴールドラッシュ,1
 move,874,name,ko,,,골드러시,1
 move,874,name,zh-Hans,,,淘金潮,1
 move,874,name,zh-Hant,,,淘金潮,1
+move,875,flavor,en,sv,,The user rends the target with an ethereal blade. This move’s power is boosted by 50 percent if the user is on Electric Terrain.,1
 move,875,flavor,fr,sv,,"Le lanceur lacère la cible à l’aide d’une lame intangible. S’il se trouve dans un champ électrifié, la puissance de cette capacité augmente de 50 %.",1
 move,875,name,de,,,Psychoschneide,1
 move,875,name,en,,,Psyblade,1
@@ -40095,6 +40681,7 @@ move,887,name,ja,,,ハイパードリル,1
 move,887,name,ko,,,하이퍼드릴,1
 move,887,name,zh-Hans,,,强力钻,1
 move,887,name,zh-Hant,,,強力鑽,1
+move,888,flavor,en,sv,,The user shoots mystical beams from its eyes to inflict damage. The target is hit twice in a row.,1
 move,888,flavor,fr,sv,,Le lanceur projette d’étranges rayons lumineux avec ses yeux et inflige des dégâts deux fois d’affilée.,1
 move,888,name,de,,,Doppelstrahl,1
 move,888,name,en,,,Twin Beam,1
@@ -40421,6 +41008,7 @@ move,916,name,ja,,,サンダーダイブ,1
 move,916,name,ko,,,썬더다이브,1
 move,916,name,zh-Hans,,,闪电强袭,1
 move,916,name,zh-Hant,,,閃電強襲,1
+move,917,flavor,en,sv,,"The user attacks the target with unpleasant sound waves. For two turns, the target is prevented from recovering HP through moves, Abilities, or held items.",1
 move,917,name,de,,,Psycholärm,1
 move,917,name,en,,,Psychic Noise,1
 move,917,name,es,,,Psicorruido,1

@@ -15,7 +15,7 @@ Règle : données du jeu d'abord (PKHeX, GAME_MASTER) ; sinon 2 des 3 encyclopé
 | nature | 25 |
 | status_condition | 9 |
 | status_condition_effect | 192 |
-| move_variant_link | 4683 |
+| move_variant_link | 4944 |
 | ability_effect | 0 |
 | item_effect | 0 |
 | translation (natures, 10 langues) | 250 |

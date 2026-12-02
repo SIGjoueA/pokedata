@@ -7,14 +7,14 @@ Règle : données du jeu d'abord (PKHeX n'a ni drapeaux ni G-Max) ; sinon 2 des 
 | Table / champ | Lignes |
 |---|---:|
 | move | 953 |
-| move_game | 7916 |
-| move_effect_stat | 1018 |
-| move_variant_link | 4683 |
+| move_game | 8565 |
+| move_effect_stat | 1074 |
+| move_variant_link | 4944 |
 | move (kind=gmax) | 33 |
 | translation (noms G-Max) | 98 |
-| move_variant_link z / max / gmax | 808 / 669 / 3206 |
+| move_variant_link z / max / gmax | 848 / 734 / 3362 |
 
-Publié (lot) : move 33, move.kind_fix 18, move_effect_stat 1018, move_game.effect_chance 306, move_game.flags 6023, move_game.gmax 99, move_game.makes_contact 5931, move_game.target 6257, move_variant_link 4683.
+Publié (lot) : move 33, move.kind_fix 18, move_effect_stat 1074, move_game.effect_chance 306, move_game.flags 6467, move_game.gmax 99, move_game.makes_contact 6374, move_game.target 6717, move_variant_link 4944.
 
 ## Identifiants G-Max (plage réservée)
 
@@ -22,7 +22,7 @@ PKHeX et les dumps de jeu n'attribuent pas de numéro officiel aux capacités G-
 
 ## G-Max : pokedata ↔ Pokédex (`gmax-moves.json`)
 
-Pokédex : 34 formes, 33 capacités uniques. pokedata : 33 capacités, 33 liens de formes.
+Pokédex : 34 formes, 33 capacités uniques. pokedata : 33 capacités, 34 liens de formes.
 
 | Forme Pokédex | EN Pokédex | EN pokedata | FR Pokédex | FR pokedata | Type | Écart |
 |---|---|---|---|---|---|---|
@@ -61,12 +61,12 @@ Pokédex : 34 formes, 33 capacités uniques. pokedata : 33 capacités, 33 liens 
 | 94-gmax | G-Max Terror | G-Max Terror | Hantise G-Max | Hantise G-Max | ghost/ghost | idem |
 | 99-gmax | G-Max Foam Burst | G-Max Foam Burst | Bulles G-Max | Bulles G-Max | water/water | idem |
 
-Écarts de contenu (nom ou type) : 0. Les 34 formes du Pokédex sont associées (Salarsen amped et low-key partagent l'id 20013). Exception : G-Max Gravitas (20016, forme 826-gmax) n'a aucun lien depuis une capacité de base, parce que `move_game` n'a aucune capacité Psy officielle pour sw (ni sm, usum, xy, oras) — trou antérieur au lot 5b, non comblé dans cette release.
+Écarts de contenu (nom ou type) : 0. Les 34 formes du Pokédex sont associées (Salarsen amped et low-key partagent l'id 20013). G-Max Gravitas (20016, forme 826-gmax) a 26 liens depuis des capacités de base sur sw.
 
 ## Capacités déjà publiées : pokedata ↔ Pokédex (`moves.json`) — contrôle de régression
 
-Entrées Pokédex (hors métadonnées) : 819. Absentes de `move_game` : 8. Types différents (échantillon sv ou dernier jeu) : 0. Catégories différentes : 261.
-Absentes (extrait) : 112, 189, 285, 296, 428, 588, 718, 750.
+Entrées Pokédex (hors métadonnées) : 819. Absentes de `move_game` : 3. Types différents (échantillon sv ou dernier jeu) : 0. Catégories différentes : 264.
+Absentes (extrait) : 189, 588, 718.
 
 ## Exemples publiés
 
@@ -87,7 +87,6 @@ Absentes (extrait) : 112, 189, 285, 296, 428, 588, 718, 750.
 | gmax_names | 1 |
 | move_effect_stat | 282 |
 
-- (282) les deux encyclopédies ne donnent pas le même effet chiffré : non publié
 - (1) Z exclusif non confirmé sur Poképédia : non publié
 - (1) plusieurs Z exclusifs sur la même base (700 Stoked Sparksurfer et 719 10,000,000 Volt Thunderbolt pour Tonnerre) : l'index unique et le CHECK (form_id interdit pour kind=z) interdisent de les stocker sans changer la structure ; non publiés ; le Z typé est conservé ; un form_id ou
 - (1) noms G-Max divergents : non publié

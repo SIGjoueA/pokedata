@@ -587,6 +587,27 @@ class Phase5bBattleMoves(unittest.TestCase):
         self.assertTrue(links)
         self.assertEqual({r["form_id"] for r in links}, {"3-gmax"})
 
+
+    def test_psychic_move_game_gen3_to_8(self):
+        """Serebii type list psychict.shtml was missed; official Psychic moves must exist from Gen III to VIII."""
+        for g in ("rs", "frlg", "e", "dp", "pt", "hgss", "bw", "b2w2", "xy", "oras", "sm", "usum", "sw"):
+            n = self.q("SELECT COUNT(*) n FROM move_game WHERE game_id=? AND type_id='psychic' AND move_id<10000", g)[0]["n"]
+            self.assertGreater(n, 0, g)
+        psy = self.q("SELECT type_id, damage_class, power FROM move_game WHERE move_id=94 AND game_id='sw'")
+        self.assertTrue(psy)
+        self.assertEqual(psy[0]["type_id"], "psychic")
+        self.assertEqual(psy[0]["damage_class"], "special")
+        # typé Z special 649, Max Mindstorm 769, G-Max Gravitas 20016 → 826-gmax
+        # Psychic itself takes Mew's exclusive Z (Genesis Supernova 703); typé special 649 covers the other special Psy moves
+        z = self.q("SELECT variant_move_id FROM move_variant_link WHERE base_move_id=94 AND kind='z' AND game_id='sm'")
+        self.assertEqual([r["variant_move_id"] for r in z], [703])
+        self.assertGreater(self.q("SELECT COUNT(*) n FROM move_variant_link WHERE variant_move_id=649 AND game_id='sm'")[0]["n"], 0)
+        self.assertGreater(self.q("SELECT COUNT(*) n FROM move_variant_link WHERE variant_move_id=648 AND game_id='sm'")[0]["n"], 0)
+        mx = self.q("SELECT variant_move_id FROM move_variant_link WHERE base_move_id=94 AND kind='max' AND game_id='sw'")
+        self.assertEqual([r["variant_move_id"] for r in mx], [769])
+        gm = self.q("SELECT form_id FROM move_variant_link WHERE variant_move_id=20016 AND game_id='sw' AND base_move_id=94")
+        self.assertEqual({r["form_id"] for r in gm}, {"826-gmax"})
+
     def test_api_5b(self):
         gmax = json.loads((API / "battle" / "gmax.json").read_text("utf-8"))
         self.assertEqual(gmax["count"], 33)

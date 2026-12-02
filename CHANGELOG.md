@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.02.3 — Correction : capacités Psy manquantes dans move_game (Gen III–VIII, liste Serebii psychict.shtml) et liens Z/Max/G-Max associés (schéma 1.5.0)
+
+- Type : release · schéma 1.5.0 · 2026-12-02T12:07:37Z → 2026-12-02T12:07:37Z (UTC)
+- Import et vérification : 1025 espèces, 1702 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 8565 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1508 formes GO, 350 attaques GO, 9710 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 13 paliers de raid, 432 multiplicateurs de types, 345 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3637 sorties GO, 62019 traductions ; 6608 écarts notés ; 5546 données (re)vérifiées.
+- Statuts de vérification : disputed 87, game-data 259355, majority 3509, manual 556, single-source 3, unanimous 86872
+- Lignes : species 1025, form 1702, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 44, move 953, move_game 8565, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 62019, discrepancy 6608, type_efficacy 432, battle_constant 345, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1074, move_variant_link 4944
+
 ## 2026.12.02.2 — Phase 5, lot 5b : drapeaux de capacités, effets de stats, G-Max, liens Z/Max/G-Max (schéma 1.5.0)
 
 - Type : release · schéma 1.5.0 · 2026-12-02T11:51:47Z → 2026-12-02T11:51:47Z (UTC)

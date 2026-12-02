@@ -75,7 +75,9 @@ def serebii(m):
         base = f"https://www.serebii.net/attackdex{'-' + dex if dex else ''}/"
         time.sleep(1)
         idx = http_get(base).decode("latin-1")
-        found = re.findall(r'href="((?:/attackdex%s/)?(?:type/)?(%s)\.shtml)"' % ('-' + dex if dex else '', "|".join(TYPES)), idx)
+        # From Gen III on, Serebii names the Psychic type list "psychict.shtml"
+        # because psychic.shtml is the move Psychic. Accept "{type}t.shtml" as well as "type/{type}.shtml".
+        found = re.findall(r'href="((?:/attackdex%s/)?(?:type/)?(%s)t?\.shtml)"' % ('-' + dex if dex else '', "|".join(TYPES)), idx)
         links = sorted({(p if p.startswith("/") else base[len("https://www.serebii.net"):] + p, t) for p, t in found})
         rows = []
         for path, t in links:

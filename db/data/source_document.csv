@@ -103,15 +103,8 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 102,pokeapi,data/v2/csv/pokemon_form_names.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,5457a891b86d476c94f625418878e3b09fe847dbf26ee1e13f199ac815e3789f
 103,pkhex,"PKHeX.Core 26.10.18 · MoveInfo (types, PP, dummied moves: moveinfo.json)",PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,2e6f5d57c49f2b2fcf14beaecf0b039dc1a3334530e05574c0a24cfa0ddeea89
 104,pkhex,PKHeX.Core 26.10.18 · machine move lists (machines.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,5e7a1ac1cb5c557512dca3a59ce074b94b1ec453e18f05602383b8ec21573e67
-105,serebii,https://www.serebii.net/attackdex-dp/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,cfb43d4b69a254e917a01bbceec7b93c02eaf321ce2af76a0eab477c9f578d60
-106,serebii,https://www.serebii.net/attackdex-sv/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,c5dbe736052de20cacdd8d38cc9b307221f20d671f2e1fba17200da13ed3e4c8
-107,serebii,https://www.serebii.net/attackdex/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,36c4cde4bfbe31d6f35e8906d09fc9e59304a090436154128c24b20b6f7d934d
-108,serebii,https://www.serebii.net/attackdex-swsh/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,968107a185c23b2a287b06c9dfd8933d292b092e268abf4cda5b994f5ffb7bb4
-109,serebii,https://www.serebii.net/attackdex-bw/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,b2acf6a4331bf23c759db6cd64b394f6c3f55e03120834aff8edacbe647e1950
 110,serebii,https://www.serebii.net/attackdex-rby/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,558d44064e4add4aeac44e15696b59eed5b6ecd97fb3d2cb78568c41058999a2
-111,serebii,https://www.serebii.net/attackdex-sm/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,a6b30bdcce4bfa7f8b9dc5b6c2cf221eb1732bee82e22a148815d58a8d60e62c
 112,serebii,https://www.serebii.net/attackdex-gs/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,e6b3073adc726aa4be66efec11239a08f7cc66f7720d31d1baf5bbc8c1e93700
-113,serebii,https://www.serebii.net/attackdex-xy/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,d7acd017cd2679f835eb1011dcbb0e8bf554ef914334637a765ca8bbb1ced85b
 114,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Priority (oldid 4613344),4613344,2026-11-25T21:36:24Z,9a39e0f3d62c08a3bd2b735b954ce09206e48753bb5e64f8bf34b2cabfd3fb9d
 115,pokeapi,data/v2/csv/moves.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,bda125c910e66d1117e7c9547f981aa137d9fb70fe1cba417d8c85590618d7eb
 116,pokeapi,data/v2/csv/move_names.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,4c7956f12f3fdbaa6897ac61f8235d2d9ecb78d8428247692b4d56eb486e6ad4
@@ -4230,3 +4223,10 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 4229,pokepedia,https://www.pokepedia.fr/Capacit%C3%A9_Z (oldid 3230499),3230499,2026-12-02T11:51:47Z,d2599f4739a2597380521bb4900ff57e4e67fb150e9f9c6cf09436434ff2159b
 4230,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Max_Move (oldid 4636233),4636233,2026-12-02T11:51:47Z,123926dac337a7fd9c857df7329a22994c7d36d3b41749c34fcfc90e5c180615
 4231,pokepedia,https://www.pokepedia.fr/Dynamax (oldid 3219142),3219142,2026-12-02T11:51:47Z,5b7ebb5f7dafaa10cd122e479c0a7bbc9da960f9afadc6d441c077aa14a84c28
+4232,serebii,https://www.serebii.net/attackdex-bw/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,708007beade8d6a67506281dec8d1af91d2c99b945683513702980439a1f1280
+4233,serebii,https://www.serebii.net/attackdex-dp/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,01217e3a16dcb1496b647c93a4df0b77c04be8dd7fea0c4d36eb17fe7899e92a
+4234,serebii,https://www.serebii.net/attackdex/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,65a05fb5d1c6cd368de7477ec2e438af82112c789971a5dca05ceaf4933bc598
+4235,serebii,https://www.serebii.net/attackdex-sm/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,59594d45518e20da24c79d003b37b5c5a9eb8f7ea9f7f99c82b9bae1452d1729
+4236,serebii,https://www.serebii.net/attackdex-sv/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,3d1dd29286564f59d96c35d3066ba89ae627876f3cc80159d7eb3957749d1d97
+4237,serebii,https://www.serebii.net/attackdex-swsh/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,ce2098dc609bb259d9387c0ff3d63f92a9e7fa2a283a09d4365e34a5b22bfc1b
+4238,serebii,https://www.serebii.net/attackdex-xy/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,18611468c1f1814b88ebd1186ca94505839171c3006f13cdaccbd34b59cdc3bc

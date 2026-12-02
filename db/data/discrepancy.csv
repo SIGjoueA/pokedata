@@ -340,8 +340,6 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 339,move_game,"[273,""sv""]",power,"[""status"",null,null]",majority,"[{""document_id"":393,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,3,3
 340,move_game,"[277,""sv""]",priority,4,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,3
 341,move_game,"[279,""sv""]",priority,-4,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,3
-342,move_game,"[282,""oras""]",type_pp,"[""dark"",20]",game-data,"[{""document_id"":113,""source"":""serebii"",""value"":[""dark"",25]}]",,3,3
-343,move_game,"[282,""xy""]",type_pp,"[""dark"",20]",game-data,"[{""document_id"":113,""source"":""serebii"",""value"":[""dark"",25]}]",,3,3
 344,move_game,"[284,""sv""]",power,"[""special"",150,100]",majority,"[{""document_id"":404,""source"":""pokepedia"",""value"":[""special"",null,100]}]",,3,3
 345,move_game,"[289,""sv""]",priority,4,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,3
 346,move_game,"[289,""sw""]",priority,4,open,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,
@@ -384,8 +382,6 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 383,move_game,"[46,""y""]",priority,0,majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":-6}]",,3,3
 384,move_game,"[49,""rb""]",power,"[null,90]",majority,"[{""document_id"":117,""source"":""showdown"",""value"":[1,90]}]",,3,3
 385,move_game,"[49,""y""]",power,"[null,90]",majority,"[{""document_id"":117,""source"":""showdown"",""value"":[1,90]}]",,3,3
-386,move_game,"[561,""oras""]",type_pp,"[""fighting"",10]",game-data,"[{""document_id"":113,""source"":""serebii"",""value"":[""fighting"",15]}]",,3,3
-387,move_game,"[561,""xy""]",type_pp,"[""fighting"",10]",game-data,"[{""document_id"":113,""source"":""serebii"",""value"":[""fighting"",15]}]",,3,3
 388,move_game,"[569,""sv""]",priority,1,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,3
 389,move_game,"[569,""sw""]",priority,1,open,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,
 390,move_game,"[578,""sv""]",priority,3,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,3
@@ -400,8 +396,6 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 399,move_game,"[659,""sm""]",type_pp,"[""ground"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""ground"",5]}]",,3,3
 400,move_game,"[659,""sw""]",type_pp,"[""ground"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""ground"",5]}]",,3,3
 401,move_game,"[659,""usum""]",type_pp,"[""ground"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""ground"",5]}]",,3,3
-402,move_game,"[66,""oras""]",type_pp,"[""fighting"",20]",game-data,"[{""document_id"":113,""source"":""serebii"",""value"":[""fighting"",25]}]",,3,3
-403,move_game,"[66,""xy""]",type_pp,"[""fighting"",20]",game-data,"[{""document_id"":113,""source"":""serebii"",""value"":[""fighting"",25]}]",,3,3
 404,move_game,"[669,""sv""]",power,"[""physical"",125,100]",majority,"[{""document_id"":737,""source"":""pokepedia"",""value"":[""physical"",125,null]}]",,3,3
 405,move_game,"[670,""sv""]",power,"[""physical"",40,100]",majority,"[{""document_id"":738,""source"":""pokepedia"",""value"":[""physical"",null,100]}]",,3,3
 406,move_game,"[671,""sv""]",priority,3,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":0}]",,3,3
@@ -6054,48 +6048,6 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 6369,status_condition_effect,"[""freeze"",""swisle"",""thaw_chance_pct""]",*,"[""freeze"",""swisle"",""thaw_chance_pct"",""20"",""percent"",""""]",open,"[{""document_id"":3208,""source"":""bulbapedia"",""value"":""20 (10 en gén. II)""},{""document_id"":3202,""source"":""pokepedia"",""value"":""25 (valeur de Champions, écartée)""}]",Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié,19,
 6370,status_condition_effect,"[""freeze"",""usum"",""thaw_chance_pct""]",*,"[""freeze"",""usum"",""thaw_chance_pct"",""20"",""percent"",""""]",open,"[{""document_id"":3208,""source"":""bulbapedia"",""value"":""20 (10 en gén. II)""},{""document_id"":3202,""source"":""pokepedia"",""value"":""25 (valeur de Champions, écartée)""}]",Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié,19,
 6371,status_condition_effect,"[""freeze"",""xy"",""thaw_chance_pct""]",*,"[""freeze"",""xy"",""thaw_chance_pct"",""20"",""percent"",""""]",open,"[{""document_id"":3208,""source"":""bulbapedia"",""value"":""20 (10 en gén. II)""},{""document_id"":3202,""source"":""pokepedia"",""value"":""25 (valeur de Champions, écartée)""}]",Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié,19,
-6372,availability,"[""25-belle"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6373,availability,"[""25-belle"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6374,availability,"[""25-cosplay"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6375,availability,"[""25-cosplay"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6376,availability,"[""25-libre"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6377,availability,"[""25-libre"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6378,availability,"[""25-phd"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6379,availability,"[""25-phd"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6380,availability,"[""25-pop-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6381,availability,"[""25-pop-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6382,availability,"[""25-rock-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6383,availability,"[""25-rock-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),20,20
-6384,availability,"[""479-fan"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6385,availability,"[""479-fan"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6386,availability,"[""479-fan"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6387,availability,"[""479-fan"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6388,availability,"[""479-fan"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6389,availability,"[""479-fan"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6390,availability,"[""479-frost"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6391,availability,"[""479-frost"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6392,availability,"[""479-frost"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6393,availability,"[""479-frost"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6394,availability,"[""479-frost"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6395,availability,"[""479-frost"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6396,availability,"[""479-heat"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6397,availability,"[""479-heat"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6398,availability,"[""479-heat"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6399,availability,"[""479-heat"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6400,availability,"[""479-heat"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6401,availability,"[""479-heat"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6402,availability,"[""479-mow"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6403,availability,"[""479-mow"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6404,availability,"[""479-mow"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6405,availability,"[""479-mow"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6406,availability,"[""479-mow"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6407,availability,"[""479-mow"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6408,availability,"[""479-wash"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6409,availability,"[""479-wash"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6410,availability,"[""479-wash"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6411,availability,"[""479-wash"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6412,availability,"[""479-wash"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
-6413,availability,"[""479-wash"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),20,20
 6414,move_effect_stat,"[103,""*"",""target"",""def""]",*,"[103,""*"",""target"",""def"",-2,100]",open,"[{""document_id"":230,""source"":""pokepedia"",""value"":""[-2,100]""}]",les deux encyclopédies ne donnent pas le même effet chiffré : non publié,20,
 6415,move_effect_stat,"[104,""*"",""user"",""evasion""]",*,"[104,""*"",""user"",""evasion"",1,100]",open,"[{""document_id"":231,""source"":""pokepedia"",""value"":""[1,100]""}]",les deux encyclopédies ne donnent pas le même effet chiffré : non publié,20,
 6416,move_effect_stat,"[106,""*"",""user"",""def""]",*,"[106,""*"",""user"",""def"",1,100]",open,"[{""document_id"":3314,""source"":""bulbapedia"",""value"":""[1,100]""}]",les deux encyclopédies ne donnent pas le même effet chiffré : non publié,20,
@@ -6567,3 +6519,91 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 6882,move_variant_link,"[""sm"",717,""z"",""""]",*,"[null,717,698,""z"",null]",open,"[{""document_id"":4228,""source"":""bulbapedia"",""value"":""Guardian of Alola""}]",Z exclusif non confirmé sur Poképédia : non publié,20,
 6883,move_variant_link,"[""sm"",85,""z"",""""]",*,"[null,85,[700,719],""z"",null]",open,"[{""document_id"":4228,""source"":""bulbapedia"",""value"":{""base"":""Thunderbolt"",""variant"":""10,000,000 Volt Thunderbolt"",""variant_id"":719}},{""document_id"":4229,""source"":""pokepedia"",""value"":{""base"":""Thunderbolt"",""variant"":""10,000,000 Volt Thunderbolt"",""variant_id"":719}},{""document_id"":4228,""source"":""bulbapedia"",""value"":{""base"":""Thunderbolt"",""variant"":""Stoked Sparksurfer"",""variant_id"":700}},{""document_id"":4229,""source"":""pokepedia"",""value"":{""base"":""Thunderbolt"",""variant"":""Stoked Sparksurfer"",""variant_id"":700}}]","plusieurs Z exclusifs sur la même base (700 Stoked Sparksurfer et 719 10,000,000 Volt Thunderbolt pour Tonnerre) : l'index unique et le CHECK (form_id interdit pour kind=z) interdisent de les stocker sans changer la structure ; non publiés ; le Z typé est conservé ; un form_id ou une autre clé devra être validé plus tard",20,
 6884,translation,"[""move"",""20007"",""name"",""ja"",null,null]",text,"""キョダイセンリツ""",open,"[{""document_id"":4201,""source"":""bulbapedia"",""value"":""キョダイセンリツ""},{""document_id"":3897,""source"":""pokepedia"",""value"":""キョダイホウマツ""}]",noms G-Max divergents : non publié,20,
+6885,availability,"[""25-belle"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6886,availability,"[""25-belle"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6887,availability,"[""25-cosplay"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6888,availability,"[""25-cosplay"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6889,availability,"[""25-libre"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6890,availability,"[""25-libre"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6891,availability,"[""25-phd"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6892,availability,"[""25-phd"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6893,availability,"[""25-pop-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6894,availability,"[""25-pop-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6895,availability,"[""25-rock-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6896,availability,"[""25-rock-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),21,21
+6897,availability,"[""479-fan"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6898,availability,"[""479-fan"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6899,availability,"[""479-fan"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6900,availability,"[""479-fan"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6901,availability,"[""479-fan"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6902,availability,"[""479-fan"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6903,availability,"[""479-frost"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6904,availability,"[""479-frost"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6905,availability,"[""479-frost"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6906,availability,"[""479-frost"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6907,availability,"[""479-frost"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6908,availability,"[""479-frost"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6909,availability,"[""479-heat"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6910,availability,"[""479-heat"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6911,availability,"[""479-heat"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6912,availability,"[""479-heat"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6913,availability,"[""479-heat"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6914,availability,"[""479-heat"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6915,availability,"[""479-mow"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6916,availability,"[""479-mow"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6917,availability,"[""479-mow"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6918,availability,"[""479-mow"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6919,availability,"[""479-mow"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6920,availability,"[""479-mow"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6921,availability,"[""479-wash"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6922,availability,"[""479-wash"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6923,availability,"[""479-wash"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6924,availability,"[""479-wash"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6925,availability,"[""479-wash"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6926,availability,"[""479-wash"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),21,21
+6927,move_game,"[112,""sv""]",power,"[""status"",null,null]",majority,"[{""document_id"":238,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,21,21
+6928,move_game,"[156,""b2w2""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6929,move_game,"[156,""bw""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6930,move_game,"[156,""c""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6931,move_game,"[156,""dp""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6932,move_game,"[156,""e""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6933,move_game,"[156,""frlg""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6934,move_game,"[156,""gs""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6935,move_game,"[156,""hgss""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6936,move_game,"[156,""oras""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6937,move_game,"[156,""pt""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6938,move_game,"[156,""rb""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6939,move_game,"[156,""rs""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6940,move_game,"[156,""sm""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6941,move_game,"[156,""sw""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6942,move_game,"[156,""usum""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6943,move_game,"[156,""xy""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6944,move_game,"[156,""y""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""psychic"",5]}]",,21,21
+6945,move_game,"[282,""oras""]",type_pp,"[""dark"",20]",game-data,"[{""document_id"":4238,""source"":""serebii"",""value"":[""dark"",25]}]",,21,21
+6946,move_game,"[282,""xy""]",type_pp,"[""dark"",20]",game-data,"[{""document_id"":4238,""source"":""serebii"",""value"":[""dark"",25]}]",,21,21
+6947,move_game,"[285,""sv""]",power,"[""status"",null,null]",majority,"[{""document_id"":405,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,21,21
+6948,move_game,"[295,""b2w2""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6949,move_game,"[295,""bw""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6950,move_game,"[295,""dp""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6951,move_game,"[295,""e""]",power,"[70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[95,100]}]",,21,21
+6952,move_game,"[295,""frlg""]",power,"[70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[95,100]}]",,21,21
+6953,move_game,"[295,""hgss""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6954,move_game,"[295,""oras""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6955,move_game,"[295,""pt""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6956,move_game,"[295,""rs""]",power,"[70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[95,100]}]",,21,21
+6957,move_game,"[295,""sm""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6958,move_game,"[295,""sw""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6959,move_game,"[295,""usum""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6960,move_game,"[295,""xy""]",power,"[""special"",70,100]",majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":[""special"",95,100]}]",,21,21
+6961,move_game,"[502,""b2w2""]",priority,1,majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":2}]",,21,21
+6962,move_game,"[502,""bw""]",priority,1,majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":2}]",,21,21
+6963,move_game,"[502,""oras""]",priority,1,majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":2}]",,21,21
+6964,move_game,"[502,""xy""]",priority,1,majority,"[{""document_id"":115,""source"":""pokeapi"",""value"":2}]",,21,21
+6965,move_game,"[561,""oras""]",type_pp,"[""fighting"",10]",game-data,"[{""document_id"":4238,""source"":""serebii"",""value"":[""fighting"",15]}]",,21,21
+6966,move_game,"[561,""xy""]",type_pp,"[""fighting"",10]",game-data,"[{""document_id"":4238,""source"":""serebii"",""value"":[""fighting"",15]}]",,21,21
+6967,move_game,"[66,""oras""]",type_pp,"[""fighting"",20]",game-data,"[{""document_id"":4238,""source"":""serebii"",""value"":[""fighting"",25]}]",,21,21
+6968,move_game,"[66,""xy""]",type_pp,"[""fighting"",20]",game-data,"[{""document_id"":4238,""source"":""serebii"",""value"":[""fighting"",25]}]",,21,21
+6969,move_game,"[736,""sv""]",power,"[""special"",80,95]",majority,"[{""document_id"":802,""source"":""pokepedia"",""value"":[""special"",90,100]}]",,21,21
+6970,move_game,"[750,""sv""]",power,"[""status"",null,100]",majority,"[{""document_id"":815,""source"":""pokepedia"",""value"":[""status"",null,null]}]",,21,21
+6971,move_game,"[769,""sv""]",power,"[""physical"",10,null]",majority,"[{""document_id"":834,""source"":""pokepedia"",""value"":[null,null,null]}]",,21,21
+6972,move_game,"[95,""dp""]",power,"[""status"",null,70]",majority,"[{""document_id"":122,""source"":""showdown"",""value"":[""status"",null,60]}]",,21,21

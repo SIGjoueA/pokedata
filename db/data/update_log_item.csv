@@ -137,3 +137,7 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 20,move_game,*,*,verify,,26276,
 20,move_variant_link,*,*,verify,,4683,
 20,translation,*,*,verify,,98,
+21,move_effect_stat,*,*,verify,,56,
+21,move_game,*,*,verify,,4641,
+21,move_variant_link,*,*,verify,,261,
+21,translation,*,*,verify,,588,
