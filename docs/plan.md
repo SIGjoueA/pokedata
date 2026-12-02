@@ -498,3 +498,36 @@ Script : `scripts/phases/phase4c.py` (parseurs dans `scripts/phases/costume_lib.
 
 Reporté : les évolutions GO des costumes (17 gabarits ont une `evolutionBranch` dans le GAME_MASTER). Hors lot : les cinq autres gabarits `_S` (Raikou, Entei, Suicune, Latias, Latios), les 20 motifs Spinda, le Minior météore générique et les Gimmighoul « pièce ».
 
+
+
+## 28. Phase 5, lot 5a : fondations du combat (schéma 1.5.0, données 2026.12.02.1)
+
+Validation : plan et schéma proposés le 02/12/2026, options **A** (altérations d'état, liens de capacités) et **C** (effets de talents et d'objets) validées le même jour ; méthode (2 sources sur 3, écarts `open`, Champions écarté) confirmée. Script : `scripts/phases/phase5a.py` (utilitaires dans `battle_lib.py`), après le lot 4c. Pages : `scripts/fetch/fetch_battle.py` (Bulbapedia et Poképédia via l'API MediaWiki, six pages Serebii) ; noms des natures : `scripts/fetch/pkhex_dumper` mode `battle` (textes du jeu, 10 langues).
+
+**Migration 0006 (ajout seulement, aucune table ni contrainte existante modifiée).**
+- `status_condition(id, kind)` et `status_condition_effect(status_id, game_id, key, value, unit, note)` : altérations et effets chiffrés par jeu.
+- `move_variant_link(game_id, base_move_id, variant_move_id, kind, form_id)` : capacité de base → Z / Max / G-Max ; `form_id` obligatoire pour `gmax`, interdit sinon (CHECK).
+- `ability_effect` et `item_effect` : effets structurés des talents et objets. Créées vides en 1.5.0.
+- Aucune table de référence de plus : le vocabulaire est fermé par des CHECK.
+
+**Vocabulaire des effets (`ability_effect`, `item_effect`), sans prose de wiki.** Une ligne = un effet : (talent ou objet, jeu, `effect`, `trigger`, `target`, `stat`, `type_id`, `status_id`, `value`, `unit`).
+- `effect` (quoi) : `stat_mult`, `stat_stage`, `damage_mult`, `power_mult`, `accuracy_mult`, `crit_stage`, `priority_change`, `type_immunity`, `type_resist`, `type_weakness`, `type_change`, `status_immunity`, `status_inflict`, `status_cure`, `hp_fraction_heal`, `hp_fraction_damage`, `speed_mult`, `ignore_effect`, `survive_ko`, `form_change`, `flag` ; talents : `weather_set`, `terrain_set` (colonne `field_effect_id`) ; objets : `weather_extend`, `terrain_extend`, `berry_threshold`.
+- `trigger` (quand) : `passive`, `on_switch_in`, `on_attack`, `on_hit_taken`, `on_contact`, `on_turn_end`, `on_hp_threshold`, `on_status`, `on_knock_out` ; objets : aussi `on_use`.
+- `target` (sur qui) : `self`, `opponent`, `ally`, `all_allies`, `all_opponents`, `field`, `all`.
+- `stat` : `hp`, `atk`, `def`, `spa`, `spd`, `spe`, `accuracy`, `evasion`, `crit`. `unit` de `value` : `multiplier`, `stages`, `fraction` (des PV max), `percent`, `turns`, `flag`.
+- Version de jeu : `game_id`. Un effet qui ne rentre pas dans le vocabulaire n'a pas de ligne : on n'invente pas de code. Le remplissage est le **lot 5e, à planifier après 5d**.
+
+**Règles.** Données du jeu d'abord (PKHeX, GAME_MASTER). Sinon un fait n'est publié que si deux des trois encyclopédies (Bulbapedia, Serebii, Poképédia) le confirment par lecture structurée ou passage de texte ; PokeAPI et Showdown servent de point de départ et n'ont pas de voix. Un fait confirmé par moins de deux sources ne devient pas une ligne : un écart `open` garde la valeur revendiquée et les sources qui l'énoncent. Les valeurs propres à Champions (Poképédia) sont écartées. Aucune prose de wiki n'est stockée.
+
+**Contenu.**
+- **Tables des types** : `gen1` (15 types, 82 cases ≠ 1), `gen2-5` (17 types, 110), `gen6+` (18 types, 120) ; chaque case est confirmée par Bulbapedia et Poképédia (et Serebii pour gen2-5), PokeAPI et Showdown en citations sans voix pour gen6+. `type_chart_game` rattache les jeux (Légendes Arceus, Z-A et Champions à `gen6+` ; Home n'a pas de table).
+- **Constantes** (`battle_constant`, une ligne par jeu et par clé) : `crit_multiplier` (2 en gén. II à V, 1,5 depuis la gén. VI, formule en gén. I), `crit_stage_rates` (gén. III à IX), `stab`, `stab_adaptability`, `stab_tera_same`, `stab_tera_other`, `stage_multipliers` (gén. III+), `stage_multipliers_accuracy` (gén. V+), `damage_base`, `damage_random` (gén. III+), `stat_formula` (hors LGPE), `duration.<effet>` (tours) et `residual.<effet>` (fraction des PV max). Constantes GO du GAME_MASTER (`stab` 1,2 ; `pvp.*`, `raid.*`, `shadow.*`, `weather.attack_bonus`), sans doublon avec `go_setting`.
+- **Météo, terrains, salles** : 13 effets des jeux principaux et 7 météos GO. `field_effect_modifier` ne garde que des multiplicateurs (Soleil, Pluie, Tempête de sable, Neige, Champs 1,5 puis 1,3 depuis la gén. VIII, Gravité 5/3 en gén. IV, météos GO ×1,2). Les jeux concernés sont ceux où la capacité existe (génération d'introduction ; LGPE exclu ; BDSP seulement pour les capacités jusqu'à la gén. IV).
+- **Natures** : 25 (5 neutres), effets confirmés par trois wikis ; noms en 10 langues depuis les textes du jeu.
+- **Altérations** : 9 (brûlure, paralysie, poison, poison grave, gel, sommeil, confusion, attraction, peur) ; effets chiffrés publiés seulement s'ils sont confirmés (brûlure, paralysie, poison, poison grave, confusion, sommeil).
+
+**Non publié (écarts `open`)** : critique gén. II (Bulbapedia 17/256 et 85/256 contre 1/16 et 1/3 chez Poképédia et Serebii), étages de stats gén. I-II, précision gén. III-IV, aléa des dégâts gén. I-II, Gravité depuis la gén. V (6840/4096 contre 5/3), STAB Téra + Adaptabilité (2,25), durée de Distorsion, brûlure gén. I (1/16 contre « 1/8 avant la gén. VII »), dégel (Poképédia ne donne que la valeur de Champions). Les noms localisés des altérations ne sont pas publiés (aucun texte de jeu extrait).
+
+**API.** `battle/index.json`, `battle/constants.json`, `battle/constants/{game_id}.json`, `battle/field-effects.json`, `battle/status.json`, `battle/natures.json` ; `type/charts.json` contient désormais les quatre tables. Rapport : `reports/phase5-battle.md`.
+
+Reportés : liens Z / Max / G-Max (`move_variant_link`, vide), talents et objets (lot 5e, après 5d), raids Max / Téra / GO détaillés, formats de combat.

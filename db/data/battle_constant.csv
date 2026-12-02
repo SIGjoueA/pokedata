@@ -1,0 +1,346 @@
+game_id,key,value,unit,note
+b2w2,crit_multiplier,2,multiplier,Gén. II à V
+b2w2,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+b2w2,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+b2w2,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+b2w2,duration.gravity,5,turns,
+b2w2,duration.magic-room,5,turns,
+b2w2,duration.weather,5,turns,Météo lancée par une capacité
+b2w2,duration.wonder-room,5,turns,
+b2w2,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+b2w2,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+b2w2,stab,1.5,multiplier,Même type que la capacité
+b2w2,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+b2w2,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+b2w2,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+b2w2,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+bdsp,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+bdsp,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+bdsp,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+bdsp,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+bdsp,duration.gravity,5,turns,
+bdsp,duration.weather,5,turns,Météo lancée par une capacité
+bdsp,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+bdsp,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+bdsp,stab,1.5,multiplier,Même type que la capacité
+bdsp,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+bdsp,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+bdsp,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+bdsp,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+bw,crit_multiplier,2,multiplier,Gén. II à V
+bw,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+bw,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+bw,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+bw,duration.gravity,5,turns,
+bw,duration.magic-room,5,turns,
+bw,duration.weather,5,turns,Météo lancée par une capacité
+bw,duration.wonder-room,5,turns,
+bw,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+bw,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+bw,stab,1.5,multiplier,Même type que la capacité
+bw,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+bw,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+bw,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+bw,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+c,crit_multiplier,2,multiplier,Gén. II à V
+c,duration.weather,5,turns,Météo lancée par une capacité
+c,stab,1.5,multiplier,Même type que la capacité
+c,stat_formula,"{""hp"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+level+10"",""other"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+5""}",formula,Gén. I-II : DV et points d'expérience de stat
+dp,crit_multiplier,2,multiplier,Gén. II à V
+dp,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+dp,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+dp,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+dp,duration.gravity,5,turns,
+dp,duration.weather,5,turns,Météo lancée par une capacité
+dp,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+dp,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+dp,stab,1.5,multiplier,Même type que la capacité
+dp,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+dp,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+dp,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+e,crit_multiplier,2,multiplier,Gén. II à V
+e,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+e,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+e,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+e,duration.weather,5,turns,Météo lancée par une capacité
+e,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+e,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+e,stab,1.5,multiplier,Même type que la capacité
+e,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+e,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+frlg,crit_multiplier,2,multiplier,Gén. II à V
+frlg,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+frlg,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+frlg,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+frlg,duration.weather,5,turns,Météo lancée par une capacité
+frlg,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+frlg,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+frlg,stab,1.5,multiplier,Même type que la capacité
+frlg,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+frlg,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+frlgsw,crit_multiplier,2,multiplier,Gén. II à V
+frlgsw,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+frlgsw,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+frlgsw,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+frlgsw,duration.weather,5,turns,Météo lancée par une capacité
+frlgsw,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+frlgsw,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+frlgsw,stab,1.5,multiplier,Même type que la capacité
+frlgsw,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+frlgsw,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+go,pvp.charge_attack_bonus,1.3,multiplier,COMBAT_SETTINGS (2026-11-30)
+go,pvp.fast_attack_bonus,1.3,multiplier,COMBAT_SETTINGS (2026-11-30)
+go,pvp.max_energy,100,energy,COMBAT_SETTINGS (2026-11-30)
+go,pvp.turn_seconds,0.5,seconds,COMBAT_SETTINGS (2026-11-30)
+go,raid.boss_energy_per_health_lost,0.5,energy,BATTLE_SETTINGS (2026-11-30)
+go,raid.dodge_damage_reduction,0.75,fraction,BATTLE_SETTINGS (2026-11-30)
+go,raid.energy_per_health_lost,0.5,energy,BATTLE_SETTINGS (2026-11-30)
+go,raid.max_attackers,20,players,BATTLE_SETTINGS (2026-11-30)
+go,raid.max_energy,100,energy,BATTLE_SETTINGS (2026-11-30)
+go,shadow.attack_multiplier,1.2,multiplier,BATTLE_SETTINGS et COMBAT_SETTINGS (2026-11-30)
+go,shadow.defense_multiplier,0.8333333,multiplier,BATTLE_SETTINGS et COMBAT_SETTINGS (2026-11-30)
+go,stab,1.2,multiplier,COMBAT_SETTINGS (combats) ; identique dans BATTLE_SETTINGS (raids) (2026-11-30)
+go,weather.attack_bonus,1.2,multiplier,WEATHER_BONUS_SETTINGS : capacités d'un type favorisé par la météo (2026-11-30)
+gs,crit_multiplier,2,multiplier,Gén. II à V
+gs,duration.weather,5,turns,Météo lancée par une capacité
+gs,stab,1.5,multiplier,Même type que la capacité
+gs,stat_formula,"{""hp"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+level+10"",""other"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+5""}",formula,Gén. I-II : DV et points d'expérience de stat
+hgss,crit_multiplier,2,multiplier,Gén. II à V
+hgss,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+hgss,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+hgss,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+hgss,duration.gravity,5,turns,
+hgss,duration.weather,5,turns,Météo lancée par une capacité
+hgss,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+hgss,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+hgss,stab,1.5,multiplier,Même type que la capacité
+hgss,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+hgss,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+hgss,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+lgpe,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+lgpe,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+lgpe,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+lgpe,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+lgpe,stab,1.5,multiplier,Même type que la capacité
+lgpe,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+lgpe,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+lgpe,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+oras,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+oras,crit_stage_rates,"[""1/16"",""1/8"",""1/2"",""1"",""1""]",probability,"Gén. VI : paliers +0, +1, +2, +3, +4 et plus"
+oras,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+oras,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+oras,duration.electric-terrain,5,turns,
+oras,duration.grassy-terrain,5,turns,
+oras,duration.gravity,5,turns,
+oras,duration.magic-room,5,turns,
+oras,duration.misty-terrain,5,turns,
+oras,duration.weather,5,turns,Météo lancée par une capacité
+oras,duration.wonder-room,5,turns,
+oras,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+oras,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+oras,stab,1.5,multiplier,Même type que la capacité
+oras,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+oras,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+oras,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+oras,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+pt,crit_multiplier,2,multiplier,Gén. II à V
+pt,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+pt,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+pt,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+pt,duration.gravity,5,turns,
+pt,duration.weather,5,turns,Météo lancée par une capacité
+pt,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+pt,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+pt,stab,1.5,multiplier,Même type que la capacité
+pt,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+pt,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+pt,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+rb,crit_multiplier,(2*level+5)/(level+5),formula,Gén. I : dépend du niveau de l'attaquant
+rb,stab,1.5,multiplier,Même type que la capacité
+rb,stat_formula,"{""hp"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+level+10"",""other"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+5""}",formula,Gén. I-II : DV et points d'expérience de stat
+rs,crit_multiplier,2,multiplier,Gén. II à V
+rs,crit_stage_rates,"[""1/16"",""1/8"",""1/4"",""1/3"",""1/2""]",probability,"Gén. III à V : paliers +0, +1, +2, +3, +4 et plus"
+rs,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+rs,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+rs,duration.weather,5,turns,Météo lancée par une capacité
+rs,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+rs,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+rs,stab,1.5,multiplier,Même type que la capacité
+rs,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+rs,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+sm,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+sm,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+sm,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+sm,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+sm,duration.electric-terrain,5,turns,
+sm,duration.grassy-terrain,5,turns,
+sm,duration.gravity,5,turns,
+sm,duration.magic-room,5,turns,
+sm,duration.misty-terrain,5,turns,
+sm,duration.psychic-terrain,5,turns,
+sm,duration.weather,5,turns,Météo lancée par une capacité
+sm,duration.wonder-room,5,turns,
+sm,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+sm,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+sm,stab,1.5,multiplier,Même type que la capacité
+sm,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+sm,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+sm,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+sm,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+sv,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+sv,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+sv,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+sv,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+sv,duration.electric-terrain,5,turns,
+sv,duration.grassy-terrain,5,turns,
+sv,duration.gravity,5,turns,
+sv,duration.magic-room,5,turns,
+sv,duration.misty-terrain,5,turns,
+sv,duration.psychic-terrain,5,turns,
+sv,duration.weather,5,turns,Météo lancée par une capacité
+sv,duration.wonder-room,5,turns,
+sv,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+sv,stab,1.5,multiplier,Même type que la capacité
+sv,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+sv,stab_tera_other,1.5,multiplier,"Type Téracristal différent : STAB en plus pour ce type, STAB d'origine conservé"
+sv,stab_tera_same,2,multiplier,Type Téracristal identique à un type d'origine
+sv,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+sv,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+sv,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+svdisk,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+svdisk,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+svdisk,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+svdisk,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+svdisk,duration.electric-terrain,5,turns,
+svdisk,duration.grassy-terrain,5,turns,
+svdisk,duration.gravity,5,turns,
+svdisk,duration.magic-room,5,turns,
+svdisk,duration.misty-terrain,5,turns,
+svdisk,duration.psychic-terrain,5,turns,
+svdisk,duration.weather,5,turns,Météo lancée par une capacité
+svdisk,duration.wonder-room,5,turns,
+svdisk,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+svdisk,stab,1.5,multiplier,Même type que la capacité
+svdisk,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+svdisk,stab_tera_other,1.5,multiplier,"Type Téracristal différent : STAB en plus pour ce type, STAB d'origine conservé"
+svdisk,stab_tera_same,2,multiplier,Type Téracristal identique à un type d'origine
+svdisk,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+svdisk,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+svdisk,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+svmask,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+svmask,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+svmask,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+svmask,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+svmask,duration.electric-terrain,5,turns,
+svmask,duration.grassy-terrain,5,turns,
+svmask,duration.gravity,5,turns,
+svmask,duration.magic-room,5,turns,
+svmask,duration.misty-terrain,5,turns,
+svmask,duration.psychic-terrain,5,turns,
+svmask,duration.weather,5,turns,Météo lancée par une capacité
+svmask,duration.wonder-room,5,turns,
+svmask,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+svmask,stab,1.5,multiplier,Même type que la capacité
+svmask,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+svmask,stab_tera_other,1.5,multiplier,"Type Téracristal différent : STAB en plus pour ce type, STAB d'origine conservé"
+svmask,stab_tera_same,2,multiplier,Type Téracristal identique à un type d'origine
+svmask,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+svmask,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+svmask,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+sw,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+sw,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+sw,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+sw,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+sw,duration.electric-terrain,5,turns,
+sw,duration.grassy-terrain,5,turns,
+sw,duration.gravity,5,turns,
+sw,duration.magic-room,5,turns,
+sw,duration.misty-terrain,5,turns,
+sw,duration.psychic-terrain,5,turns,
+sw,duration.weather,5,turns,Météo lancée par une capacité
+sw,duration.wonder-room,5,turns,
+sw,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+sw,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+sw,stab,1.5,multiplier,Même type que la capacité
+sw,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+sw,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+sw,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+sw,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+swcrown,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+swcrown,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+swcrown,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+swcrown,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+swcrown,duration.electric-terrain,5,turns,
+swcrown,duration.grassy-terrain,5,turns,
+swcrown,duration.gravity,5,turns,
+swcrown,duration.magic-room,5,turns,
+swcrown,duration.misty-terrain,5,turns,
+swcrown,duration.psychic-terrain,5,turns,
+swcrown,duration.weather,5,turns,Météo lancée par une capacité
+swcrown,duration.wonder-room,5,turns,
+swcrown,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+swcrown,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+swcrown,stab,1.5,multiplier,Même type que la capacité
+swcrown,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+swcrown,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+swcrown,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+swcrown,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+swisle,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+swisle,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+swisle,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+swisle,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+swisle,duration.electric-terrain,5,turns,
+swisle,duration.grassy-terrain,5,turns,
+swisle,duration.gravity,5,turns,
+swisle,duration.magic-room,5,turns,
+swisle,duration.misty-terrain,5,turns,
+swisle,duration.psychic-terrain,5,turns,
+swisle,duration.weather,5,turns,Météo lancée par une capacité
+swisle,duration.wonder-room,5,turns,
+swisle,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+swisle,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+swisle,stab,1.5,multiplier,Même type que la capacité
+swisle,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+swisle,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+swisle,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+swisle,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+usum,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+usum,crit_stage_rates,"[""1/24"",""1/8"",""1/2"",""1"",""1""]",probability,"Depuis la gén. VII : paliers +0, +1, +2, +3, +4 et plus"
+usum,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+usum,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+usum,duration.electric-terrain,5,turns,
+usum,duration.grassy-terrain,5,turns,
+usum,duration.gravity,5,turns,
+usum,duration.magic-room,5,turns,
+usum,duration.misty-terrain,5,turns,
+usum,duration.psychic-terrain,5,turns,
+usum,duration.weather,5,turns,Météo lancée par une capacité
+usum,duration.wonder-room,5,turns,
+usum,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+usum,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+usum,stab,1.5,multiplier,Même type que la capacité
+usum,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+usum,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+usum,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+usum,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+xy,crit_multiplier,1.5,multiplier,Depuis la gén. VI
+xy,crit_stage_rates,"[""1/16"",""1/8"",""1/2"",""1"",""1""]",probability,"Gén. VI : paliers +0, +1, +2, +3, +4 et plus"
+xy,damage_base,floor(floor(2*level/5+2)*power*attack/defense/50),formula,Avant modificateurs ; le +2 et les modificateurs s'enchaînent selon la génération (voir plan §28)
+xy,damage_random,"{""divisor"":100,""max"":100,""min"":85}",integer,"Entier uniforme entre 85 et 100, puis division entière par 100"
+xy,duration.electric-terrain,5,turns,
+xy,duration.grassy-terrain,5,turns,
+xy,duration.gravity,5,turns,
+xy,duration.magic-room,5,turns,
+xy,duration.misty-terrain,5,turns,
+xy,duration.weather,5,turns,Météo lancée par une capacité
+xy,duration.wonder-room,5,turns,
+xy,residual.hail,0.0625,fraction_max_hp,"Par tour, Pokémon non Glace"
+xy,residual.sandstorm,0.0625,fraction_max_hp,"Par tour, Pokémon non Roche / Sol / Acier"
+xy,stab,1.5,multiplier,Même type que la capacité
+xy,stab_adaptability,2,multiplier,Talent Adaptabilité (gén. IV et suivantes)
+xy,stage_multipliers,"{""-1"":""2/3"",""-2"":""1/2"",""-3"":""2/5"",""-4"":""1/3"",""-5"":""2/7"",""-6"":""1/4"",""0"":""1"",""1"":""3/2"",""2"":""2"",""3"":""5/2"",""4"":""3"",""5"":""7/2"",""6"":""4""}",multiplier,"Attaque, Défense, Att. Spé., Déf. Spé., Vitesse : niveaux -6 à +6"
+xy,stage_multipliers_accuracy,"{""-1"":""3/4"",""-2"":""3/5"",""-3"":""1/2"",""-4"":""3/7"",""-5"":""3/8"",""-6"":""1/3"",""0"":""1"",""1"":""4/3"",""2"":""5/3"",""3"":""2"",""4"":""7/3"",""5"":""8/3"",""6"":""3""}",multiplier,Précision (l'esquive est l'inverse) : niveaux -6 à +6
+xy,stat_formula,"{""hp"":""floor((2*base+iv+floor(ev/4))*level/100)+level+10"",""other"":""floor((floor((2*base+iv+floor(ev/4))*level/100)+5)*nature)""}",formula,"Base, IV, EV, niveau, nature (1,1 / 1 / 0,9)"
+y,crit_multiplier,(2*level+5)/(level+5),formula,Gén. I : dépend du niveau de l'attaquant
+y,stab,1.5,multiplier,Même type que la capacité
+y,stat_formula,"{""hp"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+level+10"",""other"":""floor(((base+dv)*2+floor(ceil(sqrt(stat_exp))/4))*level/100)+5""}",formula,Gén. I-II : DV et points d'expérience de stat

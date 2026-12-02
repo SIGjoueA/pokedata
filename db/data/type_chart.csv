@@ -1,2 +1,5 @@
 id,note
+gen1,Gén. I : 15 types ; Spectre sans effet sur Psy ; Insecte et Poison super efficaces l'un sur l'autre ; Glace neutre contre Feu.
+gen2-5,"Gén. II à V : 17 types (Ténèbres, Acier) ; pas de Fée ; Acier résiste à Spectre et Ténèbres."
+gen6+,Gén. VI et suivantes : 18 types (Fée) ; Acier ne résiste plus à Spectre ni à Ténèbres.
 go,"Pokémon GO : multiplicateurs 1,6 / 0,625 / 0,390625 (GAME_MASTER)"

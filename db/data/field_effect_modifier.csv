@@ -1,0 +1,167 @@
+field_effect_id,game_id,target,multiplier,note
+electric-terrain,oras,type:electric,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+electric-terrain,sm,type:electric,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+electric-terrain,sv,type:electric,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+electric-terrain,svdisk,type:electric,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+electric-terrain,svmask,type:electric,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+electric-terrain,sw,type:electric,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+electric-terrain,swcrown,type:electric,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+electric-terrain,swisle,type:electric,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+electric-terrain,usum,type:electric,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+electric-terrain,xy,type:electric,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+go-weather-clear,go,type:fire,1.2,Capacités de ce type
+go-weather-clear,go,type:grass,1.2,Capacités de ce type
+go-weather-clear,go,type:ground,1.2,Capacités de ce type
+go-weather-fog,go,type:dark,1.2,Capacités de ce type
+go-weather-fog,go,type:ghost,1.2,Capacités de ce type
+go-weather-overcast,go,type:fairy,1.2,Capacités de ce type
+go-weather-overcast,go,type:fighting,1.2,Capacités de ce type
+go-weather-overcast,go,type:poison,1.2,Capacités de ce type
+go-weather-partly-cloudy,go,type:normal,1.2,Capacités de ce type
+go-weather-partly-cloudy,go,type:rock,1.2,Capacités de ce type
+go-weather-rainy,go,type:bug,1.2,Capacités de ce type
+go-weather-rainy,go,type:electric,1.2,Capacités de ce type
+go-weather-rainy,go,type:water,1.2,Capacités de ce type
+go-weather-snow,go,type:ice,1.2,Capacités de ce type
+go-weather-snow,go,type:steel,1.2,Capacités de ce type
+go-weather-windy,go,type:dragon,1.2,Capacités de ce type
+go-weather-windy,go,type:flying,1.2,Capacités de ce type
+go-weather-windy,go,type:psychic,1.2,Capacités de ce type
+grassy-terrain,oras,type:grass,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+grassy-terrain,sm,type:grass,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+grassy-terrain,sv,type:grass,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+grassy-terrain,svdisk,type:grass,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+grassy-terrain,svmask,type:grass,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+grassy-terrain,sw,type:grass,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+grassy-terrain,swcrown,type:grass,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+grassy-terrain,swisle,type:grass,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+grassy-terrain,usum,type:grass,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+grassy-terrain,xy,type:grass,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+gravity,dp,accuracy:all,1.6666666666666667,Précision de toutes les capacités (sauf K.O. en un coup)
+gravity,hgss,accuracy:all,1.6666666666666667,Précision de toutes les capacités (sauf K.O. en un coup)
+gravity,pt,accuracy:all,1.6666666666666667,Précision de toutes les capacités (sauf K.O. en un coup)
+misty-terrain,oras,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,sm,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,sv,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,svdisk,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,svmask,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,sw,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,swcrown,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,swisle,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,usum,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+misty-terrain,xy,type:dragon,0.5,"Puissance des capacités, Pokémon au sol"
+psychic-terrain,sm,type:psychic,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+psychic-terrain,sv,type:psychic,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+psychic-terrain,svdisk,type:psychic,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+psychic-terrain,svmask,type:psychic,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+psychic-terrain,sw,type:psychic,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+psychic-terrain,swcrown,type:psychic,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+psychic-terrain,swisle,type:psychic,1.3,"Puissance des capacités de ce type, Pokémon au sol (50 % avant la gén. VIII)"
+psychic-terrain,usum,type:psychic,1.5,"Puissance des capacités de ce type, Pokémon au sol"
+rain,b2w2,type:fire,0.5,Puissance des capacités
+rain,b2w2,type:water,1.5,Puissance des capacités
+rain,bdsp,type:fire,0.5,Puissance des capacités
+rain,bdsp,type:water,1.5,Puissance des capacités
+rain,bw,type:fire,0.5,Puissance des capacités
+rain,bw,type:water,1.5,Puissance des capacités
+rain,c,type:fire,0.5,Puissance des capacités
+rain,c,type:water,1.5,Puissance des capacités
+rain,dp,type:fire,0.5,Puissance des capacités
+rain,dp,type:water,1.5,Puissance des capacités
+rain,e,type:fire,0.5,Puissance des capacités
+rain,e,type:water,1.5,Puissance des capacités
+rain,frlg,type:fire,0.5,Puissance des capacités
+rain,frlg,type:water,1.5,Puissance des capacités
+rain,frlgsw,type:fire,0.5,Puissance des capacités
+rain,frlgsw,type:water,1.5,Puissance des capacités
+rain,gs,type:fire,0.5,Puissance des capacités
+rain,gs,type:water,1.5,Puissance des capacités
+rain,hgss,type:fire,0.5,Puissance des capacités
+rain,hgss,type:water,1.5,Puissance des capacités
+rain,oras,type:fire,0.5,Puissance des capacités
+rain,oras,type:water,1.5,Puissance des capacités
+rain,pt,type:fire,0.5,Puissance des capacités
+rain,pt,type:water,1.5,Puissance des capacités
+rain,rs,type:fire,0.5,Puissance des capacités
+rain,rs,type:water,1.5,Puissance des capacités
+rain,sm,type:fire,0.5,Puissance des capacités
+rain,sm,type:water,1.5,Puissance des capacités
+rain,sv,type:fire,0.5,Puissance des capacités
+rain,sv,type:water,1.5,Puissance des capacités
+rain,svdisk,type:fire,0.5,Puissance des capacités
+rain,svdisk,type:water,1.5,Puissance des capacités
+rain,svmask,type:fire,0.5,Puissance des capacités
+rain,svmask,type:water,1.5,Puissance des capacités
+rain,sw,type:fire,0.5,Puissance des capacités
+rain,sw,type:water,1.5,Puissance des capacités
+rain,swcrown,type:fire,0.5,Puissance des capacités
+rain,swcrown,type:water,1.5,Puissance des capacités
+rain,swisle,type:fire,0.5,Puissance des capacités
+rain,swisle,type:water,1.5,Puissance des capacités
+rain,usum,type:fire,0.5,Puissance des capacités
+rain,usum,type:water,1.5,Puissance des capacités
+rain,xy,type:fire,0.5,Puissance des capacités
+rain,xy,type:water,1.5,Puissance des capacités
+sandstorm,b2w2,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,bdsp,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,bw,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,dp,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,hgss,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,oras,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,pt,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,sm,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,sv,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,svdisk,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,svmask,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,sw,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,swcrown,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,swisle,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,usum,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+sandstorm,xy,stat:spd:type:rock,1.5,Déf. Spé. des Pokémon Roche
+snow,sv,stat:def:type:ice,1.5,Défense des Pokémon Glace
+snow,svdisk,stat:def:type:ice,1.5,Défense des Pokémon Glace
+snow,svmask,stat:def:type:ice,1.5,Défense des Pokémon Glace
+sun,b2w2,type:fire,1.5,Puissance des capacités
+sun,b2w2,type:water,0.5,Puissance des capacités
+sun,bdsp,type:fire,1.5,Puissance des capacités
+sun,bdsp,type:water,0.5,Puissance des capacités
+sun,bw,type:fire,1.5,Puissance des capacités
+sun,bw,type:water,0.5,Puissance des capacités
+sun,c,type:fire,1.5,Puissance des capacités
+sun,c,type:water,0.5,Puissance des capacités
+sun,dp,type:fire,1.5,Puissance des capacités
+sun,dp,type:water,0.5,Puissance des capacités
+sun,e,type:fire,1.5,Puissance des capacités
+sun,e,type:water,0.5,Puissance des capacités
+sun,frlg,type:fire,1.5,Puissance des capacités
+sun,frlg,type:water,0.5,Puissance des capacités
+sun,frlgsw,type:fire,1.5,Puissance des capacités
+sun,frlgsw,type:water,0.5,Puissance des capacités
+sun,gs,type:fire,1.5,Puissance des capacités
+sun,gs,type:water,0.5,Puissance des capacités
+sun,hgss,type:fire,1.5,Puissance des capacités
+sun,hgss,type:water,0.5,Puissance des capacités
+sun,oras,type:fire,1.5,Puissance des capacités
+sun,oras,type:water,0.5,Puissance des capacités
+sun,pt,type:fire,1.5,Puissance des capacités
+sun,pt,type:water,0.5,Puissance des capacités
+sun,rs,type:fire,1.5,Puissance des capacités
+sun,rs,type:water,0.5,Puissance des capacités
+sun,sm,type:fire,1.5,Puissance des capacités
+sun,sm,type:water,0.5,Puissance des capacités
+sun,sv,type:fire,1.5,Puissance des capacités
+sun,sv,type:water,0.5,Puissance des capacités
+sun,svdisk,type:fire,1.5,Puissance des capacités
+sun,svdisk,type:water,0.5,Puissance des capacités
+sun,svmask,type:fire,1.5,Puissance des capacités
+sun,svmask,type:water,0.5,Puissance des capacités
+sun,sw,type:fire,1.5,Puissance des capacités
+sun,sw,type:water,0.5,Puissance des capacités
+sun,swcrown,type:fire,1.5,Puissance des capacités
+sun,swcrown,type:water,0.5,Puissance des capacités
+sun,swisle,type:fire,1.5,Puissance des capacités
+sun,swisle,type:water,0.5,Puissance des capacités
+sun,usum,type:fire,1.5,Puissance des capacités
+sun,usum,type:water,0.5,Puissance des capacités
+sun,xy,type:fire,1.5,Puissance des capacités
+sun,xy,type:water,0.5,Puissance des capacités

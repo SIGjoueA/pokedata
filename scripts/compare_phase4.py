@@ -181,7 +181,8 @@ if B:
     for t, k in (("go_trade_cost", "trade_cost"), ("go_iv_floor", "iv_floor"), ("raid_tier", "raid_tier")):
         w(f"| {t} | {n(t)} | " + ", ".join(f"{v} {s_}" for s_, v in sorted(B.get(k, {}).items())) + " |")
     w(f"| go_setting (ajouts) | 3 | lucky.powerup_stardust_discount (GM), lucky.trade_chance_base (2 wikis), trade.remote (GM) |")
-    w(f"| type_efficacy (table GO) | {n('type_efficacy')} | couples ≠ 1 de la table « go », GAME_MASTER |")
+    GO_CHART_N = q("SELECT COUNT(*) FROM type_efficacy WHERE type_chart_id='go'")[0][0]
+    w(f"| type_efficacy (table GO) | {GO_CHART_N} | couples ≠ 1 de la table « go », GAME_MASTER |")
     w("")
     w("## D'où viennent les attaques *_PLUS du Pokédex\n")
     w("Ce ne sont ni des variantes Obscures ni des attaques d'événement. Le GAME_MASTER a des gabarits `VM_MOVE_TEMP_EVOLUTION_MEGA[_X|_Y]_V<num>_POKEMON_<NOM>` : "

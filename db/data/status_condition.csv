@@ -1,0 +1,10 @@
+id,kind
+burn,nonvolatile
+confusion,volatile
+flinch,volatile
+freeze,nonvolatile
+infatuation,volatile
+paralysis,nonvolatile
+poison,nonvolatile
+sleep,nonvolatile
+toxic,nonvolatile

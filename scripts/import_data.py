@@ -12,7 +12,7 @@ import reference as R
 MAN = load_manifest()
 NOW = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 DATA_VERSION = os.environ.get("DATA_VERSION", datetime.date.today().strftime("%Y.%m.%d"))
-SCHEMA_VERSION = "1.4.0"   # 1.4.0 : tables GO (migration 0005) ; 1.3.0 : statut de disponibilité form-change (migration 0004) ; 1.2.0 : statut de disponibilité npc-trade (migration 0003) ; 1.1.0 : movesets vérifiés par ensemble, provenance découpée par table (migration 0002)
+SCHEMA_VERSION = "1.5.0"   # 1.5.0 : altérations, liens de capacités, effets de talents et d'objets (migration 0006) ; 1.4.0 : tables GO (migration 0005) ; 1.3.0 : statut de disponibilité form-change (migration 0004) ; 1.2.0 : statut de disponibilité npc-trade (migration 0003) ; 1.1.0 : movesets vérifiés par ensemble, provenance découpée par table (migration 0002)
 TIER = {s[0]: s[2] for s in R.SOURCES}
 PK = CACHE / "pokeapi/data/v2/csv"
 DUMP = CACHE / "pkhex-dump"
@@ -739,7 +739,7 @@ for aid, slug, gen in ab_rows:
 out["external_id"] = (["entity_type", "entity_id", "system", "value"], ext)
 
 # ----------------------------------------------------------------------------- later phases (same namespace, same rules)
-PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c").split(",") if p]
+PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c,5a").split(",") if p]
 for _ph in PHASES:
     exec(compile(open(ROOT / f"scripts/phases/phase{_ph}.py", encoding="utf-8").read(), f"phase{_ph}.py", "exec"), globals())
 PHASE_LABEL = os.environ.get("PHASE_LABEL", "Phase " + (PHASES[-1] if PHASES else "1"))
@@ -830,7 +830,8 @@ if changed:
                                                                   ("availability", "lignes de disponibilité"),
                                                                   ("go_pokemon", "formes GO"), ("go_move", "attaques GO"), ("go_learnset", "lignes de movesets GO"),
                                                                   ("go_trade_cost", "coûts d'échange GO"), ("go_iv_floor", "planchers d'IV GO"),
-                                                                  ("raid_tier", "paliers de raid"), ("type_efficacy", "multiplicateurs de types"), ("go_release", "sorties GO")] if t in out)
+                                                                  ("raid_tier", "paliers de raid"), ("type_efficacy", "multiplicateurs de types"), ("battle_constant", "constantes de combat"),
+                                                                  ("field_effect_modifier", "modificateurs de terrain"), ("status_condition_effect", "effets d'altération"), ("nature", "natures"), ("go_release", "sorties GO")] if t in out)
                 + f"{len(tr_rows)} traductions ; {len(set(discreps))} écarts notés ; {changed} données (re)vérifiées.", canon(stats)])
     out["update_log"] = (["id", "started_at", "finished_at", "kind", "trigger", "data_version", "schema_version", "git_commit", "summary", "stats"], log)
     items = [[update_id, t, "*", "*", "verify", None, str(n), None] for t, n in sorted(changed_by_table.items())]

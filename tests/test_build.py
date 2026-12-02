@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.4.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.5.0")
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -386,6 +386,142 @@ class Api(unittest.TestCase):
     def test_search(self):
         s = json.loads((API / "search" / "fr.json").read_text("utf-8"))
         self.assertIn(["pikachu", "Pikachu", 25], s)
+
+
+class Battle(unittest.TestCase):
+    """Phase 5, lot 5a: type charts, combat constants, field effects, natures, statuses (schema 1.5.0)."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+
+    def q(self, sql, *a):
+        return self.db.execute(sql, a).fetchall()
+
+    def one(self, sql, *a):
+        return self.db.execute(sql, a).fetchone()[0]
+
+    def eff(self, chart, a, d):
+        r = self.q("SELECT factor FROM type_efficacy WHERE type_chart_id=? AND attacking_type=? AND defending_type=?", chart, a, d)
+        return r[0][0] if r else 1.0
+
+    def const(self, game, key):
+        r = self.q("SELECT value FROM battle_constant WHERE game_id=? AND key=?", game, key)
+        return json.loads(r[0][0]) if r else None
+
+    def test_schema_1_5_tables(self):
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.5.0")
+        for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
+            self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
+        # abilities and items are not filled by lot 5a (lot 5e), nor are move variants
+        for t in ("ability_effect", "item_effect", "move_variant_link"):
+            self.assertEqual(self.one(f"SELECT COUNT(*) FROM {t}"), 0, t)
+        d = self.db
+        d.execute("PRAGMA foreign_keys = OFF")
+        with self.assertRaises(sqlite3.IntegrityError):    # the vocabulary is closed (CHECK), no free text
+            d.execute("INSERT INTO ability_effect (ability_id, game_id, effect, trigger, target) VALUES (1, 'sv', 'a wiki sentence', 'passive', 'self')")
+        with self.assertRaises(sqlite3.IntegrityError):
+            d.execute("INSERT INTO item_effect (item_id, game_id, effect, trigger, target) VALUES (1, 'sv', 'stat_mult', 'whenever', 'holder')")
+        with self.assertRaises(sqlite3.IntegrityError):    # a G-Max link needs a form
+            d.execute("INSERT INTO move_variant_link (game_id, base_move_id, variant_move_id, kind) VALUES ('sw', 1, 2, 'gmax')")
+        d.rollback()
+
+    def test_type_charts(self):
+        self.assertEqual({r[0] for r in self.q("SELECT id FROM type_chart")}, {"gen1", "gen2-5", "gen6+", "go"})
+        self.assertEqual(self.q("SELECT type_chart_id FROM type_chart_game WHERE game_id IN ('rb','gs','sv','go') ORDER BY game_id"),
+                         [("go",), ("gen2-5",), ("gen1",), ("gen6+",)])
+        self.assertEqual(self.eff("gen1", "ghost", "psychic"), 0.0)           # famous gen I bug
+        self.assertEqual((self.eff("gen1", "bug", "poison"), self.eff("gen1", "poison", "bug")), (2.0, 2.0))
+        self.assertEqual((self.eff("gen1", "ice", "fire"), self.eff("gen2-5", "ice", "fire")), (1.0, 0.5))
+        self.assertEqual((self.eff("gen2-5", "ghost", "steel"), self.eff("gen2-5", "dark", "steel"), self.eff("gen6+", "ghost", "steel")), (0.5, 0.5, 1.0))
+        self.assertEqual((self.eff("gen6+", "fairy", "dragon"), self.eff("gen6+", "dragon", "fairy")), (2.0, 0.0))
+        self.assertEqual(self.one("SELECT COUNT(*) FROM type_efficacy WHERE type_chart_id IN ('gen1','gen2-5') AND 'fairy' IN (attacking_type, defending_type)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM type_efficacy WHERE type_chart_id='gen1' AND (attacking_type IN ('dark','steel') OR defending_type IN ('dark','steel'))"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM type_efficacy WHERE type_chart_id='go' AND attacking_type='fire' AND defending_type='grass'"), 1)
+
+    def test_constants(self):
+        self.assertEqual((self.const("bw", "crit_multiplier"), self.const("sv", "crit_multiplier")), (2, 1.5))
+        self.assertEqual(self.const("sv", "crit_stage_rates"), ["1/24", "1/8", "1/2", "1", "1"])
+        self.assertEqual(self.const("xy", "crit_stage_rates"), ["1/16", "1/8", "1/2", "1", "1"])
+        self.assertEqual(self.const("dp", "crit_stage_rates"), ["1/16", "1/8", "1/4", "1/3", "1/2"])
+        self.assertEqual((self.const("sv", "stab"), self.const("sv", "stab_tera_same"), self.const("sv", "stab_adaptability")), (1.5, 2, 2))
+        st = self.const("sv", "stage_multipliers")
+        self.assertEqual((st["-6"], st["0"], st["6"]), ("1/4", "1", "4"))
+        self.assertEqual(self.const("sv", "damage_random"), {"divisor": 100, "max": 100, "min": 85})
+        self.assertEqual((self.const("go", "stab"), self.const("go", "pvp.max_energy"), self.const("go", "weather.attack_bonus")), (1.2, 100, 1.2))
+
+    def test_unconfirmed_facts_are_open_not_published(self):
+        # generation II critical rates: Bulbapedia 17/256 against Poképédia and Serebii 1/16 -> open discrepancy, no row
+        self.assertIsNone(self.const("gs", "crit_stage_rates"))
+        alt = self.q("SELECT alternatives FROM discrepancy WHERE table_name='battle_constant' AND row_key=? AND rule='open'", '["gs","crit_stage_rates"]')
+        self.assertEqual(len(alt), 1)
+        self.assertIn("17/256", alt[0][0]); self.assertIn("1/16", alt[0][0])
+        # every open discrepancy of the lot corresponds to no published row
+        for t, cols in (("battle_constant", "game_id, key"), ("status_condition_effect", "status_id, game_id, key"), ("field_effect_modifier", "field_effect_id, game_id, target")):
+            n = self.one(f"""SELECT COUNT(*) FROM discrepancy d JOIN {t} x ON d.row_key = json_array({cols.replace(", ", ", ")}) WHERE d.table_name=? AND d.rule='open'""", t)
+            self.assertEqual(n, 0, t)
+
+    def test_field_effects(self):
+        m = lambda f, g, t: self.q("SELECT multiplier FROM field_effect_modifier WHERE field_effect_id=? AND game_id=? AND target=?", f, g, t)
+        self.assertEqual((m("sun", "sv", "type:fire"), m("sun", "sv", "type:water")), ([(1.5,)], [(0.5,)]))
+        self.assertEqual((m("electric-terrain", "xy", "type:electric"), m("electric-terrain", "sv", "type:electric")), ([(1.5,)], [(1.3,)]))
+        self.assertEqual(m("misty-terrain", "sv", "type:dragon"), [(0.5,)])
+        self.assertEqual(m("sandstorm", "dp", "stat:spd:type:rock"), [(1.5,)])
+        self.assertEqual(m("sandstorm", "e", "stat:spd:type:rock"), [])
+        self.assertEqual(self.q("SELECT target FROM field_effect_modifier WHERE field_effect_id='go-weather-windy' AND game_id='go' ORDER BY target"),
+                         [("type:dragon",), ("type:flying",), ("type:psychic",)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM field_effect WHERE kind='go-weather'"), 7)
+        self.assertEqual((self.const("sv", "duration.psychic-terrain"), self.const("sv", "residual.sandstorm")), (5, 0.0625))
+        self.assertIsNone(self.const("sv", "residual.hail"))                       # no hail in gen IX
+        self.assertEqual(self.one("SELECT COUNT(*) FROM field_effect_modifier WHERE multiplier IS NULL"), 0)
+
+    def test_natures(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM nature"), 25)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM nature WHERE increased IS NULL AND decreased IS NULL"), 5)
+        self.assertEqual(self.q("SELECT increased, decreased FROM nature WHERE id='adamant'"), [("atk", "spa")])
+        self.assertEqual(self.q("SELECT increased, decreased FROM nature WHERE id='timid'"), [("spe", "atk")])
+        nm = dict(self.q("SELECT language_id, text FROM translation WHERE entity_type='nature' AND entity_id='adamant' AND field='name'"))
+        self.assertEqual((nm["ja"], nm["en"], nm["fr"]), ("いじっぱり", "Adamant", "Rigide"))
+        self.assertEqual(len(nm), 10)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='nature'"), 250)
+
+    def test_status_effects(self):
+        e = lambda s, g, k: json.loads(self.q("SELECT value FROM status_condition_effect WHERE status_id=? AND game_id=? AND key=?", s, g, k)[0][0])
+        self.assertEqual((e("burn", "xy", "hp_fraction"), e("burn", "sm", "hp_fraction")), (0.125, 0.0625))
+        self.assertEqual((e("paralysis", "rb", "speed_multiplier"), e("paralysis", "sv", "speed_multiplier")), (0.25, 0.5))
+        self.assertEqual((e("confusion", "xy", "self_hit_pct"), e("confusion", "sv", "self_hit_pct")), (50, 33))
+        self.assertEqual((e("sleep", "rb", "unable_to_act_turns"), e("sleep", "sv", "unable_to_act_turns")), ({"min": 1, "max": 7}, {"min": 1, "max": 3}))
+        self.assertEqual(e("poison", "rb", "hp_fraction"), 0.0625)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM status_condition_effect WHERE status_id='freeze'"), 0)   # thaw chance: one source only
+        # Champions values from Poképédia are not used
+        self.assertEqual(self.one("SELECT COUNT(*) FROM battle_constant WHERE game_id IN ('champions','za','la')"), 0)
+
+    def test_provenance_and_no_prose(self):
+        ok = "('game-data','unanimous','majority','manual','single-source')"
+        for t, key in (("battle_constant", "json_array(game_id, key)"), ("status_condition_effect", "json_array(status_id, game_id, key)"),
+                       ("field_effect_modifier", "json_array(field_effect_id, game_id, target)"), ("nature", "json_array(id)")):
+            self.assertEqual(self.one(f"SELECT COUNT(*) FROM {t} x WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='{t}' AND v.row_key = {key} AND v.status IN {ok})"), 0, t)
+        for t in ("battle_constant", "status_condition_effect", "field_effect_modifier"):
+            self.assertEqual(self.one(f"SELECT COUNT(*) FROM {t} WHERE LENGTH(COALESCE(note,'')) > 120"), 0, t)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM battle_constant WHERE LENGTH(value) > 400"), 0)
+
+    def test_api(self):
+        idx = json.loads((API / "battle" / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["counts"]["natures"], 25)
+        self.assertGreater(idx["counts"]["constants"], 300)
+        nat = json.loads((API / "battle" / "natures.json").read_text("utf-8"))
+        self.assertEqual(len(nat["natures"]), 25)
+        sv = json.loads((API / "battle" / "constants" / "sv.json").read_text("utf-8"))
+        self.assertEqual(sv["constants"]["crit_multiplier"]["value"], 1.5)
+        self.assertEqual(sv["type_chart"], "gen6+")
+        ch = json.loads((API / "type" / "charts.json").read_text("utf-8"))["charts"]
+        self.assertEqual(ch["gen1"]["efficacy"]["ghost"]["psychic"], 0.0)
+        self.assertEqual(set(ch), {"gen1", "gen2-5", "gen6+", "go"})
+        fe = {e["id"] for e in json.loads((API / "battle" / "field-effects.json").read_text("utf-8"))["effects"]}
+        self.assertTrue({"sun", "electric-terrain", "trick-room", "go-weather-clear"} <= fe)
+        self.assertEqual(len(json.loads((API / "battle" / "status.json").read_text("utf-8"))["statuses"]), 9)
+        eps = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
+        for k in ("battle_index", "battle_constants", "battle_constants_game", "battle_field_effects", "battle_status", "battle_natures"):
+            self.assertIn(k, eps)
 
 
 if __name__ == "__main__":

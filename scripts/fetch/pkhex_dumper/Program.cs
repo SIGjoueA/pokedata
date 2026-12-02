@@ -17,6 +17,7 @@ var langs = new[] { "ja", "en", "fr", "de", "it", "es", "es-419", "ko", "zh-Hans
 var outDir = args.Length > 0 ? args[0] : "out";
 Directory.CreateDirectory(outDir);
 if (args.Length > 1 && args[1] == "events") { Events.Run(outDir); return; }   // Mystery Gift database only
+if (args.Length > 1 && args[1] == "battle") { Battle.Run(outDir); return; }   // nature names only (phase 5)
 var en = GameInfo.GetStrings("en");
 foreach (var (id, t, ctx) in tables) {
   var rows = new List<object>();

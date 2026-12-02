@@ -640,6 +640,58 @@ def main():
     dl = {"data_version": dv, "url": f"https://github.com/{REPO}/releases/download/data-{dv}/{asset}",
           "release": f"https://github.com/{REPO}/releases/tag/data-{dv}"}
     write("download.json", dl)
+    # ---------------------------------------------------------------- phase 5a: battle mechanics (constants, field effects, statuses, natures)
+    def jv(v):
+        try: return json.loads(v)
+        except (TypeError, ValueError): return v
+    def open_q(*tables):
+        res = collections.defaultdict(list)
+        for r in q("SELECT * FROM discrepancy WHERE rule='open' AND table_name IN (%s) ORDER BY id" % ",".join("?" * len(tables)), *tables):
+            res[r["table_name"]].append({"row": json.loads(r["row_key"]), "claimed": jv(r["chosen_value"]), "sources": json.loads(r["alternatives"]), "note": r["note"]})
+        return res
+    bsnap = meta["data_version"]
+    consts = collections.defaultdict(dict)
+    for r in q("SELECT * FROM battle_constant ORDER BY game_id, key"):
+        if okv("battle_constant", rk(r["game_id"], r["key"])):
+            consts[r["game_id"]][r["key"]] = {"value": jv(r["value"]), **({"unit": r["unit"]} if r["unit"] else {}), **({"note": r["note"]} if r["note"] else {}),
+                                              "status": status("battle_constant", rk(r["game_id"], r["key"]))}
+    oq = open_q("battle_constant", "field_effect_modifier", "status_condition_effect", "type_efficacy", "nature")
+    if consts:
+        for g_, kv in consts.items():
+            write(f"battle/constants/{g_}.json", {"game_id": g_, "constants": kv, "type_chart": next(iter(q("SELECT type_chart_id FROM type_chart_game WHERE game_id=?", g_)), [None])[0]})
+        write("battle/constants.json", {"note": "constantes de combat par jeu ; valeur = nombre, texte de formule ou JSON ; les faits que moins de deux sources confirment ne sont pas publiés (voir open_questions)",
+                                        "games": {g_: kv for g_, kv in sorted(consts.items())}, "open_questions": oq["battle_constant"]})
+        fe = {}
+        for r in q("SELECT * FROM field_effect ORDER BY kind, id"):
+            if okv("field_effect", rk(r["id"])): fe[r["id"]] = {"id": r["id"], "kind": r["kind"], "modifiers": []}
+        for r in q("SELECT * FROM field_effect_modifier ORDER BY field_effect_id, game_id, target"):
+            if r["field_effect_id"] in fe and okv("field_effect_modifier", rk(r["field_effect_id"], r["game_id"], r["target"])):
+                fe[r["field_effect_id"]]["modifiers"].append({"game_id": r["game_id"], "target": r["target"], "multiplier": r["multiplier"],
+                                                              **({"note": r["note"]} if r["note"] else {})})
+        for r in q("SELECT game_id, key, value FROM battle_constant WHERE key LIKE 'duration.%' OR key LIKE 'residual.%'"):
+            fid = r["key"].split(".", 1)[1]
+            fid = {"weather": None, "hail": "hail", "sandstorm": "sandstorm"}.get(fid, fid)
+            if fid in fe and okv("battle_constant", rk(r["game_id"], r["key"])):
+                fe[fid].setdefault("constants", {}).setdefault(r["game_id"], {})[r["key"]] = jv(r["value"])
+        write("battle/field-effects.json", {"note": "multiplicateurs seulement dans modifiers ; durées et fractions de PV dans constants", "effects": list(fe.values()),
+                                            "open_questions": oq["field_effect_modifier"]})
+        st = {}
+        for r in q("SELECT * FROM status_condition ORDER BY kind, id"):
+            if okv("status_condition", rk(r["id"])): st[r["id"]] = {"id": r["id"], "kind": r["kind"], "names": names.get(("status_condition", r["id"]), {}), "effects": {}}
+        for r in q("SELECT * FROM status_condition_effect ORDER BY status_id, game_id, key"):
+            if r["status_id"] in st and okv("status_condition_effect", rk(r["status_id"], r["game_id"], r["key"])):
+                st[r["status_id"]]["effects"].setdefault(r["game_id"], {})[r["key"]] = {"value": jv(r["value"]), **({"unit": r["unit"]} if r["unit"] else {})}
+        write("battle/status.json", {"statuses": list(st.values()), "open_questions": oq["status_condition_effect"]})
+        nat = []
+        for r in q("SELECT * FROM nature ORDER BY id"):
+            if okv("nature", rk(r["id"])): nat.append({"id": r["id"], "increased": r["increased"], "decreased": r["decreased"], "names": names.get(("nature", r["id"]), {})})
+        write("battle/natures.json", {"note": "+10 % / -10 % sur la stat indiquée ; neutre = aucune", "natures": nat, "open_questions": oq["nature"]})
+        write("battle/index.json", {"files": {"constants": "battle/constants.json", "constants_game": "battle/constants/{game_id}.json", "field_effects": "battle/field-effects.json",
+                                              "status": "battle/status.json", "natures": "battle/natures.json", "type_charts": "type/charts.json"},
+                                    "counts": {"constants": sum(len(v) for v in consts.values()), "games": len(consts), "field_effects": len(fe), "statuses": len(st), "natures": len(nat),
+                                               "type_charts": len(charts)},
+                                    "open_questions": {k: len(v) for k, v in oq.items()}})
+        go_counts.update({"battle_constants": sum(len(v) for v in consts.values()), "field_effects": len(fe), "status_conditions": len(st), "natures": len(nat)})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
               "translations": db.execute("SELECT COUNT(*) FROM translation").fetchone()[0],
               "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist),
@@ -666,6 +718,8 @@ def main():
                              "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
                              "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
                              "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "type_charts": "type/charts.json",
+                             "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json",
+                             "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

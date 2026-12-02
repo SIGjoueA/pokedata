@@ -12,7 +12,7 @@ ORDER = ["language", "generation", "region", "game", "version", "game_language",
          "encounter", "encounter_condition_link", "availability", "shiny_rule", "shiny_lock", "go_cp_multiplier",
          "go_pokemon", "go_release", "go_move", "go_move_stats", "go_learnset", "go_costume", "go_power_up_cost",
          "go_friendship_level", "go_trade_cost", "go_iv_floor", "go_setting", "battle_constant",
-         "field_effect", "field_effect_modifier", "raid_tier", "raid_boss", "battle_format", "battle_format_form",
+         "field_effect", "field_effect_modifier", "status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect", "raid_tier", "raid_boss", "battle_format", "battle_format_form",
          "source", "game_map", "map_position", "translation", "external_id", "nature", "update_log",
          "source_document", "citation", "verification", "discrepancy", "update_log_item"]
 

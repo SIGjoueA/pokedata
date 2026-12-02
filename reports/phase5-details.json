@@ -1,0 +1,2524 @@
+{
+ "chart_cells": {
+  "gen1": {
+   "non_neutral": 82,
+   "wiki_disagreements": 0
+  },
+  "gen2-5": {
+   "non_neutral": 110,
+   "wiki_disagreements": 0
+  },
+  "gen6+": {
+   "non_neutral": 120,
+   "wiki_disagreements": 0
+  }
+ },
+ "counts": {
+  "ability_effect": 0,
+  "battle_constant": 345,
+  "field_effect": 20,
+  "field_effect_modifier": 166,
+  "item_effect": 0,
+  "move_variant_link": 0,
+  "nature": 25,
+  "status_condition": 9,
+  "status_condition_effect": 192,
+  "type_chart": 4,
+  "type_chart_game": 30,
+  "type_efficacy": 432
+ },
+ "crit_tables": {
+  "bulbapedia": {
+   "gen2": [
+    0.06640625,
+    0.125,
+    0.25,
+    0.33203125,
+    0.5
+   ],
+   "gen3-5": [
+    0.0625,
+    0.125,
+    0.25,
+    0.3333333333333333,
+    0.5
+   ],
+   "gen6": [
+    0.0625,
+    0.125,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "gen7+": [
+    0.041666666666666664,
+    0.125,
+    0.5,
+    1.0,
+    1.0
+   ]
+  },
+  "pokepedia": {
+   "g25": [
+    0.0625,
+    0.125,
+    0.25,
+    0.3333333333333333,
+    0.5
+   ],
+   "g6": [
+    0.0625,
+    0.125,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "g7": [
+    0.041666666666666664,
+    0.125,
+    0.5,
+    1.0,
+    1.0
+   ]
+  },
+  "serebii": {
+   "g25": [
+    0.0625,
+    0.125,
+    0.25,
+    0.33299999999999996,
+    0.5
+   ],
+   "g6": [
+    0.0625,
+    0.125,
+    0.5,
+    1.0,
+    1.0
+   ],
+   "g7": [
+    0.0417,
+    0.125,
+    0.5,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "discrepancies": {
+  "battle_constant:open": 36,
+  "field_effect_modifier:open": 13,
+  "status_condition_effect:open": 23
+ },
+ "fe_games": {
+  "electric-terrain": [
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "grassy-terrain": [
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "gravity": [
+   "dp",
+   "pt",
+   "hgss",
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "bdsp",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "hail": [
+   "rs",
+   "e",
+   "frlg",
+   "frlgsw",
+   "dp",
+   "pt",
+   "hgss",
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "bdsp"
+  ],
+  "magic-room": [
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "misty-terrain": [
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "psychic-terrain": [
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "rain": [
+   "gs",
+   "c",
+   "rs",
+   "e",
+   "frlg",
+   "frlgsw",
+   "dp",
+   "pt",
+   "hgss",
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "bdsp",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "sandstorm": [
+   "gs",
+   "c",
+   "rs",
+   "e",
+   "frlg",
+   "frlgsw",
+   "dp",
+   "pt",
+   "hgss",
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "bdsp",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "snow": [
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "sun": [
+   "gs",
+   "c",
+   "rs",
+   "e",
+   "frlg",
+   "frlgsw",
+   "dp",
+   "pt",
+   "hgss",
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "bdsp",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "trick-room": [
+   "dp",
+   "pt",
+   "hgss",
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "bdsp",
+   "sv",
+   "svmask",
+   "svdisk"
+  ],
+  "wonder-room": [
+   "bw",
+   "b2w2",
+   "xy",
+   "oras",
+   "sm",
+   "usum",
+   "sw",
+   "swisle",
+   "swcrown",
+   "sv",
+   "svmask",
+   "svdisk"
+  ]
+ },
+ "items": [
+  {
+   "alternatives": [
+    {
+     "document_id": 3162,
+     "source": "bulbapedia",
+     "value": "[\"17/256\",\"1/8\",\"1/4\",\"85/256\",\"1/2\"]"
+    },
+    {
+     "document_id": 3163,
+     "source": "pokepedia",
+     "value": "[\"1/16\",\"1/8\",\"1/4\",\"1/3\",\"1/2\"]"
+    },
+    {
+     "document_id": 3164,
+     "source": "serebii",
+     "value": "[\"1/16\",\"1/8\",\"1/4\",\"1/3\",\"1/2\"]"
+    }
+   ],
+   "claimed": "[\"gs\",\"crit_stage_rates\",\"[\\\"17/256\\\",\\\"1/8\\\",\\\"1/4\\\",\\\"85/256\\\",\\\"1/2\\\"]\",\"probability\",\"Gén. II\"]",
+   "note": "Gén. II : Bulbapedia 17/256 et 85/256, Poképédia et Serebii 1/16 et 1/3 (palier +0 et +3) : non publié",
+   "row": "[\"gs\",\"crit_stage_rates\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3162,
+     "source": "bulbapedia",
+     "value": "[\"17/256\",\"1/8\",\"1/4\",\"85/256\",\"1/2\"]"
+    },
+    {
+     "document_id": 3163,
+     "source": "pokepedia",
+     "value": "[\"1/16\",\"1/8\",\"1/4\",\"1/3\",\"1/2\"]"
+    },
+    {
+     "document_id": 3164,
+     "source": "serebii",
+     "value": "[\"1/16\",\"1/8\",\"1/4\",\"1/3\",\"1/2\"]"
+    }
+   ],
+   "claimed": "[\"c\",\"crit_stage_rates\",\"[\\\"17/256\\\",\\\"1/8\\\",\\\"1/4\\\",\\\"85/256\\\",\\\"1/2\\\"]\",\"probability\",\"Gén. II\"]",
+   "note": "Gén. II : Bulbapedia 17/256 et 85/256, Poképédia et Serebii 1/16 et 1/3 (palier +0 et +3) : non publié",
+   "row": "[\"c\",\"crit_stage_rates\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3169,
+     "source": "bulbapedia",
+     "value": "\"2.25\""
+    }
+   ],
+   "claimed": "[\"sv\",\"stab_tera_adaptability\",\"2.25\",\"multiplier\",\"Adaptabilité + type Téracristal identique\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"sv\",\"stab_tera_adaptability\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3169,
+     "source": "bulbapedia",
+     "value": "\"2.25\""
+    }
+   ],
+   "claimed": "[\"svmask\",\"stab_tera_adaptability\",\"2.25\",\"multiplier\",\"Adaptabilité + type Téracristal identique\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"svmask\",\"stab_tera_adaptability\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3169,
+     "source": "bulbapedia",
+     "value": "\"2.25\""
+    }
+   ],
+   "claimed": "[\"svdisk\",\"stab_tera_adaptability\",\"2.25\",\"multiplier\",\"Adaptabilité + type Téracristal identique\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"svdisk\",\"stab_tera_adaptability\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}"
+    }
+   ],
+   "claimed": "[\"rb\",\"stage_multipliers\",\"{\\\"-1\\\":\\\"2/3\\\",\\\"-2\\\":\\\"1/2\\\",\\\"-3\\\":\\\"2/5\\\",\\\"-4\\\":\\\"1/3\\\",\\\"-5\\\":\\\"5/18\\\",\\\"-6\\\":\\\"1/4\\\",\\\"0\\\":\\\"1\\\",\\\"1\\\":\\\"3/2\\\",\\\"2\\\":\\\"2\\\",\\\"3\\\":\\\"5/2\\\",\\\"4\\\":\\\"3\\\",\\\"5\\\":\\\"7/2\\\",\\\"6\\\":\\\"4\\\"}\",\"multiplier\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"rb\",\"stage_multipliers\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}"
+    }
+   ],
+   "claimed": "[\"y\",\"stage_multipliers\",\"{\\\"-1\\\":\\\"2/3\\\",\\\"-2\\\":\\\"1/2\\\",\\\"-3\\\":\\\"2/5\\\",\\\"-4\\\":\\\"1/3\\\",\\\"-5\\\":\\\"5/18\\\",\\\"-6\\\":\\\"1/4\\\",\\\"0\\\":\\\"1\\\",\\\"1\\\":\\\"3/2\\\",\\\"2\\\":\\\"2\\\",\\\"3\\\":\\\"5/2\\\",\\\"4\\\":\\\"3\\\",\\\"5\\\":\\\"7/2\\\",\\\"6\\\":\\\"4\\\"}\",\"multiplier\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"y\",\"stage_multipliers\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}"
+    }
+   ],
+   "claimed": "[\"gs\",\"stage_multipliers\",\"{\\\"-1\\\":\\\"2/3\\\",\\\"-2\\\":\\\"1/2\\\",\\\"-3\\\":\\\"2/5\\\",\\\"-4\\\":\\\"1/3\\\",\\\"-5\\\":\\\"5/18\\\",\\\"-6\\\":\\\"1/4\\\",\\\"0\\\":\\\"1\\\",\\\"1\\\":\\\"3/2\\\",\\\"2\\\":\\\"2\\\",\\\"3\\\":\\\"5/2\\\",\\\"4\\\":\\\"3\\\",\\\"5\\\":\\\"7/2\\\",\\\"6\\\":\\\"4\\\"}\",\"multiplier\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"gs\",\"stage_multipliers\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}"
+    }
+   ],
+   "claimed": "[\"c\",\"stage_multipliers\",\"{\\\"-1\\\":\\\"2/3\\\",\\\"-2\\\":\\\"1/2\\\",\\\"-3\\\":\\\"2/5\\\",\\\"-4\\\":\\\"1/3\\\",\\\"-5\\\":\\\"5/18\\\",\\\"-6\\\":\\\"1/4\\\",\\\"0\\\":\\\"1\\\",\\\"1\\\":\\\"3/2\\\",\\\"2\\\":\\\"2\\\",\\\"3\\\":\\\"5/2\\\",\\\"4\\\":\\\"3\\\",\\\"5\\\":\\\"7/2\\\",\\\"6\\\":\\\"4\\\"}\",\"multiplier\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"c\",\"stage_multipliers\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "Gen II-IV (table propre)"
+    }
+   ],
+   "claimed": "[\"rs\",\"stage_multipliers_accuracy\",\"\",\"multiplier\",\"Gén. III-IV\"]",
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"rs\",\"stage_multipliers_accuracy\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "Gen II-IV (table propre)"
+    }
+   ],
+   "claimed": "[\"e\",\"stage_multipliers_accuracy\",\"\",\"multiplier\",\"Gén. III-IV\"]",
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"e\",\"stage_multipliers_accuracy\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "Gen II-IV (table propre)"
+    }
+   ],
+   "claimed": "[\"frlg\",\"stage_multipliers_accuracy\",\"\",\"multiplier\",\"Gén. III-IV\"]",
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"frlg\",\"stage_multipliers_accuracy\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "Gen II-IV (table propre)"
+    }
+   ],
+   "claimed": "[\"frlgsw\",\"stage_multipliers_accuracy\",\"\",\"multiplier\",\"Gén. III-IV\"]",
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"frlgsw\",\"stage_multipliers_accuracy\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "Gen II-IV (table propre)"
+    }
+   ],
+   "claimed": "[\"dp\",\"stage_multipliers_accuracy\",\"\",\"multiplier\",\"Gén. III-IV\"]",
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"dp\",\"stage_multipliers_accuracy\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "Gen II-IV (table propre)"
+    }
+   ],
+   "claimed": "[\"pt\",\"stage_multipliers_accuracy\",\"\",\"multiplier\",\"Gén. III-IV\"]",
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"pt\",\"stage_multipliers_accuracy\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3170,
+     "source": "bulbapedia",
+     "value": "Gen II-IV (table propre)"
+    }
+   ],
+   "claimed": "[\"hgss\",\"stage_multipliers_accuracy\",\"\",\"multiplier\",\"Gén. III-IV\"]",
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"hgss\",\"stage_multipliers_accuracy\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3172,
+     "source": "bulbapedia",
+     "value": "217-255 / 255"
+    }
+   ],
+   "claimed": "[\"rb\",\"damage_random\",\"\",\"integer\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"rb\",\"damage_random\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3172,
+     "source": "bulbapedia",
+     "value": "217-255 / 255"
+    }
+   ],
+   "claimed": "[\"y\",\"damage_random\",\"\",\"integer\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"y\",\"damage_random\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3172,
+     "source": "bulbapedia",
+     "value": "217-255 / 255"
+    }
+   ],
+   "claimed": "[\"gs\",\"damage_random\",\"\",\"integer\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"gs\",\"damage_random\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3172,
+     "source": "bulbapedia",
+     "value": "217-255 / 255"
+    }
+   ],
+   "claimed": "[\"c\",\"damage_random\",\"\",\"integer\",\"Gén. I-II\"]",
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"c\",\"damage_random\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"bw\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"bw\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"b2w2\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"b2w2\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"xy\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"xy\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"oras\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"oras\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"sm\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"sm\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"usum\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"usum\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"sw\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"sw\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"swisle\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"swisle\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"swcrown\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"swcrown\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"bdsp\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"bdsp\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"sv\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"sv\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"svmask\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"svmask\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3188,
+     "source": "bulbapedia",
+     "value": "6840/4096"
+    },
+    {
+     "document_id": 471,
+     "source": "pokepedia",
+     "value": "5/3"
+    }
+   ],
+   "claimed": "[\"gravity\",\"svdisk\",\"accuracy:all\",1.669921875,\"Précision de toutes les capacités\"]",
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"svdisk\",\"accuracy:all\"]",
+   "rule": "open",
+   "table": "field_effect_modifier"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"dp\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"dp\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"pt\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"pt\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"hgss\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"hgss\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"bw\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"bw\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"b2w2\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"b2w2\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"xy\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"xy\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"oras\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"oras\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"sm\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"sm\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"usum\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"usum\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"sw\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"sw\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"swisle\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"swisle\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"swcrown\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"swcrown\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"bdsp\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"bdsp\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"sv\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"sv\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"svmask\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"svmask\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3190,
+     "source": "bulbapedia",
+     "value": "\"5\""
+    }
+   ],
+   "claimed": "[\"svdisk\",\"duration.trick-room\",\"5\",\"turns\",\"\"]",
+   "note": "1 source(s) sur 3 : non publié",
+   "row": "[\"svdisk\",\"duration.trick-room\"]",
+   "rule": "open",
+   "table": "battle_constant"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3201,
+     "source": "bulbapedia",
+     "value": "1/16"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "1/8 avant la 7e génération"
+    }
+   ],
+   "claimed": "[\"burn\",\"rb\",\"hp_fraction\",\"0.0625\",\"fraction_max_hp\",\"\"]",
+   "note": "Gén. I : Bulbapedia 1/16, Poképédia (1/8 avant la gén. VII) : non publié",
+   "row": "[\"burn\",\"rb\",\"hp_fraction\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3201,
+     "source": "bulbapedia",
+     "value": "1/16"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "1/8 avant la 7e génération"
+    }
+   ],
+   "claimed": "[\"burn\",\"y\",\"hp_fraction\",\"0.0625\",\"fraction_max_hp\",\"\"]",
+   "note": "Gén. I : Bulbapedia 1/16, Poképédia (1/8 avant la gén. VII) : non publié",
+   "row": "[\"burn\",\"y\",\"hp_fraction\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"rs\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"rs\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"e\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"e\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"frlg\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"frlg\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"frlgsw\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"frlgsw\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"dp\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"dp\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"pt\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"pt\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"hgss\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"hgss\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"bw\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"bw\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"b2w2\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"b2w2\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"xy\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"xy\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"oras\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"oras\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"sm\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"sm\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"usum\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"usum\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"lgpe\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"lgpe\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"sw\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"sw\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"swisle\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"swisle\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"swcrown\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"swcrown\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"bdsp\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"bdsp\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"sv\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"sv\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"svmask\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"svmask\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  },
+  {
+   "alternatives": [
+    {
+     "document_id": 3208,
+     "source": "bulbapedia",
+     "value": "20 (10 en gén. II)"
+    },
+    {
+     "document_id": 3202,
+     "source": "pokepedia",
+     "value": "25 (valeur de Champions, écartée)"
+    }
+   ],
+   "claimed": "[\"freeze\",\"svdisk\",\"thaw_chance_pct\",\"20\",\"percent\",\"\"]",
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"svdisk\",\"thaw_chance_pct\"]",
+   "rule": "open",
+   "table": "status_condition_effect"
+  }
+ ],
+ "missing_pages": [
+  "pokepedia:Distorsion (capacité)"
+ ],
+ "natures_parsed": {
+  "bulbapedia": 25,
+  "pokepedia": 25,
+  "serebii": 24
+ },
+ "open": {
+  "battle_constant": 36,
+  "field_effect_modifier": 13,
+  "status_condition_effect": 23
+ },
+ "open_items": [
+  {
+   "claimed": [
+    "gs",
+    "crit_stage_rates",
+    "[\"17/256\",\"1/8\",\"1/4\",\"85/256\",\"1/2\"]",
+    "probability",
+    "Gén. II"
+   ],
+   "note": "Gén. II : Bulbapedia 17/256 et 85/256, Poképédia et Serebii 1/16 et 1/3 (palier +0 et +3) : non publié",
+   "row": "[\"gs\",\"crit_stage_rates\"]",
+   "sources": 3,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "c",
+    "crit_stage_rates",
+    "[\"17/256\",\"1/8\",\"1/4\",\"85/256\",\"1/2\"]",
+    "probability",
+    "Gén. II"
+   ],
+   "note": "Gén. II : Bulbapedia 17/256 et 85/256, Poképédia et Serebii 1/16 et 1/3 (palier +0 et +3) : non publié",
+   "row": "[\"c\",\"crit_stage_rates\"]",
+   "sources": 3,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "sv",
+    "stab_tera_adaptability",
+    "2.25",
+    "multiplier",
+    "Adaptabilité + type Téracristal identique"
+   ],
+   "note": null,
+   "row": "[\"sv\",\"stab_tera_adaptability\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "svmask",
+    "stab_tera_adaptability",
+    "2.25",
+    "multiplier",
+    "Adaptabilité + type Téracristal identique"
+   ],
+   "note": null,
+   "row": "[\"svmask\",\"stab_tera_adaptability\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "svdisk",
+    "stab_tera_adaptability",
+    "2.25",
+    "multiplier",
+    "Adaptabilité + type Téracristal identique"
+   ],
+   "note": null,
+   "row": "[\"svdisk\",\"stab_tera_adaptability\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "rb",
+    "stage_multipliers",
+    "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}",
+    "multiplier",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"rb\",\"stage_multipliers\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "y",
+    "stage_multipliers",
+    "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}",
+    "multiplier",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"y\",\"stage_multipliers\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "gs",
+    "stage_multipliers",
+    "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}",
+    "multiplier",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"gs\",\"stage_multipliers\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "c",
+    "stage_multipliers",
+    "{\"-1\":\"2/3\",\"-2\":\"1/2\",\"-3\":\"2/5\",\"-4\":\"1/3\",\"-5\":\"5/18\",\"-6\":\"1/4\",\"0\":\"1\",\"1\":\"3/2\",\"2\":\"2\",\"3\":\"5/2\",\"4\":\"3\",\"5\":\"7/2\",\"6\":\"4\"}",
+    "multiplier",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule (Serebii : table différente, 29 % au lieu de 28 %) : non publié",
+   "row": "[\"c\",\"stage_multipliers\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "rs",
+    "stage_multipliers_accuracy",
+    "",
+    "multiplier",
+    "Gén. III-IV"
+   ],
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"rs\",\"stage_multipliers_accuracy\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "e",
+    "stage_multipliers_accuracy",
+    "",
+    "multiplier",
+    "Gén. III-IV"
+   ],
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"e\",\"stage_multipliers_accuracy\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "frlg",
+    "stage_multipliers_accuracy",
+    "",
+    "multiplier",
+    "Gén. III-IV"
+   ],
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"frlg\",\"stage_multipliers_accuracy\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "frlgsw",
+    "stage_multipliers_accuracy",
+    "",
+    "multiplier",
+    "Gén. III-IV"
+   ],
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"frlgsw\",\"stage_multipliers_accuracy\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "dp",
+    "stage_multipliers_accuracy",
+    "",
+    "multiplier",
+    "Gén. III-IV"
+   ],
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"dp\",\"stage_multipliers_accuracy\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "pt",
+    "stage_multipliers_accuracy",
+    "",
+    "multiplier",
+    "Gén. III-IV"
+   ],
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"pt\",\"stage_multipliers_accuracy\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "hgss",
+    "stage_multipliers_accuracy",
+    "",
+    "multiplier",
+    "Gén. III-IV"
+   ],
+   "note": "Précision gén. III-IV : Bulbapedia seule : non publié",
+   "row": "[\"hgss\",\"stage_multipliers_accuracy\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "rb",
+    "damage_random",
+    "",
+    "integer",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"rb\",\"damage_random\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "y",
+    "damage_random",
+    "",
+    "integer",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"y\",\"damage_random\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "gs",
+    "damage_random",
+    "",
+    "integer",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"gs\",\"damage_random\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "c",
+    "damage_random",
+    "",
+    "integer",
+    "Gén. I-II"
+   ],
+   "note": "Gén. I-II : Bulbapedia seule : non publié",
+   "row": "[\"c\",\"damage_random\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "bw",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"bw\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "b2w2",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"b2w2\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "xy",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"xy\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "oras",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"oras\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "sm",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"sm\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "usum",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"usum\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "sw",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"sw\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "swisle",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"swisle\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "swcrown",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"swcrown\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "bdsp",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"bdsp\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "sv",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"sv\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "svmask",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"svmask\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "gravity",
+    "svdisk",
+    "accuracy:all",
+    1.669921875,
+    "Précision de toutes les capacités"
+   ],
+   "note": "Gén. V et suivantes : Bulbapedia 6840/4096, Poképédia 5/3 : non publié",
+   "row": "[\"gravity\",\"svdisk\",\"accuracy:all\"]",
+   "sources": 2,
+   "table": "field_effect_modifier"
+  },
+  {
+   "claimed": [
+    "dp",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"dp\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "pt",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"pt\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "hgss",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"hgss\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "bw",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"bw\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "b2w2",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"b2w2\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "xy",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"xy\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "oras",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"oras\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "sm",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"sm\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "usum",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"usum\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "sw",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"sw\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "swisle",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"swisle\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "swcrown",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"swcrown\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "bdsp",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"bdsp\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "sv",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"sv\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "svmask",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"svmask\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "svdisk",
+    "duration.trick-room",
+    "5",
+    "turns",
+    ""
+   ],
+   "note": null,
+   "row": "[\"svdisk\",\"duration.trick-room\"]",
+   "sources": 1,
+   "table": "battle_constant"
+  },
+  {
+   "claimed": [
+    "burn",
+    "rb",
+    "hp_fraction",
+    "0.0625",
+    "fraction_max_hp",
+    ""
+   ],
+   "note": "Gén. I : Bulbapedia 1/16, Poképédia (1/8 avant la gén. VII) : non publié",
+   "row": "[\"burn\",\"rb\",\"hp_fraction\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "burn",
+    "y",
+    "hp_fraction",
+    "0.0625",
+    "fraction_max_hp",
+    ""
+   ],
+   "note": "Gén. I : Bulbapedia 1/16, Poképédia (1/8 avant la gén. VII) : non publié",
+   "row": "[\"burn\",\"y\",\"hp_fraction\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "rs",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"rs\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "e",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"e\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "frlg",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"frlg\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "frlgsw",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"frlgsw\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "dp",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"dp\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "pt",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"pt\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "hgss",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"hgss\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "bw",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"bw\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "b2w2",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"b2w2\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "xy",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"xy\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "oras",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"oras\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "sm",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"sm\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "usum",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"usum\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "lgpe",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"lgpe\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "sw",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"sw\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "swisle",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"swisle\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "swcrown",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"swcrown\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "bdsp",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"bdsp\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "sv",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"sv\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "svmask",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"svmask\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  },
+  {
+   "claimed": [
+    "freeze",
+    "svdisk",
+    "thaw_chance_pct",
+    "20",
+    "percent",
+    ""
+   ],
+   "note": "Dégel : Bulbapedia seule pour les gén. III à IX (Poképédia ne donne que la valeur de Champions) : non publié",
+   "row": "[\"freeze\",\"svdisk\",\"thaw_chance_pct\"]",
+   "sources": 2,
+   "table": "status_condition_effect"
+  }
+ ],
+ "published": {
+  "battle_constant": 345,
+  "field_effect": 20,
+  "field_effect_modifier": 166,
+  "nature": 25,
+  "status_condition": 9,
+  "status_condition_effect": 192,
+  "type_chart": 3,
+  "type_chart_game": 29,
+  "type_efficacy": 312
+ },
+ "stage_tables": {
+  "bulba_acc": 13,
+  "bulba_stats": 13,
+  "pokepedia_rows": [
+   13,
+   13
+  ]
+ }
+}

@@ -3155,3 +3155,55 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 3154,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Event_Pok%C3%A9mon_%28GO%29 (oldid 4655366),4655366,2026-12-02T05:38:57Z,d5bea7f19538dbb9bd875f8d69b47bf41ef8ef34e169a9a544db93f24c33504f
 3155,pogowiki,https://pokemongo.fandom.com/wiki/List_of_Event_Pok%C3%A9mon_by_release_date (oldid 191168),191168,2026-12-02T05:38:57Z,8e0a855b0f68b4954be50cecc0720a0d36706718e401bac41ff5076c4b2d6505
 3156,pogowiki,https://pokemongo.fandom.com/wiki/Event_Pok%C3%A9mon (oldid 191916),191916,2026-12-02T05:38:57Z,4e120eb7d14b7a806ec60b9b747aae63d0f1f4fa653e1cdbcceb98dc86f9ab6e
+3157,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart (oldid 4632925),4632925,2026-12-02T06:25:12Z,f71512ae663ee83e623fc1e96f8ec8cb2e8ae548e2137e2a0617ab43a9742e5d
+3158,pokepedia,https://www.pokepedia.fr/Table_des_types (oldid 3622420),3622420,2026-12-02T06:25:12Z,c66563516958395782602da63bdb01a14389498f75f6fa29df5f70921e30d5c9
+3159,serebii,https://www.serebii.net/games/type.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T06:25:12Z,c3bada32f0565a1b60b465b33b008a988d50fbccddde6d69fa6c773e2eb320ad
+3160,pokeapi,type_efficacy.csv,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,cdd7de4066680414d0a2433af805f139f425d6350cbf998ecab559a0fe8ff587
+3161,showdown,data/typechart.ts,c7fa6f16503de510c319239b5b2d29d4f7abd8c4,2026-11-25T19:57:08Z,9b4cd632118111e4f3154e2ad50e752e07463fbae655e85f44304101bd90b1ad
+3162,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Critical_hit (oldid 4614399),4614399,2026-12-02T06:25:12Z,d58be17efcc11af23b623db5da81e5f0bd0fef2ead3effb9451c8dd6a8f8aaf1
+3163,pokepedia,https://www.pokepedia.fr/Coup_critique (oldid 3609812),3609812,2026-12-02T06:25:12Z,f1cfe84a0031a47de9430f6cd3c943e6c0a047917e62b9fa6f9dd4e7a36945af
+3164,serebii,https://www.serebii.net/games/criticalhits.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T06:25:12Z,fb7fd8256c1db4c001061ea3ea1e6010c5de3775a08f9b8b25cbeb781da56c06
+3165,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Same-type_attack_bonus (oldid 4360901),4360901,2026-12-02T06:25:12Z,c67a5aac3ec30beec1b985be69ce2419cdd334f1a36b8dbad0f85c93989fecdf
+3166,pokepedia,https://www.pokepedia.fr/STAB (oldid 2995919),2995919,2026-12-02T06:25:12Z,0b673994fab64c12d94a0bcfa522ebf5088c29180bf381ce370b33aef4ee313c
+3167,serebii,https://www.serebii.net/games/damage.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T06:25:12Z,c2edb28a2f01ff7cbf333be34fe2d683e4592d8314c166e205fe0a8c8d9f25c9
+3168,pokepedia,https://www.pokepedia.fr/T%C3%A9racristallisation (oldid 3616066),3616066,2026-12-02T06:25:12Z,90169a55ef62de0fb8c4d73df16262d96dfedba002fb1e8a91294e870cb96370
+3169,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Terastal_phenomenon (oldid 4678887),4678887,2026-12-02T06:25:12Z,ba73694f5e38ebc6630812b9110db45175ab047e0790be06c118b6affb9a2fd0
+3170,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Stat_modifier (oldid 4630667),4630667,2026-12-02T06:25:12Z,d8e7032b1d927d5646aebcf1e97744376494336bc458d77a66548c47bbd2b690
+3171,pokepedia,https://www.pokepedia.fr/Modification_des_statistiques (oldid 3134005),3134005,2026-12-02T06:25:12Z,d5e060a92e8cdbb2ae964f01836e977b802bb8612e9c5fa0436ea49b8f7a30d6
+3172,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Damage (oldid 4675604),4675604,2026-12-02T06:25:12Z,53b0935c12d86863d8f4546cd38c01f450d2acb8b1ff5c874a798d0fbe833b8a
+3173,pokepedia,https://www.pokepedia.fr/Calcul_des_dégâts (oldid 3609618),3609618,2026-12-02T06:25:12Z,43732e972afcbec56d4a9334021d9588c6b8fe1b69ebfde0b4e246c48bf8104c
+3174,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Stat (oldid 4649474),4649474,2026-12-02T06:25:12Z,b5cd1aba81ee42febc756d9d753856f0c23a0650d4307a29b0e64a7de4b24760
+3175,pokepedia,https://www.pokepedia.fr/Calcul_des_statistiques (oldid 2903289),2903289,2026-12-02T06:25:12Z,2db7e9e35520f7532c5378335d39078f19dcfa4e0ebbbe1fbb141bf2c051973b
+3176,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sunny_Day_%28move%29 (oldid 4679469),4679469,2026-12-02T06:25:12Z,48943e8838b185646a43811d7c52791611a5d5efc2b8e77f1a4aa3c8d1e02d25
+3177,pokepedia,https://www.pokepedia.fr/M%C3%A9t%C3%A9o_%28m%C3%A9canisme%29 (oldid 3610671),3610671,2026-12-02T06:25:12Z,5ba1bd466bde1964c83d6e5fbe087d31d2d0bd80b0e0be19fc64362cb1b38232
+3178,serebii,https://www.serebii.net/games/weather.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T06:25:12Z,e6dd7e65a7f65b4914b166a5acd2e8428edeb5877b54c07b9bf6aa520d3f5dd3
+3179,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rain_Dance_%28move%29 (oldid 4675497),4675497,2026-12-02T06:25:12Z,87f8513710c235cbb32b2d38acbe3651e959923c4f35a4444d3a648e7d49d88a
+3180,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sandstorm_%28move%29 (oldid 4678882),4678882,2026-12-02T06:25:12Z,e96153588ae714ddd7b8c8adac102d7d69e41df653febc84e48b35b81cc32b73
+3181,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Snowscape_%28move%29 (oldid 4636006),4636006,2026-12-02T06:25:12Z,8c9973f50f4026fbcfcf21985f218227e8dc2e2f2b693b33c63652660e843173
+3182,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Electric_Terrain_%28move%29 (oldid 4676431),4676431,2026-12-02T06:25:12Z,321c15f0a2d89d74fe06ad05da6dad2ee6ab259ae01d32805ddd3d48f9a7f4ba
+3183,pokepedia,https://www.pokepedia.fr/Champ (oldid 3611771),3611771,2026-12-02T06:25:12Z,a34207435dcd8138203357a3546c338aa038face2363cba0cb3b90548c27c5a0
+3184,serebii,https://www.serebii.net/games/terrain.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T06:25:12Z,9519255cddb4cdf35943d0b9402af8120c54dd0cf823e9f70b22f5397d06ca11
+3185,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Grassy_Terrain_%28move%29 (oldid 4636836),4636836,2026-12-02T06:25:12Z,19f357cdbdbca7e3c653653f87523cf9dad6447978da9ce7c26ab6601394e0f2
+3186,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Psychic_Terrain_%28move%29 (oldid 4659605),4659605,2026-12-02T06:25:12Z,1c02c22f506da6596fd4ed838b8f484bff04a07477db86acb649fa0809837dd6
+3187,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Misty_Terrain_%28move%29 (oldid 4637908),4637908,2026-12-02T06:25:12Z,6629e7141a2b6772d65930ea4fd91a7d291adc5c5ccebfddac2d899060e2fd62
+3188,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Gravity_%28move%29 (oldid 4657190),4657190,2026-12-02T06:25:12Z,227d7b05cea89d607b44bf254b31359efb565861158e6f6bee55e9f50612ccf2
+3189,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hail_%28move%29 (oldid 4629201),4629201,2026-12-02T06:25:12Z,8bf754b36134161d8257ad18b8c6739431bd3672f1affc80e3d48db5511bc34f
+3190,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Trick_Room_%28move%29 (oldid 4667169),4667169,2026-12-02T06:25:12Z,09a93697b82af49daa9f78b514eb1d8ba16dfbe64ba712c7de3487c25bbf0a41
+3191,pokepedia,https://www.pokepedia.fr/Distorsion (oldid 2906348),2906348,2026-12-02T06:25:12Z,e167fdf4c537f460b93051520e9d7a4bd9a96caae5701ff0d64fd32552fcbc2b
+3192,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Magic_Room_%28move%29 (oldid 4634747),4634747,2026-12-02T06:25:12Z,d8af68bc3e9c449ba94e69bde30ea5e10b309ecc1efd9dbc8520a7055d0e9ec7
+3193,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wonder_Room_%28move%29 (oldid 4673032),4673032,2026-12-02T06:25:12Z,668518be95ef54b0c7c6d9d64b14388c3a3536a4f22f40b9a8f79365a802cba1
+3194,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Weather (oldid 4672679),4672679,2026-12-02T06:25:12Z,5fd6a0b00b39b6eb4a292758c60da59153bae808cc056a96f04f19ec8521b825
+3195,pokepedia,https://www.pokepedia.fr/Gr%C3%AAle (oldid 2987920),2987920,2026-12-02T06:25:12Z,18f10ae5d536f659bf112a7adc4f4811b4d90eac36bfc7c6517c805b8ba55320
+3196,pkhex,PKHeX.Core 26.10.18 · GameInfo.Strings.natures (natures.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,f37fdf157c284dee43ca0c0fcc0470b47c6a356cb4e816b1ee019a5282aa58bf
+3197,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Nature (oldid 4631441),4631441,2026-12-02T06:25:12Z,72f9abf1999af441d5694850394ab07647b6e7e63439d2916123710d2eb68fca
+3198,serebii,https://www.serebii.net/games/natures.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T06:25:12Z,1a4cbb8267b45c63dac8b6a063fb01efa680ce091fce300cb21fbb96e400825f
+3199,pokepedia,https://www.pokepedia.fr/Nature (oldid 3099875),3099875,2026-12-02T06:25:12Z,626f94a9edfdb3a626e7a88d6e16830d08f4fb16f3b7489b2b7b24d8f6d0be84
+3200,pokeapi,natures.csv,main,2026-11-25T19:57:08Z,3536990f6adeaa1735551a6afe798649d22426e161c937da09d3ae9a5381309c
+3201,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Burn_%28status_condition%29 (oldid 4676649),4676649,2026-12-02T06:25:12Z,db76ef989c1f5bf7acc97ea4b7c9988518990e2911e7a6f2cfbcbcd8ad4007d0
+3202,pokepedia,https://www.pokepedia.fr/Statut (oldid 3620953),3620953,2026-12-02T06:25:12Z,7e242dede2daabacbef807c81d50e3dd7d4eb11109a7f54b5e0e37944b31e5c5
+3203,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Paralysis_%28status_condition%29 (oldid 4650576),4650576,2026-12-02T06:25:12Z,e9612e88a93c1d6f31c199445818b1889ef0f068e150ce721d248621c2d66e5b
+3204,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Poison_%28status_condition%29 (oldid 4662183),4662183,2026-12-02T06:25:12Z,845c4828944cf88748c33c403324ed3a9fc00b311203d871d32d3ff0b3b6fd9f
+3205,pokepedia,https://www.pokepedia.fr/Empoisonnement (oldid 3171075),3171075,2026-12-02T06:25:12Z,45a37e7222058540af7c5f9836868c2f1a3d85947fd2f7c76695d662cf6d3cd3
+3206,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Confusion_%28status_condition%29 (oldid 4678509),4678509,2026-12-02T06:25:12Z,6756f6b93de7c7666cc9a3b8d2cd4aca36228ab0c8e9f42819aa64f94163a7d2
+3207,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sleep_%28status_condition%29 (oldid 4666506),4666506,2026-12-02T06:25:12Z,4d8a16793ab3c08a9f593f3bd555acb9dac6feed368b0978a0ade3ea906e7567
+3208,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Freeze_%28status_condition%29 (oldid 4672737),4672737,2026-12-02T06:25:12Z,ea4e507b0bafa16152ccc9d164b3017458a651dc31bd8f21caacaea5918b8f92

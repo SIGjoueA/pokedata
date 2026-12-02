@@ -1,0 +1,8 @@
+id,table_name,row_key,column_name,document_id,observed_value,agrees
+638091,field_effect,"[""go-weather-clear""]",*,1064,"{""template"":""WEATHER_AFFINITY_CLEAR""}",1
+638092,field_effect,"[""go-weather-fog""]",*,1064,"{""template"":""WEATHER_AFFINITY_FOG""}",1
+638093,field_effect,"[""go-weather-overcast""]",*,1064,"{""template"":""WEATHER_AFFINITY_OVERCAST""}",1
+638094,field_effect,"[""go-weather-partly-cloudy""]",*,1064,"{""template"":""WEATHER_AFFINITY_PARTLY_CLOUDY""}",1
+638095,field_effect,"[""go-weather-rainy""]",*,1064,"{""template"":""WEATHER_AFFINITY_RAINY""}",1
+638096,field_effect,"[""go-weather-snow""]",*,1064,"{""template"":""WEATHER_AFFINITY_SNOW""}",1
+638097,field_effect,"[""go-weather-windy""]",*,1064,"{""template"":""WEATHER_AFFINITY_WINDY""}",1

@@ -1,0 +1,193 @@
+status_id,game_id,key,value,unit,note
+burn,b2w2,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,b2w2,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,bdsp,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,bdsp,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,bw,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,bw,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,c,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,dp,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,dp,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,e,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,e,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,frlg,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,frlg,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,frlgsw,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,frlgsw,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,gs,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,hgss,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,hgss,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,lgpe,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,lgpe,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,oras,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,oras,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,pt,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,pt,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,rs,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,rs,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,sm,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,sm,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,sv,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,sv,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,svdisk,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,svdisk,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,svmask,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,svmask,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,sw,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,sw,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,swcrown,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,swcrown,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,swisle,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,swisle,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,usum,hp_fraction,0.0625,fraction_max_hp,Par tour
+burn,usum,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+burn,xy,hp_fraction,0.125,fraction_max_hp,Par tour
+burn,xy,physical_damage_multiplier,0.5,multiplier,Dégâts des capacités physiques
+confusion,b2w2,self_hit_pct,50,percent,Chance de se blesser
+confusion,bdsp,self_hit_pct,33,percent,Chance de se blesser
+confusion,bw,self_hit_pct,50,percent,Chance de se blesser
+confusion,c,self_hit_pct,50,percent,Chance de se blesser
+confusion,dp,self_hit_pct,50,percent,Chance de se blesser
+confusion,e,self_hit_pct,50,percent,Chance de se blesser
+confusion,frlg,self_hit_pct,50,percent,Chance de se blesser
+confusion,frlgsw,self_hit_pct,50,percent,Chance de se blesser
+confusion,gs,self_hit_pct,50,percent,Chance de se blesser
+confusion,hgss,self_hit_pct,50,percent,Chance de se blesser
+confusion,lgpe,self_hit_pct,33,percent,Chance de se blesser
+confusion,oras,self_hit_pct,50,percent,Chance de se blesser
+confusion,pt,self_hit_pct,50,percent,Chance de se blesser
+confusion,rb,self_hit_pct,50,percent,Chance de se blesser
+confusion,rs,self_hit_pct,50,percent,Chance de se blesser
+confusion,sm,self_hit_pct,33,percent,Chance de se blesser
+confusion,sv,self_hit_pct,33,percent,Chance de se blesser
+confusion,svdisk,self_hit_pct,33,percent,Chance de se blesser
+confusion,svmask,self_hit_pct,33,percent,Chance de se blesser
+confusion,sw,self_hit_pct,33,percent,Chance de se blesser
+confusion,swcrown,self_hit_pct,33,percent,Chance de se blesser
+confusion,swisle,self_hit_pct,33,percent,Chance de se blesser
+confusion,usum,self_hit_pct,33,percent,Chance de se blesser
+confusion,xy,self_hit_pct,50,percent,Chance de se blesser
+confusion,y,self_hit_pct,50,percent,Chance de se blesser
+paralysis,b2w2,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,b2w2,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,bdsp,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,bdsp,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,bw,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,bw,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,c,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,c,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,dp,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,dp,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,e,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,e,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,frlg,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,frlg,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,frlgsw,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,frlgsw,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,gs,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,gs,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,hgss,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,hgss,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,lgpe,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,lgpe,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,oras,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,oras,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,pt,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,pt,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,rb,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,rs,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,rs,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,sm,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,sm,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,sv,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,sv,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,svdisk,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,svdisk,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,svmask,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,svmask,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,sw,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,sw,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,swcrown,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,swcrown,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,swisle,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,swisle,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,usum,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,usum,speed_multiplier,0.5,multiplier,Vitesse du Pokémon paralysé
+paralysis,xy,full_para_chance_pct,25,percent,Chance de ne pas pouvoir attaquer
+paralysis,xy,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+paralysis,y,speed_multiplier,0.25,multiplier,Vitesse du Pokémon paralysé
+poison,b2w2,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,bdsp,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,bw,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,c,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,dp,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,e,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,frlg,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,frlgsw,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,gs,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,hgss,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,lgpe,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,oras,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,pt,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,rb,hp_fraction,0.0625,fraction_max_hp,Par tour
+poison,rs,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,sm,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,sv,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,svdisk,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,svmask,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,sw,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,swcrown,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,swisle,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,usum,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,xy,hp_fraction,0.125,fraction_max_hp,Par tour
+poison,y,hp_fraction,0.0625,fraction_max_hp,Par tour
+sleep,b2w2,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,bdsp,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,bw,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,c,unable_to_act_turns,"{""max"":7,""min"":1}",turns,Tours sans pouvoir agir
+sleep,dp,unable_to_act_turns,"{""max"":4,""min"":1}",turns,Tours sans pouvoir agir (inchangé depuis la gén. III)
+sleep,e,unable_to_act_turns,"{""max"":4,""min"":1}",turns,Tours sans pouvoir agir
+sleep,frlg,unable_to_act_turns,"{""max"":4,""min"":1}",turns,Tours sans pouvoir agir
+sleep,frlgsw,unable_to_act_turns,"{""max"":4,""min"":1}",turns,Tours sans pouvoir agir
+sleep,gs,unable_to_act_turns,"{""max"":7,""min"":1}",turns,Tours sans pouvoir agir
+sleep,hgss,unable_to_act_turns,"{""max"":4,""min"":1}",turns,Tours sans pouvoir agir (inchangé depuis la gén. III)
+sleep,lgpe,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,oras,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,pt,unable_to_act_turns,"{""max"":4,""min"":1}",turns,Tours sans pouvoir agir (inchangé depuis la gén. III)
+sleep,rb,unable_to_act_turns,"{""max"":7,""min"":1}",turns,Tours sans pouvoir agir
+sleep,rs,unable_to_act_turns,"{""max"":4,""min"":1}",turns,Tours sans pouvoir agir
+sleep,sm,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,sv,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,svdisk,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,svmask,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,sw,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,swcrown,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,swisle,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,usum,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,xy,unable_to_act_turns,"{""max"":3,""min"":1}",turns,Tours sans pouvoir agir
+sleep,y,unable_to_act_turns,"{""max"":7,""min"":1}",turns,Tours sans pouvoir agir
+toxic,b2w2,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,bdsp,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,bw,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,c,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,dp,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,e,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,frlg,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,frlgsw,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,gs,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,hgss,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,lgpe,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,oras,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,pt,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,rb,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,rs,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,sm,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,sv,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,svdisk,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,svmask,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,sw,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,swcrown,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,swisle,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,usum,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,xy,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
+toxic,y,hp_fraction_start,0.0625,fraction_max_hp,Premier tour ; +1/16 par tour ensuite
