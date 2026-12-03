@@ -885,6 +885,35 @@ def main():
     if rtiers or rboss:
         write("raid/index.json", {"files": {"tiers": "raid/tiers.json", "bosses": "raid/bosses.json", "tera7": "raid/tera7.json", "dens": "raid/dens.json", "go_raids": "go/raids.json"},
                                   "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7), "den_tables": ndens, "den_bosses": len(rden)}})
+    # phase 6 (cartes, liens seulement) : map/{game_id}.json pour les jeux des lots déjà traités
+    MAP_GAMES = ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss"]   # lot 6a
+    links_by_loc = collections.defaultdict(list)
+    nlinks = 0
+    for r in q("SELECT * FROM location_link ORDER BY location_id, source_id, kind, language_id, url"):
+        if not okv("location_link", rk(r["id"])):
+            continue
+        links_by_loc[r["location_id"]].append({"source_id": r["source_id"], "kind": r["kind"], "language_id": r["language_id"], "url": r["url"],
+                                               **({"game_id": r["game_id"]} if r["game_id"] else {}), **({"title": r["title"]} if r["title"] else {}),
+                                               "checked_at": r["checked_at"]})
+        nlinks += 1
+    map_open = collections.defaultdict(list)
+    for r in q("SELECT row_key, note FROM discrepancy WHERE table_name='location_link' AND rule='open'"):
+        k_ = json.loads(r["row_key"])
+        if len(k_) == 3 and k_[0] == "location":
+            map_open[k_[1]].append({"source_id": k_[2], "note": r["note"]})
+    map_index = []
+    for g in MAP_GAMES:
+        lids = [r["location_id"] for r in q("SELECT location_id FROM location_game WHERE game_id=? ORDER BY location_id", g)]
+        if not lids:
+            continue
+        locs_ = [{"location_id": l, "links": links_by_loc.get(l, []), **({"unresolved": map_open[l]} if map_open.get(l) else {})} for l in lids]
+        nl = sum(len(x["links"]) for x in locs_)
+        write(f"map/{g}.json", {"game_id": g, "note": "liens vérifiés vers les pages des lieux (Bulbapedia, Serebii Pokéarth, Poképédia) : HTTP 200 sans redirection, "
+                                                     "correspondance confirmée par deux sources sur trois ; aucune image ni texte de wiki ; unresolved = source sans lien publié",
+                                 "locations": locs_})
+        map_index.append({"game_id": g, "file": f"map/{g}.json", "locations": len(lids), "locations_with_link": sum(1 for x in locs_ if x["links"]), "links": nl})
+    if map_index:
+        write("map/index.json", {"note": "phase 6, liens seulement ; un fichier par jeu traité", "games": map_index})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
               "translations": db.execute("SELECT COUNT(*) FROM translation").fetchone()[0],
               "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist),
@@ -893,7 +922,7 @@ def main():
               "machines": db.execute("SELECT COUNT(*) FROM machine").fetchone()[0],
               "learnset_forms": len(lsets), "learnset_rows": nls,
               "locations": len(locs), "location_games": len(loc_games), "encounters": nenc,
-              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), "raid_tiers": len(rtiers), "raid_bosses": len(rboss), "raid_tera7": len(tera7), "raid_dens": ndens, "raid_den_bosses": len(rden), **go_counts}
+              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), "raid_tiers": len(rtiers), "raid_bosses": len(rboss), "raid_tera7": len(tera7), "raid_dens": ndens, "raid_den_bosses": len(rden), "location_links": nlinks, "map_games": len(map_index), **go_counts}
     write("index.json", {"api_version": "v1", "schema_version": meta["schema_version"], "data_version": dv,
                          "generated_at": meta["generated_at"], "license": {"code": "MIT", "notice": meta["license_notice"]},
                          "counts": counts, "download": dl,
@@ -914,7 +943,7 @@ def main():
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json", "battle_constants_go_pvp": "battle/constants/go-pvp.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
                              "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json", "battle_abilities": "battle/abilities.json", "battle_items": "battle/items.json",
-                             "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json", "raid_dens": "raid/dens.json",
+                             "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json", "raid_dens": "raid/dens.json", "map_index": "map/index.json", "map": "map/{game_id}.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

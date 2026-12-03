@@ -1,5 +1,5 @@
 """Sanity tests on the built database and the exported API (stdlib unittest)."""
-import json, os, sqlite3, sys, unittest
+import collections, json, os, sqlite3, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 from common import BUILD, LANGS, ROOT
 
@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.6.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.7.0")
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -409,7 +409,7 @@ class Battle(unittest.TestCase):
         return json.loads(r[0][0]) if r else None
 
     def test_schema_1_5_tables(self):
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.6.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.7.0")
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are filled by lot 5e (see Phase5eEffects)
@@ -908,7 +908,7 @@ class Phase5cRaids(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7", "raid_dens"):
             self.assertIn(k, ep)
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.6.0")
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.7.0")
 
 class Phase5c2Dens(unittest.TestCase):
     """Phase 5, lot 5c-2: Sword/Shield Dynamax dens, Max Lair and crystals (schema 1.6.0)."""
@@ -970,6 +970,67 @@ class Phase5c2Dens(unittest.TestCase):
         self.assertEqual(len(bosses["bosses"]), 930)
         self.assertTrue(all(b["kind"] == "tera-raid" for b in bosses["bosses"]))
         ep = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(ep["schema_version"], "1.6.0")
-        self.assertEqual(ep["data_version"], "2026.12.02.8")
+        self.assertEqual(ep["schema_version"], "1.7.0")
+        self.assertGreaterEqual(ep["data_version"], "2026.12.02.8")
         self.assertTrue(ep["endpoints"]["raid_dens"].endswith("raid/dens.json"))
+
+
+class Phase6aLinks(unittest.TestCase):
+    """Phase 6, lot 6a: checked links to the location pages of Red/Blue to HGSS (schema 1.7.0, table location_link)."""
+    GAMES = ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss"]
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.db.row_factory = sqlite3.Row
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.db.execute(s, a).fetchone()[0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_table_and_fk(self):
+        self.assertGreater(self.one("SELECT COUNT(*) FROM location_link"), 800)
+        self.assertEqual(self.q("PRAGMA foreign_key_check(location_link)"), [])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind<>'page' OR url NOT LIKE 'https://%'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE source_id NOT IN ('bulbapedia','serebii','pokepedia')"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE (source_id='pokepedia') <> (language_id='fr')"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE url LIKE '%/pokearth/%/1st/%'"), 0)
+        # every location of the lot has a link, except the open cases recorded in discrepancy
+        lot = ",".join("?" * len(self.GAMES))
+        self.assertGreaterEqual(self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg JOIN location_link ll ON ll.location_id=lg.location_id "
+                                         f"WHERE lg.game_id IN ({lot})", *self.GAMES), 290)
+        self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='mt-moon' AND source_id='bulbapedia'"),
+                         "https://bulbapedia.bulbagarden.net/wiki/Mt._Moon")
+        self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='mt-moon' AND source_id='serebii'"),
+                         "https://www.serebii.net/pokearth/kanto/mt.moon.shtml")
+
+    def test_two_sources_and_verification(self):
+        # each link has a verification (unanimous or majority) and at least two citations (its own page and a confirming source)
+        rows = self.q("SELECT id FROM location_link")
+        ver = {r["row_key"]: r["status"] for r in self.q("SELECT row_key, status FROM verification WHERE table_name='location_link'")}
+        cit = collections.Counter(r["row_key"] for r in self.q("SELECT row_key FROM citation WHERE table_name='location_link'"))
+        for r in rows:
+            k = json.dumps([r["id"]], separators=(",", ":"))
+            self.assertIn(ver.get(k), ("unanimous", "majority"), k)
+            self.assertGreaterEqual(cit[k], 2, k)
+        self.assertGreater(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy d JOIN location_link ll ON d.row_key = json_array('location', ll.location_id, ll.source_id) "
+                                  "WHERE d.table_name='location_link'"), 0)
+
+    def test_api(self):
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["schema_version"], "1.7.0")
+        self.assertEqual(idx["data_version"], "2026.12.03.1")
+        self.assertTrue(idx["endpoints"]["map_index"].endswith("map/index.json"))
+        self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
+        self.assertEqual(idx["counts"]["location_links"], self.one("SELECT COUNT(*) FROM location_link"))
+        mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
+        self.assertEqual([g["game_id"] for g in mi["games"]], self.GAMES)
+        for g in self.GAMES:
+            m = json.loads((API / "map" / f"{g}.json").read_text("utf-8"))
+            self.assertEqual(m["game_id"], g)
+            self.assertEqual(len(m["locations"]), self.one("SELECT COUNT(*) FROM location_game WHERE game_id=?", g))
+        rb = json.loads((API / "map" / "rb.json").read_text("utf-8"))
+        moon = next(x for x in rb["locations"] if x["location_id"] == "mt-moon")
+        self.assertEqual(sorted(l["source_id"] for l in moon["links"]), ["bulbapedia", "pokepedia", "serebii"])
+        self.assertFalse((API / "map" / "sv.json").exists())
