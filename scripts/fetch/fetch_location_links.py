@@ -1,6 +1,6 @@
 """Phase 6 (maps, links only): resolve and check the page of each location on Bulbapedia, Serebii Pokéarth and Poképédia.
 
-  python3 scripts/fetch/fetch_location_links.py 6a|6b|6c -> cache/maps/links_<lot>.json
+  python3 scripts/fetch/fetch_location_links.py 6a|6b|6c|6d -> cache/maps/links_<lot>.json
   python3 scripts/fetch/fetch_location_links.py 6a --recheck-serebii   (Pokéarth pages only, existing cache)
 
 For each location of the lot (official English / French names already in the base, region_id):
@@ -19,7 +19,8 @@ UA = "pokedata-linkcheck/1.0 (+https://github.com/SIGjoueA/pokedata ; non-commer
 DELAY = 1.0
 LOTS = {"6a": ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss"],
         "6b": ["bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe"],
-        "6c": ["sw", "swisle", "swcrown", "bdsp", "la"]}
+        "6c": ["sw", "swisle", "swcrown", "bdsp", "la"],
+        "6d": ["sv", "svmask", "svdisk", "za", "zadlc"]}
 REGION = {"kanto": "Kanto", "johto": "Johto", "hoenn": "Hoenn", "sinnoh": "Sinnoh", "unova": "Unova", "kalos": "Kalos", "alola": "Alola",
           "galar": "Galar", "hisui": "Hisui", "paldea": "Paldea"}
 API = {"bulbapedia": "https://bulbapedia.bulbagarden.net/w/api.php", "pokepedia": "https://www.pokepedia.fr/api.php"}
@@ -143,6 +144,13 @@ def check_page(site, title):
     return {"url": url, "status": st, "final_url": final, "redirected": not same, "checked_at": now()}
 
 
+def serebii_dirs(region, games):
+    """Pokéarth directories to search for a location. Legends Z-A has its own 'region' (/pokearth/lumiosecity/), Paldea is split in three."""
+    if region == "kalos" and games and set(games) <= {"za", "zadlc"}:
+        return ["lumiosecity"]
+    return {"paldea": ["paldea", "kitakami", "terarium"], "blueberry": ["terarium"]}.get(region, [region])
+
+
 def serebii_index(region):
     st, final, body = http(f"{BASE['serebii']}/pokearth/{region}/")
     text = body.decode("latin-1", "replace")
@@ -221,6 +229,9 @@ def main():
     def b_cands(l):
         R = REGION.get(locs[l]["region"], "")
         c = []
+        m = re.fullmatch(r"(\w+) Sector \d+", locs[l]["en"] or "")
+        if m:   # Legends Z-A sectors: the page that groups them is the district ('Bleu Sector 1' -> 'Bleu District')
+            c += [f"{m.group(1)} District"]
         for v in variants(locs[l]["en"]):
             c += [f"{R} {v}", f"{v} ({R})", v]
         return c
@@ -228,6 +239,9 @@ def main():
     def p_cands(l):
         R = REGION.get(locs[l]["region"], "")
         c = []
+        m = re.search(r"arrondissement de (.+)$", locs[l]["fr"] or "")
+        if m and re.fullmatch(r"\w+ Sector \d+", locs[l]["en"] or ""):   # '3ᵉ arrondissement de Jaunemont' -> district page 'Jaunemont'
+            c += [m.group(1)]
         for v in variants(locs[l]["fr"]):
             c += [f"{v} ({R})", v]
         return c
@@ -254,7 +268,11 @@ def main():
             p, pt = pick(ip, [t]); res[l]["pokepedia"]["tried"] += pt
             if p: res[l]["pokepedia"].update(page=p, via="langlink")
     # 3. Serebii Pokéarth index of each region
-    sidx = {rg: serebii_index(rg) for rg in sorted({locs[l]["region"] for l in todo if locs[l]["region"]})}
+    lgames = {}
+    for r in read_csv("location_game"):
+        lgames.setdefault(r["location_id"], set()).add(r["game_id"])
+    dirs = {l: serebii_dirs(locs[l]["region"], lgames.get(l)) for l in todo}
+    sidx = {d: serebii_index(d) for d in sorted({d for v in dirs.values() for d in v})}
     for l in todo:
         rg = locs[l]["region"]; R = REGION.get(rg, "")
         keys = [norm(v) for v in variants(locs[l]["en"])]
@@ -264,8 +282,8 @@ def main():
             if t:
                 t = re.sub(rf"^{R}\s+|\s+\({R}\)$", "", t)
                 keys.append(norm(t))
-        hit = next(((k, sidx.get(rg, {})[k]) for k in keys if k in sidx.get(rg, {})), None)
-        res[l]["serebii"] = {"index_name": hit[1][0] if hit else None, "path": hit[1][1] if hit else None, "tried": keys}
+        hit = next(((k, sidx[d][k]) for d in dirs[l] for k in keys if k in sidx[d]), None)
+        res[l]["serebii"] = {"index_name": hit[1][0] if hit else None, "path": hit[1][1] if hit else None, "tried": keys, "dirs": dirs[l]}
 
     # 4. GET every chosen page (one per site and location), sites in parallel, 1 request/s per site
     def run_site(site):
