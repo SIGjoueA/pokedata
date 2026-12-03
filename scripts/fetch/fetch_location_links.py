@@ -1,6 +1,6 @@
 """Phase 6 (maps, links only): resolve and check the page of each location on Bulbapedia, Serebii Pokéarth and Poképédia.
 
-  python3 scripts/fetch/fetch_location_links.py 6a|6b   -> cache/maps/links_<lot>.json
+  python3 scripts/fetch/fetch_location_links.py 6a|6b|6c -> cache/maps/links_<lot>.json
   python3 scripts/fetch/fetch_location_links.py 6a --recheck-serebii   (Pokéarth pages only, existing cache)
 
 For each location of the lot (official English / French names already in the base, region_id):
@@ -18,7 +18,8 @@ from common import CACHE, read_csv, sha256_text
 UA = "pokedata-linkcheck/1.0 (+https://github.com/SIGjoueA/pokedata ; non-commercial fan database ; stores links only, no page content)"
 DELAY = 1.0
 LOTS = {"6a": ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss"],
-        "6b": ["bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe"]}
+        "6b": ["bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe"],
+        "6c": ["sw", "swisle", "swcrown", "bdsp", "la"]}
 REGION = {"kanto": "Kanto", "johto": "Johto", "hoenn": "Hoenn", "sinnoh": "Sinnoh", "unova": "Unova", "kalos": "Kalos", "alola": "Alola",
           "galar": "Galar", "hisui": "Hisui", "paldea": "Paldea"}
 API = {"bulbapedia": "https://bulbapedia.bulbagarden.net/w/api.php", "pokepedia": "https://www.pokepedia.fr/api.php"}
@@ -106,6 +107,10 @@ def mw_info(site, titles):
                                                      "disambig": False, "revid": p.get("lastrevid"), "langlinks": {}})
                 if "disambiguation" in (p.get("pageprops") or {}): cur["disambig"] = True
                 if any("Homonymie" in c.get("title", "") for c in p.get("categories", []) or []): cur["disambig"] = True
+                cur.setdefault("categories", [])
+                for c in p.get("categories", []) or []:
+                    t_ = re.sub(r"^(Category|Catégorie):", "", c.get("title", ""))
+                    if t_ not in cur["categories"]: cur["categories"].append(t_)
                 for l in p.get("langlinks", []) or []:
                     cur["langlinks"].setdefault(l["lang"], l["title"])
             if "continue" in d:
@@ -171,6 +176,17 @@ def serebii_check(s):
 
 def main():
     lot = sys.argv[1] if len(sys.argv) > 1 else "6a"
+    if "--categories" in sys.argv:   # add the Bulbapedia categories (area of a sub-location) to the pages of an existing cache; no GET of pages
+        out_path = CACHE / "maps" / f"links_{lot}.json"
+        data = json.loads(out_path.read_text("utf-8"))
+        titles = [v["bulbapedia"]["page"]["title"] for v in data["locations"].values() if v["bulbapedia"].get("page")]
+        info = mw_info("bulbapedia", titles)
+        for v in data["locations"].values():
+            pg = v["bulbapedia"].get("page")
+            if pg: pg["categories"] = (info.get(pg["title"]) or {}).get("categories", [])
+        out_path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
+        print("categories added", sum(1 for v in data["locations"].values() if (v["bulbapedia"].get("page") or {}).get("categories")), file=sys.stderr)
+        return
     if "--recheck-serebii" in sys.argv:   # re-read the Pokéarth pages of an existing cache (title parsing fixed), wikis untouched
         out_path = CACHE / "maps" / f"links_{lot}.json"
         data = json.loads(out_path.read_text("utf-8"))
