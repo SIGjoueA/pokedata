@@ -886,7 +886,8 @@ def main():
         write("raid/index.json", {"files": {"tiers": "raid/tiers.json", "bosses": "raid/bosses.json", "tera7": "raid/tera7.json", "dens": "raid/dens.json", "go_raids": "go/raids.json"},
                                   "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7), "den_tables": ndens, "den_bosses": len(rden)}})
     # phase 6 (cartes, liens seulement) : map/{game_id}.json pour les jeux des lots déjà traités
-    MAP_GAMES = ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss"]   # lot 6a
+    MAP_GAMES = ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss",   # lot 6a
+                 "bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe"]   # lot 6b
     links_by_loc = collections.defaultdict(list)
     nlinks = 0
     for r in q("SELECT * FROM location_link ORDER BY location_id, source_id, kind, language_id, url"):

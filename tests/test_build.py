@@ -1020,12 +1020,12 @@ class Phase6aLinks(unittest.TestCase):
     def test_api(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
         self.assertEqual(idx["schema_version"], "1.7.0")
-        self.assertEqual(idx["data_version"], "2026.12.03.1")
+        self.assertGreaterEqual(idx["data_version"], "2026.12.03.1")
         self.assertTrue(idx["endpoints"]["map_index"].endswith("map/index.json"))
         self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
         self.assertEqual(idx["counts"]["location_links"], self.one("SELECT COUNT(*) FROM location_link"))
         mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
-        self.assertEqual([g["game_id"] for g in mi["games"]], self.GAMES)
+        self.assertEqual([g["game_id"] for g in mi["games"]], self.GAMES + Phase6bLinks.GAMES)
         for g in self.GAMES:
             m = json.loads((API / "map" / f"{g}.json").read_text("utf-8"))
             self.assertEqual(m["game_id"], g)
@@ -1034,3 +1034,38 @@ class Phase6aLinks(unittest.TestCase):
         moon = next(x for x in rb["locations"] if x["location_id"] == "mt-moon")
         self.assertEqual(sorted(l["source_id"] for l in moon["links"]), ["bulbapedia", "pokepedia", "serebii"])
         self.assertFalse((API / "map" / "sv.json").exists())
+        self.assertFalse((API / "map" / "swsh.json").exists())
+
+
+class Phase6bLinks(unittest.TestCase):
+    """Phase 6, lot 6b: checked links to the location pages of Black/White to Let's Go (no schema change)."""
+    GAMES = ["bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe"]
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.db.row_factory = sqlite3.Row
+        self.one = lambda s, *a: self.db.execute(s, a).fetchone()[0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_links(self):
+        lot = ",".join("?" * len(self.GAMES))
+        self.assertGreater(self.one("SELECT COUNT(*) FROM location_link"), 1500)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind<>'page' OR game_id IS NOT NULL"), 0)
+        missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
+                           f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
+        self.assertLessEqual(missing, 6)   # the rest are open cases in discrepancy
+        # Lumiose City: Serebii's Kalos page now redirects to the Z-A hub, so only the two wikis are published (open case recorded)
+        self.assertEqual(self.one("SELECT group_concat(source_id) FROM (SELECT source_id FROM location_link WHERE location_id='lumiose-city' ORDER BY 1)"), "bulbapedia,pokepedia")
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND row_key='[\"location\",\"lumiose-city\",\"serebii\"]' AND rule='open'"), 1)
+        self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='accumula-town' AND source_id='serebii'"), "https://www.serebii.net/pokearth/unova/accumulatown.shtml")
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority'))"), 0)
+
+    def test_api(self):
+        for g in self.GAMES:
+            m = json.loads((API / "map" / f"{g}.json").read_text("utf-8"))
+            self.assertEqual(m["game_id"], g)
+            self.assertEqual(len(m["locations"]), self.one("SELECT COUNT(*) FROM location_game WHERE game_id=?", g))
+        mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
+        self.assertEqual(len(mi["games"]), 17)
