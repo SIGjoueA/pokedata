@@ -1,5 +1,5 @@
 -- =============================================================================
--- pokedata : schéma SQLite v1 (1.6.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026)
+-- pokedata : schéma SQLite v1 (1.7.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026)
 -- =============================================================================
 -- Projet de fans non officiel. Pokémon et tous les noms, textes et données de
 -- jeu associés © Nintendo, Creatures Inc., GAME FREAK inc. et The Pokémon
@@ -891,6 +891,25 @@ CREATE TABLE map_position (
   shape       TEXT CHECK (shape IS NULL OR json_valid(shape)), -- … ou polygone [[x,y],…]
   PRIMARY KEY (map_id, location_id, area_id)
 ) STRICT;
+
+-- Lien vérifié vers la page d'un lieu (ou une carte) sur un site source (1.7.0, migration 0008, phase 6).
+-- Liens seulement : ni image, ni texte de wiki. Publié si l'URL répond 200 sans redirection (pas d'homonymie)
+-- et si deux sources sur trois (Bulbapedia, Serebii, Poképédia) confirment la correspondance avec le lieu.
+-- game_id NULL = page commune aux jeux du lieu. language_id : langue de la page.
+CREATE TABLE location_link (
+  id           INTEGER PRIMARY KEY,
+  location_id  TEXT NOT NULL REFERENCES location(id),
+  source_id    TEXT NOT NULL REFERENCES source(id),
+  kind         TEXT NOT NULL CHECK (kind IN ('page','map','interactive')),
+  language_id  TEXT NOT NULL REFERENCES language(id),
+  url          TEXT NOT NULL CHECK (url LIKE 'https://%'),
+  game_id      TEXT REFERENCES game(id),
+  title        TEXT,
+  checked_at   TEXT NOT NULL CHECK (checked_at GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]T*'),
+  UNIQUE (location_id, source_id, kind, language_id, url)
+) STRICT;
+CREATE INDEX location_link_location ON location_link(location_id);
+CREATE INDEX location_link_game ON location_link(game_id);
 
 -- -----------------------------------------------------------------------------
 -- 12. Traductions (générique) et identifiants externes
