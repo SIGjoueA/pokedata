@@ -5458,3 +5458,833 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 5464,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Watchtower_Ruins/Dens (oldid 4357500),4357500,2026-12-02T18:19:28Z,85a16fb2584b87c63640aadf021bc8ce90722de7f62da4e74b620f6c8ad78f3f
 5465,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/West_Lake_Axewell/Dens (oldid 4230477),4230477,2026-12-02T18:19:28Z,edab8b4a6461b95322a702baa634867a1b44da08e6e860bf0b12c645dd442e5d
 5466,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Workout_Sea/Dens (oldid 4357473),4357473,2026-12-02T18:19:28Z,3571967acc2964a0cc0570a72b51122cb38a860c211cf620cdddbbc0b0846356
+5467,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Abandoned_Ship (oldid 4674795),4674795,2026-12-03T05:43:10Z,e7dc89b18856fd202325e48420380b0af9e43534b107903baa1246086e1d0d5b
+5468,serebii,https://www.serebii.net/pokearth/hoenn/abandonedship.shtml,2026-12-03,2026-12-03T05:43:10Z,e4a819501a662fd2cd672d552eaa50b963e03df2fd9394e225ad6d3277ac16b8
+5469,pokepedia,https://www.pokepedia.fr/%C3%89pave (oldid 3242355),3242355,2026-12-03T05:43:10Z,d1df52082481367946bc01c2d3e328ce67292501dc2f6a70af8f1ed67a72994c
+5470,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lake_Acuity (oldid 4677743),4677743,2026-12-03T05:43:10Z,346bae4afb03c23d45dae89f51847ec55ad419e85d2af6b1007089a6c228b8a7
+5471,serebii,https://www.serebii.net/pokearth/sinnoh/lakeacuity.shtml,2026-12-03,2026-12-03T05:43:10Z,52c9d568b7631e2719bb50a98c7377db3ba7760526326936c1dcc6883c6d33bb
+5472,pokepedia,https://www.pokepedia.fr/Lac_Savoir (oldid 3578855),3578855,2026-12-03T05:43:10Z,7543294a02d0a0f01532a37697ce51d12384e88dcdb86708eadad4b006e11884
+5473,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Acuity_Lakefront (oldid 4347594),4347594,2026-12-03T05:43:10Z,a6649d6d8bad29cacd951022a23c2fc8ecf3e325516eced45fd180ce653d134b
+5474,serebii,https://www.serebii.net/pokearth/sinnoh/acuitylakefront.shtml,2026-12-03,2026-12-03T05:43:10Z,2c55ca1016a095f5704275bab681d8b09671ba5c35753defa6c0b8e0d8273596
+5475,pokepedia,https://www.pokepedia.fr/Rive_du_Lac_Savoir (oldid 3610602),3610602,2026-12-03T05:43:10Z,b78f1b2139e4a6cf4f478623f4bc08c9ede5cf860814290ba58c784481c48abe
+5476,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ancient_Tomb (oldid 4663557),4663557,2026-12-03T05:43:10Z,618647d63274a6caf6e367d08be1823f343d9b2b6ae4352d27081185f1e45340
+5477,pokepedia,https://www.pokepedia.fr/Tombeau_Antique (oldid 3624288),3624288,2026-12-03T05:43:10Z,09098c0a0d6c018d966fa0f3652d33053976e1f0f8b0447712aa0fa4a6c2342b
+5478,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Artisan_Cave (oldid 4663574),4663574,2026-12-03T05:43:10Z,1f861de9df2fa1a57f2b74fa61f401fbccf6263657d662457bf3ec327124d449
+5479,serebii,https://www.serebii.net/pokearth/hoenn/artisancave.shtml,2026-12-03,2026-12-03T05:43:10Z,0ec9e4713ebacabb4c7d30bee70cf95fc2f41d380f1cf2f9879a8aeda334b437
+5480,pokepedia,https://www.pokepedia.fr/Grotte_Atelier (oldid 3596268),3596268,2026-12-03T05:43:10Z,3a227a4136d0a3cef8a98553977b5a1d724168e969627161e7afbc930de69014
+5481,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Azalea_Town (oldid 4620533),4620533,2026-12-03T05:43:10Z,829acf6a423a11bfb7bc3886f79f2502bddf981b62507639d51292ba2b9d8edf
+5482,serebii,https://www.serebii.net/pokearth/johto/azaleatown.shtml,2026-12-03,2026-12-03T05:43:10Z,2b96993b1afe2aecd00ed88186e831c03de18375bc083854e321329d82c2a6b8
+5483,pokepedia,https://www.pokepedia.fr/%C3%89corcia (oldid 3604404),3604404,2026-12-03T05:43:10Z,afa04bac202d9a345492392af3f3247b0bcbd991e2667df660bd9dac17e36d12
+5484,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Bell_Tower (oldid 4668134),4668134,2026-12-03T05:43:10Z,72622ee155f3056225992fc205b54fa011b5c250dd9127720bd9384efeadcb45
+5485,serebii,https://www.serebii.net/pokearth/johto/belltower.shtml,2026-12-03,2026-12-03T05:43:10Z,254684f4bd56dbcb8970432875e70f8d0648c9f9ffab1030e2b48ba8b9ef41da
+5486,pokepedia,https://www.pokepedia.fr/Tour_Carillon (oldid 3247775),3247775,2026-12-03T05:43:10Z,4e27a9db873ea5478ccaa001a4e4d48b0a7fe99d0ec6e4e060418ca044c39746
+5487,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Berry_Forest (oldid 4663604),4663604,2026-12-03T05:43:10Z,08b05987efd16879cff6743f2726cbd64d52edd035776494a32b80a897d21ea0
+5488,serebii,https://www.serebii.net/pokearth/kanto/berryforest.shtml,2026-12-03,2026-12-03T05:43:10Z,c1bc363399a6d57cd3310b804be8eeb6ef0cb7dfd5e7c4cc7befd11ba9616c0c
+5489,pokepedia,https://www.pokepedia.fr/Bois_Baies (oldid 3142202),3142202,2026-12-03T05:43:10Z,04f8119e9c0ac6653ee2d7a12752a42a796a7334cef55775c46fb9aed01798b4
+5490,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Birth_Island (oldid 4675641),4675641,2026-12-03T05:43:10Z,3a629555d7ce596b22e90049559e9fc4c8f3c68e656af4387fa1d6620f2114a8
+5491,serebii,https://www.serebii.net/pokearth/kanto/birthisland.shtml,2026-12-03,2026-12-03T05:43:10Z,686081bb09992cd7187d39b5d06ccff237f84faeaa6744744897ea85931dc931
+5492,pokepedia,https://www.pokepedia.fr/%C3%8Ele_Aurore (oldid 3577987),3577987,2026-12-03T05:43:10Z,c98ff58ac937408779bf39f8e54f49215fb5349d65d765a5fa1de3bca8f62cb2
+5493,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Blackthorn_City (oldid 4580000),4580000,2026-12-03T05:43:10Z,29a1acb0555d461dd909a77c54237bdd7734511db850b7f5b142f8365ae4be82
+5494,serebii,https://www.serebii.net/pokearth/johto/blackthorncity.shtml,2026-12-03,2026-12-03T05:43:10Z,859765d5bcdbb1847e1a554b735c466a2fcf5ceb448bcfb054cb899554b54b52
+5495,pokepedia,https://www.pokepedia.fr/%C3%89b%C3%A8nelle (oldid 3566204),3566204,2026-12-03T05:43:10Z,6ebe889ceffd864eb16b845ebfdcc73acdea7eb7466f95fa8426af44bf9e6b76
+5496,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Bond_Bridge (oldid 4595778),4595778,2026-12-03T05:43:10Z,5db64b239526045fda1864a3b62cc7ee9b9bf68e3c69ac98ad9e479ff6479bb8
+5497,serebii,https://www.serebii.net/pokearth/kanto/bondbridge.shtml,2026-12-03,2026-12-03T05:43:10Z,d071d52b524329d43e565a9429a3f66764edb9c4cbdb551666ddd5b8182c018c
+5498,pokepedia,https://www.pokepedia.fr/Pont_du_Lien (oldid 3593327),3593327,2026-12-03T05:43:10Z,5bb99f6506cbb2b98caa8b4d3ad4b1d62baaa58b35c466ee2e7a69a0d02f6238
+5499,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Burned_Tower (oldid 4663517),4663517,2026-12-03T05:43:10Z,ea5696093adb47c08f7b852a0964fe7e4554c6e77973983bbd4aeed85e90e9d9
+5500,serebii,https://www.serebii.net/pokearth/johto/burnedtower.shtml,2026-12-03,2026-12-03T05:43:10Z,e19b174e3530b12e14178f6813b1cd0c4a2cac6123bec7babed3324e2fec740c
+5501,pokepedia,https://www.pokepedia.fr/Tour_Cendr%C3%A9e (oldid 3247774),3247774,2026-12-03T05:43:10Z,050b293860f9a08a8cfb83a9201661be2e4e1008c6645a4b9e6ec3ab016231b3
+5502,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Canalave_City (oldid 4676039),4676039,2026-12-03T05:43:10Z,ffdafe306b5f78bc2b98933917d5ff16185ca639076356f8559cef2c8fc00eb5
+5503,serebii,https://www.serebii.net/pokearth/sinnoh/canalavecity.shtml,2026-12-03,2026-12-03T05:43:10Z,70aa745919d01e2ac53b30cae24d175f20988d94c7e936f492dae25723791909
+5504,pokepedia,https://www.pokepedia.fr/Joliberges (oldid 3593198),3593198,2026-12-03T05:43:10Z,71d328386714d37c869cb82f1682617f18ac38334ee78af1284943d370cc12e9
+5505,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Canyon_Entrance (oldid 4227192),4227192,2026-12-03T05:43:10Z,06a336d7865182174e7b2872f6effa95a77ad9def18046be4a051d5d61d09cc4
+5506,serebii,https://www.serebii.net/pokearth/kanto/canyonentrance.shtml,2026-12-03,2026-12-03T05:43:10Z,62563298112ca5fd83fe27e6da14281229cf880baead96fcc8e47f6fb76ab971
+5507,pokepedia,https://www.pokepedia.fr/Entr%C3%A9e_Canyon (oldid 3593335),3593335,2026-12-03T05:43:10Z,ffc3b98fbd282ea8a2159e761cc9dcaa0c9f05675172a31cddc034ff458ed058
+5508,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cape_Brink (oldid 4487466),4487466,2026-12-03T05:43:10Z,804bfe1d0cfe0874ce27a59898057c6f002a11ef28dd31dd5a7e3f160aecf4ff
+5509,serebii,https://www.serebii.net/pokearth/kanto/capebrink.shtml,2026-12-03,2026-12-03T05:43:10Z,a9aaf49828b03395329af5a765914ef918e97547dfd01779f86a6c21145595f0
+5510,pokepedia,https://www.pokepedia.fr/Cap_Falaise (oldid 3593326),3593326,2026-12-03T05:43:10Z,ec48ee14b1b0a4d7b3b76647d5ce921f06fed1c3f124e171aa71b99bbb711ed0
+5511,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cave_of_Origin (oldid 4663569),4663569,2026-12-03T05:43:10Z,f4609e90a2c4ab1c87511a83a6ab0e8ce1f7d7d9bd39d2b13abc6a0186d867ad
+5512,serebii,https://www.serebii.net/pokearth/hoenn/caveoforigin.shtml,2026-12-03,2026-12-03T05:43:10Z,7f604cd4d5ddc79f7701aed584e4b75ee4f88ab0bf41fb39fbfda29f828078b1
+5513,pokepedia,https://www.pokepedia.fr/Grotte_Origine (oldid 3624255),3624255,2026-12-03T05:43:10Z,b0da667220b2ddaf62479afedf5d0cb943ac8bf23c6f7d525cf281fe242c4fe1
+5514,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Celadon_City (oldid 4676493),4676493,2026-12-03T05:43:10Z,eff3164a8b3d54da720081484f2fe9b2907f434dd6d14c4ed9a61293c2475a67
+5515,serebii,https://www.serebii.net/pokearth/kanto/celadoncity.shtml,2026-12-03,2026-12-03T05:43:10Z,f3faa194ed86a5c18863e0bca00edbe52c83124140add7db9f77e70789380469
+5516,pokepedia,https://www.pokepedia.fr/C%C3%A9ladopole (oldid 3593164),3593164,2026-12-03T05:43:10Z,b26d041c8b260370937c8ab0fc1b6b8d5dd2d2c7eca36d660788fe71dd233559
+5517,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Celestic_Town (oldid 4509692),4509692,2026-12-03T05:43:10Z,fef875b486766b1801a909b2ba556d98ced1197a7428d0310a06f65e2d24dbfc
+5518,serebii,https://www.serebii.net/pokearth/sinnoh/celestictown.shtml,2026-12-03,2026-12-03T05:43:10Z,be9f413d05dec9b64e13ac183232bcc19fc379ee900a046b1c86fd01dd23c429
+5519,pokepedia,https://www.pokepedia.fr/C%C3%A9lestia (oldid 3593197),3593197,2026-12-03T05:43:10Z,24a3e73b54e2253e147151cd8d4214431418c326390d08b669055161f4272591
+5520,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cerulean_Cave (oldid 4664758),4664758,2026-12-03T05:43:10Z,43bc2933ba15d652aa06f3dcba105c0d80193183d0066084089828e1d6618505
+5521,serebii,https://www.serebii.net/pokearth/kanto/ceruleancave.shtml,2026-12-03,2026-12-03T05:43:10Z,edd6d4e568b113c3f49e1058c59d4ba8042de6d046eef51bd33da58f9f4e6fce
+5522,pokepedia,https://www.pokepedia.fr/Caverne_Azur%C3%A9e (oldid 3593145),3593145,2026-12-03T05:43:10Z,ab5fc79ac8dc8c1f73db6550ca82724bc86a48b2c1439a4a423f499584c2792e
+5523,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cerulean_City (oldid 4666219),4666219,2026-12-03T05:43:10Z,5981afc97b16a607b7b09bbda55bac1594acd604d99b714b931103648972e1dc
+5524,serebii,https://www.serebii.net/pokearth/kanto/ceruleancity.shtml,2026-12-03,2026-12-03T05:43:10Z,cb3205e06b1d0e8fa1fd5b0aa5aa9d6de07f4d1612c9055e3567372c2ba89f21
+5525,pokepedia,https://www.pokepedia.fr/Azuria (oldid 3593157),3593157,2026-12-03T05:43:10Z,2b525c2b5cf0cd890e25b23c47720e76f9f243e87be181ff8700daa7ed1bc49e
+5526,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cherrygrove_City (oldid 4619945),4619945,2026-12-03T05:43:10Z,762aba040ef21d10687d73c8398bb83d6e861543e913c6ccef7b5bdb629f1d53
+5527,serebii,https://www.serebii.net/pokearth/johto/cherrygrovecity.shtml,2026-12-03,2026-12-03T05:43:10Z,d891779876ce8865faf942af5d50f5ea8528bc66d639a2d0396b0d37a78ae5d4
+5528,pokepedia,https://www.pokepedia.fr/Ville_Griotte (oldid 3593102),3593102,2026-12-03T05:43:10Z,cbeff25fc9f8d12b204a05dd3cd5ce2afdb0251ac27f3edcc18903f149ded5f8
+5529,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cianwood_City (oldid 4640565),4640565,2026-12-03T05:43:10Z,e308111d01c588d8c8b5213d3ee3e64bb375971fadf2db2278bdf03969295c51
+5530,serebii,https://www.serebii.net/pokearth/johto/cianwoodcity.shtml,2026-12-03,2026-12-03T05:43:10Z,08643fd8dbcddff747d0b5b50517375f9ab593e90c1d798a5d72030c058630a1
+5531,pokepedia,https://www.pokepedia.fr/Irisia (oldid 3593135),3593135,2026-12-03T05:43:10Z,7085133e6728624e6c0b82f9ef5a15bab66b29ff805a21c9c5b7006650872e71
+5532,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cinnabar_Island (oldid 4678741),4678741,2026-12-03T05:43:10Z,26aa9da4991e351e3098a634d308816076220c2571c81de251ae50c55f2f74c0
+5533,serebii,https://www.serebii.net/pokearth/kanto/cinnabarisland.shtml,2026-12-03,2026-12-03T05:43:10Z,9ecd2ebddca6d67e71329561194652dd610bc6eb959565aa56b937096a69e253
+5534,pokepedia,https://www.pokepedia.fr/Cramois'%C3%8Ele (oldid 3593185),3593185,2026-12-03T05:43:10Z,0ba6b460f8066982d62df1b489abab354e383a179b289461daba9ee0ee22b662
+5535,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cliff_Cave (oldid 4663525),4663525,2026-12-03T05:43:10Z,73d1eaebbfd1595ebbb8d693dab936d1545fc318fbf5bacc8cfc3de6acda9ee2
+5536,serebii,https://www.serebii.net/pokearth/johto/cliffcave.shtml,2026-12-03,2026-12-03T05:43:10Z,c60793198d350cf303759a2a7339937f769e7e4f0f4b4dc7e5c978e32a34cb60
+5537,pokepedia,https://www.pokepedia.fr/Grotte_Falaise (oldid 3593319),3593319,2026-12-03T05:43:10Z,d32bc1a500fc43b609a4de607d2ca1d85f98554c81a3225bf265606ad74d04ff
+5538,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cliff_Edge_Gate (oldid 4663524),4663524,2026-12-03T05:43:10Z,56b26c39611582486fc61c691335908979cdc50e5ebf5e016ede7d2720e17a49
+5539,serebii,https://www.serebii.net/pokearth/johto/cliffedgegate.shtml,2026-12-03,2026-12-03T05:43:10Z,7fd4c043570bf1355a724ecf9b1d2cef332ad4e58fb95013bb4313efebfba62d
+5540,pokepedia,https://www.pokepedia.fr/Portail_Falaise (oldid 3593320),3593320,2026-12-03T05:43:10Z,2aeaf23b0fbf7be4006ff0567e280afa0ffb1fb55450f93953f2602d0750e18e
+5541,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Dark_Cave (oldid 4663504),4663504,2026-12-03T05:43:10Z,ca18d9530a75f23190e8c84179b379b5e5d4fa2c35b887aa39ed828d17ebb268
+5542,serebii,https://www.serebii.net/pokearth/johto/darkcave.shtml,2026-12-03,2026-12-03T05:43:10Z,e93995cf91109437a56551398928ffff6f8b53bb11c83b8409ec8f352c35a4f3
+5543,pokepedia,https://www.pokepedia.fr/Antre_Noir (oldid 3593159),3593159,2026-12-03T05:43:10Z,3114622d8f8b534e8abd1dcdd8c7a9fa21cb09f71e6f8013654e7aaa3da8d06b
+5544,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Desert_Ruins (oldid 4663549),4663549,2026-12-03T05:43:10Z,c6cb482c173d68bac7cb15c4eb303b05eeded358d26a9897bbb00220f667ee2c
+5545,pokepedia,https://www.pokepedia.fr/Ruines_D%C3%A9sert (oldid 3624284),3624284,2026-12-03T05:43:10Z,7b48fe9bfaf0ab80b080892378feb15e4a55136b944d6413637564d0ec8b20c8
+5546,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Desert_Underpass (oldid 4666952),4666952,2026-12-03T05:43:10Z,b643ec862392756c20beef18c4a1ff210751cddd7f374c76a3f26cf96d7a38dc
+5547,serebii,https://www.serebii.net/pokearth/hoenn/desertunderpass.shtml,2026-12-03,2026-12-03T05:43:10Z,2c06f121d0ef351898a3e9a49fe7f6f3492f2bcc20161aacf8f2af798eded2ef
+5548,pokepedia,https://www.pokepedia.fr/Voie_du_D%C3%A9sert (oldid 3593317),3593317,2026-12-03T05:43:10Z,08e1ec5307e67add1965cd8360bed47797d4122084141ec8d2e75febebd9ee12
+5549,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Dewford_Town (oldid 4675353),4675353,2026-12-03T05:43:10Z,05b7e7a08619f9dbd6db09d7ed9d58b334b1d4fb6cbc6c6e357ef21510bd83c6
+5550,serebii,https://www.serebii.net/pokearth/hoenn/dewfordtown.shtml,2026-12-03,2026-12-03T05:43:10Z,b64d845bd576fe4d39f6ef899934eab40e9412aec9b53f4c451b68bb8b8c9d5c
+5551,pokepedia,https://www.pokepedia.fr/Myokara (oldid 3623894),3623894,2026-12-03T05:43:10Z,16071ccc1e78b17a1a2997bb1d8d772be00830448316c46f5a3e37da526a7025
+5552,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Diglett's_Cave (oldid 4663667),4663667,2026-12-03T05:43:10Z,2482369257cb87a8231b0cdc45a0a7e5b10a918a417e2304f4cbe2217b8c12e6
+5553,serebii,https://www.serebii.net/pokearth/kanto/diglett'scave.shtml,2026-12-03,2026-12-03T05:43:10Z,97177e5a5ebe329f303885fe8ceae45acf6137cb2b3bc7f237fffda7109326c2
+5554,pokepedia,https://www.pokepedia.fr/Grotte_Taupiqueur (oldid 3609408),3609408,2026-12-03T05:43:10Z,ab13102318e1402c8ddcd9a3ed34079de38fc9b1faed5bab8606b8f22c7a4544
+5555,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Tanoby_Chambers (oldid 4663611),4663611,2026-12-03T05:43:10Z,ed2d7f9773eabecf49f9ec53ab4a2007949439821a2710072072d0e9137d2ed0
+5556,pokepedia,https://www.pokepedia.fr/Chambres_Tanoby (oldid 3608665),3608665,2026-12-03T05:43:10Z,6feb9f93067875315e9154af9196206397d8e3abbcaac1f233cbfd783204c7b5
+5557,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Distortion_World (oldid 4663930),4663930,2026-12-03T05:43:10Z,d39b1d03318d22d0081d21b9e79824f3e1efa1cead52ac79ca68b5ba5d5ad089
+5558,serebii,https://www.serebii.net/pokearth/sinnoh/distortionworld.shtml,2026-12-03,2026-12-03T05:43:10Z,233189c8b4ec3506127395cb46a47c8da81b04f4ae7850ffba8dc47d4cebf75f
+5559,pokepedia,https://www.pokepedia.fr/Monde_Distorsion (oldid 3196431),3196431,2026-12-03T05:43:10Z,c43287562bbce9619fbdad4d963b2207a611d507fc7c593013918f9de73d2203
+5560,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Dragon's_Den (oldid 4663533),4663533,2026-12-03T05:43:10Z,07858b202ad1902f87f0ae44e5faea5173a8b4f8b224b3a71363e62cf953b77a
+5561,serebii,https://www.serebii.net/pokearth/johto/dragon'sden.shtml,2026-12-03,2026-12-03T05:43:10Z,b1f0836f5396a3452ce7bce006edd088630e533430ac24854cdccd876b6a4de3
+5562,pokepedia,https://www.pokepedia.fr/Antre_du_Dragon (oldid 3593143),3593143,2026-12-03T05:43:10Z,25d83408b22a0e4818629a368131f2837ab4f95d0676563f50bb90d2b771c1d5
+5563,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ecruteak_City (oldid 4671302),4671302,2026-12-03T05:43:10Z,c5f74a4ed93875a9f68bf54db6ef0d6df84e066820159f7d0f752d4f79ab2381
+5564,serebii,https://www.serebii.net/pokearth/johto/ecruteakcity.shtml,2026-12-03,2026-12-03T05:43:10Z,3f63cf5eb8a89480ed08da0e0cabd8699e684b1ad1ae7bb4e5df6ebe24c8d165
+5565,pokepedia,https://www.pokepedia.fr/Rosalia (oldid 3593130),3593130,2026-12-03T05:43:10Z,5a4dd0a5c214d6c3d879a7a2f8f1ffd4de15fc43c3749fdb1f811df06f89026f
+5566,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Embedded_Tower (oldid 4663526),4663526,2026-12-03T05:43:10Z,490bf11840f3546d09064ea98ec876955177644d315f6ad9de0758a9ffff7077
+5567,serebii,https://www.serebii.net/pokearth/johto/embeddedtower.shtml,2026-12-03,2026-12-03T05:43:10Z,4eaef9ae42282aace572cdeb1dc28ed852ead0f94205f4da3e1693beccc20eeb
+5568,pokepedia,https://www.pokepedia.fr/Tour_Enfouie (oldid 3240736),3240736,2026-12-03T05:43:10Z,c548c0fac2d7ffc0b2aa3815a07bbc9644f6120233b7432ad2f24d23b6f798b6
+5569,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Eterna_City (oldid 4676015),4676015,2026-12-03T05:43:10Z,ae37ee856743ebfad52de585b8aa3ef3bfdeada033c5d9272c34879617255979
+5570,serebii,https://www.serebii.net/pokearth/sinnoh/eternacity.shtml,2026-12-03,2026-12-03T05:43:10Z,ef3b6297c7c1b96fb4cfab7782f68c0445de218dd336119f85cd8b4de55ec331
+5571,pokepedia,https://www.pokepedia.fr/Vestigion (oldid 3575163),3575163,2026-12-03T05:43:10Z,5fa83d2fb51dd177ba990eae75921e59a9c097aef2166274d1b8e0bdf6446581
+5572,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Eterna_Forest (oldid 4663878),4663878,2026-12-03T05:43:10Z,de5fb54d61bfe47d83cd7cb37099d14ef8d8804e379004873d7fe0a1ddb19bd4
+5573,serebii,https://www.serebii.net/pokearth/sinnoh/eternaforest.shtml,2026-12-03,2026-12-03T05:43:10Z,0dc13daa6de41a243ff18e55e5461c409713915e0e55bbbd562910c7679f2986
+5574,pokepedia,https://www.pokepedia.fr/For%C3%AAt_de_Vestigion (oldid 3593277),3593277,2026-12-03T05:43:10Z,3d1251609655259fa8300f615ee8c1dbd2ff92e176af03af29433c10bbad39c8
+5575,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ever_Grande_City (oldid 4554209),4554209,2026-12-03T05:43:10Z,e67f5a7f305595970bda92496673ce84aa674cbf13b30953a0e8a04c78a2e572
+5576,serebii,https://www.serebii.net/pokearth/hoenn/evergrandecity.shtml,2026-12-03,2026-12-03T05:43:10Z,575afa78750a47009348f2da29c8f6fe1d7cf428bf4557a0a1bc78fb3e7acd07
+5577,pokepedia,https://www.pokepedia.fr/%C3%89ternara (oldid 3624253),3624253,2026-12-03T05:43:10Z,0e50f4ff0515a4a98100d605fad3c57f452d809e79b78ae2d374249d7a64978b
+5578,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Faraway_Island (oldid 4675640),4675640,2026-12-03T05:43:10Z,61191384a61381b0726f8a4668e11f2e1270c49ff04cd697cb71d216c563dadb
+5579,serebii,https://www.serebii.net/pokearth/hoenn/farawayisland.shtml,2026-12-03,2026-12-03T05:43:10Z,01dad5b9c521f00b0de6d91670ead744a424d8480d270ce3bc258acc926c5f3a
+5580,pokepedia,https://www.pokepedia.fr/%C3%8Ele_Lointaine (oldid 2892192),2892192,2026-12-03T05:43:10Z,483c7183cda794bfc8e87a0c35162c0de482919d2f5dd73a91a9999bc3821a21
+5581,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Fiery_Path (oldid 4663551),4663551,2026-12-03T05:43:10Z,fdfa78e100f926e09e4dcdb8cf4d4c6ebc072fbde52bb8e4edbecfbba0578c1e
+5582,serebii,https://www.serebii.net/pokearth/hoenn/fierypath.shtml,2026-12-03,2026-12-03T05:43:10Z,cd4de943a2d5b9b8a8fc7f599be5b1330f97b048c9d7337ebc5c7d7ed4157d2c
+5583,pokepedia,https://www.pokepedia.fr/Chemin_Ardent (oldid 3624239),3624239,2026-12-03T05:43:10Z,adcc487f714e865d4a9d0302fdc2f559a1bb1154782003a31d50c6253ff4ca31
+5584,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Five_Island (oldid 4663616),4663616,2026-12-03T05:43:10Z,7ecc75cd59e1b603f3adac665bd51844043d530c3c00f304730eb735a411eccb
+5585,serebii,https://www.serebii.net/pokearth/kanto/fiveisland.shtml,2026-12-03,2026-12-03T05:43:10Z,3b731c0c33760869c31f87350f8c1984996099edc48e7624d403b78eda3ad490
+5586,pokepedia,https://www.pokepedia.fr/%C3%8Ele_5 (oldid 3140418),3140418,2026-12-03T05:43:10Z,65cd8865012f97bb6e3e295f6edd672b06ae06194cf8612c6c7b5e48a656974f
+5587,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Five_Isle_Meadow (oldid 4607494),4607494,2026-12-03T05:43:10Z,13e2f2726830838a8df728b61357fa5227c578910f5640bd537d731c258c16fc
+5588,serebii,https://www.serebii.net/pokearth/kanto/fiveislemeadow.shtml,2026-12-03,2026-12-03T05:43:10Z,061c963a1b3f5e6e2c6b03dade886c0c0e0199472a4973eb00650aa78f9068db
+5589,pokepedia,https://www.pokepedia.fr/Pr%C3%A9_de_l'%C3%8Ele_5 (oldid 3593345),3593345,2026-12-03T05:43:10Z,d9c5c5a97f238d2d8279ed230163d8c8a95ccf88bdd93039c985ab3c355e9352
+5590,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Floaroma_Meadow (oldid 4663874),4663874,2026-12-03T05:43:10Z,b9b1545634bfc8aca9315228d47235a512edd604fc77c8d13b823e3f9063edae
+5591,serebii,https://www.serebii.net/pokearth/sinnoh/floaromameadow.shtml,2026-12-03,2026-12-03T05:43:10Z,9a243e05a2e0c5afcbb99657e77ec628d49373da531295ba817cfebc2ea4aaea
+5592,pokepedia,https://www.pokepedia.fr/Pr%C3%A9_de_Floraville (oldid 3593376),3593376,2026-12-03T05:43:10Z,5d539d3833aca1c89486e5cadcde99c37d218e8011aeffbb9de0e2b0b8e4665a
+5593,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Flower_Paradise (oldid 4676684),4676684,2026-12-03T05:43:10Z,94b0981630608bec395db78e01be58d7c664b542c301df4a3dab65117f9dca34
+5594,serebii,https://www.serebii.net/pokearth/sinnoh/flowerparadise.shtml,2026-12-03,2026-12-03T05:43:10Z,9a53b078df1dd858158deff850c0cf55cc28313a31bf1619c5d30b0277015b3b
+5595,pokepedia,https://www.pokepedia.fr/Paradis_Fleuri (oldid 3578924),3578924,2026-12-03T05:43:10Z,3ceac510915b71c5522b758b56134e3e342fa2d4c06dbf044fec705edb473c82
+5596,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Fortree_City (oldid 4551476),4551476,2026-12-03T05:43:10Z,04644ed46d35bbebb817f8ef01c26e50eafe8a62d6abc130aa7d07ae1134071f
+5597,serebii,https://www.serebii.net/pokearth/hoenn/fortreecity.shtml,2026-12-03,2026-12-03T05:43:10Z,411b3e5d8b10a163653e739fddd806b3e6afca7189ad1179f80213d45f547185
+5598,pokepedia,https://www.pokepedia.fr/Cimetronelle (oldid 3624252),3624252,2026-12-03T05:43:10Z,42a19d9d395504969b3edccb0b5c5b7ccfa2d6c56c4067158e3bfef954a0c2b6
+5599,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Four_Island (oldid 4663615),4663615,2026-12-03T05:43:10Z,a9b098409adacaa7590c5ebe88fd909eeba9b726e6b5013efb5cd2a4f3dd1c11
+5600,serebii,https://www.serebii.net/pokearth/kanto/fourisland.shtml,2026-12-03,2026-12-03T05:43:10Z,e32db8da1b46ecd661ae99832a9649bbc2b0a96726f366a08e317be6a13e3333
+5601,pokepedia,https://www.pokepedia.fr/%C3%8Ele_4 (oldid 3140379),3140379,2026-12-03T05:43:10Z,88c924173bab9673ff9cd3b86ffa4404b6e45bde1457a3bdbc601094e558b5d7
+5602,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Fuchsia_City (oldid 4664724),4664724,2026-12-03T05:43:10Z,3f8df0d21e7ea1f814e79dea0c8d5da11d6d42b4e9a4a65d5bbfdf826f759c1e
+5603,serebii,https://www.serebii.net/pokearth/kanto/fuchsiacity.shtml,2026-12-03,2026-12-03T05:43:10Z,0954791af36d8c8f8f457e9c6ccdd53cf6cea357c952c0b8f258ee0ed42eec64
+5604,pokepedia,https://www.pokepedia.fr/Parmanie (oldid 3593175),3593175,2026-12-03T05:43:10Z,01298115ac16d9659bfefd63920ea91a4804fa0cfc2d8c33445255f5d644891f
+5605,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Fuego_Ironworks (oldid 4663914),4663914,2026-12-03T05:43:10Z,5b57b9604678bc8b48169d922eb70844bc033d9fc4183a4b2a0d0795839f48f6
+5606,serebii,https://www.serebii.net/pokearth/sinnoh/fuegoironworks.shtml,2026-12-03,2026-12-03T05:43:10Z,78007f32137ccea276abe6eec7e3d1c02092c4a9fca1e6072df92d5311f28d95
+5607,pokepedia,https://www.pokepedia.fr/Forge_Fuego (oldid 3610264),3610264,2026-12-03T05:43:10Z,694afd2c55cf245f034e548f02757183bda02f3bd2095a417eb6e42d34b89ba9
+5608,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Goldenrod_City (oldid 4554699),4554699,2026-12-03T05:43:10Z,074e843809e88f2eb48cfd12eba51275361e6a7fbd8a3976d2cd03dd9645e824
+5609,serebii,https://www.serebii.net/pokearth/johto/goldenrodcity.shtml,2026-12-03,2026-12-03T05:43:10Z,a8e37f57f200c688914b9cc30c9a30780af90661a8b9a8a14e793b45a8348346
+5610,pokepedia,https://www.pokepedia.fr/Doublonville (oldid 3593120),3593120,2026-12-03T05:43:10Z,4bd154dcff453c797fb2aa226f5248a321444ff0002cb3e08ec8ec52ea3151cf
+5611,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Granite_Cave (oldid 4663540),4663540,2026-12-03T05:43:10Z,2bfcf4c393bfb6f2b375c0afc3c4bc44e80b981ff7f2029b0d2a600bbedafac7
+5612,serebii,https://www.serebii.net/pokearth/hoenn/granitecave.shtml,2026-12-03,2026-12-03T05:43:10Z,f905990c8dd196b2a88c19d39be4a20ec7448111e74b35cdfdd788ee7a6547ec
+5613,pokepedia,https://www.pokepedia.fr/Grotte_Granite (oldid 3623910),3623910,2026-12-03T05:43:10Z,ba0eb2a6548dfc39bae3d1946687fed39a88687a86b8f670cafdee936df69cb2
+5614,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Great_Marsh (oldid 4663909),4663909,2026-12-03T05:43:10Z,e8c794082a820b558edd94beef2c7cbdbe77934c409063ddd61d87b2f45fdd50
+5615,serebii,https://www.serebii.net/pokearth/sinnoh/greatmarsh.shtml,2026-12-03,2026-12-03T05:43:10Z,245cb0fb445134684538bb75885b8a976db9fe3e6fe17091f4ebd4925b652bb7
+5616,pokepedia,https://www.pokepedia.fr/Grand_Marais (oldid 3614445),3614445,2026-12-03T05:43:10Z,5604fc1a80839c7467816a6f561381d57571202bebd7a4c4c922b8dda28ea8d4
+5617,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Green_Path (oldid 4227197),4227197,2026-12-03T05:43:10Z,e19e534207c4088de0267b504f59c5b4bc964d6c211540e47a1400f6edb163ab
+5618,serebii,https://www.serebii.net/pokearth/kanto/greenpath.shtml,2026-12-03,2026-12-03T05:43:10Z,421dc9d87c2ffb3cd3432a19c771f16343cb1b907a6c98b5217056dfd39f932d
+5619,pokepedia,https://www.pokepedia.fr/Chemin_Vert (oldid 3593331),3593331,2026-12-03T05:43:10Z,cc57a9fb8e58eba5e3c08c3d3dc551e64388383d97a56c29cfc08c9e0aa8e885
+5620,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hearthome_City (oldid 4536010),4536010,2026-12-03T05:43:10Z,7f8301d956bdb6f59adda9daeeecc6a757d1e3243d88b9000dc5e62ee220e579
+5621,serebii,https://www.serebii.net/pokearth/sinnoh/hearthomecity.shtml,2026-12-03,2026-12-03T05:43:10Z,c66faca588b5549dad465fafb8cec8ed717cd87288024798014a5944ccf1e727
+5622,pokepedia,https://www.pokepedia.fr/Unionpolis (oldid 3604579),3604579,2026-12-03T05:43:10Z,7d0d9ab0b5bfcdfc351f0c3f49fb04accff04f2c7286c1d588b3948fce3d504c
+5623,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Altering_Cave (oldid 4663576),4663576,2026-12-03T05:43:10Z,561961a4a128a1147a493f657a5ad7f52464a7f5588055e1560ea2b31b79a590
+5624,serebii,https://www.serebii.net/pokearth/hoenn/alteringcave.shtml,2026-12-03,2026-12-03T05:43:10Z,d99d6677f93542ba508ecd9261069dc47be8bd106f92bec33186e45f699cec9a
+5625,pokepedia,https://www.pokepedia.fr/Grotte_M%C3%A9tamo (oldid 3589556),3589556,2026-12-03T05:43:10Z,9230e640f88782a7367f34c8bbe96d60fe1ceb16b7669c4b0ec02d89e8d802d3
+5626,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Battle_Tower_(Generation_III) (oldid 4668193),4668193,2026-12-03T05:43:10Z,6a0ae8f4e78b0fd40c1d37a55ca7e62c934872cae1f28872ace8d7cdfb73a072
+5627,serebii,https://www.serebii.net/pokearth/hoenn/battletower.shtml,2026-12-03,2026-12-03T05:43:10Z,321ba0bc86ef8a888f3a0486124be9153114e2af8c7cfeee22dff8975cb8d5c6
+5628,pokepedia,https://www.pokepedia.fr/Tour_de_Combat_(troisi%C3%A8me_g%C3%A9n%C3%A9ration) (oldid 3569367),3569367,2026-12-03T05:43:10Z,a195fe0dde5dfe5c319cad13f13de884edf8b99d03898d05cd1a162ce8559ca0
+5629,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_101 (oldid 4648245),4648245,2026-12-03T05:43:10Z,f565f68ab1fa9357243bd6b80cf71d0375d3a1a36b629b02240e1d268fb22a4d
+5630,serebii,https://www.serebii.net/pokearth/hoenn/route101.shtml,2026-12-03,2026-12-03T05:43:10Z,f79807741bcef4f8024f1bff8a0e74974c005a3f16b2bf0d6cf5fdc30ce8fe68
+5631,pokepedia,https://www.pokepedia.fr/Route_101 (oldid 3623493),3623493,2026-12-03T05:43:10Z,e162551b17ba6954f6364d7661f55c95e9b744d324e4aa67a8c36d78693501ba
+5632,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_102 (oldid 4613208),4613208,2026-12-03T05:43:10Z,28fc3e101af477cafb046b815b3ebea4e655771337ba1ca62b23a1e0db0c5326
+5633,serebii,https://www.serebii.net/pokearth/hoenn/route102.shtml,2026-12-03,2026-12-03T05:43:10Z,fef8fb0b1f9bfb4bb37cdb8d1b8ff381f2cc68e35118c109bea1c35fd8ad3944
+5634,pokepedia,https://www.pokepedia.fr/Route_102 (oldid 3623673),3623673,2026-12-03T05:43:10Z,4ce92a8f89e39f77fb1dd8c15104a85fb5dd796ef5cf26088bf1771dc52037b2
+5635,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_103 (oldid 4652349),4652349,2026-12-03T05:43:10Z,c3a858a96205e6cfa527869786cd56c3c0be8ada085418adfc787d8511706ee6
+5636,serebii,https://www.serebii.net/pokearth/hoenn/route103.shtml,2026-12-03,2026-12-03T05:43:10Z,f72121f199f37e9c329a9048ec9bbe30e6e608cbe8919ad2c1aeb27687abb8ba
+5637,pokepedia,https://www.pokepedia.fr/Route_103 (oldid 3623826),3623826,2026-12-03T05:43:10Z,f0b1f9cb6c5c9d74bac17776de778b6a1e33e7d38a8eea82d8e7e53c62041a26
+5638,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_104 (oldid 4653759),4653759,2026-12-03T05:43:10Z,7f05515ff914900066d9af29b91c5c669f5f95104bd45b59e4687038b9691c56
+5639,serebii,https://www.serebii.net/pokearth/hoenn/route104.shtml,2026-12-03,2026-12-03T05:43:10Z,05638bf18e0297558612b91e21bb45153964aa04108784806a4a83f9bb81231a
+5640,pokepedia,https://www.pokepedia.fr/Route_104 (oldid 3623879),3623879,2026-12-03T05:43:10Z,c66bcb34180da68be38075dbd9420c7e76ef12ab113eee0e6525d848e143f72e
+5641,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_105 (oldid 4676439),4676439,2026-12-03T05:43:10Z,29de81dd41923736b98b2b9ac58702eae216b9b4e2088787efac7fdf3cff39d7
+5642,serebii,https://www.serebii.net/pokearth/hoenn/route105.shtml,2026-12-03,2026-12-03T05:43:10Z,602e6573c3695afb252250ebe483e204206913a7a1371c1b9b345705899ef588
+5643,pokepedia,https://www.pokepedia.fr/Chenal_105 (oldid 3623615),3623615,2026-12-03T05:43:10Z,580c2939d6fa6f65e0ef2764c5052a46ff8646d5512d71a395015d0c2b5294eb
+5644,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_106 (oldid 4612124),4612124,2026-12-03T05:43:10Z,48fd3a278d38b4604fad0cdcf677102e90e1c91e7bddc03f1750656d30e94e9b
+5645,serebii,https://www.serebii.net/pokearth/hoenn/route106.shtml,2026-12-03,2026-12-03T05:43:10Z,7d94dc4c28ca244547cf0b76c7f188d00463f7a436670ba57d076c35015f067f
+5646,pokepedia,https://www.pokepedia.fr/Chenal_106 (oldid 3623735),3623735,2026-12-03T05:43:10Z,83a3d1bb61c5483fc3bd2f3452d6d18779efe86a691f9015a5cf99b41f6c98af
+5647,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_107 (oldid 4226919),4226919,2026-12-03T05:43:10Z,3dc2cc532c87b6ad16ce1aea662e4557b7f711f528b45e00216421d9460715e5
+5648,serebii,https://www.serebii.net/pokearth/hoenn/route107.shtml,2026-12-03,2026-12-03T05:43:10Z,d0f4edd3b67f63622562ec8ead34161fc300ec35026e3a86c745f73b226d41d3
+5649,pokepedia,https://www.pokepedia.fr/Chenal_107 (oldid 3623737),3623737,2026-12-03T05:43:10Z,00e6cdd108bbbc82070105772528f02c7fee36ac1a388f02f74b04c5c60e48e4
+5650,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_108 (oldid 4612125),4612125,2026-12-03T05:43:10Z,63a15b1c5d6b0650a67208b74633f09a6f9191c9c593bc0db3e41ea31d784434
+5651,serebii,https://www.serebii.net/pokearth/hoenn/route108.shtml,2026-12-03,2026-12-03T05:43:10Z,aa77594d1db87e75a016f03950280909735e08b003d1782d6ffe3da1acc76172
+5652,pokepedia,https://www.pokepedia.fr/Chenal_108 (oldid 3623892),3623892,2026-12-03T05:43:10Z,6660b30596e96b40982fff6b4e25c8441ab81ceb4d5e73546066aa0548f2280b
+5653,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_109 (oldid 4653518),4653518,2026-12-03T05:43:10Z,5d5d6dd3481ade902252f16c02b3e34200ec01c0b2651e8dd290c5ac3bb9b150
+5654,serebii,https://www.serebii.net/pokearth/hoenn/route109.shtml,2026-12-03,2026-12-03T05:43:10Z,1e08bd6e18d0abfeffede06a3f6ba4b9dfa5b4fa8668e881bdb5f48e2f94dfd0
+5655,pokepedia,https://www.pokepedia.fr/Chenal_109 (oldid 3623889),3623889,2026-12-03T05:43:10Z,f6a79f4acf975f2693d008f8579a9ecceb41c47030721c7746281dfe967a497c
+5656,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_110 (oldid 4649718),4649718,2026-12-03T05:43:10Z,7f44bbe2b0b7b854b4ae80b41776960fb7b0f930b75454deb988558bcfa56b19
+5657,serebii,https://www.serebii.net/pokearth/hoenn/route110.shtml,2026-12-03,2026-12-03T05:43:10Z,9867faf24b3c77aabdbfb5bee478a66d35fd66630c0636eb227fd25f57fbd198
+5658,pokepedia,https://www.pokepedia.fr/Route_110 (oldid 3623801),3623801,2026-12-03T05:43:10Z,6ade5a632c6d8c5bfb96d9082f6932b77dded64afd6cb1b51afdabedfff5d451
+5659,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_111 (oldid 4677455),4677455,2026-12-03T05:43:10Z,a5390017cdc86d41177a7f81d482c2953d620110e380296e3ad19cd958601426
+5660,serebii,https://www.serebii.net/pokearth/hoenn/route111.shtml,2026-12-03,2026-12-03T05:43:10Z,44f0d8d401f18577a9b8d983deb15cdca4449ebc8f9f5295dbdb484a1650ba28
+5661,pokepedia,https://www.pokepedia.fr/Route_111 (oldid 3624271),3624271,2026-12-03T05:43:10Z,deb166af06fb561593396fd15bdf6870750f0da5e6e1f171a2bb9380a11d0b80
+5662,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_112 (oldid 4623469),4623469,2026-12-03T05:43:10Z,1fb6e2e552517868e213eedd2949e7a066b3c8c7b205f0f5ea78725e9b639cd4
+5663,serebii,https://www.serebii.net/pokearth/hoenn/route112.shtml,2026-12-03,2026-12-03T05:43:10Z,519ab2e85fb7ec8a472d74cdf47cc82b2c7fc62a8e2039428874162b5087738e
+5664,pokepedia,https://www.pokepedia.fr/Route_112 (oldid 3624272),3624272,2026-12-03T05:43:10Z,c160b0421af5238eaafc1f4d1b56d3c37e7a62470dbb517a6afbb17b6cce8a30
+5665,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_113 (oldid 4675586),4675586,2026-12-03T05:43:10Z,e4c1b72f6349732e361942b5df433448a564698dd4f98952b9c22049e305d1da
+5666,serebii,https://www.serebii.net/pokearth/hoenn/route113.shtml,2026-12-03,2026-12-03T05:43:10Z,596e4f1add26836b43372dc1f611fd48db71b091b4bfc442490f7ad94e7bbe62
+5667,pokepedia,https://www.pokepedia.fr/Route_113 (oldid 3624273),3624273,2026-12-03T05:43:10Z,2c9d104f71f57f792cda6da224a9a8750371ecdf97b541f441eebfbdf07ed34c
+5668,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_114 (oldid 4650226),4650226,2026-12-03T05:43:10Z,db342b397dd6fb69a994df0c0c0271bfcff23b29df1f1ccdbf82d782fce6a50c
+5669,serebii,https://www.serebii.net/pokearth/hoenn/route114.shtml,2026-12-03,2026-12-03T05:43:10Z,4c3895f76a5fb9e35e4e3c08d6069911ddd9e874ab918280f138e5ced4f8d630
+5670,pokepedia,https://www.pokepedia.fr/Route_114 (oldid 3624274),3624274,2026-12-03T05:43:10Z,a440a4e717fafb5328e092c963e2c34f6e123826408cc760d7629d7fa2af6b90
+5671,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_115 (oldid 4605529),4605529,2026-12-03T05:43:10Z,ec65353dd2b12e50f71a0c0cdf62c4b5ba96028f444de49164ce4bbe2f6a8cda
+5672,serebii,https://www.serebii.net/pokearth/hoenn/route115.shtml,2026-12-03,2026-12-03T05:43:10Z,5732dbfbd7926ef4507697aeb651e6c8c2cbdcb203203e72a8a2d5671964ed73
+5673,pokepedia,https://www.pokepedia.fr/Route_115 (oldid 3624275),3624275,2026-12-03T05:43:10Z,9c87734c8112c27fe378d02299f073c58bb2ab426a69488fc3237c68d13dc4e4
+5674,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_116 (oldid 4613211),4613211,2026-12-03T05:43:10Z,3372a096323121fd3d771dc7efcc19a1d2f5ce7fd543cef7474a8f9a81bee6b6
+5675,serebii,https://www.serebii.net/pokearth/hoenn/route116.shtml,2026-12-03,2026-12-03T05:43:10Z,96ea8ffb2b0316cc0ea85f9d0e2d4976543b44603312335a7125c324a2aec7e5
+5676,pokepedia,https://www.pokepedia.fr/Route_116 (oldid 3624276),3624276,2026-12-03T05:43:10Z,050d6ac7254b8d1e3fdda4480c8469672abadfcaecdf4a670eae21e955289f27
+5677,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_117 (oldid 4613212),4613212,2026-12-03T05:43:10Z,a7faa2a818ca97519e885601cf1d9b9d886713fcccf34336914ca6aad063fa42
+5678,serebii,https://www.serebii.net/pokearth/hoenn/route117.shtml,2026-12-03,2026-12-03T05:43:10Z,d739f1c19d8ff52b9e48eed623e2b06e6366fc86ada0b203fe89da87140fa8e4
+5679,pokepedia,https://www.pokepedia.fr/Route_117 (oldid 3624277),3624277,2026-12-03T05:43:10Z,96494d74e9fdc96c9e7006bb7e57cacab226912aa609d46b4e2402945f030406
+5680,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_118 (oldid 4677453),4677453,2026-12-03T05:43:10Z,158b28b662d0c2e89ad06e8194c911a90337867ae6cb1b99a453222b5951d57a
+5681,serebii,https://www.serebii.net/pokearth/hoenn/route118.shtml,2026-12-03,2026-12-03T05:43:10Z,4abd73c84a0986e0597df42359dd5fb124859748d79b47036e05008a2c7fbb4b
+5682,pokepedia,https://www.pokepedia.fr/Route_118 (oldid 3624278),3624278,2026-12-03T05:43:10Z,296b808f5d6ed409aa106dfbf5dad7ca49c9f841aeea60c288cf6225ee833709
+5683,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_119 (oldid 4677448),4677448,2026-12-03T05:43:10Z,b882817e60c94b36d74b7768363079ebac0eec6e572578ce67d655871a4c29c4
+5684,serebii,https://www.serebii.net/pokearth/hoenn/route119.shtml,2026-12-03,2026-12-03T05:43:10Z,c520b533c463dca3205ca5f4ccfca9ac70009fc8c86b91294532b870629142d0
+5685,pokepedia,https://www.pokepedia.fr/Route_119 (oldid 3624279),3624279,2026-12-03T05:43:10Z,dce463c29b7f326dd6b184133431e8a212be08f4bed6daef9d8ab18fc98cec66
+5686,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_120 (oldid 4624651),4624651,2026-12-03T05:43:10Z,fe3f859bbff1c97c5063ad89dbf95a49afedb5790e7381323f1a7d074f44cf5d
+5687,serebii,https://www.serebii.net/pokearth/hoenn/route120.shtml,2026-12-03,2026-12-03T05:43:10Z,ca16a7dcbc5bd26609f4a0485bdbbcb8b7e954ed7fd2d46a8730d7583e3b7dd1
+5688,pokepedia,https://www.pokepedia.fr/Route_120 (oldid 3624280),3624280,2026-12-03T05:43:10Z,6486d4dc5e269e68d0062f2d893d9121d09442cea5675b6fd2cde2592f144504
+5689,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_121 (oldid 4612133),4612133,2026-12-03T05:43:10Z,7ade2c4b39438cc0f8a4b16a271821e564f5922de6720e584e6460aa6ca70175
+5690,serebii,https://www.serebii.net/pokearth/hoenn/route121.shtml,2026-12-03,2026-12-03T05:43:10Z,ec4652ad2e36823ef64d8da50a697e07d3bc781c42b025013499b5aafe51e5b3
+5691,pokepedia,https://www.pokepedia.fr/Route_121 (oldid 3624334),3624334,2026-12-03T05:43:10Z,2ec5bfece18c29b9cb564127ddcc738e94ab39b19cb8d63ab64317458887d2f3
+5692,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_122 (oldid 4227028),4227028,2026-12-03T05:43:10Z,22174fb777f7dd0f1c7970ac93c8dce8e31959db62d5dfe10881d4b3ddf879f7
+5693,serebii,https://www.serebii.net/pokearth/hoenn/route122.shtml,2026-12-03,2026-12-03T05:43:10Z,416838165fef030a0d249781887a26f538c3bd8b213660fec5fdc1252b2d3786
+5694,pokepedia,https://www.pokepedia.fr/Chenal_122 (oldid 3624240),3624240,2026-12-03T05:43:10Z,c4bcdc827ab710edd96448d186d36db0acff434bcd4ade2d797aa2c7de16e1a3
+5695,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_123 (oldid 4650815),4650815,2026-12-03T05:43:10Z,8cf295b5dfd864b50d67c3ab653f9927cba7a254497f21aad84aec7e9b048748
+5696,serebii,https://www.serebii.net/pokearth/hoenn/route123.shtml,2026-12-03,2026-12-03T05:43:10Z,3ce919672bfebfe64850abfb8a268b9ec008bbe80de063e8379c6592fd7a674c
+5697,pokepedia,https://www.pokepedia.fr/Route_123 (oldid 3624282),3624282,2026-12-03T05:43:10Z,e19af7b1aeebc886fa59b99fc16d1439b3b48c846182a8431b8f7ab35ed32d16
+5698,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_124 (oldid 4605525),4605525,2026-12-03T05:43:10Z,b556e5a6e8959e7a585930582a453b9a6b565bfdd65ef509804a2268634b5d01
+5699,serebii,https://www.serebii.net/pokearth/hoenn/route124.shtml,2026-12-03,2026-12-03T05:43:10Z,4dfc9577e3d66a08023e12b8b653ec6a7e8138ec2859410f407c16297167e43b
+5700,pokepedia,https://www.pokepedia.fr/Chenal_124 (oldid 3624241),3624241,2026-12-03T05:43:10Z,f688d2a483f66fa9380fc930e1ff7098ebf704a1ade11cd7063173e9fd3af2b5
+5701,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_125 (oldid 4605516),4605516,2026-12-03T05:43:10Z,60dc7d0eed5ef97cb3f64cf9949fc89c07b121bf9af5eed9ea785a2b108422e8
+5702,serebii,https://www.serebii.net/pokearth/hoenn/route125.shtml,2026-12-03,2026-12-03T05:43:10Z,413844b6d3b1672439bd367e2d5251593d7079a42925847488adab9e2ee22c8d
+5703,pokepedia,https://www.pokepedia.fr/Chenal_125 (oldid 3624242),3624242,2026-12-03T05:43:10Z,f85ac5df191c0df1237a90754bff7f98913954b53b7d6ea90c6ca31eb419edaf
+5704,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_126 (oldid 4617633),4617633,2026-12-03T05:43:10Z,f291f4364ba4f92eca2fc35dd32c857795824061bb4ee175799c3f4ff8e5b2a9
+5705,serebii,https://www.serebii.net/pokearth/hoenn/route126.shtml,2026-12-03,2026-12-03T05:43:10Z,31504834a028fd4bd78d1ebd529a581319a43accd9ee963d22ff0783a4581058
+5706,pokepedia,https://www.pokepedia.fr/Chenal_126 (oldid 3624243),3624243,2026-12-03T05:43:10Z,3b6068d9eacbd6989bf35f93986d4b203cb337791f334eff123bfc60c92c3110
+5707,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_127 (oldid 4605605),4605605,2026-12-03T05:43:10Z,e9ba3229213c948f137f9381ae06dea8559c43d46bbcf295245259dda577f96a
+5708,serebii,https://www.serebii.net/pokearth/hoenn/route127.shtml,2026-12-03,2026-12-03T05:43:10Z,e5ee0104cb07aa6cf9f50bf2a6a8f15aa646bb3b7680c859583c8fa989e30b1c
+5709,pokepedia,https://www.pokepedia.fr/Chenal_127 (oldid 3624244),3624244,2026-12-03T05:43:10Z,62bb326b0e235ca1d68f083892b3f21571e7243d495a8fec071168d37bad4ea2
+5710,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_128 (oldid 4677457),4677457,2026-12-03T05:43:10Z,5dae104c8c639052c89fb772d591bee08c5d01debc9de2e9e522d65a86b54bd1
+5711,serebii,https://www.serebii.net/pokearth/hoenn/route128.shtml,2026-12-03,2026-12-03T05:43:10Z,c5c173395c4a1f4c6f30213e82e22fdc5df655aff794e5e87481098681775dde
+5712,pokepedia,https://www.pokepedia.fr/Chenal_128 (oldid 3624245),3624245,2026-12-03T05:43:10Z,67576908c0392ff60aa17980850f4cb41c0678c586f7f48d29aadde8808dcbef
+5713,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_129 (oldid 4227036),4227036,2026-12-03T05:43:10Z,f414885c50a87638561b1dcd6755cd186ada1a131a14a9d7a27297a1ceba8643
+5714,serebii,https://www.serebii.net/pokearth/hoenn/route129.shtml,2026-12-03,2026-12-03T05:43:10Z,697511dade51f6d7239f9ebef619f684ef6680927337c01b1cbf0573a59e7f5b
+5715,pokepedia,https://www.pokepedia.fr/Chenal_129 (oldid 3624246),3624246,2026-12-03T05:43:10Z,c16d3613bbd65091ae82864195301c60d0187c0884e00e8c7a4aec47a142ee91
+5716,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_130 (oldid 4227038),4227038,2026-12-03T05:43:10Z,eef0e3ce53da5213609079d95ef26a576f0f0c8d9ddb0a10defdcafc4372f476
+5717,serebii,https://www.serebii.net/pokearth/hoenn/route130.shtml,2026-12-03,2026-12-03T05:43:10Z,9780f159031daf052c559e957543a0f5d60ec4cb660388323efd8c21bcf16d4e
+5718,pokepedia,https://www.pokepedia.fr/Chenal_130 (oldid 3624247),3624247,2026-12-03T05:43:10Z,a26094b0b60ece83be205d0e56b20a8e31bda2b47c6e73bbabcd873a5ee8bc27
+5719,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_131 (oldid 4676442),4676442,2026-12-03T05:43:10Z,be5a2ad9f1bf6929664576f8fa8cc8ac73dd70c6c8964a407aa754d28c2de02a
+5720,serebii,https://www.serebii.net/pokearth/hoenn/route131.shtml,2026-12-03,2026-12-03T05:43:10Z,fcd7538dec454a4303437fae7dfe4821a5489c956ade4a8a4e80f204b8aeb6fd
+5721,pokepedia,https://www.pokepedia.fr/Chenal_131 (oldid 3624248),3624248,2026-12-03T05:43:10Z,1ba280ee3f94d448f2492dbc33cf67b57f2f34d39a11096ed0d2251282ec2545
+5722,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_132 (oldid 4612135),4612135,2026-12-03T05:43:10Z,77d8e9cc2c0c1795adb8a63f5dbed63cb6c5820ec04c700b3c2726b1eca2464c
+5723,serebii,https://www.serebii.net/pokearth/hoenn/route132.shtml,2026-12-03,2026-12-03T05:43:10Z,da793cda4e20e11bb1381b6d1b102815e51ada5e467bf41385e317bdd913d196
+5724,pokepedia,https://www.pokepedia.fr/Chenal_132 (oldid 3624249),3624249,2026-12-03T05:43:10Z,42362061d11cdeda3a6513714bb8f056021ec0475a097854cc172f9292d4da3a
+5725,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_133 (oldid 4612136),4612136,2026-12-03T05:43:10Z,b664ff3fb2b82464e22435ba0421b67d1c5ff2b9a0539f6e70ae826a246cbfdf
+5726,serebii,https://www.serebii.net/pokearth/hoenn/route133.shtml,2026-12-03,2026-12-03T05:43:10Z,cfc67e68ff68e9e8c7deb3d85be9696661b56f384e99f2fe5bc8305900827e3d
+5727,pokepedia,https://www.pokepedia.fr/Chenal_133 (oldid 3624250),3624250,2026-12-03T05:43:10Z,2961385a2b3d79d02d252fa8b8e9171dea37c8cf8d69798ce948fc0ef960fa18
+5728,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Route_134 (oldid 4605788),4605788,2026-12-03T05:43:10Z,e7b5afed8bc8c73ff54bd2ddf508f2ac20517da5490991fb355685f0ff60ff5c
+5729,serebii,https://www.serebii.net/pokearth/hoenn/route134.shtml,2026-12-03,2026-12-03T05:43:10Z,b8c784ffa089f8435a93b16f3c9a78d56b225c251a68cf1f53f2346d7827f547
+5730,pokepedia,https://www.pokepedia.fr/Chenal_134 (oldid 3624251),3624251,2026-12-03T05:43:10Z,b9ebc26c855b47c89e7155493905e806d1357736af01720268c7107360f7af9e
+5731,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hoenn_Safari_Zone (oldid 4666959),4666959,2026-12-03T05:43:10Z,2f0f1813e3bb0ecd4fff67dd81299e97c45bd7e2520eb58ee614429c0d19ab5c
+5732,serebii,https://www.serebii.net/pokearth/hoenn/safarizone.shtml,2026-12-03,2026-12-03T05:43:10Z,02a9c0192aacc93a80c60c59793a95e82a00803574962147f6e2fcacecbff474
+5733,pokepedia,https://www.pokepedia.fr/Parc_Safari_(Hoenn) (oldid 3624266),3624266,2026-12-03T05:43:10Z,45cedf84086a04a27515ef9ea63ef5750a194a0e8b3cc181d13188e55f2e95f0
+5734,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Victory_Road_(Hoenn) (oldid 4663572),4663572,2026-12-03T05:43:10Z,e7ab32d18e062a62eb435f9efb7521ddeac86845d2e39178bfdb6ab1f19eec42
+5735,serebii,https://www.serebii.net/pokearth/hoenn/victoryroad.shtml,2026-12-03,2026-12-03T05:43:10Z,89bc252ded2a479d0479de36be4b1d6b9fd06b81b4dcf7ab0bf1609e25ccd53b
+5736,pokepedia,https://www.pokepedia.fr/Route_Victoire_(Hoenn) (oldid 3624283),3624283,2026-12-03T05:43:10Z,b4e024b17911032f8cee724b283b68228d9a752a6e0633f4f3c83588d17d860e
+5737,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ice_Path (oldid 4676374),4676374,2026-12-03T05:43:10Z,d543f970f653ee755f19e410c5c0b2eca572335009e992af3eed582168e176da
+5738,serebii,https://www.serebii.net/pokearth/johto/icepath.shtml,2026-12-03,2026-12-03T05:43:10Z,9797fbb6e9c8635903f90425fc29dcccef0bc673131edaf39e5fa72bbdb8a618
+5739,pokepedia,https://www.pokepedia.fr/Route_de_Glace (oldid 3593142),3593142,2026-12-03T05:43:10Z,7a4241c6eb79dd6db704f93072a1e2a2870ece8bdc5e4bf3d36954f370d04f8e
+5740,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Iceberg_Ruins_(Sinnoh) (oldid 4664762),4664762,2026-12-03T05:43:10Z,43064e1829c49c10e1ae05ca0059673a02e44264b2bcbb284ed0eac564eb8cf6
+5741,pokepedia,https://www.pokepedia.fr/Ruines_Iceberg_(Sinnoh) (oldid 3072826),3072826,2026-12-03T05:43:10Z,7038f5df890cba2b8805dc2ba6bbb8db2179af191f8b8930c85014548ac9ef16
+5742,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Icefall_Cave (oldid 4663605),4663605,2026-12-03T05:43:10Z,22d6570f8ede42b58e497d1f63f4c2c34abc7e878529e92ad4153c8d22d2723a
+5743,serebii,https://www.serebii.net/pokearth/kanto/icefallcave.shtml,2026-12-03,2026-12-03T05:43:10Z,757ae392f15eec40b54b1ee24b0789b3c66d503362ce42b9066ca6ea048d4ccd
+5744,pokepedia,https://www.pokepedia.fr/Grotte_de_Glace (oldid 3593349),3593349,2026-12-03T05:43:10Z,a4cc76c66f6d06c1ebcd09294e4704f8d4ba0aee37d72cdbd1801f36280e28be
+5745,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ilex_Forest (oldid 4663509),4663509,2026-12-03T05:43:10Z,a98f5ac584f24d09ac802356090c65b65b8ba82d961dd55822690738f897da00
+5746,serebii,https://www.serebii.net/pokearth/johto/ilexforest.shtml,2026-12-03,2026-12-03T05:43:10Z,901aff2777c23214e0870ba6350908ac00dddf735dbba0f33be61fb0b461142d
+5747,pokepedia,https://www.pokepedia.fr/Bois_aux_Ch%C3%AAnes (oldid 3593118),3593118,2026-12-03T05:43:10Z,0d5b8123457090686ba006a8920e81441ca0d9bd95ec646f8493a3944c8a5d56
+5748,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Iron_Island (oldid 4663916),4663916,2026-12-03T05:43:10Z,80e3326bf6131620e928aa43ad131e9248bc9f815b69eb43b842652477791985
+5749,serebii,https://www.serebii.net/pokearth/sinnoh/ironisland.shtml,2026-12-03,2026-12-03T05:43:10Z,04fb5a4364eb1b71dde38da3fbd0090b1e177eb658bed435dc873bcf11e52cb7
+5750,pokepedia,https://www.pokepedia.fr/%C3%8Ele_de_Fer (oldid 3593909),3593909,2026-12-03T05:43:10Z,201c5c5e0a5d4ab926f5860228800ef33bf127171b237d459a662074b3d8d34c
+5751,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Iron_Ruins_(Sinnoh) (oldid 4664761),4664761,2026-12-03T05:43:10Z,9a0c23f4bd930a9d7caafd4071c494530919d2d549f4c017ef56ef7216b519b2
+5752,pokepedia,https://www.pokepedia.fr/Ruines_de_Fer_(Sinnoh) (oldid 3072824),3072824,2026-12-03T05:43:10Z,87dd8afb88e24ba71f3b5310490798dd91ac0e210f243f8278b55d4e2f59a27f
+5753,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Island_Cave (oldid 4663538),4663538,2026-12-03T05:43:10Z,302a80cad0b30902446a2c24bb3d06f552996b56f05f08cad484fdccd0e8596d
+5754,pokepedia,https://www.pokepedia.fr/Grotte_de_l'%C3%8Elot (oldid 3624254),3624254,2026-12-03T05:43:10Z,e9daaeb4611be36b6e7c7eb20cae5bb4840a2b087f52a91c316fa30fff2818b6
+5755,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Jagged_Pass (oldid 4675571),4675571,2026-12-03T05:43:10Z,75fc5cf2e9f5e53beca2f48c8a5f1ac01a1130d4ba9360189b0345aa99ce1881
+5756,serebii,https://www.serebii.net/pokearth/hoenn/jaggedpass.shtml,2026-12-03,2026-12-03T05:43:10Z,002309f149d1fec80d0de85d1fc5c4a0d82a92546e09a6408a2dc7ff8736589a
+5757,pokepedia,https://www.pokepedia.fr/Sentier_Sinuroc (oldid 3624340),3624340,2026-12-03T05:43:10Z,31ca766942a794451c00361e743f81e160433b2d771a83ecaa4f1d1c6d69bbca
+5758,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_29 (oldid 4663943),4663943,2026-12-03T05:43:10Z,9cd00815286db570545ac5af64ddce3be4102aae0921ebe9ea453ed77bd98d08
+5759,serebii,https://www.serebii.net/pokearth/johto/route29.shtml,2026-12-03,2026-12-03T05:43:10Z,2307ff3b7227cafc36a8d6ef3507697b0fc7d76e6b48658e65622205502373b5
+5760,pokepedia,https://www.pokepedia.fr/Route_29 (oldid 3626361),3626361,2026-12-03T05:43:10Z,cc1b74610342d06801c5b9bf4c45770e77facf241ee96589dc31e679000df21b
+5761,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_30 (oldid 4614004),4614004,2026-12-03T05:43:10Z,5603c24f4584425f12970528c3d004f175c11b66138969e48690e31aa09e12a8
+5762,serebii,https://www.serebii.net/pokearth/johto/route30.shtml,2026-12-03,2026-12-03T05:43:10Z,2f51c1754ef35ad761e0a63f20af58c0dec9098059faad78a21dc0116039bb67
+5763,pokepedia,https://www.pokepedia.fr/Route_30 (oldid 3593107),3593107,2026-12-03T05:43:10Z,0206fa25f0a35efbee79e7dbd0096a6fff32d26981f9ae8710a92c8793c11440
+5764,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_31 (oldid 4619927),4619927,2026-12-03T05:43:10Z,765709e837ad3435f54b35e6ab68801fd9e309d3601afcd9f6015e80928d639d
+5765,serebii,https://www.serebii.net/pokearth/johto/route31.shtml,2026-12-03,2026-12-03T05:43:10Z,aa66845897abfb878dfa9130ece651671cbe3267ac4dc30dd0b4ae4d54311aec
+5766,pokepedia,https://www.pokepedia.fr/Route_31 (oldid 3625127),3625127,2026-12-03T05:43:10Z,747f88cb323b473793f88c9968ea56916b0e0f426fdb84397fc1914bf3e28f39
+5767,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_32 (oldid 4635786),4635786,2026-12-03T05:43:10Z,83dc448c020a56ee7efb7e68d9260f3ffb0031300422b1e20e904751e64c5415
+5768,serebii,https://www.serebii.net/pokearth/johto/route32.shtml,2026-12-03,2026-12-03T05:43:10Z,578c1376895fdc863c9704d64b11b4c78d8c65480bc7f8d0f6a2909fa68a4998
+5769,pokepedia,https://www.pokepedia.fr/Route_32 (oldid 3593113),3593113,2026-12-03T05:43:10Z,96a424a23db520a250b4d96d7945559ed664adb449fd5264326ca841d5c3849a
+5770,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_33 (oldid 4619923),4619923,2026-12-03T05:43:10Z,ce0553b3fc3c1cae2ba4269103d4fd9984fe32607920e4f6b36a070cfaf77164
+5771,serebii,https://www.serebii.net/pokearth/johto/route33.shtml,2026-12-03,2026-12-03T05:43:10Z,a8e0d5d2d5ac48458d9015c84248d91172abd3d244f2f977c203e328de2321db
+5772,pokepedia,https://www.pokepedia.fr/Route_33 (oldid 3593115),3593115,2026-12-03T05:43:10Z,0fbe930026368794e1fc5fad362a5f9ef960a4ffe45895582060685e81bcade4
+5773,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_34 (oldid 4614006),4614006,2026-12-03T05:43:10Z,94da785d3d3189c7539206f64af3cebe24c12df37618ce01028ed545e587456b
+5774,serebii,https://www.serebii.net/pokearth/johto/route34.shtml,2026-12-03,2026-12-03T05:43:10Z,19bde41380a2bf13ba9584b04f17382692d9fc3aa12bbd0b22933cfddea20367
+5775,pokepedia,https://www.pokepedia.fr/Route_34 (oldid 3593119),3593119,2026-12-03T05:43:10Z,d25942141ad93e40bae561374574acd916fe2bd075c954089e5211391f254513
+5776,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_35 (oldid 4649242),4649242,2026-12-03T05:43:10Z,8270a9deaef8b8288fc44457716b7ac8630efbffd608127216a210088003f2df
+5777,serebii,https://www.serebii.net/pokearth/johto/route35.shtml,2026-12-03,2026-12-03T05:43:10Z,2160d99023e2e371077dfb9ea601c9f28cb796f9f409d4d6e82466e0f12df33c
+5778,pokepedia,https://www.pokepedia.fr/Route_35 (oldid 3593124),3593124,2026-12-03T05:43:10Z,8b918fcca5f3e4571f4499f68011144e1a041f480df3002f50d5287aa6258768
+5779,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_36 (oldid 4647046),4647046,2026-12-03T05:43:10Z,ef638e58769bb43c5c17afddf72a484cdf9eb06bcb35dfa52a3e050cf1d8e65e
+5780,serebii,https://www.serebii.net/pokearth/johto/route36.shtml,2026-12-03,2026-12-03T05:43:10Z,2e6ac299e78506612022a5cbe6779e066b316e92b13467da55418c86f8302bd7
+5781,pokepedia,https://www.pokepedia.fr/Route_36 (oldid 3593126),3593126,2026-12-03T05:43:10Z,fde8c449ab98a646aff3c26ebaceb535c8c4744decb3942607869e47ef8526c2
+5782,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_37 (oldid 4595818),4595818,2026-12-03T05:43:10Z,7042675d79fb3f1567e640408572950a174873068c637c7c442b7a058c45a334
+5783,serebii,https://www.serebii.net/pokearth/johto/route37.shtml,2026-12-03,2026-12-03T05:43:10Z,c7d0cecf4e3a1abebc5fbaef59b21c89bb550288d3962248785776bd0ecef5e4
+5784,pokepedia,https://www.pokepedia.fr/Route_37 (oldid 3593129),3593129,2026-12-03T05:43:10Z,a9744eacb5920aa03ff94887e1c32a8db506d1471d6143fc39305271976304bb
+5785,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_38 (oldid 4614008),4614008,2026-12-03T05:43:10Z,ac540aa1c1f22cd140797fa09760c69d674110d977e894c69579577285d51ae2
+5786,serebii,https://www.serebii.net/pokearth/johto/route38.shtml,2026-12-03,2026-12-03T05:43:10Z,9bc5216225d2c369dabfa68d070a809b36f8ade0b95a00b5d0a78a9a98bd5177
+5787,pokepedia,https://www.pokepedia.fr/Route_38 (oldid 3593131),3593131,2026-12-03T05:43:10Z,803ce4df3d983222f668ac9adcbdb7524bcb05843d485b64295163b604f97779
+5788,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_39 (oldid 4214704),4214704,2026-12-03T05:43:10Z,c554fb85b86f315df971f6e2693b65ee24d59b8968f26c27bc11673c90f3a1f5
+5789,serebii,https://www.serebii.net/pokearth/johto/route39.shtml,2026-12-03,2026-12-03T05:43:10Z,57b5f8912de81eb73c40743204501e2a0d4dc0478f9a83fc608f663b1e1c91a1
+5790,pokepedia,https://www.pokepedia.fr/Route_39 (oldid 3593132),3593132,2026-12-03T05:43:10Z,12a127241f7f38118a612fa211889ceca0f0c25ef030f57d33bf8b2844d7955b
+5791,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_42 (oldid 4615369),4615369,2026-12-03T05:43:10Z,2816e2a3db6de863676305bb32efb383eb5b5fa0decff5747ce6b866a910ae65
+5792,serebii,https://www.serebii.net/pokearth/johto/route42.shtml,2026-12-03,2026-12-03T05:43:10Z,43520d2a1fdeb09aa53cec9978622e0d4c2fd4eb912475e9f33fe005348ed149
+5793,pokepedia,https://www.pokepedia.fr/Route_42 (oldid 3593136),3593136,2026-12-03T05:43:10Z,61b2554daa89311d5b500be2657bc314f2b6586f010fe7b071ff4e3faf272e19
+5794,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_43 (oldid 4634585),4634585,2026-12-03T05:43:10Z,35389e1faa4bfdf3c09e998898d925b3bd4b7c9d490a78367cf7737c5af4bcc1
+5795,serebii,https://www.serebii.net/pokearth/johto/route43.shtml,2026-12-03,2026-12-03T05:43:10Z,6caabde3a5518fb3f01a3fe2b42d8bd7ecc5471dd4e1ca55240b238b16b238f0
+5796,pokepedia,https://www.pokepedia.fr/Route_43 (oldid 3593137),3593137,2026-12-03T05:43:10Z,4d7bbfa6866a33e9d9b32b905e9d5da6e8c6b3dcc845ba3f191e744f152f812a
+5797,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_44 (oldid 4634893),4634893,2026-12-03T05:43:10Z,25740f3e82620bddc39381e25e8438f2d34bfc22cdccd2cc2f4403a919ba5d2f
+5798,serebii,https://www.serebii.net/pokearth/johto/route44.shtml,2026-12-03,2026-12-03T05:43:10Z,ecc9cff8e07adbbd781cc792c26b5c0ae52416720a5f7679a049980f6bd04688
+5799,pokepedia,https://www.pokepedia.fr/Route_44 (oldid 3593141),3593141,2026-12-03T05:43:10Z,84fc18ae33b2ed8bd69049dc17c2b7753135753d9a4d4ecdf8e0aa261ac17744
+5800,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_45 (oldid 4675483),4675483,2026-12-03T05:43:10Z,9a8aa061d989314bac86231081c9c3502bdce05fb8d0ca5048c59aad1ba25f4e
+5801,serebii,https://www.serebii.net/pokearth/johto/route45.shtml,2026-12-03,2026-12-03T05:43:10Z,03101538046228446f89fa479053a6d8bbdee6389e1fd86ba6da9d7f66ebed84
+5802,pokepedia,https://www.pokepedia.fr/Route_45 (oldid 3593148),3593148,2026-12-03T05:43:10Z,843927873652275f9afdf2921db8da38fef11dc1b90e5ea09c92917096caf2ff
+5803,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_46 (oldid 4476708),4476708,2026-12-03T05:43:10Z,a3cc8c06e9989b9c3a6154a1307a01758aedf4416571cc1d24077dd3d88c61f7
+5804,serebii,https://www.serebii.net/pokearth/johto/route46.shtml,2026-12-03,2026-12-03T05:43:10Z,cebd8bdc72f8e0f7006ef447ac34a5ce03fca41f4acaaefbc5c7372e2cee52d9
+5805,pokepedia,https://www.pokepedia.fr/Route_46 (oldid 3593147),3593147,2026-12-03T05:43:10Z,c2a43fc1ac24150f6386c442afd7655e25d0448a92359eda2fcfd00e20739d77
+5806,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_47 (oldid 4615370),4615370,2026-12-03T05:43:10Z,874ff0702a9ba9730ce209e3d30334ec3a1a0c24d5531b4df6f4ee9d0f719182
+5807,serebii,https://www.serebii.net/pokearth/johto/route47.shtml,2026-12-03,2026-12-03T05:43:10Z,ee3eaaec36b1de3dd02f259f41b5a6a1e1c482a8b92eac01ee78fb8914a1d69c
+5808,pokepedia,https://www.pokepedia.fr/Route_47 (oldid 3593281),3593281,2026-12-03T05:43:10Z,85e59806fd8fc00414040863d28c73e32df997ab1a33a6ec59f4adab46f8b7e5
+5809,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_48 (oldid 4615371),4615371,2026-12-03T05:43:10Z,196c918d2108ad353daee2e5287a98a36edfe7a4b087c40b72988b1c22a5740e
+5810,serebii,https://www.serebii.net/pokearth/johto/route48.shtml,2026-12-03,2026-12-03T05:43:10Z,33b46740468b62a946e0cce9e434ce6b6614c89739967dd2f53aaf965dd20e84
+5811,pokepedia,https://www.pokepedia.fr/Route_48 (oldid 3593282),3593282,2026-12-03T05:43:10Z,f1eab97b7443278813dd2458900fb715eca196f726b36db507452c11b89542c6
+5812,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_40 (oldid 4214712),4214712,2026-12-03T05:43:10Z,174b7ae549b754de0420b2e53ce9401467fc1dfda0fe38ac643c8ff1ea1dce1e
+5813,serebii,https://www.serebii.net/pokearth/johto/route40.shtml,2026-12-03,2026-12-03T05:43:10Z,020db041c7e66e9c9b581d04d5a078ecd3a09733f12f3a90f9123712a1d06c6c
+5814,pokepedia,https://www.pokepedia.fr/Chenal_40 (oldid 3593133),3593133,2026-12-03T05:43:10Z,8db1e6efbc06e12be31dea4920a60aef9683f3bfba391e29e68725175e8ad2b3
+5815,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Johto_Route_41 (oldid 4214705),4214705,2026-12-03T05:43:10Z,9701e917a11ac11a5ab3cd22af0c66272945d9f27bc1670f868d4091efab913e
+5816,serebii,https://www.serebii.net/pokearth/johto/route41.shtml,2026-12-03,2026-12-03T05:43:10Z,f6613dca5200685a3d04c588b33e2883c432db3c540ae683e78a1c0fa1d64b81
+5817,pokepedia,https://www.pokepedia.fr/Chenal_41 (oldid 3593134),3593134,2026-12-03T05:43:10Z,fac491435d2837326d8201328db02491812f60b5caca78138b7e89ad92283084
+5818,serebii,https://www.serebii.net/pokearth/kanto/alteringcave.shtml,2026-12-03,2026-12-03T05:43:10Z,94311a645f890ca40afffed7f324d24cfd475e6992daf5b4b74c791cf67cd70b
+5819,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Power_Plant (oldid 4663492),4663492,2026-12-03T05:43:10Z,1e7b1bdd4ba49c01282ba6303d591ab6ce833b732fea950b62dea3ff97d99648
+5820,serebii,https://www.serebii.net/pokearth/kanto/powerplant.shtml,2026-12-03,2026-12-03T05:43:10Z,a7e3bc16927e7695277a8d075ef4b70621e9b050097ef13df5143edd72678568
+5821,pokepedia,https://www.pokepedia.fr/Centrale_abandonn%C3%A9e (oldid 3593186),3593186,2026-12-03T05:43:10Z,25ae21095035557104a0026f669a6d2dc3bab33aafc00f464a15a3f6669ffb9c
+5822,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_1 (oldid 4631255),4631255,2026-12-03T05:43:10Z,d9d3ffd86cf17eb720ff40777b860919d6f7eec869ddfbf24e11d0ae9f012c86
+5823,serebii,https://www.serebii.net/pokearth/kanto/route1.shtml,2026-12-03,2026-12-03T05:43:10Z,dd7bb88063cd3b82e44f4f79180b124b695c1ae6d2eadb66fe7d617b52ea05b1
+5824,pokepedia,https://www.pokepedia.fr/Route_1_(Kanto) (oldid 3593121),3593121,2026-12-03T05:43:10Z,c2acbec88df6e009dc481e176cc56c2690d6b1999bd688b6e6446941ca08bda1
+5825,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_10 (oldid 4676491),4676491,2026-12-03T05:43:10Z,ccea08af121efadad557b4d2aaf8a6f3576729ce928fc54ceed3fa65241644b1
+5826,serebii,https://www.serebii.net/pokearth/kanto/route10.shtml,2026-12-03,2026-12-03T05:43:10Z,2933fc8cc61f67b4441a36ddc9202f44ce11d561379df1aa150d6d7e96e28f27
+5827,pokepedia,https://www.pokepedia.fr/Route_10_(Kanto) (oldid 3593199),3593199,2026-12-03T05:43:10Z,b76d2dd0608b7cf3e6e0d92bdcd92ebbfebe7c479d9d3a9072b77973d582238b
+5828,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_11 (oldid 4651296),4651296,2026-12-03T05:43:10Z,34157929930ea908a6fb4bba3990dc5ec82edebe7f5d14bf529b74d32b97d5b1
+5829,serebii,https://www.serebii.net/pokearth/kanto/route11.shtml,2026-12-03,2026-12-03T05:43:10Z,622b8b7bce4f60ff8875a110f7b7ed36d482a849da471a3b93819a7d40ca5b57
+5830,pokepedia,https://www.pokepedia.fr/Route_11_(Kanto) (oldid 3609602),3609602,2026-12-03T05:43:10Z,d446d571dbad47b68a0f9339050a4b90078319f8b2fb29b37f7c84cd98a2a122
+5831,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_12 (oldid 4642350),4642350,2026-12-03T05:43:10Z,ea02126fec3722399818507c16c4accc70cbdd85b0df0646bf8b265d0f64fed4
+5832,serebii,https://www.serebii.net/pokearth/kanto/route12.shtml,2026-12-03,2026-12-03T05:43:10Z,0cfce616549a0175c099d710511743e54015f06d9c4bf9103d917e6e92fc6832
+5833,pokepedia,https://www.pokepedia.fr/Route_12_(Kanto) (oldid 3593214),3593214,2026-12-03T05:43:10Z,ebcdc50f23ce47ba768e3b8a1647d5d72751b93f065b82e6c0874eff84e0ac09
+5834,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_13 (oldid 4620547),4620547,2026-12-03T05:43:10Z,8b2881774aa5d7ca862ecb737f4d24559ddc60c633973efe24b817f9646cc5fa
+5835,serebii,https://www.serebii.net/pokearth/kanto/route13.shtml,2026-12-03,2026-12-03T05:43:10Z,c6eefbbc6df638a3d8c3d2a854d9745ac04cff24e336ac0a4d062e98db5325a4
+5836,pokepedia,https://www.pokepedia.fr/Route_13_(Kanto) (oldid 3593213),3593213,2026-12-03T05:43:10Z,4adab81fce1db28352399c579185505e7cbc6eb848537d3b8349fb0d48f94914
+5837,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_14 (oldid 4677029),4677029,2026-12-03T05:43:10Z,5ea81982b3942e569e10f48488ee967394fcb3728f2e30f22a9b705ba866f741
+5838,serebii,https://www.serebii.net/pokearth/kanto/route14.shtml,2026-12-03,2026-12-03T05:43:10Z,c680e15dc127cbc65d0f5a28a9c110c5cb8c2fa64ae9888f58f3d2912e7074d4
+5839,pokepedia,https://www.pokepedia.fr/Route_14_(Kanto) (oldid 3593210),3593210,2026-12-03T05:43:10Z,f34920583a13a7eb995765aec19e30504c7e2215be6ca4ba699cb75bc8a12af7
+5840,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_15 (oldid 4620591),4620591,2026-12-03T05:43:10Z,7f5ee8a541ff1c641e9daec3d39a5201fa525b8783d68b99cbb63027a309eba6
+5841,serebii,https://www.serebii.net/pokearth/kanto/route15.shtml,2026-12-03,2026-12-03T05:43:10Z,068b8e5df577fe58b4118fa319ea6c733d34bd6ef37c33022bcf25c152ae182d
+5842,pokepedia,https://www.pokepedia.fr/Route_15_(Kanto) (oldid 3593201),3593201,2026-12-03T05:43:10Z,73aeacc49cc60438ddb6dc3ae3cbce0019e5f5fe1e3f9b70d866b987abcb835b
+5843,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_16 (oldid 4676476),4676476,2026-12-03T05:43:10Z,5cf31de16e24e1a32de23bc80c25900a9a0497339ab2517a6221d7bef947004c
+5844,serebii,https://www.serebii.net/pokearth/kanto/route16.shtml,2026-12-03,2026-12-03T05:43:10Z,72e850fe6d557c0ba728c72e30c5c2380f25800798c10a07ce2165d8b98f4123
+5845,pokepedia,https://www.pokepedia.fr/Route_16_(Kanto) (oldid 3593200),3593200,2026-12-03T05:43:10Z,1b28155fbf788a63be5f219a8c100433ecb88af3697bbde84d0a19f5cda59668
+5846,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_17 (oldid 4677450),4677450,2026-12-03T05:43:10Z,5bf74d6c8b7db73e8a2549252136d7b7231fb7a0df62586f120972593cc5e56f
+5847,serebii,https://www.serebii.net/pokearth/kanto/route17.shtml,2026-12-03,2026-12-03T05:43:10Z,b0759f430618cbeee8d3d3961ff407a3fd662cae43b12f89a32dab3ae5fdcc78
+5848,pokepedia,https://www.pokepedia.fr/Route_17_(Kanto) (oldid 3593209),3593209,2026-12-03T05:43:10Z,ff66abd9bf8778000c740834ff0b5c84a69614e3eb37b5c917a09da891cbf483
+5849,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_18 (oldid 4619401),4619401,2026-12-03T05:43:10Z,c676ad45d324d7391fbd96b5bc73ac366eb183ddfe3cd1726e97778d11705de0
+5850,serebii,https://www.serebii.net/pokearth/kanto/route18.shtml,2026-12-03,2026-12-03T05:43:10Z,dac6de97d2c33a1afd0eada26d045d2cece2e24f05d264e9ffa27b69532c3b08
+5851,pokepedia,https://www.pokepedia.fr/Route_18_(Kanto) (oldid 3605265),3605265,2026-12-03T05:43:10Z,53b38c31596f95618c392e120bf83905707886efa4b55a7e52952e6e265f4209
+5852,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_2 (oldid 4651165),4651165,2026-12-03T05:43:10Z,08fef5802a0aa530666f48fa42a2587b7caba3b639e6dbb7fe7f615976945f19
+5853,serebii,https://www.serebii.net/pokearth/kanto/route2.shtml,2026-12-03,2026-12-03T05:43:10Z,678b5926c34899ffa29888c5bcf58ea403eba86f76ae6c25a97057c1e29b1ab9
+5854,pokepedia,https://www.pokepedia.fr/Route_2_(Kanto) (oldid 3593149),3593149,2026-12-03T05:43:10Z,8d59325a35567cc7c5675838b1489e2ee5f2ff5da7fb00fc0c5bf2c469db80f3
+5855,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22 (oldid 4619611),4619611,2026-12-03T05:43:10Z,8f2bc2ac81481b2e83f8df823b730cb7ff1936a3889a5ca5d539fb8d3545a1e7
+5856,serebii,https://www.serebii.net/pokearth/kanto/route22.shtml,2026-12-03,2026-12-03T05:43:10Z,9358d61c890254e243304b15e4e3baa01717bdc8a39f73933a8c34671bbae432
+5857,pokepedia,https://www.pokepedia.fr/Route_22_(Kanto) (oldid 3593193),3593193,2026-12-03T05:43:10Z,66b60602d2be125f50c3a9360be0b5c484af821897d780d791aecf741c4a9fbe
+5858,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_23 (oldid 4671662),4671662,2026-12-03T05:43:10Z,a5f19b0fc84efb7ee7f87cf5a0cc2e0ae047adda6fd309ee03108679754119c6
+5859,serebii,https://www.serebii.net/pokearth/kanto/route23.shtml,2026-12-03,2026-12-03T05:43:10Z,09e0ebb581b5947a0a2b0a03e4ade452864b53431feedfdf108aa8d03bdfe2f7
+5860,pokepedia,https://www.pokepedia.fr/Route_23_(Kanto) (oldid 3593188),3593188,2026-12-03T05:43:10Z,d534b2aa47dd31c934f1c8e87628d5fdf032698edf3b7e994a447d9f4be7559e
+5861,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_24 (oldid 4676591),4676591,2026-12-03T05:43:10Z,b0a673fbcc6dfca780ab9e21c21583a8735f9326d6ef6355baa8732bf7fae938
+5862,serebii,https://www.serebii.net/pokearth/kanto/route24.shtml,2026-12-03,2026-12-03T05:43:10Z,7b1bb1c1669353bd2f1978dcd681803a370b8102945f5495d49e91ff1b7ec109
+5863,pokepedia,https://www.pokepedia.fr/Route_24_(Kanto) (oldid 3593163),3593163,2026-12-03T05:43:10Z,b44087d4e8e8817c3dbdb429e89205cb47b1ba7f3c5c6128e21cf74d5f036717
+5864,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_25 (oldid 4651297),4651297,2026-12-03T05:43:10Z,459e98826aa440d96b92b8fdb066d7e4dfbd762b423592250347242df4328f18
+5865,serebii,https://www.serebii.net/pokearth/kanto/route25.shtml,2026-12-03,2026-12-03T05:43:10Z,780f200b4414cd929289ceddfca154c984b3d52d7ca508209c27d2ed59e0defe
+5866,pokepedia,https://www.pokepedia.fr/Route_25_(Kanto) (oldid 3593180),3593180,2026-12-03T05:43:10Z,f83e5363dfc4d4ac88e78add28939e8c90b146ee906970733ec6d9eca5d9f759
+5867,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_26 (oldid 4534887),4534887,2026-12-03T05:43:10Z,54262aefb9fb0987adee44958ccd427a77234c07345e96285e636ee9d2020927
+5868,serebii,https://www.serebii.net/pokearth/kanto/route26.shtml,2026-12-03,2026-12-03T05:43:10Z,da8d13e4bc89a0d4ec8aa284d234e6ecb91814e0b2d6ec3995264966e9c48d73
+5869,pokepedia,https://www.pokepedia.fr/Route_26_(Kanto) (oldid 3593211),3593211,2026-12-03T05:43:10Z,c91fe50779cbf47c0b0c932a2571ee868a9c3643e00f4e0f36b8e2aaa061f5ac
+5870,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_27 (oldid 4534888),4534888,2026-12-03T05:43:10Z,85677f5bf0488f7d51b7714b18a09e40875d28a89e91a017361dcd345a2c8025
+5871,serebii,https://www.serebii.net/pokearth/kanto/route27.shtml,2026-12-03,2026-12-03T05:43:10Z,99ed5795263ab533be324df8914fd5ec55a25cacd82eb943ebf3b9dc5ad6373c
+5872,pokepedia,https://www.pokepedia.fr/Route_27_(Kanto) (oldid 3593178),3593178,2026-12-03T05:43:10Z,66c340e3740c685b67d3f710eb75356aff95ce19f0e7a3ac6cdd7b8d47f85e96
+5873,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_28 (oldid 4534889),4534889,2026-12-03T05:43:10Z,0aefd18b1f4d8a0917ea8660cc6f11b0b636833bfcb8220af04deb47c87c8dc4
+5874,serebii,https://www.serebii.net/pokearth/kanto/route28.shtml,2026-12-03,2026-12-03T05:43:10Z,4cfa9b4226af8f946873ecfc5006d0b06e277b6f8c52108940c822af0bfbf7a8
+5875,pokepedia,https://www.pokepedia.fr/Route_28_(Kanto) (oldid 3593192),3593192,2026-12-03T05:43:10Z,6dc9b55733f962543b969061d7314f30e51e0bf24aae2b751459d23905cfb6fd
+5876,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_3 (oldid 4609384),4609384,2026-12-03T05:43:10Z,8f44c0d0d18e615469057cb8c73e7b8a8e4f5321dd00f43e87423caba1ffe5dc
+5877,serebii,https://www.serebii.net/pokearth/kanto/route3.shtml,2026-12-03,2026-12-03T05:43:10Z,b6c7bcf25842247a9c033ac3debccd6862b315e986066a64b5f891527bc483d0
+5878,pokepedia,https://www.pokepedia.fr/Route_3_(Kanto) (oldid 3593152),3593152,2026-12-03T05:43:10Z,5d1d99e7d6491f39aae128c73d6ea79ca0d2b02146eed5899d8fcb6b1a66f441
+5879,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_4 (oldid 4676490),4676490,2026-12-03T05:43:10Z,c626d455c3f23c234c9ddf5c2c65ef1a25c748684e845fea5e933628a60c9d54
+5880,serebii,https://www.serebii.net/pokearth/kanto/route4.shtml,2026-12-03,2026-12-03T05:43:10Z,79b4892edbf1c76c41b11900f7bf6e0406dc6637cc98809f3f0d4fd9b71f528d
+5881,pokepedia,https://www.pokepedia.fr/Route_4_(Kanto) (oldid 3593824),3593824,2026-12-03T05:43:10Z,984a28e8590ce7c8c17d5a1db0c7b367ec8b3a56ca56c54451182aa3ec4a9ee3
+5882,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_5 (oldid 4618348),4618348,2026-12-03T05:43:10Z,f329daafa5133f6e10c79d21779e8db9ca416532a049358129bc4591d9e4a5d6
+5883,serebii,https://www.serebii.net/pokearth/kanto/route5.shtml,2026-12-03,2026-12-03T05:43:10Z,ad9660fca5abcff6ecb7b1cd7393ca99aa0899b2a1e98f5e1cb4a81839aeb667
+5884,pokepedia,https://www.pokepedia.fr/Route_5_(Kanto) (oldid 3593174),3593174,2026-12-03T05:43:10Z,f4ce3ee7653709fdb5010b63a7dd5376905f3458d876336ff56e89acf85f5dc0
+5885,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_6 (oldid 4618419),4618419,2026-12-03T05:43:10Z,1c7fdf004e79d56c695263e088c929f6488df42c0e7e5865b9320933159a7a0f
+5886,serebii,https://www.serebii.net/pokearth/kanto/route6.shtml,2026-12-03,2026-12-03T05:43:10Z,cb11c64babee98668d2468556ccdcbdb04252ce7561c524b53be59aaf343a94f
+5887,pokepedia,https://www.pokepedia.fr/Route_6_(Kanto) (oldid 3593176),3593176,2026-12-03T05:43:10Z,13e0c8f8b486869524136e73a1f78969928556f29de23d4fdda4a767189ca1f9
+5888,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_7 (oldid 4618424),4618424,2026-12-03T05:43:10Z,69d7979fa64a6bdc7b9b45f664cae177e2205c0a0db64e0611f6e4906f145853
+5889,serebii,https://www.serebii.net/pokearth/kanto/route7.shtml,2026-12-03,2026-12-03T05:43:10Z,2dead6a9c8aeaa1ce215f85a02f6a62e8d56908a1984ab1a2182b7400d98ad5b
+5890,pokepedia,https://www.pokepedia.fr/Route_7_(Kanto) (oldid 3593177),3593177,2026-12-03T05:43:10Z,31ac310b2589a31c127171ed1c1df644f7bb972ada0791e7a07fbd4794a27faa
+5891,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_8 (oldid 4676492),4676492,2026-12-03T05:43:10Z,18a69d7fefa2b656c5300f7d35cce377f4209db32789389535ff9a10738e7fad
+5892,serebii,https://www.serebii.net/pokearth/kanto/route8.shtml,2026-12-03,2026-12-03T05:43:10Z,2bdc98420bb34a8c72f5fbb62d176601cf338ead1ca8f9324ec13b66adbfc55b
+5893,pokepedia,https://www.pokepedia.fr/Route_8_(Kanto) (oldid 3593184),3593184,2026-12-03T05:43:10Z,ad7d9a57c17a2011f260445a29bc6a52b61837567fe69bb2de292574d42caece
+5894,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_9 (oldid 4677454),4677454,2026-12-03T05:43:10Z,c98195bc4b530502c7da5715939da8b6e24a9bd6e3cf82da33a2a1dcfe5c9ad4
+5895,serebii,https://www.serebii.net/pokearth/kanto/route9.shtml,2026-12-03,2026-12-03T05:43:10Z,b7058a7e618a0a2f728709e6802c89a20740e2c8fd0850c83b83ecda3089becb
+5896,pokepedia,https://www.pokepedia.fr/Route_9_(Kanto) (oldid 3593187),3593187,2026-12-03T05:43:10Z,89251012d1ff07c8bec96acf51a4aab0c115ebc5b3e819892bb63d35ec63b4b3
+5897,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Safari_Zone (oldid 4663497),4663497,2026-12-03T05:43:10Z,18d6d173f2af2dd599bb0190295acde368904b03b911451e7d97a2fcbec2bc90
+5898,serebii,https://www.serebii.net/pokearth/kanto/safarizone.shtml,2026-12-03,2026-12-03T05:43:10Z,04189c3e609b637c8b930519cd13dcee02600981c4376f4cf619b0b069ab3eed
+5899,pokepedia,https://www.pokepedia.fr/Parc_Safari_(Kanto) (oldid 3593189),3593189,2026-12-03T05:43:10Z,e6f25c6955f8cd3a5fe4a8bc492e683dac4c45ae8567b373d7edd22d511bdb1c
+5900,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_19 (oldid 4621446),4621446,2026-12-03T05:43:10Z,8a004ec3032352527fd8e18bd4e681d09dbdf426bd072782449f95164d596323
+5901,serebii,https://www.serebii.net/pokearth/kanto/route19.shtml,2026-12-03,2026-12-03T05:43:10Z,e75a1726f00729ee4e416748c88e6e192119d3fec143d5480e78c02c1d018cf3
+5902,pokepedia,https://www.pokepedia.fr/Chenal_19_(Kanto) (oldid 3593205),3593205,2026-12-03T05:43:10Z,5549421c49a900908917db5945d102eefc57d4080f012fb3fa4d3b3a2a4af345
+5903,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_20 (oldid 4619403),4619403,2026-12-03T05:43:10Z,8ff64354e1794bd992e653e2f5cb9e2fbb256589f4126db35e7c3e916af48b33
+5904,serebii,https://www.serebii.net/pokearth/kanto/route20.shtml,2026-12-03,2026-12-03T05:43:10Z,7d4f0f8cff6824d69242308bdc66f9d86ef9c4ef17094a9b0a781fe91a21ba2e
+5905,pokepedia,https://www.pokepedia.fr/Chenal_20_(Kanto) (oldid 3593196),3593196,2026-12-03T05:43:10Z,ee8e90250e8729eefbd18793206b24939945d5eefe75a4caafba7bdbff2483b3
+5906,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_21 (oldid 4655689),4655689,2026-12-03T05:43:10Z,8b57648f4ddeba528b306f07c009a0c5d2c3bd0ac36d50a2536cdaa95a36bb83
+5907,serebii,https://www.serebii.net/pokearth/kanto/route21.shtml,2026-12-03,2026-12-03T05:43:10Z,4099b0379d341cc3317e495a302b8c4a93c18e75482d74a1265c6a8aa391bfd3
+5908,pokepedia,https://www.pokepedia.fr/Chenal_21_(Kanto) (oldid 3593204),3593204,2026-12-03T05:43:10Z,50e2c3e7370e11e868c1d029ac3ae73a9667294e468208c4e3626d2bf52dbb6e
+5909,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Victory_Road_(Kanto) (oldid 4671663),4671663,2026-12-03T05:43:10Z,64b6c33263592cefe3121a81273808e42c9ad21e102c95019393cc5059a855aa
+5910,serebii,https://www.serebii.net/pokearth/kanto/victoryroad.shtml,2026-12-03,2026-12-03T05:43:10Z,a9029e46a9a9a592da078b3f77ee06f5ed0184f5eca331d8dcdc48c5a3ba7c39
+5911,pokepedia,https://www.pokepedia.fr/Route_Victoire_(Kanto) (oldid 3593108),3593108,2026-12-03T05:43:10Z,288b26a1627a2ffff497c1ff57f9fabd207013faf147890c85b491eeb8434c7d
+5912,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kindle_Road (oldid 4596370),4596370,2026-12-03T05:43:10Z,775af83ecb2638ae5803e0e19afb114614d8570830c52c19d1a454b2400f3a0d
+5913,serebii,https://www.serebii.net/pokearth/kanto/kindleroad.shtml,2026-12-03,2026-12-03T05:43:10Z,468a8a5d3d7158ea68f9aaea80bef02d7997d633dec88fb2379a9ae212fad628
+5914,pokepedia,https://www.pokepedia.fr/Route_Tison (oldid 3593343),3593343,2026-12-03T05:43:10Z,22438e1dfbe63ff97900838d9c4f984935bd4a33c887c4fc2e386e15451637d6
+5915,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lake_of_Rage (oldid 4663530),4663530,2026-12-03T05:43:10Z,150d62f499a0e3eaac32eac3f0a4067606b11efaac190951b488c070aab3ff2c
+5916,serebii,https://www.serebii.net/pokearth/johto/lakeofrage.shtml,2026-12-03,2026-12-03T05:43:10Z,a340165c11a7da5236554760c656dba2f2b552d0c8494208e0636207b07f6d04
+5917,pokepedia,https://www.pokepedia.fr/Lac_Col%C3%A8re (oldid 3593139),3593139,2026-12-03T05:43:10Z,2f396ed4a545a689a487061b098a5f9dfba4b2c78384e6e58fe82f33c8456b2d
+5918,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lake_Valor (oldid 4677738),4677738,2026-12-03T05:43:10Z,fc10955a1535891f4927363fe9bdf8f1c2cbd21b142989505b21911611bd9e51
+5919,serebii,https://www.serebii.net/pokearth/sinnoh/lakevalor.shtml,2026-12-03,2026-12-03T05:43:10Z,0672f2b510c3efeefdf2d9b99014b4fc9cf337a0c70a7106472e38fd7703fd82
+5920,pokepedia,https://www.pokepedia.fr/Lac_Courage (oldid 3604804),3604804,2026-12-03T05:43:10Z,98e29a5e2299006cbf87c98a543f62050347fcf7cb76a5c3b7767fb4bcbf9bdb
+5921,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lake_Verity (oldid 4677740),4677740,2026-12-03T05:43:10Z,6311b9af5e3a105f7c0da1351f83716d76cb8b9e87cf30de9aa9738d18ba3f3d
+5922,serebii,https://www.serebii.net/pokearth/sinnoh/lakeverity.shtml,2026-12-03,2026-12-03T05:43:10Z,ff86d65abc0593e23d1e316b1bbb76f5340d9ec5c55af228f17cf63c974d5b1e
+5923,pokepedia,https://www.pokepedia.fr/Lac_V%C3%A9rit%C3%A9 (oldid 3610420),3610420,2026-12-03T05:43:10Z,f4410728f141b3bd3e68c617dbccca712b57f580042c06c5ce7f41412400b1bf
+5924,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lilycove_City (oldid 4639381),4639381,2026-12-03T05:43:10Z,d4bfbcda49431aacf8775c6c4208aab7df39f9e302d8c6228cedffe6b44ea75f
+5925,serebii,https://www.serebii.net/pokearth/hoenn/lilycovecity.shtml,2026-12-03,2026-12-03T05:43:10Z,3dc9ceb11d0f1dc79221802bf4668fdd5d55a1671a908b44a5a6dd64c8d60b74
+5926,pokepedia,https://www.pokepedia.fr/N%C3%A9nucrique (oldid 3624263),3624263,2026-12-03T05:43:10Z,153d2cdd7e97fef9c51bdaba1c6ba609c2f7225cf07cb9d5f81d907bb7d72c38
+5927,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Littleroot_Town (oldid 4557831),4557831,2026-12-03T05:43:10Z,6d45f14d9380160a9f1fcc6cee169baabeac6f5f4f201bb9e410b74a47c07f31
+5928,serebii,https://www.serebii.net/pokearth/hoenn/littleroottown.shtml,2026-12-03,2026-12-03T05:43:10Z,7bef32b8bb461df09a38f5549dc668a4cb626ee7104bfddb078ef54c8adb515c
+5929,pokepedia,https://www.pokepedia.fr/Bourg-en-Vol (oldid 3623499),3623499,2026-12-03T05:43:10Z,81640ad67152c479a1b457ad353cb0fe9c42a4814de717576664e3cff24d3d4f
+5930,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lost_Cave (oldid 4671565),4671565,2026-12-03T05:43:10Z,4509027e7fc3a0fed124bf7461357d82ee14f0c052cfe53649aed268cf6d956b
+5931,serebii,https://www.serebii.net/pokearth/kanto/lostcave.shtml,2026-12-03,2026-12-03T05:43:10Z,7c377d36916b63bbe56cd4954d2202b66fe58268d5d40a5824776806ce1ab077
+5932,pokepedia,https://www.pokepedia.fr/Grotte_Perdue (oldid 3593332),3593332,2026-12-03T05:43:10Z,372ca6b8682c1ed3a1e19389f53ad826bfae7e0be0041508580110572f381e0e
+5933,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Team_Magma_Hideout (oldid 4663563),4663563,2026-12-03T05:43:10Z,c30d26deaa74e6480798c2c404be3fe3d33fc7aedd4ae903bd83aef2003779dc
+5934,serebii,https://www.serebii.net/pokearth/hoenn/magmahideout.shtml,2026-12-03,2026-12-03T05:43:10Z,bec5e193337c5fbaf10daf630306a8dc99184c567529beb883986b0556f75dfe
+5935,pokepedia,https://www.pokepedia.fr/Planque_Magma (oldid 3624270),3624270,2026-12-03T05:43:10Z,4a5606b4716ddd0e6e974fdbc523ad5e41f27b42f17ed1549fb4cd5ed0a06e65
+5936,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mahogany_Town (oldid 4512694),4512694,2026-12-03T05:43:10Z,04b2dc93fd3b12e3ba1d6d99dee479ee114156f67b0ba9e64ce4894e30113f11
+5937,serebii,https://www.serebii.net/pokearth/johto/mahoganytown.shtml,2026-12-03,2026-12-03T05:43:10Z,a3943070a98bf62721f0ac1e124efe5c07a228876b6893bd652fe49f847a0428
+5938,pokepedia,https://www.pokepedia.fr/Acajou (oldid 3247787),3247787,2026-12-03T05:43:10Z,55b2c074b01f4ddd200e323dfe550806b096a3a3c621407aba6ea4a708271eee
+5939,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Maniac_Tunnel (oldid 4663889),4663889,2026-12-03T05:43:10Z,c42190da993289fc43f91582ecbfcfc5d98e0a28f7f41a0da523a6f0398a8c61
+5940,serebii,https://www.serebii.net/pokearth/sinnoh/maniactunnel.shtml,2026-12-03,2026-12-03T05:43:10Z,226199970c57ff287867a9b079ebedeaedbc921f9b5f7d51b18d5d41fb1ab881
+5941,pokepedia,https://www.pokepedia.fr/Grotte_du_Ruinophile (oldid 3593352),3593352,2026-12-03T05:43:10Z,8fb448c29c62a5e014356c7c98dd8d1e46040cfa6a5fabdab12e3da0348bdd76
+5942,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Marine_Cave (oldid 4663579),4663579,2026-12-03T05:43:10Z,7cbe73f139a0e4b01798c691658fc2164fe4723058270d9bc0210114d5c885c2
+5943,serebii,https://www.serebii.net/pokearth/hoenn/marinecave.shtml,2026-12-03,2026-12-03T05:43:10Z,62a8cc5f8085a53c8f70db71d0882cafd1c28702c80e4f08bb251d1136e2eb69
+5944,pokepedia,https://www.pokepedia.fr/Grotte_Marine_(Hoenn) (oldid 3077514),3077514,2026-12-03T05:43:10Z,9d53d8324269dd2ca5cf3353e96ac6835e6398d872913db7af984286b101fbf9
+5945,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Memorial_Pillar (oldid 4576347),4576347,2026-12-03T05:43:10Z,c463902635b239916f439b069c8a83f3e41265becf650d616d71f4cc60f1c480
+5946,serebii,https://www.serebii.net/pokearth/kanto/memorialpillar.shtml,2026-12-03,2026-12-03T05:43:10Z,68ecdebf2ad105a23619629d6e7f4e6d705426a2933b73cd689318541b7506fa
+5947,pokepedia,https://www.pokepedia.fr/M%C3%A9morial (oldid 3593341),3593341,2026-12-03T05:43:10Z,202b9bd604291c5caa30b92adfff21e2d6e03ff82e614950695364b612a8d158
+5948,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Meteor_Falls (oldid 4677451),4677451,2026-12-03T05:43:10Z,4285b7c64e2ecc5e52540dad84c846a973385f1a4a8a486f1165182ddc15ba06
+5949,serebii,https://www.serebii.net/pokearth/hoenn/meteorfalls.shtml,2026-12-03,2026-12-03T05:43:10Z,41e534e6eb392582841c29b249e3ae4c7d72a12c109c43ac062ee5046ff8cb01
+5950,pokepedia,https://www.pokepedia.fr/Site_M%C3%A9t%C3%A9ore (oldid 3624287),3624287,2026-12-03T05:43:10Z,286459f69205ed954758e521b0d7ccd1d88d581ad8fc96996aecdd7ea1b7efd6
+5951,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Oreburgh_Mining_Museum (oldid 4663869),4663869,2026-12-03T05:43:10Z,9a25ba0032b00f3b03d235b30ec7f6a7c5eab9b18b1982844a15723f9eeaf449
+5952,pokepedia,https://www.pokepedia.fr/Mus%C3%A9e_Minier_de_Charbourg (oldid 3589844),3589844,2026-12-03T05:43:10Z,422de94c81c540950f2f2ca8e7a54ffbdbcbb6c4fd17e8d94cb98c3c6f4c2ded
+5953,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mirage_Tower (oldid 4663550),4663550,2026-12-03T05:43:10Z,e60d62eafb26d1f00423c12601b8f8690dd7987ec30cc4a048a58dab7c7cfcdc
+5954,serebii,https://www.serebii.net/pokearth/hoenn/miragetower.shtml,2026-12-03,2026-12-03T05:43:10Z,66b3a0e73248fea80824ec36d0947446f13a6c5627e470f2b377283b90516a9b
+5955,pokepedia,https://www.pokepedia.fr/Tour_Mirage (oldid 3593316),3593316,2026-12-03T05:43:10Z,0ce0cb346cf91da1848e3ca266ce3e944ddf44c1815ce044e7b17d8e7fa0ba4e
+5956,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mossdeep_City (oldid 4663776),4663776,2026-12-03T05:43:10Z,32c92bc37aebe0c4e2eb3c13abf8e8935dc53fa9fb2c795a727a7035b9c55448
+5957,serebii,https://www.serebii.net/pokearth/hoenn/mossdeepcity.shtml,2026-12-03,2026-12-03T05:43:10Z,917c2390ddeed942e1c36fcff0876d80ac7b279d672d462bb6cda9b13a2667a1
+5958,pokepedia,https://www.pokepedia.fr/Algatia (oldid 3624235),3624235,2026-12-03T05:43:10Z,cfeef4049cf756991211d18332c234cd0b6e29d2b0dd8e8d4ce7d2dd5d5b0dc8
+5959,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mount_Coronet (oldid 4663884),4663884,2026-12-03T05:43:10Z,5a52c54892d200c578333755aed745a53e15c0095e22d426cd2d45a2a59adc39
+5960,pokepedia,https://www.pokepedia.fr/Mont_Couronn%C3%A9 (oldid 3623619),3623619,2026-12-03T05:43:10Z,fcf4ee5632dfd45ccf984c2b1cbebdb2c37e513b27b7bd9de125e1618093dbb6
+5961,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mt._Ember (oldid 4671827),4671827,2026-12-03T05:43:10Z,45ea65ebdd8852a2be98be800e531f814d645adf2359b9ea2d70c9fc413e2f04
+5962,serebii,https://www.serebii.net/pokearth/kanto/mt.ember.shtml,2026-12-03,2026-12-03T05:43:10Z,95c454d3b436f2c3cfb062ef9772359df670b0e3f283b9fd236a887a35af4bb6
+5963,pokepedia,https://www.pokepedia.fr/Mont_Braise (oldid 3593339),3593339,2026-12-03T05:43:10Z,d9f6b708adeb952c15c74a0aae35c2ed108f75ccda956a59db758b0de919f312
+5964,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mt._Moon (oldid 4663483),4663483,2026-12-03T05:43:10Z,8eec1c36713e2f0040ac74321e6edadbf25ea15b4d56a91027ecfa2383c634c5
+5965,serebii,https://www.serebii.net/pokearth/kanto/mt.moon.shtml,2026-12-03,2026-12-03T05:43:10Z,cf56a2bf3834f4b1b08d0b536c8df4e5017cf9cb188a20f2444a8f279f35ef13
+5966,pokepedia,https://www.pokepedia.fr/Mont_S%C3%A9l%C3%A9nite (oldid 3601403),3601403,2026-12-03T05:43:10Z,cfc05b9e8264d8aab08192b29d2424b71cac31a1919b9d5b08e2de7015d24759
+5967,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mt._Mortar (oldid 4663529),4663529,2026-12-03T05:43:10Z,31f523acbe17a65ab1916d75ec18f091770c10b62e77837ddab281f9ff3a5e94
+5968,serebii,https://www.serebii.net/pokearth/johto/mt.mortar.shtml,2026-12-03,2026-12-03T05:43:10Z,b516c37f7661a5fd433e338df386df9ebc4c6d7b09318d5b738312cb3a13862b
+5969,pokepedia,https://www.pokepedia.fr/Mont_Creuset (oldid 3593264),3593264,2026-12-03T05:43:10Z,40a9cf0ee5caea1f63ab755fbbd468e401e46a96002573ebd39336360ca5e661
+5970,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mt._Pyre (oldid 4663559),4663559,2026-12-03T05:43:10Z,5fa5c0cec62cb4adad9d259a1337daaef918a609feb9c7778b7e33ab422f9909
+5971,serebii,https://www.serebii.net/pokearth/hoenn/mt.pyre.shtml,2026-12-03,2026-12-03T05:43:10Z,a001fec55ffd028e6ea68a8ccc4332c736ac4cde1a6491e87fc4ad986df2d950
+5972,pokepedia,https://www.pokepedia.fr/Mont_M%C3%A9moria (oldid 3624262),3624262,2026-12-03T05:43:10Z,b0d8eec65305f3f45c32c8e3f24f0a823b635759e569bf4424575e819616a4da
+5973,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mt._Silver (oldid 4561043),4561043,2026-12-03T05:43:10Z,54f8ce018157d88ca6cf34c169be9892a07d627483ffe73fc2cd2d84eb711ced
+5974,serebii,https://www.serebii.net/pokearth/johto/mt.silver.shtml,2026-12-03,2026-12-03T05:43:10Z,406643faa372cf1734457207b2b99482fd385d99de54c180b92bbec8f892c6d7
+5975,pokepedia,https://www.pokepedia.fr/Mont_Argent%C3%A9 (oldid 3593372),3593372,2026-12-03T05:43:10Z,634406237d935930742cc762d75c0cd69884de6bcfaee34f3b0a2cd99dcdd750
+5976,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mt._Silver_Cave (oldid 4663534),4663534,2026-12-03T05:43:10Z,def1bbd7bb01fd6a031aa8fb74e62c48e06fd49fbacf0d10b2ecf05def45db99
+5977,pokepedia,https://www.pokepedia.fr/Grotte_Argent%C3%A9e (oldid 3593160),3593160,2026-12-03T05:43:10Z,1d2b29766349a7dc9d85e9bcae38536fed1d54afbb5749d920df49344bb64112
+5978,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/National_Park (oldid 4663513),4663513,2026-12-03T05:43:10Z,900675593665db84403b69fa4ed8419a21b5ad681b902896fcc153b3e65fef58
+5979,serebii,https://www.serebii.net/pokearth/johto/nationalpark.shtml,2026-12-03,2026-12-03T05:43:10Z,184e50eafc0e43e389e2be81d005510ec047c03aa99a2188874cbbdb035150ee
+5980,pokepedia,https://www.pokepedia.fr/Parc_Naturel (oldid 3593125),3593125,2026-12-03T05:43:10Z,4be0eb49bcf423b14957e778893e0f225e0d0ee8d4d1555acea6ed4aba6cd6f6
+5981,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Navel_Rock (oldid 4663601),4663601,2026-12-03T05:43:10Z,6b7513ce24c85c796be6cae90a197f0c7a770a96b8a1e584d2a3874120fef299
+5982,serebii,https://www.serebii.net/pokearth/kanto/navelrock.shtml,2026-12-03,2026-12-03T05:43:10Z,8e95881dece8d8ed420863937e10a64c98d25bd00fab6f006f1201a0e483e79c
+5983,pokepedia,https://www.pokepedia.fr/Roc_Nombri (oldid 3140849),3140849,2026-12-03T05:43:10Z,7946655c98fd5e245d01c641ac4f2b667de60544e9821698f7be7cec4e216570
+5984,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/New_Bark_Town (oldid 4642888),4642888,2026-12-03T05:43:10Z,42e95521dd67b85b9b4be3e231753b5f7010efcba6e2483c6602941776587221
+5985,serebii,https://www.serebii.net/pokearth/johto/newbarktown.shtml,2026-12-03,2026-12-03T05:43:10Z,9ae306b0699fd0678763e4d76af561e8ca66720d500c846866adaaff916f0306
+5986,pokepedia,https://www.pokepedia.fr/Bourg_Geon (oldid 3247751),3247751,2026-12-03T05:43:10Z,13bd40dc9eb00f2b087753508dbab198c0c65432d2f1f3b2fcfc3c8285cff57f
+5987,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/New_Mauville (oldid 4663547),4663547,2026-12-03T05:43:10Z,aa840962270a774a2b2b55018c0e3bc66890e46fe7f476a89973b0d3db31282f
+5988,serebii,https://www.serebii.net/pokearth/hoenn/newmauville.shtml,2026-12-03,2026-12-03T05:43:10Z,7582688640cace0f81da7c49937078797c9769bdc4ee1e56e46f2ffe7e03bc90
+5989,pokepedia,https://www.pokepedia.fr/New_Lavandia (oldid 3624264),3624264,2026-12-03T05:43:10Z,d778a5cc81fbc910bb44eb2938002d8a240c2c33cce8936ef9c1da670f2f73dd
+5990,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Newmoon_Island (oldid 4663927),4663927,2026-12-03T05:43:10Z,839b95f7929b046bbf923240f2274ad8cb73a3831a895997eaa5dd38ad18ed0a
+5991,serebii,https://www.serebii.net/pokearth/sinnoh/newmoonisland.shtml,2026-12-03,2026-12-03T05:43:10Z,cc036a5d32647ff0bca00042a30f2acfa460483a7fdcb03d05ac71d71d9abeaf
+5992,pokepedia,https://www.pokepedia.fr/%C3%8Ele_Nouvellune (oldid 3575281),3575281,2026-12-03T05:43:10Z,92c95e2d9e6165a1ac321c89235819a74f31673a8c9b720852bc345eba7cba82
+5993,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Old_Chateau (oldid 4663879),4663879,2026-12-03T05:43:10Z,2e8316c89cc376fe08bc386f3fe7200704ea0ad661d586de9c14a1d17b1004c4
+5994,serebii,https://www.serebii.net/pokearth/sinnoh/oldchateau.shtml,2026-12-03,2026-12-03T05:43:10Z,0ee26e36571f58373d8c6f406a02b110d0f350c87486b2cbc375e11c1465ea4e
+5995,pokepedia,https://www.pokepedia.fr/Vieux_Ch%C3%A2teau (oldid 3571870),3571870,2026-12-03T05:43:10Z,7f71c32781c1119fde4e8a451c418c41776843591d456919188b767cdc48d894
+5996,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Olivine_City (oldid 4620534),4620534,2026-12-03T05:43:10Z,b13319ccfe55df7c4d88542f035fa5634af098835155909cc9bc4701f46d6eac
+5997,serebii,https://www.serebii.net/pokearth/johto/olivinecity.shtml,2026-12-03,2026-12-03T05:43:10Z,9acab08b1220556fd00753f7974ba207d6f5f90dec9f2b860a2e2584cb73d6a5
+5998,pokepedia,https://www.pokepedia.fr/Oliville (oldid 3593128),3593128,2026-12-03T05:43:10Z,beaea67623e339435a792abf1aeefcb5600305edfbbb7e014585ed9ef82953f0
+5999,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/One_Island (oldid 4663612),4663612,2026-12-03T05:43:10Z,62a8c06eed5eee91d3395c8dea282f8591de46bbc2deb5b109aea9cad16752b7
+6000,serebii,https://www.serebii.net/pokearth/kanto/oneisland.shtml,2026-12-03,2026-12-03T05:43:10Z,162a442e8ed8740446b79958753f8c73adfe4257b49d14ecee3d131f93fbc229
+6001,pokepedia,https://www.pokepedia.fr/%C3%8Ele_1 (oldid 3073611),3073611,2026-12-03T05:43:10Z,9aefe129aa12b505654214019f12e34758dd700dd6aa9885a171779a59a62c1a
+6002,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Oreburgh_City (oldid 4521456),4521456,2026-12-03T05:43:10Z,4a4320c3c0725785ffb0129764f38663c6ecfff5cb9f83f31bccde447f7c10ce
+6003,serebii,https://www.serebii.net/pokearth/sinnoh/oreburghcity.shtml,2026-12-03,2026-12-03T05:43:10Z,2287dbf269792b3bc96b9f9d99dadb6038077d90c7b4552abb611efdd815fd48
+6004,pokepedia,https://www.pokepedia.fr/Charbourg (oldid 3605627),3605627,2026-12-03T05:43:10Z,91a8024807d14493dd6479a722c246534eeb809fa387f3cd765899b89f7bbe8b
+6005,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Oreburgh_Gate (oldid 4339856),4339856,2026-12-03T05:43:10Z,20f45d62e6e06f48ae78e1390b0004b071d1d5d594158a5ef233282406dac583
+6006,serebii,https://www.serebii.net/pokearth/sinnoh/oreburghgate.shtml,2026-12-03,2026-12-03T05:43:10Z,00774e69b19c806b2f6f2b84bc2cae2c18af89afaf2d5c8c3e8a42889d3f0136
+6007,pokepedia,https://www.pokepedia.fr/Entr%C3%A9e_de_Charbourg (oldid 3611688),3611688,2026-12-03T05:43:10Z,8d409f25867f4158491471bf244d1cc8b1184264881da531d6dd342ceff52fc3
+6008,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Oreburgh_Mine (oldid 4663868),4663868,2026-12-03T05:43:10Z,aaf41ad8969ef1dbfe44888b95161e2d0108cbfaa801d7d467aa00d7efa82393
+6009,serebii,https://www.serebii.net/pokearth/sinnoh/oreburghmine.shtml,2026-12-03,2026-12-03T05:43:10Z,72e9850d098a481e0058bdac8eb69fd4aa1adae5e0823fc2488650305448169a
+6010,pokepedia,https://www.pokepedia.fr/Mine_de_Charbourg (oldid 3611691),3611691,2026-12-03T05:43:10Z,42ff483f12e2ac949265e499b9650ea6c9abb7912c26dcae5a22844132202dfe
+6011,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Outcast_Island (oldid 4227198),4227198,2026-12-03T05:43:10Z,44568ea94b920d3a15f6d726c34d5e1aa8a3ed2165ade0fb187f67072d20e639
+6012,serebii,https://www.serebii.net/pokearth/kanto/outcastisland.shtml,2026-12-03,2026-12-03T05:43:10Z,22185c2e4433a631d7a5c62df68d85d5e0c5b18c12493ed25cd9bb19d7ee1f96
+6013,pokepedia,https://www.pokepedia.fr/%C3%8Ele_du_Lointain (oldid 3593347),3593347,2026-12-03T05:43:10Z,fa75716c977ab4ec8fe7ad0baabfcfe1e9fe7ed191ae9cb1e27145de29d73e02
+6014,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pacifidlog_Town (oldid 4675600),4675600,2026-12-03T05:43:10Z,fb80da7d0bc6f54246e5f257b208c61b3a29b10759fbdd7be74c0f914bd6c20f
+6015,serebii,https://www.serebii.net/pokearth/hoenn/pacifidlogtown.shtml,2026-12-03,2026-12-03T05:43:10Z,a30d51c6727fc2e2205d83f45de30e018d53159b87cba2a328ab1718a41bf5f2
+6016,pokepedia,https://www.pokepedia.fr/Pacifiville (oldid 3624265),3624265,2026-12-03T05:43:10Z,c078bdb8048f1a39b27c6109cdfa8c94bd2bdecef43916f87389266b5136f4d0
+6017,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pallet_Town (oldid 4672858),4672858,2026-12-03T05:43:10Z,ca64fe0a41afb643592eadad86e712746caae59e9c1f29d591ded175aa7b30c7
+6018,serebii,https://www.serebii.net/pokearth/kanto/pallettown.shtml,2026-12-03,2026-12-03T05:43:10Z,9dd05ee4299662cf441095ea6f7fd9623bb8332d20938b4acb7a04e34da79d8a
+6019,pokepedia,https://www.pokepedia.fr/Bourg_Palette (oldid 3593105),3593105,2026-12-03T05:43:10Z,3e36fce55e9aef0adbdcc8bbb4206d1471df20cec4799de55c6fdf67e2624d77
+6020,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pastoria_City (oldid 4676349),4676349,2026-12-03T05:43:10Z,5ed11d3a4f3654e31f0e6ca579376b8a9e6b2ccd03c94bc7d1e64b70fe715d2d
+6021,serebii,https://www.serebii.net/pokearth/sinnoh/pastoriacity.shtml,2026-12-03,2026-12-03T05:43:10Z,d9c267cb02752a84a706f09f55835c4d81ae6bff65e36b1ea6f0145021363785
+6022,pokepedia,https://www.pokepedia.fr/Verchamps (oldid 3605635),3605635,2026-12-03T05:43:10Z,165fe84b44ef3b24c92f0b6cd291b306906b19b17c9174df1620105dc56f1bbd
+6023,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pattern_Bush (oldid 4675366),4675366,2026-12-03T05:43:10Z,2ec50ffba374b2e00883d31245984de37dbefd6c24755cde4ba4bfba8bdf0b54
+6024,serebii,https://www.serebii.net/pokearth/kanto/patternbush.shtml,2026-12-03,2026-12-03T05:43:10Z,ffbab2d225782a2e023c85a11e46e2a2432bab97206a859da5065542f666995e
+6025,pokepedia,https://www.pokepedia.fr/Forbuissons (oldid 3606281),3606281,2026-12-03T05:43:10Z,d7d81f4017f1d06703ff4ffc0317d3d9f5c301188550ad5b14450334ef1d8aa8
+6026,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Petalburg_City (oldid 4537406),4537406,2026-12-03T05:43:10Z,7c74ff693a1307803e8de6950f946551b47b0de7a041580a97b785210b5f2182
+6027,serebii,https://www.serebii.net/pokearth/hoenn/petalburgcity.shtml,2026-12-03,2026-12-03T05:43:10Z,7135c743dc58020157e75a959bbc03e71020d8d53e74dd1f50ab01c9a22fd1ed
+6028,pokepedia,https://www.pokepedia.fr/Cl%C3%A9menti-Ville (oldid 3623886),3623886,2026-12-03T05:43:10Z,d9be68d2fb70cfa1d99fb5e6bf6efd0c185996ee6beda9b8a79293e21e91ec0b
+6029,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Petalburg_Woods (oldid 4677720),4677720,2026-12-03T05:43:10Z,759a837cb04dd433539a44603914a5b6ebb9df720d398c44e9774696e6980972
+6030,serebii,https://www.serebii.net/pokearth/hoenn/petalburgwoods.shtml,2026-12-03,2026-12-03T05:43:10Z,0b4bbbc312da833ad849c10e2e3c72183b49eec9f066e1b411cfedad75d9e1ba
+6031,pokepedia,https://www.pokepedia.fr/Bois_Cl%C3%A9menti (oldid 3624326),3624326,2026-12-03T05:43:10Z,f0e21fb5e5bc767e5e1c77aa65ae468986f4fb26f35733b4673792c1d64ff58b
+6032,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pewter_City (oldid 4678491),4678491,2026-12-03T05:43:10Z,6188f1c0f9f27895cf27f8661ca62763014b79c415ca78928e8d8faf2a6fbb3f
+6033,serebii,https://www.serebii.net/pokearth/kanto/pewtercity.shtml,2026-12-03,2026-12-03T05:43:10Z,dd161fadbe8e5ec0a5aa59d56db41edcb3b0ae2d5dceceb3770b5946dede6315
+6034,pokepedia,https://www.pokepedia.fr/Argenta (oldid 3593151),3593151,2026-12-03T05:43:10Z,bdef45393de4d91c80de4665b63e7c6f4b1420ec6f3a21a09bb8d4120f565c5a
+6035,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mansion_(Kanto) (oldid 4663500),4663500,2026-12-03T05:43:10Z,72f1746411ecee1070c9f2577121845c71f1e8f6e289280ef7812afa6bcd2f6e
+6036,serebii,https://www.serebii.net/pokearth/kanto/pokemonmansion.shtml,2026-12-03,2026-12-03T05:43:10Z,974f4d9ceefd714186e097c2dafab19a5d176ba1e6a5952061a5329a3ba6485f
+6037,pokepedia,https://www.pokepedia.fr/Manoir_Pok%C3%A9mon_(Kanto) (oldid 3593206),3593206,2026-12-03T05:43:10Z,add846686ed95ba5202e9fa4fe3c4a0401a9b2952df0245fd684102b8669972f
+6038,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Tower (oldid 4678558),4678558,2026-12-03T05:43:10Z,853ec28bbf8bcaa90f430b2cc07cb3fca58a2d1c7796d2aa6b697671156ea6d5
+6039,serebii,https://www.serebii.net/pokearth/kanto/pokemontower.shtml,2026-12-03,2026-12-03T05:43:10Z,aae01542bfc8f2fae2d900f649f6445829695cd42dd8d0fffa5edcebe6091953
+6040,pokepedia,https://www.pokepedia.fr/Tour_Pok%C3%A9mon (oldid 3593217),3593217,2026-12-03T05:43:10Z,c8b7ad0df5e1ddd5fc2650f5d8af2c3eeb805e34f5bf5edd2b0268f4473fef53
+6041,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ravaged_Path (oldid 4663873),4663873,2026-12-03T05:43:10Z,032f167ab8a61d9b678a40e05bb86549dd0c40063e0029cdb1ee3ed111850476
+6042,serebii,https://www.serebii.net/pokearth/sinnoh/ravagedpath.shtml,2026-12-03,2026-12-03T05:43:10Z,a8556826bad69826d50247277f7d0e0b32a07a4f88686005a2266bc94ba4b23d
+6043,pokepedia,https://www.pokepedia.fr/Chemin_Rocheux_(Sinnoh) (oldid 3611684),3611684,2026-12-03T05:43:10Z,9b03b4d6ec4ac9ec1e5cfff64b2af2cba4c84917898b07cb41c3bcd563996d03
+6044,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Resort_Area (oldid 4603687),4603687,2026-12-03T05:43:10Z,48ca42544601dc7896e2bc141465de902a6b277ad29db4e462ca9808a590a8d4
+6045,serebii,https://www.serebii.net/pokearth/sinnoh/resortarea.shtml,2026-12-03,2026-12-03T05:43:10Z,85947e78bfeb88fdbcfbd518675dd14a3e492a1875edf447a448b3c82d783083
+6046,pokepedia,https://www.pokepedia.fr/Aire_de_D%C3%A9tente (oldid 3593258),3593258,2026-12-03T05:43:10Z,f9d3411fb18de52fa53d03f1993f330ac2479277bb30659d3b7f5b405e09376e
+6047,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Resort_Gorgeous (oldid 4620835),4620835,2026-12-03T05:43:10Z,c580ffd31f93ca6d1ca943ee6028e500a6a4fcb65225863303e0bd5ba2658a28
+6048,serebii,https://www.serebii.net/pokearth/kanto/resortgorgeous.shtml,2026-12-03,2026-12-03T05:43:10Z,b3fbdcf2e37ba2c9b8c67f1db995cb66d8d0b1b47b97e02fb93a54a7c7b6bee6
+6049,pokepedia,https://www.pokepedia.fr/Camp_de_Vacances (oldid 3593348),3593348,2026-12-03T05:43:10Z,a57dabbf703eebc528dc8a177e1c3346652297487882efcd1fb7844f72562a2a
+6050,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rock_Peak_Ruins_(Sinnoh) (oldid 4664763),4664763,2026-12-03T05:43:10Z,d36dbbd27d5e4de659411b649247f7e5a016215c57ba2a9d6d8678d0a5f7f15f
+6051,pokepedia,https://www.pokepedia.fr/Ruines_Pic_Roche_(Sinnoh) (oldid 3075250),3075250,2026-12-03T05:43:10Z,4939b850ac9ef2a99705ba50c77e0e539c889895c566b84842c441aac4c1094c
+6052,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rock_Tunnel (oldid 4663490),4663490,2026-12-03T05:43:10Z,ff16e4fa6346afeb98bc17bebfdd905f50c1398a95abe93959960323a26fc559
+6053,serebii,https://www.serebii.net/pokearth/kanto/rocktunnel.shtml,2026-12-03,2026-12-03T05:43:10Z,b60988a82fee9b099aa82984c585df79f0459bf1e1a3a0c4386a8ae1e9bb19d2
+6054,pokepedia,https://www.pokepedia.fr/Grotte_Sombre (oldid 3597258),3597258,2026-12-03T05:43:10Z,40ed096f14c1a66c3792776aab6af4aedd1bcf339a4b3a52018e76d6c5509533
+6055,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ruin_Valley (oldid 4524557),4524557,2026-12-03T05:43:10Z,1c81dcfdbaf3da5c906dc67c785335c2144921a0ceed9ef6e0ca8c50624e7d72
+6056,serebii,https://www.serebii.net/pokearth/kanto/ruinvalley.shtml,2026-12-03,2026-12-03T05:43:10Z,dc247a8441b6f267a1637f7d91f99cf2c527e61435cabba23d3dfc4c6e2100a4
+6057,pokepedia,https://www.pokepedia.fr/Vall%C3%A9e_Ruine (oldid 3593336),3593336,2026-12-03T05:43:10Z,30ab9ed8624b0ab0a460af85997b11b9e0ee829b8d69d9bcf4da306c6c82d435
+6058,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Ruins_of_Alph (oldid 4663506),4663506,2026-12-03T05:43:10Z,2e4af4423e5522caaad831c76c0aaae8c678fca2ab822be69a0bc1f9fd444476
+6059,serebii,https://www.serebii.net/pokearth/johto/ruinsofalph.shtml,2026-12-03,2026-12-03T05:43:10Z,5de8cba6e20fcaa7d2115189e7f52e248471b4047a2bdc87e340c77771182f0f
+6060,pokepedia,https://www.pokepedia.fr/Ruines_d'Alpha (oldid 3593101),3593101,2026-12-03T05:43:10Z,e1590eaa06a85c9b489709d4fa5832736c9f98ac83ad6d0add57d1c01225fd0d
+6061,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rustboro_City (oldid 4580357),4580357,2026-12-03T05:43:10Z,6ba2c3aa65402c6c2f752d597976f9208e332fa7c851c86e816c351701c560cf
+6062,serebii,https://www.serebii.net/pokearth/hoenn/rustborocity.shtml,2026-12-03,2026-12-03T05:43:10Z,c25b7da4dd89ce8107db4f5e1b64ba8d0ae5c9edd84363f9a97cf0ba3faaeefb
+6063,pokepedia,https://www.pokepedia.fr/M%C3%A9rouville (oldid 3623891),3623891,2026-12-03T05:43:10Z,76cc104aa4e62cdd5da3de89034f1dc2d320f34e0a9a20b3d84c93df4af9e13a
+6064,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rusturf_Tunnel (oldid 4663537),4663537,2026-12-03T05:43:10Z,b1fa55ae8ae9579cc1ab968bc3f1bd22b28b0205b699a968168f166c447920d5
+6065,serebii,https://www.serebii.net/pokearth/hoenn/rusturftunnel.shtml,2026-12-03,2026-12-03T05:43:10Z,5c2a0434bf2698783caf958fa7e717dcbb76cf8bf31fa76f33ce989c6cbe34d7
+6066,pokepedia,https://www.pokepedia.fr/Tunnel_M%C3%A9razon (oldid 3624289),3624289,2026-12-03T05:43:10Z,5ff26f6aff1b2f6d88343d0e2c55b90117874fff853e47ebfba76e5f44bdefa5
+6067,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Safari_Zone_Gate (oldid 4386703),4386703,2026-12-03T05:43:10Z,bd65854b78d74aae5abeb301546e7c2eb3b22533f2a7880e26ed98ae08f088bf
+6068,serebii,https://www.serebii.net/pokearth/johto/safarizonegate.shtml,2026-12-03,2026-12-03T05:43:10Z,fb7918b9cb7cc8a38734bf4751e6ccea6864bd9f3612d7578d28fc1c2ea038e6
+6069,pokepedia,https://www.pokepedia.fr/Portail_Safari (oldid 3593292),3593292,2026-12-03T05:43:10Z,9d4c7854822c0e169ce92c16048db8335027d316a46c2015b16eac5e6b2f9956
+6070,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Saffron_City (oldid 4677014),4677014,2026-12-03T05:43:10Z,0d7611e9799ad988b84df42968a308f48a500a71f13cc458caf98d47de764f2d
+6071,serebii,https://www.serebii.net/pokearth/kanto/saffroncity.shtml,2026-12-03,2026-12-03T05:43:10Z,b52292cc47fcab54c0c300011063d9729b924f2bad8dc4604b1bb66bb5b848e7
+6072,pokepedia,https://www.pokepedia.fr/Safrania (oldid 3609397),3609397,2026-12-03T05:43:10Z,092572327ad4356586c5f3f94a2283793079305b384d4a17e37a3ef7174f0576
+6073,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Seafloor_Cavern (oldid 4675196),4675196,2026-12-03T05:43:10Z,2dde84e26bfbb39a970b5bbfcd980604733a482c4c8d11e7e4dc3f5a9027f126
+6074,serebii,https://www.serebii.net/pokearth/hoenn/seafloorcavern.shtml,2026-12-03,2026-12-03T05:43:10Z,5706a5957768824d381118e436554f5e8b96758e981c797a0fc2680be4a08acc
+6075,pokepedia,https://www.pokepedia.fr/Caverne_Fondmer (oldid 3626430),3626430,2026-12-03T05:43:10Z,f4150fbc4a7269336adbc77bf3adfbebd46575d6b207be7b76248a527d62d178
+6076,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Seafoam_Islands (oldid 4615961),4615961,2026-12-03T05:43:10Z,9d832efa4757d39140566d9bb7fd6eb15bd7c8cb52598c1346c387b94eef9614
+6077,serebii,https://www.serebii.net/pokearth/kanto/seafoamislands.shtml,2026-12-03,2026-12-03T05:43:10Z,622591b99eac60882cfb434e5396f66b9c43acf46f15bf391e3442cb14f180a0
+6078,pokepedia,https://www.pokepedia.fr/%C3%8Eles_%C3%89cume (oldid 3610102),3610102,2026-12-03T05:43:10Z,49d92520ec595b28a7bf298f5d0e38cad8fa233aa32eecae05c64b9460e7ec83
+6079,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sendoff_Spring (oldid 4663924),4663924,2026-12-03T05:43:10Z,be224d5798dac8a8bc0b70ea3787c169402689bf642d2859acda4c46248dfd16
+6080,serebii,https://www.serebii.net/pokearth/sinnoh/sendoffspring.shtml,2026-12-03,2026-12-03T05:43:10Z,5bdf82a38626e0ba7e4b142e29acf915d367cae4ce75397b8cc78ae855c3c036
+6081,pokepedia,https://www.pokepedia.fr/Source_des_Adieux (oldid 3610608),3610608,2026-12-03T05:43:10Z,608e7990f323cf1df12fccd6ebdde17d2979c67c9cf76828bedda9a9a76f1924
+6082,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sevault_Canyon (oldid 4673169),4673169,2026-12-03T05:43:10Z,07c5dec814e18a3e2a5a47d908e6ee35602af76229a5eac31acc7fbaa8b2e3e9
+6083,serebii,https://www.serebii.net/pokearth/kanto/sevaultcanyon.shtml,2026-12-03,2026-12-03T05:43:10Z,76e4993b51dffee93cfef59492d0d09c64b55be6db9663e4cf73d238fc6a2daf
+6084,pokepedia,https://www.pokepedia.fr/Canyon_Sesor (oldid 3593330),3593330,2026-12-03T05:43:10Z,ce3a6a637704a88c1c65dddd5fd4bb8c003abe404721b039520ef09df47e0be1
+6085,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Shoal_Cave (oldid 4663561),4663561,2026-12-03T05:43:10Z,794707103af1c0e5d20f63fb064b35ba38e8b6542cb48af0a5417023599be0d8
+6086,serebii,https://www.serebii.net/pokearth/hoenn/shoalcave.shtml,2026-12-03,2026-12-03T05:43:10Z,d47101fc23eaf86596829d7504d22c5597dc59f9698f3391500839efcabc6188
+6087,pokepedia,https://www.pokepedia.fr/Grotte_Tr%C3%A9fonds (oldid 3624256),3624256,2026-12-03T05:43:10Z,1de8eabcc2ad324fad6fd04436d5043ab84bf42c94402b5556e7e71cfae9aa63
+6088,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Silph_Co. (oldid 4663494),4663494,2026-12-03T05:43:10Z,14eb13cd2dfa7bf87658ba270b8241210c5ba1d713a549764ba250c9aacfdcc4
+6089,serebii,https://www.serebii.net/pokearth/kanto/silphco.shtml,2026-12-03,2026-12-03T05:43:10Z,ef4474e42c5c8f0aea2679784c92d1d6e9d945cf816d12688b700ae4f3c6bee8
+6090,pokepedia,https://www.pokepedia.fr/Sylphe_SARL (oldid 3609404),3609404,2026-12-03T05:43:10Z,0e108290ed3a0bbcc78444712091cd36c02888d5f9c174ed7620651be567941b
+6091,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinjoh_Ruins (oldid 4677684),4677684,2026-12-03T05:43:10Z,0d250377cf27457ffcebf94cd2ceea66b1080b0bc23b735663b8d05fe514039e
+6092,serebii,https://www.serebii.net/pokearth/johto/sinjohruins.shtml,2026-12-03,2026-12-03T05:43:10Z,9e819abdac95e7f0177b0abc55e31e4293cd94af903175aa2613f2bba0ccaad5
+6093,pokepedia,https://www.pokepedia.fr/Ruines_Sinjoh (oldid 3247797),3247797,2026-12-03T05:43:10Z,b0b054d0607b1072a0abf62809aee41cd5f13d86c4edd3f122e2f1c3258299b3
+6094,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Sinnoh) (oldid 4676043),4676043,2026-12-03T05:43:10Z,343a8bba504486237bead19de6ab7bcdbdb3b5ef5e8f69d8a04342b88a2c0fc9
+6095,serebii,https://www.serebii.net/pokearth/sinnoh/pokemonleague.shtml,2026-12-03,2026-12-03T05:43:10Z,ce9049d0efc4e683f6bc5ab8e285d96288ad5a110ff02d122ac86ddc2ce48e93
+6096,pokepedia,https://www.pokepedia.fr/Ligue_Pok%C3%A9mon_(Sinnoh) (oldid 3595182),3595182,2026-12-03T05:43:10Z,cfefe9b019f526abb94cb9215d235186d3f5f488e80be10200b0d1370d94c1da
+6097,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_201 (oldid 4652358),4652358,2026-12-03T05:43:10Z,e0ef332b2aae4a510e003706e4894a260becbea4278f30b64c0d19eac8923bd9
+6098,serebii,https://www.serebii.net/pokearth/sinnoh/route201.shtml,2026-12-03,2026-12-03T05:43:10Z,325855d4a3d2881cb24bdb1f3066cb61cbee498457343c5896b5136145e1b25c
+6099,pokepedia,https://www.pokepedia.fr/Route_201 (oldid 3593222),3593222,2026-12-03T05:43:10Z,2175ce0539b0ac3c957680a2832163914e58f87ba619c7d14655941034390558
+6100,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_202 (oldid 4613216),4613216,2026-12-03T05:43:10Z,368bccbce68529910b2483f70c0954431a93d36915e110ad12be009bf5de8c9c
+6101,serebii,https://www.serebii.net/pokearth/sinnoh/route202.shtml,2026-12-03,2026-12-03T05:43:10Z,fc0cd1c4c8e2750619b4e23780d2b7d18b2b1758745931f4f108a8fea6165330
+6102,pokepedia,https://www.pokepedia.fr/Route_202 (oldid 3593223),3593223,2026-12-03T05:43:10Z,88e977681f057ca8219b73e4ef428b2e48eb1d52ee7a98b83d391f6c439ffac0
+6103,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_203 (oldid 4675809),4675809,2026-12-03T05:43:10Z,91c9175bdf2fd025c117371f7fa508bbe3fbefa8bd338a1255cd5b5ff1bdf423
+6104,serebii,https://www.serebii.net/pokearth/sinnoh/route203.shtml,2026-12-03,2026-12-03T05:43:10Z,97fc6c0b9ff75838af49e7c8ebbe467305d0b31efafea35d8b24823cbd1baba8
+6105,pokepedia,https://www.pokepedia.fr/Route_203 (oldid 3593224),3593224,2026-12-03T05:43:10Z,11a956ec6961af85991591a2e53b484283c36a8ba1ab8767ef0e4e52dec7918d
+6106,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_204 (oldid 4675940),4675940,2026-12-03T05:43:10Z,49b1737912c50d35b01e9cf7ca523108516b5c1ad83d4c2a10a5091a5b2ae09e
+6107,serebii,https://www.serebii.net/pokearth/sinnoh/route204.shtml,2026-12-03,2026-12-03T05:43:10Z,9576a3001d7b85f90afe0075e981f9b06be8b170522a17d06f9df915759220fb
+6108,pokepedia,https://www.pokepedia.fr/Route_204 (oldid 3593225),3593225,2026-12-03T05:43:10Z,d373b8c36671cfad18ef7d9cb29a19e24a098113dc7092cbec07731dea4d5283
+6109,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_205 (oldid 4677462),4677462,2026-12-03T05:43:10Z,470f8e5bb5c6b6d62370de7976f70f9bec762bcb7ad6bba77ee6e52d8d78dd25
+6110,serebii,https://www.serebii.net/pokearth/sinnoh/route205.shtml,2026-12-03,2026-12-03T05:43:10Z,a0785d3d97fc01eb0d9a0c6b9f4122f283d1e4ce0513bc332634e87566d14dbc
+6111,pokepedia,https://www.pokepedia.fr/Route_205 (oldid 3605397),3605397,2026-12-03T05:43:10Z,3f5bb77868713f4d46dabf9a4f6b029038e5e3698dab673794e7a57e0a209c6e
+6112,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_206 (oldid 4677467),4677467,2026-12-03T05:43:10Z,10d5d80c8e0ffc24823d99c8ed00ddd6cd40c3757ef01cd82592afa5d7416977
+6113,serebii,https://www.serebii.net/pokearth/sinnoh/route206.shtml,2026-12-03,2026-12-03T05:43:10Z,219a6fbf746937e06e947bae528cc11c9df8b29e7e3dfee8c9332c351ec38925
+6114,pokepedia,https://www.pokepedia.fr/Route_206 (oldid 3610246),3610246,2026-12-03T05:43:10Z,f738e6782c28b4ae189bc05bdce5da9746992b4d77d72513dd151da71e1cd5e2
+6115,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_207 (oldid 4596196),4596196,2026-12-03T05:43:10Z,0c3f84679b80db6e7204acf29c273e721688ec37bcf9bc93e9bfb4643a246068
+6116,serebii,https://www.serebii.net/pokearth/sinnoh/route207.shtml,2026-12-03,2026-12-03T05:43:10Z,9324349137f7b9319f17a0423d6a53632de11116bf8748c0ff99efa5eed287e7
+6117,pokepedia,https://www.pokepedia.fr/Route_207 (oldid 3609992),3609992,2026-12-03T05:43:10Z,eb917343b514dcaea12a5c695ecfd05a2bf242fa2d7d1ad42ae9c5a9c5fa94b6
+6118,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_208 (oldid 4596197),4596197,2026-12-03T05:43:10Z,9b19da455765c327bc3a8c2aca20126b92436ff99eb72d1e1472516ea88ed9eb
+6119,serebii,https://www.serebii.net/pokearth/sinnoh/route208.shtml,2026-12-03,2026-12-03T05:43:10Z,49599052da34430c390164608579c9c1230b7889527f66cd8298760e61339826
+6120,pokepedia,https://www.pokepedia.fr/Route_208 (oldid 3593238),3593238,2026-12-03T05:43:10Z,ab53827857372447a5e9bd7ea9b734fd7e96be8698104094a64e5ee42b0544c2
+6121,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_209 (oldid 4675720),4675720,2026-12-03T05:43:10Z,dbd1937d64875ff3c3b404d5dbd7dcdbf880f7f94b1e710304a9fc987d47ab93
+6122,serebii,https://www.serebii.net/pokearth/sinnoh/route209.shtml,2026-12-03,2026-12-03T05:43:10Z,4aa9028d65c65cc9926b2fe97740e2faf834ddafe9e20e4541d8089a3afef693
+6123,pokepedia,https://www.pokepedia.fr/Route_209 (oldid 3593239),3593239,2026-12-03T05:43:10Z,6691b9cf36bb1ec7cc0f716d63505d525a41a6ebb4b382a8f6b119d87622a9a6
+6124,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_210 (oldid 4675710),4675710,2026-12-03T05:43:10Z,84a63951b451d12d2cc464730ecd538b4d7b85c7eb9257024b6c390ddc72df1b
+6125,serebii,https://www.serebii.net/pokearth/sinnoh/route210.shtml,2026-12-03,2026-12-03T05:43:10Z,e5cc1802bff56fe427555f111ff284dadfa67189cbfb02565c83c0d9b7c97110
+6126,pokepedia,https://www.pokepedia.fr/Route_210 (oldid 3594241),3594241,2026-12-03T05:43:10Z,a16ac06182dcb9d0365c8d204fdd50048f939bb33547274540f79feb2ed26f29
+6127,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_211 (oldid 4595959),4595959,2026-12-03T05:43:10Z,5306d052bde13e98e9499ccdc191b120a8236eec66149097e30278de79daa49a
+6128,serebii,https://www.serebii.net/pokearth/sinnoh/route211.shtml,2026-12-03,2026-12-03T05:43:10Z,d8990fd976fbac1dcf2b68ed2a4f1d9867d93b9086cae8ca03956c0509415135
+6129,pokepedia,https://www.pokepedia.fr/Route_211 (oldid 3593240),3593240,2026-12-03T05:43:10Z,481ab1e27dd1f9f01de84c9160dcacbcc03269030b4011c2435505d37fe9b44b
+6130,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_212 (oldid 4375363),4375363,2026-12-03T05:43:10Z,7d076f078abbf39209c940dfff5b96107ac6aebb0a8fc35980d7a24066ce1711
+6131,serebii,https://www.serebii.net/pokearth/sinnoh/route212.shtml,2026-12-03,2026-12-03T05:43:10Z,146129a1200dc4fbee0db43b1ff92c8d3b083a82ac1ebdc4b844b335969bc873
+6132,pokepedia,https://www.pokepedia.fr/Route_212 (oldid 3605621),3605621,2026-12-03T05:43:10Z,1439c4df22f4851ef7edbbb3ed50d1e72f7c4f1a89093c69a72b899fadeba150
+6133,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_213 (oldid 4676044),4676044,2026-12-03T05:43:10Z,0d584cd38c3bfb0a5cdf2c5548250a62872ff0099ee533aaa38f119bcc5f2fb0
+6134,serebii,https://www.serebii.net/pokearth/sinnoh/route213.shtml,2026-12-03,2026-12-03T05:43:10Z,8a1d2efa98ccc1fc703799f1945112b48cfdea2f414f4eb66bbb5453c337769d
+6135,pokepedia,https://www.pokepedia.fr/Route_213 (oldid 3605665),3605665,2026-12-03T05:43:10Z,f7f9bd457206b25e3c92d080241f607a5eb3c541ed02b8db934bf3451a91235c
+6136,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_214 (oldid 4675945),4675945,2026-12-03T05:43:10Z,0b756685e05a12fbb2d00b8cd85600acae706dbc0323fefc12982da9a2c2512e
+6137,serebii,https://www.serebii.net/pokearth/sinnoh/route214.shtml,2026-12-03,2026-12-03T05:43:10Z,84397a6cbebab96a3eec76b2c76c77981ebb5e3efc02828954ab0a873fbb7f0f
+6138,pokepedia,https://www.pokepedia.fr/Route_214 (oldid 3605666),3605666,2026-12-03T05:43:10Z,a1bbe68982a6c89f61741ebd178c4cdd07233ec514547a44c4d9ab4a72f18715
+6139,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_215 (oldid 4677472),4677472,2026-12-03T05:43:10Z,72de9d6f24ae1f92499ba37aceaddad662b9a0a440274230ce2ac0614102811b
+6140,serebii,https://www.serebii.net/pokearth/sinnoh/route215.shtml,2026-12-03,2026-12-03T05:43:10Z,941fe0d3807db3076fdcdc2c2157cf8b28481198fe833589dfe39228c19e3a8a
+6141,pokepedia,https://www.pokepedia.fr/Route_215 (oldid 3593244),3593244,2026-12-03T05:43:10Z,1214cb0c15477d75cbbcf931ef4d43eabeadd06518940aea63b42b1c4d2d6350
+6142,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_216 (oldid 4677474),4677474,2026-12-03T05:43:10Z,1b931c400ece61aa1f0a7b86841c80f3b070c760302f8595f6023ec9f2719a05
+6143,serebii,https://www.serebii.net/pokearth/sinnoh/route216.shtml,2026-12-03,2026-12-03T05:43:10Z,3b2561adb83f6fc3e98c43464475089d4a9d20c98498affe1a34ddf0c3dd9bed
+6144,pokepedia,https://www.pokepedia.fr/Route_216 (oldid 3593245),3593245,2026-12-03T05:43:10Z,68e1efac32ed9ec5dede733e710d5e346c130e31b04f39d6fcd889d2eb0b7858
+6145,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_217 (oldid 4626966),4626966,2026-12-03T05:43:10Z,7c169a6552b72d52e4e8825e877b3b08f173d0abf666373be2e2c07d5e2342cc
+6146,serebii,https://www.serebii.net/pokearth/sinnoh/route217.shtml,2026-12-03,2026-12-03T05:43:10Z,275b54c488aa6bc6a0ed26cc6f843184a399613220a1f0ff1016a4fed1a13776
+6147,pokepedia,https://www.pokepedia.fr/Route_217 (oldid 3607262),3607262,2026-12-03T05:43:10Z,9204d868c38c205a7f0faf514bb0e7ea70397262f906f5b3037f208c1655a24d
+6148,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_218 (oldid 4654386),4654386,2026-12-03T05:43:10Z,7d147394703284c7368b2369b5c8eac4c682b8b99cb4cb8da38f2f30d42bee0b
+6149,serebii,https://www.serebii.net/pokearth/sinnoh/route218.shtml,2026-12-03,2026-12-03T05:43:10Z,f7f224fd460da3a851b9fa476d4d9f0f38809d4980a92b457194eb2ee4d67c71
+6150,pokepedia,https://www.pokepedia.fr/Route_218 (oldid 3593247),3593247,2026-12-03T05:43:10Z,7d7d90229e52e7afe16359d28e30d2d9342ce8c795654da08912ff0a3f75cf1a
+6151,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_219 (oldid 4630033),4630033,2026-12-03T05:43:10Z,1e77b2c77101df0b550de12b94f10005f1996f49d7e9b70855d28369b8060b35
+6152,serebii,https://www.serebii.net/pokearth/sinnoh/route219.shtml,2026-12-03,2026-12-03T05:43:10Z,9cba4f5965bb73111fa42f322855c190d34074864ef3e3de58e85086dda43941
+6153,pokepedia,https://www.pokepedia.fr/Route_219 (oldid 3593248),3593248,2026-12-03T05:43:10Z,37b3a71dce34d8d1b335b7f35c2d23b8d75e17d803c883ded0675fb5583ac992
+6154,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_221 (oldid 4339852),4339852,2026-12-03T05:43:10Z,8c59ab3196b49029a1761a6539533c4122b21bd558d038580ca4a3db38dc1a42
+6155,serebii,https://www.serebii.net/pokearth/sinnoh/route221.shtml,2026-12-03,2026-12-03T05:43:10Z,f8b6447ffd8ddc3adec047f1448563fd03809ca5e43086c875567b93c87e6574
+6156,pokepedia,https://www.pokepedia.fr/Route_221 (oldid 3610254),3610254,2026-12-03T05:43:10Z,ca565eae13bb6f495341ade0360c3581efa95d9794936c5fca23ee41a41ab5e3
+6157,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_222 (oldid 4520775),4520775,2026-12-03T05:43:10Z,21d1bfdb300144b38aae7ef8b1315f689ab6ffdf065922ab6ee1fad76d93c30d
+6158,serebii,https://www.serebii.net/pokearth/sinnoh/route222.shtml,2026-12-03,2026-12-03T05:43:10Z,f75193d811d74bd91ef4ec457e0c5d6a3c956e048e1ef97a3b9ffbc108a61842
+6159,pokepedia,https://www.pokepedia.fr/Route_222 (oldid 3604595),3604595,2026-12-03T05:43:10Z,6eeb36279f17321f6d50d76f5e2766b7c88eeab10ba408520d2549002f5bcf72
+6160,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_224 (oldid 4677477),4677477,2026-12-03T05:43:10Z,76c13707068e787ac84428050ef7cbafece307006ce7320b9dead5b721f21e47
+6161,serebii,https://www.serebii.net/pokearth/sinnoh/route224.shtml,2026-12-03,2026-12-03T05:43:10Z,15b0e9d8fa83619a3a68941b6ab31d47189cc1fd667f3122ffb65916c23c56f7
+6162,pokepedia,https://www.pokepedia.fr/Route_224 (oldid 3610260),3610260,2026-12-03T05:43:10Z,c90b269de343676dfc141ada6f21c4b23013233a84a6b60219841ec795ec7ab9
+6163,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_225 (oldid 4349736),4349736,2026-12-03T05:43:10Z,1108ef67fcdb23a93ea041b3060033ab50591cad024b31e595ec7d34d7136350
+6164,serebii,https://www.serebii.net/pokearth/sinnoh/route225.shtml,2026-12-03,2026-12-03T05:43:10Z,b82098bfbd25f086d7d1a6a4f2c3274e7cbe492988c3db2e3879a075be34bfc5
+6165,pokepedia,https://www.pokepedia.fr/Route_225 (oldid 3593255),3593255,2026-12-03T05:43:10Z,8c76b8fd53827d9e19b1031001a9747605879053156c097eeac7f58a6f1a320d
+6166,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_227 (oldid 4392888),4392888,2026-12-03T05:43:10Z,2557d5c5392f4b0abb5f031de0f4b75b9b94e847a2ee4e447a9813de5dfc18dd
+6167,serebii,https://www.serebii.net/pokearth/sinnoh/route227.shtml,2026-12-03,2026-12-03T05:43:10Z,6bd54e50ff8674c6dbe48a403aa6f95d1e7ca3d8bf916cab5a107eda35d031d5
+6168,pokepedia,https://www.pokepedia.fr/Route_227 (oldid 3610316),3610316,2026-12-03T05:43:10Z,3a193ca7a5665cb28e60c58fa113959b1393f6657b75032e25d34ab7f8166163
+6169,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_228 (oldid 4392969),4392969,2026-12-03T05:43:10Z,a879b6d2a69628aba25eff2ac8a7db06e045e2f729ca1eddf99fe280a134386c
+6170,serebii,https://www.serebii.net/pokearth/sinnoh/route228.shtml,2026-12-03,2026-12-03T05:43:10Z,0943207b2a77839882c41bb4583a5ca0b904ba189ebf0f8128be53f664d2bded
+6171,pokepedia,https://www.pokepedia.fr/Route_228 (oldid 3610392),3610392,2026-12-03T05:43:10Z,96f4f3ff656e6fb9c937dcd0999a59be2c8b8995f68cd543bf7b62d088edba04
+6172,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_229 (oldid 4646778),4646778,2026-12-03T05:43:10Z,d90e62413a80849d1fe16c8b4454940b4498ebfcd3566a0626db4f9e7c722660
+6173,serebii,https://www.serebii.net/pokearth/sinnoh/route229.shtml,2026-12-03,2026-12-03T05:43:10Z,38ebc45d9e3a2e7c6f20c04b092b37b58e4ff3b76b4400aa67950c84e47c818a
+6174,pokepedia,https://www.pokepedia.fr/Route_229 (oldid 3597017),3597017,2026-12-03T05:43:10Z,4bff53aabf04b36022b8ae3de1f5b1e9c17f8135499232a2f458edb96e43419c
+6175,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_220 (oldid 4646776),4646776,2026-12-03T05:43:10Z,bf74b5fcaf07924f18fdf282c43953bf9855c7b86bb884d7da1223f819c35bc2
+6176,serebii,https://www.serebii.net/pokearth/sinnoh/route220.shtml,2026-12-03,2026-12-03T05:43:10Z,9090f001d3494af9d7e68f28fd9ad5007e983a85ca2f3740e37f8daf84b2d2bf
+6177,pokepedia,https://www.pokepedia.fr/Chenal_220 (oldid 3593249),3593249,2026-12-03T05:43:10Z,2f66ad68618ac92a884541164057b6d86d2e9aae1e8f4220af5f0aed6c72c57d
+6178,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_223 (oldid 4679099),4679099,2026-12-03T05:43:10Z,eb2776c89b8c085399425ae8df7cddc170161148e5fcff310176979ba573ce79
+6179,serebii,https://www.serebii.net/pokearth/sinnoh/route223.shtml,2026-12-03,2026-12-03T05:43:10Z,cb97b8e378a57d3e4c0bb0547f18e26920b144e191f724dbe465755c9f5f9b29
+6180,pokepedia,https://www.pokepedia.fr/Chenal_223 (oldid 3593253),3593253,2026-12-03T05:43:10Z,b316cf2d6d412a95f4db000fbc80f84c538eb1e99d9005cac23b4995b1e6cf8e
+6181,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_226 (oldid 4387983),4387983,2026-12-03T05:43:10Z,3c44be559445965cf33041fda27d2647c142104c156024c58afa1ff2b7d22196
+6182,serebii,https://www.serebii.net/pokearth/sinnoh/route226.shtml,2026-12-03,2026-12-03T05:43:10Z,a092628427654529163beb9c70d7193ca3c66b32e1b70c4ddf2e6e8954437d07
+6183,pokepedia,https://www.pokepedia.fr/Chenal_226 (oldid 3608271),3608271,2026-12-03T05:43:10Z,6668cc6b73765fa9bea38220a3fdf9ebd1fb2d60fece5cc3ec2d37a7c0b6491d
+6184,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sinnoh_Route_230 (oldid 4515254),4515254,2026-12-03T05:43:10Z,f482e1a3afc4c4087bd2bfd723b05a49ac17c886d9ea225a16fc7c390ead41ba
+6185,serebii,https://www.serebii.net/pokearth/sinnoh/route230.shtml,2026-12-03,2026-12-03T05:43:10Z,d06ff251edb35ea6ac68e075c087363d5867e21aa011fd64535bb0f426a35342
+6186,pokepedia,https://www.pokepedia.fr/Chenal_230 (oldid 3593313),3593313,2026-12-03T05:43:10Z,090d51bad90792493d7a4f2bffbf7757e8f7aae5e2172dbc87faf44184ccb12d
+6187,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Victory_Road_(Sinnoh) (oldid 4663919),4663919,2026-12-03T05:43:10Z,f26522d4d083e374987052ae4fdee133fb20e7878a8323e210c69cd7c2623083
+6188,serebii,https://www.serebii.net/pokearth/sinnoh/victoryroad.shtml,2026-12-03,2026-12-03T05:43:10Z,c910856ccd3f77889183d67becc22ee11bade9e61133e9a491e543c61cedb30f
+6189,pokepedia,https://www.pokepedia.fr/Route_Victoire_(Sinnoh) (oldid 3608160),3608160,2026-12-03T05:43:10Z,e92c5b9cf6809e2858d1052cf0d67d8e399a1d255862b9b0a7bf2bbe6d40a87c
+6190,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sky_Pillar (oldid 4663571),4663571,2026-12-03T05:43:10Z,7c5a8faf3ba95be7d9ded49470cf5760b560192865ad9e558cb36254da10aae0
+6191,serebii,https://www.serebii.net/pokearth/hoenn/skypillar.shtml,2026-12-03,2026-12-03T05:43:10Z,8899475c3f32b1e475cb0b7c218a9875e28c3bf4d9815c23207ef115a043f158
+6192,pokepedia,https://www.pokepedia.fr/Pilier_C%C3%A9leste (oldid 3624267),3624267,2026-12-03T05:43:10Z,8223516fdc7dfa4e634efebff7661eda2678180f5b715e52256da339c55c1fec
+6193,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Slateport_City (oldid 4620806),4620806,2026-12-03T05:43:10Z,fc455222cab156c61e4e2dea215321fe6b63d45d18fcf69f9eccb4fa40e091e7
+6194,serebii,https://www.serebii.net/pokearth/hoenn/slateportcity.shtml,2026-12-03,2026-12-03T05:43:10Z,7a19dbff6ad4d38d14c8f4c24ffd04ff157dc3c45262af5a706a97b910cf3676
+6195,pokepedia,https://www.pokepedia.fr/Poivressel (oldid 3623413),3623413,2026-12-03T05:43:10Z,8a0896a7a94c3e6d01aa13852d40a0583b12436a47e97d64c401f05a19024721
+6196,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Slowpoke_Well (oldid 4675581),4675581,2026-12-03T05:43:10Z,408b392f1a9cb577f657c73d7e959d81c57b289787d6c4763bdbcd9b8b4fc9fa
+6197,serebii,https://www.serebii.net/pokearth/johto/slowpokewell.shtml,2026-12-03,2026-12-03T05:43:10Z,855cf6cc625fe5d8c60057d17bd7478759e0a7d4bcebcd3db7eb87ebec0d917a
+6198,pokepedia,https://www.pokepedia.fr/Puits_Ramoloss (oldid 3593117),3593117,2026-12-03T05:43:10Z,8cae5bc60be56dda1f468404fccfe9dd6d400db94eaf56f5e768297abbd2f000
+6199,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Snowpoint_City (oldid 4521465),4521465,2026-12-03T05:43:10Z,3746ecb50a35e8e31b2e7e19670b2a3c664b20f06e2c45c346dfa9d9e719065a
+6200,serebii,https://www.serebii.net/pokearth/sinnoh/snowpointcity.shtml,2026-12-03,2026-12-03T05:43:10Z,2a1f47d41a68b7d93821525a60a35c60aa1ffb972b92f9896c5282b2456b2ab0
+6201,pokepedia,https://www.pokepedia.fr/Frimapic (oldid 3593194),3593194,2026-12-03T05:43:10Z,08698df48e82c54cf68fb8041d54abb918f7eb65e63913930065e00329a81de5
+6202,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Snowpoint_Temple (oldid 4663923),4663923,2026-12-03T05:43:10Z,8f08b058e02dff43ef0f27dd8ba555f5d2e1f18fbb7f7583e944ed1d5768401b
+6203,serebii,https://www.serebii.net/pokearth/sinnoh/snowpointtemple.shtml,2026-12-03,2026-12-03T05:43:10Z,3fd60ff8e90c69d02798705987b9fc3cc7273b3d20bdec8291f5de41919b7058
+6204,pokepedia,https://www.pokepedia.fr/Temple_de_Frimapic (oldid 3623799),3623799,2026-12-03T05:43:10Z,ba60c8e9dc3600701b94d0a72da1cf440ee5dcff013c4131ce3c9326aecbeae5
+6205,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Solaceon_Ruins (oldid 4663867),4663867,2026-12-03T05:43:10Z,def37767542b0147b0ac23aeda2ce6f462fca5342c522abef72700ac15ade7f4
+6206,serebii,https://www.serebii.net/pokearth/sinnoh/solaceonruins.shtml,2026-12-03,2026-12-03T05:43:10Z,e14d0c5fac603745bf213889897b1f8801d26121f27ee29da4d7b5d5cc358dda
+6207,pokepedia,https://www.pokepedia.fr/Ruines_de_Bonville (oldid 3605368),3605368,2026-12-03T05:43:10Z,4015a3f689da7b4e9011038c1df70eec4631fee79b6c76d050aba2a46b54a8d6
+6208,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sootopolis_City (oldid 4656714),4656714,2026-12-03T05:43:10Z,8f64ab2b7d3189efc2157cbe85b8cb178d3355bf3250ae2c56fa88f78c649052
+6209,serebii,https://www.serebii.net/pokearth/hoenn/sootopoliscity.shtml,2026-12-03,2026-12-03T05:43:10Z,ff7fa0fc633a41b32d051a60b83bdb9a9544ad85a13f9541c2eaa8f7aae51d4a
+6210,pokepedia,https://www.pokepedia.fr/Atalanopolis (oldid 3624236),3624236,2026-12-03T05:43:10Z,8fece49502e13a2fd562a3935f53d6bf7027b7551d366ecf40059d228cde7ee8
+6211,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Southern_Island (oldid 4666067),4666067,2026-12-03T05:43:10Z,91a8487f37497af92b8973056f2006470e0bd62a8cd428b2cbdc97c8c348ae80
+6212,serebii,https://www.serebii.net/pokearth/hoenn/southernisland.shtml,2026-12-03,2026-12-03T05:43:10Z,622e07dfe478a5d124d34e716080cb1a1a0341415ab93cc6cb75136b8641c3ce
+6213,pokepedia,https://www.pokepedia.fr/%C3%8Ele_du_Sud (oldid 3624303),3624303,2026-12-03T05:43:10Z,840d0d9ad251e4375fd236fac5a6e4d6087d83b252fbae0fe5431fa8bf943813
+6214,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Spear_Pillar (oldid 4676034),4676034,2026-12-03T05:43:10Z,690871335ef9b7a51ad5005d797b2fff1f7246423ed9c39713f8cf423806d314
+6215,serebii,https://www.serebii.net/pokearth/sinnoh/spearpillar.shtml,2026-12-03,2026-12-03T05:43:10Z,96d0694bad7818b9f90b53e33a8416e1d8a602761b7be613002a8449a3a51b30
+6216,pokepedia,https://www.pokepedia.fr/Colonnes_Lances (oldid 3593146),3593146,2026-12-03T05:43:10Z,019e293626ebeb5c0c608f66fc49461fa3a7cc4aa5d5dbb8cea0ff97273a4060
+6217,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sprout_Tower (oldid 4663505),4663505,2026-12-03T05:43:10Z,f140c7b2700142b60c4aa78ddb65a53c9885ad48130034fdb736352fc409c582
+6218,serebii,https://www.serebii.net/pokearth/johto/sprouttower.shtml,2026-12-03,2026-12-03T05:43:10Z,d4e56853e1ed1d5920fc16b78e361d27c503e2d6f1763d3f519b08a9348be290
+6219,pokepedia,https://www.pokepedia.fr/Tour_Ch%C3%A9tiflor (oldid 3593112),3593112,2026-12-03T05:43:10Z,2bc63ea0596b1181da03603e34dd22a9e70943e1e87c8c61dbfbcadecb0ab0b8
+6220,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/S.S._Anne (oldid 4663487),4663487,2026-12-03T05:43:10Z,89deb0bd680e49758113b29946e6108039398218d49ef0832c0bda79743d593c
+6221,serebii,https://www.serebii.net/pokearth/kanto/ssanne.shtml,2026-12-03,2026-12-03T05:43:10Z,cb3ecdb1ac4535dd507fb9c35f7730f57c13299b26bd8038b126ded65d7cd063
+6222,pokepedia,https://www.pokepedia.fr/L'Oc%C3%A9ane (oldid 3248634),3248634,2026-12-03T05:43:10Z,16c608d8a315bce865699fbed9b6382494eecf199604aead48c8d12c72d679fd
+6223,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Stark_Mountain (oldid 4675300),4675300,2026-12-03T05:43:10Z,c24e15ae49986fa943bec3d6e153030c7f7731ec5904c39ce814f28a0add79c0
+6224,serebii,https://www.serebii.net/pokearth/sinnoh/starkmountain.shtml,2026-12-03,2026-12-03T05:43:10Z,d755e62e959be4ff4799c2c5cdba41a83a35446c343be04662a213217ac7e088
+6225,pokepedia,https://www.pokepedia.fr/Mont_Abrupt (oldid 3617647),3617647,2026-12-03T05:43:10Z,ec181c56895bd23d633a2dd8673ba14e913dbe312b7e145d00cb6e026fdaf229
+6226,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Sunyshore_City (oldid 4675379),4675379,2026-12-03T05:43:10Z,f60074f68d5f36cd87bd18a8850c3da4fa340a5ba3ed0652193d00b22d5a7162
+6227,serebii,https://www.serebii.net/pokearth/sinnoh/sunyshorecity.shtml,2026-12-03,2026-12-03T05:43:10Z,c60eb778b2936fbcc3b10318520392b7f743767a59fd7682adcd2888fa42a562
+6228,pokepedia,https://www.pokepedia.fr/Rivamar (oldid 3593166),3593166,2026-12-03T05:43:10Z,8cfbb320f7678c61a73d04065157666cc467982f1491129018a5379d32be52d5
+6229,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Tanoby_Ruins (oldid 4642822),4642822,2026-12-03T05:43:10Z,b6cb5e0bf3edacaf2ded58eec196ecee472de22bbc1d634a39f4c0333429833d
+6230,serebii,https://www.serebii.net/pokearth/kanto/tanobyruins.shtml,2026-12-03,2026-12-03T05:43:10Z,b56b4a199205b1706762e7308bbe9f4578f1a6b60b7b35b9ad6cc755d009d2d2
+6231,pokepedia,https://www.pokepedia.fr/Ruines_Tanoby (oldid 3608664),3608664,2026-12-03T05:43:10Z,e3f12394fdf32090841cf9bed3e472cd7987b5bc7b1c3a5f16b8464e1128a444
+6232,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Team_Aqua_Hideout (oldid 4663562),4663562,2026-12-03T05:43:10Z,f07e89a25f8ffba10fb2efc6ca90ad88c2b516cb9f1da32af6d872e31547e77c
+6233,pokepedia,https://www.pokepedia.fr/Planque_Aqua (oldid 3624269),3624269,2026-12-03T05:43:10Z,cfaafaf9d084b5689324ab02a838ff879edead00e60b749c5929a573fb115618
+6234,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_HQ (oldid 4663531),4663531,2026-12-03T05:43:10Z,33adc36206a89d5c80b8aa10aa113d70279c66b0696553b48dddca7133709352
+6235,pokepedia,https://www.pokepedia.fr/Repaire_Rocket (oldid 3240703),3240703,2026-12-03T05:43:10Z,ffc7005028bf98f2be1eeea7a355cf32fe5d68e5e6366d4b5f3bb274afff0e14
+6236,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Terra_Cave (oldid 4663580),4663580,2026-12-03T05:43:10Z,457780cc5e89782d43019e948f6138f542f02c829f224348f79a2de2eb15ae49
+6237,serebii,https://www.serebii.net/pokearth/hoenn/terracave.shtml,2026-12-03,2026-12-03T05:43:10Z,a82c9bf2e9cfb0254386bbee98175f6228f62a7efc72412b60c558cec59d7989
+6238,pokepedia,https://www.pokepedia.fr/Grotte_Terra (oldid 3077513),3077513,2026-12-03T05:43:10Z,eda5670896218b7f051b373ed159d6ab44243a88f569872e9d801317464a05ca
+6239,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Three_Isle_Port (oldid 4670286),4670286,2026-12-03T05:43:10Z,1522a4182dd00d2386adbc5047fe979cd39f552d8939ea27ebc4854216e44085
+6240,serebii,https://www.serebii.net/pokearth/kanto/threeisleport.shtml,2026-12-03,2026-12-03T05:43:10Z,5e5a506aee39cec6c49a98d515cb1f4dd5e6b113d346d222ce7961a1b3b9676d
+6241,pokepedia,https://www.pokepedia.fr/Port_%C3%8Ele_3 (oldid 3593337),3593337,2026-12-03T05:43:10Z,2bda5805e7248d215b3c3eeaf9d75df38351d1cb256788a6a44d870ed477b9e7
+6242,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Tohjo_Falls (oldid 4663476),4663476,2026-12-03T05:43:10Z,c0927e099b4be5c01af4aa2159035840cc688dab5840c2cf38f19368ac1f60ce
+6243,pokepedia,https://www.pokepedia.fr/Chutes_Tohjo (oldid 3593179),3593179,2026-12-03T05:43:10Z,0d54e03db72ba21de7ce66d000759d0df35fa4373a95f5fe2911aad2e5d98bb9
+6244,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower (oldid 4666742),4666742,2026-12-03T05:43:10Z,3a0218ccbf9ce7813dd01ca881f6363a58996ab1ee6190cdac9ef2d9960fbb4f
+6245,serebii,https://www.serebii.net/pokearth/kanto/trainertower.shtml,2026-12-03,2026-12-03T05:43:10Z,b0005a04eea9bd42bc9d575b02d2ea6b6fbd67b2f651035a3c1eec13dadf45f0
+6246,pokepedia,https://www.pokepedia.fr/Tour_Dresseurs (oldid 3626356),3626356,2026-12-03T05:43:10Z,adcc43d18d5e0788cb4303e9086f7db9baa1aee63830c49f979bcdc721ff4da2
+6247,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Treasure_Beach (oldid 4227183),4227183,2026-12-03T05:43:10Z,3f06eda61db223cf5d0986404ea98126b268f223746577309cde986b0785e7b7
+6248,serebii,https://www.serebii.net/pokearth/kanto/treasurebeach.shtml,2026-12-03,2026-12-03T05:43:10Z,b785b4ee164a4d4688105fee1018355b61317b36c1242b4cc3bf1970d565c576
+6249,pokepedia,https://www.pokepedia.fr/Plage_Tr%C3%A9sor (oldid 3593325),3593325,2026-12-03T05:43:10Z,78a2516ed7a19a8cc924c9330cb72ffc47487be89d6aa19981eca87e1edec9c3
+6250,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Trophy_Garden (oldid 4679362),4679362,2026-12-03T05:43:10Z,93132b5c608745c3b3892d2aeb07960b9959b67848c31682d91761316afcff10
+6251,serebii,https://www.serebii.net/pokearth/sinnoh/trophygarden.shtml,2026-12-03,2026-12-03T05:43:10Z,b50a27594841c99555db4ffdd3ac0f515ee32620baafae8971b0b6342b8dd59a
+6252,pokepedia,https://www.pokepedia.fr/Manoir_Pok%C3%A9mon_(Sinnoh) (oldid 3612107),3612107,2026-12-03T05:43:10Z,9159fb06d3bfe126060ec25699cd4615117fb6ae50de7fe66675d21ca3205d8e
+6253,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Turnback_Cave (oldid 4663925),4663925,2026-12-03T05:43:10Z,fffce9c26aafb65c130e90750ed4a000cda4983f167ed9064160928dfda990fc
+6254,serebii,https://www.serebii.net/pokearth/sinnoh/turnbackcave.shtml,2026-12-03,2026-12-03T05:43:10Z,677b0ce8eb64c78cc53d1ff9cfcffe420a1019fdb7a409ca57bb3439483526d5
+6255,pokepedia,https://www.pokepedia.fr/Grotte_du_Retour (oldid 3604393),3604393,2026-12-03T05:43:10Z,ba7b6194432b7d3bd367851d24c7bb71c040921b4f2b65d38b20712e047ba980
+6256,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Twinleaf_Town (oldid 4615815),4615815,2026-12-03T05:43:10Z,4f6886f684d71b915237f1839043e77defb537d80048019b5682219fd49d7732
+6257,serebii,https://www.serebii.net/pokearth/sinnoh/twinleaftown.shtml,2026-12-03,2026-12-03T05:43:10Z,14f84af4b8af349b52e79bb9294a569cd5ff11109482c25297bb4f6493f4c12d
+6258,pokepedia,https://www.pokepedia.fr/Bonaugure (oldid 3593109),3593109,2026-12-03T05:43:10Z,f93091203121ae63e763d6bc9dac459fc01d86d8f16c3caa4ee5cb0981c5609c
+6259,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Underwater (oldid 4625409),4625409,2026-12-03T05:43:10Z,85d191fc8800d9a4638db279f1d07f630c7b6538d51801ae4f21db1568e39953
+6260,pokepedia,https://www.pokepedia.fr/Fond_marin (oldid 3593377),3593377,2026-12-03T05:43:10Z,bd5ce937690c87371e099aa844f9eeb81318498a981c16791dc3766294b188fd
+6261,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Union_Cave (oldid 4663507),4663507,2026-12-03T05:43:10Z,6b50a6557c39e25e06226477fe5c27d422189b84310ba0612e79d792309b2cc2
+6262,serebii,https://www.serebii.net/pokearth/johto/unioncave.shtml,2026-12-03,2026-12-03T05:43:10Z,92691d696b6b45be9290472612390f152e91c7a2a1ef25f22d08eedbc64cb451
+6263,pokepedia,https://www.pokepedia.fr/Caves_Jumelles (oldid 3593114),3593114,2026-12-03T05:43:10Z,7d88da51cb9aa5b2d14da2d36e42dbecd0def71c8e78227438fc8f0a316e0dee
+6264,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Valley_Windworks (oldid 4676032),4676032,2026-12-03T05:43:10Z,241e010ac17bd20f11303c92e87a42dd91c92896b3bc4ff2a20b5f8562e74577
+6265,serebii,https://www.serebii.net/pokearth/sinnoh/valleywindworks.shtml,2026-12-03,2026-12-03T05:43:10Z,395408fac039a87b103b1af934f38c765ece9383b5a34d65bb16edb15a753f63
+6266,pokepedia,https://www.pokepedia.fr/Parc_%C3%89olien (oldid 3605788),3605788,2026-12-03T05:43:10Z,519854bed3d3e2ecef87cf72c3067273fae34dc0e59263a7fc18dba90b50939b
+6267,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Valor_Lakefront (oldid 4677755),4677755,2026-12-03T05:43:10Z,a484534d09e9e6e1065a3807e19d6f132a63e9df75a1f1fdcc5c8eaf0c55862c
+6268,serebii,https://www.serebii.net/pokearth/sinnoh/valorlakefront.shtml,2026-12-03,2026-12-03T05:43:10Z,bf3c302b888a55d8bf633653a672ea201de6a716a8f3b47dd888ca144fbafa18
+6269,pokepedia,https://www.pokepedia.fr/Rive_du_Lac_Courage (oldid 3614496),3614496,2026-12-03T05:43:10Z,3f05c12bae3daba962ff052185ff10415fc0570ce5f32218ac1472c7cf726c91
+6270,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Veilstone_City (oldid 4678966),4678966,2026-12-03T05:43:10Z,2a06a8d25b152b0a8e6156e00cc675c21bb7f150e6898c38862e4ec2ab0faec0
+6271,serebii,https://www.serebii.net/pokearth/sinnoh/veilstonecity.shtml,2026-12-03,2026-12-03T05:43:10Z,e9940158705d1a5cbdbf4ab8c979e7990e655f6ff45cb72298e4a3c086300a2b
+6272,pokepedia,https://www.pokepedia.fr/Voilaroc (oldid 3590335),3590335,2026-12-03T05:43:10Z,a5181528cf18ad736be81d43ce809ea5c86b969256a1b2cc9c97eaee188cbc9e
+6273,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Vermilion_City (oldid 4664726),4664726,2026-12-03T05:43:10Z,1e17f5054e236011d697e3f983b44285e04677d69c0384cb2c8a375e2a4823e7
+6274,serebii,https://www.serebii.net/pokearth/kanto/vermilioncity.shtml,2026-12-03,2026-12-03T05:43:10Z,0c29b9a307fa29f98458219710c71532cb28bf99f14d83d804141bfe3c30ba23
+6275,pokepedia,https://www.pokepedia.fr/Carmin_sur_Mer (oldid 3593156),3593156,2026-12-03T05:43:10Z,2e05d346fe8c08910f6f32485fd7cd0be4abe5be570e252b89570e984987e029
+6276,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Violet_City (oldid 4620543),4620543,2026-12-03T05:43:10Z,9a29688f3824fedd7779db1083666d49fb5be5a27c27809fa8a790fb8d7af2c7
+6277,serebii,https://www.serebii.net/pokearth/johto/violetcity.shtml,2026-12-03,2026-12-03T05:43:10Z,2ff2b420d6b9a13eba319bde16028e14a4bf82b95d780787acf87fecdb3f90fa
+6278,pokepedia,https://www.pokepedia.fr/Mauville (oldid 3593110),3593110,2026-12-03T05:43:10Z,5f79af29db8d41e1569b650e90c2cc473dd9a5dcc0a769a7e6704399a5e45f80
+6279,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Viridian_City (oldid 4662287),4662287,2026-12-03T05:43:10Z,420ae63f3ea35991827875e66ceb270fe5627fac1c3181057efe30a509177a4a
+6280,serebii,https://www.serebii.net/pokearth/kanto/viridiancity.shtml,2026-12-03,2026-12-03T05:43:10Z,53aa156f2c59a2f78d7bf5720055ccdb8861eb1e75cf687af45b30320d043a3c
+6281,pokepedia,https://www.pokepedia.fr/Jadielle (oldid 3593122),3593122,2026-12-03T05:43:10Z,76cc5e7cacbefa3f9a84555aa6458b38aa11f7b41b9092d2c4e294ba45bd8097
+6282,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest (oldid 4663480),4663480,2026-12-03T05:43:10Z,23291bd0170160e1e1a75289823ff422069f2ad351e5cbfa44f38d1093e0eb05
+6283,serebii,https://www.serebii.net/pokearth/kanto/viridianforest.shtml,2026-12-03,2026-12-03T05:43:10Z,9b33c78d343bea02476b4d96fcd28d7926d05bddbe5da11c1bf2c55de26c6c7a
+6284,pokepedia,https://www.pokepedia.fr/For%C3%AAt_de_Jade (oldid 3625128),3625128,2026-12-03T05:43:10Z,ddbb370ed8ce1aaefd8be86b71510a6455ee8884280b14409d1c39f8cc0df8b7
+6285,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Water_Labyrinth (oldid 4227190),4227190,2026-12-03T05:43:10Z,dec50a73cb0254f256a352d0d3f0690e382698c3a68b386fc5490e762ae0f820
+6286,serebii,https://www.serebii.net/pokearth/kanto/waterlabyrinth.shtml,2026-12-03,2026-12-03T05:43:10Z,50d62dff8e844a9f5abe929f515af0e0499e7a1d842e5406bc9348381c6a3cbc
+6287,pokepedia,https://www.pokepedia.fr/Labyrinthe_d'O (oldid 3242564),3242564,2026-12-03T05:43:10Z,d6a6aeca86affe7164a760420baa3022928fd76b1a6cef8c114cebdf3a0ad40d
+6288,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Water_Path (oldid 4307337),4307337,2026-12-03T05:43:10Z,86d85321c99f2a0cbddaa843ee587243f4259c275673b2cb836ecd2277571b0a
+6289,serebii,https://www.serebii.net/pokearth/kanto/waterpath.shtml,2026-12-03,2026-12-03T05:43:10Z,9942b08473852827882af595cdd34f53eeebfee32c328ab55fd1cdad03409714
+6290,pokepedia,https://www.pokepedia.fr/Agualcanal (oldid 3593346),3593346,2026-12-03T05:43:10Z,bcd5f773ff803d75de50ab4209d195b125f3c0fb766529f65045c29740931901
+6291,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wayward_Cave (oldid 4663882),4663882,2026-12-03T05:43:10Z,00f89746e98c11a7a4954e5ae0757254f2f4c4d36e6df84c2864f7cc26b8adde
+6292,serebii,https://www.serebii.net/pokearth/sinnoh/waywardcave.shtml,2026-12-03,2026-12-03T05:43:10Z,64d7826a1d62da5733b19ba2f267cd82854a9ec11f09bbef33b3e85dfc5a92c7
+6293,pokepedia,https://www.pokepedia.fr/Grotte_des_%C3%89gar%C3%A9s (oldid 3614417),3614417,2026-12-03T05:43:10Z,fbf666166b4520103e8c74ab0b0524316a4ece9730a62d35ff1487732b99b079
+6294,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Whirl_Islands (oldid 4667058),4667058,2026-12-03T05:43:10Z,ed11da4d74086096de5f305010d19be3d02aef504479ceeccdc2eb3f835ca5d3
+6295,serebii,https://www.serebii.net/pokearth/johto/whirlislands.shtml,2026-12-03,2026-12-03T05:43:10Z,e5ab7ee483702b62c9a31c2b24fac114437c1a46a966631dc6051c7ff733ff1a
+6296,pokepedia,https://www.pokepedia.fr/Tourb'%C3%8Eles (oldid 3593283),3593283,2026-12-03T05:43:10Z,2417baa627c7b2aade2cf090a4e5b3ae2289e106ee3c8eae2a1b5d95d6878781

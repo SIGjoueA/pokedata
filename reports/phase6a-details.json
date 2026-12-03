@@ -1,0 +1,118 @@
+{
+ "by_game": {
+  "c": {
+   "bulbapedia": 83,
+   "locations": 83,
+   "pokepedia": 83,
+   "serebii": 81,
+   "with_link": 83
+  },
+  "dp": {
+   "bulbapedia": 71,
+   "locations": 71,
+   "pokepedia": 70,
+   "serebii": 69,
+   "with_link": 71
+  },
+  "e": {
+   "bulbapedia": 78,
+   "locations": 78,
+   "pokepedia": 78,
+   "serebii": 70,
+   "with_link": 78
+  },
+  "frlg": {
+   "bulbapedia": 81,
+   "locations": 81,
+   "pokepedia": 81,
+   "serebii": 74,
+   "with_link": 81
+  },
+  "gs": {
+   "bulbapedia": 83,
+   "locations": 83,
+   "pokepedia": 83,
+   "serebii": 81,
+   "with_link": 83
+  },
+  "hgss": {
+   "bulbapedia": 96,
+   "locations": 97,
+   "pokepedia": 96,
+   "serebii": 94,
+   "with_link": 96
+  },
+  "pt": {
+   "bulbapedia": 78,
+   "locations": 78,
+   "pokepedia": 77,
+   "serebii": 73,
+   "with_link": 78
+  },
+  "rb": {
+   "bulbapedia": 42,
+   "locations": 42,
+   "pokepedia": 42,
+   "serebii": 42,
+   "with_link": 42
+  },
+  "rs": {
+   "bulbapedia": 67,
+   "locations": 67,
+   "pokepedia": 67,
+   "serebii": 60,
+   "with_link": 67
+  },
+  "y": {
+   "bulbapedia": 42,
+   "locations": 42,
+   "pokepedia": 42,
+   "serebii": 42,
+   "with_link": 42
+  }
+ },
+ "examples": {
+  "absent de l'index Pokéarth de la région": [
+   [
+    "ancient-tomb",
+    "serebii"
+   ],
+   [
+    "desert-ruins",
+    "serebii"
+   ],
+   [
+    "dilford-chamber",
+    "serebii"
+   ]
+  ],
+  "page valide mais non confirmée par une a": [
+   [
+    "hoenn-battle-tower",
+    "serebii"
+   ],
+   [
+    "magma-hideout",
+    "serebii"
+   ],
+   [
+    "team-rocket-hq",
+    "bulbapedia"
+   ]
+  ]
+ },
+ "links": 855,
+ "locations": 294,
+ "locations_with_link": 293,
+ "lot": "6a",
+ "open": {
+  "bulbapedia": 1,
+  "pokepedia": 2,
+  "serebii": 24
+ },
+ "published": {
+  "bulbapedia": 293,
+  "pokepedia": 292,
+  "serebii": 270
+ }
+}
