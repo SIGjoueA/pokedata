@@ -4503,3 +4503,1296 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 719280,location_link,[999],*,6432,"{""confirms"":""Tunnel Perce-Mont"",""via"":""langlink""}",1
 719281,location_link,[999],*,6433,"{""confirms"":""Tunnel Perce-Mont"",""via"":""same name and region""}",1
 719282,location_link,[999],*,6434,"{""status"":200,""title"":""Tunnel Perce-Mont"",""url"":""https://www.pokepedia.fr/Tunnel_Perce-Mont""}",1
+719283,location_link,[1527],*,6943,"{""status"":200,""title"":""Alabaster Icelands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Alabaster_Icelands""}",1
+719284,location_link,[1527],*,6944,"{""confirms"":""Alabaster Icelands"",""via"":""same name and region""}",1
+719285,location_link,[1527],*,6945,"{""confirms"":""Alabaster Icelands"",""via"":""langlink""}",1
+719286,location_link,[1528],*,6943,"{""confirms"":""Alabaster Icelands"",""via"":""same name and region""}",1
+719287,location_link,[1528],*,6944,"{""status"":200,""title"":""Alabaster Icelands"",""url"":""https://www.serebii.net/pokearth/hisui/alabastericelands.shtml""}",1
+719288,location_link,[1528],*,6945,"{""confirms"":""Alabaster Icelands"",""via"":""same name and region""}",1
+719289,location_link,[1529],*,6943,"{""confirms"":""Terres Immaculées"",""via"":""langlink""}",1
+719290,location_link,[1529],*,6944,"{""confirms"":""Terres Immaculées"",""via"":""same name and region""}",1
+719291,location_link,[1529],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+719292,location_link,[1530],*,6946,"{""status"":200,""title"":""Ancient Quarry"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ancient_Quarry""}",1
+719293,location_link,[1530],*,6947,"{""confirms"":""Ancient Quarry"",""via"":""same name and region""}",1
+719294,location_link,[1530],*,6948,"{""confirms"":""Ancient Quarry"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719295,location_link,[1531],*,6946,"{""confirms"":""Ancient Quarry"",""via"":""same name and region""}",1
+719296,location_link,[1531],*,6947,"{""status"":200,""title"":""Ancient Quarry"",""url"":""https://www.serebii.net/pokearth/hisui/ancientquarry.shtml""}",1
+719297,location_link,[1532],*,6946,"{""confirms"":""Contrefort Couronné"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719298,location_link,[1532],*,6948,"{""status"":200,""title"":""Contrefort Couronné"",""url"":""https://www.pokepedia.fr/Contrefort_Couronn%C3%A9""}",1
+719299,location_link,[1533],*,6945,"{""confirms"":""Arena's Approach"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719300,location_link,[1533],*,6949,"{""status"":200,""title"":""Arena's Approach"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Arena's_Approach""}",1
+719301,location_link,[1533],*,6950,"{""confirms"":""Arena's Approach"",""via"":""same name and region""}",1
+719302,location_link,[1534],*,6949,"{""confirms"":""Arena's Approach"",""via"":""same name and region""}",1
+719303,location_link,[1534],*,6950,"{""status"":200,""title"":""Arena's Approach"",""url"":""https://www.serebii.net/pokearth/hisui/arena'sapproach.shtml""}",1
+719304,location_link,[1535],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+719305,location_link,[1535],*,6949,"{""confirms"":""Terres Immaculées"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719306,location_link,[1536],*,6945,"{""confirms"":""Avalugg's Legacy"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719307,location_link,[1536],*,6951,"{""status"":200,""title"":""Avalugg's Legacy"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Avalugg's_Legacy""}",1
+719308,location_link,[1536],*,6952,"{""confirms"":""Avalugg's Legacy"",""via"":""same name and region""}",1
+719309,location_link,[1537],*,6951,"{""confirms"":""Avalugg's Legacy"",""via"":""same name and region""}",1
+719310,location_link,[1537],*,6952,"{""status"":200,""title"":""Avalugg's Legacy"",""url"":""https://www.serebii.net/pokearth/hisui/avalugg'slegacy.shtml""}",1
+719311,location_link,[1538],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+719312,location_link,[1538],*,6951,"{""confirms"":""Terres Immaculées"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719313,location_link,[1539],*,6953,"{""status"":200,""title"":""Axew's Eye"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Axew's_Eye""}",1
+719314,location_link,[1539],*,6954,"{""confirms"":""Axew's Eye"",""via"":""same name and region""}",1
+719315,location_link,[1539],*,6955,"{""confirms"":""Axew's Eye"",""via"":""langlink""}",1
+719316,location_link,[1540],*,6953,"{""confirms"":""Axew's Eye"",""via"":""same name and region""}",1
+719317,location_link,[1540],*,6954,"{""status"":200,""title"":""Axew's Eye"",""url"":""https://www.serebii.net/pokearth/galar/axew'seye.shtml""}",1
+719318,location_link,[1540],*,6955,"{""confirms"":""Axew's Eye"",""via"":""same name and region""}",1
+719319,location_link,[1541],*,6953,"{""confirms"":""Œil du Lac"",""via"":""langlink""}",1
+719320,location_link,[1541],*,6954,"{""confirms"":""Œil du Lac"",""via"":""same name and region""}",1
+719321,location_link,[1541],*,6955,"{""status"":200,""title"":""Œil du Lac"",""url"":""https://www.pokepedia.fr/%C5%92il_du_Lac""}",1
+719322,location_link,[1542],*,6956,"{""status"":200,""title"":""Ballimere Lake"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ballimere_Lake""}",1
+719323,location_link,[1542],*,6957,"{""confirms"":""Ballimere Lake"",""via"":""same name and region""}",1
+719324,location_link,[1542],*,6958,"{""confirms"":""Ballimere Lake"",""via"":""langlink""}",1
+719325,location_link,[1543],*,6956,"{""confirms"":""Ballimere Lake"",""via"":""same name and region""}",1
+719326,location_link,[1543],*,6957,"{""status"":200,""title"":""Ballimere Lake"",""url"":""https://www.serebii.net/pokearth/galar/ballimerelake.shtml""}",1
+719327,location_link,[1543],*,6958,"{""confirms"":""Ballimere Lake"",""via"":""same name and region""}",1
+719328,location_link,[1544],*,6956,"{""confirms"":""Lac Poké Ball"",""via"":""langlink""}",1
+719329,location_link,[1544],*,6957,"{""confirms"":""Lac Poké Ball"",""via"":""same name and region""}",1
+719330,location_link,[1544],*,6958,"{""status"":200,""title"":""Lac Poké Ball"",""url"":""https://www.pokepedia.fr/Lac_Pok%C3%A9_Ball""}",1
+719331,location_link,[1545],*,6959,"{""status"":200,""title"":""Bolderoll Slope"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bolderoll_Slope""}",1
+719332,location_link,[1545],*,6960,"{""confirms"":""Bolderoll Slope"",""via"":""same name and region""}",1
+719333,location_link,[1545],*,6961,"{""confirms"":""Bolderoll Slope"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719334,location_link,[1546],*,6959,"{""confirms"":""Bolderoll Slope"",""via"":""same name and region""}",1
+719335,location_link,[1546],*,6960,"{""status"":200,""title"":""Bolderoll Slope"",""url"":""https://www.serebii.net/pokearth/hisui/bolderollslope.shtml""}",1
+719336,location_link,[1547],*,6959,"{""confirms"":""Marais Carmin"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719337,location_link,[1547],*,6961,"{""status"":200,""title"":""Marais Carmin"",""url"":""https://www.pokepedia.fr/Marais_Carmin""}",1
+719338,location_link,[1548],*,6945,"{""confirms"":""Bonechill Wastes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719339,location_link,[1548],*,6962,"{""status"":200,""title"":""Bonechill Wastes"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bonechill_Wastes""}",1
+719340,location_link,[1548],*,6963,"{""confirms"":""Bonechill Wastes"",""via"":""same name and region""}",1
+719341,location_link,[1549],*,6962,"{""confirms"":""Bonechill Wastes"",""via"":""same name and region""}",1
+719342,location_link,[1549],*,6963,"{""status"":200,""title"":""Bonechill Wastes"",""url"":""https://www.serebii.net/pokearth/hisui/bonechillwastes.shtml""}",1
+719343,location_link,[1550],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+719344,location_link,[1550],*,6962,"{""confirms"":""Terres Immaculées"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719345,location_link,[1551],*,6964,"{""status"":200,""title"":""Brawlers' Cave"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Brawlers'_Cave""}",1
+719346,location_link,[1551],*,6965,"{""confirms"":""Brawlers' Cave"",""via"":""same name and region""}",1
+719347,location_link,[1551],*,6966,"{""confirms"":""Brawlers' Cave"",""via"":""langlink""}",1
+719348,location_link,[1552],*,6964,"{""confirms"":""Brawlers' Cave"",""via"":""same name and region""}",1
+719349,location_link,[1552],*,6965,"{""status"":200,""title"":""Brawlers' Cave"",""url"":""https://www.serebii.net/pokearth/galar/brawlers'cave.shtml""}",1
+719350,location_link,[1552],*,6966,"{""confirms"":""Brawlers' Cave"",""via"":""same name and region""}",1
+719351,location_link,[1553],*,6964,"{""confirms"":""Grotte du Pugilat"",""via"":""langlink""}",1
+719352,location_link,[1553],*,6965,"{""confirms"":""Grotte du Pugilat"",""via"":""same name and region""}",1
+719353,location_link,[1553],*,6966,"{""status"":200,""title"":""Grotte du Pugilat"",""url"":""https://www.pokepedia.fr/Grotte_du_Pugilat""}",1
+719354,location_link,[1554],*,6967,"{""status"":200,""title"":""Bridge Field"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bridge_Field""}",1
+719355,location_link,[1554],*,6968,"{""confirms"":""Bridge Field"",""via"":""same name and region""}",1
+719356,location_link,[1554],*,6969,"{""confirms"":""Bridge Field"",""via"":""langlink""}",1
+719357,location_link,[1555],*,6967,"{""confirms"":""Bridge Field"",""via"":""same name and region""}",1
+719358,location_link,[1555],*,6968,"{""status"":200,""title"":""Bridge Field"",""url"":""https://www.serebii.net/pokearth/galar/bridgefield.shtml""}",1
+719359,location_link,[1555],*,6969,"{""confirms"":""Bridge Field"",""via"":""same name and region""}",1
+719360,location_link,[1556],*,6967,"{""confirms"":""Prairie Entre-Ponts"",""via"":""langlink""}",1
+719361,location_link,[1556],*,6968,"{""confirms"":""Prairie Entre-Ponts"",""via"":""same name and region""}",1
+719362,location_link,[1556],*,6969,"{""status"":200,""title"":""Prairie Entre-Ponts"",""url"":""https://www.pokepedia.fr/Prairie_Entre-Ponts""}",1
+719363,location_link,[1557],*,6948,"{""confirms"":""Celestica Ruins"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719364,location_link,[1557],*,6970,"{""status"":200,""title"":""Celestica Ruins"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Celestica_Ruins""}",1
+719365,location_link,[1557],*,6971,"{""confirms"":""Celestica Ruins"",""via"":""same name and region""}",1
+719366,location_link,[1558],*,6970,"{""confirms"":""Celestica Ruins"",""via"":""same name and region""}",1
+719367,location_link,[1558],*,6971,"{""status"":200,""title"":""Celestica Ruins"",""url"":""https://www.serebii.net/pokearth/hisui/celesticaruins.shtml""}",1
+719368,location_link,[1559],*,6948,"{""status"":200,""title"":""Contrefort Couronné"",""url"":""https://www.pokepedia.fr/Contrefort_Couronn%C3%A9""}",1
+719369,location_link,[1559],*,6970,"{""confirms"":""Contrefort Couronné"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719370,location_link,[1560],*,6972,"{""status"":200,""title"":""Challenge Beach"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Challenge_Beach""}",1
+719371,location_link,[1560],*,6973,"{""confirms"":""Challenge Beach"",""via"":""same name and region""}",1
+719372,location_link,[1560],*,6974,"{""confirms"":""Challenge Beach"",""via"":""langlink""}",1
+719373,location_link,[1561],*,6972,"{""confirms"":""Challenge Beach"",""via"":""same name and region""}",1
+719374,location_link,[1561],*,6973,"{""status"":200,""title"":""Challenge Beach"",""url"":""https://www.serebii.net/pokearth/galar/challengebeach.shtml""}",1
+719375,location_link,[1561],*,6974,"{""confirms"":""Challenge Beach"",""via"":""same name and region""}",1
+719376,location_link,[1562],*,6972,"{""confirms"":""Plage de l'Épreuve"",""via"":""langlink""}",1
+719377,location_link,[1562],*,6973,"{""confirms"":""Plage de l'Épreuve"",""via"":""same name and region""}",1
+719378,location_link,[1562],*,6974,"{""status"":200,""title"":""Plage de l'Épreuve"",""url"":""https://www.pokepedia.fr/Plage_de_l'%C3%89preuve""}",1
+719379,location_link,[1563],*,6975,"{""status"":200,""title"":""Challenge Road"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Challenge_Road""}",1
+719380,location_link,[1563],*,6976,"{""confirms"":""Challenge Road"",""via"":""same name and region""}",1
+719381,location_link,[1563],*,6977,"{""confirms"":""Challenge Road"",""via"":""langlink""}",1
+719382,location_link,[1564],*,6975,"{""confirms"":""Challenge Road"",""via"":""same name and region""}",1
+719383,location_link,[1564],*,6976,"{""status"":200,""title"":""Challenge Road"",""url"":""https://www.serebii.net/pokearth/galar/challengeroad.shtml""}",1
+719384,location_link,[1564],*,6977,"{""confirms"":""Challenge Road"",""via"":""same name and region""}",1
+719385,location_link,[1565],*,6975,"{""confirms"":""Route de l'Épreuve"",""via"":""langlink""}",1
+719386,location_link,[1565],*,6976,"{""confirms"":""Route de l'Épreuve"",""via"":""same name and region""}",1
+719387,location_link,[1565],*,6977,"{""status"":200,""title"":""Route de l'Épreuve"",""url"":""https://www.pokepedia.fr/Route_de_l'%C3%89preuve""}",1
+719388,location_link,[1566],*,6978,"{""status"":200,""title"":""Cobalt Coastlands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Cobalt_Coastlands""}",1
+719389,location_link,[1566],*,6979,"{""confirms"":""Cobalt Coastlands"",""via"":""same name and region""}",1
+719390,location_link,[1566],*,6980,"{""confirms"":""Cobalt Coastlands"",""via"":""langlink""}",1
+719391,location_link,[1567],*,6978,"{""confirms"":""Cobalt Coastlands"",""via"":""same name and region""}",1
+719392,location_link,[1567],*,6979,"{""status"":200,""title"":""Cobalt Coastlands"",""url"":""https://www.serebii.net/pokearth/hisui/cobaltcoastlands.shtml""}",1
+719393,location_link,[1567],*,6980,"{""confirms"":""Cobalt Coastlands"",""via"":""same name and region""}",1
+719394,location_link,[1568],*,6978,"{""confirms"":""Côte Lazuli"",""via"":""langlink""}",1
+719395,location_link,[1568],*,6979,"{""confirms"":""Côte Lazuli"",""via"":""same name and region""}",1
+719396,location_link,[1568],*,6980,"{""status"":200,""title"":""Côte Lazuli"",""url"":""https://www.pokepedia.fr/C%C3%B4te_Lazuli""}",1
+719397,location_link,[1569],*,6948,"{""confirms"":""Coronet Highlands"",""via"":""langlink""}",1
+719398,location_link,[1569],*,6981,"{""status"":200,""title"":""Coronet Highlands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Coronet_Highlands""}",1
+719399,location_link,[1569],*,6982,"{""confirms"":""Coronet Highlands"",""via"":""same name and region""}",1
+719400,location_link,[1570],*,6948,"{""confirms"":""Coronet Highlands"",""via"":""same name and region""}",1
+719401,location_link,[1570],*,6981,"{""confirms"":""Coronet Highlands"",""via"":""same name and region""}",1
+719402,location_link,[1570],*,6982,"{""status"":200,""title"":""Coronet Highlands"",""url"":""https://www.serebii.net/pokearth/hisui/coronethighlands.shtml""}",1
+719403,location_link,[1571],*,6948,"{""status"":200,""title"":""Contrefort Couronné"",""url"":""https://www.pokepedia.fr/Contrefort_Couronn%C3%A9""}",1
+719404,location_link,[1571],*,6981,"{""confirms"":""Contrefort Couronné"",""via"":""langlink""}",1
+719405,location_link,[1571],*,6982,"{""confirms"":""Contrefort Couronné"",""via"":""same name and region""}",1
+719406,location_link,[1572],*,6983,"{""status"":200,""title"":""Courageous Cavern"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Courageous_Cavern""}",1
+719407,location_link,[1572],*,6984,"{""confirms"":""Courageous Cavern"",""via"":""same name and region""}",1
+719408,location_link,[1572],*,6985,"{""confirms"":""Courageous Cavern"",""via"":""langlink""}",1
+719409,location_link,[1573],*,6983,"{""confirms"":""Courageous Cavern"",""via"":""same name and region""}",1
+719410,location_link,[1573],*,6984,"{""status"":200,""title"":""Courageous Cavern"",""url"":""https://www.serebii.net/pokearth/galar/courageouscavern.shtml""}",1
+719411,location_link,[1573],*,6985,"{""confirms"":""Courageous Cavern"",""via"":""same name and region""}",1
+719412,location_link,[1574],*,6983,"{""confirms"":""Caverne Pugnacité"",""via"":""langlink""}",1
+719413,location_link,[1574],*,6984,"{""confirms"":""Caverne Pugnacité"",""via"":""same name and region""}",1
+719414,location_link,[1574],*,6985,"{""status"":200,""title"":""Caverne Pugnacité"",""url"":""https://www.pokepedia.fr/Caverne_Pugnacit%C3%A9""}",1
+719415,location_link,[1575],*,6961,"{""confirms"":""Crimson Mirelands"",""via"":""langlink""}",1
+719416,location_link,[1575],*,6986,"{""status"":200,""title"":""Crimson Mirelands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Crimson_Mirelands""}",1
+719417,location_link,[1575],*,6987,"{""confirms"":""Crimson Mirelands"",""via"":""same name and region""}",1
+719418,location_link,[1576],*,6961,"{""confirms"":""Crimson Mirelands"",""via"":""same name and region""}",1
+719419,location_link,[1576],*,6986,"{""confirms"":""Crimson Mirelands"",""via"":""same name and region""}",1
+719420,location_link,[1576],*,6987,"{""status"":200,""title"":""Crimson Mirelands"",""url"":""https://www.serebii.net/pokearth/hisui/crimsonmirelands.shtml""}",1
+719421,location_link,[1577],*,6961,"{""status"":200,""title"":""Marais Carmin"",""url"":""https://www.pokepedia.fr/Marais_Carmin""}",1
+719422,location_link,[1577],*,6986,"{""confirms"":""Marais Carmin"",""via"":""langlink""}",1
+719423,location_link,[1577],*,6987,"{""confirms"":""Marais Carmin"",""via"":""same name and region""}",1
+719424,location_link,[1578],*,6988,"{""status"":200,""title"":""Crown Shrine"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Crown_Shrine""}",1
+719425,location_link,[1578],*,6989,"{""confirms"":""Crown Shrine"",""via"":""same name and region""}",1
+719426,location_link,[1578],*,6990,"{""confirms"":""Crown Shrine"",""via"":""langlink""}",1
+719427,location_link,[1579],*,6988,"{""confirms"":""Crown Shrine"",""via"":""same name and region""}",1
+719428,location_link,[1579],*,6989,"{""status"":200,""title"":""Crown Shrine"",""url"":""https://www.serebii.net/pokearth/galar/crownshrine.shtml""}",1
+719429,location_link,[1579],*,6990,"{""confirms"":""Crown Shrine"",""via"":""same name and region""}",1
+719430,location_link,[1580],*,6988,"{""confirms"":""Temple Couronne"",""via"":""langlink""}",1
+719431,location_link,[1580],*,6989,"{""confirms"":""Temple Couronne"",""via"":""same name and region""}",1
+719432,location_link,[1580],*,6990,"{""status"":200,""title"":""Temple Couronne"",""url"":""https://www.pokepedia.fr/Temple_Couronne""}",1
+719433,location_link,[1581],*,6991,"{""status"":200,""title"":""Dappled Grove"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Dappled_Grove""}",1
+719434,location_link,[1581],*,6992,"{""confirms"":""Dappled Grove"",""via"":""same name and region""}",1
+719435,location_link,[1581],*,6993,"{""confirms"":""Dappled Grove"",""via"":""langlink""}",1
+719436,location_link,[1582],*,6991,"{""confirms"":""Dappled Grove"",""via"":""same name and region""}",1
+719437,location_link,[1582],*,6992,"{""status"":200,""title"":""Dappled Grove"",""url"":""https://www.serebii.net/pokearth/galar/dappledgrove.shtml""}",1
+719438,location_link,[1582],*,6993,"{""confirms"":""Dappled Grove"",""via"":""same name and region""}",1
+719439,location_link,[1583],*,6991,"{""confirms"":""Bois de Clairjour"",""via"":""langlink""}",1
+719440,location_link,[1583],*,6992,"{""confirms"":""Bois de Clairjour"",""via"":""same name and region""}",1
+719441,location_link,[1583],*,6993,"{""status"":200,""title"":""Bois de Clairjour"",""url"":""https://www.pokepedia.fr/Bois_de_Clairjour""}",1
+719442,location_link,[1584],*,6980,"{""confirms"":""Deadwood Haunt"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719443,location_link,[1584],*,6994,"{""status"":200,""title"":""Deadwood Haunt"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Deadwood_Haunt""}",1
+719444,location_link,[1584],*,6995,"{""confirms"":""Deadwood Haunt"",""via"":""same name and region""}",1
+719445,location_link,[1585],*,6994,"{""confirms"":""Deadwood Haunt"",""via"":""same name and region""}",1
+719446,location_link,[1585],*,6995,"{""status"":200,""title"":""Deadwood Haunt"",""url"":""https://www.serebii.net/pokearth/hisui/deadwoodhaunt.shtml""}",1
+719447,location_link,[1586],*,6980,"{""status"":200,""title"":""Côte Lazuli"",""url"":""https://www.pokepedia.fr/C%C3%B4te_Lazuli""}",1
+719448,location_link,[1586],*,6994,"{""confirms"":""Côte Lazuli"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719449,location_link,[1587],*,6996,"{""status"":200,""title"":""Diamond Settlement"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Diamond_Settlement""}",1
+719450,location_link,[1587],*,6997,"{""confirms"":""Diamond Settlement"",""via"":""same name and region""}",1
+719451,location_link,[1587],*,6998,"{""confirms"":""Diamond Settlement"",""via"":""langlink""}",1
+719452,location_link,[1588],*,6996,"{""confirms"":""Diamond Settlement"",""via"":""same name and region""}",1
+719453,location_link,[1588],*,6997,"{""status"":200,""title"":""Diamond Settlement"",""url"":""https://www.serebii.net/pokearth/hisui/diamondsettlement.shtml""}",1
+719454,location_link,[1588],*,6998,"{""confirms"":""Diamond Settlement"",""via"":""same name and region""}",1
+719455,location_link,[1589],*,6996,"{""confirms"":""Hameau Diamant"",""via"":""langlink""}",1
+719456,location_link,[1589],*,6997,"{""confirms"":""Hameau Diamant"",""via"":""same name and region""}",1
+719457,location_link,[1589],*,6998,"{""status"":200,""title"":""Hameau Diamant"",""url"":""https://www.pokepedia.fr/Hameau_Diamant""}",1
+719458,location_link,[1590],*,6999,"{""status"":200,""title"":""Dusty Bowl"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Dusty_Bowl""}",1
+719459,location_link,[1590],*,7000,"{""confirms"":""Dusty Bowl"",""via"":""same name and region""}",1
+719460,location_link,[1590],*,7001,"{""confirms"":""Dusty Bowl"",""via"":""langlink""}",1
+719461,location_link,[1591],*,6999,"{""confirms"":""Dusty Bowl"",""via"":""same name and region""}",1
+719462,location_link,[1591],*,7000,"{""status"":200,""title"":""Dusty Bowl"",""url"":""https://www.serebii.net/pokearth/galar/dustybowl.shtml""}",1
+719463,location_link,[1591],*,7001,"{""confirms"":""Dusty Bowl"",""via"":""same name and region""}",1
+719464,location_link,[1592],*,6999,"{""confirms"":""Fosse des Sables"",""via"":""langlink""}",1
+719465,location_link,[1592],*,7000,"{""confirms"":""Fosse des Sables"",""via"":""same name and region""}",1
+719466,location_link,[1592],*,7001,"{""status"":200,""title"":""Fosse des Sables"",""url"":""https://www.pokepedia.fr/Fosse_des_Sables""}",1
+719467,location_link,[1593],*,7002,"{""status"":200,""title"":""Dyna Tree Hill"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Dyna_Tree_Hill""}",1
+719468,location_link,[1593],*,7003,"{""confirms"":""Dyna Tree Hill"",""via"":""same name and region""}",1
+719469,location_link,[1593],*,7004,"{""confirms"":""Dyna Tree Hill"",""via"":""langlink""}",1
+719470,location_link,[1594],*,7002,"{""confirms"":""Dyna Tree Hill"",""via"":""same name and region""}",1
+719471,location_link,[1594],*,7003,"{""status"":200,""title"":""Dyna Tree Hill"",""url"":""https://www.serebii.net/pokearth/galar/dynatreehill.shtml""}",1
+719472,location_link,[1594],*,7004,"{""confirms"":""Dyna Tree Hill"",""via"":""same name and region""}",1
+719473,location_link,[1595],*,7002,"{""confirms"":""Butte du Dynarbre"",""via"":""langlink""}",1
+719474,location_link,[1595],*,7003,"{""confirms"":""Butte du Dynarbre"",""via"":""same name and region""}",1
+719475,location_link,[1595],*,7004,"{""status"":200,""title"":""Butte du Dynarbre"",""url"":""https://www.pokepedia.fr/Butte_du_Dynarbre""}",1
+719476,location_link,[1596],*,7005,"{""status"":200,""title"":""East Lake Axewell"",""url"":""https://bulbapedia.bulbagarden.net/wiki/East_Lake_Axewell""}",1
+719477,location_link,[1596],*,7006,"{""confirms"":""East Lake Axewell"",""via"":""same name and region""}",1
+719478,location_link,[1596],*,7007,"{""confirms"":""East Lake Axewell"",""via"":""langlink""}",1
+719479,location_link,[1597],*,7005,"{""confirms"":""East Lake Axewell"",""via"":""same name and region""}",1
+719480,location_link,[1597],*,7006,"{""status"":200,""title"":""East Lake Axewell"",""url"":""https://www.serebii.net/pokearth/galar/eastlakeaxewell.shtml""}",1
+719481,location_link,[1597],*,7007,"{""confirms"":""East Lake Axewell"",""via"":""same name and region""}",1
+719482,location_link,[1598],*,7005,"{""confirms"":""Lac Coupenotte Est"",""via"":""langlink""}",1
+719483,location_link,[1598],*,7006,"{""confirms"":""Lac Coupenotte Est"",""via"":""same name and region""}",1
+719484,location_link,[1598],*,7007,"{""status"":200,""title"":""Lac Coupenotte Est"",""url"":""https://www.pokepedia.fr/Lac_Coupenotte_Est""}",1
+719485,location_link,[1599],*,6948,"{""confirms"":""Fabled Spring"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719486,location_link,[1599],*,7008,"{""status"":200,""title"":""Fabled Spring"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Fabled_Spring""}",1
+719487,location_link,[1599],*,7009,"{""confirms"":""Fabled Spring"",""via"":""same name and region""}",1
+719488,location_link,[1600],*,7008,"{""confirms"":""Fabled Spring"",""via"":""same name and region""}",1
+719489,location_link,[1600],*,7009,"{""status"":200,""title"":""Fabled Spring"",""url"":""https://www.serebii.net/pokearth/hisui/fabledspring.shtml""}",1
+719490,location_link,[1601],*,6948,"{""status"":200,""title"":""Contrefort Couronné"",""url"":""https://www.pokepedia.fr/Contrefort_Couronn%C3%A9""}",1
+719491,location_link,[1601],*,7008,"{""confirms"":""Contrefort Couronné"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719492,location_link,[1602],*,7010,"{""status"":200,""title"":""Fields of Honor"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Fields_of_Honor""}",1
+719493,location_link,[1602],*,7011,"{""confirms"":""Fields of Honor"",""via"":""same name and region""}",1
+719494,location_link,[1602],*,7012,"{""confirms"":""Fields of Honor"",""via"":""langlink""}",1
+719495,location_link,[1603],*,7010,"{""confirms"":""Fields of Honor"",""via"":""same name and region""}",1
+719496,location_link,[1603],*,7011,"{""status"":200,""title"":""Fields of Honor"",""url"":""https://www.serebii.net/pokearth/galar/fieldsofhonor.shtml""}",1
+719497,location_link,[1603],*,7012,"{""confirms"":""Fields of Honor"",""via"":""same name and region""}",1
+719498,location_link,[1604],*,7010,"{""confirms"":""Plaine Salutation"",""via"":""langlink""}",1
+719499,location_link,[1604],*,7011,"{""confirms"":""Plaine Salutation"",""via"":""same name and region""}",1
+719500,location_link,[1604],*,7012,"{""status"":200,""title"":""Plaine Salutation"",""url"":""https://www.pokepedia.fr/Plaine_Salutation""}",1
+719501,location_link,[1605],*,6980,"{""confirms"":""Firespit Island"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719502,location_link,[1605],*,7013,"{""status"":200,""title"":""Firespit Island"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Firespit_Island""}",1
+719503,location_link,[1605],*,7014,"{""confirms"":""Firespit Island"",""via"":""same name and region""}",1
+719504,location_link,[1606],*,7013,"{""confirms"":""Firespit Island"",""via"":""same name and region""}",1
+719505,location_link,[1606],*,7014,"{""status"":200,""title"":""Firespit Island"",""url"":""https://www.serebii.net/pokearth/hisui/firespitisland.shtml""}",1
+719506,location_link,[1607],*,6980,"{""status"":200,""title"":""Côte Lazuli"",""url"":""https://www.pokepedia.fr/C%C3%B4te_Lazuli""}",1
+719507,location_link,[1607],*,7013,"{""confirms"":""Côte Lazuli"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719508,location_link,[1608],*,7015,"{""status"":200,""title"":""Floaro Gardens"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Floaro_Gardens""}",1
+719509,location_link,[1608],*,7016,"{""confirms"":""Floaro Gardens"",""via"":""same name and region""}",1
+719510,location_link,[1608],*,7017,"{""confirms"":""Floaro Gardens"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719511,location_link,[1609],*,7015,"{""confirms"":""Floaro Gardens"",""via"":""same name and region""}",1
+719512,location_link,[1609],*,7016,"{""status"":200,""title"":""Floaro Gardens"",""url"":""https://www.serebii.net/pokearth/hisui/floarogardens.shtml""}",1
+719513,location_link,[1610],*,7015,"{""confirms"":""Plaines Obsidiennes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719514,location_link,[1610],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+719515,location_link,[1611],*,7018,"{""status"":200,""title"":""Floaroma Town"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Floaroma_Town""}",1
+719516,location_link,[1611],*,7019,"{""confirms"":""Floaroma Town"",""via"":""same name and region""}",1
+719517,location_link,[1611],*,7020,"{""confirms"":""Floaroma Town"",""via"":""langlink""}",1
+719518,location_link,[1612],*,7018,"{""confirms"":""Floaroma Town"",""via"":""same name and region""}",1
+719519,location_link,[1612],*,7019,"{""status"":200,""title"":""Floaroma Town"",""url"":""https://www.serebii.net/pokearth/sinnoh/floaromatown.shtml""}",1
+719520,location_link,[1612],*,7020,"{""confirms"":""Floaroma Town"",""via"":""same name and region""}",1
+719521,location_link,[1613],*,7018,"{""confirms"":""Floraville"",""via"":""langlink""}",1
+719522,location_link,[1613],*,7019,"{""confirms"":""Floraville"",""via"":""same name and region""}",1
+719523,location_link,[1613],*,7020,"{""status"":200,""title"":""Floraville"",""url"":""https://www.pokepedia.fr/Floraville""}",1
+719524,location_link,[1614],*,7021,"{""status"":200,""title"":""Forest of Focus"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Forest_of_Focus""}",1
+719525,location_link,[1614],*,7022,"{""confirms"":""Forest of Focus"",""via"":""same name and region""}",1
+719526,location_link,[1614],*,7023,"{""confirms"":""Forest of Focus"",""via"":""langlink""}",1
+719527,location_link,[1615],*,7021,"{""confirms"":""Forest of Focus"",""via"":""same name and region""}",1
+719528,location_link,[1615],*,7022,"{""status"":200,""title"":""Forest of Focus"",""url"":""https://www.serebii.net/pokearth/galar/forestoffocus.shtml""}",1
+719529,location_link,[1615],*,7023,"{""confirms"":""Forest of Focus"",""via"":""same name and region""}",1
+719530,location_link,[1616],*,7021,"{""confirms"":""Forêt Flexion"",""via"":""langlink""}",1
+719531,location_link,[1616],*,7022,"{""confirms"":""Forêt Flexion"",""via"":""same name and region""}",1
+719532,location_link,[1616],*,7023,"{""status"":200,""title"":""Forêt Flexion"",""url"":""https://www.pokepedia.fr/For%C3%AAt_Flexion""}",1
+719533,location_link,[1617],*,7024,"{""status"":200,""title"":""Freezington"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Freezington""}",1
+719534,location_link,[1617],*,7025,"{""confirms"":""Freezington"",""via"":""same name and region""}",1
+719535,location_link,[1617],*,7026,"{""confirms"":""Freezington"",""via"":""langlink""}",1
+719536,location_link,[1618],*,7024,"{""confirms"":""Freezington"",""via"":""same name and region""}",1
+719537,location_link,[1618],*,7025,"{""status"":200,""title"":""Freezington"",""url"":""https://www.serebii.net/pokearth/galar/freezington.shtml""}",1
+719538,location_link,[1618],*,7026,"{""confirms"":""Freezington"",""via"":""same name and region""}",1
+719539,location_link,[1619],*,7024,"{""confirms"":""Hameau Gelé"",""via"":""langlink""}",1
+719540,location_link,[1619],*,7025,"{""confirms"":""Hameau Gelé"",""via"":""same name and region""}",1
+719541,location_link,[1619],*,7026,"{""status"":200,""title"":""Hameau Gelé"",""url"":""https://www.pokepedia.fr/Hameau_Gel%C3%A9""}",1
+719542,location_link,[1620],*,7027,"{""status"":200,""title"":""Frigid Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Frigid_Sea""}",1
+719543,location_link,[1620],*,7028,"{""confirms"":""Frigid Sea"",""via"":""same name and region""}",1
+719544,location_link,[1620],*,7029,"{""confirms"":""Frigid Sea"",""via"":""langlink""}",1
+719545,location_link,[1621],*,7027,"{""confirms"":""Frigid Sea"",""via"":""same name and region""}",1
+719546,location_link,[1621],*,7028,"{""status"":200,""title"":""Frigid Sea"",""url"":""https://www.serebii.net/pokearth/galar/frigidsea.shtml""}",1
+719547,location_link,[1621],*,7029,"{""confirms"":""Frigid Sea"",""via"":""same name and region""}",1
+719548,location_link,[1622],*,7027,"{""confirms"":""Mer Banquise"",""via"":""langlink""}",1
+719549,location_link,[1622],*,7028,"{""confirms"":""Mer Banquise"",""via"":""same name and region""}",1
+719550,location_link,[1622],*,7029,"{""status"":200,""title"":""Mer Banquise"",""url"":""https://www.pokepedia.fr/Mer_Banquise""}",1
+719551,location_link,[1623],*,7030,"{""status"":200,""title"":""Frostpoint Field"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Frostpoint_Field""}",1
+719552,location_link,[1623],*,7031,"{""confirms"":""Frostpoint Field"",""via"":""same name and region""}",1
+719553,location_link,[1623],*,7032,"{""confirms"":""Frostpoint Field"",""via"":""langlink""}",1
+719554,location_link,[1624],*,7030,"{""confirms"":""Frostpoint Field"",""via"":""same name and region""}",1
+719555,location_link,[1624],*,7031,"{""status"":200,""title"":""Frostpoint Field"",""url"":""https://www.serebii.net/pokearth/galar/frostpointfield.shtml""}",1
+719556,location_link,[1624],*,7032,"{""confirms"":""Frostpoint Field"",""via"":""same name and region""}",1
+719557,location_link,[1625],*,7030,"{""confirms"":""Plaine Granfroy"",""via"":""langlink""}",1
+719558,location_link,[1625],*,7031,"{""confirms"":""Plaine Granfroy"",""via"":""same name and region""}",1
+719559,location_link,[1625],*,7032,"{""status"":200,""title"":""Plaine Granfroy"",""url"":""https://www.pokepedia.fr/Plaine_Granfroy""}",1
+719560,location_link,[1626],*,7033,"{""status"":200,""title"":""Battle Tower (Galar)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Battle_Tower_(Galar)""}",1
+719561,location_link,[1626],*,7034,"{""confirms"":""Battle Tower (Galar)"",""via"":""same name and region""}",1
+719562,location_link,[1626],*,7035,"{""confirms"":""Battle Tower (Galar)"",""via"":""langlink""}",1
+719563,location_link,[1627],*,7033,"{""confirms"":""Battle Tower"",""via"":""same name and region""}",1
+719564,location_link,[1627],*,7034,"{""status"":200,""title"":""Battle Tower"",""url"":""https://www.serebii.net/pokearth/galar/battletower.shtml""}",1
+719565,location_link,[1627],*,7035,"{""confirms"":""Battle Tower"",""via"":""same name and region""}",1
+719566,location_link,[1628],*,7033,"{""confirms"":""Tour de Combat (huitième génération)"",""via"":""langlink""}",1
+719567,location_link,[1628],*,7034,"{""confirms"":""Tour de Combat (huitième génération)"",""via"":""same name and region""}",1
+719568,location_link,[1628],*,7035,"{""status"":200,""title"":""Tour de Combat (huitième génération)"",""url"":""https://www.pokepedia.fr/Tour_de_Combat_(huiti%C3%A8me_g%C3%A9n%C3%A9ration)""}",1
+719569,location_link,[1629],*,7036,"{""status"":200,""title"":""Iceberg Ruins (Galar)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Iceberg_Ruins_(Galar)""}",1
+719570,location_link,[1629],*,7037,"{""confirms"":""Iceberg Ruins (Galar)"",""via"":""same name and region""}",1
+719571,location_link,[1630],*,7036,"{""confirms"":""Iceberg Ruins"",""via"":""same name and region""}",1
+719572,location_link,[1630],*,7037,"{""status"":200,""title"":""Iceberg Ruins"",""url"":""https://www.serebii.net/pokearth/galar/icebergruins.shtml""}",1
+719573,location_link,[1630],*,7038,"{""confirms"":""Iceberg Ruins"",""via"":""same name and region""}",1
+719574,location_link,[1631],*,7037,"{""confirms"":""Ruines Iceberg (Galar)"",""via"":""same name and region""}",1
+719575,location_link,[1631],*,7038,"{""status"":200,""title"":""Ruines Iceberg (Galar)"",""url"":""https://www.pokepedia.fr/Ruines_Iceberg_(Galar)""}",1
+719576,location_link,[1632],*,7039,"{""status"":200,""title"":""Iron Ruins (Galar)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Iron_Ruins_(Galar)""}",1
+719577,location_link,[1632],*,7040,"{""confirms"":""Iron Ruins (Galar)"",""via"":""same name and region""}",1
+719578,location_link,[1633],*,7039,"{""confirms"":""Iron Ruins"",""via"":""same name and region""}",1
+719579,location_link,[1633],*,7040,"{""status"":200,""title"":""Iron Ruins"",""url"":""https://www.serebii.net/pokearth/galar/ironruins.shtml""}",1
+719580,location_link,[1633],*,7041,"{""confirms"":""Iron Ruins"",""via"":""same name and region""}",1
+719581,location_link,[1634],*,7040,"{""confirms"":""Ruines de Fer (Galar)"",""via"":""same name and region""}",1
+719582,location_link,[1634],*,7041,"{""status"":200,""title"":""Ruines de Fer (Galar)"",""url"":""https://www.pokepedia.fr/Ruines_de_Fer_(Galar)""}",1
+719583,location_link,[1635],*,7042,"{""status"":200,""title"":""Galar Mine"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Mine""}",1
+719584,location_link,[1635],*,7043,"{""confirms"":""Galar Mine"",""via"":""same name and region""}",1
+719585,location_link,[1635],*,7044,"{""confirms"":""Galar Mine"",""via"":""langlink""}",1
+719586,location_link,[1636],*,7042,"{""confirms"":""Galar Mine"",""via"":""same name and region""}",1
+719587,location_link,[1636],*,7043,"{""status"":200,""title"":""Galar Mine"",""url"":""https://www.serebii.net/pokearth/galar/galarmine.shtml""}",1
+719588,location_link,[1636],*,7044,"{""confirms"":""Galar Mine"",""via"":""same name and region""}",1
+719589,location_link,[1637],*,7042,"{""confirms"":""Mine de Galar"",""via"":""langlink""}",1
+719590,location_link,[1637],*,7043,"{""confirms"":""Mine de Galar"",""via"":""same name and region""}",1
+719591,location_link,[1637],*,7044,"{""status"":200,""title"":""Mine de Galar"",""url"":""https://www.pokepedia.fr/Mine_de_Galar""}",1
+719592,location_link,[1638],*,7045,"{""status"":200,""title"":""Galar Mine No. 2"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Mine_No._2""}",1
+719593,location_link,[1638],*,7046,"{""confirms"":""Galar Mine No. 2"",""via"":""same name and region""}",1
+719594,location_link,[1638],*,7047,"{""confirms"":""Galar Mine No. 2"",""via"":""langlink""}",1
+719595,location_link,[1639],*,7045,"{""confirms"":""Galar Mine No. 2"",""via"":""same name and region""}",1
+719596,location_link,[1639],*,7046,"{""status"":200,""title"":""Galar Mine No. 2"",""url"":""https://www.serebii.net/pokearth/galar/galarmineno.2.shtml""}",1
+719597,location_link,[1639],*,7047,"{""confirms"":""Galar Mine No. 2"",""via"":""same name and region""}",1
+719598,location_link,[1640],*,7045,"{""confirms"":""Mine de Galar n° 2"",""via"":""langlink""}",1
+719599,location_link,[1640],*,7046,"{""confirms"":""Mine de Galar n° 2"",""via"":""same name and region""}",1
+719600,location_link,[1640],*,7047,"{""status"":200,""title"":""Mine de Galar n° 2"",""url"":""https://www.pokepedia.fr/Mine_de_Galar_n%C2%B0_2""}",1
+719601,location_link,[1641],*,7048,"{""status"":200,""title"":""Rock Peak Ruins (Galar)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rock_Peak_Ruins_(Galar)""}",1
+719602,location_link,[1641],*,7049,"{""confirms"":""Rock Peak Ruins (Galar)"",""via"":""same name and region""}",1
+719603,location_link,[1642],*,7048,"{""confirms"":""Rock Peak Ruins"",""via"":""same name and region""}",1
+719604,location_link,[1642],*,7049,"{""status"":200,""title"":""Rock Peak Ruins"",""url"":""https://www.serebii.net/pokearth/galar/rockpeakruins.shtml""}",1
+719605,location_link,[1642],*,7050,"{""confirms"":""Rock Peak Ruins"",""via"":""same name and region""}",1
+719606,location_link,[1643],*,7049,"{""confirms"":""Ruines Pic Roche (Galar)"",""via"":""same name and region""}",1
+719607,location_link,[1643],*,7050,"{""status"":200,""title"":""Ruines Pic Roche (Galar)"",""url"":""https://www.pokepedia.fr/Ruines_Pic_Roche_(Galar)""}",1
+719608,location_link,[1644],*,7051,"{""status"":200,""title"":""Galar Route 1"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_1""}",1
+719609,location_link,[1644],*,7052,"{""confirms"":""Galar Route 1"",""via"":""same name and region""}",1
+719610,location_link,[1644],*,7053,"{""confirms"":""Galar Route 1"",""via"":""langlink""}",1
+719611,location_link,[1645],*,7051,"{""confirms"":""Route 1"",""via"":""same name and region""}",1
+719612,location_link,[1645],*,7052,"{""status"":200,""title"":""Route 1"",""url"":""https://www.serebii.net/pokearth/galar/route1.shtml""}",1
+719613,location_link,[1645],*,7053,"{""confirms"":""Route 1"",""via"":""same name and region""}",1
+719614,location_link,[1646],*,7051,"{""confirms"":""Route 1 (Galar)"",""via"":""langlink""}",1
+719615,location_link,[1646],*,7052,"{""confirms"":""Route 1 (Galar)"",""via"":""same name and region""}",1
+719616,location_link,[1646],*,7053,"{""status"":200,""title"":""Route 1 (Galar)"",""url"":""https://www.pokepedia.fr/Route_1_(Galar)""}",1
+719617,location_link,[1647],*,7054,"{""status"":200,""title"":""Galar Route 10"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_10""}",1
+719618,location_link,[1647],*,7055,"{""confirms"":""Galar Route 10"",""via"":""same name and region""}",1
+719619,location_link,[1647],*,7056,"{""confirms"":""Galar Route 10"",""via"":""langlink""}",1
+719620,location_link,[1648],*,7054,"{""confirms"":""Route 10"",""via"":""same name and region""}",1
+719621,location_link,[1648],*,7055,"{""status"":200,""title"":""Route 10"",""url"":""https://www.serebii.net/pokearth/galar/route10.shtml""}",1
+719622,location_link,[1648],*,7056,"{""confirms"":""Route 10"",""via"":""same name and region""}",1
+719623,location_link,[1649],*,7054,"{""confirms"":""Route 10 (Galar)"",""via"":""langlink""}",1
+719624,location_link,[1649],*,7055,"{""confirms"":""Route 10 (Galar)"",""via"":""same name and region""}",1
+719625,location_link,[1649],*,7056,"{""status"":200,""title"":""Route 10 (Galar)"",""url"":""https://www.pokepedia.fr/Route_10_(Galar)""}",1
+719626,location_link,[1650],*,7057,"{""status"":200,""title"":""Galar Route 2"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_2""}",1
+719627,location_link,[1650],*,7058,"{""confirms"":""Galar Route 2"",""via"":""same name and region""}",1
+719628,location_link,[1650],*,7059,"{""confirms"":""Galar Route 2"",""via"":""langlink""}",1
+719629,location_link,[1651],*,7057,"{""confirms"":""Route 2"",""via"":""same name and region""}",1
+719630,location_link,[1651],*,7058,"{""status"":200,""title"":""Route 2"",""url"":""https://www.serebii.net/pokearth/galar/route2.shtml""}",1
+719631,location_link,[1651],*,7059,"{""confirms"":""Route 2"",""via"":""same name and region""}",1
+719632,location_link,[1652],*,7057,"{""confirms"":""Route 2 (Galar)"",""via"":""langlink""}",1
+719633,location_link,[1652],*,7058,"{""confirms"":""Route 2 (Galar)"",""via"":""same name and region""}",1
+719634,location_link,[1652],*,7059,"{""status"":200,""title"":""Route 2 (Galar)"",""url"":""https://www.pokepedia.fr/Route_2_(Galar)""}",1
+719635,location_link,[1653],*,7060,"{""status"":200,""title"":""Galar Route 3"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_3""}",1
+719636,location_link,[1653],*,7061,"{""confirms"":""Galar Route 3"",""via"":""same name and region""}",1
+719637,location_link,[1653],*,7062,"{""confirms"":""Galar Route 3"",""via"":""langlink""}",1
+719638,location_link,[1654],*,7060,"{""confirms"":""Route 3"",""via"":""same name and region""}",1
+719639,location_link,[1654],*,7061,"{""status"":200,""title"":""Route 3"",""url"":""https://www.serebii.net/pokearth/galar/route3.shtml""}",1
+719640,location_link,[1654],*,7062,"{""confirms"":""Route 3"",""via"":""same name and region""}",1
+719641,location_link,[1655],*,7060,"{""confirms"":""Route 3 (Galar)"",""via"":""langlink""}",1
+719642,location_link,[1655],*,7061,"{""confirms"":""Route 3 (Galar)"",""via"":""same name and region""}",1
+719643,location_link,[1655],*,7062,"{""status"":200,""title"":""Route 3 (Galar)"",""url"":""https://www.pokepedia.fr/Route_3_(Galar)""}",1
+719644,location_link,[1656],*,7063,"{""status"":200,""title"":""Galar Route 4"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_4""}",1
+719645,location_link,[1656],*,7064,"{""confirms"":""Galar Route 4"",""via"":""same name and region""}",1
+719646,location_link,[1656],*,7065,"{""confirms"":""Galar Route 4"",""via"":""langlink""}",1
+719647,location_link,[1657],*,7063,"{""confirms"":""Route 4"",""via"":""same name and region""}",1
+719648,location_link,[1657],*,7064,"{""status"":200,""title"":""Route 4"",""url"":""https://www.serebii.net/pokearth/galar/route4.shtml""}",1
+719649,location_link,[1657],*,7065,"{""confirms"":""Route 4"",""via"":""same name and region""}",1
+719650,location_link,[1658],*,7063,"{""confirms"":""Route 4 (Galar)"",""via"":""langlink""}",1
+719651,location_link,[1658],*,7064,"{""confirms"":""Route 4 (Galar)"",""via"":""same name and region""}",1
+719652,location_link,[1658],*,7065,"{""status"":200,""title"":""Route 4 (Galar)"",""url"":""https://www.pokepedia.fr/Route_4_(Galar)""}",1
+719653,location_link,[1659],*,7066,"{""status"":200,""title"":""Galar Route 5"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_5""}",1
+719654,location_link,[1659],*,7067,"{""confirms"":""Galar Route 5"",""via"":""same name and region""}",1
+719655,location_link,[1659],*,7068,"{""confirms"":""Galar Route 5"",""via"":""langlink""}",1
+719656,location_link,[1660],*,7066,"{""confirms"":""Route 5"",""via"":""same name and region""}",1
+719657,location_link,[1660],*,7067,"{""status"":200,""title"":""Route 5"",""url"":""https://www.serebii.net/pokearth/galar/route5.shtml""}",1
+719658,location_link,[1660],*,7068,"{""confirms"":""Route 5"",""via"":""same name and region""}",1
+719659,location_link,[1661],*,7066,"{""confirms"":""Route 5 (Galar)"",""via"":""langlink""}",1
+719660,location_link,[1661],*,7067,"{""confirms"":""Route 5 (Galar)"",""via"":""same name and region""}",1
+719661,location_link,[1661],*,7068,"{""status"":200,""title"":""Route 5 (Galar)"",""url"":""https://www.pokepedia.fr/Route_5_(Galar)""}",1
+719662,location_link,[1662],*,7069,"{""status"":200,""title"":""Galar Route 6"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_6""}",1
+719663,location_link,[1662],*,7070,"{""confirms"":""Galar Route 6"",""via"":""same name and region""}",1
+719664,location_link,[1662],*,7071,"{""confirms"":""Galar Route 6"",""via"":""langlink""}",1
+719665,location_link,[1663],*,7069,"{""confirms"":""Route 6"",""via"":""same name and region""}",1
+719666,location_link,[1663],*,7070,"{""status"":200,""title"":""Route 6"",""url"":""https://www.serebii.net/pokearth/galar/route6.shtml""}",1
+719667,location_link,[1663],*,7071,"{""confirms"":""Route 6"",""via"":""same name and region""}",1
+719668,location_link,[1664],*,7069,"{""confirms"":""Route 6 (Galar)"",""via"":""langlink""}",1
+719669,location_link,[1664],*,7070,"{""confirms"":""Route 6 (Galar)"",""via"":""same name and region""}",1
+719670,location_link,[1664],*,7071,"{""status"":200,""title"":""Route 6 (Galar)"",""url"":""https://www.pokepedia.fr/Route_6_(Galar)""}",1
+719671,location_link,[1665],*,7072,"{""status"":200,""title"":""Galar Route 7"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_7""}",1
+719672,location_link,[1665],*,7073,"{""confirms"":""Galar Route 7"",""via"":""same name and region""}",1
+719673,location_link,[1665],*,7074,"{""confirms"":""Galar Route 7"",""via"":""langlink""}",1
+719674,location_link,[1666],*,7072,"{""confirms"":""Route 7"",""via"":""same name and region""}",1
+719675,location_link,[1666],*,7073,"{""status"":200,""title"":""Route 7"",""url"":""https://www.serebii.net/pokearth/galar/route7.shtml""}",1
+719676,location_link,[1666],*,7074,"{""confirms"":""Route 7"",""via"":""same name and region""}",1
+719677,location_link,[1667],*,7072,"{""confirms"":""Route 7 (Galar)"",""via"":""langlink""}",1
+719678,location_link,[1667],*,7073,"{""confirms"":""Route 7 (Galar)"",""via"":""same name and region""}",1
+719679,location_link,[1667],*,7074,"{""status"":200,""title"":""Route 7 (Galar)"",""url"":""https://www.pokepedia.fr/Route_7_(Galar)""}",1
+719680,location_link,[1668],*,7075,"{""status"":200,""title"":""Galar Route 8"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_8""}",1
+719681,location_link,[1668],*,7076,"{""confirms"":""Galar Route 8"",""via"":""same name and region""}",1
+719682,location_link,[1668],*,7077,"{""confirms"":""Galar Route 8"",""via"":""langlink""}",1
+719683,location_link,[1669],*,7075,"{""confirms"":""Route 8"",""via"":""same name and region""}",1
+719684,location_link,[1669],*,7076,"{""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/galar/route8.shtml""}",1
+719685,location_link,[1669],*,7077,"{""confirms"":""Route 8"",""via"":""same name and region""}",1
+719686,location_link,[1670],*,7075,"{""confirms"":""Route 8 (Galar)"",""via"":""langlink""}",1
+719687,location_link,[1670],*,7076,"{""confirms"":""Route 8 (Galar)"",""via"":""same name and region""}",1
+719688,location_link,[1670],*,7077,"{""status"":200,""title"":""Route 8 (Galar)"",""url"":""https://www.pokepedia.fr/Route_8_(Galar)""}",1
+719689,location_link,[1671],*,7075,"{""status"":200,""title"":""Galar Route 8"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_8""}",1
+719690,location_link,[1671],*,7076,"{""confirms"":""Galar Route 8"",""via"":""same name and region""}",1
+719691,location_link,[1671],*,7077,"{""confirms"":""Galar Route 8"",""via"":""langlink""}",1
+719692,location_link,[1672],*,7075,"{""confirms"":""Route 8"",""via"":""same name and region""}",1
+719693,location_link,[1672],*,7076,"{""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/galar/route8.shtml""}",1
+719694,location_link,[1672],*,7077,"{""confirms"":""Route 8"",""via"":""same name and region""}",1
+719695,location_link,[1673],*,7075,"{""confirms"":""Route 8 (Galar)"",""via"":""langlink""}",1
+719696,location_link,[1673],*,7076,"{""confirms"":""Route 8 (Galar)"",""via"":""same name and region""}",1
+719697,location_link,[1673],*,7077,"{""status"":200,""title"":""Route 8 (Galar)"",""url"":""https://www.pokepedia.fr/Route_8_(Galar)""}",1
+719698,location_link,[1674],*,7078,"{""status"":200,""title"":""Galar Route 9"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_9""}",1
+719699,location_link,[1674],*,7079,"{""confirms"":""Galar Route 9"",""via"":""same name and region""}",1
+719700,location_link,[1674],*,7080,"{""confirms"":""Galar Route 9"",""via"":""langlink""}",1
+719701,location_link,[1675],*,7078,"{""confirms"":""Route 9"",""via"":""same name and region""}",1
+719702,location_link,[1675],*,7079,"{""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/galar/route9.shtml""}",1
+719703,location_link,[1675],*,7080,"{""confirms"":""Route 9"",""via"":""same name and region""}",1
+719704,location_link,[1676],*,7078,"{""confirms"":""Route 9 (Galar)"",""via"":""langlink""}",1
+719705,location_link,[1676],*,7079,"{""confirms"":""Route 9 (Galar)"",""via"":""same name and region""}",1
+719706,location_link,[1676],*,7080,"{""status"":200,""title"":""Route 9 (Galar)"",""url"":""https://www.pokepedia.fr/Route_9_(Galar)""}",1
+719707,location_link,[1677],*,7078,"{""status"":200,""title"":""Galar Route 9"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_9""}",1
+719708,location_link,[1677],*,7079,"{""confirms"":""Galar Route 9"",""via"":""same name and region""}",1
+719709,location_link,[1677],*,7080,"{""confirms"":""Galar Route 9"",""via"":""langlink""}",1
+719710,location_link,[1678],*,7078,"{""confirms"":""Route 9"",""via"":""same name and region""}",1
+719711,location_link,[1678],*,7079,"{""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/galar/route9.shtml""}",1
+719712,location_link,[1678],*,7080,"{""confirms"":""Route 9"",""via"":""same name and region""}",1
+719713,location_link,[1679],*,7078,"{""confirms"":""Route 9 (Galar)"",""via"":""langlink""}",1
+719714,location_link,[1679],*,7079,"{""confirms"":""Route 9 (Galar)"",""via"":""same name and region""}",1
+719715,location_link,[1679],*,7080,"{""status"":200,""title"":""Route 9 (Galar)"",""url"":""https://www.pokepedia.fr/Route_9_(Galar)""}",1
+719716,location_link,[1680],*,7078,"{""status"":200,""title"":""Galar Route 9"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Galar_Route_9""}",1
+719717,location_link,[1680],*,7079,"{""confirms"":""Galar Route 9"",""via"":""same name and region""}",1
+719718,location_link,[1680],*,7080,"{""confirms"":""Galar Route 9"",""via"":""langlink""}",1
+719719,location_link,[1681],*,7078,"{""confirms"":""Route 9"",""via"":""same name and region""}",1
+719720,location_link,[1681],*,7079,"{""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/galar/route9.shtml""}",1
+719721,location_link,[1681],*,7080,"{""confirms"":""Route 9"",""via"":""same name and region""}",1
+719722,location_link,[1682],*,7078,"{""confirms"":""Route 9 (Galar)"",""via"":""langlink""}",1
+719723,location_link,[1682],*,7079,"{""confirms"":""Route 9 (Galar)"",""via"":""same name and region""}",1
+719724,location_link,[1682],*,7080,"{""status"":200,""title"":""Route 9 (Galar)"",""url"":""https://www.pokepedia.fr/Route_9_(Galar)""}",1
+719725,location_link,[1683],*,6961,"{""confirms"":""Gapejaw Bog"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719726,location_link,[1683],*,7081,"{""status"":200,""title"":""Gapejaw Bog"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Gapejaw_Bog""}",1
+719727,location_link,[1683],*,7082,"{""confirms"":""Gapejaw Bog"",""via"":""same name and region""}",1
+719728,location_link,[1684],*,7081,"{""confirms"":""Gapejaw Bog"",""via"":""same name and region""}",1
+719729,location_link,[1684],*,7082,"{""status"":200,""title"":""Gapejaw Bog"",""url"":""https://www.serebii.net/pokearth/hisui/gapejawbog.shtml""}",1
+719730,location_link,[1685],*,6961,"{""status"":200,""title"":""Marais Carmin"",""url"":""https://www.pokepedia.fr/Marais_Carmin""}",1
+719731,location_link,[1685],*,7081,"{""confirms"":""Marais Carmin"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719732,location_link,[1686],*,7083,"{""status"":200,""title"":""Giant's Bed"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Giant's_Bed""}",1
+719733,location_link,[1686],*,7084,"{""confirms"":""Giant's Bed"",""via"":""same name and region""}",1
+719734,location_link,[1686],*,7085,"{""confirms"":""Giant's Bed"",""via"":""langlink""}",1
+719735,location_link,[1687],*,7083,"{""confirms"":""Giant's Bed"",""via"":""same name and region""}",1
+719736,location_link,[1687],*,7084,"{""status"":200,""title"":""Giant's Bed"",""url"":""https://www.serebii.net/pokearth/galar/giant'sbed.shtml""}",1
+719737,location_link,[1687],*,7085,"{""confirms"":""Giant's Bed"",""via"":""same name and region""}",1
+719738,location_link,[1688],*,7083,"{""confirms"":""Repos du Géant"",""via"":""langlink""}",1
+719739,location_link,[1688],*,7084,"{""confirms"":""Repos du Géant"",""via"":""same name and region""}",1
+719740,location_link,[1688],*,7085,"{""status"":200,""title"":""Repos du Géant"",""url"":""https://www.pokepedia.fr/Repos_du_G%C3%A9ant""}",1
+719741,location_link,[1689],*,7086,"{""status"":200,""title"":""Giant's Cap"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Giant's_Cap""}",1
+719742,location_link,[1689],*,7087,"{""confirms"":""Giant's Cap"",""via"":""same name and region""}",1
+719743,location_link,[1689],*,7088,"{""confirms"":""Giant's Cap"",""via"":""langlink""}",1
+719744,location_link,[1690],*,7086,"{""confirms"":""Giant's Cap"",""via"":""same name and region""}",1
+719745,location_link,[1690],*,7087,"{""status"":200,""title"":""Giant's Cap"",""url"":""https://www.serebii.net/pokearth/galar/giant'scap.shtml""}",1
+719746,location_link,[1690],*,7088,"{""confirms"":""Giant's Cap"",""via"":""same name and region""}",1
+719747,location_link,[1691],*,7086,"{""confirms"":""Coiffe du Géant"",""via"":""langlink""}",1
+719748,location_link,[1691],*,7087,"{""confirms"":""Coiffe du Géant"",""via"":""same name and region""}",1
+719749,location_link,[1691],*,7088,"{""status"":200,""title"":""Coiffe du Géant"",""url"":""https://www.pokepedia.fr/Coiffe_du_G%C3%A9ant""}",1
+719750,location_link,[1692],*,7089,"{""status"":200,""title"":""Giant's Foot"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Giant's_Foot""}",1
+719751,location_link,[1692],*,7090,"{""confirms"":""Giant's Foot"",""via"":""same name and region""}",1
+719752,location_link,[1692],*,7091,"{""confirms"":""Giant's Foot"",""via"":""langlink""}",1
+719753,location_link,[1693],*,7089,"{""confirms"":""Giant's Foot"",""via"":""same name and region""}",1
+719754,location_link,[1693],*,7090,"{""status"":200,""title"":""Giant's Foot"",""url"":""https://www.serebii.net/pokearth/galar/giant'sfoot.shtml""}",1
+719755,location_link,[1693],*,7091,"{""confirms"":""Giant's Foot"",""via"":""same name and region""}",1
+719756,location_link,[1694],*,7089,"{""confirms"":""Empreinte du Géant"",""via"":""langlink""}",1
+719757,location_link,[1694],*,7090,"{""confirms"":""Empreinte du Géant"",""via"":""same name and region""}",1
+719758,location_link,[1694],*,7091,"{""status"":200,""title"":""Empreinte du Géant"",""url"":""https://www.pokepedia.fr/Empreinte_du_G%C3%A9ant""}",1
+719759,location_link,[1695],*,7092,"{""status"":200,""title"":""Giant's Mirror"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Giant's_Mirror""}",1
+719760,location_link,[1695],*,7093,"{""confirms"":""Giant's Mirror"",""via"":""same name and region""}",1
+719761,location_link,[1695],*,7094,"{""confirms"":""Giant's Mirror"",""via"":""langlink""}",1
+719762,location_link,[1696],*,7092,"{""confirms"":""Giant's Mirror"",""via"":""same name and region""}",1
+719763,location_link,[1696],*,7093,"{""status"":200,""title"":""Giant's Mirror"",""url"":""https://www.serebii.net/pokearth/galar/giant'smirror.shtml""}",1
+719764,location_link,[1696],*,7094,"{""confirms"":""Giant's Mirror"",""via"":""same name and region""}",1
+719765,location_link,[1697],*,7092,"{""confirms"":""Miroir du Géant"",""via"":""langlink""}",1
+719766,location_link,[1697],*,7093,"{""confirms"":""Miroir du Géant"",""via"":""same name and region""}",1
+719767,location_link,[1697],*,7094,"{""status"":200,""title"":""Miroir du Géant"",""url"":""https://www.pokepedia.fr/Miroir_du_G%C3%A9ant""}",1
+719768,location_link,[1698],*,7095,"{""status"":200,""title"":""Giant's Seat"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Giant's_Seat""}",1
+719769,location_link,[1698],*,7096,"{""confirms"":""Giant's Seat"",""via"":""same name and region""}",1
+719770,location_link,[1698],*,7097,"{""confirms"":""Giant's Seat"",""via"":""langlink""}",1
+719771,location_link,[1699],*,7095,"{""confirms"":""Giant's Seat"",""via"":""same name and region""}",1
+719772,location_link,[1699],*,7096,"{""status"":200,""title"":""Giant's Seat"",""url"":""https://www.serebii.net/pokearth/galar/giant'sseat.shtml""}",1
+719773,location_link,[1699],*,7097,"{""confirms"":""Giant's Seat"",""via"":""same name and region""}",1
+719774,location_link,[1700],*,7095,"{""confirms"":""Siège du Géant"",""via"":""langlink""}",1
+719775,location_link,[1700],*,7096,"{""confirms"":""Siège du Géant"",""via"":""same name and region""}",1
+719776,location_link,[1700],*,7097,"{""status"":200,""title"":""Siège du Géant"",""url"":""https://www.pokepedia.fr/Si%C3%A8ge_du_G%C3%A9ant""}",1
+719777,location_link,[1701],*,7098,"{""status"":200,""title"":""Glimwood Tangle"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Glimwood_Tangle""}",1
+719778,location_link,[1701],*,7099,"{""confirms"":""Glimwood Tangle"",""via"":""same name and region""}",1
+719779,location_link,[1701],*,7100,"{""confirms"":""Glimwood Tangle"",""via"":""langlink""}",1
+719780,location_link,[1702],*,7098,"{""confirms"":""Glimwood Tangle"",""via"":""same name and region""}",1
+719781,location_link,[1702],*,7099,"{""status"":200,""title"":""Glimwood Tangle"",""url"":""https://www.serebii.net/pokearth/galar/glimwoodtangle.shtml""}",1
+719782,location_link,[1702],*,7100,"{""confirms"":""Glimwood Tangle"",""via"":""same name and region""}",1
+719783,location_link,[1703],*,7098,"{""confirms"":""Forêt de Lumirinth"",""via"":""langlink""}",1
+719784,location_link,[1703],*,7099,"{""confirms"":""Forêt de Lumirinth"",""via"":""same name and region""}",1
+719785,location_link,[1703],*,7100,"{""status"":200,""title"":""Forêt de Lumirinth"",""url"":""https://www.pokepedia.fr/For%C3%AAt_de_Lumirinth""}",1
+719786,location_link,[1704],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719787,location_link,[1704],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719788,location_link,[1704],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719789,location_link,[1705],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719790,location_link,[1705],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719791,location_link,[1705],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719792,location_link,[1706],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719793,location_link,[1706],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719794,location_link,[1706],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719795,location_link,[1707],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719796,location_link,[1707],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719797,location_link,[1707],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719798,location_link,[1708],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719799,location_link,[1708],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719800,location_link,[1708],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719801,location_link,[1709],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719802,location_link,[1709],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719803,location_link,[1709],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719804,location_link,[1710],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719805,location_link,[1710],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719806,location_link,[1710],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719807,location_link,[1711],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719808,location_link,[1711],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719809,location_link,[1711],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719810,location_link,[1712],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719811,location_link,[1712],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719812,location_link,[1712],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719813,location_link,[1713],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719814,location_link,[1713],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719815,location_link,[1713],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719816,location_link,[1714],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719817,location_link,[1714],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719818,location_link,[1714],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719819,location_link,[1715],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719820,location_link,[1715],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719821,location_link,[1715],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719822,location_link,[1716],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719823,location_link,[1716],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719824,location_link,[1716],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719825,location_link,[1717],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719826,location_link,[1717],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719827,location_link,[1717],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719828,location_link,[1718],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719829,location_link,[1718],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719830,location_link,[1718],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719831,location_link,[1719],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719832,location_link,[1719],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719833,location_link,[1719],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719834,location_link,[1720],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719835,location_link,[1720],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719836,location_link,[1720],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719837,location_link,[1721],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719838,location_link,[1721],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719839,location_link,[1721],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719840,location_link,[1722],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719841,location_link,[1722],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719842,location_link,[1722],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719843,location_link,[1723],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719844,location_link,[1723],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719845,location_link,[1723],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719846,location_link,[1724],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719847,location_link,[1724],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719848,location_link,[1724],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719849,location_link,[1725],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719850,location_link,[1725],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719851,location_link,[1725],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719852,location_link,[1726],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719853,location_link,[1726],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719854,location_link,[1726],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719855,location_link,[1727],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719856,location_link,[1727],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719857,location_link,[1727],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719858,location_link,[1728],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719859,location_link,[1728],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719860,location_link,[1728],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719861,location_link,[1729],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719862,location_link,[1729],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719863,location_link,[1729],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719864,location_link,[1730],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719865,location_link,[1730],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719866,location_link,[1730],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719867,location_link,[1731],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719868,location_link,[1731],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719869,location_link,[1731],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719870,location_link,[1732],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719871,location_link,[1732],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719872,location_link,[1732],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719873,location_link,[1733],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719874,location_link,[1733],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719875,location_link,[1733],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719876,location_link,[1734],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719877,location_link,[1734],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719878,location_link,[1734],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719879,location_link,[1735],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719880,location_link,[1735],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719881,location_link,[1735],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719882,location_link,[1736],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719883,location_link,[1736],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719884,location_link,[1736],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719885,location_link,[1737],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719886,location_link,[1737],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719887,location_link,[1737],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719888,location_link,[1738],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719889,location_link,[1738],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719890,location_link,[1738],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719891,location_link,[1739],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719892,location_link,[1739],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719893,location_link,[1739],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719894,location_link,[1740],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719895,location_link,[1740],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719896,location_link,[1740],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719897,location_link,[1741],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719898,location_link,[1741],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719899,location_link,[1741],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719900,location_link,[1742],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719901,location_link,[1742],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719902,location_link,[1742],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719903,location_link,[1743],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719904,location_link,[1743],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719905,location_link,[1743],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719906,location_link,[1744],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719907,location_link,[1744],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719908,location_link,[1744],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719909,location_link,[1745],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719910,location_link,[1745],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719911,location_link,[1745],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719912,location_link,[1746],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719913,location_link,[1746],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719914,location_link,[1746],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719915,location_link,[1747],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719916,location_link,[1747],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719917,location_link,[1747],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719918,location_link,[1748],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719919,location_link,[1748],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719920,location_link,[1748],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719921,location_link,[1749],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719922,location_link,[1749],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719923,location_link,[1749],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719924,location_link,[1750],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719925,location_link,[1750],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719926,location_link,[1750],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719927,location_link,[1751],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719928,location_link,[1751],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719929,location_link,[1751],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719930,location_link,[1752],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719931,location_link,[1752],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719932,location_link,[1752],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719933,location_link,[1753],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719934,location_link,[1753],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719935,location_link,[1753],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719936,location_link,[1754],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719937,location_link,[1754],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719938,location_link,[1754],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719939,location_link,[1755],*,7101,"{""status"":200,""title"":""Grand Underground"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grand_Underground""}",1
+719940,location_link,[1755],*,7102,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719941,location_link,[1755],*,7103,"{""confirms"":""Grand Underground"",""via"":""langlink""}",1
+719942,location_link,[1756],*,7101,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719943,location_link,[1756],*,7102,"{""status"":200,""title"":""Grand Underground"",""url"":""https://www.serebii.net/pokearth/sinnoh/grandunderground.shtml""}",1
+719944,location_link,[1756],*,7103,"{""confirms"":""Grand Underground"",""via"":""same name and region""}",1
+719945,location_link,[1757],*,7101,"{""confirms"":""Grands Souterrains"",""via"":""langlink""}",1
+719946,location_link,[1757],*,7102,"{""confirms"":""Grands Souterrains"",""via"":""same name and region""}",1
+719947,location_link,[1757],*,7103,"{""status"":200,""title"":""Grands Souterrains"",""url"":""https://www.pokepedia.fr/Grands_Souterrains""}",1
+719948,location_link,[1758],*,7104,"{""status"":200,""title"":""Grandtree Arena"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grandtree_Arena""}",1
+719949,location_link,[1758],*,7105,"{""confirms"":""Grandtree Arena"",""via"":""same name and region""}",1
+719950,location_link,[1758],*,7106,"{""confirms"":""Grandtree Arena"",""via"":""langlink""}",1
+719951,location_link,[1759],*,7104,"{""confirms"":""Grandtree Arena"",""via"":""same name and region""}",1
+719952,location_link,[1759],*,7105,"{""status"":200,""title"":""Grandtree Arena"",""url"":""https://www.serebii.net/pokearth/hisui/grandtreearena.shtml""}",1
+719953,location_link,[1759],*,7106,"{""confirms"":""Grandtree Arena"",""via"":""same name and region""}",1
+719954,location_link,[1760],*,7104,"{""confirms"":""Arène du Grand Arbre"",""via"":""langlink""}",1
+719955,location_link,[1760],*,7105,"{""confirms"":""Arène du Grand Arbre"",""via"":""same name and region""}",1
+719956,location_link,[1760],*,7106,"{""status"":200,""title"":""Arène du Grand Arbre"",""url"":""https://www.pokepedia.fr/Ar%C3%A8ne_du_Grand_Arbre""}",1
+719957,location_link,[1761],*,7017,"{""confirms"":""Grueling Grove"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719958,location_link,[1761],*,7107,"{""status"":200,""title"":""Grueling Grove"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Grueling_Grove""}",1
+719959,location_link,[1761],*,7108,"{""confirms"":""Grueling Grove"",""via"":""same name and region""}",1
+719960,location_link,[1762],*,7107,"{""confirms"":""Grueling Grove"",""via"":""same name and region""}",1
+719961,location_link,[1762],*,7108,"{""status"":200,""title"":""Grueling Grove"",""url"":""https://www.serebii.net/pokearth/hisui/gruelinggrove.shtml""}",1
+719962,location_link,[1763],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+719963,location_link,[1763],*,7107,"{""confirms"":""Plaines Obsidiennes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719964,location_link,[1764],*,7109,"{""status"":200,""title"":""Hall of Origin"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hall_of_Origin""}",1
+719965,location_link,[1764],*,7110,"{""confirms"":""Hall of Origin"",""via"":""same name and region""}",1
+719966,location_link,[1764],*,7111,"{""confirms"":""Hall of Origin"",""via"":""langlink""}",1
+719967,location_link,[1765],*,7109,"{""confirms"":""Hall of Origin"",""via"":""same name and region""}",1
+719968,location_link,[1765],*,7110,"{""status"":200,""title"":""Hall of Origin"",""url"":""https://www.serebii.net/pokearth/sinnoh/halloforigin.shtml""}",1
+719969,location_link,[1765],*,7111,"{""confirms"":""Hall of Origin"",""via"":""same name and region""}",1
+719970,location_link,[1766],*,7109,"{""confirms"":""Salle Originelle"",""via"":""langlink""}",1
+719971,location_link,[1766],*,7110,"{""confirms"":""Salle Originelle"",""via"":""same name and region""}",1
+719972,location_link,[1766],*,7111,"{""status"":200,""title"":""Salle Originelle"",""url"":""https://www.pokepedia.fr/Salle_Originelle""}",1
+719973,location_link,[1767],*,7112,"{""status"":200,""title"":""Hammerlocke Hills"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hammerlocke_Hills""}",1
+719974,location_link,[1767],*,7113,"{""confirms"":""Hammerlocke Hills"",""via"":""same name and region""}",1
+719975,location_link,[1767],*,7114,"{""confirms"":""Hammerlocke Hills"",""via"":""langlink""}",1
+719976,location_link,[1768],*,7112,"{""confirms"":""Hammerlocke Hills"",""via"":""same name and region""}",1
+719977,location_link,[1768],*,7113,"{""status"":200,""title"":""Hammerlocke Hills"",""url"":""https://www.serebii.net/pokearth/galar/hammerlockehills.shtml""}",1
+719978,location_link,[1768],*,7114,"{""confirms"":""Hammerlocke Hills"",""via"":""same name and region""}",1
+719979,location_link,[1769],*,7112,"{""confirms"":""Plateau de Kickenham"",""via"":""langlink""}",1
+719980,location_link,[1769],*,7113,"{""confirms"":""Plateau de Kickenham"",""via"":""same name and region""}",1
+719981,location_link,[1769],*,7114,"{""status"":200,""title"":""Plateau de Kickenham"",""url"":""https://www.pokepedia.fr/Plateau_de_Kickenham""}",1
+719982,location_link,[1770],*,6945,"{""confirms"":""Heart's Crag"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719983,location_link,[1770],*,7115,"{""status"":200,""title"":""Heart's Crag"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Heart's_Crag""}",1
+719984,location_link,[1770],*,7116,"{""confirms"":""Heart's Crag"",""via"":""same name and region""}",1
+719985,location_link,[1771],*,7115,"{""confirms"":""Heart's Crag"",""via"":""same name and region""}",1
+719986,location_link,[1771],*,7116,"{""status"":200,""title"":""Heart's Crag"",""url"":""https://www.serebii.net/pokearth/hisui/heart'scrag.shtml""}",1
+719987,location_link,[1772],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+719988,location_link,[1772],*,7115,"{""confirms"":""Terres Immaculées"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+719989,location_link,[1773],*,5921,"{""status"":200,""title"":""Lake Verity"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lake_Verity""}",1
+719990,location_link,[1773],*,5923,"{""confirms"":""Lake Verity"",""via"":""langlink""}",1
+719991,location_link,[1773],*,7117,"{""confirms"":""Lake Verity"",""via"":""same name and region""}",1
+719992,location_link,[1774],*,5921,"{""confirms"":""Lake Verity"",""via"":""same name and region""}",1
+719993,location_link,[1774],*,5923,"{""confirms"":""Lake Verity"",""via"":""same name and region""}",1
+719994,location_link,[1774],*,7117,"{""status"":200,""title"":""Lake Verity"",""url"":""https://www.serebii.net/pokearth/hisui/lakeverity.shtml""}",1
+719995,location_link,[1775],*,5921,"{""confirms"":""Lac Vérité"",""via"":""langlink""}",1
+719996,location_link,[1775],*,5923,"{""status"":200,""title"":""Lac Vérité"",""url"":""https://www.pokepedia.fr/Lac_V%C3%A9rit%C3%A9""}",1
+719997,location_link,[1775],*,7117,"{""confirms"":""Lac Vérité"",""via"":""same name and region""}",1
+719998,location_link,[1776],*,6202,"{""status"":200,""title"":""Snowpoint Temple"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Snowpoint_Temple""}",1
+719999,location_link,[1776],*,6204,"{""confirms"":""Snowpoint Temple"",""via"":""langlink""}",1
+720000,location_link,[1776],*,7118,"{""confirms"":""Snowpoint Temple"",""via"":""same name and region""}",1
+720001,location_link,[1777],*,6202,"{""confirms"":""Snowpoint Temple"",""via"":""same name and region""}",1
+720002,location_link,[1777],*,6204,"{""confirms"":""Snowpoint Temple"",""via"":""same name and region""}",1
+720003,location_link,[1777],*,7118,"{""status"":200,""title"":""Snowpoint Temple"",""url"":""https://www.serebii.net/pokearth/hisui/snowpointtemple.shtml""}",1
+720004,location_link,[1778],*,6202,"{""confirms"":""Temple de Frimapic"",""via"":""langlink""}",1
+720005,location_link,[1778],*,6204,"{""status"":200,""title"":""Temple de Frimapic"",""url"":""https://www.pokepedia.fr/Temple_de_Frimapic""}",1
+720006,location_link,[1778],*,7118,"{""confirms"":""Temple de Frimapic"",""via"":""same name and region""}",1
+720007,location_link,[1779],*,7119,"{""status"":200,""title"":""Spring Path"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Spring_Path""}",1
+720008,location_link,[1779],*,7120,"{""confirms"":""Spring Path"",""via"":""same name and region""}",1
+720009,location_link,[1779],*,7121,"{""confirms"":""Spring Path"",""via"":""langlink""}",1
+720010,location_link,[1780],*,7119,"{""confirms"":""Spring Path"",""via"":""same name and region""}",1
+720011,location_link,[1780],*,7120,"{""status"":200,""title"":""Spring Path"",""url"":""https://www.serebii.net/pokearth/hisui/springpath.shtml""}",1
+720012,location_link,[1780],*,7121,"{""confirms"":""Spring Path"",""via"":""same name and region""}",1
+720013,location_link,[1781],*,7119,"{""confirms"":""Chemin de la Source"",""via"":""langlink""}",1
+720014,location_link,[1781],*,7120,"{""confirms"":""Chemin de la Source"",""via"":""same name and region""}",1
+720015,location_link,[1781],*,7121,"{""status"":200,""title"":""Chemin de la Source"",""url"":""https://www.pokepedia.fr/Chemin_de_la_Source""}",1
+720016,location_link,[1782],*,6253,"{""status"":200,""title"":""Turnback Cave"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Turnback_Cave""}",1
+720017,location_link,[1782],*,6255,"{""confirms"":""Turnback Cave"",""via"":""langlink""}",1
+720018,location_link,[1782],*,7122,"{""confirms"":""Turnback Cave"",""via"":""same name and region""}",1
+720019,location_link,[1783],*,6253,"{""confirms"":""Turnback Cave"",""via"":""same name and region""}",1
+720020,location_link,[1783],*,6255,"{""confirms"":""Turnback Cave"",""via"":""same name and region""}",1
+720021,location_link,[1783],*,7122,"{""status"":200,""title"":""Turnback Cave"",""url"":""https://www.serebii.net/pokearth/hisui/turnbackcave.shtml""}",1
+720022,location_link,[1784],*,6253,"{""confirms"":""Grotte du Retour"",""via"":""langlink""}",1
+720023,location_link,[1784],*,6255,"{""status"":200,""title"":""Grotte du Retour"",""url"":""https://www.pokepedia.fr/Grotte_du_Retour""}",1
+720024,location_link,[1784],*,7122,"{""confirms"":""Grotte du Retour"",""via"":""same name and region""}",1
+720025,location_link,[1785],*,6291,"{""status"":200,""title"":""Wayward Cave"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wayward_Cave""}",1
+720026,location_link,[1785],*,6293,"{""confirms"":""Wayward Cave"",""via"":""langlink""}",1
+720027,location_link,[1785],*,7123,"{""confirms"":""Wayward Cave"",""via"":""same name and region""}",1
+720028,location_link,[1786],*,6291,"{""confirms"":""Wayward Cave"",""via"":""same name and region""}",1
+720029,location_link,[1786],*,6293,"{""confirms"":""Wayward Cave"",""via"":""same name and region""}",1
+720030,location_link,[1786],*,7123,"{""status"":200,""title"":""Wayward Cave"",""url"":""https://www.serebii.net/pokearth/hisui/waywardcave.shtml""}",1
+720031,location_link,[1787],*,6291,"{""confirms"":""Grotte des Égarés"",""via"":""langlink""}",1
+720032,location_link,[1787],*,6293,"{""status"":200,""title"":""Grotte des Égarés"",""url"":""https://www.pokepedia.fr/Grotte_des_%C3%89gar%C3%A9s""}",1
+720033,location_link,[1787],*,7123,"{""confirms"":""Grotte des Égarés"",""via"":""same name and region""}",1
+720034,location_link,[1788],*,7124,"{""status"":200,""title"":""Honeycalm Island"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Honeycalm_Island""}",1
+720035,location_link,[1788],*,7125,"{""confirms"":""Honeycalm Island"",""via"":""same name and region""}",1
+720036,location_link,[1788],*,7126,"{""confirms"":""Honeycalm Island"",""via"":""langlink""}",1
+720037,location_link,[1789],*,7124,"{""confirms"":""Honeycalm Island"",""via"":""same name and region""}",1
+720038,location_link,[1789],*,7125,"{""status"":200,""title"":""Honeycalm Island"",""url"":""https://www.serebii.net/pokearth/galar/honeycalmisland.shtml""}",1
+720039,location_link,[1789],*,7126,"{""confirms"":""Honeycalm Island"",""via"":""same name and region""}",1
+720040,location_link,[1790],*,7124,"{""confirms"":""Îlot Calméole"",""via"":""langlink""}",1
+720041,location_link,[1790],*,7125,"{""confirms"":""Îlot Calméole"",""via"":""same name and region""}",1
+720042,location_link,[1790],*,7126,"{""status"":200,""title"":""Îlot Calméole"",""url"":""https://www.pokepedia.fr/%C3%8Elot_Calm%C3%A9ole""}",1
+720043,location_link,[1791],*,7127,"{""status"":200,""title"":""Honeycalm Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Honeycalm_Sea""}",1
+720044,location_link,[1791],*,7128,"{""confirms"":""Honeycalm Sea"",""via"":""same name and region""}",1
+720045,location_link,[1791],*,7129,"{""confirms"":""Honeycalm Sea"",""via"":""langlink""}",1
+720046,location_link,[1792],*,7127,"{""confirms"":""Honeycalm Sea"",""via"":""same name and region""}",1
+720047,location_link,[1792],*,7128,"{""status"":200,""title"":""Honeycalm Sea"",""url"":""https://www.serebii.net/pokearth/galar/honeycalmsea.shtml""}",1
+720048,location_link,[1792],*,7129,"{""confirms"":""Honeycalm Sea"",""via"":""same name and region""}",1
+720049,location_link,[1793],*,7127,"{""confirms"":""Mer Calméole"",""via"":""langlink""}",1
+720050,location_link,[1793],*,7128,"{""confirms"":""Mer Calméole"",""via"":""same name and region""}",1
+720051,location_link,[1793],*,7129,"{""status"":200,""title"":""Mer Calméole"",""url"":""https://www.pokepedia.fr/Mer_Calm%C3%A9ole""}",1
+720052,location_link,[1794],*,7017,"{""confirms"":""Horseshoe Plains"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720053,location_link,[1794],*,7130,"{""status"":200,""title"":""Horseshoe Plains"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Horseshoe_Plains""}",1
+720054,location_link,[1794],*,7131,"{""confirms"":""Horseshoe Plains"",""via"":""same name and region""}",1
+720055,location_link,[1795],*,7130,"{""confirms"":""Horseshoe Plains"",""via"":""same name and region""}",1
+720056,location_link,[1795],*,7131,"{""status"":200,""title"":""Horseshoe Plains"",""url"":""https://www.serebii.net/pokearth/hisui/horseshoeplains.shtml""}",1
+720057,location_link,[1796],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+720058,location_link,[1796],*,7130,"{""confirms"":""Plaines Obsidiennes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720059,location_link,[1797],*,7132,"{""status"":200,""title"":""Hulbury"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hulbury""}",1
+720060,location_link,[1797],*,7133,"{""confirms"":""Hulbury"",""via"":""same name and region""}",1
+720061,location_link,[1797],*,7134,"{""confirms"":""Hulbury"",""via"":""langlink""}",1
+720062,location_link,[1798],*,7132,"{""confirms"":""Hulbury"",""via"":""same name and region""}",1
+720063,location_link,[1798],*,7133,"{""status"":200,""title"":""Hulbury"",""url"":""https://www.serebii.net/pokearth/galar/hulbury.shtml""}",1
+720064,location_link,[1798],*,7134,"{""confirms"":""Hulbury"",""via"":""same name and region""}",1
+720065,location_link,[1799],*,7132,"{""confirms"":""Skifford"",""via"":""langlink""}",1
+720066,location_link,[1799],*,7133,"{""confirms"":""Skifford"",""via"":""same name and region""}",1
+720067,location_link,[1799],*,7134,"{""status"":200,""title"":""Skifford"",""url"":""https://www.pokepedia.fr/Skifford""}",1
+720068,location_link,[1800],*,7135,"{""status"":200,""title"":""Ice Column Chamber"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ice_Column_Chamber""}",1
+720069,location_link,[1800],*,7136,"{""confirms"":""Ice Column Chamber"",""via"":""same name and region""}",1
+720070,location_link,[1801],*,7135,"{""confirms"":""Ice Column Chamber"",""via"":""same name and region""}",1
+720071,location_link,[1801],*,7136,"{""status"":200,""title"":""Ice Column Chamber"",""url"":""https://www.serebii.net/pokearth/hisui/icecolumnchamber.shtml""}",1
+720072,location_link,[1802],*,6945,"{""confirms"":""Icebound Falls"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720073,location_link,[1802],*,7137,"{""status"":200,""title"":""Icebound Falls"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Icebound_Falls""}",1
+720074,location_link,[1802],*,7138,"{""confirms"":""Icebound Falls"",""via"":""same name and region""}",1
+720075,location_link,[1803],*,7137,"{""confirms"":""Icebound Falls"",""via"":""same name and region""}",1
+720076,location_link,[1803],*,7138,"{""status"":200,""title"":""Icebound Falls"",""url"":""https://www.serebii.net/pokearth/hisui/iceboundfalls.shtml""}",1
+720077,location_link,[1804],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+720078,location_link,[1804],*,7137,"{""confirms"":""Terres Immaculées"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720079,location_link,[1805],*,7139,"{""status"":200,""title"":""Icepeak Arena"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Icepeak_Arena""}",1
+720080,location_link,[1805],*,7140,"{""confirms"":""Icepeak Arena"",""via"":""same name and region""}",1
+720081,location_link,[1805],*,7141,"{""confirms"":""Icepeak Arena"",""via"":""langlink""}",1
+720082,location_link,[1806],*,7139,"{""confirms"":""Icepeak Arena"",""via"":""same name and region""}",1
+720083,location_link,[1806],*,7140,"{""status"":200,""title"":""Icepeak Arena"",""url"":""https://www.serebii.net/pokearth/hisui/icepeakarena.shtml""}",1
+720084,location_link,[1806],*,7141,"{""confirms"":""Icepeak Arena"",""via"":""same name and region""}",1
+720085,location_link,[1807],*,7139,"{""confirms"":""Arène de l'Iceberg"",""via"":""langlink""}",1
+720086,location_link,[1807],*,7140,"{""confirms"":""Arène de l'Iceberg"",""via"":""same name and region""}",1
+720087,location_link,[1807],*,7141,"{""status"":200,""title"":""Arène de l'Iceberg"",""url"":""https://www.pokepedia.fr/Ar%C3%A8ne_de_l'Iceberg""}",1
+720088,location_link,[1808],*,7142,"{""status"":200,""title"":""Insular Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Insular_Sea""}",1
+720089,location_link,[1808],*,7143,"{""confirms"":""Insular Sea"",""via"":""same name and region""}",1
+720090,location_link,[1808],*,7144,"{""confirms"":""Insular Sea"",""via"":""langlink""}",1
+720091,location_link,[1809],*,7142,"{""confirms"":""Insular Sea"",""via"":""same name and region""}",1
+720092,location_link,[1809],*,7143,"{""status"":200,""title"":""Insular Sea"",""url"":""https://www.serebii.net/pokearth/galar/insularsea.shtml""}",1
+720093,location_link,[1809],*,7144,"{""confirms"":""Insular Sea"",""via"":""same name and region""}",1
+720094,location_link,[1810],*,7142,"{""confirms"":""Mer Isol'Îlots"",""via"":""langlink""}",1
+720095,location_link,[1810],*,7143,"{""confirms"":""Mer Isol'Îlots"",""via"":""same name and region""}",1
+720096,location_link,[1810],*,7144,"{""status"":200,""title"":""Mer Isol'Îlots"",""url"":""https://www.pokepedia.fr/Mer_Isol'%C3%8Elots""}",1
+720097,location_link,[1811],*,7145,"{""status"":200,""title"":""Jubilife Village"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jubilife_Village""}",1
+720098,location_link,[1811],*,7146,"{""confirms"":""Jubilife Village"",""via"":""same name and region""}",1
+720099,location_link,[1811],*,7147,"{""confirms"":""Jubilife Village"",""via"":""langlink""}",1
+720100,location_link,[1812],*,7145,"{""confirms"":""Jubilife Village"",""via"":""same name and region""}",1
+720101,location_link,[1812],*,7146,"{""status"":200,""title"":""Jubilife Village"",""url"":""https://www.serebii.net/pokearth/hisui/jubilifevillage.shtml""}",1
+720102,location_link,[1812],*,7147,"{""confirms"":""Jubilife Village"",""via"":""same name and region""}",1
+720103,location_link,[1813],*,7145,"{""confirms"":""Rusti-Cité"",""via"":""langlink""}",1
+720104,location_link,[1813],*,7146,"{""confirms"":""Rusti-Cité"",""via"":""same name and region""}",1
+720105,location_link,[1813],*,7147,"{""status"":200,""title"":""Rusti-Cité"",""url"":""https://www.pokepedia.fr/Rusti-Cit%C3%A9""}",1
+720106,location_link,[1814],*,5470,"{""status"":200,""title"":""Lake Acuity"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lake_Acuity""}",1
+720107,location_link,[1814],*,5471,"{""confirms"":""Lake Acuity"",""via"":""same name and region""}",1
+720108,location_link,[1814],*,5472,"{""confirms"":""Lake Acuity"",""via"":""langlink""}",1
+720109,location_link,[1815],*,5470,"{""confirms"":""Lake Acuity"",""via"":""same name and region""}",1
+720110,location_link,[1815],*,5471,"{""status"":200,""title"":""Lake Acuity"",""url"":""https://www.serebii.net/pokearth/sinnoh/lakeacuity.shtml""}",1
+720111,location_link,[1815],*,5472,"{""confirms"":""Lake Acuity"",""via"":""same name and region""}",1
+720112,location_link,[1816],*,5470,"{""confirms"":""Lac Savoir"",""via"":""langlink""}",1
+720113,location_link,[1816],*,5471,"{""confirms"":""Lac Savoir"",""via"":""same name and region""}",1
+720114,location_link,[1816],*,5472,"{""status"":200,""title"":""Lac Savoir"",""url"":""https://www.pokepedia.fr/Lac_Savoir""}",1
+720115,location_link,[1817],*,7148,"{""status"":200,""title"":""Lake of Outrage"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lake_of_Outrage""}",1
+720116,location_link,[1817],*,7149,"{""confirms"":""Lake of Outrage"",""via"":""same name and region""}",1
+720117,location_link,[1817],*,7150,"{""confirms"":""Lake of Outrage"",""via"":""langlink""}",1
+720118,location_link,[1818],*,7148,"{""confirms"":""Lake of Outrage"",""via"":""same name and region""}",1
+720119,location_link,[1818],*,7149,"{""status"":200,""title"":""Lake of Outrage"",""url"":""https://www.serebii.net/pokearth/galar/lakeofoutrage.shtml""}",1
+720120,location_link,[1818],*,7150,"{""confirms"":""Lake of Outrage"",""via"":""same name and region""}",1
+720121,location_link,[1819],*,7148,"{""confirms"":""Lac Ouragan"",""via"":""langlink""}",1
+720122,location_link,[1819],*,7149,"{""confirms"":""Lac Ouragan"",""via"":""same name and region""}",1
+720123,location_link,[1819],*,7150,"{""status"":200,""title"":""Lac Ouragan"",""url"":""https://www.pokepedia.fr/Lac_Ouragan""}",1
+720124,location_link,[1820],*,5918,"{""status"":200,""title"":""Lake Valor"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lake_Valor""}",1
+720125,location_link,[1820],*,5919,"{""confirms"":""Lake Valor"",""via"":""same name and region""}",1
+720126,location_link,[1820],*,5920,"{""confirms"":""Lake Valor"",""via"":""langlink""}",1
+720127,location_link,[1821],*,5918,"{""confirms"":""Lake Valor"",""via"":""same name and region""}",1
+720128,location_link,[1821],*,5919,"{""status"":200,""title"":""Lake Valor"",""url"":""https://www.serebii.net/pokearth/sinnoh/lakevalor.shtml""}",1
+720129,location_link,[1821],*,5920,"{""confirms"":""Lake Valor"",""via"":""same name and region""}",1
+720130,location_link,[1822],*,5918,"{""confirms"":""Lac Courage"",""via"":""langlink""}",1
+720131,location_link,[1822],*,5919,"{""confirms"":""Lac Courage"",""via"":""same name and region""}",1
+720132,location_link,[1822],*,5920,"{""status"":200,""title"":""Lac Courage"",""url"":""https://www.pokepedia.fr/Lac_Courage""}",1
+720133,location_link,[1823],*,7151,"{""status"":200,""title"":""Lakeside Cave"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lakeside_Cave""}",1
+720134,location_link,[1823],*,7152,"{""confirms"":""Lakeside Cave"",""via"":""same name and region""}",1
+720135,location_link,[1823],*,7153,"{""confirms"":""Lakeside Cave"",""via"":""langlink""}",1
+720136,location_link,[1824],*,7151,"{""confirms"":""Lakeside Cave"",""via"":""same name and region""}",1
+720137,location_link,[1824],*,7152,"{""status"":200,""title"":""Lakeside Cave"",""url"":""https://www.serebii.net/pokearth/galar/lakesidecave.shtml""}",1
+720138,location_link,[1824],*,7153,"{""confirms"":""Lakeside Cave"",""via"":""same name and region""}",1
+720139,location_link,[1825],*,7151,"{""confirms"":""Grotte du Lac"",""via"":""langlink""}",1
+720140,location_link,[1825],*,7152,"{""confirms"":""Grotte du Lac"",""via"":""same name and region""}",1
+720141,location_link,[1825],*,7153,"{""status"":200,""title"":""Grotte du Lac"",""url"":""https://www.pokepedia.fr/Grotte_du_Lac""}",1
+720142,location_link,[1826],*,6980,"{""confirms"":""Lava Dome Sanctum"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720143,location_link,[1826],*,7154,"{""status"":200,""title"":""Lava Dome Sanctum"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lava_Dome_Sanctum""}",1
+720144,location_link,[1826],*,7155,"{""confirms"":""Lava Dome Sanctum"",""via"":""same name and region""}",1
+720145,location_link,[1827],*,7154,"{""confirms"":""Lava Dome Sanctum"",""via"":""same name and region""}",1
+720146,location_link,[1827],*,7155,"{""status"":200,""title"":""Lava Dome Sanctum"",""url"":""https://www.serebii.net/pokearth/hisui/lavadomesanctum.shtml""}",1
+720147,location_link,[1828],*,6980,"{""status"":200,""title"":""Côte Lazuli"",""url"":""https://www.pokepedia.fr/C%C3%B4te_Lazuli""}",1
+720148,location_link,[1828],*,7154,"{""confirms"":""Côte Lazuli"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720149,location_link,[1829],*,6948,"{""confirms"":""Lonely Spring"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720150,location_link,[1829],*,7156,"{""status"":200,""title"":""Lonely Spring"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lonely_Spring""}",1
+720151,location_link,[1829],*,7157,"{""confirms"":""Lonely Spring"",""via"":""same name and region""}",1
+720152,location_link,[1830],*,7156,"{""confirms"":""Lonely Spring"",""via"":""same name and region""}",1
+720153,location_link,[1830],*,7157,"{""status"":200,""title"":""Lonely Spring"",""url"":""https://www.serebii.net/pokearth/hisui/lonelyspring.shtml""}",1
+720154,location_link,[1831],*,6948,"{""status"":200,""title"":""Contrefort Couronné"",""url"":""https://www.pokepedia.fr/Contrefort_Couronn%C3%A9""}",1
+720155,location_link,[1831],*,7156,"{""confirms"":""Contrefort Couronné"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720156,location_link,[1832],*,7158,"{""status"":200,""title"":""Loop Lagoon"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Loop_Lagoon""}",1
+720157,location_link,[1832],*,7159,"{""confirms"":""Loop Lagoon"",""via"":""same name and region""}",1
+720158,location_link,[1832],*,7160,"{""confirms"":""Loop Lagoon"",""via"":""langlink""}",1
+720159,location_link,[1833],*,7158,"{""confirms"":""Loop Lagoon"",""via"":""same name and region""}",1
+720160,location_link,[1833],*,7159,"{""status"":200,""title"":""Loop Lagoon"",""url"":""https://www.serebii.net/pokearth/galar/looplagoon.shtml""}",1
+720161,location_link,[1833],*,7160,"{""confirms"":""Loop Lagoon"",""via"":""same name and region""}",1
+720162,location_link,[1834],*,7158,"{""confirms"":""Lagune Circulaire"",""via"":""langlink""}",1
+720163,location_link,[1834],*,7159,"{""confirms"":""Lagune Circulaire"",""via"":""same name and region""}",1
+720164,location_link,[1834],*,7160,"{""status"":200,""title"":""Lagune Circulaire"",""url"":""https://www.pokepedia.fr/Lagune_Circulaire""}",1
+720165,location_link,[1835],*,6980,"{""confirms"":""Lunker's Lair"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720166,location_link,[1835],*,7161,"{""status"":200,""title"":""Lunker's Lair"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lunker's_Lair""}",1
+720167,location_link,[1835],*,7162,"{""confirms"":""Lunker's Lair"",""via"":""same name and region""}",1
+720168,location_link,[1836],*,7161,"{""confirms"":""Lunker's Lair"",""via"":""same name and region""}",1
+720169,location_link,[1836],*,7162,"{""status"":200,""title"":""Lunker's Lair"",""url"":""https://www.serebii.net/pokearth/hisui/lunker'slair.shtml""}",1
+720170,location_link,[1837],*,6980,"{""status"":200,""title"":""Côte Lazuli"",""url"":""https://www.pokepedia.fr/C%C3%B4te_Lazuli""}",1
+720171,location_link,[1837],*,7161,"{""confirms"":""Côte Lazuli"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720172,location_link,[1838],*,7163,"{""status"":200,""title"":""Master Dojo"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Master_Dojo""}",1
+720173,location_link,[1838],*,7164,"{""confirms"":""Master Dojo"",""via"":""same name and region""}",1
+720174,location_link,[1838],*,7165,"{""confirms"":""Master Dojo"",""via"":""langlink""}",1
+720175,location_link,[1839],*,7163,"{""confirms"":""Master Dojo"",""via"":""same name and region""}",1
+720176,location_link,[1839],*,7164,"{""status"":200,""title"":""Master Dojo"",""url"":""https://www.serebii.net/pokearth/galar/masterdojo.shtml""}",1
+720177,location_link,[1839],*,7165,"{""confirms"":""Master Dojo"",""via"":""same name and region""}",1
+720178,location_link,[1840],*,7163,"{""confirms"":""Dojo de la Maîtrise"",""via"":""langlink""}",1
+720179,location_link,[1840],*,7164,"{""confirms"":""Dojo de la Maîtrise"",""via"":""same name and region""}",1
+720180,location_link,[1840],*,7165,"{""status"":200,""title"":""Dojo de la Maîtrise"",""url"":""https://www.pokepedia.fr/Dojo_de_la_Ma%C3%AEtrise""}",1
+720181,location_link,[1841],*,7166,"{""status"":200,""title"":""Max Lair"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Max_Lair""}",1
+720182,location_link,[1841],*,7167,"{""confirms"":""Max Lair"",""via"":""same name and region""}",1
+720183,location_link,[1841],*,7168,"{""confirms"":""Max Lair"",""via"":""langlink""}",1
+720184,location_link,[1842],*,7166,"{""confirms"":""Max Lair"",""via"":""same name and region""}",1
+720185,location_link,[1842],*,7167,"{""status"":200,""title"":""Max Lair"",""url"":""https://www.serebii.net/pokearth/galar/maxlair.shtml""}",1
+720186,location_link,[1842],*,7168,"{""confirms"":""Max Lair"",""via"":""same name and region""}",1
+720187,location_link,[1843],*,7166,"{""confirms"":""Grand Antre Dynamax"",""via"":""langlink""}",1
+720188,location_link,[1843],*,7167,"{""confirms"":""Grand Antre Dynamax"",""via"":""same name and region""}",1
+720189,location_link,[1843],*,7168,"{""status"":200,""title"":""Grand Antre Dynamax"",""url"":""https://www.pokepedia.fr/Grand_Antre_Dynamax""}",1
+720190,location_link,[1844],*,7169,"{""status"":200,""title"":""Moonview Arena"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Moonview_Arena""}",1
+720191,location_link,[1844],*,7170,"{""confirms"":""Moonview Arena"",""via"":""same name and region""}",1
+720192,location_link,[1844],*,7171,"{""confirms"":""Moonview Arena"",""via"":""langlink""}",1
+720193,location_link,[1845],*,7169,"{""confirms"":""Moonview Arena"",""via"":""same name and region""}",1
+720194,location_link,[1845],*,7170,"{""status"":200,""title"":""Moonview Arena"",""url"":""https://www.serebii.net/pokearth/hisui/moonviewarena.shtml""}",1
+720195,location_link,[1845],*,7171,"{""confirms"":""Moonview Arena"",""via"":""same name and region""}",1
+720196,location_link,[1846],*,7169,"{""confirms"":""Arène de la Lune"",""via"":""langlink""}",1
+720197,location_link,[1846],*,7170,"{""confirms"":""Arène de la Lune"",""via"":""same name and region""}",1
+720198,location_link,[1846],*,7171,"{""status"":200,""title"":""Arène de la Lune"",""url"":""https://www.pokepedia.fr/Ar%C3%A8ne_de_la_Lune""}",1
+720199,location_link,[1847],*,7172,"{""status"":200,""title"":""Motostoke"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Motostoke""}",1
+720200,location_link,[1847],*,7173,"{""confirms"":""Motostoke"",""via"":""same name and region""}",1
+720201,location_link,[1847],*,7174,"{""confirms"":""Motostoke"",""via"":""langlink""}",1
+720202,location_link,[1848],*,7172,"{""confirms"":""Motostoke"",""via"":""same name and region""}",1
+720203,location_link,[1848],*,7173,"{""status"":200,""title"":""Motostoke"",""url"":""https://www.serebii.net/pokearth/galar/motostoke.shtml""}",1
+720204,location_link,[1848],*,7174,"{""confirms"":""Motostoke"",""via"":""same name and region""}",1
+720205,location_link,[1849],*,7172,"{""confirms"":""Motorby"",""via"":""langlink""}",1
+720206,location_link,[1849],*,7173,"{""confirms"":""Motorby"",""via"":""same name and region""}",1
+720207,location_link,[1849],*,7174,"{""status"":200,""title"":""Motorby"",""url"":""https://www.pokepedia.fr/Motorby""}",1
+720208,location_link,[1850],*,7175,"{""status"":200,""title"":""Motostoke Outskirts"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Motostoke_Outskirts""}",1
+720209,location_link,[1850],*,7176,"{""confirms"":""Motostoke Outskirts"",""via"":""same name and region""}",1
+720210,location_link,[1850],*,7177,"{""confirms"":""Motostoke Outskirts"",""via"":""langlink""}",1
+720211,location_link,[1851],*,7175,"{""confirms"":""Motostoke Outskirts"",""via"":""same name and region""}",1
+720212,location_link,[1851],*,7176,"{""status"":200,""title"":""Motostoke Outskirts"",""url"":""https://www.serebii.net/pokearth/galar/motostokeoutskirts.shtml""}",1
+720213,location_link,[1851],*,7177,"{""confirms"":""Motostoke Outskirts"",""via"":""same name and region""}",1
+720214,location_link,[1852],*,7175,"{""confirms"":""Abords de Motorby"",""via"":""langlink""}",1
+720215,location_link,[1852],*,7176,"{""confirms"":""Abords de Motorby"",""via"":""same name and region""}",1
+720216,location_link,[1852],*,7177,"{""status"":200,""title"":""Abords de Motorby"",""url"":""https://www.pokepedia.fr/Abords_de_Motorby""}",1
+720217,location_link,[1853],*,7178,"{""status"":200,""title"":""Motostoke Riverbank"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Motostoke_Riverbank""}",1
+720218,location_link,[1853],*,7179,"{""confirms"":""Motostoke Riverbank"",""via"":""same name and region""}",1
+720219,location_link,[1853],*,7180,"{""confirms"":""Motostoke Riverbank"",""via"":""langlink""}",1
+720220,location_link,[1854],*,7178,"{""confirms"":""Motostoke Riverbank"",""via"":""same name and region""}",1
+720221,location_link,[1854],*,7179,"{""status"":200,""title"":""Motostoke Riverbank"",""url"":""https://www.serebii.net/pokearth/galar/motostokeriverbank.shtml""}",1
+720222,location_link,[1854],*,7180,"{""confirms"":""Motostoke Riverbank"",""via"":""same name and region""}",1
+720223,location_link,[1855],*,7178,"{""confirms"":""Berges de Motorby"",""via"":""langlink""}",1
+720224,location_link,[1855],*,7179,"{""confirms"":""Berges de Motorby"",""via"":""same name and region""}",1
+720225,location_link,[1855],*,7180,"{""status"":200,""title"":""Berges de Motorby"",""url"":""https://www.pokepedia.fr/Berges_de_Motorby""}",1
+720226,location_link,[1856],*,7181,"{""status"":200,""title"":""Motostoke Stadium"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Motostoke_Stadium""}",1
+720227,location_link,[1856],*,7182,"{""confirms"":""Motostoke Stadium"",""via"":""langlink""}",1
+720228,location_link,[1857],*,7181,"{""confirms"":""Stade de Motorby"",""via"":""langlink""}",1
+720229,location_link,[1857],*,7182,"{""status"":200,""title"":""Stade de Motorby"",""url"":""https://www.pokepedia.fr/Stade_de_Motorby""}",1
+720230,location_link,[1858],*,7017,"{""confirms"":""Nature's Pantry"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720231,location_link,[1858],*,7183,"{""status"":200,""title"":""Nature's Pantry"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Nature's_Pantry""}",1
+720232,location_link,[1858],*,7184,"{""confirms"":""Nature's Pantry"",""via"":""same name and region""}",1
+720233,location_link,[1859],*,7183,"{""confirms"":""Nature's Pantry"",""via"":""same name and region""}",1
+720234,location_link,[1859],*,7184,"{""status"":200,""title"":""Nature's Pantry"",""url"":""https://www.serebii.net/pokearth/hisui/nature'spantry.shtml""}",1
+720235,location_link,[1860],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+720236,location_link,[1860],*,7183,"{""confirms"":""Plaines Obsidiennes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720237,location_link,[1861],*,7185,"{""status"":200,""title"":""North Lake Miloch"",""url"":""https://bulbapedia.bulbagarden.net/wiki/North_Lake_Miloch""}",1
+720238,location_link,[1861],*,7186,"{""confirms"":""North Lake Miloch"",""via"":""same name and region""}",1
+720239,location_link,[1861],*,7187,"{""confirms"":""North Lake Miloch"",""via"":""langlink""}",1
+720240,location_link,[1862],*,7185,"{""confirms"":""North Lake Miloch"",""via"":""same name and region""}",1
+720241,location_link,[1862],*,7186,"{""status"":200,""title"":""North Lake Miloch"",""url"":""https://www.serebii.net/pokearth/galar/northlakemiloch.shtml""}",1
+720242,location_link,[1862],*,7187,"{""confirms"":""North Lake Miloch"",""via"":""same name and region""}",1
+720243,location_link,[1863],*,7185,"{""confirms"":""Lac Milobellus Nord"",""via"":""langlink""}",1
+720244,location_link,[1863],*,7186,"{""confirms"":""Lac Milobellus Nord"",""via"":""same name and region""}",1
+720245,location_link,[1863],*,7187,"{""status"":200,""title"":""Lac Milobellus Nord"",""url"":""https://www.pokepedia.fr/Lac_Milobellus_Nord""}",1
+720246,location_link,[1864],*,7017,"{""confirms"":""Obsidian Falls"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720247,location_link,[1864],*,7188,"{""status"":200,""title"":""Obsidian Falls"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Obsidian_Falls""}",1
+720248,location_link,[1864],*,7189,"{""confirms"":""Obsidian Falls"",""via"":""same name and region""}",1
+720249,location_link,[1865],*,7188,"{""confirms"":""Obsidian Falls"",""via"":""same name and region""}",1
+720250,location_link,[1865],*,7189,"{""status"":200,""title"":""Obsidian Falls"",""url"":""https://www.serebii.net/pokearth/hisui/obsidianfalls.shtml""}",1
+720251,location_link,[1866],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+720252,location_link,[1866],*,7188,"{""confirms"":""Plaines Obsidiennes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720253,location_link,[1867],*,7017,"{""confirms"":""Obsidian Fieldlands"",""via"":""langlink""}",1
+720254,location_link,[1867],*,7190,"{""status"":200,""title"":""Obsidian Fieldlands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Obsidian_Fieldlands""}",1
+720255,location_link,[1867],*,7191,"{""confirms"":""Obsidian Fieldlands"",""via"":""same name and region""}",1
+720256,location_link,[1868],*,7017,"{""confirms"":""Obsidian Fieldlands"",""via"":""same name and region""}",1
+720257,location_link,[1868],*,7190,"{""confirms"":""Obsidian Fieldlands"",""via"":""same name and region""}",1
+720258,location_link,[1868],*,7191,"{""status"":200,""title"":""Obsidian Fieldlands"",""url"":""https://www.serebii.net/pokearth/hisui/obsidianfieldlands.shtml""}",1
+720259,location_link,[1869],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+720260,location_link,[1869],*,7190,"{""confirms"":""Plaines Obsidiennes"",""via"":""langlink""}",1
+720261,location_link,[1869],*,7191,"{""confirms"":""Plaines Obsidiennes"",""via"":""same name and region""}",1
+720262,location_link,[1870],*,7192,"{""status"":200,""title"":""Old Cemetery"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Old_Cemetery""}",1
+720263,location_link,[1870],*,7193,"{""confirms"":""Old Cemetery"",""via"":""same name and region""}",1
+720264,location_link,[1870],*,7194,"{""confirms"":""Old Cemetery"",""via"":""langlink""}",1
+720265,location_link,[1871],*,7192,"{""confirms"":""Old Cemetery"",""via"":""same name and region""}",1
+720266,location_link,[1871],*,7193,"{""status"":200,""title"":""Old Cemetery"",""url"":""https://www.serebii.net/pokearth/galar/oldcemetery.shtml""}",1
+720267,location_link,[1871],*,7194,"{""confirms"":""Old Cemetery"",""via"":""same name and region""}",1
+720268,location_link,[1872],*,7192,"{""confirms"":""Cimetière Ancien"",""via"":""langlink""}",1
+720269,location_link,[1872],*,7193,"{""confirms"":""Cimetière Ancien"",""via"":""same name and region""}",1
+720270,location_link,[1872],*,7194,"{""status"":200,""title"":""Cimetière Ancien"",""url"":""https://www.pokepedia.fr/Cimeti%C3%A8re_Ancien""}",1
+720271,location_link,[1873],*,7195,"{""status"":200,""title"":""Path to the Peak"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Path_to_the_Peak""}",1
+720272,location_link,[1873],*,7196,"{""confirms"":""Path to the Peak"",""via"":""same name and region""}",1
+720273,location_link,[1873],*,7197,"{""confirms"":""Path to the Peak"",""via"":""langlink""}",1
+720274,location_link,[1874],*,7195,"{""confirms"":""Path to the Peak"",""via"":""same name and region""}",1
+720275,location_link,[1874],*,7196,"{""status"":200,""title"":""Path to the Peak"",""url"":""https://www.serebii.net/pokearth/galar/pathtothepeak.shtml""}",1
+720276,location_link,[1874],*,7197,"{""confirms"":""Path to the Peak"",""via"":""same name and region""}",1
+720277,location_link,[1875],*,7195,"{""confirms"":""Sentier Blanche-Cime"",""via"":""langlink""}",1
+720278,location_link,[1875],*,7196,"{""confirms"":""Sentier Blanche-Cime"",""via"":""same name and region""}",1
+720279,location_link,[1875],*,7197,"{""status"":200,""title"":""Sentier Blanche-Cime"",""url"":""https://www.pokepedia.fr/Sentier_Blanche-Cime""}",1
+720280,location_link,[1876],*,7198,"{""status"":200,""title"":""Postwick"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Postwick""}",1
+720281,location_link,[1876],*,7199,"{""confirms"":""Postwick"",""via"":""same name and region""}",1
+720282,location_link,[1876],*,7200,"{""confirms"":""Postwick"",""via"":""langlink""}",1
+720283,location_link,[1877],*,7198,"{""confirms"":""Postwick"",""via"":""same name and region""}",1
+720284,location_link,[1877],*,7199,"{""status"":200,""title"":""Postwick"",""url"":""https://www.serebii.net/pokearth/galar/postwick.shtml""}",1
+720285,location_link,[1877],*,7200,"{""confirms"":""Postwick"",""via"":""same name and region""}",1
+720286,location_link,[1878],*,7198,"{""confirms"":""Paddoxton"",""via"":""langlink""}",1
+720287,location_link,[1878],*,7199,"{""confirms"":""Paddoxton"",""via"":""same name and region""}",1
+720288,location_link,[1878],*,7200,"{""status"":200,""title"":""Paddoxton"",""url"":""https://www.pokepedia.fr/Paddoxton""}",1
+720289,location_link,[1879],*,7201,"{""status"":200,""title"":""Potbottom Desert"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Potbottom_Desert""}",1
+720290,location_link,[1879],*,7202,"{""confirms"":""Potbottom Desert"",""via"":""same name and region""}",1
+720291,location_link,[1879],*,7203,"{""confirms"":""Potbottom Desert"",""via"":""langlink""}",1
+720292,location_link,[1880],*,7201,"{""confirms"":""Potbottom Desert"",""via"":""same name and region""}",1
+720293,location_link,[1880],*,7202,"{""status"":200,""title"":""Potbottom Desert"",""url"":""https://www.serebii.net/pokearth/galar/potbottomdesert.shtml""}",1
+720294,location_link,[1880],*,7203,"{""confirms"":""Potbottom Desert"",""via"":""same name and region""}",1
+720295,location_link,[1881],*,7201,"{""confirms"":""Sables de Kudsac"",""via"":""langlink""}",1
+720296,location_link,[1881],*,7202,"{""confirms"":""Sables de Kudsac"",""via"":""same name and region""}",1
+720297,location_link,[1881],*,7203,"{""status"":200,""title"":""Sables de Kudsac"",""url"":""https://www.pokepedia.fr/Sables_de_Kudsac""}",1
+720298,location_link,[1882],*,7017,"{""confirms"":""Ramanas Island"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720299,location_link,[1882],*,7204,"{""status"":200,""title"":""Ramanas Island"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ramanas_Island""}",1
+720300,location_link,[1882],*,7205,"{""confirms"":""Ramanas Island"",""via"":""same name and region""}",1
+720301,location_link,[1883],*,7204,"{""confirms"":""Ramanas Island"",""via"":""same name and region""}",1
+720302,location_link,[1883],*,7205,"{""status"":200,""title"":""Ramanas Island"",""url"":""https://www.serebii.net/pokearth/hisui/ramanasisland.shtml""}",1
+720303,location_link,[1884],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+720304,location_link,[1884],*,7204,"{""confirms"":""Plaines Obsidiennes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720305,location_link,[1885],*,7206,"{""status"":200,""title"":""Ramanas Park"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ramanas_Park""}",1
+720306,location_link,[1885],*,7207,"{""confirms"":""Ramanas Park"",""via"":""same name and region""}",1
+720307,location_link,[1885],*,7208,"{""confirms"":""Ramanas Park"",""via"":""langlink""}",1
+720308,location_link,[1886],*,7206,"{""confirms"":""Ramanas Park"",""via"":""same name and region""}",1
+720309,location_link,[1886],*,7207,"{""status"":200,""title"":""Ramanas Park"",""url"":""https://www.serebii.net/pokearth/sinnoh/ramanaspark.shtml""}",1
+720310,location_link,[1886],*,7208,"{""confirms"":""Ramanas Park"",""via"":""same name and region""}",1
+720311,location_link,[1887],*,7206,"{""confirms"":""Parc Rosa Rugosa"",""via"":""langlink""}",1
+720312,location_link,[1887],*,7207,"{""confirms"":""Parc Rosa Rugosa"",""via"":""same name and region""}",1
+720313,location_link,[1887],*,7208,"{""status"":200,""title"":""Parc Rosa Rugosa"",""url"":""https://www.pokepedia.fr/Parc_Rosa_Rugosa""}",1
+720314,location_link,[1888],*,7206,"{""status"":200,""title"":""Ramanas Park"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ramanas_Park""}",1
+720315,location_link,[1888],*,7207,"{""confirms"":""Ramanas Park"",""via"":""same name and region""}",1
+720316,location_link,[1888],*,7208,"{""confirms"":""Ramanas Park"",""via"":""langlink""}",1
+720317,location_link,[1889],*,7206,"{""confirms"":""Ramanas Park"",""via"":""same name and region""}",1
+720318,location_link,[1889],*,7207,"{""status"":200,""title"":""Ramanas Park"",""url"":""https://www.serebii.net/pokearth/sinnoh/ramanaspark.shtml""}",1
+720319,location_link,[1889],*,7208,"{""confirms"":""Ramanas Park"",""via"":""same name and region""}",1
+720320,location_link,[1890],*,7206,"{""confirms"":""Parc Rosa Rugosa"",""via"":""langlink""}",1
+720321,location_link,[1890],*,7207,"{""confirms"":""Parc Rosa Rugosa"",""via"":""same name and region""}",1
+720322,location_link,[1890],*,7208,"{""status"":200,""title"":""Parc Rosa Rugosa"",""url"":""https://www.pokepedia.fr/Parc_Rosa_Rugosa""}",1
+720323,location_link,[1891],*,7209,"{""status"":200,""title"":""Roaring-Sea Caves"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Roaring-Sea_Caves""}",1
+720324,location_link,[1891],*,7210,"{""confirms"":""Roaring-Sea Caves"",""via"":""same name and region""}",1
+720325,location_link,[1891],*,7211,"{""confirms"":""Roaring-Sea Caves"",""via"":""langlink""}",1
+720326,location_link,[1892],*,7209,"{""confirms"":""Roaring-Sea Caves"",""via"":""same name and region""}",1
+720327,location_link,[1892],*,7210,"{""status"":200,""title"":""Roaring-Sea Caves"",""url"":""https://www.serebii.net/pokearth/galar/roaring-seacaves.shtml""}",1
+720328,location_link,[1892],*,7211,"{""confirms"":""Roaring-Sea Caves"",""via"":""same name and region""}",1
+720329,location_link,[1893],*,7209,"{""confirms"":""Cavernes Gronde-Mer"",""via"":""langlink""}",1
+720330,location_link,[1893],*,7210,"{""confirms"":""Cavernes Gronde-Mer"",""via"":""same name and region""}",1
+720331,location_link,[1893],*,7211,"{""status"":200,""title"":""Cavernes Gronde-Mer"",""url"":""https://www.pokepedia.fr/Cavernes_Gronde-Mer""}",1
+720332,location_link,[1894],*,7212,"{""status"":200,""title"":""Rolling Fields"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rolling_Fields""}",1
+720333,location_link,[1894],*,7213,"{""confirms"":""Rolling Fields"",""via"":""same name and region""}",1
+720334,location_link,[1894],*,7214,"{""confirms"":""Rolling Fields"",""via"":""langlink""}",1
+720335,location_link,[1895],*,7212,"{""confirms"":""Rolling Fields"",""via"":""same name and region""}",1
+720336,location_link,[1895],*,7213,"{""status"":200,""title"":""Rolling Fields"",""url"":""https://www.serebii.net/pokearth/galar/rollingfields.shtml""}",1
+720337,location_link,[1895],*,7214,"{""confirms"":""Rolling Fields"",""via"":""same name and region""}",1
+720338,location_link,[1896],*,7212,"{""confirms"":""Plaine Verdoyante"",""via"":""langlink""}",1
+720339,location_link,[1896],*,7213,"{""confirms"":""Plaine Verdoyante"",""via"":""same name and region""}",1
+720340,location_link,[1896],*,7214,"{""status"":200,""title"":""Plaine Verdoyante"",""url"":""https://www.pokepedia.fr/Plaine_Verdoyante""}",1
+720341,location_link,[1897],*,6980,"{""confirms"":""Sand's Reach"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720342,location_link,[1897],*,7215,"{""status"":200,""title"":""Sand's Reach"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Sand's_Reach""}",1
+720343,location_link,[1897],*,7216,"{""confirms"":""Sand's Reach"",""via"":""same name and region""}",1
+720344,location_link,[1898],*,7215,"{""confirms"":""Sand's Reach"",""via"":""same name and region""}",1
+720345,location_link,[1898],*,7216,"{""status"":200,""title"":""Sand's Reach"",""url"":""https://www.serebii.net/pokearth/hisui/sand'sreach.shtml""}",1
+720346,location_link,[1899],*,6980,"{""status"":200,""title"":""Côte Lazuli"",""url"":""https://www.pokepedia.fr/C%C3%B4te_Lazuli""}",1
+720347,location_link,[1899],*,7215,"{""confirms"":""Côte Lazuli"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720348,location_link,[1900],*,6961,"{""confirms"":""Scarlet Bog"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720349,location_link,[1900],*,7217,"{""status"":200,""title"":""Scarlet Bog"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Scarlet_Bog""}",1
+720350,location_link,[1900],*,7218,"{""confirms"":""Scarlet Bog"",""via"":""same name and region""}",1
+720351,location_link,[1901],*,7217,"{""confirms"":""Scarlet Bog"",""via"":""same name and region""}",1
+720352,location_link,[1901],*,7218,"{""status"":200,""title"":""Scarlet Bog"",""url"":""https://www.serebii.net/pokearth/hisui/scarletbog.shtml""}",1
+720353,location_link,[1902],*,6961,"{""status"":200,""title"":""Marais Carmin"",""url"":""https://www.pokepedia.fr/Marais_Carmin""}",1
+720354,location_link,[1902],*,7217,"{""confirms"":""Marais Carmin"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720355,location_link,[1903],*,6980,"{""confirms"":""Seaside Hollow"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720356,location_link,[1903],*,7219,"{""status"":200,""title"":""Seaside Hollow"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Seaside_Hollow""}",1
+720357,location_link,[1903],*,7220,"{""confirms"":""Seaside Hollow"",""via"":""same name and region""}",1
+720358,location_link,[1904],*,7219,"{""confirms"":""Seaside Hollow"",""via"":""same name and region""}",1
+720359,location_link,[1904],*,7220,"{""status"":200,""title"":""Seaside Hollow"",""url"":""https://www.serebii.net/pokearth/hisui/seasidehollow.shtml""}",1
+720360,location_link,[1905],*,6980,"{""status"":200,""title"":""Côte Lazuli"",""url"":""https://www.pokepedia.fr/C%C3%B4te_Lazuli""}",1
+720361,location_link,[1905],*,7219,"{""confirms"":""Côte Lazuli"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720362,location_link,[1906],*,6961,"{""confirms"":""Shrouded Ruins"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720363,location_link,[1906],*,7221,"{""status"":200,""title"":""Shrouded Ruins"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Shrouded_Ruins""}",1
+720364,location_link,[1906],*,7222,"{""confirms"":""Shrouded Ruins"",""via"":""same name and region""}",1
+720365,location_link,[1907],*,7221,"{""confirms"":""Shrouded Ruins"",""via"":""same name and region""}",1
+720366,location_link,[1907],*,7222,"{""status"":200,""title"":""Shrouded Ruins"",""url"":""https://www.serebii.net/pokearth/hisui/shroudedruins.shtml""}",1
+720367,location_link,[1908],*,6961,"{""status"":200,""title"":""Marais Carmin"",""url"":""https://www.pokepedia.fr/Marais_Carmin""}",1
+720368,location_link,[1908],*,7221,"{""confirms"":""Marais Carmin"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720369,location_link,[1909],*,7223,"{""status"":200,""title"":""Slippery Slope"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Slippery_Slope""}",1
+720370,location_link,[1909],*,7224,"{""confirms"":""Slippery Slope"",""via"":""same name and region""}",1
+720371,location_link,[1909],*,7225,"{""confirms"":""Slippery Slope"",""via"":""langlink""}",1
+720372,location_link,[1910],*,7223,"{""confirms"":""Slippery Slope"",""via"":""same name and region""}",1
+720373,location_link,[1910],*,7224,"{""status"":200,""title"":""Slippery Slope"",""url"":""https://www.serebii.net/pokearth/galar/slipperyslope.shtml""}",1
+720374,location_link,[1910],*,7225,"{""confirms"":""Slippery Slope"",""via"":""same name and region""}",1
+720375,location_link,[1911],*,7223,"{""confirms"":""Plateau Beau-Gant"",""via"":""langlink""}",1
+720376,location_link,[1911],*,7224,"{""confirms"":""Plateau Beau-Gant"",""via"":""same name and region""}",1
+720377,location_link,[1911],*,7225,"{""status"":200,""title"":""Plateau Beau-Gant"",""url"":""https://www.pokepedia.fr/Plateau_Beau-Gant""}",1
+720378,location_link,[1912],*,6961,"{""confirms"":""Sludge Mound"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720379,location_link,[1912],*,7226,"{""status"":200,""title"":""Sludge Mound"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Sludge_Mound""}",1
+720380,location_link,[1912],*,7227,"{""confirms"":""Sludge Mound"",""via"":""same name and region""}",1
+720381,location_link,[1913],*,7226,"{""confirms"":""Sludge Mound"",""via"":""same name and region""}",1
+720382,location_link,[1913],*,7227,"{""status"":200,""title"":""Sludge Mound"",""url"":""https://www.serebii.net/pokearth/hisui/sludgemound.shtml""}",1
+720383,location_link,[1914],*,6961,"{""status"":200,""title"":""Marais Carmin"",""url"":""https://www.pokepedia.fr/Marais_Carmin""}",1
+720384,location_link,[1914],*,7226,"{""confirms"":""Marais Carmin"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720385,location_link,[1915],*,7228,"{""status"":200,""title"":""Slumbering Weald"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Slumbering_Weald""}",1
+720386,location_link,[1915],*,7229,"{""confirms"":""Slumbering Weald"",""via"":""same name and region""}",1
+720387,location_link,[1915],*,7230,"{""confirms"":""Slumbering Weald"",""via"":""langlink""}",1
+720388,location_link,[1916],*,7228,"{""confirms"":""Slumbering Weald"",""via"":""same name and region""}",1
+720389,location_link,[1916],*,7229,"{""status"":200,""title"":""Slumbering Weald"",""url"":""https://www.serebii.net/pokearth/galar/slumberingweald.shtml""}",1
+720390,location_link,[1916],*,7230,"{""confirms"":""Slumbering Weald"",""via"":""same name and region""}",1
+720391,location_link,[1917],*,7228,"{""confirms"":""Forêt de Sleepwood"",""via"":""langlink""}",1
+720392,location_link,[1917],*,7229,"{""confirms"":""Forêt de Sleepwood"",""via"":""same name and region""}",1
+720393,location_link,[1917],*,7230,"{""status"":200,""title"":""Forêt de Sleepwood"",""url"":""https://www.pokepedia.fr/For%C3%AAt_de_Sleepwood""}",1
+720394,location_link,[1918],*,6945,"{""confirms"":""Snowfall Hot Spring"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720395,location_link,[1918],*,7231,"{""status"":200,""title"":""Snowfall Hot Spring"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Snowfall_Hot_Spring""}",1
+720396,location_link,[1918],*,7232,"{""confirms"":""Snowfall Hot Spring"",""via"":""same name and region""}",1
+720397,location_link,[1919],*,7231,"{""confirms"":""Snowfall Hot Spring"",""via"":""same name and region""}",1
+720398,location_link,[1919],*,7232,"{""status"":200,""title"":""Snowfall Hot Spring"",""url"":""https://www.serebii.net/pokearth/hisui/snowfallhotspring.shtml""}",1
+720399,location_link,[1920],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+720400,location_link,[1920],*,7231,"{""confirms"":""Terres Immaculées"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720401,location_link,[1921],*,7233,"{""status"":200,""title"":""Snowslide Slope"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Snowslide_Slope""}",1
+720402,location_link,[1921],*,7234,"{""confirms"":""Snowslide Slope"",""via"":""same name and region""}",1
+720403,location_link,[1921],*,7235,"{""confirms"":""Snowslide Slope"",""via"":""langlink""}",1
+720404,location_link,[1922],*,7233,"{""confirms"":""Snowslide Slope"",""via"":""same name and region""}",1
+720405,location_link,[1922],*,7234,"{""status"":200,""title"":""Snowslide Slope"",""url"":""https://www.serebii.net/pokearth/galar/snowslideslope.shtml""}",1
+720406,location_link,[1922],*,7235,"{""confirms"":""Snowslide Slope"",""via"":""same name and region""}",1
+720407,location_link,[1923],*,7233,"{""confirms"":""Pente Enneigée"",""via"":""langlink""}",1
+720408,location_link,[1923],*,7234,"{""confirms"":""Pente Enneigée"",""via"":""same name and region""}",1
+720409,location_link,[1923],*,7235,"{""status"":200,""title"":""Pente Enneigée"",""url"":""https://www.pokepedia.fr/Pente_Enneig%C3%A9e""}",1
+720410,location_link,[1924],*,7236,"{""status"":200,""title"":""Soothing Wetlands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Soothing_Wetlands""}",1
+720411,location_link,[1924],*,7237,"{""confirms"":""Soothing Wetlands"",""via"":""same name and region""}",1
+720412,location_link,[1924],*,7238,"{""confirms"":""Soothing Wetlands"",""via"":""langlink""}",1
+720413,location_link,[1925],*,7236,"{""confirms"":""Soothing Wetlands"",""via"":""same name and region""}",1
+720414,location_link,[1925],*,7237,"{""status"":200,""title"":""Soothing Wetlands"",""url"":""https://www.serebii.net/pokearth/galar/soothingwetlands.shtml""}",1
+720415,location_link,[1925],*,7238,"{""confirms"":""Soothing Wetlands"",""via"":""same name and region""}",1
+720416,location_link,[1926],*,7236,"{""confirms"":""Lande Boldair"",""via"":""langlink""}",1
+720417,location_link,[1926],*,7237,"{""confirms"":""Lande Boldair"",""via"":""same name and region""}",1
+720418,location_link,[1926],*,7238,"{""status"":200,""title"":""Lande Boldair"",""url"":""https://www.pokepedia.fr/Lande_Boldair""}",1
+720419,location_link,[1927],*,7239,"{""status"":200,""title"":""South Lake Miloch"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Lake_Miloch""}",1
+720420,location_link,[1927],*,7240,"{""confirms"":""South Lake Miloch"",""via"":""same name and region""}",1
+720421,location_link,[1927],*,7241,"{""confirms"":""South Lake Miloch"",""via"":""langlink""}",1
+720422,location_link,[1928],*,7239,"{""confirms"":""South Lake Miloch"",""via"":""same name and region""}",1
+720423,location_link,[1928],*,7240,"{""status"":200,""title"":""South Lake Miloch"",""url"":""https://www.serebii.net/pokearth/galar/southlakemiloch.shtml""}",1
+720424,location_link,[1928],*,7241,"{""confirms"":""South Lake Miloch"",""via"":""same name and region""}",1
+720425,location_link,[1929],*,7239,"{""confirms"":""Lac Milobellus Sud"",""via"":""langlink""}",1
+720426,location_link,[1929],*,7240,"{""confirms"":""Lac Milobellus Sud"",""via"":""same name and region""}",1
+720427,location_link,[1929],*,7241,"{""status"":200,""title"":""Lac Milobellus Sud"",""url"":""https://www.pokepedia.fr/Lac_Milobellus_Sud""}",1
+720428,location_link,[1930],*,7242,"{""status"":200,""title"":""Split-Decision Ruins"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Split-Decision_Ruins""}",1
+720429,location_link,[1930],*,7243,"{""confirms"":""Split-Decision Ruins"",""via"":""same name and region""}",1
+720430,location_link,[1930],*,7244,"{""confirms"":""Split-Decision Ruins"",""via"":""langlink""}",1
+720431,location_link,[1931],*,7242,"{""confirms"":""Split-Decision Ruins"",""via"":""same name and region""}",1
+720432,location_link,[1931],*,7243,"{""status"":200,""title"":""Split-Decision Ruins"",""url"":""https://www.serebii.net/pokearth/galar/split-decisionruins.shtml""}",1
+720433,location_link,[1931],*,7244,"{""confirms"":""Split-Decision Ruins"",""via"":""same name and region""}",1
+720434,location_link,[1932],*,7242,"{""confirms"":""Ruines du Choix"",""via"":""langlink""}",1
+720435,location_link,[1932],*,7243,"{""confirms"":""Ruines du Choix"",""via"":""same name and region""}",1
+720436,location_link,[1932],*,7244,"{""status"":200,""title"":""Ruines du Choix"",""url"":""https://www.pokepedia.fr/Ruines_du_Choix""}",1
+720437,location_link,[1933],*,7245,"{""status"":200,""title"":""Stepping-Stone Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Stepping-Stone_Sea""}",1
+720438,location_link,[1933],*,7246,"{""confirms"":""Stepping-Stone Sea"",""via"":""same name and region""}",1
+720439,location_link,[1933],*,7247,"{""confirms"":""Stepping-Stone Sea"",""via"":""langlink""}",1
+720440,location_link,[1934],*,7245,"{""confirms"":""Stepping-Stone Sea"",""via"":""same name and region""}",1
+720441,location_link,[1934],*,7246,"{""status"":200,""title"":""Stepping-Stone Sea"",""url"":""https://www.serebii.net/pokearth/galar/stepping-stonesea.shtml""}",1
+720442,location_link,[1934],*,7247,"{""confirms"":""Stepping-Stone Sea"",""via"":""same name and region""}",1
+720443,location_link,[1935],*,7245,"{""confirms"":""Mer Align'Îlots"",""via"":""langlink""}",1
+720444,location_link,[1935],*,7246,"{""confirms"":""Mer Align'Îlots"",""via"":""same name and region""}",1
+720445,location_link,[1935],*,7247,"{""status"":200,""title"":""Mer Align'Îlots"",""url"":""https://www.pokepedia.fr/Mer_Align'%C3%8Elots""}",1
+720446,location_link,[1936],*,7248,"{""status"":200,""title"":""Stony Wilderness"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Stony_Wilderness""}",1
+720447,location_link,[1936],*,7249,"{""confirms"":""Stony Wilderness"",""via"":""same name and region""}",1
+720448,location_link,[1936],*,7250,"{""confirms"":""Stony Wilderness"",""via"":""langlink""}",1
+720449,location_link,[1937],*,7248,"{""confirms"":""Stony Wilderness"",""via"":""same name and region""}",1
+720450,location_link,[1937],*,7249,"{""status"":200,""title"":""Stony Wilderness"",""url"":""https://www.serebii.net/pokearth/galar/stonywilderness.shtml""}",1
+720451,location_link,[1937],*,7250,"{""confirms"":""Stony Wilderness"",""via"":""same name and region""}",1
+720452,location_link,[1938],*,7248,"{""confirms"":""Plaine Rocheuse"",""via"":""langlink""}",1
+720453,location_link,[1938],*,7249,"{""confirms"":""Plaine Rocheuse"",""via"":""same name and region""}",1
+720454,location_link,[1938],*,7250,"{""status"":200,""title"":""Plaine Rocheuse"",""url"":""https://www.pokepedia.fr/Plaine_Rocheuse""}",1
+720455,location_link,[1939],*,7251,"{""status"":200,""title"":""Temple of Sinnoh"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Temple_of_Sinnoh""}",1
+720456,location_link,[1939],*,7252,"{""confirms"":""Temple of Sinnoh"",""via"":""same name and region""}",1
+720457,location_link,[1940],*,7251,"{""confirms"":""Temple of Sinnoh"",""via"":""same name and region""}",1
+720458,location_link,[1940],*,7252,"{""status"":200,""title"":""Temple of Sinnoh"",""url"":""https://www.serebii.net/pokearth/hisui/templeofsinnoh.shtml""}",1
+720459,location_link,[1941],*,7253,"{""status"":200,""title"":""Three-Point Pass"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Three-Point_Pass""}",1
+720460,location_link,[1941],*,7254,"{""confirms"":""Three-Point Pass"",""via"":""same name and region""}",1
+720461,location_link,[1941],*,7255,"{""confirms"":""Three-Point Pass"",""via"":""langlink""}",1
+720462,location_link,[1942],*,7253,"{""confirms"":""Three-Point Pass"",""via"":""same name and region""}",1
+720463,location_link,[1942],*,7254,"{""status"":200,""title"":""Three-Point Pass"",""url"":""https://www.serebii.net/pokearth/galar/three-pointpass.shtml""}",1
+720464,location_link,[1942],*,7255,"{""confirms"":""Three-Point Pass"",""via"":""same name and region""}",1
+720465,location_link,[1943],*,7253,"{""confirms"":""Croisée Trois-Voies"",""via"":""langlink""}",1
+720466,location_link,[1943],*,7254,"{""confirms"":""Croisée Trois-Voies"",""via"":""same name and region""}",1
+720467,location_link,[1943],*,7255,"{""status"":200,""title"":""Croisée Trois-Voies"",""url"":""https://www.pokepedia.fr/Crois%C3%A9e_Trois-Voies""}",1
+720468,location_link,[1944],*,7017,"{""confirms"":""Tidewater Dam"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720469,location_link,[1944],*,7256,"{""status"":200,""title"":""Tidewater Dam"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Tidewater_Dam""}",1
+720470,location_link,[1944],*,7257,"{""confirms"":""Tidewater Dam"",""via"":""same name and region""}",1
+720471,location_link,[1945],*,7256,"{""confirms"":""Tidewater Dam"",""via"":""same name and region""}",1
+720472,location_link,[1945],*,7257,"{""status"":200,""title"":""Tidewater Dam"",""url"":""https://www.serebii.net/pokearth/hisui/tidewaterdam.shtml""}",1
+720473,location_link,[1946],*,7017,"{""status"":200,""title"":""Plaines Obsidiennes"",""url"":""https://www.pokepedia.fr/Plaines_Obsidiennes""}",1
+720474,location_link,[1946],*,7256,"{""confirms"":""Plaines Obsidiennes"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720475,location_link,[1947],*,7258,"{""status"":200,""title"":""Tower summit"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Tower_summit""}",1
+720476,location_link,[1947],*,7259,"{""confirms"":""Tower summit"",""via"":""langlink""}",1
+720477,location_link,[1948],*,7258,"{""confirms"":""Sommet de la tour"",""via"":""langlink""}",1
+720478,location_link,[1948],*,7259,"{""status"":200,""title"":""Sommet de la tour"",""url"":""https://www.pokepedia.fr/Sommet_de_la_tour""}",1
+720479,location_link,[1949],*,7260,"{""status"":200,""title"":""Training Lowlands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Training_Lowlands""}",1
+720480,location_link,[1949],*,7261,"{""confirms"":""Training Lowlands"",""via"":""same name and region""}",1
+720481,location_link,[1949],*,7262,"{""confirms"":""Training Lowlands"",""via"":""langlink""}",1
+720482,location_link,[1950],*,7260,"{""confirms"":""Training Lowlands"",""via"":""same name and region""}",1
+720483,location_link,[1950],*,7261,"{""status"":200,""title"":""Training Lowlands"",""url"":""https://www.serebii.net/pokearth/galar/traininglowlands.shtml""}",1
+720484,location_link,[1950],*,7262,"{""confirms"":""Training Lowlands"",""via"":""same name and region""}",1
+720485,location_link,[1951],*,7260,"{""confirms"":""Plaine des Efforts"",""via"":""langlink""}",1
+720486,location_link,[1951],*,7261,"{""confirms"":""Plaine des Efforts"",""via"":""same name and region""}",1
+720487,location_link,[1951],*,7262,"{""status"":200,""title"":""Plaine des Efforts"",""url"":""https://www.pokepedia.fr/Plaine_des_Efforts""}",1
+720488,location_link,[1952],*,7263,"{""status"":200,""title"":""Tunnel to the Top"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Tunnel_to_the_Top""}",1
+720489,location_link,[1952],*,7264,"{""confirms"":""Tunnel to the Top"",""via"":""same name and region""}",1
+720490,location_link,[1952],*,7265,"{""confirms"":""Tunnel to the Top"",""via"":""langlink""}",1
+720491,location_link,[1953],*,7263,"{""confirms"":""Tunnel to the Top"",""via"":""same name and region""}",1
+720492,location_link,[1953],*,7264,"{""status"":200,""title"":""Tunnel to the Top"",""url"":""https://www.serebii.net/pokearth/galar/tunneltothetop.shtml""}",1
+720493,location_link,[1953],*,7265,"{""confirms"":""Tunnel to the Top"",""via"":""same name and region""}",1
+720494,location_link,[1954],*,7263,"{""confirms"":""Galeries Monte-Pic"",""via"":""langlink""}",1
+720495,location_link,[1954],*,7264,"{""confirms"":""Galeries Monte-Pic"",""via"":""same name and region""}",1
+720496,location_link,[1954],*,7265,"{""status"":200,""title"":""Galeries Monte-Pic"",""url"":""https://www.pokepedia.fr/Galeries_Monte-Pic""}",1
+720497,location_link,[1955],*,7266,"{""status"":200,""title"":""Turffield"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Turffield""}",1
+720498,location_link,[1955],*,7267,"{""confirms"":""Turffield"",""via"":""same name and region""}",1
+720499,location_link,[1955],*,7268,"{""confirms"":""Turffield"",""via"":""langlink""}",1
+720500,location_link,[1956],*,7266,"{""confirms"":""Turffield"",""via"":""same name and region""}",1
+720501,location_link,[1956],*,7267,"{""status"":200,""title"":""Turffield"",""url"":""https://www.serebii.net/pokearth/galar/turffield.shtml""}",1
+720502,location_link,[1956],*,7268,"{""confirms"":""Turffield"",""via"":""same name and region""}",1
+720503,location_link,[1957],*,7266,"{""confirms"":""Greenbury"",""via"":""langlink""}",1
+720504,location_link,[1957],*,7267,"{""confirms"":""Greenbury"",""via"":""same name and region""}",1
+720505,location_link,[1957],*,7268,"{""status"":200,""title"":""Greenbury"",""url"":""https://www.pokepedia.fr/Greenbury""}",1
+720506,location_link,[1958],*,5921,"{""status"":200,""title"":""Lake Verity"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lake_Verity""}",1
+720507,location_link,[1958],*,5922,"{""confirms"":""Lake Verity"",""via"":""same name and region""}",1
+720508,location_link,[1958],*,5923,"{""confirms"":""Lake Verity"",""via"":""langlink""}",1
+720509,location_link,[1959],*,5921,"{""confirms"":""Lake Verity"",""via"":""same name and region""}",1
+720510,location_link,[1959],*,5922,"{""status"":200,""title"":""Lake Verity"",""url"":""https://www.serebii.net/pokearth/sinnoh/lakeverity.shtml""}",1
+720511,location_link,[1959],*,5923,"{""confirms"":""Lake Verity"",""via"":""same name and region""}",1
+720512,location_link,[1960],*,5921,"{""confirms"":""Lac Vérité"",""via"":""langlink""}",1
+720513,location_link,[1960],*,5922,"{""confirms"":""Lac Vérité"",""via"":""same name and region""}",1
+720514,location_link,[1960],*,5923,"{""status"":200,""title"":""Lac Vérité"",""url"":""https://www.pokepedia.fr/Lac_V%C3%A9rit%C3%A9""}",1
+720515,location_link,[1961],*,7269,"{""status"":200,""title"":""Warm-Up Tunnel"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Warm-Up_Tunnel""}",1
+720516,location_link,[1961],*,7270,"{""confirms"":""Warm-Up Tunnel"",""via"":""same name and region""}",1
+720517,location_link,[1961],*,7271,"{""confirms"":""Warm-Up Tunnel"",""via"":""langlink""}",1
+720518,location_link,[1962],*,7269,"{""confirms"":""Warm-Up Tunnel"",""via"":""same name and region""}",1
+720519,location_link,[1962],*,7270,"{""status"":200,""title"":""Warm-Up Tunnel"",""url"":""https://www.serebii.net/pokearth/galar/warm-uptunnel.shtml""}",1
+720520,location_link,[1962],*,7271,"{""confirms"":""Warm-Up Tunnel"",""via"":""same name and region""}",1
+720521,location_link,[1963],*,7269,"{""confirms"":""Voie des Étirements"",""via"":""langlink""}",1
+720522,location_link,[1963],*,7270,"{""confirms"":""Voie des Étirements"",""via"":""same name and region""}",1
+720523,location_link,[1963],*,7271,"{""status"":200,""title"":""Voie des Étirements"",""url"":""https://www.pokepedia.fr/Voie_des_%C3%89tirements""}",1
+720524,location_link,[1964],*,7272,"{""status"":200,""title"":""Watchtower Ruins"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Watchtower_Ruins""}",1
+720525,location_link,[1964],*,7273,"{""confirms"":""Watchtower Ruins"",""via"":""same name and region""}",1
+720526,location_link,[1964],*,7274,"{""confirms"":""Watchtower Ruins"",""via"":""langlink""}",1
+720527,location_link,[1965],*,7272,"{""confirms"":""Watchtower Ruins"",""via"":""same name and region""}",1
+720528,location_link,[1965],*,7273,"{""status"":200,""title"":""Watchtower Ruins"",""url"":""https://www.serebii.net/pokearth/galar/watchtowerruins.shtml""}",1
+720529,location_link,[1965],*,7274,"{""confirms"":""Watchtower Ruins"",""via"":""same name and region""}",1
+720530,location_link,[1966],*,7272,"{""confirms"":""Tour en ruines"",""via"":""langlink""}",1
+720531,location_link,[1966],*,7273,"{""confirms"":""Tour en ruines"",""via"":""same name and region""}",1
+720532,location_link,[1966],*,7274,"{""status"":200,""title"":""Tour en ruines"",""url"":""https://www.pokepedia.fr/Tour_en_ruines""}",1
+720533,location_link,[1967],*,7275,"{""status"":200,""title"":""Wedgehurst"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wedgehurst""}",1
+720534,location_link,[1967],*,7276,"{""confirms"":""Wedgehurst"",""via"":""same name and region""}",1
+720535,location_link,[1967],*,7277,"{""confirms"":""Wedgehurst"",""via"":""langlink""}",1
+720536,location_link,[1968],*,7275,"{""confirms"":""Wedgehurst"",""via"":""same name and region""}",1
+720537,location_link,[1968],*,7276,"{""status"":200,""title"":""Wedgehurst"",""url"":""https://www.serebii.net/pokearth/galar/wedgehurst.shtml""}",1
+720538,location_link,[1968],*,7277,"{""confirms"":""Wedgehurst"",""via"":""same name and region""}",1
+720539,location_link,[1969],*,7275,"{""confirms"":""Brasswick"",""via"":""langlink""}",1
+720540,location_link,[1969],*,7276,"{""confirms"":""Brasswick"",""via"":""same name and region""}",1
+720541,location_link,[1969],*,7277,"{""status"":200,""title"":""Brasswick"",""url"":""https://www.pokepedia.fr/Brasswick""}",1
+720542,location_link,[1970],*,7278,"{""status"":200,""title"":""West Lake Axewell"",""url"":""https://bulbapedia.bulbagarden.net/wiki/West_Lake_Axewell""}",1
+720543,location_link,[1970],*,7279,"{""confirms"":""West Lake Axewell"",""via"":""same name and region""}",1
+720544,location_link,[1970],*,7280,"{""confirms"":""West Lake Axewell"",""via"":""langlink""}",1
+720545,location_link,[1971],*,7278,"{""confirms"":""West Lake Axewell"",""via"":""same name and region""}",1
+720546,location_link,[1971],*,7279,"{""status"":200,""title"":""West Lake Axewell"",""url"":""https://www.serebii.net/pokearth/galar/westlakeaxewell.shtml""}",1
+720547,location_link,[1971],*,7280,"{""confirms"":""West Lake Axewell"",""via"":""same name and region""}",1
+720548,location_link,[1972],*,7278,"{""confirms"":""Lac Coupenotte Ouest"",""via"":""langlink""}",1
+720549,location_link,[1972],*,7279,"{""confirms"":""Lac Coupenotte Ouest"",""via"":""same name and region""}",1
+720550,location_link,[1972],*,7280,"{""status"":200,""title"":""Lac Coupenotte Ouest"",""url"":""https://www.pokepedia.fr/Lac_Coupenotte_Ouest""}",1
+720551,location_link,[1973],*,6945,"{""confirms"":""Whiteout Valley"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720552,location_link,[1973],*,7281,"{""status"":200,""title"":""Whiteout Valley"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Whiteout_Valley""}",1
+720553,location_link,[1973],*,7282,"{""confirms"":""Whiteout Valley"",""via"":""same name and region""}",1
+720554,location_link,[1974],*,7281,"{""confirms"":""Whiteout Valley"",""via"":""same name and region""}",1
+720555,location_link,[1974],*,7282,"{""status"":200,""title"":""Whiteout Valley"",""url"":""https://www.serebii.net/pokearth/hisui/whiteoutvalley.shtml""}",1
+720556,location_link,[1975],*,6945,"{""status"":200,""title"":""Terres Immaculées"",""url"":""https://www.pokepedia.fr/Terres_Immacul%C3%A9es""}",1
+720557,location_link,[1975],*,7281,"{""confirms"":""Terres Immaculées"",""via"":""grouping page: Poképédia area = Bulbapedia category""}",1
+720558,location_link,[1976],*,7283,"{""status"":200,""title"":""Meetup Spot"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Meetup_Spot""}",1
+720559,location_link,[1976],*,7284,"{""confirms"":""Meetup Spot"",""via"":""same name and region""}",1
+720560,location_link,[1976],*,7285,"{""confirms"":""Meetup Spot"",""via"":""langlink""}",1
+720561,location_link,[1977],*,7283,"{""confirms"":""Meetup Spot"",""via"":""same name and region""}",1
+720562,location_link,[1977],*,7284,"{""status"":200,""title"":""Meetup Spot"",""url"":""https://www.serebii.net/pokearth/galar/meetupspot.shtml""}",1
+720563,location_link,[1977],*,7285,"{""confirms"":""Meetup Spot"",""via"":""same name and region""}",1
+720564,location_link,[1978],*,7283,"{""confirms"":""Sentier de la Gare"",""via"":""langlink""}",1
+720565,location_link,[1978],*,7284,"{""confirms"":""Sentier de la Gare"",""via"":""same name and region""}",1
+720566,location_link,[1978],*,7285,"{""status"":200,""title"":""Sentier de la Gare"",""url"":""https://www.pokepedia.fr/Sentier_de_la_Gare""}",1
+720567,location_link,[1979],*,7286,"{""status"":200,""title"":""Workout Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Workout_Sea""}",1
+720568,location_link,[1979],*,7287,"{""confirms"":""Workout Sea"",""via"":""same name and region""}",1
+720569,location_link,[1979],*,7288,"{""confirms"":""Workout Sea"",""via"":""langlink""}",1
+720570,location_link,[1980],*,7286,"{""confirms"":""Workout Sea"",""via"":""same name and region""}",1
+720571,location_link,[1980],*,7287,"{""status"":200,""title"":""Workout Sea"",""url"":""https://www.serebii.net/pokearth/galar/workoutsea.shtml""}",1
+720572,location_link,[1980],*,7288,"{""confirms"":""Workout Sea"",""via"":""same name and region""}",1
+720573,location_link,[1981],*,7286,"{""confirms"":""Mer Eau-Hisse"",""via"":""langlink""}",1
+720574,location_link,[1981],*,7287,"{""confirms"":""Mer Eau-Hisse"",""via"":""same name and region""}",1
+720575,location_link,[1981],*,7288,"{""status"":200,""title"":""Mer Eau-Hisse"",""url"":""https://www.pokepedia.fr/Mer_Eau-Hisse""}",1

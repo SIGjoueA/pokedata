@@ -1,0 +1,108 @@
+{
+ "by_game": {
+  "bdsp": {
+   "bulbapedia": 93,
+   "locations": 93,
+   "pokepedia": 92,
+   "serebii": 92,
+   "with_link": 93
+  },
+  "la": {
+   "bulbapedia": 49,
+   "locations": 49,
+   "pokepedia": 47,
+   "serebii": 49,
+   "with_link": 49
+  },
+  "sw": {
+   "bulbapedia": 44,
+   "locations": 44,
+   "pokepedia": 44,
+   "serebii": 42,
+   "with_link": 44
+  },
+  "swcrown": {
+   "bulbapedia": 22,
+   "locations": 22,
+   "pokepedia": 22,
+   "serebii": 22,
+   "with_link": 22
+  },
+  "swisle": {
+   "bulbapedia": 17,
+   "locations": 17,
+   "pokepedia": 17,
+   "serebii": 17,
+   "with_link": 17
+  }
+ },
+ "examples": {
+  "absent de l'index Pokéarth de la région": [
+   [
+    "motostoke-stadium",
+    "serebii"
+   ],
+   [
+    "tower-summit",
+    "serebii"
+   ]
+  ],
+  "aucune page à ce nom": [
+   [
+    "ice-column-chamber",
+    "pokepedia"
+   ]
+  ],
+  "page valide mais non confirmée par une a": [
+   [
+    "temple-of-sinnoh",
+    "pokepedia"
+   ]
+  ]
+ },
+ "grouped_pages": [
+  "ancient-quarry",
+  "arenas-approach",
+  "avaluggs-legacy",
+  "bolderoll-slope",
+  "bonechill-wastes",
+  "celestica-ruins",
+  "deadwood-haunt",
+  "fabled-spring",
+  "firespit-island",
+  "floaro-gardens",
+  "gapejaw-bog",
+  "grueling-grove",
+  "hearts-crag",
+  "horseshoe-plains",
+  "icebound-falls",
+  "lava-dome-sanctum",
+  "lonely-spring",
+  "lunkers-lair",
+  "natures-pantry",
+  "obsidian-falls",
+  "ramanas-island",
+  "sands-reach",
+  "scarlet-bog",
+  "seaside-hollow",
+  "shrouded-ruins",
+  "sludge-mound",
+  "snowfall-hot-spring",
+  "tidewater-dam",
+  "whiteout-valley"
+ ],
+ "links": 455,
+ "links_total": 1981,
+ "locations": 153,
+ "locations_with_link": 674,
+ "lot": "6c",
+ "open": {
+  "pokepedia": 2,
+  "serebii": 2
+ },
+ "published": {
+  "bulbapedia": 153,
+  "pokepedia": 151,
+  "serebii": 151
+ }
+}

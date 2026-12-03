@@ -156,3 +156,4 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 26,raid_tier,*,*,verify,,12,
 27,location_link,*,*,verify,,855,
 28,location_link,*,*,verify,,671,
+29,location_link,*,*,verify,,455,

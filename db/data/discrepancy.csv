@@ -6972,48 +6972,6 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 7645,location_link,"[""location"",""underwater-route-126"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""underwaterroute126"",""underwater""],""url"":null}}]",absent de l'index Pokéarth de la région,27,
 7646,location_link,"[""location"",""viapos-chamber"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""viapoischamber"",""tanobychambers""],""url"":null}}]",absent de l'index Pokéarth de la région,27,
 7647,location_link,"[""location"",""weepth-chamber"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""weepthchamber"",""tanobychambers""],""url"":null}}]",absent de l'index Pokéarth de la région,27,
-7648,availability,"[""25-belle"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7649,availability,"[""25-belle"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7650,availability,"[""25-cosplay"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7651,availability,"[""25-cosplay"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7652,availability,"[""25-libre"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7653,availability,"[""25-libre"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7654,availability,"[""25-phd"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7655,availability,"[""25-phd"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7656,availability,"[""25-pop-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7657,availability,"[""25-pop-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7658,availability,"[""25-rock-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7659,availability,"[""25-rock-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),28,28
-7660,availability,"[""479-fan"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7661,availability,"[""479-fan"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7662,availability,"[""479-fan"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7663,availability,"[""479-fan"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7664,availability,"[""479-fan"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7665,availability,"[""479-fan"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7666,availability,"[""479-frost"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7667,availability,"[""479-frost"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7668,availability,"[""479-frost"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7669,availability,"[""479-frost"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7670,availability,"[""479-frost"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7671,availability,"[""479-frost"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7672,availability,"[""479-heat"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7673,availability,"[""479-heat"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7674,availability,"[""479-heat"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7675,availability,"[""479-heat"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7676,availability,"[""479-heat"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7677,availability,"[""479-heat"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7678,availability,"[""479-mow"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7679,availability,"[""479-mow"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7680,availability,"[""479-mow"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7681,availability,"[""479-mow"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7682,availability,"[""479-mow"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7683,availability,"[""479-mow"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7684,availability,"[""479-wash"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7685,availability,"[""479-wash"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7686,availability,"[""479-wash"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7687,availability,"[""479-wash"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7688,availability,"[""479-wash"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
-7689,availability,"[""479-wash"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),28,28
 7690,location_link,"[""location"",""friend-safari"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""friendsafari""],""url"":null}}]",absent de l'index Pokéarth de la région,28,
 7691,location_link,"[""location"",""hidden-grotto"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""hiddengrotto""],""url"":null}}]",absent de l'index Pokéarth de la région,28,
 7692,location_link,"[""location"",""lumiose-city"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":200,""title"":null,""tried"":[""lumiosecity""],""url"":""https://www.serebii.net/pokearth/kalos/lumiosecity.shtml""}}]",redirection vers https://www.serebii.net/pokearth/lumiosecity/,28,
@@ -7030,3 +6988,49 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 7703,location_link,"[""location"",""unknown-dungeon"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""unknowndungeon""],""url"":null}}]",absent de l'index Pokéarth de la région,28,
 7704,location_link,"[""location"",""unova-victory-road"",""pokepedia""]",url,null,open,"[{""source"":""pokepedia"",""value"":{""status"":null,""title"":null,""tried"":[""Route Victoire (Unova)"",""Route Victoire""],""url"":null}}]",seule une page d'homonymie correspond,28,
 7705,location_link,"[""location"",""unova-victory-road-2"",""pokepedia""]",url,null,open,"[{""source"":""pokepedia"",""value"":{""status"":null,""title"":null,""tried"":[""Route Victoire (Unova)"",""Route Victoire""],""url"":null}}]",seule une page d'homonymie correspond,28,
+7706,availability,"[""25-belle"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7707,availability,"[""25-belle"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7708,availability,"[""25-cosplay"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7709,availability,"[""25-cosplay"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7710,availability,"[""25-libre"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7711,availability,"[""25-libre"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7712,availability,"[""25-phd"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7713,availability,"[""25-phd"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7714,availability,"[""25-pop-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7715,availability,"[""25-pop-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7716,availability,"[""25-rock-star"",""alpha-sapphire"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7717,availability,"[""25-rock-star"",""omega-ruby"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: egg-group-undiscovered (4/4 sources),29,29
+7718,availability,"[""479-fan"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7719,availability,"[""479-fan"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7720,availability,"[""479-fan"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7721,availability,"[""479-fan"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7722,availability,"[""479-fan"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7723,availability,"[""479-fan"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7724,availability,"[""479-frost"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7725,availability,"[""479-frost"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7726,availability,"[""479-frost"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7727,availability,"[""479-frost"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7728,availability,"[""479-frost"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7729,availability,"[""479-frost"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7730,availability,"[""479-heat"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7731,availability,"[""479-heat"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7732,availability,"[""479-heat"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7733,availability,"[""479-heat"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7734,availability,"[""479-heat"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7735,availability,"[""479-heat"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7736,availability,"[""479-mow"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7737,availability,"[""479-mow"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7738,availability,"[""479-mow"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7739,availability,"[""479-mow"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7740,availability,"[""479-mow"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7741,availability,"[""479-mow"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7742,availability,"[""479-wash"",""shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7743,availability,"[""479-wash"",""sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7744,availability,"[""479-wash"",""the-crown-tundra-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7745,availability,"[""479-wash"",""the-crown-tundra-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7746,availability,"[""479-wash"",""the-isle-of-armor-shield"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7747,availability,"[""479-wash"",""the-isle-of-armor-sword"",""breed""]",*,,manual,[],breed row (given until 2026.11.26.9 by the family rule) removed: hatches-standard-form (2/2 sources),29,29
+7748,location_link,"[""location"",""ice-column-chamber"",""pokepedia""]",url,null,open,"[{""source"":""pokepedia"",""value"":{""status"":null,""title"":null,""tried"":[""Chambre des Piliers (Hisui)"",""Chambre des Piliers""],""url"":null}}]",aucune page à ce nom,29,
+7749,location_link,"[""location"",""motostoke-stadium"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""motostokestadium""],""url"":null}}]",absent de l'index Pokéarth de la région,29,
+7750,location_link,"[""location"",""temple-of-sinnoh"",""pokepedia""]",url,null,open,"[{""document_id"":6216,""source"":""pokepedia"",""value"":{""status"":200,""title"":""Colonnes Lances"",""tried"":[""Temple de Sinnoh (Hisui)"",""Temple de Sinnoh""],""url"":""https://www.pokepedia.fr/Colonnes_Lances""}}]","page valide mais non confirmée par une autre source (bulbapedia : Temple of Sinnoh, serebii : Temple of Sinnoh)",29,
+7751,location_link,"[""location"",""tower-summit"",""serebii""]",url,null,open,"[{""source"":""serebii"",""value"":{""status"":null,""title"":null,""tried"":[""towersummit""],""url"":null}}]",absent de l'index Pokéarth de la région,29,
