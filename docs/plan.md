@@ -635,3 +635,15 @@ Aucun changement de schéma : les liens vont dans `location_link` (migration 000
 - **Endpoint.** `map/{game_id}.json` pour `bw`, `b2w2`, `xy`, `oras`, `sm`, `usum` et `lgpe` ; `map/index.json` liste les 17 jeux des lots 6a et 6b.
 - **Reporté.** Cartes de région (`game_map`) et positions, pages propres à une génération, lots 6c (Galar, Hisui, BDSP) et 6d (Paldea, Z-A).
 
+## 38. Phase 6, lot 6c : liens vers les pages des lieux, Épée/Bouclier, BDSP et Légendes Arceus (schéma 1.7.0, données 2026.12.03.3)
+
+Aucun changement de schéma. Mêmes règles que les lots 6a et 6b (HTTP 200 sans redirection, pas d'homonymie, deux sources sur trois, un lien par lieu et par site avec `game_id` vide, liens seulement, écart `open` par source non résolue).
+
+- **Périmètre.** Les 153 lieux de `sw`, `swisle`, `swcrown`, `bdsp` et `la` qui n'étaient pas dans les lots précédents (Galar 82, Hisui 46, Sinnoh 25). Les lieux de Sinnoh déjà traités au 6a (BDSP en réutilise une grande partie) ne sont pas recollectés ; l'endpoint de chaque jeu les reprend.
+- **Collecte.** `scripts/fetch/fetch_location_links.py 6c` (cache `cache/maps/links_6c.json`), puis `--categories` pour ajouter les catégories Bulbapedia des pages retenues (l'option ne fait aucune requête de page).
+- **Sous-lieux de Légendes Arceus.** Poképédia n'a pas de page pour la plupart des sous-lieux de Hisui : le nom français redirige vers la page de la zone qui les regroupe (Terres Immaculées, Côte Lazuli, Plaines Obsidiennes, Contrefort Couronné, Marais Carmin, Colonnes Lances). Ce lien vers la page de regroupement est publié si le lien interlangue anglais de cette zone est une catégorie de la page Bulbapedia du sous-lieu (« Coronet Highlands » pour « Ancient Quarry » par exemple). La citation le mentionne (« grouping page »). 29 lieux sont dans ce cas (liste dans `reports/phase6c-details.json`, `grouped_pages`).
+- **Noms contenant la région.** « Galar Mine » : le préfixe de région n'est plus retiré quand le titre Pokéarth est égal au titre complet. Corrige le cas, sans reprise des lots 6a et 6b.
+- **Résultat.** 455 liens nouveaux (Bulbapedia 153, Poképédia 151, Serebii 151), 1 981 au total ; 1 899 `unanimous`, 82 `majority`. 4 écarts `open` : Stade de Motorby et Sommet de la Tour absents de l'index Pokéarth, Poképédia sans page pour la Chambre de la Colonne de Glace, et Temple de Sinnoh côté Poképédia (page non confirmée).
+- **Endpoint.** `map/{game_id}.json` pour `sw`, `swisle`, `swcrown`, `bdsp` et `la` ; `map/index.json` liste 22 jeux.
+- **Reporté.** Cartes de région et interactives (`game_map`), positions (`map_position`), pages propres à une génération, lot 6d (Paldea, Z-A). Reprise éventuelle des lots 6a et 6b avec la règle de la page de regroupement et celle du nom complet.
+

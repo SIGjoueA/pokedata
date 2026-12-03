@@ -887,7 +887,8 @@ def main():
                                   "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7), "den_tables": ndens, "den_bosses": len(rden)}})
     # phase 6 (cartes, liens seulement) : map/{game_id}.json pour les jeux des lots déjà traités
     MAP_GAMES = ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss",   # lot 6a
-                 "bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe"]   # lot 6b
+                 "bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe",   # lot 6b
+                 "sw", "swisle", "swcrown", "bdsp", "la"]   # lot 6c
     links_by_loc = collections.defaultdict(list)
     nlinks = 0
     for r in q("SELECT * FROM location_link ORDER BY location_id, source_id, kind, language_id, url"):
