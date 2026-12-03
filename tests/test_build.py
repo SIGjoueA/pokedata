@@ -1025,7 +1025,7 @@ class Phase6aLinks(unittest.TestCase):
         self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
         self.assertEqual(idx["counts"]["location_links"], self.one("SELECT COUNT(*) FROM location_link"))
         mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
-        self.assertEqual([g["game_id"] for g in mi["games"]], self.GAMES + Phase6bLinks.GAMES + Phase6cLinks.GAMES)
+        self.assertEqual([g["game_id"] for g in mi["games"]], self.GAMES + Phase6bLinks.GAMES + Phase6cLinks.GAMES + Phase6dLinks.GAMES)
         for g in self.GAMES:
             m = json.loads((API / "map" / f"{g}.json").read_text("utf-8"))
             self.assertEqual(m["game_id"], g)
@@ -1033,8 +1033,8 @@ class Phase6aLinks(unittest.TestCase):
         rb = json.loads((API / "map" / "rb.json").read_text("utf-8"))
         moon = next(x for x in rb["locations"] if x["location_id"] == "mt-moon")
         self.assertEqual(sorted(l["source_id"] for l in moon["links"]), ["bulbapedia", "pokepedia", "serebii"])
-        self.assertFalse((API / "map" / "sv.json").exists())
-        self.assertFalse((API / "map" / "za.json").exists())
+        self.assertFalse((API / "map" / "champions.json").exists())
+        self.assertFalse((API / "map" / "go.json").exists())
 
 
 class Phase6bLinks(unittest.TestCase):
@@ -1068,7 +1068,7 @@ class Phase6bLinks(unittest.TestCase):
             self.assertEqual(m["game_id"], g)
             self.assertEqual(len(m["locations"]), self.one("SELECT COUNT(*) FROM location_game WHERE game_id=?", g))
         mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
-        self.assertEqual(len(mi["games"]), 22)
+        self.assertEqual(len(mi["games"]), 27)
 
 
 class Phase6cLinks(unittest.TestCase):
@@ -1099,4 +1099,39 @@ class Phase6cLinks(unittest.TestCase):
             self.assertEqual(m["game_id"], g)
             self.assertEqual(len(m["locations"]), self.one("SELECT COUNT(*) FROM location_game WHERE game_id=?", g))
         mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
-        self.assertEqual(len(mi["games"]), 22)
+        self.assertEqual(len(mi["games"]), 27)
+
+
+class Phase6dLinks(unittest.TestCase):
+    """Phase 6, lot 6d: checked links to the location pages of Scarlet/Violet (and DLC) and Legends Z-A (no schema change)."""
+    GAMES = ["sv", "svmask", "svdisk", "za", "zadlc"]
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.db.row_factory = sqlite3.Row
+        self.one = lambda s, *a: self.db.execute(s, a).fetchone()[0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_links(self):
+        lot = ",".join("?" * len(self.GAMES))
+        self.assertGreater(self.one("SELECT COUNT(*) FROM location_link"), 2300)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind<>'page' OR game_id IS NOT NULL"), 0)
+        missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
+                           f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
+        self.assertLessEqual(missing, 20)   # the rest are open cases in discrepancy
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority'))"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM (SELECT location_id, source_id FROM location_link GROUP BY 1, 2 HAVING COUNT(*) > 1)"), 0)
+        # Pokéarth pages of Legends Z-A are under /pokearth/lumiosecity/; the Kalos (X/Y) Lumiose page is not reused for them
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE source_id='serebii' AND url LIKE '%/pokearth/lumiosecity/%' AND location_id IN (SELECT location_id FROM location_game WHERE game_id IN ('xy','oras'))"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE url LIKE '%/pokearth/lumiosecity/' OR url LIKE '%/pokearth/lumiosecity/index.shtml'"), 0)
+
+    def test_api(self):
+        for g in self.GAMES:
+            m = json.loads((API / "map" / f"{g}.json").read_text("utf-8"))
+            self.assertEqual(m["game_id"], g)
+            self.assertEqual(len(m["locations"]), self.one("SELECT COUNT(*) FROM location_game WHERE game_id=?", g))
+        mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
+        self.assertEqual(len(mi["games"]), 27)
+        self.assertEqual([g["game_id"] for g in mi["games"]][-5:], self.GAMES)

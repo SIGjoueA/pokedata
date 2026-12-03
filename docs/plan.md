@@ -647,3 +647,28 @@ Aucun changement de schéma. Mêmes règles que les lots 6a et 6b (HTTP 200 sans
 - **Endpoint.** `map/{game_id}.json` pour `sw`, `swisle`, `swcrown`, `bdsp` et `la` ; `map/index.json` liste 22 jeux.
 - **Reporté.** Cartes de région et interactives (`game_map`), positions (`map_position`), pages propres à une génération, lot 6d (Paldea, Z-A). Reprise éventuelle des lots 6a et 6b avec la règle de la page de regroupement et celle du nom complet.
 
+## 39. Phase 6, lot 6d : liens vers les pages des lieux, Écarlate/Violet et Légendes Z-A (schéma 1.7.0, données 2026.12.03.4)
+
+Aucun changement de schéma. Mêmes règles que les lots précédents, y compris celles du 6c (page de regroupement confirmée par une catégorie Bulbapedia, titre complet quand le nom contient la région). Dernier lot de liens de la phase 6.
+
+- **Périmètre.** Les 167 lieux de `sv`, `svmask`, `svdisk`, `za` et `zadlc` (Kalos/Illumis 101, Paldea 64, Terarium 2). Les jeux `svmask` (Masque Turquoise) et `svdisk` (Disque Indigo) sont des jeux distincts de `sv` dans `game` (kind `dlc`, parent `sv`), de même `zadlc` (Méga-Dimension) pour `za` : ils ont chacun leur `map/{game_id}.json`. Aucun de ces lieux n'était traité avant.
+- **Collecte.** `scripts/fetch/fetch_location_links.py 6d`. Particularités de Serebii : Légendes Z-A est dans son propre répertoire Pokéarth (`/pokearth/lumiosecity/`, titres « `<Lieu> - Lumiose City - Serebii.net Pokéarth` ») et non dans `/pokearth/kalos/` ; Écarlate/Violet est réparti en `paldea`, `kitakami` et `terarium` (« Terarium in Blueberry Academy »). Chaque lieu est cherché dans les répertoires qui lui correspondent (`dirs` dans le cache) et la confirmation vérifie le répertoire et la région affichée dans le titre.
+- **Illumis.** La page Pokéarth « Lumiose City » de Kalos (XY) renvoie désormais vers le hub de Z-A (`/pokearth/lumiosecity/`). Ce hub n'est donné à aucun lieu : le lieu `lumiose-city` (XY, lot 6b) garde son écart `open` côté Serebii (la page demandée n'existe plus que sous forme de redirection) ; aucun lieu de Z-A ne porte le nom de la ville entière (ce sont des arrondissements, avenues, places et zones sauvages), et un lien vers le hub serait un lien de ville, non de lieu. Les pages de Z-A elles-mêmes (`wildzone1.shtml`, `vertdistrict.shtml`…) sont publiées sous `lumiosecity`. Un test vérifie qu'aucun lien ne pointe vers le hub ni vers le répertoire `lumiosecity` pour un lieu d'XY ou ORAS.
+- **Arrondissements de Z-A (« Bleu Sector 1 » à « Vert Sector 9 », 45 lieux).** Les wikis et Serebii décrivent l'arrondissement (District), pas chaque secteur. Le secteur renvoie à la page qui le regroupe : « Bleu Sector 1 » → Bulbapedia `Bleu District`, Poképédia `Valcyan` (« 1ᵉʳ arrondissement de Valcyan »), Serebii `Bleu District`. Le lien est publié parce que le lien interlangue anglais de Poképédia (`Valcyan` → `Bleu District`) est le titre Bulbapedia et le titre Pokéarth. Poképédia n'a pas de page `Jaunemont` : les 12 secteurs Jaune n'ont donc que Bulbapedia et Serebii (`majority`).
+- **Résultat.** 464 liens nouveaux (Bulbapedia 167, Poképédia 151, Serebii 146), 2 445 au total ; 2 289 `unanimous`, 156 `majority`. 37 écarts `open` pour le lot (84 en tout pour les lots 6a à 6d).
+- **Écarts typiques.** Serebii : avenues, places et postes de Z-A absents de l'index, Égouts (deux pages « Main Access » et « Canal Access »), Vieil immeuble (`Old House` chez Serebii), Zone Zéro profonde. Poképédia : secteurs Jaune sans page, Académie Uva (la page française regroupe les deux versions et renvoie à `Naranja Academy`), et Hyperspace Desolate Land / Primordial Sea dont la page française est celle de la capacité.
+- **Endpoint.** `map/{game_id}.json` pour `sv`, `svmask`, `svdisk`, `za` et `zadlc` ; `map/index.json` liste 27 jeux.
+
+### Bilan de la phase cartes (liens)
+
+| Lot | Jeux | Lieux nouveaux | Liens nouveaux | Total cumulé |
+|---|---|---|---|---|
+| 6a | RBY à HGSS | 294 | 855 | 855 |
+| 6b | BW à LGPE | 229 | 671 | 1 526 |
+| 6c | SwSh, BDSP, LA | 153 | 455 | 1 981 |
+| 6d | SV (et DLC), Z-A (et DLC) | 167 | 464 | 2 445 |
+
+843 lieux, 2 445 liens vérifiés, 27 jeux couverts par un endpoint `map`.
+
+- **À faire ensuite.** Lot 6e : `game_map` (cartes de région, kind `map` et `interactive`) puis `map_position` (coordonnées), qui exigent une carte de référence stable et un relevé. Reprise des lots 6a et 6b avec les règles du 6c (page de regroupement par catégorie Bulbapedia, titre complet des noms qui contiennent la région) et celles du 6d (arrondissements) pour réduire leurs écarts ouverts. Pages propres à une génération (`game_id`).
+
