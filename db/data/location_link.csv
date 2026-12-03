@@ -854,3 +854,674 @@ id,location_id,source_id,kind,language_id,url,game_id,title,checked_at
 853,whirl-islands,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Whirl_Islands,,Whirl Islands,2026-12-03T05:29:02Z
 854,whirl-islands,serebii,page,en,https://www.serebii.net/pokearth/johto/whirlislands.shtml,,Whirl Islands,2026-12-03T05:40:42Z
 855,whirl-islands,pokepedia,page,fr,https://www.pokepedia.fr/Tourb'%C3%8Eles,,Tourb'Îles,2026-12-03T05:32:37Z
+856,abundant-shrine,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Abundant_Shrine,,Abundant Shrine,2026-12-03T05:54:16Z
+857,abundant-shrine,serebii,page,en,https://www.serebii.net/pokearth/unova/abundantshrine.shtml,,Abundant Shrine,2026-12-03T06:06:38Z
+858,abundant-shrine,pokepedia,page,fr,https://www.pokepedia.fr/Autel_Abondance,,Autel Abondance,2026-12-03T05:54:18Z
+859,accumula-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Accumula_Town,,Accumula Town,2026-12-03T05:54:17Z
+860,accumula-town,serebii,page,en,https://www.serebii.net/pokearth/unova/accumulatown.shtml,,Accumula Town,2026-12-03T06:06:39Z
+861,accumula-town,pokepedia,page,fr,https://www.pokepedia.fr/Arabelle,,Arabelle,2026-12-03T05:54:20Z
+862,aether-paradise,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Aether_Paradise,,Aether Paradise,2026-12-03T05:54:18Z
+863,aether-paradise,serebii,page,en,https://www.serebii.net/pokearth/alola/aetherparadise.shtml,,Aether Paradise,2026-12-03T06:06:40Z
+864,aether-paradise,pokepedia,page,fr,https://www.pokepedia.fr/Paradis_%C3%86ther,,Paradis Æther,2026-12-03T05:54:23Z
+865,akala-outskirts,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Akala_Outskirts,,Akala Outskirts,2026-12-03T05:54:19Z
+866,akala-outskirts,serebii,page,en,https://www.serebii.net/pokearth/alola/akalaoutskirts.shtml,,Akala Outskirts,2026-12-03T06:06:41Z
+867,akala-outskirts,pokepedia,page,fr,https://www.pokepedia.fr/C%C3%B4te_Recul%C3%A9e_d'Akala,,Côte Reculée d'Akala,2026-12-03T05:54:25Z
+868,alola-berry-fields,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Berry_fields_(Alola),,Berry fields (Alola),2026-12-03T05:54:20Z
+869,alola-berry-fields,serebii,page,en,https://www.serebii.net/pokearth/alola/berryfields.shtml,,Berry Fields,2026-12-03T06:06:42Z
+870,alola-berry-fields,pokepedia,page,fr,https://www.pokepedia.fr/Champ_de_Baies_(Alola),,Champ de Baies (Alola),2026-12-03T05:54:26Z
+871,alola-route-1,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_1,,Alola Route 1,2026-12-03T05:54:21Z
+872,alola-route-1,serebii,page,en,https://www.serebii.net/pokearth/alola/route1.shtml,,Route 1,2026-12-03T06:06:43Z
+873,alola-route-1,pokepedia,page,fr,https://www.pokepedia.fr/Route_1_(Alola),,Route 1 (Alola),2026-12-03T05:54:28Z
+874,alola-route-1-trainers-school,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_1,,Alola Route 1,2026-12-03T05:54:22Z
+875,alola-route-1-trainers-school,serebii,page,en,https://www.serebii.net/pokearth/alola/route1.shtml,,Route 1,2026-12-03T06:06:44Z
+876,alola-route-1-trainers-school,pokepedia,page,fr,https://www.pokepedia.fr/Route_1_(Alola),,Route 1 (Alola),2026-12-03T05:54:29Z
+877,alola-route-10,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_10,,Alola Route 10,2026-12-03T05:54:23Z
+878,alola-route-10,serebii,page,en,https://www.serebii.net/pokearth/alola/route10.shtml,,Route 10,2026-12-03T06:06:45Z
+879,alola-route-10,pokepedia,page,fr,https://www.pokepedia.fr/Route_10_(Alola),,Route 10 (Alola),2026-12-03T05:54:31Z
+880,alola-route-11,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_11,,Alola Route 11,2026-12-03T05:54:24Z
+881,alola-route-11,serebii,page,en,https://www.serebii.net/pokearth/alola/route11.shtml,,Route 11,2026-12-03T06:06:46Z
+882,alola-route-11,pokepedia,page,fr,https://www.pokepedia.fr/Route_11_(Alola),,Route 11 (Alola),2026-12-03T05:54:32Z
+883,alola-route-12,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_12,,Alola Route 12,2026-12-03T05:54:25Z
+884,alola-route-12,serebii,page,en,https://www.serebii.net/pokearth/alola/route12.shtml,,Route 12,2026-12-03T06:06:47Z
+885,alola-route-12,pokepedia,page,fr,https://www.pokepedia.fr/Route_12_(Alola),,Route 12 (Alola),2026-12-03T05:54:33Z
+886,alola-route-13,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_13,,Alola Route 13,2026-12-03T05:54:26Z
+887,alola-route-13,serebii,page,en,https://www.serebii.net/pokearth/alola/route13.shtml,,Route 13,2026-12-03T06:06:48Z
+888,alola-route-13,pokepedia,page,fr,https://www.pokepedia.fr/Route_13_(Alola),,Route 13 (Alola),2026-12-03T05:54:35Z
+889,alola-route-14,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_14,,Alola Route 14,2026-12-03T05:54:27Z
+890,alola-route-14,serebii,page,en,https://www.serebii.net/pokearth/alola/route14.shtml,,Route 14,2026-12-03T06:06:49Z
+891,alola-route-14,pokepedia,page,fr,https://www.pokepedia.fr/Route_14_(Alola),,Route 14 (Alola),2026-12-03T05:54:36Z
+892,alola-route-15,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_15,,Alola Route 15,2026-12-03T05:54:28Z
+893,alola-route-15,serebii,page,en,https://www.serebii.net/pokearth/alola/route15.shtml,,Route 15,2026-12-03T06:06:50Z
+894,alola-route-15,pokepedia,page,fr,https://www.pokepedia.fr/Route_15_(Alola),,Route 15 (Alola),2026-12-03T05:54:38Z
+895,alola-route-16,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_16,,Alola Route 16,2026-12-03T05:54:29Z
+896,alola-route-16,serebii,page,en,https://www.serebii.net/pokearth/alola/route16.shtml,,Route 16,2026-12-03T06:06:51Z
+897,alola-route-16,pokepedia,page,fr,https://www.pokepedia.fr/Route_16_(Alola),,Route 16 (Alola),2026-12-03T05:54:40Z
+898,alola-route-17,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_17,,Alola Route 17,2026-12-03T05:54:30Z
+899,alola-route-17,serebii,page,en,https://www.serebii.net/pokearth/alola/route17.shtml,,Route 17,2026-12-03T06:06:52Z
+900,alola-route-17,pokepedia,page,fr,https://www.pokepedia.fr/Route_17_(Alola),,Route 17 (Alola),2026-12-03T05:54:42Z
+901,alola-route-2,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_2,,Alola Route 2,2026-12-03T05:54:31Z
+902,alola-route-2,serebii,page,en,https://www.serebii.net/pokearth/alola/route2.shtml,,Route 2,2026-12-03T06:06:53Z
+903,alola-route-2,pokepedia,page,fr,https://www.pokepedia.fr/Route_2_(Alola),,Route 2 (Alola),2026-12-03T05:54:44Z
+904,alola-route-3,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_3,,Alola Route 3,2026-12-03T05:54:32Z
+905,alola-route-3,serebii,page,en,https://www.serebii.net/pokearth/alola/route3.shtml,,Route 3,2026-12-03T06:06:54Z
+906,alola-route-3,pokepedia,page,fr,https://www.pokepedia.fr/Route_3_(Alola),,Route 3 (Alola),2026-12-03T05:54:46Z
+907,alola-route-4,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_4,,Alola Route 4,2026-12-03T05:54:33Z
+908,alola-route-4,serebii,page,en,https://www.serebii.net/pokearth/alola/route4.shtml,,Route 4,2026-12-03T06:06:55Z
+909,alola-route-4,pokepedia,page,fr,https://www.pokepedia.fr/Route_4_(Alola),,Route 4 (Alola),2026-12-03T05:54:47Z
+910,alola-route-5,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_5,,Alola Route 5,2026-12-03T05:54:34Z
+911,alola-route-5,serebii,page,en,https://www.serebii.net/pokearth/alola/route5.shtml,,Route 5,2026-12-03T06:06:56Z
+912,alola-route-5,pokepedia,page,fr,https://www.pokepedia.fr/Route_5_(Alola),,Route 5 (Alola),2026-12-03T05:54:49Z
+913,alola-route-6,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_6,,Alola Route 6,2026-12-03T05:54:35Z
+914,alola-route-6,serebii,page,en,https://www.serebii.net/pokearth/alola/route6.shtml,,Route 6,2026-12-03T06:06:57Z
+915,alola-route-6,pokepedia,page,fr,https://www.pokepedia.fr/Route_6_(Alola),,Route 6 (Alola),2026-12-03T05:54:51Z
+916,alola-route-7,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_7,,Alola Route 7,2026-12-03T05:54:36Z
+917,alola-route-7,serebii,page,en,https://www.serebii.net/pokearth/alola/route7.shtml,,Route 7,2026-12-03T06:06:58Z
+918,alola-route-7,pokepedia,page,fr,https://www.pokepedia.fr/Route_7_(Alola),,Route 7 (Alola),2026-12-03T05:54:53Z
+919,alola-route-8,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_8,,Alola Route 8,2026-12-03T05:54:37Z
+920,alola-route-8,serebii,page,en,https://www.serebii.net/pokearth/alola/route8.shtml,,Route 8,2026-12-03T06:06:59Z
+921,alola-route-8,pokepedia,page,fr,https://www.pokepedia.fr/Route_8_(Alola),,Route 8 (Alola),2026-12-03T05:54:55Z
+922,alola-route-9,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Alola_Route_9,,Alola Route 9,2026-12-03T05:54:38Z
+923,alola-route-9,serebii,page,en,https://www.serebii.net/pokearth/alola/route9.shtml,,Route 9,2026-12-03T06:07:00Z
+924,alola-route-9,pokepedia,page,fr,https://www.pokepedia.fr/Route_9_(Alola),,Route 9 (Alola),2026-12-03T05:54:57Z
+925,altar-of-the-moone,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Moone,,Altar of the Moone,2026-12-03T05:54:39Z
+926,altar-of-the-moone,serebii,page,en,https://www.serebii.net/pokearth/alola/altarofthemoone.shtml,,Altar of the Moone,2026-12-03T06:07:01Z
+927,altar-of-the-moone,pokepedia,page,fr,https://www.pokepedia.fr/Autel_de_la_Lune,,Autel de la Lune,2026-12-03T05:54:58Z
+928,altar-of-the-sunne,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Sunne,,Altar of the Sunne,2026-12-03T05:54:40Z
+929,altar-of-the-sunne,serebii,page,en,https://www.serebii.net/pokearth/alola/altarofthesunne.shtml,,Altar of the Sunne,2026-12-03T06:07:02Z
+930,altar-of-the-sunne,pokepedia,page,fr,https://www.pokepedia.fr/Autel_du_Soleil,,Autel du Soleil,2026-12-03T05:55:00Z
+931,ambrette-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ambrette_Town,,Ambrette Town,2026-12-03T05:54:41Z
+932,ambrette-town,serebii,page,en,https://www.serebii.net/pokearth/kalos/ambrettetown.shtml,,Ambrette Town,2026-12-03T06:07:03Z
+933,ambrette-town,pokepedia,page,fr,https://www.pokepedia.fr/Roche-sur-Gliffe,,Roche-sur-Gliffe,2026-12-03T05:55:00Z
+934,ancient-poni-path,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ancient_Poni_Path,,Ancient Poni Path,2026-12-03T05:54:42Z
+935,ancient-poni-path,serebii,page,en,https://www.serebii.net/pokearth/alola/ancientponipath.shtml,,Ancient Poni Path,2026-12-03T06:07:04Z
+936,ancient-poni-path,pokepedia,page,fr,https://www.pokepedia.fr/Vieille_Route,,Vieille Route,2026-12-03T05:55:03Z
+937,aquacorde-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Aquacorde_Town,,Aquacorde Town,2026-12-03T05:54:43Z
+938,aquacorde-town,serebii,page,en,https://www.serebii.net/pokearth/kalos/aquacordetown.shtml,,Aquacorde Town,2026-12-03T06:07:05Z
+939,aquacorde-town,pokepedia,page,fr,https://www.pokepedia.fr/Quarellis,,Quarellis,2026-12-03T05:55:03Z
+940,aspertia-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Aspertia_City,,Aspertia City,2026-12-03T05:54:44Z
+941,aspertia-city,serebii,page,en,https://www.serebii.net/pokearth/unova/aspertiacity.shtml,,Aspertia City,2026-12-03T06:07:06Z
+942,aspertia-city,pokepedia,page,fr,https://www.pokepedia.fr/Pavonnay,,Pavonnay,2026-12-03T05:55:06Z
+943,azure-bay,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Azure_Bay,,Azure Bay,2026-12-03T05:54:45Z
+944,azure-bay,serebii,page,en,https://www.serebii.net/pokearth/kalos/azurebay.shtml,,Azure Bay,2026-12-03T06:07:07Z
+945,azure-bay,pokepedia,page,fr,https://www.pokepedia.fr/Baie_Azur,,Baie Azur,2026-12-03T05:55:07Z
+946,battle-resort,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Battle_Resort,,Battle Resort,2026-12-03T05:54:46Z
+947,battle-resort,serebii,page,en,https://www.serebii.net/pokearth/hoenn/battleresort.shtml,,Battle Resort,2026-12-03T06:07:08Z
+948,battle-resort,pokepedia,page,fr,https://www.pokepedia.fr/Atoll_de_Combat,,Atoll de Combat,2026-12-03T05:55:09Z
+949,blush-mountain,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Blush_Mountain,,Blush Mountain,2026-12-03T05:54:47Z
+950,blush-mountain,serebii,page,en,https://www.serebii.net/pokearth/alola/blushmountain.shtml,,Blush Mountain,2026-12-03T06:07:09Z
+951,blush-mountain,pokepedia,page,fr,https://www.pokepedia.fr/Mont_Ardent_(Alola),,Mont Ardent (Alola),2026-12-03T05:55:10Z
+952,brooklet-hill,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Brooklet_Hill,,Brooklet Hill,2026-12-03T05:54:48Z
+953,brooklet-hill,serebii,page,en,https://www.serebii.net/pokearth/alola/brooklethill.shtml,,Brooklet Hill,2026-12-03T06:07:10Z
+954,brooklet-hill,pokepedia,page,fr,https://www.pokepedia.fr/Colline_Clapotis,,Colline Clapotis,2026-12-03T05:55:13Z
+955,brooklet-hill--totems-den,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Brooklet_Hill,,Brooklet Hill,2026-12-03T05:54:49Z
+956,brooklet-hill--totems-den,serebii,page,en,https://www.serebii.net/pokearth/alola/brooklethill.shtml,,Brooklet Hill,2026-12-03T06:07:11Z
+957,brooklet-hill--totems-den,pokepedia,page,fr,https://www.pokepedia.fr/Colline_Clapotis,,Colline Clapotis,2026-12-03T05:55:14Z
+958,castelia-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Castelia_City,,Castelia City,2026-12-03T05:54:50Z
+959,castelia-city,serebii,page,en,https://www.serebii.net/pokearth/unova/casteliacity.shtml,,Castelia City,2026-12-03T06:07:12Z
+960,castelia-city,pokepedia,page,fr,https://www.pokepedia.fr/Volucit%C3%A9,,Volucité,2026-12-03T05:55:18Z
+961,castelia-sewers,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Castelia_Sewers,,Castelia Sewers,2026-12-03T05:54:51Z
+962,castelia-sewers,serebii,page,en,https://www.serebii.net/pokearth/unova/casteliasewers.shtml,,Castelia Sewers,2026-12-03T06:07:13Z
+963,castelia-sewers,pokepedia,page,fr,https://www.pokepedia.fr/%C3%89gouts_de_Volucit%C3%A9,,Égouts de Volucité,2026-12-03T05:55:18Z
+964,celestial-tower,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Celestial_Tower,,Celestial Tower,2026-12-03T05:54:52Z
+965,celestial-tower,serebii,page,en,https://www.serebii.net/pokearth/unova/celestialtower.shtml,,Celestial Tower,2026-12-03T06:07:14Z
+966,celestial-tower,pokepedia,page,fr,https://www.pokepedia.fr/Tour_des_Cieux,,Tour des Cieux,2026-12-03T05:55:21Z
+967,challengers-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Challenger's_Cave,,Challenger's Cave,2026-12-03T05:54:53Z
+968,challengers-cave,serebii,page,en,https://www.serebii.net/pokearth/unova/challenger'scave.shtml,,Challenger's Cave,2026-12-03T06:07:15Z
+969,challengers-cave,pokepedia,page,fr,https://www.pokepedia.fr/Antre_d'Entra%C3%AEnement,,Antre d'Entraînement,2026-12-03T05:55:21Z
+970,chargestone-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Chargestone_Cave,,Chargestone Cave,2026-12-03T05:54:54Z
+971,chargestone-cave,serebii,page,en,https://www.serebii.net/pokearth/unova/chargestonecave.shtml,,Chargestone Cave,2026-12-03T06:07:16Z
+972,chargestone-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_%C3%89lectrolithe,,Grotte Électrolithe,2026-12-03T05:55:24Z
+973,clay-tunnel,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Clay_Tunnel,,Clay Tunnel,2026-12-03T05:54:55Z
+974,clay-tunnel,serebii,page,en,https://www.serebii.net/pokearth/unova/claytunnel.shtml,,Clay Tunnel,2026-12-03T06:07:17Z
+975,clay-tunnel,pokepedia,page,fr,https://www.pokepedia.fr/Route_Bardane,,Route Bardane,2026-12-03T05:55:26Z
+976,cold-storage,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Cold_Storage,,Cold Storage,2026-12-03T06:12:53Z
+977,cold-storage,serebii,page,en,https://www.serebii.net/pokearth/unova/coldstorage.shtml,,Cold Storage,2026-12-03T06:12:54Z
+978,cold-storage,pokepedia,page,fr,https://www.pokepedia.fr/Hangar_Frigorifique,,Hangar Frigorifique,2026-12-03T06:12:54Z
+979,connecting-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Connecting_Cave,,Connecting Cave,2026-12-03T05:54:56Z
+980,connecting-cave,serebii,page,en,https://www.serebii.net/pokearth/kalos/connectingcave.shtml,,Connecting Cave,2026-12-03T06:07:18Z
+981,connecting-cave,pokepedia,page,fr,https://www.pokepedia.fr/Cave_Connecterre,,Cave Connecterre,2026-12-03T05:55:27Z
+982,couriway-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Couriway_Town,,Couriway Town,2026-12-03T05:54:57Z
+983,couriway-town,serebii,page,en,https://www.serebii.net/pokearth/kalos/couriwaytown.shtml,,Couriway Town,2026-12-03T06:07:19Z
+984,couriway-town,pokepedia,page,fr,https://www.pokepedia.fr/Mozheim,,Mozheim,2026-12-03T05:55:29Z
+985,crescent-isle,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Crescent_Isle,,Crescent Isle,2026-12-03T05:54:58Z
+986,crescent-isle,serebii,page,en,https://www.serebii.net/pokearth/hoenn/crescentisle.shtml,,Crescent Isle,2026-12-03T06:07:20Z
+987,crescent-isle,pokepedia,page,fr,https://www.pokepedia.fr/%C3%8Ele_de_l'Arc,,Île de l'Arc,2026-12-03T05:55:29Z
+988,cyllage-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Cyllage_City,,Cyllage City,2026-12-03T05:54:59Z
+989,cyllage-city,serebii,page,en,https://www.serebii.net/pokearth/kalos/cyllagecity.shtml,,Cyllage City,2026-12-03T06:07:21Z
+990,cyllage-city,pokepedia,page,fr,https://www.pokepedia.fr/Relifac-le-Haut,,Relifac-le-Haut,2026-12-03T05:55:30Z
+991,desert-resort,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Desert_Resort,,Desert Resort,2026-12-03T05:55:00Z
+992,desert-resort,serebii,page,en,https://www.serebii.net/pokearth/unova/desertresort.shtml,,Desert Resort,2026-12-03T06:07:22Z
+993,desert-resort,pokepedia,page,fr,https://www.pokepedia.fr/D%C3%A9sert_D%C3%A9lassant,,Désert Délassant,2026-12-03T05:55:33Z
+994,digletts-tunnel,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Diglett's_Tunnel,,Diglett's Tunnel,2026-12-03T05:55:01Z
+995,digletts-tunnel,serebii,page,en,https://www.serebii.net/pokearth/alola/diglett'stunnel.shtml,,Diglett's Tunnel,2026-12-03T06:07:23Z
+996,digletts-tunnel,pokepedia,page,fr,https://www.pokepedia.fr/Tunnel_Taupiqueur,,Tunnel Taupiqueur,2026-12-03T05:55:34Z
+997,dividing-peak-tunnel,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Dividing_Peak_Tunnel,,Dividing Peak Tunnel,2026-12-03T05:55:02Z
+998,dividing-peak-tunnel,serebii,page,en,https://www.serebii.net/pokearth/alola/dividingpeaktunnel.shtml,,Dividing Peak Tunnel,2026-12-03T06:07:24Z
+999,dividing-peak-tunnel,pokepedia,page,fr,https://www.pokepedia.fr/Tunnel_Perce-Mont,,Tunnel Perce-Mont,2026-12-03T05:55:35Z
+1000,dragonspiral-tower,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Dragonspiral_Tower,,Dragonspiral Tower,2026-12-03T05:55:03Z
+1001,dragonspiral-tower,serebii,page,en,https://www.serebii.net/pokearth/unova/dragonspiraltower.shtml,,Dragonspiral Tower,2026-12-03T06:07:25Z
+1002,dragonspiral-tower,pokepedia,page,fr,https://www.pokepedia.fr/Tour_Dragospire,,Tour Dragospire,2026-12-03T05:55:38Z
+1003,dreamyard,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Dreamyard,,Dreamyard,2026-12-03T05:55:04Z
+1004,dreamyard,serebii,page,en,https://www.serebii.net/pokearth/unova/dreamyard.shtml,,Dreamyard,2026-12-03T06:07:26Z
+1005,dreamyard,pokepedia,page,fr,https://www.pokepedia.fr/Vestiges_du_R%C3%AAve,,Vestiges du Rêve,2026-12-03T05:55:40Z
+1006,driftveil-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Driftveil_City,,Driftveil City,2026-12-03T05:55:05Z
+1007,driftveil-city,serebii,page,en,https://www.serebii.net/pokearth/unova/driftveilcity.shtml,,Driftveil City,2026-12-03T06:07:27Z
+1008,driftveil-city,pokepedia,page,fr,https://www.pokepedia.fr/Port_Yoneuve,,Port Yoneuve,2026-12-03T05:55:41Z
+1009,driftveil-drawbridge,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Driftveil_Drawbridge,,Driftveil Drawbridge,2026-12-03T05:55:06Z
+1010,driftveil-drawbridge,serebii,page,en,https://www.serebii.net/pokearth/unova/driftveildrawbridge.shtml,,Driftveil Drawbridge,2026-12-03T06:07:28Z
+1011,driftveil-drawbridge,pokepedia,page,fr,https://www.pokepedia.fr/Pont_Yoneuve,,Pont Yoneuve,2026-12-03T05:55:42Z
+1012,exeggutor-island,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Exeggutor_Island,,Exeggutor Island,2026-12-03T05:55:07Z
+1013,exeggutor-island,serebii,page,en,https://www.serebii.net/pokearth/alola/exeggutorisland.shtml,,Exeggutor Island,2026-12-03T06:07:29Z
+1014,exeggutor-island,pokepedia,page,fr,https://www.pokepedia.fr/%C3%8Ele_Noadkoko,,Île Noadkoko,2026-12-03T05:55:44Z
+1015,fabled-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Fabled_Cave,,Fabled Cave,2026-12-03T05:55:08Z
+1016,fabled-cave,serebii,page,en,https://www.serebii.net/pokearth/hoenn/fabledcave.shtml,,Fabled Cave,2026-12-03T06:07:30Z
+1017,fabled-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_%C3%89vanescente,,Grotte Évanescente,2026-12-03T05:55:44Z
+1018,fallarbor-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Fallarbor_Town,,Fallarbor Town,2026-12-03T05:55:09Z
+1019,fallarbor-town,serebii,page,en,https://www.serebii.net/pokearth/hoenn/fallarbortown.shtml,,Fallarbor Town,2026-12-03T06:07:31Z
+1020,fallarbor-town,pokepedia,page,fr,https://www.pokepedia.fr/Aut%C3%A9quia,,Autéquia,2026-12-03T05:55:45Z
+1021,floccesy-ranch,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Floccesy_Ranch,,Floccesy Ranch,2026-12-03T05:55:10Z
+1022,floccesy-ranch,serebii,page,en,https://www.serebii.net/pokearth/unova/floccesyranch.shtml,,Floccesy Ranch,2026-12-03T06:07:32Z
+1023,floccesy-ranch,pokepedia,page,fr,https://www.pokepedia.fr/Ranch_d'Amaillide,,Ranch d'Amaillide,2026-12-03T05:55:47Z
+1024,floccesy-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Floccesy_Town,,Floccesy Town,2026-12-03T05:55:11Z
+1025,floccesy-town,serebii,page,en,https://www.serebii.net/pokearth/unova/floccesytown.shtml,,Floccesy Town,2026-12-03T06:07:33Z
+1026,floccesy-town,pokepedia,page,fr,https://www.pokepedia.fr/Amaillide,,Amaillide,2026-12-03T05:55:48Z
+1027,friend-safari,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Friend_Safari,,Friend Safari,2026-12-03T05:55:12Z
+1028,friend-safari,pokepedia,page,fr,https://www.pokepedia.fr/Safari_des_Amis,,Safari des Amis,2026-12-03T05:55:50Z
+1029,frost-cavern,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Frost_Cavern,,Frost Cavern,2026-12-03T05:55:13Z
+1030,frost-cavern,serebii,page,en,https://www.serebii.net/pokearth/kalos/frostcavern.shtml,,Frost Cavern,2026-12-03T06:07:34Z
+1031,frost-cavern,pokepedia,page,fr,https://www.pokepedia.fr/Caverne_Gel%C3%A9e_(Kalos),,Caverne Gelée (Kalos),2026-12-03T05:55:52Z
+1032,giant-chasm,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Giant_Chasm,,Giant Chasm,2026-12-03T05:55:14Z
+1033,giant-chasm,serebii,page,en,https://www.serebii.net/pokearth/unova/giantchasm.shtml,,Giant Chasm,2026-12-03T06:07:35Z
+1034,giant-chasm,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Cyclop%C3%A9enne,,Grotte Cyclopéenne,2026-12-03T05:55:52Z
+1035,glittering-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Glittering_Cave,,Glittering Cave,2026-12-03T05:55:15Z
+1036,glittering-cave,serebii,page,en,https://www.serebii.net/pokearth/kalos/glitteringcave.shtml,,Glittering Cave,2026-12-03T06:07:36Z
+1037,glittering-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_%C3%89tincelante,,Grotte Étincelante,2026-12-03T05:55:54Z
+1038,gnarled-den,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Gnarled_Den,,Gnarled Den,2026-12-03T05:55:16Z
+1039,gnarled-den,serebii,page,en,https://www.serebii.net/pokearth/hoenn/gnarledden.shtml,,Gnarled Den,2026-12-03T06:07:37Z
+1040,gnarled-den,pokepedia,page,fr,https://www.pokepedia.fr/Gouffre_Informe,,Gouffre Informe,2026-12-03T05:55:55Z
+1041,guidance-chamber,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mistralton_Cave,,Mistralton Cave,2026-12-03T05:55:17Z
+1042,guidance-chamber,serebii,page,en,https://www.serebii.net/pokearth/unova/mistraltoncave.shtml,,Mistralton Cave,2026-12-03T06:07:38Z
+1043,guidance-chamber,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Parsemille,,Grotte Parsemille,2026-12-03T05:55:57Z
+1044,haina-desert,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Haina_Desert,,Haina Desert,2026-12-03T05:55:18Z
+1045,haina-desert,serebii,page,en,https://www.serebii.net/pokearth/alola/hainadesert.shtml,,Haina Desert,2026-12-03T06:07:39Z
+1046,haina-desert,pokepedia,page,fr,https://www.pokepedia.fr/D%C3%A9sert_Haina,,Désert Haina,2026-12-03T05:55:58Z
+1047,hano-beach,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Hano_Beach,,Hano Beach,2026-12-03T05:55:19Z
+1048,hano-beach,serebii,page,en,https://www.serebii.net/pokearth/alola/hanobeach.shtml,,Hano Beach,2026-12-03T06:07:40Z
+1049,hano-beach,pokepedia,page,fr,https://www.pokepedia.fr/Plage_Hano-Hano,,Plage Hano-Hano,2026-12-03T05:56:00Z
+1050,hauoli-cemetery,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Hau'oli_Cemetery,,Hau'oli Cemetery,2026-12-03T06:12:54Z
+1051,hauoli-cemetery,serebii,page,en,https://www.serebii.net/pokearth/alola/hau'olicemetery.shtml,,Hau'oli Cemetery,2026-12-03T06:12:55Z
+1052,hauoli-cemetery,pokepedia,page,fr,https://www.pokepedia.fr/Cimeti%C3%A8re_d'Ekaeka,,Cimetière d'Ekaeka,2026-12-03T06:12:56Z
+1053,hauoli-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Hau'oli_City,,Hau'oli City,2026-12-03T05:55:20Z
+1054,hauoli-city,serebii,page,en,https://www.serebii.net/pokearth/alola/hau'olicity.shtml,,Hau'oli City,2026-12-03T06:07:42Z
+1055,hauoli-city,pokepedia,page,fr,https://www.pokepedia.fr/Ekaeka,,Ekaeka,2026-12-03T05:56:04Z
+1056,hauoli-city--shopping-district,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Hau'oli_City,,Hau'oli City,2026-12-03T05:55:21Z
+1057,hauoli-city--shopping-district,serebii,page,en,https://www.serebii.net/pokearth/alola/hau'olicity.shtml,,Hau'oli City,2026-12-03T06:07:43Z
+1058,hauoli-city--shopping-district,pokepedia,page,fr,https://www.pokepedia.fr/Ekaeka,,Ekaeka,2026-12-03T05:56:05Z
+1059,heahea-beach,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Heahea_Beach,,Heahea Beach,2026-12-03T05:55:22Z
+1060,heahea-beach,serebii,page,en,https://www.serebii.net/pokearth/alola/heaheabeach.shtml,,Heahea Beach,2026-12-03T06:07:44Z
+1061,heahea-beach,pokepedia,page,fr,https://www.pokepedia.fr/Plage_d'Ho'ohale,,Plage d'Ho'ohale,2026-12-03T05:56:07Z
+1062,heahea-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Heahea_City,,Heahea City,2026-12-03T05:55:23Z
+1063,heahea-city,serebii,page,en,https://www.serebii.net/pokearth/alola/heaheacity.shtml,,Heahea City,2026-12-03T06:07:45Z
+1064,heahea-city,pokepedia,page,fr,https://www.pokepedia.fr/Ho'ohale,,Ho'ohale,2026-12-03T05:56:10Z
+1065,hidden-grotto,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Hidden_Grotto,,Hidden Grotto,2026-12-03T05:55:24Z
+1066,hidden-grotto,pokepedia,page,fr,https://www.pokepedia.fr/Trou%C3%A9e_Cach%C3%A9e,,Trouée Cachée,2026-12-03T05:56:11Z
+1067,humilau-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Humilau_City,,Humilau City,2026-12-03T05:55:25Z
+1068,humilau-city,serebii,page,en,https://www.serebii.net/pokearth/unova/humilaucity.shtml,,Humilau City,2026-12-03T06:07:46Z
+1069,humilau-city,pokepedia,page,fr,https://www.pokepedia.fr/Papeloa,,Papeloa,2026-12-03T05:56:13Z
+1070,iceberg-chamber,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Underground_Ruins,,Underground Ruins,2026-12-03T05:55:26Z
+1071,iceberg-chamber,serebii,page,en,https://www.serebii.net/pokearth/unova/undergroundruins.shtml,,Underground Ruins,2026-12-03T06:07:47Z
+1072,iceberg-chamber,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_Enfouies_(Unys),,Ruines Enfouies (Unys),2026-12-03T05:56:14Z
+1073,icirrus-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Icirrus_City,,Icirrus City,2026-12-03T05:55:27Z
+1074,icirrus-city,serebii,page,en,https://www.serebii.net/pokearth/unova/icirruscity.shtml,,Icirrus City,2026-12-03T06:07:48Z
+1075,icirrus-city,pokepedia,page,fr,https://www.pokepedia.fr/Flocombe,,Flocombe,2026-12-03T05:56:16Z
+1076,iki-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Iki_Town,,Iki Town,2026-12-03T05:55:28Z
+1077,iki-town,serebii,page,en,https://www.serebii.net/pokearth/alola/ikitown.shtml,,Iki Town,2026-12-03T06:07:49Z
+1078,iki-town,pokepedia,page,fr,https://www.pokepedia.fr/Lili'i,,Lili'i,2026-12-03T05:56:18Z
+1079,iron-chamber,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Underground_Ruins,,Underground Ruins,2026-12-03T05:55:29Z
+1080,iron-chamber,serebii,page,en,https://www.serebii.net/pokearth/unova/undergroundruins.shtml,,Underground Ruins,2026-12-03T06:07:50Z
+1081,iron-chamber,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_Enfouies_(Unys),,Ruines Enfouies (Unys),2026-12-03T05:56:19Z
+1082,kalae-bay,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kala'e_Bay,,Kala'e Bay,2026-12-03T06:12:55Z
+1083,kalae-bay,serebii,page,en,https://www.serebii.net/pokearth/alola/kala'ebay.shtml,,Kala'e Bay,2026-12-03T06:12:56Z
+1084,kalae-bay,pokepedia,page,fr,https://www.pokepedia.fr/Baie_de_Kala'e,,Baie de Kala'e,2026-12-03T06:12:57Z
+1085,kalos-route-10,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_10,,Kalos Route 10,2026-12-03T05:55:30Z
+1086,kalos-route-10,serebii,page,en,https://www.serebii.net/pokearth/kalos/route10.shtml,,Route 10,2026-12-03T06:07:52Z
+1087,kalos-route-10,pokepedia,page,fr,https://www.pokepedia.fr/Route_10_(Kalos),,Route 10 (Kalos),2026-12-03T05:56:21Z
+1088,kalos-route-11,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_11,,Kalos Route 11,2026-12-03T05:55:31Z
+1089,kalos-route-11,serebii,page,en,https://www.serebii.net/pokearth/kalos/route11.shtml,,Route 11,2026-12-03T06:07:53Z
+1090,kalos-route-11,pokepedia,page,fr,https://www.pokepedia.fr/Route_11_(Kalos),,Route 11 (Kalos),2026-12-03T05:56:22Z
+1091,kalos-route-12,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_12,,Kalos Route 12,2026-12-03T05:55:32Z
+1092,kalos-route-12,serebii,page,en,https://www.serebii.net/pokearth/kalos/route12.shtml,,Route 12,2026-12-03T06:07:54Z
+1093,kalos-route-12,pokepedia,page,fr,https://www.pokepedia.fr/Route_12_(Kalos),,Route 12 (Kalos),2026-12-03T05:56:23Z
+1094,kalos-route-13,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_13,,Kalos Route 13,2026-12-03T05:55:33Z
+1095,kalos-route-13,serebii,page,en,https://www.serebii.net/pokearth/kalos/route13.shtml,,Route 13,2026-12-03T06:07:55Z
+1096,kalos-route-13,pokepedia,page,fr,https://www.pokepedia.fr/Route_13_(Kalos),,Route 13 (Kalos),2026-12-03T05:56:24Z
+1097,kalos-route-14,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_14,,Kalos Route 14,2026-12-03T05:55:34Z
+1098,kalos-route-14,serebii,page,en,https://www.serebii.net/pokearth/kalos/route14.shtml,,Route 14,2026-12-03T06:07:56Z
+1099,kalos-route-14,pokepedia,page,fr,https://www.pokepedia.fr/Route_14_(Kalos),,Route 14 (Kalos),2026-12-03T05:56:25Z
+1100,kalos-route-15,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_15,,Kalos Route 15,2026-12-03T05:55:35Z
+1101,kalos-route-15,serebii,page,en,https://www.serebii.net/pokearth/kalos/route15.shtml,,Route 15,2026-12-03T06:07:57Z
+1102,kalos-route-15,pokepedia,page,fr,https://www.pokepedia.fr/Route_15_(Kalos),,Route 15 (Kalos),2026-12-03T05:56:26Z
+1103,kalos-route-16,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_16,,Kalos Route 16,2026-12-03T05:55:36Z
+1104,kalos-route-16,serebii,page,en,https://www.serebii.net/pokearth/kalos/route16.shtml,,Route 16,2026-12-03T06:07:58Z
+1105,kalos-route-16,pokepedia,page,fr,https://www.pokepedia.fr/Route_16_(Kalos),,Route 16 (Kalos),2026-12-03T05:56:28Z
+1106,kalos-route-17,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_17,,Kalos Route 17,2026-12-03T05:55:37Z
+1107,kalos-route-17,serebii,page,en,https://www.serebii.net/pokearth/kalos/route17.shtml,,Route 17,2026-12-03T06:07:59Z
+1108,kalos-route-17,pokepedia,page,fr,https://www.pokepedia.fr/Route_17_(Kalos),,Route 17 (Kalos),2026-12-03T05:56:28Z
+1109,kalos-route-18,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_18,,Kalos Route 18,2026-12-03T05:55:38Z
+1110,kalos-route-18,serebii,page,en,https://www.serebii.net/pokearth/kalos/route18.shtml,,Route 18,2026-12-03T06:08:00Z
+1111,kalos-route-18,pokepedia,page,fr,https://www.pokepedia.fr/Route_18_(Kalos),,Route 18 (Kalos),2026-12-03T05:56:30Z
+1112,kalos-route-19,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_19,,Kalos Route 19,2026-12-03T05:55:39Z
+1113,kalos-route-19,serebii,page,en,https://www.serebii.net/pokearth/kalos/route19.shtml,,Route 19,2026-12-03T06:08:01Z
+1114,kalos-route-19,pokepedia,page,fr,https://www.pokepedia.fr/Route_19_(Kalos),,Route 19 (Kalos),2026-12-03T05:56:32Z
+1115,kalos-route-2,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_2,,Kalos Route 2,2026-12-03T05:55:40Z
+1116,kalos-route-2,serebii,page,en,https://www.serebii.net/pokearth/kalos/route2.shtml,,Route 2,2026-12-03T06:08:02Z
+1117,kalos-route-2,pokepedia,page,fr,https://www.pokepedia.fr/Route_2_(Kalos),,Route 2 (Kalos),2026-12-03T05:56:33Z
+1118,kalos-route-20,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_20,,Kalos Route 20,2026-12-03T05:55:41Z
+1119,kalos-route-20,serebii,page,en,https://www.serebii.net/pokearth/kalos/route20.shtml,,Route 20,2026-12-03T06:08:03Z
+1120,kalos-route-20,pokepedia,page,fr,https://www.pokepedia.fr/Route_20_(Kalos),,Route 20 (Kalos),2026-12-03T05:56:33Z
+1121,kalos-route-21,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_21,,Kalos Route 21,2026-12-03T05:55:42Z
+1122,kalos-route-21,serebii,page,en,https://www.serebii.net/pokearth/kalos/route21.shtml,,Route 21,2026-12-03T06:08:04Z
+1123,kalos-route-21,pokepedia,page,fr,https://www.pokepedia.fr/Route_21_(Kalos),,Route 21 (Kalos),2026-12-03T05:56:34Z
+1124,kalos-route-22,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_22,,Kalos Route 22,2026-12-03T05:55:43Z
+1125,kalos-route-22,serebii,page,en,https://www.serebii.net/pokearth/kalos/route22.shtml,,Route 22,2026-12-03T06:08:05Z
+1126,kalos-route-22,pokepedia,page,fr,https://www.pokepedia.fr/Route_22_(Kalos),,Route 22 (Kalos),2026-12-03T05:56:36Z
+1127,kalos-route-3,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_3,,Kalos Route 3,2026-12-03T05:55:44Z
+1128,kalos-route-3,serebii,page,en,https://www.serebii.net/pokearth/kalos/route3.shtml,,Route 3,2026-12-03T06:08:06Z
+1129,kalos-route-3,pokepedia,page,fr,https://www.pokepedia.fr/Route_3_(Kalos),,Route 3 (Kalos),2026-12-03T05:56:37Z
+1130,kalos-route-4,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_4,,Kalos Route 4,2026-12-03T05:55:45Z
+1131,kalos-route-4,serebii,page,en,https://www.serebii.net/pokearth/kalos/route4.shtml,,Route 4,2026-12-03T06:08:07Z
+1132,kalos-route-4,pokepedia,page,fr,https://www.pokepedia.fr/Route_4_(Kalos),,Route 4 (Kalos),2026-12-03T05:56:39Z
+1133,kalos-route-5,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_5,,Kalos Route 5,2026-12-03T05:55:46Z
+1134,kalos-route-5,serebii,page,en,https://www.serebii.net/pokearth/kalos/route5.shtml,,Route 5,2026-12-03T06:08:08Z
+1135,kalos-route-5,pokepedia,page,fr,https://www.pokepedia.fr/Route_5_(Kalos),,Route 5 (Kalos),2026-12-03T05:56:39Z
+1136,kalos-route-6,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_6,,Kalos Route 6,2026-12-03T05:55:47Z
+1137,kalos-route-6,serebii,page,en,https://www.serebii.net/pokearth/kalos/route6.shtml,,Route 6,2026-12-03T06:08:09Z
+1138,kalos-route-6,pokepedia,page,fr,https://www.pokepedia.fr/Route_6_(Kalos),,Route 6 (Kalos),2026-12-03T05:56:41Z
+1139,kalos-route-7,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_7,,Kalos Route 7,2026-12-03T05:55:48Z
+1140,kalos-route-7,serebii,page,en,https://www.serebii.net/pokearth/kalos/route7.shtml,,Route 7,2026-12-03T06:08:10Z
+1141,kalos-route-7,pokepedia,page,fr,https://www.pokepedia.fr/Route_7_(Kalos),,Route 7 (Kalos),2026-12-03T05:56:42Z
+1142,kalos-route-8,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_8,,Kalos Route 8,2026-12-03T05:55:49Z
+1143,kalos-route-8,serebii,page,en,https://www.serebii.net/pokearth/kalos/route8.shtml,,Route 8,2026-12-03T06:08:11Z
+1144,kalos-route-8,pokepedia,page,fr,https://www.pokepedia.fr/Route_8_(Kalos),,Route 8 (Kalos),2026-12-03T05:56:43Z
+1145,kalos-route-9,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Kalos_Route_9,,Kalos Route 9,2026-12-03T05:55:50Z
+1146,kalos-route-9,serebii,page,en,https://www.serebii.net/pokearth/kalos/route9.shtml,,Route 9,2026-12-03T06:08:12Z
+1147,kalos-route-9,pokepedia,page,fr,https://www.pokepedia.fr/Route_9_(Kalos),,Route 9 (Kalos),2026-12-03T05:56:45Z
+1148,kalos-victory-road,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Victory_Road_(Kalos),,Victory Road (Kalos),2026-12-03T05:55:51Z
+1149,kalos-victory-road,serebii,page,en,https://www.serebii.net/pokearth/kalos/victoryroad.shtml,,Victory Road,2026-12-03T06:08:13Z
+1150,kalos-victory-road,pokepedia,page,fr,https://www.pokepedia.fr/Route_Victoire_(Kalos),,Route Victoire (Kalos),2026-12-03T05:56:45Z
+1151,konikoni-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Konikoni_City,,Konikoni City,2026-12-03T05:55:52Z
+1152,konikoni-city,serebii,page,en,https://www.serebii.net/pokearth/alola/konikonicity.shtml,,Konikoni City,2026-12-03T06:08:14Z
+1153,konikoni-city,pokepedia,page,fr,https://www.pokepedia.fr/Konikoni,,Konikoni,2026-12-03T05:56:49Z
+1154,lake-of-the-moone,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Lake_of_the_Moone,,Lake of the Moone,2026-12-03T05:55:53Z
+1155,lake-of-the-moone,serebii,page,en,https://www.serebii.net/pokearth/alola/lakeofthemoone.shtml,,Lake of the Moone,2026-12-03T06:08:15Z
+1156,lake-of-the-moone,pokepedia,page,fr,https://www.pokepedia.fr/Lac_du_Halo_Lunaire,,Lac du Halo Lunaire,2026-12-03T05:56:50Z
+1157,lake-of-the-sunne,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Lake_of_the_Sunne,,Lake of the Sunne,2026-12-03T05:55:54Z
+1158,lake-of-the-sunne,serebii,page,en,https://www.serebii.net/pokearth/alola/lakeofthesunne.shtml,,Lake of the Sunne,2026-12-03T06:08:16Z
+1159,lake-of-the-sunne,pokepedia,page,fr,https://www.pokepedia.fr/Lac_du_Halo_Solaire,,Lac du Halo Solaire,2026-12-03T05:56:51Z
+1160,lavaridge-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Lavaridge_Town,,Lavaridge Town,2026-12-03T05:55:55Z
+1161,lavaridge-town,serebii,page,en,https://www.serebii.net/pokearth/hoenn/lavaridgetown.shtml,,Lavaridge Town,2026-12-03T06:08:17Z
+1162,lavaridge-town,pokepedia,page,fr,https://www.pokepedia.fr/Vermilava,,Vermilava,2026-12-03T05:56:54Z
+1163,laverre-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Laverre_City,,Laverre City,2026-12-03T05:55:56Z
+1164,laverre-city,serebii,page,en,https://www.serebii.net/pokearth/kalos/laverrecity.shtml,,Laverre City,2026-12-03T06:08:18Z
+1165,laverre-city,pokepedia,page,fr,https://www.pokepedia.fr/Romant-sous-Bois,,Romant-sous-Bois,2026-12-03T05:56:54Z
+1166,liberty-garden,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Liberty_Garden,,Liberty Garden,2026-12-03T05:55:57Z
+1167,liberty-garden,serebii,page,en,https://www.serebii.net/pokearth/unova/libertygarden.shtml,,Liberty Garden,2026-12-03T06:08:19Z
+1168,liberty-garden,pokepedia,page,fr,https://www.pokepedia.fr/%C3%8Ele_Libert%C3%A9,,Île Liberté,2026-12-03T05:56:56Z
+1169,lost-hotel,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Lost_Hotel,,Lost Hotel,2026-12-03T05:55:58Z
+1170,lost-hotel,serebii,page,en,https://www.serebii.net/pokearth/kalos/losthotel.shtml,,Lost Hotel,2026-12-03T06:08:20Z
+1171,lost-hotel,pokepedia,page,fr,https://www.pokepedia.fr/H%C3%B4tel_D%C3%A9solation,,Hôtel Désolation,2026-12-03T05:56:57Z
+1172,lostlorn-forest,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Lostlorn_Forest,,Lostlorn Forest,2026-12-03T05:55:59Z
+1173,lostlorn-forest,serebii,page,en,https://www.serebii.net/pokearth/unova/lostlornforest.shtml,,Lostlorn Forest,2026-12-03T06:08:21Z
+1174,lostlorn-forest,pokepedia,page,fr,https://www.pokepedia.fr/Bois_des_Illusions,,Bois des Illusions,2026-12-03T05:56:58Z
+1175,lumiose-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Lumiose_City,,Lumiose City,2026-12-03T05:56:00Z
+1176,lumiose-city,pokepedia,page,fr,https://www.pokepedia.fr/Illumis,,Illumis,2026-12-03T05:56:59Z
+1177,lush-jungle,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Lush_Jungle,,Lush Jungle,2026-12-03T05:56:01Z
+1178,lush-jungle,serebii,page,en,https://www.serebii.net/pokearth/alola/lushjungle.shtml,,Lush Jungle,2026-12-03T06:08:23Z
+1179,lush-jungle,pokepedia,page,fr,https://www.pokepedia.fr/Jungle_Sombrefeuille,,Jungle Sombrefeuille,2026-12-03T05:57:02Z
+1180,mahalo-trail--plank-bridge,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mahalo_Trail,,Mahalo Trail,2026-12-03T05:56:02Z
+1181,mahalo-trail--plank-bridge,serebii,page,en,https://www.serebii.net/pokearth/alola/mahalotrail.shtml,,Mahalo Trail,2026-12-03T06:08:24Z
+1182,mahalo-trail--plank-bridge,pokepedia,page,fr,https://www.pokepedia.fr/Sentier_de_Mahalo,,Sentier de Mahalo,2026-12-03T05:57:03Z
+1183,malie-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Malie_City,,Malie City,2026-12-03T05:56:03Z
+1184,malie-city,serebii,page,en,https://www.serebii.net/pokearth/alola/maliecity.shtml,,Malie City,2026-12-03T06:08:25Z
+1185,malie-city,pokepedia,page,fr,https://www.pokepedia.fr/Mali%C3%A9,,Malié,2026-12-03T05:57:06Z
+1186,malie-city--outer-cape,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Malie_City,,Malie City,2026-12-03T05:56:04Z
+1187,malie-city--outer-cape,serebii,page,en,https://www.serebii.net/pokearth/alola/maliecity.shtml,,Malie City,2026-12-03T06:08:26Z
+1188,malie-city--outer-cape,pokepedia,page,fr,https://www.pokepedia.fr/Mali%C3%A9,,Malié,2026-12-03T05:57:07Z
+1189,malie-garden,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Malie_Garden,,Malie Garden,2026-12-03T05:56:05Z
+1190,malie-garden,serebii,page,en,https://www.serebii.net/pokearth/alola/maliegarden.shtml,,Malie Garden,2026-12-03T06:08:27Z
+1191,malie-garden,pokepedia,page,fr,https://www.pokepedia.fr/Parc_de_Mali%C3%A9,,Parc de Malié,2026-12-03T05:57:10Z
+1192,marvelous-bridge,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Marvelous_Bridge,,Marvelous Bridge,2026-12-03T05:56:06Z
+1193,marvelous-bridge,serebii,page,en,https://www.serebii.net/pokearth/unova/marvelousbridge.shtml,,Marvelous Bridge,2026-12-03T06:08:28Z
+1194,marvelous-bridge,pokepedia,page,fr,https://www.pokepedia.fr/Pont_de_l'Inconnu,,Pont de l'Inconnu,2026-12-03T05:57:11Z
+1195,megalo-tower,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Megalo_Tower,,Megalo Tower,2026-12-03T05:56:07Z
+1196,megalo-tower,serebii,page,en,https://www.serebii.net/pokearth/alola/megalotower.shtml,,Megalo Tower,2026-12-03T06:08:29Z
+1197,melemele-meadow,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Melemele_Meadow,,Melemele Meadow,2026-12-03T05:56:08Z
+1198,melemele-meadow,serebii,page,en,https://www.serebii.net/pokearth/alola/melemelemeadow.shtml,,Melemele Meadow,2026-12-03T06:08:30Z
+1199,melemele-meadow,pokepedia,page,fr,https://www.pokepedia.fr/Jardin_de_Mele-Mele,,Jardin de Mele-Mele,2026-12-03T05:57:13Z
+1200,melemele-sea,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Melemele_Sea,,Melemele Sea,2026-12-03T05:56:09Z
+1201,melemele-sea,serebii,page,en,https://www.serebii.net/pokearth/alola/melemelesea.shtml,,Melemele Sea,2026-12-03T06:08:31Z
+1202,melemele-sea,pokepedia,page,fr,https://www.pokepedia.fr/Mer_de_Mele-Mele,,Mer de Mele-Mele,2026-12-03T05:57:14Z
+1203,memorial-hill,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Memorial_Hill,,Memorial Hill,2026-12-03T05:56:10Z
+1204,memorial-hill,serebii,page,en,https://www.serebii.net/pokearth/alola/memorialhill.shtml,,Memorial Hill,2026-12-03T06:08:32Z
+1205,memorial-hill,pokepedia,page,fr,https://www.pokepedia.fr/Colline_Memento,,Colline Memento,2026-12-03T05:57:16Z
+1206,mirage-spot-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mirage_Caves,,Mirage Caves,2026-12-03T05:56:11Z
+1207,mirage-spot-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Mirage,,Grotte Mirage,2026-12-03T05:57:17Z
+1208,mirage-spot-forest,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mirage_Forests,,Mirage Forests,2026-12-03T05:56:12Z
+1209,mirage-spot-forest,pokepedia,page,fr,https://www.pokepedia.fr/For%C3%AAt_Mirage,,Forêt Mirage,2026-12-03T05:57:18Z
+1210,mirage-spot-island,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mirage_Island_(Generation_III),,Mirage Island (Generation III),2026-12-03T05:56:13Z
+1211,mirage-spot-island,pokepedia,page,fr,https://www.pokepedia.fr/%C3%8Ele_Mirage,,Île Mirage,2026-12-03T05:57:20Z
+1212,mirage-spot-mountain,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mirage_Mountains,,Mirage Mountains,2026-12-03T05:56:14Z
+1213,mirage-spot-mountain,pokepedia,page,fr,https://www.pokepedia.fr/Mont_Mirage,,Mont Mirage,2026-12-03T05:57:20Z
+1214,mistralton-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mistralton_Cave,,Mistralton Cave,2026-12-03T05:56:15Z
+1215,mistralton-cave,serebii,page,en,https://www.serebii.net/pokearth/unova/mistraltoncave.shtml,,Mistralton Cave,2026-12-03T06:08:37Z
+1216,mistralton-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Parsemille,,Grotte Parsemille,2026-12-03T05:57:22Z
+1217,moor-of-icirrus,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Moor_of_Icirrus,,Moor of Icirrus,2026-12-03T05:56:16Z
+1218,moor-of-icirrus,serebii,page,en,https://www.serebii.net/pokearth/unova/mooroficirrus.shtml,,Moor of Icirrus,2026-12-03T06:08:38Z
+1219,moor-of-icirrus,pokepedia,page,fr,https://www.pokepedia.fr/Tourbi%C3%A8re_Flocombe,,Tourbière Flocombe,2026-12-03T05:57:23Z
+1220,mount-hokulani,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mount_Hokulani,,Mount Hokulani,2026-12-03T05:56:17Z
+1221,mount-hokulani,serebii,page,en,https://www.serebii.net/pokearth/alola/mounthokulani.shtml,,Mount Hokulani,2026-12-03T06:08:39Z
+1222,mount-hokulani,pokepedia,page,fr,https://www.pokepedia.fr/Mont_Hokulani,,Mont Hokulani,2026-12-03T05:57:24Z
+1223,mount-lanakila,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Mount_Lanakila,,Mount Lanakila,2026-12-03T05:56:18Z
+1224,mount-lanakila,serebii,page,en,https://www.serebii.net/pokearth/alola/mountlanakila.shtml,,Mount Lanakila,2026-12-03T06:08:40Z
+1225,mount-lanakila,pokepedia,page,fr,https://www.pokepedia.fr/Mont_Lanakila,,Mont Lanakila,2026-12-03T05:57:28Z
+1226,nacrene-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Nacrene_City,,Nacrene City,2026-12-03T05:56:19Z
+1227,nacrene-city,serebii,page,en,https://www.serebii.net/pokearth/unova/nacrenecity.shtml,,Nacrene City,2026-12-03T06:08:41Z
+1228,nacrene-city,pokepedia,page,fr,https://www.pokepedia.fr/Maillard,,Maillard,2026-12-03T05:57:30Z
+1229,nameless-cavern,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Nameless_Cavern,,Nameless Cavern,2026-12-03T05:56:20Z
+1230,nameless-cavern,serebii,page,en,https://www.serebii.net/pokearth/hoenn/namelesscavern.shtml,,Nameless Cavern,2026-12-03T06:08:42Z
+1231,nameless-cavern,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Oubli%C3%A9e,,Grotte Oubliée,2026-12-03T05:57:31Z
+1232,nature-preserve,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Nature_Preserve,,Nature Preserve,2026-12-03T05:56:21Z
+1233,nature-preserve,serebii,page,en,https://www.serebii.net/pokearth/unova/naturepreserve.shtml,,Nature Preserve,2026-12-03T06:08:43Z
+1234,nature-preserve,pokepedia,page,fr,https://www.pokepedia.fr/R%C3%A9serve_Naturelle,,Réserve Naturelle,2026-12-03T05:57:32Z
+1235,ns-castle,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/N's_Castle,,N's Castle,2026-12-03T05:56:22Z
+1236,ns-castle,serebii,page,en,https://www.serebii.net/pokearth/unova/n'scastle.shtml,,N's Castle,2026-12-03T06:08:44Z
+1237,ns-castle,pokepedia,page,fr,https://www.pokepedia.fr/Palais_de_N,,Palais de N,2026-12-03T05:57:35Z
+1238,nuvema-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Nuvema_Town,,Nuvema Town,2026-12-03T05:56:23Z
+1239,nuvema-town,serebii,page,en,https://www.serebii.net/pokearth/unova/nuvematown.shtml,,Nuvema Town,2026-12-03T06:08:45Z
+1240,nuvema-town,pokepedia,page,fr,https://www.pokepedia.fr/Renouet,,Renouet,2026-12-03T05:57:37Z
+1241,p2-laboratory,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/P2_Laboratory,,P2 Laboratory,2026-12-03T05:56:24Z
+1242,p2-laboratory,serebii,page,en,https://www.serebii.net/pokearth/unova/p2laboratory.shtml,,P2 Laboratory,2026-12-03T06:08:46Z
+1243,p2-laboratory,pokepedia,page,fr,https://www.pokepedia.fr/Labo_P2,,Labo P2,2026-12-03T05:57:39Z
+1244,paniola-ranch,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Paniola_Ranch,,Paniola Ranch,2026-12-03T05:56:25Z
+1245,paniola-ranch,serebii,page,en,https://www.serebii.net/pokearth/alola/paniolaranch.shtml,,Paniola Ranch,2026-12-03T06:08:47Z
+1246,paniola-ranch,pokepedia,page,fr,https://www.pokepedia.fr/Ranch_Ohana,,Ranch Ohana,2026-12-03T05:57:41Z
+1247,paniola-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Paniola_Town,,Paniola Town,2026-12-03T05:56:26Z
+1248,paniola-town,serebii,page,en,https://www.serebii.net/pokearth/alola/paniolatown.shtml,,Paniola Town,2026-12-03T06:08:48Z
+1249,paniola-town,pokepedia,page,fr,https://www.pokepedia.fr/Ohana,,Ohana,2026-12-03T05:57:42Z
+1250,parfum-palace,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Parfum_Palace,,Parfum Palace,2026-12-03T05:56:27Z
+1251,parfum-palace,serebii,page,en,https://www.serebii.net/pokearth/kalos/parfumpalace.shtml,,Parfum Palace,2026-12-03T06:08:49Z
+1252,parfum-palace,pokepedia,page,fr,https://www.pokepedia.fr/Palais_Chaydeuvre,,Palais Chaydeuvre,2026-12-03T05:57:43Z
+1253,pathless-plain,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Pathless_Plain,,Pathless Plain,2026-12-03T05:56:28Z
+1254,pathless-plain,serebii,page,en,https://www.serebii.net/pokearth/hoenn/pathlessplain.shtml,,Pathless Plain,2026-12-03T06:08:50Z
+1255,pathless-plain,pokepedia,page,fr,https://www.pokepedia.fr/Plaine_Sans_Nom,,Plaine Sans Nom,2026-12-03T05:57:44Z
+1256,pinwheel-forest,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Pinwheel_Forest,,Pinwheel Forest,2026-12-03T05:56:29Z
+1257,pinwheel-forest,serebii,page,en,https://www.serebii.net/pokearth/unova/pinwheelforest.shtml,,Pinwheel Forest,2026-12-03T06:08:51Z
+1258,pinwheel-forest,pokepedia,page,fr,https://www.pokepedia.fr/For%C3%AAt_d'Empoigne,,Forêt d'Empoigne,2026-12-03T05:57:45Z
+1259,pokemon-village,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Village,,Pokémon Village,2026-12-03T05:56:30Z
+1260,pokemon-village,serebii,page,en,https://www.serebii.net/pokearth/kalos/pokemonvillage.shtml,,Pokemon Village,2026-12-03T06:08:52Z
+1261,pokemon-village,pokepedia,page,fr,https://www.pokepedia.fr/Village_Pok%C3%A9mon,,Village Pokémon,2026-12-03T05:57:47Z
+1262,poni-breaker-coast,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Poni_Breaker_Coast,,Poni Breaker Coast,2026-12-03T05:56:31Z
+1263,poni-breaker-coast,serebii,page,en,https://www.serebii.net/pokearth/alola/ponibreakercoast.shtml,,Poni Breaker Coast,2026-12-03T06:08:53Z
+1264,poni-breaker-coast,pokepedia,page,fr,https://www.pokepedia.fr/R%C3%A9cif_de_Poni,,Récif de Poni,2026-12-03T05:57:48Z
+1265,poni-coast,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Poni_Coast,,Poni Coast,2026-12-03T05:56:32Z
+1266,poni-coast,serebii,page,en,https://www.serebii.net/pokearth/alola/ponicoast.shtml,,Poni Coast,2026-12-03T06:08:54Z
+1267,poni-coast,pokepedia,page,fr,https://www.pokepedia.fr/C%C3%B4te_de_Poni,,Côte de Poni,2026-12-03T05:57:49Z
+1268,poni-gauntlet,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Poni_Gauntlet,,Poni Gauntlet,2026-12-03T05:56:33Z
+1269,poni-gauntlet,serebii,page,en,https://www.serebii.net/pokearth/alola/ponigauntlet.shtml,,Poni Gauntlet,2026-12-03T06:08:56Z
+1270,poni-gauntlet,pokepedia,page,fr,https://www.pokepedia.fr/Chemin_du_D%C3%A9fi,,Chemin du Défi,2026-12-03T05:57:51Z
+1271,poni-grove,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Poni_Grove,,Poni Grove,2026-12-03T05:56:34Z
+1272,poni-grove,serebii,page,en,https://www.serebii.net/pokearth/alola/ponigrove.shtml,,Poni Grove,2026-12-03T06:08:56Z
+1273,poni-grove,pokepedia,page,fr,https://www.pokepedia.fr/For%C3%AAt_de_Poni,,Forêt de Poni,2026-12-03T05:57:52Z
+1274,poni-meadow,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Poni_Meadow,,Poni Meadow,2026-12-03T05:56:35Z
+1275,poni-meadow,serebii,page,en,https://www.serebii.net/pokearth/alola/ponimeadow.shtml,,Poni Meadow,2026-12-03T06:08:57Z
+1276,poni-meadow,pokepedia,page,fr,https://www.pokepedia.fr/Jardin_de_Poni,,Jardin de Poni,2026-12-03T05:57:54Z
+1277,poni-plains,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Poni_Plains,,Poni Plains,2026-12-03T05:56:36Z
+1278,poni-plains,serebii,page,en,https://www.serebii.net/pokearth/alola/poniplains.shtml,,Poni Plains,2026-12-03T06:08:58Z
+1279,poni-plains,pokepedia,page,fr,https://www.pokepedia.fr/Plaine_de_Poni,,Plaine de Poni,2026-12-03T05:57:56Z
+1280,poni-wilds,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Poni_Wilds,,Poni Wilds,2026-12-03T05:56:37Z
+1281,poni-wilds,serebii,page,en,https://www.serebii.net/pokearth/alola/poniwilds.shtml,,Poni Wilds,2026-12-03T06:08:59Z
+1282,poni-wilds,pokepedia,page,fr,https://www.pokepedia.fr/Prairie_de_Poni,,Prairie de Poni,2026-12-03T05:57:59Z
+1283,reflection-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Reflection_Cave,,Reflection Cave,2026-12-03T05:56:38Z
+1284,reflection-cave,serebii,page,en,https://www.serebii.net/pokearth/kalos/reflectioncave.shtml,,Reflection Cave,2026-12-03T06:09:00Z
+1285,reflection-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Miroitante,,Grotte Miroitante,2026-12-03T05:58:00Z
+1286,relic-castle,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Relic_Castle,,Relic Castle,2026-12-03T05:56:39Z
+1287,relic-castle,serebii,page,en,https://www.serebii.net/pokearth/unova/reliccastle.shtml,,Relic Castle,2026-12-03T06:09:01Z
+1288,relic-castle,pokepedia,page,fr,https://www.pokepedia.fr/Ch%C3%A2teau_Enfoui,,Château Enfoui,2026-12-03T05:58:01Z
+1289,relic-passage,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Relic_Passage,,Relic Passage,2026-12-03T05:56:40Z
+1290,relic-passage,serebii,page,en,https://www.serebii.net/pokearth/unova/relicpassage.shtml,,Relic Passage,2026-12-03T06:09:02Z
+1291,relic-passage,pokepedia,page,fr,https://www.pokepedia.fr/Chemin_Enfoui,,Chemin Enfoui,2026-12-03T05:58:02Z
+1292,resolution-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Resolution_Cave,,Resolution Cave,2026-12-03T05:56:41Z
+1293,resolution-cave,serebii,page,en,https://www.serebii.net/pokearth/alola/resolutioncave.shtml,,Resolution Cave,2026-12-03T06:09:03Z
+1294,resolution-cave,pokepedia,page,fr,https://www.pokepedia.fr/Caverne_Coda,,Caverne Coda,2026-12-03T05:58:04Z
+1295,reversal-mountain,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Reversal_Mountain,,Reversal Mountain,2026-12-03T05:56:42Z
+1296,reversal-mountain,serebii,page,en,https://www.serebii.net/pokearth/unova/reversalmountain.shtml,,Reversal Mountain,2026-12-03T06:09:04Z
+1297,reversal-mountain,pokepedia,page,fr,https://www.pokepedia.fr/Mont_Renenvers,,Mont Renenvers,2026-12-03T05:58:05Z
+1298,rock-peak-chamber,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Underground_Ruins,,Underground Ruins,2026-12-03T05:56:43Z
+1299,rock-peak-chamber,serebii,page,en,https://www.serebii.net/pokearth/unova/undergroundruins.shtml,,Underground Ruins,2026-12-03T06:09:05Z
+1300,rock-peak-chamber,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_Enfouies_(Unys),,Ruines Enfouies (Unys),2026-12-03T05:58:05Z
+1301,royal-avenue,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Royal_Avenue,,Royal Avenue,2026-12-03T05:56:44Z
+1302,royal-avenue,serebii,page,en,https://www.serebii.net/pokearth/alola/royalavenue.shtml,,Royal Avenue,2026-12-03T06:09:06Z
+1303,royal-avenue,pokepedia,page,fr,https://www.pokepedia.fr/Rue_du_D%C3%B4me_Royal,,Rue du Dôme Royal,2026-12-03T05:58:06Z
+1304,ruins-of-abundance,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ruins_of_Abundance,,Ruins of Abundance,2026-12-03T05:56:45Z
+1305,ruins-of-abundance,serebii,page,en,https://www.serebii.net/pokearth/alola/ruinsofabundance.shtml,,Ruins of Abundance,2026-12-03T06:09:07Z
+1306,ruins-of-abundance,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_de_l'Essor,,Ruines de l'Essor,2026-12-03T05:58:08Z
+1307,ruins-of-conflict,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ruins_of_Conflict,,Ruins of Conflict,2026-12-03T05:56:46Z
+1308,ruins-of-conflict,serebii,page,en,https://www.serebii.net/pokearth/alola/ruinsofconflict.shtml,,Ruins of Conflict,2026-12-03T06:09:08Z
+1309,ruins-of-conflict,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_du_Conflit,,Ruines du Conflit,2026-12-03T05:58:09Z
+1310,ruins-of-hope,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ruins_of_Hope,,Ruins of Hope,2026-12-03T05:56:47Z
+1311,ruins-of-hope,serebii,page,en,https://www.serebii.net/pokearth/alola/ruinsofhope.shtml,,Ruins of Hope,2026-12-03T06:09:09Z
+1312,ruins-of-hope,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_de_l'Au-Del%C3%A0,,Ruines de l'Au-Delà,2026-12-03T05:58:10Z
+1313,ruins-of-life,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ruins_of_Life,,Ruins of Life,2026-12-03T05:56:48Z
+1314,ruins-of-life,serebii,page,en,https://www.serebii.net/pokearth/alola/ruinsoflife.shtml,,Ruins of Life,2026-12-03T06:09:10Z
+1315,ruins-of-life,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_de_l'%C3%89veil,,Ruines de l'Éveil,2026-12-03T05:58:12Z
+1316,rumination-field,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Pinwheel_Forest,,Pinwheel Forest,2026-12-03T05:56:49Z
+1317,rumination-field,serebii,page,en,https://www.serebii.net/pokearth/unova/pinwheelforest.shtml,,Pinwheel Forest,2026-12-03T06:09:11Z
+1318,rumination-field,pokepedia,page,fr,https://www.pokepedia.fr/For%C3%AAt_d'Empoigne,,Forêt d'Empoigne,2026-12-03T05:58:12Z
+1319,sandy-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Sandy_Cave,,Sandy Cave,2026-12-03T05:56:50Z
+1320,sandy-cave,serebii,page,en,https://www.serebii.net/pokearth/alola/sandycave.shtml,,Sandy Cave,2026-12-03T06:09:12Z
+1321,sandy-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_de_la_Plage,,Grotte de la Plage,2026-12-03T05:58:13Z
+1322,santalune-forest,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Santalune_Forest,,Santalune Forest,2026-12-03T05:56:51Z
+1323,santalune-forest,serebii,page,en,https://www.serebii.net/pokearth/kalos/santaluneforest.shtml,,Santalune Forest,2026-12-03T06:09:13Z
+1324,santalune-forest,pokepedia,page,fr,https://www.pokepedia.fr/For%C3%AAt_de_Neuvartault,,Forêt de Neuvartault,2026-12-03T05:58:15Z
+1325,scorched-slab,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Scorched_Slab,,Scorched Slab,2026-12-03T05:56:52Z
+1326,scorched-slab,serebii,page,en,https://www.serebii.net/pokearth/hoenn/scorchedslab.shtml,,Scorched Slab,2026-12-03T06:09:14Z
+1327,scorched-slab,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Z%C3%A9nith,,Grotte Zénith,2026-12-03T05:58:16Z
+1328,sea-mauville,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Sea_Mauville,,Sea Mauville,2026-12-03T05:56:53Z
+1329,sea-mauville,serebii,page,en,https://www.serebii.net/pokearth/hoenn/seamauville.shtml,,Sea Mauville,2026-12-03T06:09:15Z
+1330,sea-mauville,pokepedia,page,fr,https://www.pokepedia.fr/Lavandia_Sea,,Lavandia Sea,2026-12-03T05:58:18Z
+1331,sea-spirits-den,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Sea_Spirit's_Den,,Sea Spirit's Den,2026-12-03T05:56:54Z
+1332,sea-spirits-den,serebii,page,en,https://www.serebii.net/pokearth/kalos/seaspirit'sden.shtml,,Sea Spirit's Den,2026-12-03T06:09:16Z
+1333,sea-spirits-den,pokepedia,page,fr,https://www.pokepedia.fr/Antre_N%C3%A9r%C3%A9en,,Antre Néréen,2026-12-03T05:58:18Z
+1334,seafolk-village,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Seafolk_Village,,Seafolk Village,2026-12-03T05:56:55Z
+1335,seafolk-village,serebii,page,en,https://www.serebii.net/pokearth/alola/seafolkvillage.shtml,,Seafolk Village,2026-12-03T06:09:17Z
+1336,seafolk-village,pokepedia,page,fr,https://www.pokepedia.fr/Village_Flottant,,Village Flottant,2026-12-03T05:58:21Z
+1337,sealed-chamber,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Sealed_Chamber,,Sealed Chamber,2026-12-03T05:56:56Z
+1338,sealed-chamber,serebii,page,en,https://www.serebii.net/pokearth/hoenn/sealedchamber.shtml,,Sealed Chamber,2026-12-03T06:09:18Z
+1339,sealed-chamber,pokepedia,page,fr,https://www.pokepedia.fr/Sanctuaire_(Hoenn),,Sanctuaire (Hoenn),2026-12-03T05:58:22Z
+1340,seaside-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Seaside_Cave,,Seaside Cave,2026-12-03T05:56:57Z
+1341,seaside-cave,serebii,page,en,https://www.serebii.net/pokearth/unova/seasidecave.shtml,,Seaside Cave,2026-12-03T06:09:19Z
+1342,seaside-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Littorale_(Unys),,Grotte Littorale (Unys),2026-12-03T05:58:24Z
+1343,seaward-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Seaward_Cave,,Seaward Cave,2026-12-03T05:56:58Z
+1344,seaward-cave,serebii,page,en,https://www.serebii.net/pokearth/alola/seawardcave.shtml,,Seaward Cave,2026-12-03T06:09:20Z
+1345,seaward-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Verlamer,,Grotte Verlamer,2026-12-03T05:58:25Z
+1346,shalour-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Shalour_City,,Shalour City,2026-12-03T05:56:59Z
+1347,shalour-city,serebii,page,en,https://www.serebii.net/pokearth/kalos/shalourcity.shtml,,Shalour City,2026-12-03T06:09:21Z
+1348,shalour-city,pokepedia,page,fr,https://www.pokepedia.fr/Yantreizh,,Yantreizh,2026-12-03T05:58:26Z
+1349,soaring-in-the-sky,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Soaring_in_the_sky,,Soaring in the sky,2026-12-03T05:57:00Z
+1350,soaring-in-the-sky,serebii,page,en,https://www.serebii.net/pokearth/hoenn/soaringinthesky.shtml,,Soaring in the Sky,2026-12-03T06:09:22Z
+1351,soaring-in-the-sky,pokepedia,page,fr,https://www.pokepedia.fr/Grand_Envol,,Grand Envol,2026-12-03T05:58:27Z
+1352,strange-house,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Strange_House,,Strange House,2026-12-03T05:57:01Z
+1353,strange-house,serebii,page,en,https://www.serebii.net/pokearth/unova/strangehouse.shtml,,Strange House,2026-12-03T06:09:23Z
+1354,strange-house,pokepedia,page,fr,https://www.pokepedia.fr/Manoir_de_l'%C3%89trange,,Manoir de l'Étrange,2026-12-03T05:58:28Z
+1355,striaton-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Striaton_City,,Striaton City,2026-12-03T05:57:02Z
+1356,striaton-city,serebii,page,en,https://www.serebii.net/pokearth/unova/striatoncity.shtml,,Striaton City,2026-12-03T06:09:24Z
+1357,striaton-city,pokepedia,page,fr,https://www.pokepedia.fr/Ogoesse,,Ogoesse,2026-12-03T05:58:31Z
+1358,tapu-village,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Tapu_Village,,Tapu Village,2026-12-03T05:57:03Z
+1359,tapu-village,serebii,page,en,https://www.serebii.net/pokearth/alola/tapuvillage.shtml,,Tapu Village,2026-12-03T06:09:25Z
+1360,tapu-village,pokepedia,page,fr,https://www.pokepedia.fr/Village_Toko,,Village Toko,2026-12-03T05:58:32Z
+1361,team-flare-secret-hq,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Team_Flare_Secret_HQ,,Team Flare Secret HQ,2026-12-03T05:57:04Z
+1362,team-flare-secret-hq,pokepedia,page,fr,https://www.pokepedia.fr/Repaire_Team_Flare,,Repaire Team Flare,2026-12-03T05:58:34Z
+1363,team-rockets-castle,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Team_Rocket's_Castle,,Team Rocket's Castle,2026-12-03T05:57:05Z
+1364,team-rockets-castle,serebii,page,en,https://www.serebii.net/pokearth/alola/teamrocket'scastle.shtml,,Team Rocket's Castle,2026-12-03T06:09:26Z
+1365,team-rockets-castle,pokepedia,page,fr,https://www.pokepedia.fr/Ch%C3%A2teau_Rocket,,Château Rocket,2026-12-03T05:58:36Z
+1366,ten-carat-hill,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ten_Carat_Hill,,Ten Carat Hill,2026-12-03T05:57:06Z
+1367,ten-carat-hill,serebii,page,en,https://www.serebii.net/pokearth/alola/tencarathill.shtml,,Ten Carat Hill,2026-12-03T06:09:27Z
+1368,ten-carat-hill,pokepedia,page,fr,https://www.pokepedia.fr/Colline_Dicarat,,Colline Dicarat,2026-12-03T05:58:37Z
+1369,ten-carat-hill--farthest-hollow,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ten_Carat_Hill,,Ten Carat Hill,2026-12-03T05:57:07Z
+1370,ten-carat-hill--farthest-hollow,serebii,page,en,https://www.serebii.net/pokearth/alola/tencarathill.shtml,,Ten Carat Hill,2026-12-03T06:09:28Z
+1371,ten-carat-hill--farthest-hollow,pokepedia,page,fr,https://www.pokepedia.fr/Colline_Dicarat,,Colline Dicarat,2026-12-03T05:58:38Z
+1372,terminus-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Terminus_Cave,,Terminus Cave,2026-12-03T05:57:08Z
+1373,terminus-cave,serebii,page,en,https://www.serebii.net/pokearth/kalos/terminuscave.shtml,,Terminus Cave,2026-12-03T06:09:29Z
+1374,terminus-cave,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Coda,,Grotte Coda,2026-12-03T05:58:40Z
+1375,tower-of-mastery,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Tower_of_Mastery,,Tower of Mastery,2026-12-03T05:57:10Z
+1376,tower-of-mastery,serebii,page,en,https://www.serebii.net/pokearth/kalos/towerofmastery.shtml,,Tower of Mastery,2026-12-03T06:09:31Z
+1377,tower-of-mastery,pokepedia,page,fr,https://www.pokepedia.fr/Tour_Ma%C3%AEtrise,,Tour Maîtrise,2026-12-03T05:58:42Z
+1378,trackless-forest,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Trackless_Forest,,Trackless Forest,2026-12-03T05:57:11Z
+1379,trackless-forest,serebii,page,en,https://www.serebii.net/pokearth/hoenn/tracklessforest.shtml,,Trackless Forest,2026-12-03T06:09:32Z
+1380,trackless-forest,pokepedia,page,fr,https://www.pokepedia.fr/For%C3%AAt_Imp%C3%A9n%C3%A9trable,,Forêt Impénétrable,2026-12-03T05:58:43Z
+1381,trial-chamber,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Victory_Road_(Black_and_White),,Victory Road (Black and White),2026-12-03T05:57:12Z
+1382,trial-chamber,pokepedia,page,fr,https://www.pokepedia.fr/Route_Victoire_(Noir_et_Blanc),,Route Victoire (Noir et Blanc),2026-12-03T05:58:45Z
+1383,twist-mountain,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Twist_Mountain,,Twist Mountain,2026-12-03T05:57:13Z
+1384,twist-mountain,serebii,page,en,https://www.serebii.net/pokearth/unova/twistmountain.shtml,,Twist Mountain,2026-12-03T06:09:33Z
+1385,twist-mountain,pokepedia,page,fr,https://www.pokepedia.fr/Mont_For%C3%A9,,Mont Foré,2026-12-03T05:58:48Z
+1386,ulaula-beach,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ula'ula_Beach,,Ula'ula Beach,2026-12-03T06:12:56Z
+1387,ulaula-beach,serebii,page,en,https://www.serebii.net/pokearth/alola/ula'ulabeach.shtml,,Ula'ula Beach,2026-12-03T06:12:57Z
+1388,ulaula-beach,pokepedia,page,fr,https://www.pokepedia.fr/Plage_d'Ula-Ula,,Plage d'Ula-Ula,2026-12-03T06:12:58Z
+1389,ulaula-meadow,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ula'ula_Meadow,,Ula'ula Meadow,2026-12-03T06:12:57Z
+1390,ulaula-meadow,serebii,page,en,https://www.serebii.net/pokearth/alola/ula'ulameadow.shtml,,Ula'ula Meadow,2026-12-03T06:12:58Z
+1391,ulaula-meadow,pokepedia,page,fr,https://www.pokepedia.fr/Jardin_d'Ula-Ula,,Jardin d'Ula-Ula,2026-12-03T06:13:00Z
+1392,ultra-crater,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Crater,,Ultra Crater,2026-12-03T05:57:14Z
+1393,ultra-crater,serebii,page,en,https://www.serebii.net/pokearth/alola/ultracrater.shtml,,Ultra Crater,2026-12-03T06:09:36Z
+1394,ultra-crater,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-Vall%C3%A9e,,Ultra-Vallée,2026-12-03T05:58:49Z
+1395,ultra-deep-sea,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Deep_Sea,,Ultra Deep Sea,2026-12-03T05:57:15Z
+1396,ultra-deep-sea,serebii,page,en,https://www.serebii.net/pokearth/alola/ultradeepsea.shtml,,Ultra Deep Sea,2026-12-03T06:09:37Z
+1397,ultra-deep-sea,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-Abysses,,Ultra-Abysses,2026-12-03T05:58:50Z
+1398,ultra-desert,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Desert,,Ultra Desert,2026-12-03T05:57:16Z
+1399,ultra-desert,serebii,page,en,https://www.serebii.net/pokearth/alola/ultradesert.shtml,,Ultra Desert,2026-12-03T06:09:38Z
+1400,ultra-desert,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-D%C3%A9sert,,Ultra-Désert,2026-12-03T05:58:51Z
+1401,ultra-forest,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Forest,,Ultra Forest,2026-12-03T05:57:17Z
+1402,ultra-forest,serebii,page,en,https://www.serebii.net/pokearth/alola/ultraforest.shtml,,Ultra Forest,2026-12-03T06:09:39Z
+1403,ultra-forest,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-For%C3%AAt,,Ultra-Forêt,2026-12-03T05:58:52Z
+1404,ultra-jungle,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Jungle,,Ultra Jungle,2026-12-03T05:57:18Z
+1405,ultra-jungle,serebii,page,en,https://www.serebii.net/pokearth/alola/ultrajungle.shtml,,Ultra Jungle,2026-12-03T06:09:40Z
+1406,ultra-jungle,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-Jungle,,Ultra-Jungle,2026-12-03T05:58:53Z
+1407,ultra-megalopolis,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Megalopolis,,Ultra Megalopolis,2026-12-03T05:57:19Z
+1408,ultra-megalopolis,serebii,page,en,https://www.serebii.net/pokearth/alola/ultramegalopolis.shtml,,Ultra Megalopolis,2026-12-03T06:09:41Z
+1409,ultra-megalopolis,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-M%C3%A9galopole,,Ultra-Mégalopole,2026-12-03T05:58:54Z
+1410,ultra-plant,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Plant,,Ultra Plant,2026-12-03T05:57:20Z
+1411,ultra-plant,serebii,page,en,https://www.serebii.net/pokearth/alola/ultraplant.shtml,,Ultra Plant,2026-12-03T06:09:42Z
+1412,ultra-plant,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-Centrale,,Ultra-Centrale,2026-12-03T05:58:55Z
+1413,ultra-ruin,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Ruin,,Ultra Ruin,2026-12-03T05:57:21Z
+1414,ultra-ruin,serebii,page,en,https://www.serebii.net/pokearth/alola/ultraruin.shtml,,Ultra Ruin,2026-12-03T06:09:43Z
+1415,ultra-ruin,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-Gratte-Ciel,,Ultra-Gratte-Ciel,2026-12-03T05:58:56Z
+1416,ultra-space-wilds,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Ultra_Space_Wilds,,Ultra Space Wilds,2026-12-03T05:57:22Z
+1417,ultra-space-wilds,serebii,page,en,https://www.serebii.net/pokearth/alola/ultraspacewilds.shtml,,Ultra Space Wilds,2026-12-03T06:09:44Z
+1418,ultra-space-wilds,pokepedia,page,fr,https://www.pokepedia.fr/Ultra-Dimension_Z%C3%A9ro,,Ultra-Dimension Zéro,2026-12-03T05:58:58Z
+1419,undella-bay,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Undella_Bay,,Undella Bay,2026-12-03T05:57:23Z
+1420,undella-bay,serebii,page,en,https://www.serebii.net/pokearth/unova/undellabay.shtml,,Undella Bay,2026-12-03T06:09:45Z
+1421,undella-bay,pokepedia,page,fr,https://www.pokepedia.fr/Baie_Vaguelone,,Baie Vaguelone,2026-12-03T05:58:58Z
+1422,undella-town,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Undella_Town,,Undella Town,2026-12-03T05:57:24Z
+1423,undella-town,serebii,page,en,https://www.serebii.net/pokearth/unova/undellatown.shtml,,Undella Town,2026-12-03T06:09:46Z
+1424,undella-town,pokepedia,page,fr,https://www.pokepedia.fr/Vaguelone,,Vaguelone,2026-12-03T05:59:02Z
+1425,underground-ruins,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Underground_Ruins,,Underground Ruins,2026-12-03T05:57:25Z
+1426,underground-ruins,serebii,page,en,https://www.serebii.net/pokearth/unova/undergroundruins.shtml,,Underground Ruins,2026-12-03T06:09:47Z
+1427,underground-ruins,pokepedia,page,fr,https://www.pokepedia.fr/Ruines_Enfouies_(Unys),,Ruines Enfouies (Unys),2026-12-03T05:59:03Z
+1428,unknown-dungeon,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unknown_Dungeon_(Kalos),,Unknown Dungeon (Kalos),2026-12-03T05:57:26Z
+1429,unknown-dungeon,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Inconnue_(Kalos),,Grotte Inconnue (Kalos),2026-12-03T05:59:04Z
+1430,unova-route-1,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_1,,Unova Route 1,2026-12-03T05:57:27Z
+1431,unova-route-1,serebii,page,en,https://www.serebii.net/pokearth/unova/route1.shtml,,Route 1,2026-12-03T06:09:48Z
+1432,unova-route-1,pokepedia,page,fr,https://www.pokepedia.fr/Route_1_(Unys),,Route 1 (Unys),2026-12-03T05:59:06Z
+1433,unova-route-10,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_10,,Unova Route 10,2026-12-03T05:57:28Z
+1434,unova-route-10,serebii,page,en,https://www.serebii.net/pokearth/unova/route10.shtml,,Route 10,2026-12-03T06:09:49Z
+1435,unova-route-10,pokepedia,page,fr,https://www.pokepedia.fr/Route_10_(Unys),,Route 10 (Unys),2026-12-03T05:59:06Z
+1436,unova-route-11,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_11,,Unova Route 11,2026-12-03T05:57:29Z
+1437,unova-route-11,serebii,page,en,https://www.serebii.net/pokearth/unova/route11.shtml,,Route 11,2026-12-03T06:09:50Z
+1438,unova-route-11,pokepedia,page,fr,https://www.pokepedia.fr/Route_11_(Unys),,Route 11 (Unys),2026-12-03T05:59:08Z
+1439,unova-route-12,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_12,,Unova Route 12,2026-12-03T05:57:30Z
+1440,unova-route-12,serebii,page,en,https://www.serebii.net/pokearth/unova/route12.shtml,,Route 12,2026-12-03T06:09:51Z
+1441,unova-route-12,pokepedia,page,fr,https://www.pokepedia.fr/Route_12_(Unys),,Route 12 (Unys),2026-12-03T05:59:31Z
+1442,unova-route-13,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_13,,Unova Route 13,2026-12-03T05:57:31Z
+1443,unova-route-13,serebii,page,en,https://www.serebii.net/pokearth/unova/route13.shtml,,Route 13,2026-12-03T06:09:52Z
+1444,unova-route-13,pokepedia,page,fr,https://www.pokepedia.fr/Route_13_(Unys),,Route 13 (Unys),2026-12-03T05:59:31Z
+1445,unova-route-14,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_14,,Unova Route 14,2026-12-03T05:57:32Z
+1446,unova-route-14,serebii,page,en,https://www.serebii.net/pokearth/unova/route14.shtml,,Route 14,2026-12-03T06:09:53Z
+1447,unova-route-14,pokepedia,page,fr,https://www.pokepedia.fr/Route_14_(Unys),,Route 14 (Unys),2026-12-03T06:02:15Z
+1448,unova-route-15,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_15,,Unova Route 15,2026-12-03T05:57:33Z
+1449,unova-route-15,serebii,page,en,https://www.serebii.net/pokearth/unova/route15.shtml,,Route 15,2026-12-03T06:09:54Z
+1450,unova-route-15,pokepedia,page,fr,https://www.pokepedia.fr/Route_15_(Unys),,Route 15 (Unys),2026-12-03T06:02:16Z
+1451,unova-route-16,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_16,,Unova Route 16,2026-12-03T05:57:34Z
+1452,unova-route-16,serebii,page,en,https://www.serebii.net/pokearth/unova/route16.shtml,,Route 16,2026-12-03T06:09:55Z
+1453,unova-route-16,pokepedia,page,fr,https://www.pokepedia.fr/Route_16_(Unys),,Route 16 (Unys),2026-12-03T06:02:16Z
+1454,unova-route-17,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_17,,Unova Route 17,2026-12-03T05:57:35Z
+1455,unova-route-17,serebii,page,en,https://www.serebii.net/pokearth/unova/route17.shtml,,Route 17,2026-12-03T06:09:56Z
+1456,unova-route-17,pokepedia,page,fr,https://www.pokepedia.fr/Chenal_17_(Unys),,Chenal 17 (Unys),2026-12-03T06:02:18Z
+1457,unova-route-18,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_18,,Unova Route 18,2026-12-03T05:57:36Z
+1458,unova-route-18,serebii,page,en,https://www.serebii.net/pokearth/unova/route18.shtml,,Route 18,2026-12-03T06:09:57Z
+1459,unova-route-18,pokepedia,page,fr,https://www.pokepedia.fr/Route_18_(Unys),,Route 18 (Unys),2026-12-03T06:02:20Z
+1460,unova-route-19,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_19,,Unova Route 19,2026-12-03T05:57:37Z
+1461,unova-route-19,serebii,page,en,https://www.serebii.net/pokearth/unova/route19.shtml,,Route 19,2026-12-03T06:09:58Z
+1462,unova-route-19,pokepedia,page,fr,https://www.pokepedia.fr/Route_19_(Unys),,Route 19 (Unys),2026-12-03T06:02:21Z
+1463,unova-route-2,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_2,,Unova Route 2,2026-12-03T05:57:38Z
+1464,unova-route-2,serebii,page,en,https://www.serebii.net/pokearth/unova/route2.shtml,,Route 2,2026-12-03T06:09:59Z
+1465,unova-route-2,pokepedia,page,fr,https://www.pokepedia.fr/Route_2_(Unys),,Route 2 (Unys),2026-12-03T06:02:23Z
+1466,unova-route-20,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_20,,Unova Route 20,2026-12-03T05:57:39Z
+1467,unova-route-20,serebii,page,en,https://www.serebii.net/pokearth/unova/route20.shtml,,Route 20,2026-12-03T06:10:00Z
+1468,unova-route-20,pokepedia,page,fr,https://www.pokepedia.fr/Route_20_(Unys),,Route 20 (Unys),2026-12-03T06:02:25Z
+1469,unova-route-21,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_21,,Unova Route 21,2026-12-03T05:57:40Z
+1470,unova-route-21,serebii,page,en,https://www.serebii.net/pokearth/unova/route21.shtml,,Route 21,2026-12-03T06:10:01Z
+1471,unova-route-21,pokepedia,page,fr,https://www.pokepedia.fr/Chenal_21_(Unys),,Chenal 21 (Unys),2026-12-03T06:02:26Z
+1472,unova-route-22,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_22,,Unova Route 22,2026-12-03T05:57:41Z
+1473,unova-route-22,serebii,page,en,https://www.serebii.net/pokearth/unova/route22.shtml,,Route 22,2026-12-03T06:10:02Z
+1474,unova-route-22,pokepedia,page,fr,https://www.pokepedia.fr/Route_22_(Unys),,Route 22 (Unys),2026-12-03T06:02:26Z
+1475,unova-route-23,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_23,,Unova Route 23,2026-12-03T05:57:42Z
+1476,unova-route-23,serebii,page,en,https://www.serebii.net/pokearth/unova/route23.shtml,,Route 23,2026-12-03T06:10:03Z
+1477,unova-route-23,pokepedia,page,fr,https://www.pokepedia.fr/Route_23_(Unys),,Route 23 (Unys),2026-12-03T06:02:28Z
+1478,unova-route-3,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_3,,Unova Route 3,2026-12-03T05:57:43Z
+1479,unova-route-3,serebii,page,en,https://www.serebii.net/pokearth/unova/route3.shtml,,Route 3,2026-12-03T06:10:04Z
+1480,unova-route-3,pokepedia,page,fr,https://www.pokepedia.fr/Route_3_(Unys),,Route 3 (Unys),2026-12-03T06:02:30Z
+1481,unova-route-4,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_4,,Unova Route 4,2026-12-03T05:57:44Z
+1482,unova-route-4,serebii,page,en,https://www.serebii.net/pokearth/unova/route4.shtml,,Route 4,2026-12-03T06:10:05Z
+1483,unova-route-4,pokepedia,page,fr,https://www.pokepedia.fr/Route_4_(Unys),,Route 4 (Unys),2026-12-03T06:02:33Z
+1484,unova-route-5,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_5,,Unova Route 5,2026-12-03T05:57:45Z
+1485,unova-route-5,serebii,page,en,https://www.serebii.net/pokearth/unova/route5.shtml,,Route 5,2026-12-03T06:10:06Z
+1486,unova-route-5,pokepedia,page,fr,https://www.pokepedia.fr/Route_5_(Unys),,Route 5 (Unys),2026-12-03T06:02:35Z
+1487,unova-route-6,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_6,,Unova Route 6,2026-12-03T05:57:46Z
+1488,unova-route-6,serebii,page,en,https://www.serebii.net/pokearth/unova/route6.shtml,,Route 6,2026-12-03T06:10:07Z
+1489,unova-route-6,pokepedia,page,fr,https://www.pokepedia.fr/Route_6_(Unys),,Route 6 (Unys),2026-12-03T06:02:36Z
+1490,unova-route-7,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_7,,Unova Route 7,2026-12-03T05:57:47Z
+1491,unova-route-7,serebii,page,en,https://www.serebii.net/pokearth/unova/route7.shtml,,Route 7,2026-12-03T06:10:08Z
+1492,unova-route-7,pokepedia,page,fr,https://www.pokepedia.fr/Route_7_(Unys),,Route 7 (Unys),2026-12-03T06:02:38Z
+1493,unova-route-8,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_8,,Unova Route 8,2026-12-03T05:57:48Z
+1494,unova-route-8,serebii,page,en,https://www.serebii.net/pokearth/unova/route8.shtml,,Route 8,2026-12-03T06:10:09Z
+1495,unova-route-8,pokepedia,page,fr,https://www.pokepedia.fr/Route_8_(Unys),,Route 8 (Unys),2026-12-03T06:02:40Z
+1496,unova-route-9,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Unova_Route_9,,Unova Route 9,2026-12-03T05:57:49Z
+1497,unova-route-9,serebii,page,en,https://www.serebii.net/pokearth/unova/route9.shtml,,Route 9,2026-12-03T06:10:10Z
+1498,unova-route-9,pokepedia,page,fr,https://www.pokepedia.fr/Route_9_(Unys),,Route 9 (Unys),2026-12-03T06:02:41Z
+1499,unova-victory-road,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Victory_Road,,Victory Road,2026-12-03T05:57:50Z
+1500,unova-victory-road,serebii,page,en,https://www.serebii.net/pokearth/unova/victoryroad.shtml,,Victory Road,2026-12-03T06:10:11Z
+1501,unova-victory-road-2,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Victory_Road,,Victory Road,2026-12-03T05:57:51Z
+1502,unova-victory-road-2,serebii,page,en,https://www.serebii.net/pokearth/unova/victoryroad.shtml,,Victory Road,2026-12-03T06:10:12Z
+1503,vast-poni-canyon,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon,,Vast Poni Canyon,2026-12-03T05:57:52Z
+1504,vast-poni-canyon,serebii,page,en,https://www.serebii.net/pokearth/alola/vastponicanyon.shtml,,Vast Poni Canyon,2026-12-03T06:10:13Z
+1505,vast-poni-canyon,pokepedia,page,fr,https://www.pokepedia.fr/Grand_Canyon_de_Poni,,Grand Canyon de Poni,2026-12-03T06:02:44Z
+1506,verdant-cavern,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Verdant_Cavern,,Verdant Cavern,2026-12-03T05:57:53Z
+1507,verdant-cavern,serebii,page,en,https://www.serebii.net/pokearth/alola/verdantcavern.shtml,,Verdant Cavern,2026-12-03T06:10:14Z
+1508,verdant-cavern,pokepedia,page,fr,https://www.pokepedia.fr/Grotte_Verdoyante,,Grotte Verdoyante,2026-12-03T06:02:46Z
+1509,village-bridge,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Village_Bridge,,Village Bridge,2026-12-03T05:57:54Z
+1510,village-bridge,serebii,page,en,https://www.serebii.net/pokearth/unova/villagebridge.shtml,,Village Bridge,2026-12-03T06:10:15Z
+1511,village-bridge,pokepedia,page,fr,https://www.pokepedia.fr/Pont_du_Hameau,,Pont du Hameau,2026-12-03T06:02:48Z
+1512,virbank-city,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Virbank_City,,Virbank City,2026-12-03T05:57:55Z
+1513,virbank-city,serebii,page,en,https://www.serebii.net/pokearth/unova/virbankcity.shtml,,Virbank City,2026-12-03T06:10:16Z
+1514,virbank-city,pokepedia,page,fr,https://www.pokepedia.fr/Ondes-sur-Mer,,Ondes-sur-Mer,2026-12-03T06:02:49Z
+1515,virbank-complex,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Virbank_Complex,,Virbank Complex,2026-12-03T05:57:56Z
+1516,virbank-complex,serebii,page,en,https://www.serebii.net/pokearth/unova/virbankcomplex.shtml,,Virbank Complex,2026-12-03T06:10:17Z
+1517,virbank-complex,pokepedia,page,fr,https://www.pokepedia.fr/Z.I._d'Ondes-sur-Mer,,Z.I. d'Ondes-sur-Mer,2026-12-03T06:02:51Z
+1518,wela-volcano-park,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Wela_Volcano_Park,,Wela Volcano Park,2026-12-03T05:57:57Z
+1519,wela-volcano-park,serebii,page,en,https://www.serebii.net/pokearth/alola/welavolcanopark.shtml,,Wela Volcano Park,2026-12-03T06:10:18Z
+1520,wela-volcano-park,pokepedia,page,fr,https://www.pokepedia.fr/Parc_Volcanique,,Parc Volcanique,2026-12-03T06:02:51Z
+1521,wellspring-cave,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/Wellspring_Cave,,Wellspring Cave,2026-12-03T05:57:58Z
+1522,wellspring-cave,serebii,page,en,https://www.serebii.net/pokearth/unova/wellspringcave.shtml,,Wellspring Cave,2026-12-03T06:10:19Z
+1523,wellspring-cave,pokepedia,page,fr,https://www.pokepedia.fr/Veine_Souterraine,,Veine Souterraine,2026-12-03T06:02:54Z
+1524,white-forest,bulbapedia,page,en,https://bulbapedia.bulbagarden.net/wiki/White_Forest,,White Forest,2026-12-03T05:57:59Z
+1525,white-forest,serebii,page,en,https://www.serebii.net/pokearth/unova/whiteforest.shtml,,White Forest,2026-12-03T06:10:20Z
+1526,white-forest,pokepedia,page,fr,https://www.pokepedia.fr/For%C3%AAt_Blanche,,Forêt Blanche,2026-12-03T06:02:55Z

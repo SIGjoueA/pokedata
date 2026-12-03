@@ -1,0 +1,120 @@
+{
+ "by_game": {
+  "b2w2": {
+   "bulbapedia": 69,
+   "locations": 69,
+   "pokepedia": 67,
+   "serebii": 68,
+   "with_link": 69
+  },
+  "bw": {
+   "bulbapedia": 53,
+   "locations": 53,
+   "pokepedia": 52,
+   "serebii": 52,
+   "with_link": 53
+  },
+  "lgpe": {
+   "bulbapedia": 41,
+   "locations": 41,
+   "pokepedia": 41,
+   "serebii": 41,
+   "with_link": 41
+  },
+  "oras": {
+   "bulbapedia": 80,
+   "locations": 80,
+   "pokepedia": 80,
+   "serebii": 71,
+   "with_link": 80
+  },
+  "sm": {
+   "bulbapedia": 71,
+   "locations": 72,
+   "pokepedia": 71,
+   "serebii": 71,
+   "with_link": 71
+  },
+  "usum": {
+   "bulbapedia": 85,
+   "locations": 86,
+   "pokepedia": 84,
+   "serebii": 85,
+   "with_link": 85
+  },
+  "xy": {
+   "bulbapedia": 44,
+   "locations": 44,
+   "pokepedia": 44,
+   "serebii": 40,
+   "with_link": 44
+  }
+ },
+ "examples": {
+  "absent de l'index Pokéarth de la région": [
+   [
+    "friend-safari",
+    "serebii"
+   ],
+   [
+    "hidden-grotto",
+    "serebii"
+   ],
+   [
+    "team-flare-secret-hq",
+    "serebii"
+   ]
+  ],
+  "aucune page à ce nom": [
+   [
+    "megalo-tower",
+    "pokepedia"
+   ]
+  ],
+  "page valide mais non confirmée par une a": [
+   [
+    "mirage-spot-cave",
+    "serebii"
+   ],
+   [
+    "mirage-spot-forest",
+    "serebii"
+   ],
+   [
+    "mirage-spot-island",
+    "serebii"
+   ]
+  ],
+  "redirection vers https://www.serebii.net": [
+   [
+    "lumiose-city",
+    "serebii"
+   ]
+  ],
+  "seule une page d'homonymie correspond": [
+   [
+    "unova-victory-road",
+    "pokepedia"
+   ],
+   [
+    "unova-victory-road-2",
+    "pokepedia"
+   ]
+  ]
+ },
+ "links": 671,
+ "links_total": 1526,
+ "locations": 229,
+ "locations_with_link": 521,
+ "lot": "6b",
+ "open": {
+  "bulbapedia": 1,
+  "pokepedia": 4,
+  "serebii": 11
+ },
+ "published": {
+  "bulbapedia": 228,
+  "pokepedia": 225,
+  "serebii": 218
+ }
+}
