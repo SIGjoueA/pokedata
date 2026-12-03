@@ -5796,3 +5796,1321 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 720573,location_link,[1981],*,7286,"{""confirms"":""Mer Eau-Hisse"",""via"":""langlink""}",1
 720574,location_link,[1981],*,7287,"{""confirms"":""Mer Eau-Hisse"",""via"":""same name and region""}",1
 720575,location_link,[1981],*,7288,"{""status"":200,""title"":""Mer Eau-Hisse"",""url"":""https://www.pokepedia.fr/Mer_Eau-Hisse""}",1
+720576,location_link,[1982],*,7289,"{""status"":200,""title"":""Académie Étoile"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Acad%C3%A9mie_%C3%89toile""}",1
+720577,location_link,[1982],*,7290,"{""confirms"":""Académie Étoile"",""via"":""langlink""}",1
+720578,location_link,[1983],*,7289,"{""confirms"":""Institut Nivers"",""via"":""langlink""}",1
+720579,location_link,[1983],*,7290,"{""status"":200,""title"":""Institut Nivers"",""url"":""https://www.pokepedia.fr/Institut_Nivers""}",1
+720580,location_link,[1984],*,7291,"{""status"":200,""title"":""Alfornada Cavern"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Alfornada_Cavern""}",1
+720581,location_link,[1984],*,7292,"{""confirms"":""Alfornada Cavern"",""via"":""same name and region""}",1
+720582,location_link,[1984],*,7293,"{""confirms"":""Alfornada Cavern"",""via"":""langlink""}",1
+720583,location_link,[1985],*,7291,"{""confirms"":""Alfornada Cavern"",""via"":""same name and region""}",1
+720584,location_link,[1985],*,7292,"{""status"":200,""title"":""Alfornada Cavern"",""url"":""https://www.serebii.net/pokearth/paldea/alfornadacavern.shtml""}",1
+720585,location_link,[1985],*,7293,"{""confirms"":""Alfornada Cavern"",""via"":""same name and region""}",1
+720586,location_link,[1986],*,7291,"{""confirms"":""Grotte d'Alforneira"",""via"":""langlink""}",1
+720587,location_link,[1986],*,7292,"{""confirms"":""Grotte d'Alforneira"",""via"":""same name and region""}",1
+720588,location_link,[1986],*,7293,"{""status"":200,""title"":""Grotte d'Alforneira"",""url"":""https://www.pokepedia.fr/Grotte_d'Alforneira""}",1
+720589,location_link,[1987],*,7294,"{""status"":200,""title"":""Apple Hills"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Apple_Hills""}",1
+720590,location_link,[1987],*,7295,"{""confirms"":""Apple Hills"",""via"":""same name and region""}",1
+720591,location_link,[1987],*,7296,"{""confirms"":""Apple Hills"",""via"":""langlink""}",1
+720592,location_link,[1988],*,7294,"{""confirms"":""Apple Hills"",""via"":""same name and region""}",1
+720593,location_link,[1988],*,7295,"{""status"":200,""title"":""Apple Hills"",""url"":""https://www.serebii.net/pokearth/kitakami/applehills.shtml""}",1
+720594,location_link,[1988],*,7296,"{""confirms"":""Apple Hills"",""via"":""same name and region""}",1
+720595,location_link,[1989],*,7294,"{""confirms"":""Coteau Pommes"",""via"":""langlink""}",1
+720596,location_link,[1989],*,7295,"{""confirms"":""Coteau Pommes"",""via"":""same name and region""}",1
+720597,location_link,[1989],*,7296,"{""status"":200,""title"":""Coteau Pommes"",""url"":""https://www.pokepedia.fr/Coteau_Pommes""}",1
+720598,location_link,[1990],*,7297,"{""status"":200,""title"":""Area Zero"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Area_Zero""}",1
+720599,location_link,[1990],*,7298,"{""confirms"":""Area Zero"",""via"":""same name and region""}",1
+720600,location_link,[1990],*,7299,"{""confirms"":""Area Zero"",""via"":""langlink""}",1
+720601,location_link,[1991],*,7297,"{""confirms"":""Area Zero"",""via"":""same name and region""}",1
+720602,location_link,[1991],*,7298,"{""status"":200,""title"":""Area Zero"",""url"":""https://www.serebii.net/pokearth/paldea/areazero.shtml""}",1
+720603,location_link,[1991],*,7299,"{""confirms"":""Area Zero"",""via"":""same name and region""}",1
+720604,location_link,[1992],*,7297,"{""confirms"":""Zone Zéro"",""via"":""langlink""}",1
+720605,location_link,[1992],*,7298,"{""confirms"":""Zone Zéro"",""via"":""same name and region""}",1
+720606,location_link,[1992],*,7299,"{""status"":200,""title"":""Zone Zéro"",""url"":""https://www.pokepedia.fr/Zone_Z%C3%A9ro""}",1
+720607,location_link,[1993],*,7300,"{""status"":200,""title"":""Area Zero Underdepths"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Area_Zero_Underdepths""}",1
+720608,location_link,[1993],*,7301,"{""confirms"":""Area Zero Underdepths"",""via"":""langlink""}",1
+720609,location_link,[1994],*,7300,"{""confirms"":""Abîme Zéro"",""via"":""langlink""}",1
+720610,location_link,[1994],*,7301,"{""status"":200,""title"":""Abîme Zéro"",""url"":""https://www.pokepedia.fr/Ab%C3%AEme_Z%C3%A9ro""}",1
+720611,location_link,[1995],*,7302,"{""status"":200,""title"":""Asado Desert"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Asado_Desert""}",1
+720612,location_link,[1995],*,7303,"{""confirms"":""Asado Desert"",""via"":""same name and region""}",1
+720613,location_link,[1995],*,7304,"{""confirms"":""Asado Desert"",""via"":""langlink""}",1
+720614,location_link,[1996],*,7302,"{""confirms"":""Asado Desert"",""via"":""same name and region""}",1
+720615,location_link,[1996],*,7303,"{""status"":200,""title"":""Asado Desert"",""url"":""https://www.serebii.net/pokearth/paldea/asadodesert.shtml""}",1
+720616,location_link,[1996],*,7304,"{""confirms"":""Asado Desert"",""via"":""same name and region""}",1
+720617,location_link,[1997],*,7302,"{""confirms"":""Désert Rôtissable"",""via"":""langlink""}",1
+720618,location_link,[1997],*,7303,"{""confirms"":""Désert Rôtissable"",""via"":""same name and region""}",1
+720619,location_link,[1997],*,7304,"{""status"":200,""title"":""Désert Rôtissable"",""url"":""https://www.pokepedia.fr/D%C3%A9sert_R%C3%B4tissable""}",1
+720620,location_link,[1998],*,7305,"{""status"":200,""title"":""Autumnal Avenue"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Autumnal_Avenue""}",1
+720621,location_link,[1998],*,7306,"{""confirms"":""Autumnal Avenue"",""via"":""same name and region""}",1
+720622,location_link,[1998],*,7307,"{""confirms"":""Autumnal Avenue"",""via"":""langlink""}",1
+720623,location_link,[1999],*,7305,"{""confirms"":""Autumnal Avenue"",""via"":""same name and region""}",1
+720624,location_link,[1999],*,7306,"{""status"":200,""title"":""Autumnal Avenue"",""url"":""https://www.serebii.net/pokearth/lumiosecity/autumnalavenue.shtml""}",1
+720625,location_link,[1999],*,7307,"{""confirms"":""Autumnal Avenue"",""via"":""same name and region""}",1
+720626,location_link,[2000],*,7305,"{""confirms"":""Avenue Vendémiaire"",""via"":""langlink""}",1
+720627,location_link,[2000],*,7306,"{""confirms"":""Avenue Vendémiaire"",""via"":""same name and region""}",1
+720628,location_link,[2000],*,7307,"{""status"":200,""title"":""Avenue Vendémiaire"",""url"":""https://www.pokepedia.fr/Avenue_Vend%C3%A9miaire""}",1
+720629,location_link,[2001],*,7308,"{""status"":200,""title"":""Aymlis Park"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Aymlis_Park""}",1
+720630,location_link,[2001],*,7309,"{""confirms"":""Aymlis Park"",""via"":""langlink""}",1
+720631,location_link,[2002],*,7308,"{""confirms"":""Parc Montprélasse"",""via"":""langlink""}",1
+720632,location_link,[2002],*,7309,"{""status"":200,""title"":""Parc Montprélasse"",""url"":""https://www.pokepedia.fr/Parc_Montpr%C3%A9lasse""}",1
+720633,location_link,[2003],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720634,location_link,[2003],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720635,location_link,[2003],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720636,location_link,[2004],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720637,location_link,[2004],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720638,location_link,[2004],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720639,location_link,[2005],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720640,location_link,[2005],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720641,location_link,[2005],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720642,location_link,[2006],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720643,location_link,[2006],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720644,location_link,[2006],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720645,location_link,[2007],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720646,location_link,[2007],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720647,location_link,[2007],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720648,location_link,[2008],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720649,location_link,[2008],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720650,location_link,[2008],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720651,location_link,[2009],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720652,location_link,[2009],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720653,location_link,[2009],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720654,location_link,[2010],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720655,location_link,[2010],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720656,location_link,[2010],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720657,location_link,[2011],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720658,location_link,[2011],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720659,location_link,[2011],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720660,location_link,[2012],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720661,location_link,[2012],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720662,location_link,[2012],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720663,location_link,[2013],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720664,location_link,[2013],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720665,location_link,[2013],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720666,location_link,[2014],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720667,location_link,[2014],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720668,location_link,[2014],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720669,location_link,[2015],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720670,location_link,[2015],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720671,location_link,[2015],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720672,location_link,[2016],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720673,location_link,[2016],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720674,location_link,[2016],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720675,location_link,[2017],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720676,location_link,[2017],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720677,location_link,[2017],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720678,location_link,[2018],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720679,location_link,[2018],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720680,location_link,[2018],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720681,location_link,[2019],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720682,location_link,[2019],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720683,location_link,[2019],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720684,location_link,[2020],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720685,location_link,[2020],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720686,location_link,[2020],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720687,location_link,[2021],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720688,location_link,[2021],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720689,location_link,[2021],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720690,location_link,[2022],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720691,location_link,[2022],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720692,location_link,[2022],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720693,location_link,[2023],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720694,location_link,[2023],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720695,location_link,[2023],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720696,location_link,[2024],*,7310,"{""status"":200,""title"":""Bleu District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_District""}",1
+720697,location_link,[2024],*,7311,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720698,location_link,[2024],*,7312,"{""confirms"":""Bleu District"",""via"":""langlink""}",1
+720699,location_link,[2025],*,7310,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720700,location_link,[2025],*,7311,"{""status"":200,""title"":""Bleu District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml""}",1
+720701,location_link,[2025],*,7312,"{""confirms"":""Bleu District"",""via"":""same name and region""}",1
+720702,location_link,[2026],*,7310,"{""confirms"":""Valcyan"",""via"":""langlink""}",1
+720703,location_link,[2026],*,7311,"{""confirms"":""Valcyan"",""via"":""same name and region""}",1
+720704,location_link,[2026],*,7312,"{""status"":200,""title"":""Valcyan"",""url"":""https://www.pokepedia.fr/Valcyan""}",1
+720705,location_link,[2027],*,7313,"{""status"":200,""title"":""Bleu Street"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bleu_Street""}",1
+720706,location_link,[2027],*,7314,"{""confirms"":""Bleu Street"",""via"":""langlink""}",1
+720707,location_link,[2028],*,7313,"{""confirms"":""Avenue Cyan"",""via"":""langlink""}",1
+720708,location_link,[2028],*,7314,"{""status"":200,""title"":""Avenue Cyan"",""url"":""https://www.pokepedia.fr/Avenue_Cyan""}",1
+720709,location_link,[2029],*,7315,"{""status"":200,""title"":""Cabo Poco"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Cabo_Poco""}",1
+720710,location_link,[2029],*,7316,"{""confirms"":""Cabo Poco"",""via"":""same name and region""}",1
+720711,location_link,[2029],*,7317,"{""confirms"":""Cabo Poco"",""via"":""langlink""}",1
+720712,location_link,[2030],*,7315,"{""confirms"":""Cabo Poco"",""via"":""same name and region""}",1
+720713,location_link,[2030],*,7316,"{""status"":200,""title"":""Cabo Poco"",""url"":""https://www.serebii.net/pokearth/paldea/cabopoco.shtml""}",1
+720714,location_link,[2030],*,7317,"{""confirms"":""Cabo Poco"",""via"":""same name and region""}",1
+720715,location_link,[2031],*,7315,"{""confirms"":""Cuchalaga"",""via"":""langlink""}",1
+720716,location_link,[2031],*,7316,"{""confirms"":""Cuchalaga"",""via"":""same name and region""}",1
+720717,location_link,[2031],*,7317,"{""status"":200,""title"":""Cuchalaga"",""url"":""https://www.pokepedia.fr/Cuchalaga""}",1
+720718,location_link,[2032],*,7318,"{""status"":200,""title"":""Canyon Biome"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Canyon_Biome""}",1
+720719,location_link,[2032],*,7319,"{""confirms"":""Canyon Biome"",""via"":""same name and region""}",1
+720720,location_link,[2032],*,7320,"{""confirms"":""Canyon Biome"",""via"":""langlink""}",1
+720721,location_link,[2033],*,7318,"{""confirms"":""Canyon Biome"",""via"":""same name and region""}",1
+720722,location_link,[2033],*,7319,"{""status"":200,""title"":""Canyon Biome"",""url"":""https://www.serebii.net/pokearth/terarium/canyonbiome.shtml""}",1
+720723,location_link,[2033],*,7320,"{""confirms"":""Canyon Biome"",""via"":""same name and region""}",1
+720724,location_link,[2034],*,7318,"{""confirms"":""Zone Canyon"",""via"":""langlink""}",1
+720725,location_link,[2034],*,7319,"{""confirms"":""Zone Canyon"",""via"":""same name and region""}",1
+720726,location_link,[2034],*,7320,"{""status"":200,""title"":""Zone Canyon"",""url"":""https://www.pokepedia.fr/Zone_Canyon""}",1
+720727,location_link,[2035],*,7321,"{""status"":200,""title"":""Casseroya Lake"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Casseroya_Lake""}",1
+720728,location_link,[2035],*,7322,"{""confirms"":""Casseroya Lake"",""via"":""same name and region""}",1
+720729,location_link,[2035],*,7323,"{""confirms"":""Casseroya Lake"",""via"":""langlink""}",1
+720730,location_link,[2036],*,7321,"{""confirms"":""Casseroya Lake"",""via"":""same name and region""}",1
+720731,location_link,[2036],*,7322,"{""status"":200,""title"":""Casseroya Lake"",""url"":""https://www.serebii.net/pokearth/paldea/casseroyalake.shtml""}",1
+720732,location_link,[2036],*,7323,"{""confirms"":""Casseroya Lake"",""via"":""same name and region""}",1
+720733,location_link,[2037],*,7321,"{""confirms"":""Lac Asrol"",""via"":""langlink""}",1
+720734,location_link,[2037],*,7322,"{""confirms"":""Lac Asrol"",""via"":""same name and region""}",1
+720735,location_link,[2037],*,7323,"{""status"":200,""title"":""Lac Asrol"",""url"":""https://www.pokepedia.fr/Lac_Asrol""}",1
+720736,location_link,[2038],*,7324,"{""status"":200,""title"":""Central Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Central_Plaza""}",1
+720737,location_link,[2038],*,7325,"{""confirms"":""Central Plaza"",""via"":""same name and region""}",1
+720738,location_link,[2038],*,7326,"{""confirms"":""Central Plaza"",""via"":""langlink""}",1
+720739,location_link,[2039],*,7324,"{""confirms"":""Central Plaza"",""via"":""same name and region""}",1
+720740,location_link,[2039],*,7325,"{""status"":200,""title"":""Central Plaza"",""url"":""https://www.serebii.net/pokearth/terarium/centralplaza.shtml""}",1
+720741,location_link,[2039],*,7326,"{""confirms"":""Central Plaza"",""via"":""same name and region""}",1
+720742,location_link,[2040],*,7324,"{""confirms"":""Poste Central"",""via"":""langlink""}",1
+720743,location_link,[2040],*,7325,"{""confirms"":""Poste Central"",""via"":""same name and region""}",1
+720744,location_link,[2040],*,7326,"{""status"":200,""title"":""Poste Central"",""url"":""https://www.pokepedia.fr/Poste_Central""}",1
+720745,location_link,[2041],*,7327,"{""status"":200,""title"":""Centrico Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Centrico_Plaza""}",1
+720746,location_link,[2041],*,7328,"{""confirms"":""Centrico Plaza"",""via"":""same name and region""}",1
+720747,location_link,[2041],*,7329,"{""confirms"":""Centrico Plaza"",""via"":""langlink""}",1
+720748,location_link,[2042],*,7327,"{""confirms"":""Centrico Plaza"",""via"":""same name and region""}",1
+720749,location_link,[2042],*,7328,"{""status"":200,""title"":""Centrico Plaza"",""url"":""https://www.serebii.net/pokearth/lumiosecity/centricoplaza.shtml""}",1
+720750,location_link,[2042],*,7329,"{""confirms"":""Centrico Plaza"",""via"":""same name and region""}",1
+720751,location_link,[2043],*,7327,"{""confirms"":""Place Centrale"",""via"":""langlink""}",1
+720752,location_link,[2043],*,7328,"{""confirms"":""Place Centrale"",""via"":""same name and region""}",1
+720753,location_link,[2043],*,7329,"{""status"":200,""title"":""Place Centrale"",""url"":""https://www.pokepedia.fr/Place_Centrale""}",1
+720754,location_link,[2044],*,7330,"{""status"":200,""title"":""Chargestone Cavern"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Chargestone_Cavern""}",1
+720755,location_link,[2044],*,7331,"{""confirms"":""Chargestone Cavern"",""via"":""same name and region""}",1
+720756,location_link,[2044],*,7332,"{""confirms"":""Chargestone Cavern"",""via"":""langlink""}",1
+720757,location_link,[2045],*,7330,"{""confirms"":""Chargestone Cavern"",""via"":""same name and region""}",1
+720758,location_link,[2045],*,7331,"{""status"":200,""title"":""Chargestone Cavern"",""url"":""https://www.serebii.net/pokearth/terarium/chargestonecavern.shtml""}",1
+720759,location_link,[2045],*,7332,"{""confirms"":""Chargestone Cavern"",""via"":""same name and region""}",1
+720760,location_link,[2046],*,7330,"{""confirms"":""Caverne Électrolithe"",""via"":""langlink""}",1
+720761,location_link,[2046],*,7331,"{""confirms"":""Caverne Électrolithe"",""via"":""same name and region""}",1
+720762,location_link,[2046],*,7332,"{""status"":200,""title"":""Caverne Électrolithe"",""url"":""https://www.pokepedia.fr/Caverne_%C3%89lectrolithe""}",1
+720763,location_link,[2047],*,7333,"{""status"":200,""title"":""Chilling Waterhead"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Chilling_Waterhead""}",1
+720764,location_link,[2047],*,7334,"{""confirms"":""Chilling Waterhead"",""via"":""same name and region""}",1
+720765,location_link,[2047],*,7335,"{""confirms"":""Chilling Waterhead"",""via"":""langlink""}",1
+720766,location_link,[2048],*,7333,"{""confirms"":""Chilling Waterhead"",""via"":""same name and region""}",1
+720767,location_link,[2048],*,7334,"{""status"":200,""title"":""Chilling Waterhead"",""url"":""https://www.serebii.net/pokearth/kitakami/chillingwaterhead.shtml""}",1
+720768,location_link,[2048],*,7335,"{""confirms"":""Chilling Waterhead"",""via"":""same name and region""}",1
+720769,location_link,[2049],*,7333,"{""confirms"":""Grotte Douche Froide"",""via"":""langlink""}",1
+720770,location_link,[2049],*,7334,"{""confirms"":""Grotte Douche Froide"",""via"":""same name and region""}",1
+720771,location_link,[2049],*,7335,"{""status"":200,""title"":""Grotte Douche Froide"",""url"":""https://www.pokepedia.fr/Grotte_Douche_Froide""}",1
+720772,location_link,[2050],*,7336,"{""status"":200,""title"":""Coastal Biome"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Coastal_Biome""}",1
+720773,location_link,[2050],*,7337,"{""confirms"":""Coastal Biome"",""via"":""same name and region""}",1
+720774,location_link,[2050],*,7338,"{""confirms"":""Coastal Biome"",""via"":""langlink""}",1
+720775,location_link,[2051],*,7336,"{""confirms"":""Coastal Biome"",""via"":""same name and region""}",1
+720776,location_link,[2051],*,7337,"{""status"":200,""title"":""Coastal Biome"",""url"":""https://www.serebii.net/pokearth/terarium/coastalbiome.shtml""}",1
+720777,location_link,[2051],*,7338,"{""confirms"":""Coastal Biome"",""via"":""same name and region""}",1
+720778,location_link,[2052],*,7336,"{""confirms"":""Zone Côtière"",""via"":""langlink""}",1
+720779,location_link,[2052],*,7337,"{""confirms"":""Zone Côtière"",""via"":""same name and region""}",1
+720780,location_link,[2052],*,7338,"{""status"":200,""title"":""Zone Côtière"",""url"":""https://www.pokepedia.fr/Zone_C%C3%B4ti%C3%A8re""}",1
+720781,location_link,[2053],*,7339,"{""status"":200,""title"":""Coastal Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Coastal_Plaza""}",1
+720782,location_link,[2053],*,7340,"{""confirms"":""Coastal Plaza"",""via"":""langlink""}",1
+720783,location_link,[2054],*,7339,"{""confirms"":""Poste Côtier"",""via"":""langlink""}",1
+720784,location_link,[2054],*,7340,"{""status"":200,""title"":""Poste Côtier"",""url"":""https://www.pokepedia.fr/Poste_C%C3%B4tier""}",1
+720785,location_link,[2055],*,7341,"{""status"":200,""title"":""Coulant Waterway"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Coulant_Waterway""}",1
+720786,location_link,[2055],*,7342,"{""confirms"":""Coulant Waterway"",""via"":""langlink""}",1
+720787,location_link,[2056],*,7341,"{""confirms"":""Canal Lacoulée"",""via"":""langlink""}",1
+720788,location_link,[2056],*,7342,"{""status"":200,""title"":""Canal Lacoulée"",""url"":""https://www.pokepedia.fr/Canal_Lacoul%C3%A9e""}",1
+720789,location_link,[2057],*,7343,"{""status"":200,""title"":""Crystal Pool"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Crystal_Pool""}",1
+720790,location_link,[2057],*,7344,"{""confirms"":""Crystal Pool"",""via"":""same name and region""}",1
+720791,location_link,[2057],*,7345,"{""confirms"":""Crystal Pool"",""via"":""langlink""}",1
+720792,location_link,[2058],*,7343,"{""confirms"":""Crystal Pool"",""via"":""same name and region""}",1
+720793,location_link,[2058],*,7344,"{""status"":200,""title"":""Crystal Pool"",""url"":""https://www.serebii.net/pokearth/kitakami/crystalpool.shtml""}",1
+720794,location_link,[2058],*,7345,"{""confirms"":""Crystal Pool"",""via"":""same name and region""}",1
+720795,location_link,[2059],*,7343,"{""confirms"":""Lac Cristallin (Septentria)"",""via"":""langlink""}",1
+720796,location_link,[2059],*,7344,"{""confirms"":""Lac Cristallin (Septentria)"",""via"":""same name and region""}",1
+720797,location_link,[2059],*,7345,"{""status"":200,""title"":""Lac Cristallin (Septentria)"",""url"":""https://www.pokepedia.fr/Lac_Cristallin_(Septentria)""}",1
+720798,location_link,[2060],*,7346,"{""status"":200,""title"":""Dalizapa Passage"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Dalizapa_Passage""}",1
+720799,location_link,[2060],*,7347,"{""confirms"":""Dalizapa Passage"",""via"":""same name and region""}",1
+720800,location_link,[2060],*,7348,"{""confirms"":""Dalizapa Passage"",""via"":""langlink""}",1
+720801,location_link,[2061],*,7346,"{""confirms"":""Dalizapa Passage"",""via"":""same name and region""}",1
+720802,location_link,[2061],*,7347,"{""status"":200,""title"":""Dalizapa Passage"",""url"":""https://www.serebii.net/pokearth/paldea/dalizapapassage.shtml""}",1
+720803,location_link,[2061],*,7348,"{""confirms"":""Dalizapa Passage"",""via"":""same name and region""}",1
+720804,location_link,[2062],*,7346,"{""confirms"":""Tunnel Mezcla-Pincho"",""via"":""langlink""}",1
+720805,location_link,[2062],*,7347,"{""confirms"":""Tunnel Mezcla-Pincho"",""via"":""same name and region""}",1
+720806,location_link,[2062],*,7348,"{""status"":200,""title"":""Tunnel Mezcla-Pincho"",""url"":""https://www.pokepedia.fr/Tunnel_Mezcla-Pincho""}",1
+720807,location_link,[2063],*,7349,"{""status"":200,""title"":""Dreaded Den"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Dreaded_Den""}",1
+720808,location_link,[2063],*,7350,"{""confirms"":""Dreaded Den"",""via"":""same name and region""}",1
+720809,location_link,[2063],*,7351,"{""confirms"":""Dreaded Den"",""via"":""langlink""}",1
+720810,location_link,[2064],*,7349,"{""confirms"":""Dreaded Den"",""via"":""same name and region""}",1
+720811,location_link,[2064],*,7350,"{""status"":200,""title"":""Dreaded Den"",""url"":""https://www.serebii.net/pokearth/kitakami/dreadedden.shtml""}",1
+720812,location_link,[2064],*,7351,"{""confirms"":""Dreaded Den"",""via"":""same name and region""}",1
+720813,location_link,[2065],*,7349,"{""confirms"":""Antre Interdit"",""via"":""langlink""}",1
+720814,location_link,[2065],*,7350,"{""confirms"":""Antre Interdit"",""via"":""same name and region""}",1
+720815,location_link,[2065],*,7351,"{""status"":200,""title"":""Antre Interdit"",""url"":""https://www.pokepedia.fr/Antre_Interdit""}",1
+720816,location_link,[2066],*,7352,"{""status"":200,""title"":""East Paldean Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/East_Paldean_Sea""}",1
+720817,location_link,[2066],*,7353,"{""confirms"":""East Paldean Sea"",""via"":""same name and region""}",1
+720818,location_link,[2066],*,7354,"{""confirms"":""East Paldean Sea"",""via"":""langlink""}",1
+720819,location_link,[2067],*,7352,"{""confirms"":""East Paldean Sea"",""via"":""same name and region""}",1
+720820,location_link,[2067],*,7353,"{""status"":200,""title"":""East Paldean Sea"",""url"":""https://www.serebii.net/pokearth/paldea/eastpaldeansea.shtml""}",1
+720821,location_link,[2067],*,7354,"{""confirms"":""East Paldean Sea"",""via"":""same name and region""}",1
+720822,location_link,[2068],*,7352,"{""confirms"":""Mer de l'Est de Paldea"",""via"":""langlink""}",1
+720823,location_link,[2068],*,7353,"{""confirms"":""Mer de l'Est de Paldea"",""via"":""same name and region""}",1
+720824,location_link,[2068],*,7354,"{""status"":200,""title"":""Mer de l'Est de Paldea"",""url"":""https://www.pokepedia.fr/Mer_de_l'Est_de_Paldea""}",1
+720825,location_link,[2069],*,7355,"{""status"":200,""title"":""Espace Vide"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Espace_Vide""}",1
+720826,location_link,[2069],*,7356,"{""confirms"":""Espace Vide"",""via"":""langlink""}",1
+720827,location_link,[2070],*,7355,"{""confirms"":""Allée Ranavoir"",""via"":""langlink""}",1
+720828,location_link,[2070],*,7356,"{""status"":200,""title"":""Allée Ranavoir"",""url"":""https://www.pokepedia.fr/All%C3%A9e_Ranavoir""}",1
+720829,location_link,[2071],*,7357,"{""status"":200,""title"":""Estival Avenue"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Estival_Avenue""}",1
+720830,location_link,[2071],*,7358,"{""confirms"":""Estival Avenue"",""via"":""same name and region""}",1
+720831,location_link,[2071],*,7359,"{""confirms"":""Estival Avenue"",""via"":""langlink""}",1
+720832,location_link,[2072],*,7357,"{""confirms"":""Estival Avenue"",""via"":""same name and region""}",1
+720833,location_link,[2072],*,7358,"{""status"":200,""title"":""Estival Avenue"",""url"":""https://www.serebii.net/pokearth/lumiosecity/estivalavenue.shtml""}",1
+720834,location_link,[2072],*,7359,"{""confirms"":""Estival Avenue"",""via"":""same name and region""}",1
+720835,location_link,[2073],*,7357,"{""confirms"":""Avenue Thermidor"",""via"":""langlink""}",1
+720836,location_link,[2073],*,7358,"{""confirms"":""Avenue Thermidor"",""via"":""same name and region""}",1
+720837,location_link,[2073],*,7359,"{""status"":200,""title"":""Avenue Thermidor"",""url"":""https://www.pokepedia.fr/Avenue_Thermidor""}",1
+720838,location_link,[2074],*,7360,"{""status"":200,""title"":""Fellhorn Gorge"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Fellhorn_Gorge""}",1
+720839,location_link,[2074],*,7361,"{""confirms"":""Fellhorn Gorge"",""via"":""same name and region""}",1
+720840,location_link,[2074],*,7362,"{""confirms"":""Fellhorn Gorge"",""via"":""langlink""}",1
+720841,location_link,[2075],*,7360,"{""confirms"":""Fellhorn Gorge"",""via"":""same name and region""}",1
+720842,location_link,[2075],*,7361,"{""status"":200,""title"":""Fellhorn Gorge"",""url"":""https://www.serebii.net/pokearth/kitakami/fellhorngorge.shtml""}",1
+720843,location_link,[2075],*,7362,"{""confirms"":""Fellhorn Gorge"",""via"":""same name and region""}",1
+720844,location_link,[2076],*,7360,"{""confirms"":""Gorge de la Corne"",""via"":""langlink""}",1
+720845,location_link,[2076],*,7361,"{""confirms"":""Gorge de la Corne"",""via"":""same name and region""}",1
+720846,location_link,[2076],*,7362,"{""status"":200,""title"":""Gorge de la Corne"",""url"":""https://www.pokepedia.fr/Gorge_de_la_Corne""}",1
+720847,location_link,[2077],*,7363,"{""status"":200,""title"":""Glaseado Mountain"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Glaseado_Mountain""}",1
+720848,location_link,[2077],*,7364,"{""confirms"":""Glaseado Mountain"",""via"":""same name and region""}",1
+720849,location_link,[2077],*,7365,"{""confirms"":""Glaseado Mountain"",""via"":""langlink""}",1
+720850,location_link,[2078],*,7363,"{""confirms"":""Glaseado Mountain"",""via"":""same name and region""}",1
+720851,location_link,[2078],*,7364,"{""status"":200,""title"":""Glaseado Mountain"",""url"":""https://www.serebii.net/pokearth/paldea/glaseadomountain.shtml""}",1
+720852,location_link,[2078],*,7365,"{""confirms"":""Glaseado Mountain"",""via"":""same name and region""}",1
+720853,location_link,[2079],*,7363,"{""confirms"":""Mont Nappé"",""via"":""langlink""}",1
+720854,location_link,[2079],*,7364,"{""confirms"":""Mont Nappé"",""via"":""same name and region""}",1
+720855,location_link,[2079],*,7365,"{""status"":200,""title"":""Mont Nappé"",""url"":""https://www.pokepedia.fr/Mont_Napp%C3%A9""}",1
+720856,location_link,[2080],*,7366,"{""status"":200,""title"":""Great Crater of Paldea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Great_Crater_of_Paldea""}",1
+720857,location_link,[2080],*,7367,"{""confirms"":""Great Crater of Paldea"",""via"":""langlink""}",1
+720858,location_link,[2081],*,7366,"{""confirms"":""Cratère de Paldea"",""via"":""langlink""}",1
+720859,location_link,[2081],*,7367,"{""status"":200,""title"":""Cratère de Paldea"",""url"":""https://www.pokepedia.fr/Crat%C3%A8re_de_Paldea""}",1
+720860,location_link,[2082],*,7368,"{""status"":200,""title"":""Hibernal Avenue"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hibernal_Avenue""}",1
+720861,location_link,[2082],*,7369,"{""confirms"":""Hibernal Avenue"",""via"":""same name and region""}",1
+720862,location_link,[2082],*,7370,"{""confirms"":""Hibernal Avenue"",""via"":""langlink""}",1
+720863,location_link,[2083],*,7368,"{""confirms"":""Hibernal Avenue"",""via"":""same name and region""}",1
+720864,location_link,[2083],*,7369,"{""status"":200,""title"":""Hibernal Avenue"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hibernalavenue.shtml""}",1
+720865,location_link,[2083],*,7370,"{""confirms"":""Hibernal Avenue"",""via"":""same name and region""}",1
+720866,location_link,[2084],*,7368,"{""confirms"":""Avenue Ventôse"",""via"":""langlink""}",1
+720867,location_link,[2084],*,7369,"{""confirms"":""Avenue Ventôse"",""via"":""same name and region""}",1
+720868,location_link,[2084],*,7370,"{""status"":200,""title"":""Avenue Ventôse"",""url"":""https://www.pokepedia.fr/Avenue_Vent%C3%B4se""}",1
+720869,location_link,[2085],*,7371,"{""status"":200,""title"":""Hyperspace Desolate Land"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Desolate_Land""}",1
+720870,location_link,[2085],*,7372,"{""confirms"":""Hyperspace Desolate Land"",""via"":""same name and region""}",1
+720871,location_link,[2086],*,7371,"{""confirms"":""Hyperspace Desolate Land"",""via"":""same name and region""}",1
+720872,location_link,[2086],*,7372,"{""status"":200,""title"":""Hyperspace Desolate Land"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspacedesolateland.shtml""}",1
+720873,location_link,[2087],*,7374,"{""status"":200,""title"":""Hyperspace Disaster Arena"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Disaster_Arena""}",1
+720874,location_link,[2087],*,7375,"{""confirms"":""Hyperspace Disaster Arena"",""via"":""same name and region""}",1
+720875,location_link,[2087],*,7376,"{""confirms"":""Hyperspace Disaster Arena"",""via"":""langlink""}",1
+720876,location_link,[2088],*,7374,"{""confirms"":""Hyperspace Disaster Arena"",""via"":""same name and region""}",1
+720877,location_link,[2088],*,7375,"{""status"":200,""title"":""Hyperspace Disaster Arena"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspacedisasterarena.shtml""}",1
+720878,location_link,[2088],*,7376,"{""confirms"":""Hyperspace Disaster Arena"",""via"":""same name and region""}",1
+720879,location_link,[2089],*,7374,"{""confirms"":""Zone du Désastre"",""via"":""langlink""}",1
+720880,location_link,[2089],*,7375,"{""confirms"":""Zone du Désastre"",""via"":""same name and region""}",1
+720881,location_link,[2089],*,7376,"{""status"":200,""title"":""Zone du Désastre"",""url"":""https://www.pokepedia.fr/Zone_du_D%C3%A9sastre""}",1
+720882,location_link,[2090],*,7377,"{""status"":200,""title"":""Hyperspace Hunting Grounds"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Hunting_Grounds""}",1
+720883,location_link,[2090],*,7378,"{""confirms"":""Hyperspace Hunting Grounds"",""via"":""same name and region""}",1
+720884,location_link,[2090],*,7379,"{""confirms"":""Hyperspace Hunting Grounds"",""via"":""langlink""}",1
+720885,location_link,[2091],*,7377,"{""confirms"":""Hyperspace Hunting Grounds"",""via"":""same name and region""}",1
+720886,location_link,[2091],*,7378,"{""status"":200,""title"":""Hyperspace Hunting Grounds"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspacehuntinggrounds.shtml""}",1
+720887,location_link,[2091],*,7379,"{""confirms"":""Hyperspace Hunting Grounds"",""via"":""same name and region""}",1
+720888,location_link,[2092],*,7377,"{""confirms"":""Territoire du Chasseur Solitaire"",""via"":""langlink""}",1
+720889,location_link,[2092],*,7378,"{""confirms"":""Territoire du Chasseur Solitaire"",""via"":""same name and region""}",1
+720890,location_link,[2092],*,7379,"{""status"":200,""title"":""Territoire du Chasseur Solitaire"",""url"":""https://www.pokepedia.fr/Territoire_du_Chasseur_Solitaire""}",1
+720891,location_link,[2093],*,7380,"{""status"":200,""title"":""Hyperspace Infernal Arena"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Infernal_Arena""}",1
+720892,location_link,[2093],*,7381,"{""confirms"":""Hyperspace Infernal Arena"",""via"":""same name and region""}",1
+720893,location_link,[2093],*,7382,"{""confirms"":""Hyperspace Infernal Arena"",""via"":""langlink""}",1
+720894,location_link,[2094],*,7380,"{""confirms"":""Hyperspace Infernal Arena"",""via"":""same name and region""}",1
+720895,location_link,[2094],*,7381,"{""status"":200,""title"":""Hyperspace Infernal Arena"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspaceinfernalarena.shtml""}",1
+720896,location_link,[2094],*,7382,"{""confirms"":""Hyperspace Infernal Arena"",""via"":""same name and region""}",1
+720897,location_link,[2095],*,7380,"{""confirms"":""Enfer Embrasé"",""via"":""langlink""}",1
+720898,location_link,[2095],*,7381,"{""confirms"":""Enfer Embrasé"",""via"":""same name and region""}",1
+720899,location_link,[2095],*,7382,"{""status"":200,""title"":""Enfer Embrasé"",""url"":""https://www.pokepedia.fr/Enfer_Embras%C3%A9""}",1
+720900,location_link,[2096],*,7383,"{""status"":200,""title"":""Hyperspace Lumiose"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Lumiose""}",1
+720901,location_link,[2096],*,7384,"{""confirms"":""Hyperspace Lumiose"",""via"":""same name and region""}",1
+720902,location_link,[2096],*,7385,"{""confirms"":""Hyperspace Lumiose"",""via"":""langlink""}",1
+720903,location_link,[2097],*,7383,"{""confirms"":""Hyperspace Lumiose"",""via"":""same name and region""}",1
+720904,location_link,[2097],*,7384,"{""status"":200,""title"":""Hyperspace Lumiose"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspacelumiose.shtml""}",1
+720905,location_link,[2097],*,7385,"{""confirms"":""Hyperspace Lumiose"",""via"":""same name and region""}",1
+720906,location_link,[2098],*,7383,"{""confirms"":""Extra Illumis"",""via"":""langlink""}",1
+720907,location_link,[2098],*,7384,"{""confirms"":""Extra Illumis"",""via"":""same name and region""}",1
+720908,location_link,[2098],*,7385,"{""status"":200,""title"":""Extra Illumis"",""url"":""https://www.pokepedia.fr/Extra_Illumis""}",1
+720909,location_link,[2099],*,7386,"{""status"":200,""title"":""Hyperspace Newmoon Nightmare"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Newmoon_Nightmare""}",1
+720910,location_link,[2099],*,7387,"{""confirms"":""Hyperspace Newmoon Nightmare"",""via"":""same name and region""}",1
+720911,location_link,[2099],*,7388,"{""confirms"":""Hyperspace Newmoon Nightmare"",""via"":""langlink""}",1
+720912,location_link,[2100],*,7386,"{""confirms"":""Hyperspace Newmoon Nightmare"",""via"":""same name and region""}",1
+720913,location_link,[2100],*,7387,"{""status"":200,""title"":""Hyperspace Newmoon Nightmare"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspacenewmoonnightmare.shtml""}",1
+720914,location_link,[2100],*,7388,"{""confirms"":""Hyperspace Newmoon Nightmare"",""via"":""same name and region""}",1
+720915,location_link,[2101],*,7386,"{""confirms"":""Cauchemar de Nouvellune"",""via"":""langlink""}",1
+720916,location_link,[2101],*,7387,"{""confirms"":""Cauchemar de Nouvellune"",""via"":""same name and region""}",1
+720917,location_link,[2101],*,7388,"{""status"":200,""title"":""Cauchemar de Nouvellune"",""url"":""https://www.pokepedia.fr/Cauchemar_de_Nouvellune""}",1
+720918,location_link,[2102],*,7389,"{""status"":200,""title"":""Hyperspace Primordial Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Primordial_Sea""}",1
+720919,location_link,[2102],*,7390,"{""confirms"":""Hyperspace Primordial Sea"",""via"":""same name and region""}",1
+720920,location_link,[2103],*,7389,"{""confirms"":""Hyperspace Primordial Sea"",""via"":""same name and region""}",1
+720921,location_link,[2103],*,7390,"{""status"":200,""title"":""Hyperspace Primordial Sea"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspaceprimordialsea.shtml""}",1
+720922,location_link,[2104],*,7392,"{""status"":200,""title"":""Hyperspace Second-Sight Arena"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Second-Sight_Arena""}",1
+720923,location_link,[2104],*,7393,"{""confirms"":""Hyperspace Second-Sight Arena"",""via"":""same name and region""}",1
+720924,location_link,[2104],*,7394,"{""confirms"":""Hyperspace Second-Sight Arena"",""via"":""langlink""}",1
+720925,location_link,[2105],*,7392,"{""confirms"":""Hyperspace Second-Sight Arena"",""via"":""same name and region""}",1
+720926,location_link,[2105],*,7393,"{""status"":200,""title"":""Hyperspace Second-Sight Arena"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspacesecond-sightarena.shtml""}",1
+720927,location_link,[2105],*,7394,"{""confirms"":""Hyperspace Second-Sight Arena"",""via"":""same name and region""}",1
+720928,location_link,[2106],*,7392,"{""confirms"":""Antre du Clairvoyant"",""via"":""langlink""}",1
+720929,location_link,[2106],*,7393,"{""confirms"":""Antre du Clairvoyant"",""via"":""same name and region""}",1
+720930,location_link,[2106],*,7394,"{""status"":200,""title"":""Antre du Clairvoyant"",""url"":""https://www.pokepedia.fr/Antre_du_Clairvoyant""}",1
+720931,location_link,[2107],*,7395,"{""status"":200,""title"":""Hyperspace Sky Pillar"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Sky_Pillar""}",1
+720932,location_link,[2107],*,7396,"{""confirms"":""Hyperspace Sky Pillar"",""via"":""same name and region""}",1
+720933,location_link,[2107],*,7397,"{""confirms"":""Hyperspace Sky Pillar"",""via"":""langlink""}",1
+720934,location_link,[2108],*,7395,"{""confirms"":""Hyperspace Sky Pillar"",""via"":""same name and region""}",1
+720935,location_link,[2108],*,7396,"{""status"":200,""title"":""Hyperspace Sky Pillar"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspaceskypillar.shtml""}",1
+720936,location_link,[2108],*,7397,"{""confirms"":""Hyperspace Sky Pillar"",""via"":""same name and region""}",1
+720937,location_link,[2109],*,7395,"{""confirms"":""Pilier des Cieux"",""via"":""langlink""}",1
+720938,location_link,[2109],*,7396,"{""confirms"":""Pilier des Cieux"",""via"":""same name and region""}",1
+720939,location_link,[2109],*,7397,"{""status"":200,""title"":""Pilier des Cieux"",""url"":""https://www.pokepedia.fr/Pilier_des_Cieux""}",1
+720940,location_link,[2110],*,7398,"{""status"":200,""title"":""Hyperspace Sushi Paradise"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Sushi_Paradise""}",1
+720941,location_link,[2110],*,7399,"{""confirms"":""Hyperspace Sushi Paradise"",""via"":""same name and region""}",1
+720942,location_link,[2110],*,7400,"{""confirms"":""Hyperspace Sushi Paradise"",""via"":""langlink""}",1
+720943,location_link,[2111],*,7398,"{""confirms"":""Hyperspace Sushi Paradise"",""via"":""same name and region""}",1
+720944,location_link,[2111],*,7399,"{""status"":200,""title"":""Hyperspace Sushi Paradise"",""url"":""https://www.serebii.net/pokearth/lumiosecity/hyperspacesushiparadise.shtml""}",1
+720945,location_link,[2111],*,7400,"{""confirms"":""Hyperspace Sushi Paradise"",""via"":""same name and region""}",1
+720946,location_link,[2112],*,7398,"{""confirms"":""Au Mât Cassé"",""via"":""langlink""}",1
+720947,location_link,[2112],*,7399,"{""confirms"":""Au Mât Cassé"",""via"":""same name and region""}",1
+720948,location_link,[2112],*,7400,"{""status"":200,""title"":""Au Mât Cassé"",""url"":""https://www.pokepedia.fr/Au_M%C3%A2t_Cass%C3%A9""}",1
+720949,location_link,[2113],*,7401,"{""status"":200,""title"":""Infernal Pass"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Infernal_Pass""}",1
+720950,location_link,[2113],*,7402,"{""confirms"":""Infernal Pass"",""via"":""same name and region""}",1
+720951,location_link,[2113],*,7403,"{""confirms"":""Infernal Pass"",""via"":""langlink""}",1
+720952,location_link,[2114],*,7401,"{""confirms"":""Infernal Pass"",""via"":""same name and region""}",1
+720953,location_link,[2114],*,7402,"{""status"":200,""title"":""Infernal Pass"",""url"":""https://www.serebii.net/pokearth/kitakami/infernalpass.shtml""}",1
+720954,location_link,[2114],*,7403,"{""confirms"":""Infernal Pass"",""via"":""same name and region""}",1
+720955,location_link,[2115],*,7401,"{""confirms"":""Val Infernal"",""via"":""langlink""}",1
+720956,location_link,[2115],*,7402,"{""confirms"":""Val Infernal"",""via"":""same name and region""}",1
+720957,location_link,[2115],*,7403,"{""status"":200,""title"":""Val Infernal"",""url"":""https://www.pokepedia.fr/Val_Infernal""}",1
+720958,location_link,[2116],*,7404,"{""status"":200,""title"":""Inlet Grotto"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Inlet_Grotto""}",1
+720959,location_link,[2116],*,7405,"{""confirms"":""Inlet Grotto"",""via"":""same name and region""}",1
+720960,location_link,[2116],*,7406,"{""confirms"":""Inlet Grotto"",""via"":""langlink""}",1
+720961,location_link,[2117],*,7404,"{""confirms"":""Inlet Grotto"",""via"":""same name and region""}",1
+720962,location_link,[2117],*,7405,"{""status"":200,""title"":""Inlet Grotto"",""url"":""https://www.serebii.net/pokearth/paldea/inletgrotto.shtml""}",1
+720963,location_link,[2117],*,7406,"{""confirms"":""Inlet Grotto"",""via"":""same name and region""}",1
+720964,location_link,[2118],*,7404,"{""confirms"":""Caverne de la Crique"",""via"":""langlink""}",1
+720965,location_link,[2118],*,7405,"{""confirms"":""Caverne de la Crique"",""via"":""same name and region""}",1
+720966,location_link,[2118],*,7406,"{""status"":200,""title"":""Caverne de la Crique"",""url"":""https://www.pokepedia.fr/Caverne_de_la_Crique""}",1
+720967,location_link,[2119],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720968,location_link,[2119],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720969,location_link,[2120],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720970,location_link,[2120],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720971,location_link,[2121],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720972,location_link,[2121],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720973,location_link,[2122],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720974,location_link,[2122],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720975,location_link,[2123],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720976,location_link,[2123],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720977,location_link,[2124],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720978,location_link,[2124],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720979,location_link,[2125],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720980,location_link,[2125],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720981,location_link,[2126],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720982,location_link,[2126],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720983,location_link,[2127],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720984,location_link,[2127],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720985,location_link,[2128],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720986,location_link,[2128],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720987,location_link,[2129],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720988,location_link,[2129],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720989,location_link,[2130],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720990,location_link,[2130],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720991,location_link,[2131],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720992,location_link,[2131],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720993,location_link,[2132],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720994,location_link,[2132],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720995,location_link,[2133],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+720996,location_link,[2133],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720997,location_link,[2134],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+720998,location_link,[2134],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+720999,location_link,[2135],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+721000,location_link,[2135],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721001,location_link,[2136],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721002,location_link,[2136],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+721003,location_link,[2137],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+721004,location_link,[2137],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721005,location_link,[2138],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721006,location_link,[2138],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+721007,location_link,[2139],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+721008,location_link,[2139],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721009,location_link,[2140],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721010,location_link,[2140],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+721011,location_link,[2141],*,7407,"{""status"":200,""title"":""Jaune District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_District""}",1
+721012,location_link,[2141],*,7408,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721013,location_link,[2142],*,7407,"{""confirms"":""Jaune District"",""via"":""same name and region""}",1
+721014,location_link,[2142],*,7408,"{""status"":200,""title"":""Jaune District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml""}",1
+721015,location_link,[2143],*,7409,"{""status"":200,""title"":""Jaune Street"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Jaune_Street""}",1
+721016,location_link,[2143],*,7410,"{""confirms"":""Jaune Street"",""via"":""langlink""}",1
+721017,location_link,[2144],*,7409,"{""confirms"":""Avenue Jaune"",""via"":""langlink""}",1
+721018,location_link,[2144],*,7410,"{""status"":200,""title"":""Avenue Jaune"",""url"":""https://www.pokepedia.fr/Avenue_Jaune""}",1
+721019,location_link,[2145],*,7411,"{""status"":200,""title"":""Kitakami Hall"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Kitakami_Hall""}",1
+721020,location_link,[2145],*,7412,"{""confirms"":""Kitakami Hall"",""via"":""same name and region""}",1
+721021,location_link,[2145],*,7413,"{""confirms"":""Kitakami Hall"",""via"":""langlink""}",1
+721022,location_link,[2146],*,7411,"{""confirms"":""Kitakami Hall"",""via"":""same name and region""}",1
+721023,location_link,[2146],*,7412,"{""status"":200,""title"":""Kitakami Hall"",""url"":""https://www.serebii.net/pokearth/kitakami/kitakamihall.shtml""}",1
+721024,location_link,[2146],*,7413,"{""confirms"":""Kitakami Hall"",""via"":""same name and region""}",1
+721025,location_link,[2147],*,7411,"{""confirms"":""Septemplion"",""via"":""langlink""}",1
+721026,location_link,[2147],*,7412,"{""confirms"":""Septemplion"",""via"":""same name and region""}",1
+721027,location_link,[2147],*,7413,"{""status"":200,""title"":""Septemplion"",""url"":""https://www.pokepedia.fr/Septemplion""}",1
+721028,location_link,[2148],*,7414,"{""status"":200,""title"":""Kitakami Road"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Kitakami_Road""}",1
+721029,location_link,[2148],*,7415,"{""confirms"":""Kitakami Road"",""via"":""same name and region""}",1
+721030,location_link,[2148],*,7416,"{""confirms"":""Kitakami Road"",""via"":""langlink""}",1
+721031,location_link,[2149],*,7414,"{""confirms"":""Kitakami Road"",""via"":""same name and region""}",1
+721032,location_link,[2149],*,7415,"{""status"":200,""title"":""Kitakami Road"",""url"":""https://www.serebii.net/pokearth/kitakami/kitakamiroad.shtml""}",1
+721033,location_link,[2149],*,7416,"{""confirms"":""Kitakami Road"",""via"":""same name and region""}",1
+721034,location_link,[2150],*,7414,"{""confirms"":""Route de Septentria"",""via"":""langlink""}",1
+721035,location_link,[2150],*,7415,"{""confirms"":""Route de Septentria"",""via"":""same name and region""}",1
+721036,location_link,[2150],*,7416,"{""status"":200,""title"":""Route de Septentria"",""url"":""https://www.pokepedia.fr/Route_de_Septentria""}",1
+721037,location_link,[2151],*,7417,"{""status"":200,""title"":""Kitakami Wilds"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Kitakami_Wilds""}",1
+721038,location_link,[2151],*,7418,"{""confirms"":""Kitakami Wilds"",""via"":""same name and region""}",1
+721039,location_link,[2151],*,7419,"{""confirms"":""Kitakami Wilds"",""via"":""langlink""}",1
+721040,location_link,[2152],*,7417,"{""confirms"":""Kitakami Wilds"",""via"":""same name and region""}",1
+721041,location_link,[2152],*,7418,"{""status"":200,""title"":""Kitakami Wilds"",""url"":""https://www.serebii.net/pokearth/kitakami/kitakamiwilds.shtml""}",1
+721042,location_link,[2152],*,7419,"{""confirms"":""Kitakami Wilds"",""via"":""same name and region""}",1
+721043,location_link,[2153],*,7417,"{""confirms"":""Terres Vierges de Septentria"",""via"":""langlink""}",1
+721044,location_link,[2153],*,7418,"{""confirms"":""Terres Vierges de Septentria"",""via"":""same name and region""}",1
+721045,location_link,[2153],*,7419,"{""status"":200,""title"":""Terres Vierges de Septentria"",""url"":""https://www.pokepedia.fr/Terres_Vierges_de_Septentria""}",1
+721046,location_link,[2154],*,7420,"{""status"":200,""title"":""Loyalty Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Loyalty_Plaza""}",1
+721047,location_link,[2154],*,7421,"{""confirms"":""Loyalty Plaza"",""via"":""same name and region""}",1
+721048,location_link,[2154],*,7422,"{""confirms"":""Loyalty Plaza"",""via"":""langlink""}",1
+721049,location_link,[2155],*,7420,"{""confirms"":""Loyalty Plaza"",""via"":""same name and region""}",1
+721050,location_link,[2155],*,7421,"{""status"":200,""title"":""Loyalty Plaza"",""url"":""https://www.serebii.net/pokearth/kitakami/loyaltyplaza.shtml""}",1
+721051,location_link,[2155],*,7422,"{""confirms"":""Loyalty Plaza"",""via"":""same name and region""}",1
+721052,location_link,[2156],*,7420,"{""confirms"":""Parc Adorami"",""via"":""langlink""}",1
+721053,location_link,[2156],*,7421,"{""confirms"":""Parc Adorami"",""via"":""same name and region""}",1
+721054,location_link,[2156],*,7422,"{""status"":200,""title"":""Parc Adorami"",""url"":""https://www.pokepedia.fr/Parc_Adorami""}",1
+721055,location_link,[2157],*,7423,"{""status"":200,""title"":""Lysandre Labs"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lysandre_Labs""}",1
+721056,location_link,[2157],*,7424,"{""confirms"":""Lysandre Labs"",""via"":""same name and region""}",1
+721057,location_link,[2157],*,7425,"{""confirms"":""Lysandre Labs"",""via"":""langlink""}",1
+721058,location_link,[2158],*,7423,"{""confirms"":""Lysandre Labs"",""via"":""same name and region""}",1
+721059,location_link,[2158],*,7424,"{""status"":200,""title"":""Lysandre Labs"",""url"":""https://www.serebii.net/pokearth/lumiosecity/lysandrelabs.shtml""}",1
+721060,location_link,[2158],*,7425,"{""confirms"":""Lysandre Labs"",""via"":""same name and region""}",1
+721061,location_link,[2159],*,7423,"{""confirms"":""Labos Lysandre"",""via"":""langlink""}",1
+721062,location_link,[2159],*,7424,"{""confirms"":""Labos Lysandre"",""via"":""same name and region""}",1
+721063,location_link,[2159],*,7425,"{""status"":200,""title"":""Labos Lysandre"",""url"":""https://www.pokepedia.fr/Labos_Lysandre""}",1
+721064,location_link,[2160],*,7426,"{""status"":200,""title"":""Magenta Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_Plaza""}",1
+721065,location_link,[2160],*,7427,"{""confirms"":""Magenta Plaza"",""via"":""langlink""}",1
+721066,location_link,[2161],*,7426,"{""confirms"":""Place Rose"",""via"":""langlink""}",1
+721067,location_link,[2161],*,7427,"{""status"":200,""title"":""Place Rose"",""url"":""https://www.pokepedia.fr/Place_Rose""}",1
+721068,location_link,[2162],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721069,location_link,[2162],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721070,location_link,[2162],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721071,location_link,[2163],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721072,location_link,[2163],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721073,location_link,[2163],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721074,location_link,[2164],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721075,location_link,[2164],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721076,location_link,[2164],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721077,location_link,[2165],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721078,location_link,[2165],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721079,location_link,[2165],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721080,location_link,[2166],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721081,location_link,[2166],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721082,location_link,[2166],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721083,location_link,[2167],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721084,location_link,[2167],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721085,location_link,[2167],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721086,location_link,[2168],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721087,location_link,[2168],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721088,location_link,[2168],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721089,location_link,[2169],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721090,location_link,[2169],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721091,location_link,[2169],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721092,location_link,[2170],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721093,location_link,[2170],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721094,location_link,[2170],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721095,location_link,[2171],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721096,location_link,[2171],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721097,location_link,[2171],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721098,location_link,[2172],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721099,location_link,[2172],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721100,location_link,[2172],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721101,location_link,[2173],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721102,location_link,[2173],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721103,location_link,[2173],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721104,location_link,[2174],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721105,location_link,[2174],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721106,location_link,[2174],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721107,location_link,[2175],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721108,location_link,[2175],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721109,location_link,[2175],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721110,location_link,[2176],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721111,location_link,[2176],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721112,location_link,[2176],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721113,location_link,[2177],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721114,location_link,[2177],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721115,location_link,[2177],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721116,location_link,[2178],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721117,location_link,[2178],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721118,location_link,[2178],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721119,location_link,[2179],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721120,location_link,[2179],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721121,location_link,[2179],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721122,location_link,[2180],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721123,location_link,[2180],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721124,location_link,[2180],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721125,location_link,[2181],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721126,location_link,[2181],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721127,location_link,[2181],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721128,location_link,[2182],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721129,location_link,[2182],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721130,location_link,[2182],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721131,location_link,[2183],*,7428,"{""status"":200,""title"":""Magenta District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_District""}",1
+721132,location_link,[2183],*,7429,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721133,location_link,[2183],*,7430,"{""confirms"":""Magenta District"",""via"":""langlink""}",1
+721134,location_link,[2184],*,7428,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721135,location_link,[2184],*,7429,"{""status"":200,""title"":""Magenta District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml""}",1
+721136,location_link,[2184],*,7430,"{""confirms"":""Magenta District"",""via"":""same name and region""}",1
+721137,location_link,[2185],*,7428,"{""confirms"":""Rosavilliers"",""via"":""langlink""}",1
+721138,location_link,[2185],*,7429,"{""confirms"":""Rosavilliers"",""via"":""same name and region""}",1
+721139,location_link,[2185],*,7430,"{""status"":200,""title"":""Rosavilliers"",""url"":""https://www.pokepedia.fr/Rosavilliers""}",1
+721140,location_link,[2186],*,7431,"{""status"":200,""title"":""Magenta Street"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Magenta_Street""}",1
+721141,location_link,[2186],*,7432,"{""confirms"":""Magenta Street"",""via"":""langlink""}",1
+721142,location_link,[2187],*,7431,"{""confirms"":""Avenue Rose"",""via"":""langlink""}",1
+721143,location_link,[2187],*,7432,"{""status"":200,""title"":""Avenue Rose"",""url"":""https://www.pokepedia.fr/Avenue_Rose""}",1
+721144,location_link,[2188],*,7433,"{""status"":200,""title"":""Mesagoza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Mesagoza""}",1
+721145,location_link,[2188],*,7434,"{""confirms"":""Mesagoza"",""via"":""same name and region""}",1
+721146,location_link,[2188],*,7435,"{""confirms"":""Mesagoza"",""via"":""langlink""}",1
+721147,location_link,[2189],*,7433,"{""confirms"":""Mesagoza"",""via"":""same name and region""}",1
+721148,location_link,[2189],*,7434,"{""status"":200,""title"":""Mesagoza"",""url"":""https://www.serebii.net/pokearth/paldea/mesagoza.shtml""}",1
+721149,location_link,[2189],*,7435,"{""confirms"":""Mesagoza"",""via"":""same name and region""}",1
+721150,location_link,[2190],*,7433,"{""confirms"":""Mesaledo"",""via"":""langlink""}",1
+721151,location_link,[2190],*,7434,"{""confirms"":""Mesaledo"",""via"":""same name and region""}",1
+721152,location_link,[2190],*,7435,"{""status"":200,""title"":""Mesaledo"",""url"":""https://www.pokepedia.fr/Mesaledo""}",1
+721153,location_link,[2191],*,7436,"{""status"":200,""title"":""Montenevera"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Montenevera""}",1
+721154,location_link,[2191],*,7437,"{""confirms"":""Montenevera"",""via"":""same name and region""}",1
+721155,location_link,[2191],*,7438,"{""confirms"":""Montenevera"",""via"":""langlink""}",1
+721156,location_link,[2192],*,7436,"{""confirms"":""Montenevera"",""via"":""same name and region""}",1
+721157,location_link,[2192],*,7437,"{""status"":200,""title"":""Montenevera"",""url"":""https://www.serebii.net/pokearth/paldea/montenevera.shtml""}",1
+721158,location_link,[2192],*,7438,"{""confirms"":""Montenevera"",""via"":""same name and region""}",1
+721159,location_link,[2193],*,7436,"{""confirms"":""Frigao"",""via"":""langlink""}",1
+721160,location_link,[2193],*,7437,"{""confirms"":""Frigao"",""via"":""same name and region""}",1
+721161,location_link,[2193],*,7438,"{""status"":200,""title"":""Frigao"",""url"":""https://www.pokepedia.fr/Frigao""}",1
+721162,location_link,[2194],*,7439,"{""status"":200,""title"":""Mossfell Confluence"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Mossfell_Confluence""}",1
+721163,location_link,[2194],*,7440,"{""confirms"":""Mossfell Confluence"",""via"":""same name and region""}",1
+721164,location_link,[2194],*,7441,"{""confirms"":""Mossfell Confluence"",""via"":""langlink""}",1
+721165,location_link,[2195],*,7439,"{""confirms"":""Mossfell Confluence"",""via"":""same name and region""}",1
+721166,location_link,[2195],*,7440,"{""status"":200,""title"":""Mossfell Confluence"",""url"":""https://www.serebii.net/pokearth/kitakami/mossfellconfluence.shtml""}",1
+721167,location_link,[2195],*,7441,"{""confirms"":""Mossfell Confluence"",""via"":""same name and region""}",1
+721168,location_link,[2196],*,7439,"{""confirms"":""Rives du Confluent"",""via"":""langlink""}",1
+721169,location_link,[2196],*,7440,"{""confirms"":""Rives du Confluent"",""via"":""same name and region""}",1
+721170,location_link,[2196],*,7441,"{""status"":200,""title"":""Rives du Confluent"",""url"":""https://www.pokepedia.fr/Rives_du_Confluent""}",1
+721171,location_link,[2197],*,7442,"{""status"":200,""title"":""Mossui Town"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Mossui_Town""}",1
+721172,location_link,[2197],*,7443,"{""confirms"":""Mossui Town"",""via"":""same name and region""}",1
+721173,location_link,[2197],*,7444,"{""confirms"":""Mossui Town"",""via"":""langlink""}",1
+721174,location_link,[2198],*,7442,"{""confirms"":""Mossui Town"",""via"":""same name and region""}",1
+721175,location_link,[2198],*,7443,"{""status"":200,""title"":""Mossui Town"",""url"":""https://www.serebii.net/pokearth/kitakami/mossuitown.shtml""}",1
+721176,location_link,[2198],*,7444,"{""confirms"":""Mossui Town"",""via"":""same name and region""}",1
+721177,location_link,[2199],*,7442,"{""confirms"":""Jaderaude"",""via"":""langlink""}",1
+721178,location_link,[2199],*,7443,"{""confirms"":""Jaderaude"",""via"":""same name and region""}",1
+721179,location_link,[2199],*,7444,"{""status"":200,""title"":""Jaderaude"",""url"":""https://www.pokepedia.fr/Jaderaude""}",1
+721180,location_link,[2200],*,7445,"{""status"":200,""title"":""Naranja Academy"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Naranja_Academy""}",1
+721181,location_link,[2200],*,7446,"{""confirms"":""Naranja Academy"",""via"":""same name and region""}",1
+721182,location_link,[2200],*,7447,"{""confirms"":""Naranja Academy"",""via"":""langlink""}",1
+721183,location_link,[2201],*,7445,"{""confirms"":""Naranja Academy"",""via"":""same name and region""}",1
+721184,location_link,[2201],*,7446,"{""status"":200,""title"":""Naranja Academy"",""url"":""https://www.serebii.net/pokearth/paldea/naranjaacademy.shtml""}",1
+721185,location_link,[2201],*,7447,"{""confirms"":""Naranja Academy"",""via"":""same name and region""}",1
+721186,location_link,[2202],*,7445,"{""confirms"":""Académie de Paldea"",""via"":""langlink""}",1
+721187,location_link,[2202],*,7446,"{""confirms"":""Académie de Paldea"",""via"":""same name and region""}",1
+721188,location_link,[2202],*,7447,"{""status"":200,""title"":""Académie de Paldea"",""url"":""https://www.pokepedia.fr/Acad%C3%A9mie_de_Paldea""}",1
+721189,location_link,[2203],*,7448,"{""status"":200,""title"":""North Boulevard"",""url"":""https://bulbapedia.bulbagarden.net/wiki/North_Boulevard""}",1
+721190,location_link,[2203],*,7449,"{""confirms"":""North Boulevard"",""via"":""same name and region""}",1
+721191,location_link,[2203],*,7450,"{""confirms"":""North Boulevard"",""via"":""langlink""}",1
+721192,location_link,[2204],*,7448,"{""confirms"":""North Boulevard"",""via"":""same name and region""}",1
+721193,location_link,[2204],*,7449,"{""status"":200,""title"":""North Boulevard"",""url"":""https://www.serebii.net/pokearth/lumiosecity/northboulevard.shtml""}",1
+721194,location_link,[2204],*,7450,"{""confirms"":""North Boulevard"",""via"":""same name and region""}",1
+721195,location_link,[2205],*,7448,"{""confirms"":""Rue Septentrionale"",""via"":""langlink""}",1
+721196,location_link,[2205],*,7449,"{""confirms"":""Rue Septentrionale"",""via"":""same name and region""}",1
+721197,location_link,[2205],*,7450,"{""status"":200,""title"":""Rue Septentrionale"",""url"":""https://www.pokepedia.fr/Rue_Septentrionale""}",1
+721198,location_link,[2206],*,7451,"{""status"":200,""title"":""North Paldean Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/North_Paldean_Sea""}",1
+721199,location_link,[2206],*,7452,"{""confirms"":""North Paldean Sea"",""via"":""same name and region""}",1
+721200,location_link,[2206],*,7453,"{""confirms"":""North Paldean Sea"",""via"":""langlink""}",1
+721201,location_link,[2207],*,7451,"{""confirms"":""North Paldean Sea"",""via"":""same name and region""}",1
+721202,location_link,[2207],*,7452,"{""status"":200,""title"":""North Paldean Sea"",""url"":""https://www.serebii.net/pokearth/paldea/northpaldeansea.shtml""}",1
+721203,location_link,[2207],*,7453,"{""confirms"":""North Paldean Sea"",""via"":""same name and region""}",1
+721204,location_link,[2208],*,7451,"{""confirms"":""Mer du Nord de Paldea"",""via"":""langlink""}",1
+721205,location_link,[2208],*,7452,"{""confirms"":""Mer du Nord de Paldea"",""via"":""same name and region""}",1
+721206,location_link,[2208],*,7453,"{""status"":200,""title"":""Mer du Nord de Paldea"",""url"":""https://www.pokepedia.fr/Mer_du_Nord_de_Paldea""}",1
+721207,location_link,[2209],*,7454,"{""status"":200,""title"":""Old Building"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Old_Building""}",1
+721208,location_link,[2209],*,7455,"{""confirms"":""Old Building"",""via"":""langlink""}",1
+721209,location_link,[2210],*,7454,"{""confirms"":""Immeuble de bureaux"",""via"":""langlink""}",1
+721210,location_link,[2210],*,7455,"{""status"":200,""title"":""Immeuble de bureaux"",""url"":""https://www.pokepedia.fr/Immeuble_de_bureaux""}",1
+721211,location_link,[2211],*,7456,"{""status"":200,""title"":""Oni Mountain"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Oni_Mountain""}",1
+721212,location_link,[2211],*,7457,"{""confirms"":""Oni Mountain"",""via"":""same name and region""}",1
+721213,location_link,[2211],*,7458,"{""confirms"":""Oni Mountain"",""via"":""langlink""}",1
+721214,location_link,[2212],*,7456,"{""confirms"":""Oni Mountain"",""via"":""same name and region""}",1
+721215,location_link,[2212],*,7457,"{""status"":200,""title"":""Oni Mountain"",""url"":""https://www.serebii.net/pokearth/kitakami/onimountain.shtml""}",1
+721216,location_link,[2212],*,7458,"{""confirms"":""Oni Mountain"",""via"":""same name and region""}",1
+721217,location_link,[2213],*,7456,"{""confirms"":""Mont Strueux"",""via"":""langlink""}",1
+721218,location_link,[2213],*,7457,"{""confirms"":""Mont Strueux"",""via"":""same name and region""}",1
+721219,location_link,[2213],*,7458,"{""status"":200,""title"":""Mont Strueux"",""url"":""https://www.pokepedia.fr/Mont_Strueux""}",1
+721220,location_link,[2214],*,7459,"{""status"":200,""title"":""Oni's Maw"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Oni's_Maw""}",1
+721221,location_link,[2214],*,7460,"{""confirms"":""Oni's Maw"",""via"":""same name and region""}",1
+721222,location_link,[2214],*,7461,"{""confirms"":""Oni's Maw"",""via"":""langlink""}",1
+721223,location_link,[2215],*,7459,"{""confirms"":""Oni's Maw"",""via"":""same name and region""}",1
+721224,location_link,[2215],*,7460,"{""status"":200,""title"":""Oni's Maw"",""url"":""https://www.serebii.net/pokearth/kitakami/oni'smaw.shtml""}",1
+721225,location_link,[2215],*,7461,"{""confirms"":""Oni's Maw"",""via"":""same name and region""}",1
+721226,location_link,[2216],*,7459,"{""confirms"":""Gueule du Monstre"",""via"":""langlink""}",1
+721227,location_link,[2216],*,7460,"{""confirms"":""Gueule du Monstre"",""via"":""same name and region""}",1
+721228,location_link,[2216],*,7461,"{""status"":200,""title"":""Gueule du Monstre"",""url"":""https://www.pokepedia.fr/Gueule_du_Monstre""}",1
+721229,location_link,[2217],*,7462,"{""status"":200,""title"":""East Province (Area One)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/East_Province_(Area_One)""}",1
+721230,location_link,[2217],*,7463,"{""confirms"":""East Province (Area One)"",""via"":""same name and region""}",1
+721231,location_link,[2217],*,7464,"{""confirms"":""East Province (Area One)"",""via"":""langlink""}",1
+721232,location_link,[2218],*,7462,"{""confirms"":""East Province Area One"",""via"":""same name and region""}",1
+721233,location_link,[2218],*,7463,"{""status"":200,""title"":""East Province Area One"",""url"":""https://www.serebii.net/pokearth/paldea/eastprovinceareaone.shtml""}",1
+721234,location_link,[2218],*,7464,"{""confirms"":""East Province Area One"",""via"":""same name and region""}",1
+721235,location_link,[2219],*,7462,"{""confirms"":""Zone Est n° 1"",""via"":""langlink""}",1
+721236,location_link,[2219],*,7463,"{""confirms"":""Zone Est n° 1"",""via"":""same name and region""}",1
+721237,location_link,[2219],*,7464,"{""status"":200,""title"":""Zone Est n° 1"",""url"":""https://www.pokepedia.fr/Zone_Est_n%C2%B0_1""}",1
+721238,location_link,[2220],*,7465,"{""status"":200,""title"":""East Province (Area Three)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/East_Province_(Area_Three)""}",1
+721239,location_link,[2220],*,7466,"{""confirms"":""East Province (Area Three)"",""via"":""same name and region""}",1
+721240,location_link,[2220],*,7467,"{""confirms"":""East Province (Area Three)"",""via"":""langlink""}",1
+721241,location_link,[2221],*,7465,"{""confirms"":""East Province Area Three"",""via"":""same name and region""}",1
+721242,location_link,[2221],*,7466,"{""status"":200,""title"":""East Province Area Three"",""url"":""https://www.serebii.net/pokearth/paldea/eastprovinceareathree.shtml""}",1
+721243,location_link,[2221],*,7467,"{""confirms"":""East Province Area Three"",""via"":""same name and region""}",1
+721244,location_link,[2222],*,7465,"{""confirms"":""Zone Est n° 3"",""via"":""langlink""}",1
+721245,location_link,[2222],*,7466,"{""confirms"":""Zone Est n° 3"",""via"":""same name and region""}",1
+721246,location_link,[2222],*,7467,"{""status"":200,""title"":""Zone Est n° 3"",""url"":""https://www.pokepedia.fr/Zone_Est_n%C2%B0_3""}",1
+721247,location_link,[2223],*,7468,"{""status"":200,""title"":""East Province (Area Two)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/East_Province_(Area_Two)""}",1
+721248,location_link,[2223],*,7469,"{""confirms"":""East Province (Area Two)"",""via"":""same name and region""}",1
+721249,location_link,[2223],*,7470,"{""confirms"":""East Province (Area Two)"",""via"":""langlink""}",1
+721250,location_link,[2224],*,7468,"{""confirms"":""East Province Area Two"",""via"":""same name and region""}",1
+721251,location_link,[2224],*,7469,"{""status"":200,""title"":""East Province Area Two"",""url"":""https://www.serebii.net/pokearth/paldea/eastprovinceareatwo.shtml""}",1
+721252,location_link,[2224],*,7470,"{""confirms"":""East Province Area Two"",""via"":""same name and region""}",1
+721253,location_link,[2225],*,7468,"{""confirms"":""Zone Est n° 2"",""via"":""langlink""}",1
+721254,location_link,[2225],*,7469,"{""confirms"":""Zone Est n° 2"",""via"":""same name and region""}",1
+721255,location_link,[2225],*,7470,"{""status"":200,""title"":""Zone Est n° 2"",""url"":""https://www.pokepedia.fr/Zone_Est_n%C2%B0_2""}",1
+721256,location_link,[2226],*,7366,"{""status"":200,""title"":""Great Crater of Paldea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Great_Crater_of_Paldea""}",1
+721257,location_link,[2226],*,7367,"{""confirms"":""Great Crater of Paldea"",""via"":""langlink""}",1
+721258,location_link,[2226],*,7471,"{""confirms"":""Great Crater of Paldea"",""via"":""same name and region""}",1
+721259,location_link,[2227],*,7366,"{""confirms"":""Great Crater of Paldea"",""via"":""same name and region""}",1
+721260,location_link,[2227],*,7367,"{""confirms"":""Great Crater of Paldea"",""via"":""same name and region""}",1
+721261,location_link,[2227],*,7471,"{""status"":200,""title"":""Great Crater of Paldea"",""url"":""https://www.serebii.net/pokearth/paldea/greatcraterofpaldea.shtml""}",1
+721262,location_link,[2228],*,7366,"{""confirms"":""Cratère de Paldea"",""via"":""langlink""}",1
+721263,location_link,[2228],*,7367,"{""status"":200,""title"":""Cratère de Paldea"",""url"":""https://www.pokepedia.fr/Crat%C3%A8re_de_Paldea""}",1
+721264,location_link,[2228],*,7471,"{""confirms"":""Cratère de Paldea"",""via"":""same name and region""}",1
+721265,location_link,[2229],*,7472,"{""status"":200,""title"":""North Province (Area One)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/North_Province_(Area_One)""}",1
+721266,location_link,[2229],*,7473,"{""confirms"":""North Province (Area One)"",""via"":""same name and region""}",1
+721267,location_link,[2229],*,7474,"{""confirms"":""North Province (Area One)"",""via"":""langlink""}",1
+721268,location_link,[2230],*,7472,"{""confirms"":""North Province Area One"",""via"":""same name and region""}",1
+721269,location_link,[2230],*,7473,"{""status"":200,""title"":""North Province Area One"",""url"":""https://www.serebii.net/pokearth/paldea/northprovinceareaone.shtml""}",1
+721270,location_link,[2230],*,7474,"{""confirms"":""North Province Area One"",""via"":""same name and region""}",1
+721271,location_link,[2231],*,7472,"{""confirms"":""Zone Nord n° 1"",""via"":""langlink""}",1
+721272,location_link,[2231],*,7473,"{""confirms"":""Zone Nord n° 1"",""via"":""same name and region""}",1
+721273,location_link,[2231],*,7474,"{""status"":200,""title"":""Zone Nord n° 1"",""url"":""https://www.pokepedia.fr/Zone_Nord_n%C2%B0_1""}",1
+721274,location_link,[2232],*,7475,"{""status"":200,""title"":""North Province (Area Three)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/North_Province_(Area_Three)""}",1
+721275,location_link,[2232],*,7476,"{""confirms"":""North Province (Area Three)"",""via"":""same name and region""}",1
+721276,location_link,[2232],*,7477,"{""confirms"":""North Province (Area Three)"",""via"":""langlink""}",1
+721277,location_link,[2233],*,7475,"{""confirms"":""North Province Area Three"",""via"":""same name and region""}",1
+721278,location_link,[2233],*,7476,"{""status"":200,""title"":""North Province Area Three"",""url"":""https://www.serebii.net/pokearth/paldea/northprovinceareathree.shtml""}",1
+721279,location_link,[2233],*,7477,"{""confirms"":""North Province Area Three"",""via"":""same name and region""}",1
+721280,location_link,[2234],*,7475,"{""confirms"":""Zone Nord n° 3"",""via"":""langlink""}",1
+721281,location_link,[2234],*,7476,"{""confirms"":""Zone Nord n° 3"",""via"":""same name and region""}",1
+721282,location_link,[2234],*,7477,"{""status"":200,""title"":""Zone Nord n° 3"",""url"":""https://www.pokepedia.fr/Zone_Nord_n%C2%B0_3""}",1
+721283,location_link,[2235],*,7478,"{""status"":200,""title"":""North Province (Area Two)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/North_Province_(Area_Two)""}",1
+721284,location_link,[2235],*,7479,"{""confirms"":""North Province (Area Two)"",""via"":""same name and region""}",1
+721285,location_link,[2235],*,7480,"{""confirms"":""North Province (Area Two)"",""via"":""langlink""}",1
+721286,location_link,[2236],*,7478,"{""confirms"":""North Province Area Two"",""via"":""same name and region""}",1
+721287,location_link,[2236],*,7479,"{""status"":200,""title"":""North Province Area Two"",""url"":""https://www.serebii.net/pokearth/paldea/northprovinceareatwo.shtml""}",1
+721288,location_link,[2236],*,7480,"{""confirms"":""North Province Area Two"",""via"":""same name and region""}",1
+721289,location_link,[2237],*,7478,"{""confirms"":""Zone Nord n° 2"",""via"":""langlink""}",1
+721290,location_link,[2237],*,7479,"{""confirms"":""Zone Nord n° 2"",""via"":""same name and region""}",1
+721291,location_link,[2237],*,7480,"{""status"":200,""title"":""Zone Nord n° 2"",""url"":""https://www.pokepedia.fr/Zone_Nord_n%C2%B0_2""}",1
+721292,location_link,[2238],*,7481,"{""status"":200,""title"":""South Province (Area Five)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Five)""}",1
+721293,location_link,[2238],*,7482,"{""confirms"":""South Province (Area Five)"",""via"":""same name and region""}",1
+721294,location_link,[2238],*,7483,"{""confirms"":""South Province (Area Five)"",""via"":""langlink""}",1
+721295,location_link,[2239],*,7481,"{""confirms"":""South Province Area Five"",""via"":""same name and region""}",1
+721296,location_link,[2239],*,7482,"{""status"":200,""title"":""South Province Area Five"",""url"":""https://www.serebii.net/pokearth/paldea/southprovinceareafive.shtml""}",1
+721297,location_link,[2239],*,7483,"{""confirms"":""South Province Area Five"",""via"":""same name and region""}",1
+721298,location_link,[2240],*,7481,"{""confirms"":""Zone Sud n° 5"",""via"":""langlink""}",1
+721299,location_link,[2240],*,7482,"{""confirms"":""Zone Sud n° 5"",""via"":""same name and region""}",1
+721300,location_link,[2240],*,7483,"{""status"":200,""title"":""Zone Sud n° 5"",""url"":""https://www.pokepedia.fr/Zone_Sud_n%C2%B0_5""}",1
+721301,location_link,[2241],*,7484,"{""status"":200,""title"":""South Province (Area Four)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Four)""}",1
+721302,location_link,[2241],*,7485,"{""confirms"":""South Province (Area Four)"",""via"":""same name and region""}",1
+721303,location_link,[2241],*,7486,"{""confirms"":""South Province (Area Four)"",""via"":""langlink""}",1
+721304,location_link,[2242],*,7484,"{""confirms"":""South Province Area Four"",""via"":""same name and region""}",1
+721305,location_link,[2242],*,7485,"{""status"":200,""title"":""South Province Area Four"",""url"":""https://www.serebii.net/pokearth/paldea/southprovinceareafour.shtml""}",1
+721306,location_link,[2242],*,7486,"{""confirms"":""South Province Area Four"",""via"":""same name and region""}",1
+721307,location_link,[2243],*,7484,"{""confirms"":""Zone Sud n° 4"",""via"":""langlink""}",1
+721308,location_link,[2243],*,7485,"{""confirms"":""Zone Sud n° 4"",""via"":""same name and region""}",1
+721309,location_link,[2243],*,7486,"{""status"":200,""title"":""Zone Sud n° 4"",""url"":""https://www.pokepedia.fr/Zone_Sud_n%C2%B0_4""}",1
+721310,location_link,[2244],*,7487,"{""status"":200,""title"":""South Province (Area One)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_One)""}",1
+721311,location_link,[2244],*,7488,"{""confirms"":""South Province (Area One)"",""via"":""same name and region""}",1
+721312,location_link,[2244],*,7489,"{""confirms"":""South Province (Area One)"",""via"":""langlink""}",1
+721313,location_link,[2245],*,7487,"{""confirms"":""South Province Area One"",""via"":""same name and region""}",1
+721314,location_link,[2245],*,7488,"{""status"":200,""title"":""South Province Area One"",""url"":""https://www.serebii.net/pokearth/paldea/southprovinceareaone.shtml""}",1
+721315,location_link,[2245],*,7489,"{""confirms"":""South Province Area One"",""via"":""same name and region""}",1
+721316,location_link,[2246],*,7487,"{""confirms"":""Zone Sud n° 1"",""via"":""langlink""}",1
+721317,location_link,[2246],*,7488,"{""confirms"":""Zone Sud n° 1"",""via"":""same name and region""}",1
+721318,location_link,[2246],*,7489,"{""status"":200,""title"":""Zone Sud n° 1"",""url"":""https://www.pokepedia.fr/Zone_Sud_n%C2%B0_1""}",1
+721319,location_link,[2247],*,7490,"{""status"":200,""title"":""South Province (Area Six)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Six)""}",1
+721320,location_link,[2247],*,7491,"{""confirms"":""South Province (Area Six)"",""via"":""same name and region""}",1
+721321,location_link,[2247],*,7492,"{""confirms"":""South Province (Area Six)"",""via"":""langlink""}",1
+721322,location_link,[2248],*,7490,"{""confirms"":""South Province Area Six"",""via"":""same name and region""}",1
+721323,location_link,[2248],*,7491,"{""status"":200,""title"":""South Province Area Six"",""url"":""https://www.serebii.net/pokearth/paldea/southprovinceareasix.shtml""}",1
+721324,location_link,[2248],*,7492,"{""confirms"":""South Province Area Six"",""via"":""same name and region""}",1
+721325,location_link,[2249],*,7490,"{""confirms"":""Zone Sud n° 6"",""via"":""langlink""}",1
+721326,location_link,[2249],*,7491,"{""confirms"":""Zone Sud n° 6"",""via"":""same name and region""}",1
+721327,location_link,[2249],*,7492,"{""status"":200,""title"":""Zone Sud n° 6"",""url"":""https://www.pokepedia.fr/Zone_Sud_n%C2%B0_6""}",1
+721328,location_link,[2250],*,7493,"{""status"":200,""title"":""South Province (Area Three)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Three)""}",1
+721329,location_link,[2250],*,7494,"{""confirms"":""South Province (Area Three)"",""via"":""same name and region""}",1
+721330,location_link,[2250],*,7495,"{""confirms"":""South Province (Area Three)"",""via"":""langlink""}",1
+721331,location_link,[2251],*,7493,"{""confirms"":""South Province Area Three"",""via"":""same name and region""}",1
+721332,location_link,[2251],*,7494,"{""status"":200,""title"":""South Province Area Three"",""url"":""https://www.serebii.net/pokearth/paldea/southprovinceareathree.shtml""}",1
+721333,location_link,[2251],*,7495,"{""confirms"":""South Province Area Three"",""via"":""same name and region""}",1
+721334,location_link,[2252],*,7493,"{""confirms"":""Zone Sud n° 3"",""via"":""langlink""}",1
+721335,location_link,[2252],*,7494,"{""confirms"":""Zone Sud n° 3"",""via"":""same name and region""}",1
+721336,location_link,[2252],*,7495,"{""status"":200,""title"":""Zone Sud n° 3"",""url"":""https://www.pokepedia.fr/Zone_Sud_n%C2%B0_3""}",1
+721337,location_link,[2253],*,7496,"{""status"":200,""title"":""South Province (Area Two)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Two)""}",1
+721338,location_link,[2253],*,7497,"{""confirms"":""South Province (Area Two)"",""via"":""same name and region""}",1
+721339,location_link,[2253],*,7498,"{""confirms"":""South Province (Area Two)"",""via"":""langlink""}",1
+721340,location_link,[2254],*,7496,"{""confirms"":""South Province Area Two"",""via"":""same name and region""}",1
+721341,location_link,[2254],*,7497,"{""status"":200,""title"":""South Province Area Two"",""url"":""https://www.serebii.net/pokearth/paldea/southprovinceareatwo.shtml""}",1
+721342,location_link,[2254],*,7498,"{""confirms"":""South Province Area Two"",""via"":""same name and region""}",1
+721343,location_link,[2255],*,7496,"{""confirms"":""Zone Sud n° 2"",""via"":""langlink""}",1
+721344,location_link,[2255],*,7497,"{""confirms"":""Zone Sud n° 2"",""via"":""same name and region""}",1
+721345,location_link,[2255],*,7498,"{""status"":200,""title"":""Zone Sud n° 2"",""url"":""https://www.pokepedia.fr/Zone_Sud_n%C2%B0_2""}",1
+721346,location_link,[2256],*,7499,"{""status"":200,""title"":""West Province (Area One)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/West_Province_(Area_One)""}",1
+721347,location_link,[2256],*,7500,"{""confirms"":""West Province (Area One)"",""via"":""same name and region""}",1
+721348,location_link,[2256],*,7501,"{""confirms"":""West Province (Area One)"",""via"":""langlink""}",1
+721349,location_link,[2257],*,7499,"{""confirms"":""West Province Area One"",""via"":""same name and region""}",1
+721350,location_link,[2257],*,7500,"{""status"":200,""title"":""West Province Area One"",""url"":""https://www.serebii.net/pokearth/paldea/westprovinceareaone.shtml""}",1
+721351,location_link,[2257],*,7501,"{""confirms"":""West Province Area One"",""via"":""same name and region""}",1
+721352,location_link,[2258],*,7499,"{""confirms"":""Zone Ouest n° 1"",""via"":""langlink""}",1
+721353,location_link,[2258],*,7500,"{""confirms"":""Zone Ouest n° 1"",""via"":""same name and region""}",1
+721354,location_link,[2258],*,7501,"{""status"":200,""title"":""Zone Ouest n° 1"",""url"":""https://www.pokepedia.fr/Zone_Ouest_n%C2%B0_1""}",1
+721355,location_link,[2259],*,7502,"{""status"":200,""title"":""West Province (Area Three)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/West_Province_(Area_Three)""}",1
+721356,location_link,[2259],*,7503,"{""confirms"":""West Province (Area Three)"",""via"":""same name and region""}",1
+721357,location_link,[2259],*,7504,"{""confirms"":""West Province (Area Three)"",""via"":""langlink""}",1
+721358,location_link,[2260],*,7502,"{""confirms"":""West Province Area Three"",""via"":""same name and region""}",1
+721359,location_link,[2260],*,7503,"{""status"":200,""title"":""West Province Area Three"",""url"":""https://www.serebii.net/pokearth/paldea/westprovinceareathree.shtml""}",1
+721360,location_link,[2260],*,7504,"{""confirms"":""West Province Area Three"",""via"":""same name and region""}",1
+721361,location_link,[2261],*,7502,"{""confirms"":""Zone Ouest n° 3"",""via"":""langlink""}",1
+721362,location_link,[2261],*,7503,"{""confirms"":""Zone Ouest n° 3"",""via"":""same name and region""}",1
+721363,location_link,[2261],*,7504,"{""status"":200,""title"":""Zone Ouest n° 3"",""url"":""https://www.pokepedia.fr/Zone_Ouest_n%C2%B0_3""}",1
+721364,location_link,[2262],*,7505,"{""status"":200,""title"":""West Province (Area Two)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/West_Province_(Area_Two)""}",1
+721365,location_link,[2262],*,7506,"{""confirms"":""West Province (Area Two)"",""via"":""same name and region""}",1
+721366,location_link,[2262],*,7507,"{""confirms"":""West Province (Area Two)"",""via"":""langlink""}",1
+721367,location_link,[2263],*,7505,"{""confirms"":""West Province Area Two"",""via"":""same name and region""}",1
+721368,location_link,[2263],*,7506,"{""status"":200,""title"":""West Province Area Two"",""url"":""https://www.serebii.net/pokearth/paldea/westprovinceareatwo.shtml""}",1
+721369,location_link,[2263],*,7507,"{""confirms"":""West Province Area Two"",""via"":""same name and region""}",1
+721370,location_link,[2264],*,7505,"{""confirms"":""Zone Ouest n° 2"",""via"":""langlink""}",1
+721371,location_link,[2264],*,7506,"{""confirms"":""Zone Ouest n° 2"",""via"":""same name and region""}",1
+721372,location_link,[2264],*,7507,"{""status"":200,""title"":""Zone Ouest n° 2"",""url"":""https://www.pokepedia.fr/Zone_Ouest_n%C2%B0_2""}",1
+721373,location_link,[2265],*,7508,"{""status"":200,""title"":""Paradise Barrens"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Paradise_Barrens""}",1
+721374,location_link,[2265],*,7509,"{""confirms"":""Paradise Barrens"",""via"":""same name and region""}",1
+721375,location_link,[2265],*,7510,"{""confirms"":""Paradise Barrens"",""via"":""langlink""}",1
+721376,location_link,[2266],*,7508,"{""confirms"":""Paradise Barrens"",""via"":""same name and region""}",1
+721377,location_link,[2266],*,7509,"{""status"":200,""title"":""Paradise Barrens"",""url"":""https://www.serebii.net/pokearth/kitakami/paradisebarrens.shtml""}",1
+721378,location_link,[2266],*,7510,"{""confirms"":""Paradise Barrens"",""via"":""same name and region""}",1
+721379,location_link,[2267],*,7508,"{""confirms"":""Lande de la Quiétude"",""via"":""langlink""}",1
+721380,location_link,[2267],*,7509,"{""confirms"":""Lande de la Quiétude"",""via"":""same name and region""}",1
+721381,location_link,[2267],*,7510,"{""status"":200,""title"":""Lande de la Quiétude"",""url"":""https://www.pokepedia.fr/Lande_de_la_Qui%C3%A9tude""}",1
+721382,location_link,[2268],*,7511,"{""status"":200,""title"":""Poco Path"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Poco_Path""}",1
+721383,location_link,[2268],*,7512,"{""confirms"":""Poco Path"",""via"":""same name and region""}",1
+721384,location_link,[2268],*,7513,"{""confirms"":""Poco Path"",""via"":""langlink""}",1
+721385,location_link,[2269],*,7511,"{""confirms"":""Poco Path"",""via"":""same name and region""}",1
+721386,location_link,[2269],*,7512,"{""status"":200,""title"":""Poco Path"",""url"":""https://www.serebii.net/pokearth/paldea/pocopath.shtml""}",1
+721387,location_link,[2269],*,7513,"{""confirms"":""Poco Path"",""via"":""same name and region""}",1
+721388,location_link,[2270],*,7511,"{""confirms"":""Route de Cuchalaga"",""via"":""langlink""}",1
+721389,location_link,[2270],*,7512,"{""confirms"":""Route de Cuchalaga"",""via"":""same name and region""}",1
+721390,location_link,[2270],*,7513,"{""status"":200,""title"":""Route de Cuchalaga"",""url"":""https://www.pokepedia.fr/Route_de_Cuchalaga""}",1
+721391,location_link,[2271],*,7514,"{""status"":200,""title"":""Pokémon League (Paldea)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)""}",1
+721392,location_link,[2271],*,7515,"{""confirms"":""Pokémon League (Paldea)"",""via"":""same name and region""}",1
+721393,location_link,[2271],*,7516,"{""confirms"":""Pokémon League (Paldea)"",""via"":""langlink""}",1
+721394,location_link,[2272],*,7514,"{""confirms"":""Pokemon League"",""via"":""same name and region""}",1
+721395,location_link,[2272],*,7515,"{""status"":200,""title"":""Pokemon League"",""url"":""https://www.serebii.net/pokearth/paldea/pokemonleague.shtml""}",1
+721396,location_link,[2272],*,7516,"{""confirms"":""Pokemon League"",""via"":""same name and region""}",1
+721397,location_link,[2273],*,7514,"{""confirms"":""Ligue Pokémon (Paldea)"",""via"":""langlink""}",1
+721398,location_link,[2273],*,7515,"{""confirms"":""Ligue Pokémon (Paldea)"",""via"":""same name and region""}",1
+721399,location_link,[2273],*,7516,"{""status"":200,""title"":""Ligue Pokémon (Paldea)"",""url"":""https://www.pokepedia.fr/Ligue_Pok%C3%A9mon_(Paldea)""}",1
+721400,location_link,[2274],*,7517,"{""status"":200,""title"":""Pokémon Research Lab (Kalos)"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Research_Lab_(Kalos)""}",1
+721401,location_link,[2274],*,7518,"{""confirms"":""Pokémon Research Lab (Kalos)"",""via"":""same name and region""}",1
+721402,location_link,[2274],*,7519,"{""confirms"":""Pokémon Research Lab (Kalos)"",""via"":""langlink""}",1
+721403,location_link,[2275],*,7517,"{""confirms"":""Pokemon Research Lab"",""via"":""same name and region""}",1
+721404,location_link,[2275],*,7518,"{""status"":200,""title"":""Pokemon Research Lab"",""url"":""https://www.serebii.net/pokearth/lumiosecity/pokemonresearchlab.shtml""}",1
+721405,location_link,[2275],*,7519,"{""confirms"":""Pokemon Research Lab"",""via"":""same name and region""}",1
+721406,location_link,[2276],*,7517,"{""confirms"":""Laboratoire Pokémon (Kalos)"",""via"":""langlink""}",1
+721407,location_link,[2276],*,7518,"{""confirms"":""Laboratoire Pokémon (Kalos)"",""via"":""same name and region""}",1
+721408,location_link,[2276],*,7519,"{""status"":200,""title"":""Laboratoire Pokémon (Kalos)"",""url"":""https://www.pokepedia.fr/Laboratoire_Pok%C3%A9mon_(Kalos)""}",1
+721409,location_link,[2277],*,7520,"{""status"":200,""title"":""Polar Biome"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Polar_Biome""}",1
+721410,location_link,[2277],*,7521,"{""confirms"":""Polar Biome"",""via"":""same name and region""}",1
+721411,location_link,[2277],*,7522,"{""confirms"":""Polar Biome"",""via"":""langlink""}",1
+721412,location_link,[2278],*,7520,"{""confirms"":""Polar Biome"",""via"":""same name and region""}",1
+721413,location_link,[2278],*,7521,"{""status"":200,""title"":""Polar Biome"",""url"":""https://www.serebii.net/pokearth/terarium/polarbiome.shtml""}",1
+721414,location_link,[2278],*,7522,"{""confirms"":""Polar Biome"",""via"":""same name and region""}",1
+721415,location_link,[2279],*,7520,"{""confirms"":""Zone Polaire"",""via"":""langlink""}",1
+721416,location_link,[2279],*,7521,"{""confirms"":""Zone Polaire"",""via"":""same name and region""}",1
+721417,location_link,[2279],*,7522,"{""status"":200,""title"":""Zone Polaire"",""url"":""https://www.pokepedia.fr/Zone_Polaire""}",1
+721418,location_link,[2280],*,7523,"{""status"":200,""title"":""Polar Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Polar_Plaza""}",1
+721419,location_link,[2280],*,7524,"{""confirms"":""Polar Plaza"",""via"":""langlink""}",1
+721420,location_link,[2281],*,7523,"{""confirms"":""Poste Polaire"",""via"":""langlink""}",1
+721421,location_link,[2281],*,7524,"{""status"":200,""title"":""Poste Polaire"",""url"":""https://www.pokepedia.fr/Poste_Polaire""}",1
+721422,location_link,[2282],*,7525,"{""status"":200,""title"":""Reveler's Road"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Reveler's_Road""}",1
+721423,location_link,[2282],*,7526,"{""confirms"":""Reveler's Road"",""via"":""same name and region""}",1
+721424,location_link,[2282],*,7527,"{""confirms"":""Reveler's Road"",""via"":""langlink""}",1
+721425,location_link,[2283],*,7525,"{""confirms"":""Reveler's Road"",""via"":""same name and region""}",1
+721426,location_link,[2283],*,7526,"{""status"":200,""title"":""Reveler's Road"",""url"":""https://www.serebii.net/pokearth/kitakami/reveler'sroad.shtml""}",1
+721427,location_link,[2283],*,7527,"{""confirms"":""Reveler's Road"",""via"":""same name and region""}",1
+721428,location_link,[2284],*,7525,"{""confirms"":""Sentier de la Liesse"",""via"":""langlink""}",1
+721429,location_link,[2284],*,7526,"{""confirms"":""Sentier de la Liesse"",""via"":""same name and region""}",1
+721430,location_link,[2284],*,7527,"{""status"":200,""title"":""Sentier de la Liesse"",""url"":""https://www.pokepedia.fr/Sentier_de_la_Liesse""}",1
+721431,location_link,[2285],*,7528,"{""status"":200,""title"":""Rouge Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_Plaza""}",1
+721432,location_link,[2285],*,7529,"{""confirms"":""Rouge Plaza"",""via"":""langlink""}",1
+721433,location_link,[2286],*,7528,"{""confirms"":""Place Rouge"",""via"":""langlink""}",1
+721434,location_link,[2286],*,7529,"{""status"":200,""title"":""Place Rouge"",""url"":""https://www.pokepedia.fr/Place_Rouge""}",1
+721435,location_link,[2287],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721436,location_link,[2287],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721437,location_link,[2287],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721438,location_link,[2288],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721439,location_link,[2288],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721440,location_link,[2288],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721441,location_link,[2289],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721442,location_link,[2289],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721443,location_link,[2289],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721444,location_link,[2290],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721445,location_link,[2290],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721446,location_link,[2290],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721447,location_link,[2291],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721448,location_link,[2291],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721449,location_link,[2291],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721450,location_link,[2292],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721451,location_link,[2292],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721452,location_link,[2292],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721453,location_link,[2293],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721454,location_link,[2293],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721455,location_link,[2293],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721456,location_link,[2294],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721457,location_link,[2294],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721458,location_link,[2294],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721459,location_link,[2295],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721460,location_link,[2295],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721461,location_link,[2295],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721462,location_link,[2296],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721463,location_link,[2296],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721464,location_link,[2296],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721465,location_link,[2297],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721466,location_link,[2297],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721467,location_link,[2297],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721468,location_link,[2298],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721469,location_link,[2298],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721470,location_link,[2298],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721471,location_link,[2299],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721472,location_link,[2299],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721473,location_link,[2299],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721474,location_link,[2300],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721475,location_link,[2300],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721476,location_link,[2300],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721477,location_link,[2301],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721478,location_link,[2301],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721479,location_link,[2301],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721480,location_link,[2302],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721481,location_link,[2302],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721482,location_link,[2302],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721483,location_link,[2303],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721484,location_link,[2303],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721485,location_link,[2303],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721486,location_link,[2304],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721487,location_link,[2304],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721488,location_link,[2304],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721489,location_link,[2305],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721490,location_link,[2305],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721491,location_link,[2305],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721492,location_link,[2306],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721493,location_link,[2306],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721494,location_link,[2306],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721495,location_link,[2307],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721496,location_link,[2307],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721497,location_link,[2307],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721498,location_link,[2308],*,7530,"{""status"":200,""title"":""Rouge District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_District""}",1
+721499,location_link,[2308],*,7531,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721500,location_link,[2308],*,7532,"{""confirms"":""Rouge District"",""via"":""langlink""}",1
+721501,location_link,[2309],*,7530,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721502,location_link,[2309],*,7531,"{""status"":200,""title"":""Rouge District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml""}",1
+721503,location_link,[2309],*,7532,"{""confirms"":""Rouge District"",""via"":""same name and region""}",1
+721504,location_link,[2310],*,7530,"{""confirms"":""Maurouge"",""via"":""langlink""}",1
+721505,location_link,[2310],*,7531,"{""confirms"":""Maurouge"",""via"":""same name and region""}",1
+721506,location_link,[2310],*,7532,"{""status"":200,""title"":""Maurouge"",""url"":""https://www.pokepedia.fr/Maurouge""}",1
+721507,location_link,[2311],*,7533,"{""status"":200,""title"":""Rouge Street"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Rouge_Street""}",1
+721508,location_link,[2311],*,7534,"{""confirms"":""Rouge Street"",""via"":""langlink""}",1
+721509,location_link,[2312],*,7533,"{""confirms"":""Avenue Rouge"",""via"":""langlink""}",1
+721510,location_link,[2312],*,7534,"{""status"":200,""title"":""Avenue Rouge"",""url"":""https://www.pokepedia.fr/Avenue_Rouge""}",1
+721511,location_link,[2313],*,7535,"{""status"":200,""title"":""Saison Canal"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Saison_Canal""}",1
+721512,location_link,[2313],*,7536,"{""confirms"":""Saison Canal"",""via"":""langlink""}",1
+721513,location_link,[2314],*,7535,"{""confirms"":""Canal des Saisons"",""via"":""langlink""}",1
+721514,location_link,[2314],*,7536,"{""status"":200,""title"":""Canal des Saisons"",""url"":""https://www.pokepedia.fr/Canal_des_Saisons""}",1
+721515,location_link,[2315],*,7537,"{""status"":200,""title"":""Saison Canalside"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Saison_Canalside""}",1
+721516,location_link,[2315],*,7538,"{""confirms"":""Saison Canalside"",""via"":""langlink""}",1
+721517,location_link,[2316],*,7537,"{""confirms"":""Quai du Canal des Saisons"",""via"":""langlink""}",1
+721518,location_link,[2316],*,7538,"{""status"":200,""title"":""Quai du Canal des Saisons"",""url"":""https://www.pokepedia.fr/Quai_du_Canal_des_Saisons""}",1
+721519,location_link,[2317],*,7539,"{""status"":200,""title"":""Savanna Biome"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Savanna_Biome""}",1
+721520,location_link,[2317],*,7540,"{""confirms"":""Savanna Biome"",""via"":""same name and region""}",1
+721521,location_link,[2317],*,7541,"{""confirms"":""Savanna Biome"",""via"":""langlink""}",1
+721522,location_link,[2318],*,7539,"{""confirms"":""Savanna Biome"",""via"":""same name and region""}",1
+721523,location_link,[2318],*,7540,"{""status"":200,""title"":""Savanna Biome"",""url"":""https://www.serebii.net/pokearth/terarium/savannabiome.shtml""}",1
+721524,location_link,[2318],*,7541,"{""confirms"":""Savanna Biome"",""via"":""same name and region""}",1
+721525,location_link,[2319],*,7539,"{""confirms"":""Zone Savane"",""via"":""langlink""}",1
+721526,location_link,[2319],*,7540,"{""confirms"":""Zone Savane"",""via"":""same name and region""}",1
+721527,location_link,[2319],*,7541,"{""status"":200,""title"":""Zone Savane"",""url"":""https://www.pokepedia.fr/Zone_Savane""}",1
+721528,location_link,[2320],*,7542,"{""status"":200,""title"":""Savanna Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Savanna_Plaza""}",1
+721529,location_link,[2320],*,7543,"{""confirms"":""Savanna Plaza"",""via"":""langlink""}",1
+721530,location_link,[2321],*,7542,"{""confirms"":""Poste Savane"",""via"":""langlink""}",1
+721531,location_link,[2321],*,7543,"{""status"":200,""title"":""Poste Savane"",""url"":""https://www.pokepedia.fr/Poste_Savane""}",1
+721532,location_link,[2322],*,7544,"{""status"":200,""title"":""Socarrat Trail"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Socarrat_Trail""}",1
+721533,location_link,[2322],*,7545,"{""confirms"":""Socarrat Trail"",""via"":""same name and region""}",1
+721534,location_link,[2322],*,7546,"{""confirms"":""Socarrat Trail"",""via"":""langlink""}",1
+721535,location_link,[2323],*,7544,"{""confirms"":""Socarrat Trail"",""via"":""same name and region""}",1
+721536,location_link,[2323],*,7545,"{""status"":200,""title"":""Socarrat Trail"",""url"":""https://www.serebii.net/pokearth/paldea/socarrattrail.shtml""}",1
+721537,location_link,[2323],*,7546,"{""confirms"":""Socarrat Trail"",""via"":""same name and region""}",1
+721538,location_link,[2324],*,7544,"{""confirms"":""Forêt Toastée"",""via"":""langlink""}",1
+721539,location_link,[2324],*,7545,"{""confirms"":""Forêt Toastée"",""via"":""same name and region""}",1
+721540,location_link,[2324],*,7546,"{""status"":200,""title"":""Forêt Toastée"",""url"":""https://www.pokepedia.fr/For%C3%AAt_Toast%C3%A9e""}",1
+721541,location_link,[2325],*,7547,"{""status"":200,""title"":""South Boulevard"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Boulevard""}",1
+721542,location_link,[2325],*,7548,"{""confirms"":""South Boulevard"",""via"":""same name and region""}",1
+721543,location_link,[2325],*,7549,"{""confirms"":""South Boulevard"",""via"":""langlink""}",1
+721544,location_link,[2326],*,7547,"{""confirms"":""South Boulevard"",""via"":""same name and region""}",1
+721545,location_link,[2326],*,7548,"{""status"":200,""title"":""South Boulevard"",""url"":""https://www.serebii.net/pokearth/lumiosecity/southboulevard.shtml""}",1
+721546,location_link,[2326],*,7549,"{""confirms"":""South Boulevard"",""via"":""same name and region""}",1
+721547,location_link,[2327],*,7547,"{""confirms"":""Rue Méridionale"",""via"":""langlink""}",1
+721548,location_link,[2327],*,7548,"{""confirms"":""Rue Méridionale"",""via"":""same name and region""}",1
+721549,location_link,[2327],*,7549,"{""status"":200,""title"":""Rue Méridionale"",""url"":""https://www.pokepedia.fr/Rue_M%C3%A9ridionale""}",1
+721550,location_link,[2328],*,7550,"{""status"":200,""title"":""South Paldean Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/South_Paldean_Sea""}",1
+721551,location_link,[2328],*,7551,"{""confirms"":""South Paldean Sea"",""via"":""same name and region""}",1
+721552,location_link,[2328],*,7552,"{""confirms"":""South Paldean Sea"",""via"":""langlink""}",1
+721553,location_link,[2329],*,7550,"{""confirms"":""South Paldean Sea"",""via"":""same name and region""}",1
+721554,location_link,[2329],*,7551,"{""status"":200,""title"":""South Paldean Sea"",""url"":""https://www.serebii.net/pokearth/paldea/southpaldeansea.shtml""}",1
+721555,location_link,[2329],*,7552,"{""confirms"":""South Paldean Sea"",""via"":""same name and region""}",1
+721556,location_link,[2330],*,7550,"{""confirms"":""Mer du Sud de Paldea"",""via"":""langlink""}",1
+721557,location_link,[2330],*,7551,"{""confirms"":""Mer du Sud de Paldea"",""via"":""same name and region""}",1
+721558,location_link,[2330],*,7552,"{""status"":200,""title"":""Mer du Sud de Paldea"",""url"":""https://www.pokepedia.fr/Mer_du_Sud_de_Paldea""}",1
+721559,location_link,[2331],*,7553,"{""status"":200,""title"":""Tagtree Thicket"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Tagtree_Thicket""}",1
+721560,location_link,[2331],*,7554,"{""confirms"":""Tagtree Thicket"",""via"":""same name and region""}",1
+721561,location_link,[2331],*,7555,"{""confirms"":""Tagtree Thicket"",""via"":""langlink""}",1
+721562,location_link,[2332],*,7553,"{""confirms"":""Tagtree Thicket"",""via"":""same name and region""}",1
+721563,location_link,[2332],*,7554,"{""status"":200,""title"":""Tagtree Thicket"",""url"":""https://www.serebii.net/pokearth/paldea/tagtreethicket.shtml""}",1
+721564,location_link,[2332],*,7555,"{""confirms"":""Tagtree Thicket"",""via"":""same name and region""}",1
+721565,location_link,[2333],*,7553,"{""confirms"":""Bosquet Tagué"",""via"":""langlink""}",1
+721566,location_link,[2333],*,7554,"{""confirms"":""Bosquet Tagué"",""via"":""same name and region""}",1
+721567,location_link,[2333],*,7555,"{""status"":200,""title"":""Bosquet Tagué"",""url"":""https://www.pokepedia.fr/Bosquet_Tagu%C3%A9""}",1
+721568,location_link,[2334],*,7556,"{""status"":200,""title"":""The Sewers"",""url"":""https://bulbapedia.bulbagarden.net/wiki/The_Sewers""}",1
+721569,location_link,[2334],*,7557,"{""confirms"":""The Sewers"",""via"":""langlink""}",1
+721570,location_link,[2335],*,7556,"{""confirms"":""Égouts d'Illumis"",""via"":""langlink""}",1
+721571,location_link,[2335],*,7557,"{""status"":200,""title"":""Égouts d'Illumis"",""url"":""https://www.pokepedia.fr/%C3%89gouts_d'Illumis""}",1
+721572,location_link,[2336],*,7558,"{""status"":200,""title"":""Timeless Woods"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Timeless_Woods""}",1
+721573,location_link,[2336],*,7559,"{""confirms"":""Timeless Woods"",""via"":""same name and region""}",1
+721574,location_link,[2336],*,7560,"{""confirms"":""Timeless Woods"",""via"":""langlink""}",1
+721575,location_link,[2337],*,7558,"{""confirms"":""Timeless Woods"",""via"":""same name and region""}",1
+721576,location_link,[2337],*,7559,"{""status"":200,""title"":""Timeless Woods"",""url"":""https://www.serebii.net/pokearth/kitakami/timelesswoods.shtml""}",1
+721577,location_link,[2337],*,7560,"{""confirms"":""Timeless Woods"",""via"":""same name and region""}",1
+721578,location_link,[2338],*,7558,"{""confirms"":""Forêt Ternelle"",""via"":""langlink""}",1
+721579,location_link,[2338],*,7559,"{""confirms"":""Forêt Ternelle"",""via"":""same name and region""}",1
+721580,location_link,[2338],*,7560,"{""status"":200,""title"":""Forêt Ternelle"",""url"":""https://www.pokepedia.fr/For%C3%AAt_Ternelle""}",1
+721581,location_link,[2339],*,7561,"{""status"":200,""title"":""Torchlit Labyrinth"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Torchlit_Labyrinth""}",1
+721582,location_link,[2339],*,7562,"{""confirms"":""Torchlit Labyrinth"",""via"":""same name and region""}",1
+721583,location_link,[2339],*,7563,"{""confirms"":""Torchlit Labyrinth"",""via"":""langlink""}",1
+721584,location_link,[2340],*,7561,"{""confirms"":""Torchlit Labyrinth"",""via"":""same name and region""}",1
+721585,location_link,[2340],*,7562,"{""status"":200,""title"":""Torchlit Labyrinth"",""url"":""https://www.serebii.net/pokearth/terarium/torchlitlabyrinth.shtml""}",1
+721586,location_link,[2340],*,7563,"{""confirms"":""Torchlit Labyrinth"",""via"":""same name and region""}",1
+721587,location_link,[2341],*,7561,"{""confirms"":""Dédale des Torches"",""via"":""langlink""}",1
+721588,location_link,[2341],*,7562,"{""confirms"":""Dédale des Torches"",""via"":""same name and region""}",1
+721589,location_link,[2341],*,7563,"{""status"":200,""title"":""Dédale des Torches"",""url"":""https://www.pokepedia.fr/D%C3%A9dale_des_Torches""}",1
+721590,location_link,[2342],*,7564,"{""status"":200,""title"":""Uva Academy"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Uva_Academy""}",1
+721591,location_link,[2342],*,7565,"{""confirms"":""Uva Academy"",""via"":""same name and region""}",1
+721592,location_link,[2343],*,7564,"{""confirms"":""Uva Academy"",""via"":""same name and region""}",1
+721593,location_link,[2343],*,7565,"{""status"":200,""title"":""Uva Academy"",""url"":""https://www.serebii.net/pokearth/paldea/uvaacademy.shtml""}",1
+721594,location_link,[2344],*,7566,"{""status"":200,""title"":""Vernal Avenue"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vernal_Avenue""}",1
+721595,location_link,[2344],*,7567,"{""confirms"":""Vernal Avenue"",""via"":""same name and region""}",1
+721596,location_link,[2344],*,7568,"{""confirms"":""Vernal Avenue"",""via"":""langlink""}",1
+721597,location_link,[2345],*,7566,"{""confirms"":""Vernal Avenue"",""via"":""same name and region""}",1
+721598,location_link,[2345],*,7567,"{""status"":200,""title"":""Vernal Avenue"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vernalavenue.shtml""}",1
+721599,location_link,[2345],*,7568,"{""confirms"":""Vernal Avenue"",""via"":""same name and region""}",1
+721600,location_link,[2346],*,7566,"{""confirms"":""Avenue Floréal"",""via"":""langlink""}",1
+721601,location_link,[2346],*,7567,"{""confirms"":""Avenue Floréal"",""via"":""same name and region""}",1
+721602,location_link,[2346],*,7568,"{""status"":200,""title"":""Avenue Floréal"",""url"":""https://www.pokepedia.fr/Avenue_Flor%C3%A9al""}",1
+721603,location_link,[2347],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721604,location_link,[2347],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721605,location_link,[2347],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721606,location_link,[2348],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721607,location_link,[2348],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721608,location_link,[2348],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721609,location_link,[2349],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721610,location_link,[2349],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721611,location_link,[2349],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721612,location_link,[2350],*,7572,"{""status"":200,""title"":""Vert Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_Plaza""}",1
+721613,location_link,[2350],*,7573,"{""confirms"":""Vert Plaza"",""via"":""langlink""}",1
+721614,location_link,[2351],*,7572,"{""confirms"":""Place Verte"",""via"":""langlink""}",1
+721615,location_link,[2351],*,7573,"{""status"":200,""title"":""Place Verte"",""url"":""https://www.pokepedia.fr/Place_Verte""}",1
+721616,location_link,[2352],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721617,location_link,[2352],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721618,location_link,[2352],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721619,location_link,[2353],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721620,location_link,[2353],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721621,location_link,[2353],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721622,location_link,[2354],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721623,location_link,[2354],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721624,location_link,[2354],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721625,location_link,[2355],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721626,location_link,[2355],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721627,location_link,[2355],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721628,location_link,[2356],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721629,location_link,[2356],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721630,location_link,[2356],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721631,location_link,[2357],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721632,location_link,[2357],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721633,location_link,[2357],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721634,location_link,[2358],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721635,location_link,[2358],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721636,location_link,[2358],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721637,location_link,[2359],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721638,location_link,[2359],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721639,location_link,[2359],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721640,location_link,[2360],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721641,location_link,[2360],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721642,location_link,[2360],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721643,location_link,[2361],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721644,location_link,[2361],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721645,location_link,[2361],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721646,location_link,[2362],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721647,location_link,[2362],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721648,location_link,[2362],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721649,location_link,[2363],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721650,location_link,[2363],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721651,location_link,[2363],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721652,location_link,[2364],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721653,location_link,[2364],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721654,location_link,[2364],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721655,location_link,[2365],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721656,location_link,[2365],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721657,location_link,[2365],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721658,location_link,[2366],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721659,location_link,[2366],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721660,location_link,[2366],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721661,location_link,[2367],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721662,location_link,[2367],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721663,location_link,[2367],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721664,location_link,[2368],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721665,location_link,[2368],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721666,location_link,[2368],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721667,location_link,[2369],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721668,location_link,[2369],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721669,location_link,[2369],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721670,location_link,[2370],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721671,location_link,[2370],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721672,location_link,[2370],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721673,location_link,[2371],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721674,location_link,[2371],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721675,location_link,[2371],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721676,location_link,[2372],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721677,location_link,[2372],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721678,location_link,[2372],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721679,location_link,[2373],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721680,location_link,[2373],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721681,location_link,[2373],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721682,location_link,[2374],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721683,location_link,[2374],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721684,location_link,[2374],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721685,location_link,[2375],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721686,location_link,[2375],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721687,location_link,[2375],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721688,location_link,[2376],*,7569,"{""status"":200,""title"":""Vert District"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_District""}",1
+721689,location_link,[2376],*,7570,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721690,location_link,[2376],*,7571,"{""confirms"":""Vert District"",""via"":""langlink""}",1
+721691,location_link,[2377],*,7569,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721692,location_link,[2377],*,7570,"{""status"":200,""title"":""Vert District"",""url"":""https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml""}",1
+721693,location_link,[2377],*,7571,"{""confirms"":""Vert District"",""via"":""same name and region""}",1
+721694,location_link,[2378],*,7569,"{""confirms"":""Beau-Vert"",""via"":""langlink""}",1
+721695,location_link,[2378],*,7570,"{""confirms"":""Beau-Vert"",""via"":""same name and region""}",1
+721696,location_link,[2378],*,7571,"{""status"":200,""title"":""Beau-Vert"",""url"":""https://www.pokepedia.fr/Beau-Vert""}",1
+721697,location_link,[2379],*,7574,"{""status"":200,""title"":""Vert Street"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Vert_Street""}",1
+721698,location_link,[2379],*,7575,"{""confirms"":""Vert Street"",""via"":""langlink""}",1
+721699,location_link,[2380],*,7574,"{""confirms"":""Avenue Verte"",""via"":""langlink""}",1
+721700,location_link,[2380],*,7575,"{""status"":200,""title"":""Avenue Verte"",""url"":""https://www.pokepedia.fr/Avenue_Verte""}",1
+721701,location_link,[2381],*,7576,"{""status"":200,""title"":""West Paldean Sea"",""url"":""https://bulbapedia.bulbagarden.net/wiki/West_Paldean_Sea""}",1
+721702,location_link,[2381],*,7577,"{""confirms"":""West Paldean Sea"",""via"":""same name and region""}",1
+721703,location_link,[2381],*,7578,"{""confirms"":""West Paldean Sea"",""via"":""langlink""}",1
+721704,location_link,[2382],*,7576,"{""confirms"":""West Paldean Sea"",""via"":""same name and region""}",1
+721705,location_link,[2382],*,7577,"{""status"":200,""title"":""West Paldean Sea"",""url"":""https://www.serebii.net/pokearth/paldea/westpaldeansea.shtml""}",1
+721706,location_link,[2382],*,7578,"{""confirms"":""West Paldean Sea"",""via"":""same name and region""}",1
+721707,location_link,[2383],*,7576,"{""confirms"":""Mer de l'Ouest de Paldea"",""via"":""langlink""}",1
+721708,location_link,[2383],*,7577,"{""confirms"":""Mer de l'Ouest de Paldea"",""via"":""same name and region""}",1
+721709,location_link,[2383],*,7578,"{""status"":200,""title"":""Mer de l'Ouest de Paldea"",""url"":""https://www.pokepedia.fr/Mer_de_l'Ouest_de_Paldea""}",1
+721710,location_link,[2384],*,7579,"{""status"":200,""title"":""Wild Zone 1"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_1""}",1
+721711,location_link,[2384],*,7580,"{""confirms"":""Wild Zone 1"",""via"":""same name and region""}",1
+721712,location_link,[2384],*,7581,"{""confirms"":""Wild Zone 1"",""via"":""langlink""}",1
+721713,location_link,[2385],*,7579,"{""confirms"":""Wild Zone 1"",""via"":""same name and region""}",1
+721714,location_link,[2385],*,7580,"{""status"":200,""title"":""Wild Zone 1"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone1.shtml""}",1
+721715,location_link,[2385],*,7581,"{""confirms"":""Wild Zone 1"",""via"":""same name and region""}",1
+721716,location_link,[2386],*,7579,"{""confirms"":""Zone sauvage n° 1"",""via"":""langlink""}",1
+721717,location_link,[2386],*,7580,"{""confirms"":""Zone sauvage n° 1"",""via"":""same name and region""}",1
+721718,location_link,[2386],*,7581,"{""status"":200,""title"":""Zone sauvage n° 1"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_1""}",1
+721719,location_link,[2387],*,7582,"{""status"":200,""title"":""Wild Zone 10"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_10""}",1
+721720,location_link,[2387],*,7583,"{""confirms"":""Wild Zone 10"",""via"":""same name and region""}",1
+721721,location_link,[2387],*,7584,"{""confirms"":""Wild Zone 10"",""via"":""langlink""}",1
+721722,location_link,[2388],*,7582,"{""confirms"":""Wild Zone 10"",""via"":""same name and region""}",1
+721723,location_link,[2388],*,7583,"{""status"":200,""title"":""Wild Zone 10"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone10.shtml""}",1
+721724,location_link,[2388],*,7584,"{""confirms"":""Wild Zone 10"",""via"":""same name and region""}",1
+721725,location_link,[2389],*,7582,"{""confirms"":""Zone sauvage n° 10"",""via"":""langlink""}",1
+721726,location_link,[2389],*,7583,"{""confirms"":""Zone sauvage n° 10"",""via"":""same name and region""}",1
+721727,location_link,[2389],*,7584,"{""status"":200,""title"":""Zone sauvage n° 10"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_10""}",1
+721728,location_link,[2390],*,7585,"{""status"":200,""title"":""Wild Zone 11"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_11""}",1
+721729,location_link,[2390],*,7586,"{""confirms"":""Wild Zone 11"",""via"":""same name and region""}",1
+721730,location_link,[2390],*,7587,"{""confirms"":""Wild Zone 11"",""via"":""langlink""}",1
+721731,location_link,[2391],*,7585,"{""confirms"":""Wild Zone 11"",""via"":""same name and region""}",1
+721732,location_link,[2391],*,7586,"{""status"":200,""title"":""Wild Zone 11"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone11.shtml""}",1
+721733,location_link,[2391],*,7587,"{""confirms"":""Wild Zone 11"",""via"":""same name and region""}",1
+721734,location_link,[2392],*,7585,"{""confirms"":""Zone sauvage n° 11"",""via"":""langlink""}",1
+721735,location_link,[2392],*,7586,"{""confirms"":""Zone sauvage n° 11"",""via"":""same name and region""}",1
+721736,location_link,[2392],*,7587,"{""status"":200,""title"":""Zone sauvage n° 11"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_11""}",1
+721737,location_link,[2393],*,7588,"{""status"":200,""title"":""Wild Zone 12"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_12""}",1
+721738,location_link,[2393],*,7589,"{""confirms"":""Wild Zone 12"",""via"":""same name and region""}",1
+721739,location_link,[2393],*,7590,"{""confirms"":""Wild Zone 12"",""via"":""langlink""}",1
+721740,location_link,[2394],*,7588,"{""confirms"":""Wild Zone 12"",""via"":""same name and region""}",1
+721741,location_link,[2394],*,7589,"{""status"":200,""title"":""Wild Zone 12"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone12.shtml""}",1
+721742,location_link,[2394],*,7590,"{""confirms"":""Wild Zone 12"",""via"":""same name and region""}",1
+721743,location_link,[2395],*,7588,"{""confirms"":""Zone sauvage n° 12"",""via"":""langlink""}",1
+721744,location_link,[2395],*,7589,"{""confirms"":""Zone sauvage n° 12"",""via"":""same name and region""}",1
+721745,location_link,[2395],*,7590,"{""status"":200,""title"":""Zone sauvage n° 12"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_12""}",1
+721746,location_link,[2396],*,7591,"{""status"":200,""title"":""Wild Zone 13"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_13""}",1
+721747,location_link,[2396],*,7592,"{""confirms"":""Wild Zone 13"",""via"":""same name and region""}",1
+721748,location_link,[2396],*,7593,"{""confirms"":""Wild Zone 13"",""via"":""langlink""}",1
+721749,location_link,[2397],*,7591,"{""confirms"":""Wild Zone 13"",""via"":""same name and region""}",1
+721750,location_link,[2397],*,7592,"{""status"":200,""title"":""Wild Zone 13"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone13.shtml""}",1
+721751,location_link,[2397],*,7593,"{""confirms"":""Wild Zone 13"",""via"":""same name and region""}",1
+721752,location_link,[2398],*,7591,"{""confirms"":""Zone sauvage n° 13"",""via"":""langlink""}",1
+721753,location_link,[2398],*,7592,"{""confirms"":""Zone sauvage n° 13"",""via"":""same name and region""}",1
+721754,location_link,[2398],*,7593,"{""status"":200,""title"":""Zone sauvage n° 13"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_13""}",1
+721755,location_link,[2399],*,7594,"{""status"":200,""title"":""Wild Zone 14"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_14""}",1
+721756,location_link,[2399],*,7595,"{""confirms"":""Wild Zone 14"",""via"":""same name and region""}",1
+721757,location_link,[2399],*,7596,"{""confirms"":""Wild Zone 14"",""via"":""langlink""}",1
+721758,location_link,[2400],*,7594,"{""confirms"":""Wild Zone 14"",""via"":""same name and region""}",1
+721759,location_link,[2400],*,7595,"{""status"":200,""title"":""Wild Zone 14"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone14.shtml""}",1
+721760,location_link,[2400],*,7596,"{""confirms"":""Wild Zone 14"",""via"":""same name and region""}",1
+721761,location_link,[2401],*,7594,"{""confirms"":""Zone sauvage n° 14"",""via"":""langlink""}",1
+721762,location_link,[2401],*,7595,"{""confirms"":""Zone sauvage n° 14"",""via"":""same name and region""}",1
+721763,location_link,[2401],*,7596,"{""status"":200,""title"":""Zone sauvage n° 14"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_14""}",1
+721764,location_link,[2402],*,7597,"{""status"":200,""title"":""Wild Zone 15"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_15""}",1
+721765,location_link,[2402],*,7598,"{""confirms"":""Wild Zone 15"",""via"":""same name and region""}",1
+721766,location_link,[2402],*,7599,"{""confirms"":""Wild Zone 15"",""via"":""langlink""}",1
+721767,location_link,[2403],*,7597,"{""confirms"":""Wild Zone 15"",""via"":""same name and region""}",1
+721768,location_link,[2403],*,7598,"{""status"":200,""title"":""Wild Zone 15"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone15.shtml""}",1
+721769,location_link,[2403],*,7599,"{""confirms"":""Wild Zone 15"",""via"":""same name and region""}",1
+721770,location_link,[2404],*,7597,"{""confirms"":""Zone sauvage n° 15"",""via"":""langlink""}",1
+721771,location_link,[2404],*,7598,"{""confirms"":""Zone sauvage n° 15"",""via"":""same name and region""}",1
+721772,location_link,[2404],*,7599,"{""status"":200,""title"":""Zone sauvage n° 15"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_15""}",1
+721773,location_link,[2405],*,7600,"{""status"":200,""title"":""Wild Zone 16"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_16""}",1
+721774,location_link,[2405],*,7601,"{""confirms"":""Wild Zone 16"",""via"":""same name and region""}",1
+721775,location_link,[2405],*,7602,"{""confirms"":""Wild Zone 16"",""via"":""langlink""}",1
+721776,location_link,[2406],*,7600,"{""confirms"":""Wild Zone 16"",""via"":""same name and region""}",1
+721777,location_link,[2406],*,7601,"{""status"":200,""title"":""Wild Zone 16"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone16.shtml""}",1
+721778,location_link,[2406],*,7602,"{""confirms"":""Wild Zone 16"",""via"":""same name and region""}",1
+721779,location_link,[2407],*,7600,"{""confirms"":""Zone sauvage n° 16"",""via"":""langlink""}",1
+721780,location_link,[2407],*,7601,"{""confirms"":""Zone sauvage n° 16"",""via"":""same name and region""}",1
+721781,location_link,[2407],*,7602,"{""status"":200,""title"":""Zone sauvage n° 16"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_16""}",1
+721782,location_link,[2408],*,7603,"{""status"":200,""title"":""Wild Zone 17"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_17""}",1
+721783,location_link,[2408],*,7604,"{""confirms"":""Wild Zone 17"",""via"":""same name and region""}",1
+721784,location_link,[2408],*,7605,"{""confirms"":""Wild Zone 17"",""via"":""langlink""}",1
+721785,location_link,[2409],*,7603,"{""confirms"":""Wild Zone 17"",""via"":""same name and region""}",1
+721786,location_link,[2409],*,7604,"{""status"":200,""title"":""Wild Zone 17"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone17.shtml""}",1
+721787,location_link,[2409],*,7605,"{""confirms"":""Wild Zone 17"",""via"":""same name and region""}",1
+721788,location_link,[2410],*,7603,"{""confirms"":""Zone sauvage n° 17"",""via"":""langlink""}",1
+721789,location_link,[2410],*,7604,"{""confirms"":""Zone sauvage n° 17"",""via"":""same name and region""}",1
+721790,location_link,[2410],*,7605,"{""status"":200,""title"":""Zone sauvage n° 17"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_17""}",1
+721791,location_link,[2411],*,7606,"{""status"":200,""title"":""Wild Zone 18"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_18""}",1
+721792,location_link,[2411],*,7607,"{""confirms"":""Wild Zone 18"",""via"":""same name and region""}",1
+721793,location_link,[2412],*,7606,"{""confirms"":""Wild Zone 18"",""via"":""same name and region""}",1
+721794,location_link,[2412],*,7607,"{""status"":200,""title"":""Wild Zone 18"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone18.shtml""}",1
+721795,location_link,[2413],*,7608,"{""status"":200,""title"":""Wild Zone 19"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_19""}",1
+721796,location_link,[2413],*,7609,"{""confirms"":""Wild Zone 19"",""via"":""same name and region""}",1
+721797,location_link,[2413],*,7610,"{""confirms"":""Wild Zone 19"",""via"":""langlink""}",1
+721798,location_link,[2414],*,7608,"{""confirms"":""Wild Zone 19"",""via"":""same name and region""}",1
+721799,location_link,[2414],*,7609,"{""status"":200,""title"":""Wild Zone 19"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone19.shtml""}",1
+721800,location_link,[2414],*,7610,"{""confirms"":""Wild Zone 19"",""via"":""same name and region""}",1
+721801,location_link,[2415],*,7608,"{""confirms"":""Zone sauvage n° 19"",""via"":""langlink""}",1
+721802,location_link,[2415],*,7609,"{""confirms"":""Zone sauvage n° 19"",""via"":""same name and region""}",1
+721803,location_link,[2415],*,7610,"{""status"":200,""title"":""Zone sauvage n° 19"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_19""}",1
+721804,location_link,[2416],*,7611,"{""status"":200,""title"":""Wild Zone 2"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_2""}",1
+721805,location_link,[2416],*,7612,"{""confirms"":""Wild Zone 2"",""via"":""same name and region""}",1
+721806,location_link,[2416],*,7613,"{""confirms"":""Wild Zone 2"",""via"":""langlink""}",1
+721807,location_link,[2417],*,7611,"{""confirms"":""Wild Zone 2"",""via"":""same name and region""}",1
+721808,location_link,[2417],*,7612,"{""status"":200,""title"":""Wild Zone 2"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone2.shtml""}",1
+721809,location_link,[2417],*,7613,"{""confirms"":""Wild Zone 2"",""via"":""same name and region""}",1
+721810,location_link,[2418],*,7611,"{""confirms"":""Zone sauvage n° 2"",""via"":""langlink""}",1
+721811,location_link,[2418],*,7612,"{""confirms"":""Zone sauvage n° 2"",""via"":""same name and region""}",1
+721812,location_link,[2418],*,7613,"{""status"":200,""title"":""Zone sauvage n° 2"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_2""}",1
+721813,location_link,[2419],*,7614,"{""status"":200,""title"":""Wild Zone 20"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_20""}",1
+721814,location_link,[2419],*,7615,"{""confirms"":""Wild Zone 20"",""via"":""same name and region""}",1
+721815,location_link,[2419],*,7616,"{""confirms"":""Wild Zone 20"",""via"":""langlink""}",1
+721816,location_link,[2420],*,7614,"{""confirms"":""Wild Zone 20"",""via"":""same name and region""}",1
+721817,location_link,[2420],*,7615,"{""status"":200,""title"":""Wild Zone 20"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone20.shtml""}",1
+721818,location_link,[2420],*,7616,"{""confirms"":""Wild Zone 20"",""via"":""same name and region""}",1
+721819,location_link,[2421],*,7614,"{""confirms"":""Zone sauvage n° 20"",""via"":""langlink""}",1
+721820,location_link,[2421],*,7615,"{""confirms"":""Zone sauvage n° 20"",""via"":""same name and region""}",1
+721821,location_link,[2421],*,7616,"{""status"":200,""title"":""Zone sauvage n° 20"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_20""}",1
+721822,location_link,[2422],*,7617,"{""status"":200,""title"":""Wild Zone 3"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_3""}",1
+721823,location_link,[2422],*,7618,"{""confirms"":""Wild Zone 3"",""via"":""same name and region""}",1
+721824,location_link,[2422],*,7619,"{""confirms"":""Wild Zone 3"",""via"":""langlink""}",1
+721825,location_link,[2423],*,7617,"{""confirms"":""Wild Zone 3"",""via"":""same name and region""}",1
+721826,location_link,[2423],*,7618,"{""status"":200,""title"":""Wild Zone 3"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone3.shtml""}",1
+721827,location_link,[2423],*,7619,"{""confirms"":""Wild Zone 3"",""via"":""same name and region""}",1
+721828,location_link,[2424],*,7617,"{""confirms"":""Zone sauvage n° 3"",""via"":""langlink""}",1
+721829,location_link,[2424],*,7618,"{""confirms"":""Zone sauvage n° 3"",""via"":""same name and region""}",1
+721830,location_link,[2424],*,7619,"{""status"":200,""title"":""Zone sauvage n° 3"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_3""}",1
+721831,location_link,[2425],*,7620,"{""status"":200,""title"":""Wild Zone 4"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_4""}",1
+721832,location_link,[2425],*,7621,"{""confirms"":""Wild Zone 4"",""via"":""same name and region""}",1
+721833,location_link,[2425],*,7622,"{""confirms"":""Wild Zone 4"",""via"":""langlink""}",1
+721834,location_link,[2426],*,7620,"{""confirms"":""Wild Zone 4"",""via"":""same name and region""}",1
+721835,location_link,[2426],*,7621,"{""status"":200,""title"":""Wild Zone 4"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone4.shtml""}",1
+721836,location_link,[2426],*,7622,"{""confirms"":""Wild Zone 4"",""via"":""same name and region""}",1
+721837,location_link,[2427],*,7620,"{""confirms"":""Zone sauvage n° 4"",""via"":""langlink""}",1
+721838,location_link,[2427],*,7621,"{""confirms"":""Zone sauvage n° 4"",""via"":""same name and region""}",1
+721839,location_link,[2427],*,7622,"{""status"":200,""title"":""Zone sauvage n° 4"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_4""}",1
+721840,location_link,[2428],*,7623,"{""status"":200,""title"":""Wild Zone 5"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_5""}",1
+721841,location_link,[2428],*,7624,"{""confirms"":""Wild Zone 5"",""via"":""same name and region""}",1
+721842,location_link,[2428],*,7625,"{""confirms"":""Wild Zone 5"",""via"":""langlink""}",1
+721843,location_link,[2429],*,7623,"{""confirms"":""Wild Zone 5"",""via"":""same name and region""}",1
+721844,location_link,[2429],*,7624,"{""status"":200,""title"":""Wild Zone 5"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone5.shtml""}",1
+721845,location_link,[2429],*,7625,"{""confirms"":""Wild Zone 5"",""via"":""same name and region""}",1
+721846,location_link,[2430],*,7623,"{""confirms"":""Zone sauvage n° 5"",""via"":""langlink""}",1
+721847,location_link,[2430],*,7624,"{""confirms"":""Zone sauvage n° 5"",""via"":""same name and region""}",1
+721848,location_link,[2430],*,7625,"{""status"":200,""title"":""Zone sauvage n° 5"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_5""}",1
+721849,location_link,[2431],*,7626,"{""status"":200,""title"":""Wild Zone 6"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_6""}",1
+721850,location_link,[2431],*,7627,"{""confirms"":""Wild Zone 6"",""via"":""same name and region""}",1
+721851,location_link,[2431],*,7628,"{""confirms"":""Wild Zone 6"",""via"":""langlink""}",1
+721852,location_link,[2432],*,7626,"{""confirms"":""Wild Zone 6"",""via"":""same name and region""}",1
+721853,location_link,[2432],*,7627,"{""status"":200,""title"":""Wild Zone 6"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone6.shtml""}",1
+721854,location_link,[2432],*,7628,"{""confirms"":""Wild Zone 6"",""via"":""same name and region""}",1
+721855,location_link,[2433],*,7626,"{""confirms"":""Zone sauvage n° 6"",""via"":""langlink""}",1
+721856,location_link,[2433],*,7627,"{""confirms"":""Zone sauvage n° 6"",""via"":""same name and region""}",1
+721857,location_link,[2433],*,7628,"{""status"":200,""title"":""Zone sauvage n° 6"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_6""}",1
+721858,location_link,[2434],*,7629,"{""status"":200,""title"":""Wild Zone 7"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_7""}",1
+721859,location_link,[2434],*,7630,"{""confirms"":""Wild Zone 7"",""via"":""same name and region""}",1
+721860,location_link,[2434],*,7631,"{""confirms"":""Wild Zone 7"",""via"":""langlink""}",1
+721861,location_link,[2435],*,7629,"{""confirms"":""Wild Zone 7"",""via"":""same name and region""}",1
+721862,location_link,[2435],*,7630,"{""status"":200,""title"":""Wild Zone 7"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone7.shtml""}",1
+721863,location_link,[2435],*,7631,"{""confirms"":""Wild Zone 7"",""via"":""same name and region""}",1
+721864,location_link,[2436],*,7629,"{""confirms"":""Zone sauvage n° 7"",""via"":""langlink""}",1
+721865,location_link,[2436],*,7630,"{""confirms"":""Zone sauvage n° 7"",""via"":""same name and region""}",1
+721866,location_link,[2436],*,7631,"{""status"":200,""title"":""Zone sauvage n° 7"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_7""}",1
+721867,location_link,[2437],*,7632,"{""status"":200,""title"":""Wild Zone 8"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_8""}",1
+721868,location_link,[2437],*,7633,"{""confirms"":""Wild Zone 8"",""via"":""same name and region""}",1
+721869,location_link,[2437],*,7634,"{""confirms"":""Wild Zone 8"",""via"":""langlink""}",1
+721870,location_link,[2438],*,7632,"{""confirms"":""Wild Zone 8"",""via"":""same name and region""}",1
+721871,location_link,[2438],*,7633,"{""status"":200,""title"":""Wild Zone 8"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone8.shtml""}",1
+721872,location_link,[2438],*,7634,"{""confirms"":""Wild Zone 8"",""via"":""same name and region""}",1
+721873,location_link,[2439],*,7632,"{""confirms"":""Zone sauvage n° 8"",""via"":""langlink""}",1
+721874,location_link,[2439],*,7633,"{""confirms"":""Zone sauvage n° 8"",""via"":""same name and region""}",1
+721875,location_link,[2439],*,7634,"{""status"":200,""title"":""Zone sauvage n° 8"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_8""}",1
+721876,location_link,[2440],*,7635,"{""status"":200,""title"":""Wild Zone 9"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_9""}",1
+721877,location_link,[2440],*,7636,"{""confirms"":""Wild Zone 9"",""via"":""same name and region""}",1
+721878,location_link,[2440],*,7637,"{""confirms"":""Wild Zone 9"",""via"":""langlink""}",1
+721879,location_link,[2441],*,7635,"{""confirms"":""Wild Zone 9"",""via"":""same name and region""}",1
+721880,location_link,[2441],*,7636,"{""status"":200,""title"":""Wild Zone 9"",""url"":""https://www.serebii.net/pokearth/lumiosecity/wildzone9.shtml""}",1
+721881,location_link,[2441],*,7637,"{""confirms"":""Wild Zone 9"",""via"":""same name and region""}",1
+721882,location_link,[2442],*,7635,"{""confirms"":""Zone sauvage n° 9"",""via"":""langlink""}",1
+721883,location_link,[2442],*,7636,"{""confirms"":""Zone sauvage n° 9"",""via"":""same name and region""}",1
+721884,location_link,[2442],*,7637,"{""status"":200,""title"":""Zone sauvage n° 9"",""url"":""https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_9""}",1
+721885,location_link,[2443],*,7638,"{""status"":200,""title"":""Wistful Fields"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wistful_Fields""}",1
+721886,location_link,[2443],*,7639,"{""confirms"":""Wistful Fields"",""via"":""same name and region""}",1
+721887,location_link,[2443],*,7640,"{""confirms"":""Wistful Fields"",""via"":""langlink""}",1
+721888,location_link,[2444],*,7638,"{""confirms"":""Wistful Fields"",""via"":""same name and region""}",1
+721889,location_link,[2444],*,7639,"{""status"":200,""title"":""Wistful Fields"",""url"":""https://www.serebii.net/pokearth/kitakami/wistfulfields.shtml""}",1
+721890,location_link,[2444],*,7640,"{""confirms"":""Wistful Fields"",""via"":""same name and region""}",1
+721891,location_link,[2445],*,7638,"{""confirms"":""Plaine des Glycines"",""via"":""langlink""}",1
+721892,location_link,[2445],*,7639,"{""confirms"":""Plaine des Glycines"",""via"":""same name and region""}",1
+721893,location_link,[2445],*,7640,"{""status"":200,""title"":""Plaine des Glycines"",""url"":""https://www.pokepedia.fr/Plaine_des_Glycines""}",1

@@ -1,0 +1,98 @@
+{
+ "by_game": {
+  "sv": {
+   "bulbapedia": 36,
+   "locations": 36,
+   "pokepedia": 35,
+   "serebii": 36,
+   "with_link": 36
+  },
+  "svdisk": {
+   "bulbapedia": 30,
+   "locations": 30,
+   "pokepedia": 30,
+   "serebii": 25,
+   "with_link": 30
+  },
+  "svmask": {
+   "bulbapedia": 18,
+   "locations": 18,
+   "pokepedia": 18,
+   "serebii": 18,
+   "with_link": 18
+  },
+  "za": {
+   "bulbapedia": 91,
+   "locations": 91,
+   "pokepedia": 78,
+   "serebii": 75,
+   "with_link": 91
+  },
+  "zadlc": {
+   "bulbapedia": 10,
+   "locations": 10,
+   "pokepedia": 8,
+   "serebii": 10,
+   "with_link": 10
+  }
+ },
+ "examples": {
+  "absent de l'index Pokéarth de la région": [
+   [
+    "academie-etoile",
+    "serebii"
+   ],
+   [
+    "area-zero-underdepths",
+    "serebii"
+   ],
+   [
+    "aymlis-park",
+    "serebii"
+   ]
+  ],
+  "aucune page à ce nom": [
+   [
+    "jaune-sector-1",
+    "pokepedia"
+   ],
+   [
+    "jaune-sector-10",
+    "pokepedia"
+   ],
+   [
+    "jaune-sector-11",
+    "pokepedia"
+   ]
+  ],
+  "page valide mais non confirmée par une a": [
+   [
+    "hyperspace-desolate-land",
+    "pokepedia"
+   ],
+   [
+    "hyperspace-primordial-sea",
+    "pokepedia"
+   ],
+   [
+    "uva-academy",
+    "pokepedia"
+   ]
+  ]
+ },
+ "grouped_pages": [],
+ "links": 464,
+ "links_total": 2445,
+ "locations": 167,
+ "locations_with_link": 841,
+ "lot": "6d",
+ "open": {
+  "pokepedia": 16,
+  "serebii": 21
+ },
+ "published": {
+  "bulbapedia": 167,
+  "pokepedia": 151,
+  "serebii": 146
+ }
+}

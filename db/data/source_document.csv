@@ -7280,3 +7280,355 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 7286,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Workout_Sea (oldid 4664466),4664466,2026-12-03T06:48:08Z,39d8174fffcb22cdfe63fd6a9d75327a311304e01b88f496c26036f302de8ddd
 7287,serebii,https://www.serebii.net/pokearth/galar/workoutsea.shtml,2026-12-03,2026-12-03T06:48:08Z,a314ff8f40ee316315b1e6816336ab8fb455939b0f7fc14fc9608a6c30e2b101
 7288,pokepedia,https://www.pokepedia.fr/Mer_Eau-Hisse (oldid 3593551),3593551,2026-12-03T06:48:08Z,1693e7bd9fbf0f5ef097e1e6cf409756fa205a34320c05680bfb33cba442964a
+7289,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Acad%C3%A9mie_%C3%89toile (oldid 4664313),4664313,2026-12-03T16:55:03Z,48e4fbcbc3365dbaa605cb9dc1d557825534571d38ffbf63ec71db098128820c
+7290,pokepedia,https://www.pokepedia.fr/Institut_Nivers (oldid 3619393),3619393,2026-12-03T16:55:03Z,4dab2a080a74c09f15827fc0f677af794cd7165f1c904f0baa614b83b1772c5f
+7291,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Alfornada_Cavern (oldid 4664425),4664425,2026-12-03T16:55:03Z,fa4e40ea794d25dcaaf0e84cf06c47fb2cfef02a437a357e3b5d832d858b0342
+7292,serebii,https://www.serebii.net/pokearth/paldea/alfornadacavern.shtml,2026-12-03,2026-12-03T16:55:03Z,9ac769a9b59f41edc8ac0c614d2b34d23297f32d640ba4ad109bd32b19a68c09
+7293,pokepedia,https://www.pokepedia.fr/Grotte_d'Alforneira (oldid 3071568),3071568,2026-12-03T16:55:03Z,1e5b449fec69d468fb221f1f083bc57e60ba87ad5fb545dbede1c5c74abb680b
+7294,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Apple_Hills (oldid 4664552),4664552,2026-12-03T16:55:03Z,cdbe704fbad350a89a744ecc9bcd3e5c73b25c371c29a4cf1041897090cfbec6
+7295,serebii,https://www.serebii.net/pokearth/kitakami/applehills.shtml,2026-12-03,2026-12-03T16:55:03Z,87abdd3a110ed57688bc54c50114f37bcc705a3d603fda90d2a7be84ffe12055
+7296,pokepedia,https://www.pokepedia.fr/Coteau_Pommes (oldid 3593621),3593621,2026-12-03T16:55:03Z,ae1a6256216b109cf1c12e91f3cc277513f1c93218504c5456ed1066ba31fe72
+7297,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Area_Zero (oldid 4676325),4676325,2026-12-03T16:55:03Z,3d2972fe91d20a5fa3a7fbf384509512c034c1d1a8eb6df9f610fff43c30708b
+7298,serebii,https://www.serebii.net/pokearth/paldea/areazero.shtml,2026-12-03,2026-12-03T16:55:03Z,32545d32b29bbdb27cab2d89f91e778fa859d702d73d252c37fbd1535533959b
+7299,pokepedia,https://www.pokepedia.fr/Zone_Z%C3%A9ro (oldid 3593606),3593606,2026-12-03T16:55:03Z,724c7b0f5b7be795b8c188daae115cacedaf8a4020bb1d72cc39eaaf45f4412e
+7300,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Area_Zero_Underdepths (oldid 4664538),4664538,2026-12-03T16:55:03Z,1a1794b04d59b96bf541c9b45df782fdc4dccf97367d2ecd6669d0e74e55f4ad
+7301,pokepedia,https://www.pokepedia.fr/Ab%C3%AEme_Z%C3%A9ro (oldid 3593634),3593634,2026-12-03T16:55:03Z,bd6cfc48ae7a721b0f7fc7515131116f9c5bc646cc6bd07cd442487e027e95ca
+7302,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Asado_Desert (oldid 4664498),4664498,2026-12-03T16:55:03Z,01685d924d472a260e922d6aa86ea71b7f281bd4bd0f9fe3a5d3a714ba8bdda4
+7303,serebii,https://www.serebii.net/pokearth/paldea/asadodesert.shtml,2026-12-03,2026-12-03T16:55:03Z,7c817e117c09bb50082504b8ac332aa9596009c6ca9de3d0f13274fc09e8c3e9
+7304,pokepedia,https://www.pokepedia.fr/D%C3%A9sert_R%C3%B4tissable (oldid 3126574),3126574,2026-12-03T16:55:03Z,5c7195a6bed2258a3303a4c4526b67c0de59ed59948689dfd5377f35c29001bd
+7305,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Autumnal_Avenue (oldid 4664059),4664059,2026-12-03T16:55:03Z,5331ffd1531bd2d4be60f3ebed001bdf4b49bbabe6db6b45778d301c80914ea8
+7306,serebii,https://www.serebii.net/pokearth/lumiosecity/autumnalavenue.shtml,2026-12-03,2026-12-03T16:55:03Z,8d40b574874f1b4ab6343c04cd03c055603dd66a3021129f2a75f7f6c2f0fb7e
+7307,pokepedia,https://www.pokepedia.fr/Avenue_Vend%C3%A9miaire (oldid 3618258),3618258,2026-12-03T16:55:03Z,edbcdb07ac3ccdc7f9290db6744626776269bef912c25ae4244a7d8568e97f2f
+7308,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Aymlis_Park (oldid 4664124),4664124,2026-12-03T16:55:03Z,9f7016ff6f2349937f2aa5a7482dfb60178975e7c07065d1c7860b11bda95da1
+7309,pokepedia,https://www.pokepedia.fr/Parc_Montpr%C3%A9lasse (oldid 3619368),3619368,2026-12-03T16:55:03Z,530e3729ce4b554d4a212d19f6c22c845b2b4346bc452c6773c4bd60abafbd43
+7310,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Bleu_District (oldid 4664109),4664109,2026-12-03T16:55:03Z,f38b64576aa2b1f1b7ca098f2746dec4291cdca394d8fcc81cbd063121a57c5d
+7311,serebii,https://www.serebii.net/pokearth/lumiosecity/bleudistrict.shtml,2026-12-03,2026-12-03T16:55:03Z,2722f59e333e741957829f7c2e66628e2e450d2744997b28e52fb468c5c57677
+7312,pokepedia,https://www.pokepedia.fr/Valcyan (oldid 3626495),3626495,2026-12-03T16:55:03Z,9ef942542e5a3f738206caf5ba586e7a790c25fc5f47d23fd17f9c109c5d720c
+7313,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Bleu_Street (oldid 4664110),4664110,2026-12-03T16:55:03Z,1c235974d9f74d8607a7f051e873efd54d355b5c054332f88d087a9d479ccc6b
+7314,pokepedia,https://www.pokepedia.fr/Avenue_Cyan (oldid 3619230),3619230,2026-12-03T16:55:03Z,b815faa2410f6595e46ffcc5577fc814210e29c1877ccd15a5fb13bc70a0c5fa
+7315,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Cabo_Poco (oldid 4554709),4554709,2026-12-03T16:55:03Z,7c92c8bcdc48559da2bc62287e0da6f7f24765f71afcc8c827a9ad757d25988a
+7316,serebii,https://www.serebii.net/pokearth/paldea/cabopoco.shtml,2026-12-03,2026-12-03T16:55:03Z,2c88d727f5e1438c452ac92b04b45396151b307a9623e813c99d294a05f3a999
+7317,pokepedia,https://www.pokepedia.fr/Cuchalaga (oldid 3597427),3597427,2026-12-03T16:55:03Z,5f499cd3fe878201aacfd244dbebdf43fdd270fc61518063d5d0c43e93b7f765
+7318,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Canyon_Biome (oldid 4664595),4664595,2026-12-03T16:55:03Z,4d047e50358f4e5920786ce32178cf2f6f43aff34725d59d6a5efef4282bd225
+7319,serebii,https://www.serebii.net/pokearth/terarium/canyonbiome.shtml,2026-12-03,2026-12-03T16:55:03Z,339079a07daf7ce2d72e22dc56eb2f0449aa4de1ade66fb1978a9d4f5ded72fb
+7320,pokepedia,https://www.pokepedia.fr/Zone_Canyon (oldid 3593858),3593858,2026-12-03T16:55:03Z,4e07c03b7fbe98df725602ee56686abb918d65baa97f0fa1928c79dff8577e24
+7321,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Casseroya_Lake (oldid 4664521),4664521,2026-12-03T16:55:03Z,9a9499abd06b307cbf1ecd00cb3a2a8393a16a7c6a2fa5c82eaaa62e0810a97f
+7322,serebii,https://www.serebii.net/pokearth/paldea/casseroyalake.shtml,2026-12-03,2026-12-03T16:55:03Z,b514577159a68abd58f8ae68f7c7caaf33a7b72d5d89e2b44989880a84557e4c
+7323,pokepedia,https://www.pokepedia.fr/Lac_Asrol (oldid 3625430),3625430,2026-12-03T16:55:03Z,a62b0c2c7ecf27c0f8fa38a951ce693cee0a8455450ce0ddbffd8ad0b82360a1
+7324,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Central_Plaza (oldid 4664586),4664586,2026-12-03T16:55:03Z,81c2f2b540f25f0e79b01b0ac2f11e697e21cf0f1d7152b4686844fc631dc0e8
+7325,serebii,https://www.serebii.net/pokearth/terarium/centralplaza.shtml,2026-12-03,2026-12-03T16:55:03Z,ed54f6f79e70f910df64cddc9afd387ff5c3b6bf7a60959af4802b90db4a38f5
+7326,pokepedia,https://www.pokepedia.fr/Poste_Central (oldid 3247721),3247721,2026-12-03T16:55:03Z,4cab520e0077a448ac4940304a861d1587c61eeb9d51d6121f14dc1809d5b36c
+7327,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Centrico_Plaza (oldid 4664392),4664392,2026-12-03T16:55:03Z,ceb0d4978847f1ff246246145dcb8e92a020c18dd680c4e9a1359c00eea6485e
+7328,serebii,https://www.serebii.net/pokearth/lumiosecity/centricoplaza.shtml,2026-12-03,2026-12-03T16:55:03Z,27732e3b68b5a37b1ad43c26b74c5ccab40225f081fc00cea25d0a2a4ddec450
+7329,pokepedia,https://www.pokepedia.fr/Place_Centrale (oldid 3626365),3626365,2026-12-03T16:55:03Z,c18b636b16f4c2dcab0060de430be1d45cacc39ea487c7d8719417eb8aaac65d
+7330,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Chargestone_Cavern (oldid 4664597),4664597,2026-12-03T16:55:03Z,4672257a427204ceb79d50744868c928c459e028ceeea3c88f9376efd81d19fd
+7331,serebii,https://www.serebii.net/pokearth/terarium/chargestonecavern.shtml,2026-12-03,2026-12-03T16:55:03Z,328be0ad346ae36c3e3e2ddc2897ade34241f14a9ebd5fdf1f5962a7ed936df5
+7332,pokepedia,https://www.pokepedia.fr/Caverne_%C3%89lectrolithe (oldid 3593633),3593633,2026-12-03T16:55:03Z,bdb1a66495da86062e50f69d55a388354e3da4c704af03e3db8143b434c2871c
+7333,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Chilling_Waterhead (oldid 4664570),4664570,2026-12-03T16:55:03Z,574819e469e7a08211373bf592d797847c34b9d6119033ef63c07df61159e22d
+7334,serebii,https://www.serebii.net/pokearth/kitakami/chillingwaterhead.shtml,2026-12-03,2026-12-03T16:55:03Z,15c016613d3f3f653f6be5475b32db0b97b96c7eba1d720e38c2edb22eff9ddd
+7335,pokepedia,https://www.pokepedia.fr/Grotte_Douche_Froide (oldid 3593628),3593628,2026-12-03T16:55:03Z,7b632d79ad2f390adba86be06551675cb54497f3cb894bdad6b71360641f8363
+7336,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Coastal_Biome (oldid 4664594),4664594,2026-12-03T16:55:03Z,cbb7946afbe532d846b43bcf551342ecdf5c115c56b5dc5680793aca8e44a257
+7337,serebii,https://www.serebii.net/pokearth/terarium/coastalbiome.shtml,2026-12-03,2026-12-03T16:55:03Z,ca83c3740c5738800c7d7a2d5bd0f9c95587265d300c0681fa3d8466461da7bb
+7338,pokepedia,https://www.pokepedia.fr/Zone_C%C3%B4ti%C3%A8re (oldid 3249354),3249354,2026-12-03T16:55:03Z,2d357a7152b9c1e9a3adb9f39e1a9cc7100c77fac832b046c0c68853b3c7c63f
+7339,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Coastal_Plaza (oldid 4664589),4664589,2026-12-03T16:55:03Z,225d51ebc31e0ab0f20d24bfef84b6df9f79b65273d58c9022f3f95b59410f7c
+7340,pokepedia,https://www.pokepedia.fr/Poste_C%C3%B4tier (oldid 3120537),3120537,2026-12-03T16:55:03Z,cc5b282161d5021c90f98e0f6c7e09ad4690a7b51271522664ba6c910fe3cb99
+7341,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Coulant_Waterway (oldid 4664084),4664084,2026-12-03T16:55:03Z,e9e2d9c389fd0a8222e1ae9a98b03ce834fa3e7b2740fe245bb89efd2f1565c2
+7342,pokepedia,https://www.pokepedia.fr/Canal_Lacoul%C3%A9e (oldid 3619212),3619212,2026-12-03T16:55:03Z,0e04674fe7d3851f20ec51fc697e618bce8aa79fefaa5b343988016be8047745
+7343,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Crystal_Pool (oldid 4672892),4672892,2026-12-03T16:55:03Z,20fa5d0464379a64f6f2c35eb15c004b5cc012dff238b5e1962b465fd6c7480b
+7344,serebii,https://www.serebii.net/pokearth/kitakami/crystalpool.shtml,2026-12-03,2026-12-03T16:55:03Z,3f70170d8979b2b9447f6f92d6212f66306aec3a3c5586912995b89af5cf1819
+7345,pokepedia,https://www.pokepedia.fr/Lac_Cristallin_(Septentria) (oldid 3218210),3218210,2026-12-03T16:55:03Z,defc3b790c751a829ad8a72b046dbdbc6839032650f4256de7cc44e8965b5241
+7346,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Dalizapa_Passage (oldid 4664528),4664528,2026-12-03T16:55:03Z,839ce3780896cad7c638d028112a51ab9e34fd05360c276c33896744ae1cb362
+7347,serebii,https://www.serebii.net/pokearth/paldea/dalizapapassage.shtml,2026-12-03,2026-12-03T16:55:03Z,34275d27730e080b70ebd2f6727d6ca4d5993a09e99e4adca437f42c6007335e
+7348,pokepedia,https://www.pokepedia.fr/Tunnel_Mezcla-Pincho (oldid 3206756),3206756,2026-12-03T16:55:03Z,40e5a4ec0ef4465e43cf4d02a68add979598b6aa571f861b7093c99953e9b3f2
+7349,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Dreaded_Den (oldid 4664576),4664576,2026-12-03T16:55:03Z,369558fb8039f0d9003b02686ab6b5138c31549519bc8c7f3f30d5f6340f145f
+7350,serebii,https://www.serebii.net/pokearth/kitakami/dreadedden.shtml,2026-12-03,2026-12-03T16:55:03Z,4676c7a3feff663ff67e816b2e45e5c7d220cf4be75f768fb64a313a76ad23a3
+7351,pokepedia,https://www.pokepedia.fr/Antre_Interdit (oldid 3593626),3593626,2026-12-03T16:55:03Z,fe5780b5ef68d32fb02aa8bb398eaa14e80e147a834b2821b839acb7b4fea290
+7352,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/East_Paldean_Sea (oldid 4664514),4664514,2026-12-03T16:55:03Z,57dafe9fb6130de0d3188eca03d5d91b632af44bda7bc0bdc88b3c68a8015d5c
+7353,serebii,https://www.serebii.net/pokearth/paldea/eastpaldeansea.shtml,2026-12-03,2026-12-03T16:55:03Z,52ace2f97ea1d620b62a441ea7ac48cea5f5a0a2b377f733d94a75b7a9cf0ab4
+7354,pokepedia,https://www.pokepedia.fr/Mer_de_l'Est_de_Paldea (oldid 3593617),3593617,2026-12-03T16:55:03Z,2f65d554acacfdea2a6d86302783d1be7619de8fd4681d7d45119e29f165facb
+7355,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Espace_Vide (oldid 4664125),4664125,2026-12-03T16:55:03Z,6da10955ea6c119d2bc5851bab16a738e06aacdee29209a2fb62eece16174594
+7356,pokepedia,https://www.pokepedia.fr/All%C3%A9e_Ranavoir (oldid 3619231),3619231,2026-12-03T16:55:03Z,48e8d73f6465c219a13c350b7821a21072737cede023542501b2934e12b48653
+7357,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Estival_Avenue (oldid 4677768),4677768,2026-12-03T16:55:03Z,86aed18bddc200445cec0a8fdc8c08e0f14bba00fa7debe676ee1b7a81684a5a
+7358,serebii,https://www.serebii.net/pokearth/lumiosecity/estivalavenue.shtml,2026-12-03,2026-12-03T16:55:03Z,6ca6d4399ad2b5ab6efe2f01b69e843e69352da8c5a1509d6091527786dc5752
+7359,pokepedia,https://www.pokepedia.fr/Avenue_Thermidor (oldid 3618253),3618253,2026-12-03T16:55:03Z,94a28d24fefa6c32ee2f4bf3bf2e8c2b25fe44b42611ce185e098d76aebdfcd3
+7360,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Fellhorn_Gorge (oldid 4664559),4664559,2026-12-03T16:55:03Z,f8e70971e0175a4c97c8d356394b2ddfebab415a46540a419ab592559ad81d60
+7361,serebii,https://www.serebii.net/pokearth/kitakami/fellhorngorge.shtml,2026-12-03,2026-12-03T16:55:03Z,84cde7f757396cf3cdeb4871d79e1d8b49bbc9ae6bc0355bcde4b3311fa76014
+7362,pokepedia,https://www.pokepedia.fr/Gorge_de_la_Corne (oldid 3593624),3593624,2026-12-03T16:55:03Z,85cfdfa44f5a23bae751aacc186d0138b7aa31d136d5ad4b9a48f870e53c2f87
+7363,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Glaseado_Mountain (oldid 4664525),4664525,2026-12-03T16:55:03Z,f5544422c5c7ad24813b826eba68b33a9be7cfa19c45c86cea85d2894ad7ef31
+7364,serebii,https://www.serebii.net/pokearth/paldea/glaseadomountain.shtml,2026-12-03,2026-12-03T16:55:03Z,7880d15183799d0d8e9003ef9c641b5b56471f9936b8738de165ae83a67b27f8
+7365,pokepedia,https://www.pokepedia.fr/Mont_Napp%C3%A9 (oldid 3222369),3222369,2026-12-03T16:55:03Z,93f6f863e6776ae860aba96d5a920e6a277231ee660f63aaa5280925a43137e7
+7366,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Great_Crater_of_Paldea (oldid 4664531),4664531,2026-12-03T16:55:03Z,e4f05b8c828069d96ccd7ec04b2dfe2213525b4261cc523d1ff3fbf628ccb184
+7367,pokepedia,https://www.pokepedia.fr/Crat%C3%A8re_de_Paldea (oldid 2947653),2947653,2026-12-03T16:55:03Z,abaa6f54d07b974cb2f854558d6a65cc1f8b26d3bc000b8da630b37fd0468ba5
+7368,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hibernal_Avenue (oldid 4664060),4664060,2026-12-03T16:55:03Z,d4544a3e52c4a5fb4d43c25722e66902122f22612631bd501509493838b58bf2
+7369,serebii,https://www.serebii.net/pokearth/lumiosecity/hibernalavenue.shtml,2026-12-03,2026-12-03T16:55:03Z,940876a0e9c9632e56a2e4fe1b92c68d5978ac31ff82f87842876f327590e4e5
+7370,pokepedia,https://www.pokepedia.fr/Avenue_Vent%C3%B4se (oldid 3618261),3618261,2026-12-03T16:55:03Z,b313751c09d206d4b5dd8def313cd69a0d917df89cbf67d5e758b568fc7d3688
+7371,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Desolate_Land (oldid 4664405),4664405,2026-12-03T16:55:03Z,20e0fb17f7a8a686b12ba51c53f0127745b6164eaee4f27feccae0cfacc6323d
+7372,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspacedesolateland.shtml,2026-12-03,2026-12-03T16:55:03Z,cb1b94c8872e10e4b44613b70a90de419728c1b1bbd5e4b5efe4fe39f0e35b5b
+7373,pokepedia,https://www.pokepedia.fr/Terre_Finale (oldid 3624304),3624304,2026-12-03T16:55:03Z,3d7bd79873b583f699bfd77e9d16be84c3c6635f531bb9209f44b74d1aefbb25
+7374,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Disaster_Arena (oldid 4664398),4664398,2026-12-03T16:55:03Z,d4b0df476f5b45154b558c4e8fd0e4b770d3a1229bed207e978f14cee119d730
+7375,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspacedisasterarena.shtml,2026-12-03,2026-12-03T16:55:03Z,80b693c75d7e36d73417569fc9402fe1a4cbd3667eb90891f26ff03e09cb622e
+7376,pokepedia,https://www.pokepedia.fr/Zone_du_D%C3%A9sastre (oldid 3624979),3624979,2026-12-03T16:55:03Z,61598bc90b1002eec38c0cea43d53de7da1550105b69cabe53b08b8dd7446027
+7377,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Hunting_Grounds (oldid 4664399),4664399,2026-12-03T16:55:03Z,c930f208d900f25d3f17c16b486e5c5d753bbac236380d13236fa45a485da1b0
+7378,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspacehuntinggrounds.shtml,2026-12-03,2026-12-03T16:55:03Z,663281723675e785e21ce1d378f10b6a2c0f594322e7d84bd4e12fe2c120af0e
+7379,pokepedia,https://www.pokepedia.fr/Territoire_du_Chasseur_Solitaire (oldid 3626498),3626498,2026-12-03T16:55:03Z,9abeabc6f427d2c8b1d42fdd8caa22c3ba42aed5429d978fdb779eac4e79c113
+7380,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Infernal_Arena (oldid 4664402),4664402,2026-12-03T16:55:03Z,3aad37a3813426f7038c36b14ed7c679ecfc4e226a7367c5dc58b688f19eedd4
+7381,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspaceinfernalarena.shtml,2026-12-03,2026-12-03T16:55:03Z,e8c1d517d093bf11526fbc6cd2ef3c310f353a9555e2a0c48c60727a3801f685
+7382,pokepedia,https://www.pokepedia.fr/Enfer_Embras%C3%A9 (oldid 3626500),3626500,2026-12-03T16:55:03Z,bac7b0a40569acf1522150081582762bfe49c55fb9e6743209c3ebf19f81fac3
+7383,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Lumiose (oldid 4664397),4664397,2026-12-03T16:55:03Z,8d0016e7d2e6b093c001c571e4f03941e40cfc2a15b9cb837a5047ad640c1ae9
+7384,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspacelumiose.shtml,2026-12-03,2026-12-03T16:55:03Z,5525376bf6db6e3a6346be2d59d2095232d3468a4792c0cc0a0aa0c5c686a4d4
+7385,pokepedia,https://www.pokepedia.fr/Extra_Illumis (oldid 3626492),3626492,2026-12-03T16:55:03Z,85ada649789bc65ab7357a883a779242e763542433c334443627de8d13bb20c6
+7386,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Newmoon_Nightmare (oldid 4664403),4664403,2026-12-03T16:55:03Z,5a1a961bf203df20cb81d30d2ee39d999a9ab420434ac3e48cee619cf5e93d00
+7387,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspacenewmoonnightmare.shtml,2026-12-03,2026-12-03T16:55:03Z,ec8f6b612c332e317feac96dd86218f134da7dbe7ebf1abce837962d49cdfae4
+7388,pokepedia,https://www.pokepedia.fr/Cauchemar_de_Nouvellune (oldid 3624983),3624983,2026-12-03T16:55:03Z,7c9c372e10efdc06d005c2e496e4d860f821bd382b18da93061f6c99001aa63b
+7389,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Primordial_Sea (oldid 4664404),4664404,2026-12-03T16:55:03Z,c9310a3d33256ff46a422daee9a8ba9bc538f21ba13c511c1e3c41e563318351
+7390,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspaceprimordialsea.shtml,2026-12-03,2026-12-03T16:55:03Z,22d99fcceb04f24517c827b2e1aae79550deecd912fded6b03d779cfc39c6409
+7391,pokepedia,https://www.pokepedia.fr/Mer_Primaire (oldid 3624300),3624300,2026-12-03T16:55:03Z,797f00cf181ec42380f563e14282984c1d1059986f95d9dd0c668f9db5de1d29
+7392,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Second-Sight_Arena (oldid 4664401),4664401,2026-12-03T16:55:03Z,b272345f7b35a829704fb95d283bb4928c16a5e2c0fe5ed3d9cc015f22d243e7
+7393,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspacesecond-sightarena.shtml,2026-12-03,2026-12-03T16:55:03Z,a33812b9dec43dbb7d758aaa2782a505f610df873d271ddd0da22ba40350e7f4
+7394,pokepedia,https://www.pokepedia.fr/Antre_du_Clairvoyant (oldid 3626502),3626502,2026-12-03T16:55:03Z,af17f6bc79b3a86a25c9f0889a89dba0b78804bf26e0de6292aa6e807df57959
+7395,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Sky_Pillar (oldid 4664406),4664406,2026-12-03T16:55:03Z,0e7e4d7cabacd0b66b0fb99983badf5efa6af74a103a6449aea07832e1a7ab5e
+7396,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspaceskypillar.shtml,2026-12-03,2026-12-03T16:55:03Z,669bd0350323a8827c714ef0c030b81beae34491b4db3264ff9dcdef1bb14e0c
+7397,pokepedia,https://www.pokepedia.fr/Pilier_des_Cieux (oldid 3624984),3624984,2026-12-03T16:55:03Z,fa197750a038ff57a292a37fd60ef47f2cb72216ede0e5588af79590aeaa3b53
+7398,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Hyperspace_Sushi_Paradise (oldid 4664400),4664400,2026-12-03T16:55:03Z,f425b33fcad1414dc42f1ad2935c60a4b05c164b99df1d93976656d74487d76d
+7399,serebii,https://www.serebii.net/pokearth/lumiosecity/hyperspacesushiparadise.shtml,2026-12-03,2026-12-03T16:55:03Z,5e563cb856515684a5d5cfe7a7166103079e4acf15e6344151fd0c7907161411
+7400,pokepedia,https://www.pokepedia.fr/Au_M%C3%A2t_Cass%C3%A9 (oldid 3626501),3626501,2026-12-03T16:55:03Z,e4fa9c84c5e26981d55a34f72e17b897c2b1ee5263583f76f7c5b21f10f97f4a
+7401,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Infernal_Pass (oldid 4667041),4667041,2026-12-03T16:55:03Z,734cab2de2e1e38e79b2a2e280f0174186fb88d5f140b273c55a0f70ea91677a
+7402,serebii,https://www.serebii.net/pokearth/kitakami/infernalpass.shtml,2026-12-03,2026-12-03T16:55:03Z,02b881b0e788c1ad00d5a96d3ea2700ea0016e8cbb94793acfd75b2d091e2f7c
+7403,pokepedia,https://www.pokepedia.fr/Val_Infernal (oldid 3593627),3593627,2026-12-03T16:55:03Z,378c671b63b8f5da9216c3f639e64a44786a91e51307d5c63d3854c430cf5eff
+7404,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Inlet_Grotto (oldid 4664489),4664489,2026-12-03T16:55:03Z,3e2c39d7cdaecd3bc40851d71c3ca97d77951e91f9676ccb691b0ba851d955ae
+7405,serebii,https://www.serebii.net/pokearth/paldea/inletgrotto.shtml,2026-12-03,2026-12-03T16:55:03Z,fc03f509a56bca7202284362876a1c3dec36de2a53d2237d414b98499fe326ad
+7406,pokepedia,https://www.pokepedia.fr/Caverne_de_la_Crique (oldid 3593611),3593611,2026-12-03T16:55:03Z,41b285009172191662b73684d58c3a0e947eed6b262836f4699f01eeaadb577f
+7407,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Jaune_District (oldid 4664365),4664365,2026-12-03T16:55:03Z,8d53b14fdc506d89ca952e5678349a6bdb87774332e878904094e5a324321f2d
+7408,serebii,https://www.serebii.net/pokearth/lumiosecity/jaunedistrict.shtml,2026-12-03,2026-12-03T16:55:03Z,270112e00c1584bf33e66e311bbe063c0a9b2fb040d679c86a83bd12a0c1ac96
+7409,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Jaune_Street (oldid 4664366),4664366,2026-12-03T16:55:03Z,c8ff439c437b13bf81465b23d5bb8ff4ab26bd331e2fc7d6ac13041fcb1addd0
+7410,pokepedia,https://www.pokepedia.fr/Avenue_Jaune (oldid 3623829),3623829,2026-12-03T16:55:03Z,53121fc61476762717483eeb92e55fb2da44de2ae96090a1130d3621f010dc4c
+7411,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kitakami_Hall (oldid 4664549),4664549,2026-12-03T16:55:03Z,bbce7d298f3f25cd3dd073c5e9f90ef8f20d7e9c81733dea3490eaccab95169f
+7412,serebii,https://www.serebii.net/pokearth/kitakami/kitakamihall.shtml,2026-12-03,2026-12-03T16:55:03Z,d3f155b43f2f383a5ba5f7eb98e2ff55ca1d4daa30fda1134548de0c5d646b20
+7413,pokepedia,https://www.pokepedia.fr/Septemplion (oldid 3589633),3589633,2026-12-03T16:55:03Z,1947fc502ab83a5f62492fa70db733405f64767e12db9208f10b63d64e277611
+7414,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kitakami_Road (oldid 4664551),4664551,2026-12-03T16:55:03Z,306034a2236d0d0cc05023b1717e192973e4040427f1ccbb2a4f85edd06b6795
+7415,serebii,https://www.serebii.net/pokearth/kitakami/kitakamiroad.shtml,2026-12-03,2026-12-03T16:55:03Z,a5544f7c33e3c60e03c0bc98584a3f8ce50d1da9262f10e6923679bf0e63ec98
+7416,pokepedia,https://www.pokepedia.fr/Route_de_Septentria (oldid 3593620),3593620,2026-12-03T16:55:03Z,9e39037be7ad1a70a205dd0866b01ef837f1f483af5688be536c9663cea1d15b
+7417,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Kitakami_Wilds (oldid 4664566),4664566,2026-12-03T16:55:03Z,0445d246ac48c875f00e534c0c465e49dc749f83345669adcab1c6fbf0598678
+7418,serebii,https://www.serebii.net/pokearth/kitakami/kitakamiwilds.shtml,2026-12-03,2026-12-03T16:55:03Z,244a7ef3f31242409a17e8a25676ea4a741fab1ed2a8bf62fde85126bb03bdb3
+7419,pokepedia,https://www.pokepedia.fr/Terres_Vierges_de_Septentria (oldid 3593629),3593629,2026-12-03T16:55:03Z,595f181e04e421ad528597f4bd3bef022a583b0b524502c72638d2bb80da8831
+7420,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Loyalty_Plaza (oldid 4664554),4664554,2026-12-03T16:55:03Z,c036968e1bec7efe47f3ed360c82669ef02591b934805aecbf2015b5aaeeb0b9
+7421,serebii,https://www.serebii.net/pokearth/kitakami/loyaltyplaza.shtml,2026-12-03,2026-12-03T16:55:03Z,a55f98b8ec22f0c5ace68007b1152895f75a311b237cbc8ce983d8571452d2cd
+7422,pokepedia,https://www.pokepedia.fr/Parc_Adorami (oldid 3240902),3240902,2026-12-03T16:55:03Z,a14ec3af8ae0d057b2197b6cc2599d39e42df1b916b7ac9bd08c9dc9230e2b7f
+7423,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lysandre_Labs (oldid 4664288),4664288,2026-12-03T16:55:03Z,c2a04cbd7e2289528e4cf3daee1506ef416c1753c9d3705f7e6f396a6e340bed
+7424,serebii,https://www.serebii.net/pokearth/lumiosecity/lysandrelabs.shtml,2026-12-03,2026-12-03T16:55:03Z,4b503bef08e2f3255ff06eb05d4668309e23bc79f78916dd19554d2768f9bf19
+7425,pokepedia,https://www.pokepedia.fr/Labos_Lysandre (oldid 3619387),3619387,2026-12-03T16:55:03Z,7b84f83a6fe28f830c8d631b99e38fc449fb3bd12889d6bf78bc17112abba3ad
+7426,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Magenta_Plaza (oldid 4664287),4664287,2026-12-03T16:55:03Z,dd43b595184401a45c87cbc80078b1726265858010361044784d9cf9920686f8
+7427,pokepedia,https://www.pokepedia.fr/Place_Rose (oldid 3620198),3620198,2026-12-03T16:55:03Z,24829c22d70c220b7211e9110ae990bdb2d2a5eefb5d97d8dc3f5bfa51ec2f08
+7428,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Magenta_District (oldid 4664162),4664162,2026-12-03T16:55:03Z,c88e192cf068269dfda2858be6a7b53381a544b0742286ee9be310b47f1743df
+7429,serebii,https://www.serebii.net/pokearth/lumiosecity/magentadistrict.shtml,2026-12-03,2026-12-03T16:55:03Z,577cdb40624fa156e46678a652d9937736e2c14551bdde7909e0ecd4bdaf6c48
+7430,pokepedia,https://www.pokepedia.fr/Rosavilliers (oldid 3626802),3626802,2026-12-03T16:55:03Z,f3314d217795ba6d023893660a1dc6e38c7cbac5bd1b1df4bb2b1778d96579e3
+7431,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Magenta_Street (oldid 4664274),4664274,2026-12-03T16:55:03Z,6ec99f9a7df94c25c285143d8bf6482897309e178d882212fa7489cdc053f79b
+7432,pokepedia,https://www.pokepedia.fr/Avenue_Rose (oldid 3623843),3623843,2026-12-03T16:55:03Z,fee7943ec5d415af1a855d0f571eb26d4d7c1b28a275bc714137784a985162d4
+7433,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mesagoza (oldid 4675575),4675575,2026-12-03T16:55:03Z,64aaafa80c6bea8d0cb3434dd7b3bb7743715287195a5e2302ac5450032544f6
+7434,serebii,https://www.serebii.net/pokearth/paldea/mesagoza.shtml,2026-12-03,2026-12-03T16:55:03Z,e98db7195ddd323fe64ee9dbbe88a0b9b12222bbcdd67230b03a133a7a4b0d49
+7435,pokepedia,https://www.pokepedia.fr/Mesaledo (oldid 3152234),3152234,2026-12-03T16:55:03Z,1c03f805688aaffbc22c7c5218a83058ff1970c8d9ade1a53a55be617af7af9d
+7436,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Montenevera (oldid 4668761),4668761,2026-12-03T16:55:03Z,c2c45f087036cbeabbf1fd55c2c71136adff9de0b489362a8f6299e3d94ccb3b
+7437,serebii,https://www.serebii.net/pokearth/paldea/montenevera.shtml,2026-12-03,2026-12-03T16:55:03Z,49644525b74dd8d343f0a17e8358bd45badbef69b978afafb0cceb6cbd8b2e10
+7438,pokepedia,https://www.pokepedia.fr/Frigao (oldid 3126581),3126581,2026-12-03T16:55:03Z,7ce4a386bd5a56603ae70d58eaedad4fa1091dfe5695a48f6c63ee96843a0abc
+7439,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mossfell_Confluence (oldid 4664557),4664557,2026-12-03T16:55:03Z,c95fcbaa7affb5530099f83c4adb4a9a03cbbc26dc6a1b574f393fdb0d0dee0e
+7440,serebii,https://www.serebii.net/pokearth/kitakami/mossfellconfluence.shtml,2026-12-03,2026-12-03T16:55:03Z,53701bf79c4af78e1c5ed1f1ac044dac184ef5d1fa9845d73aeb5c924b9eafad
+7441,pokepedia,https://www.pokepedia.fr/Rives_du_Confluent (oldid 3593623),3593623,2026-12-03T16:55:03Z,7ad9d9607cf751ebc49345e67b7a80ede7515df6ce3d7ac3a789929c67716ab0
+7442,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mossui_Town (oldid 4621905),4621905,2026-12-03T16:55:03Z,2061da0b50b7546ec0fd5a995f3704cc813541cf250c2c778beb7fcb3be17a9f
+7443,serebii,https://www.serebii.net/pokearth/kitakami/mossuitown.shtml,2026-12-03,2026-12-03T16:55:03Z,0139281b01381328160c728a147889200eef41db7601eace8f18e2b13d86d038
+7444,pokepedia,https://www.pokepedia.fr/Jaderaude (oldid 3589632),3589632,2026-12-03T16:55:03Z,60bbae72e5e8581b4fdba14822ac3bef1400a86ed6ad0dae299a8b33983f8b0b
+7445,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Naranja_Academy (oldid 4670420),4670420,2026-12-03T16:55:03Z,4b9f05d563f808a58a8d65df97449349d33179d97c09d38733ef0c8c378f3656
+7446,serebii,https://www.serebii.net/pokearth/paldea/naranjaacademy.shtml,2026-12-03,2026-12-03T16:55:03Z,a6ce534040d5fa58fe5c5fcf5084918066b4b7421e5d05f847138c0cd63fcded
+7447,pokepedia,https://www.pokepedia.fr/Acad%C3%A9mie_de_Paldea (oldid 3612003),3612003,2026-12-03T16:55:03Z,2fd11b1adb6bc919a67ec953e4ed19ff1d07cf6fe52d709e2cad43479bccd0f1
+7448,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/North_Boulevard (oldid 4664275),4664275,2026-12-03T16:55:03Z,30dcb4935524612fee4130295926a8d1ba53a11f864071c8ee3f873d85d8b55d
+7449,serebii,https://www.serebii.net/pokearth/lumiosecity/northboulevard.shtml,2026-12-03,2026-12-03T16:55:03Z,297f1959153cde9e5aec455b620915e4e0037ac623f481086a19db521695a755
+7450,pokepedia,https://www.pokepedia.fr/Rue_Septentrionale (oldid 3618241),3618241,2026-12-03T16:55:03Z,1982e37482bd69b85514c6b95d994f3fe885291d9051b48d424ee7987ba46916
+7451,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/North_Paldean_Sea (oldid 4664529),4664529,2026-12-03T16:55:03Z,ad40efa03d49b24c3e9c31250593662b3a03fae2266a8106d04d1786ee5170cc
+7452,serebii,https://www.serebii.net/pokearth/paldea/northpaldeansea.shtml,2026-12-03,2026-12-03T16:55:03Z,b36e905b7f5b05a9083b50762d712b5dae3fb0cf81d50e99e483c67d118dca3e
+7453,pokepedia,https://www.pokepedia.fr/Mer_du_Nord_de_Paldea (oldid 3126562),3126562,2026-12-03T16:55:03Z,f97b5c7235883b84cf4396a72ca5130cdde9cb815d7eea55617e1cb95ba79a02
+7454,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Old_Building (oldid 4664150),4664150,2026-12-03T16:55:03Z,c7ef330520349517883d9d837c0891372498388bc4282b1f70220e8f12c20c4b
+7455,pokepedia,https://www.pokepedia.fr/Immeuble_de_bureaux (oldid 3619370),3619370,2026-12-03T16:55:03Z,84d6d51f7fdc8f31254f99af70585aefae1129850d6ae26ac7616275b604ad87
+7456,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Oni_Mountain (oldid 4667043),4667043,2026-12-03T16:55:03Z,03036b731c684457b9d645b75d0df535adc8146c65b939b64af0627da87e583f
+7457,serebii,https://www.serebii.net/pokearth/kitakami/onimountain.shtml,2026-12-03,2026-12-03T16:55:03Z,f1b27481f3b4c77a2d9934eb7b49462148084aea568f425957987671c62182da
+7458,pokepedia,https://www.pokepedia.fr/Mont_Strueux (oldid 3595983),3595983,2026-12-03T16:55:03Z,e8662d70a6899d16bd8535c3c4212e1eb44b5b9984e34b998e08f42a86aa52f2
+7459,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Oni's_Maw (oldid 4664575),4664575,2026-12-03T16:55:03Z,6b4bde5c562785c2ef94f33c792281feb61b3023275914ed231654f4e36a1f3e
+7460,serebii,https://www.serebii.net/pokearth/kitakami/oni'smaw.shtml,2026-12-03,2026-12-03T16:55:03Z,2b8b1139e1a10cac914797b5e25884d0a9164c9892f841b1bb6bc469b21d886d
+7461,pokepedia,https://www.pokepedia.fr/Gueule_du_Monstre (oldid 3593636),3593636,2026-12-03T16:55:03Z,3f61b43e944b57874eb2a983e893d062555e4e08cd0a7e3c52da7060d35f8407
+7462,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/East_Province_(Area_One) (oldid 4664501),4664501,2026-12-03T16:55:03Z,2b5ab683cec843e61184073f2aaaaebe6e566791a90e8abde012a76ef98278b5
+7463,serebii,https://www.serebii.net/pokearth/paldea/eastprovinceareaone.shtml,2026-12-03,2026-12-03T16:55:03Z,145d353946b9ffb1c31f461880cf22dd420393d34b91df6c18426dd0d82635dc
+7464,pokepedia,https://www.pokepedia.fr/Zone_Est_n%C2%B0_1 (oldid 3126564),3126564,2026-12-03T16:55:03Z,c573d3bd2a27e098bb965113a14fdf1d762807150a59862088be8dc0ab55b14f
+7465,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/East_Province_(Area_Three) (oldid 4664508),4664508,2026-12-03T16:55:03Z,578d3d982076a316c9b9c5566cca523f68151e1e0c408706133540b4187dd255
+7466,serebii,https://www.serebii.net/pokearth/paldea/eastprovinceareathree.shtml,2026-12-03,2026-12-03T16:55:03Z,c9390dc354c4b73750b36f3acc9ebbeb46bb84e2e68cbb2c51c6851e635f1b91
+7467,pokepedia,https://www.pokepedia.fr/Zone_Est_n%C2%B0_3 (oldid 3625446),3625446,2026-12-03T16:55:03Z,7e9f3f5ae922148a6d07e24f663678ac8d44bf9db403b80568f4c8ae60c98bf5
+7468,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/East_Province_(Area_Two) (oldid 4664506),4664506,2026-12-03T16:55:03Z,5083eb165df1d24d912b4bb6aed45fa9c18bc694d8b2e586ec912a0ef9281e62
+7469,serebii,https://www.serebii.net/pokearth/paldea/eastprovinceareatwo.shtml,2026-12-03,2026-12-03T16:55:03Z,c2f77953b8ac667409ba39791ffdb448a7990dd44d6e9f8f5ff4ea6a3681c95a
+7470,pokepedia,https://www.pokepedia.fr/Zone_Est_n%C2%B0_2 (oldid 3593607),3593607,2026-12-03T16:55:03Z,ff1a310735d801a7b5bd7c011243f5aeb5d6669c8ec7ad80d8cae95977b478da
+7471,serebii,https://www.serebii.net/pokearth/paldea/greatcraterofpaldea.shtml,2026-12-03,2026-12-03T16:55:03Z,43edbfda0caaeeb2c0279b40409c6bacd03295d58c56910eb32f34cac5a38318
+7472,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/North_Province_(Area_One) (oldid 4664516),4664516,2026-12-03T16:55:03Z,7c0aa33244969ee53ffb3e52b1b33d9a3a65628f8d0af45b95ec2d588b36363e
+7473,serebii,https://www.serebii.net/pokearth/paldea/northprovinceareaone.shtml,2026-12-03,2026-12-03T16:55:03Z,6ac9f90a32042e7f06719923727323e4c918cedf520c71f26af0591d71902153
+7474,pokepedia,https://www.pokepedia.fr/Zone_Nord_n%C2%B0_1 (oldid 3593610),3593610,2026-12-03T16:55:03Z,c87786c93b3684453907e08efd84f286fafaa449f46ed42e3e0319a70649ce23
+7475,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/North_Province_(Area_Three) (oldid 4664519),4664519,2026-12-03T16:55:03Z,34df7a2a74cb624183801b491f0a7d3b2ec179f0c1810145af9a664eeb7615f1
+7476,serebii,https://www.serebii.net/pokearth/paldea/northprovinceareathree.shtml,2026-12-03,2026-12-03T16:55:03Z,71d179e73b8df7c6682cf26361e9bc44e8ad866c140c08c302d66fbaf978cbf9
+7477,pokepedia,https://www.pokepedia.fr/Zone_Nord_n%C2%B0_3 (oldid 3593613),3593613,2026-12-03T16:55:03Z,2785bad6a377da524a34cbcc085a34b1bd9c571787e8897f627fec148fcc03e9
+7478,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/North_Province_(Area_Two) (oldid 4664517),4664517,2026-12-03T16:55:03Z,9939d6e48fe908ccf9a37a1eff44c5bb591a534ea2e571b6268d17113799681b
+7479,serebii,https://www.serebii.net/pokearth/paldea/northprovinceareatwo.shtml,2026-12-03,2026-12-03T16:55:03Z,10b5874e8dbcfad7009c5d3ed88cf5aa7138f87e5389a8af5f52f719f9b46442
+7480,pokepedia,https://www.pokepedia.fr/Zone_Nord_n%C2%B0_2 (oldid 3610463),3610463,2026-12-03T16:55:03Z,39da2282ada4692f0bebdf1911e4ed9f08a37aa52335693762717554f652570e
+7481,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Five) (oldid 4664423),4664423,2026-12-03T16:55:03Z,fae26cf346c238640462faf2ffede8126ee4e5951be8cce17d55507832f9d9d6
+7482,serebii,https://www.serebii.net/pokearth/paldea/southprovinceareafive.shtml,2026-12-03,2026-12-03T16:55:03Z,fa0f9d2e22bdbf69adf91b2fd3acd284af04916539ca67e960606a684f44a00f
+7483,pokepedia,https://www.pokepedia.fr/Zone_Sud_n%C2%B0_5 (oldid 3597431),3597431,2026-12-03T16:55:03Z,a5a04e1f5767b231a31b573eec0db731bbc9435df0e4cd2e3b441b4c2e6b7db6
+7484,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Four) (oldid 4664422),4664422,2026-12-03T16:55:03Z,da9f212c9ab8036dd675fa96b8178a4f7665c853dd382a272cbd504a0d981da9
+7485,serebii,https://www.serebii.net/pokearth/paldea/southprovinceareafour.shtml,2026-12-03,2026-12-03T16:55:03Z,b66cc0a3737e322475b015b2a6643d0d65053522aebefbb7195c141cad83f87d
+7486,pokepedia,https://www.pokepedia.fr/Zone_Sud_n%C2%B0_4 (oldid 3593614),3593614,2026-12-03T16:55:03Z,8166a613305925849553563f797aa1eb2e6ab29715b3ed657afb58d53ec51e36
+7487,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_One) (oldid 4664419),4664419,2026-12-03T16:55:03Z,19b14a15abfd194a68fca2be094d683958e1e1682a624cc7d379d242b0292d01
+7488,serebii,https://www.serebii.net/pokearth/paldea/southprovinceareaone.shtml,2026-12-03,2026-12-03T16:55:03Z,839f96c7f9cee85c2463cf449ff7b34f4f9bc44ffd1679d9b6b1d17f66b6b865
+7489,pokepedia,https://www.pokepedia.fr/Zone_Sud_n%C2%B0_1 (oldid 3221901),3221901,2026-12-03T16:55:03Z,a965b9c79eaa2041fc6bf6a64ee3071ecfd95fa73155a84c665826a11071c3a3
+7490,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Six) (oldid 4664424),4664424,2026-12-03T16:55:03Z,b75728bc49a9ba5da543004182039e05964b7517c4a7cd3ce9519ecd2c8066b5
+7491,serebii,https://www.serebii.net/pokearth/paldea/southprovinceareasix.shtml,2026-12-03,2026-12-03T16:55:03Z,2a6adb6cddf9043717fcc40294976eb4b21b92e7ef47bb20e236e91e00094c25
+7492,pokepedia,https://www.pokepedia.fr/Zone_Sud_n%C2%B0_6 (oldid 3593615),3593615,2026-12-03T16:55:03Z,2b7b4690c7d42f40524cd4da5a6075b008b8b64b5b45d8eadf9a245b17cd278e
+7493,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Three) (oldid 4664421),4664421,2026-12-03T16:55:03Z,fe254fb200f691d46c842efad72bc4ccaf95e9a77e0c71747c5b7c6d2c820566
+7494,serebii,https://www.serebii.net/pokearth/paldea/southprovinceareathree.shtml,2026-12-03,2026-12-03T16:55:03Z,1886363e935303ebde23d16b78ae7e51fed70fd0aef2c530d2a4a4386bfd0957
+7495,pokepedia,https://www.pokepedia.fr/Zone_Sud_n%C2%B0_3 (oldid 3163409),3163409,2026-12-03T16:55:03Z,17d6f24be99e707f4caeb554cc4961ae24d2c56754aa80d96a020d15626f0b1a
+7496,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_Two) (oldid 4664420),4664420,2026-12-03T16:55:03Z,e4f56b573a931d177b121ce7df864dafaaf50c06555f7cf21854ff9fb786df59
+7497,serebii,https://www.serebii.net/pokearth/paldea/southprovinceareatwo.shtml,2026-12-03,2026-12-03T16:55:03Z,d5c221da0a123c260276f3ab0e70042a9a8f9bbe1868072d7119a4aa5cc916ef
+7498,pokepedia,https://www.pokepedia.fr/Zone_Sud_n%C2%B0_2 (oldid 3593609),3593609,2026-12-03T16:55:03Z,0ec017314436a648c7a42ffd7ca0473cf6b8ba9401ea9bdadafea7083fe7ac37
+7499,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/West_Province_(Area_One) (oldid 4664491),4664491,2026-12-03T16:55:03Z,88c5fb0a41b0e002a3180c22bfad8a521cb04084c50ccb460ff7422281ed36f3
+7500,serebii,https://www.serebii.net/pokearth/paldea/westprovinceareaone.shtml,2026-12-03,2026-12-03T16:55:03Z,f28412f5695e766c0279749ea1110e09ed30489e2664cad9c2935be887c07192
+7501,pokepedia,https://www.pokepedia.fr/Zone_Ouest_n%C2%B0_1 (oldid 3221899),3221899,2026-12-03T16:55:03Z,d83c426f6e435def150ca76b9d023a75f676fd98e210438ac2a8d29248bbb8e7
+7502,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/West_Province_(Area_Three) (oldid 4664496),4664496,2026-12-03T16:55:03Z,1909a48b65a2a8ac908af8a27402363f2b374ff966e2f71055e0e39d6f7a40c3
+7503,serebii,https://www.serebii.net/pokearth/paldea/westprovinceareathree.shtml,2026-12-03,2026-12-03T16:55:03Z,b96eec34c29bd33c4fbd44c71771811d7b9cb8ec57bf4006ed31f06a83037b8a
+7504,pokepedia,https://www.pokepedia.fr/Zone_Ouest_n%C2%B0_3 (oldid 3593618),3593618,2026-12-03T16:55:03Z,4669c7d62e7e6925063ddb8cee0b33a1662e5eced3b820250ee537d2f769c452
+7505,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/West_Province_(Area_Two) (oldid 4664493),4664493,2026-12-03T16:55:03Z,3fda03f12f913e86011a0c143f477330bf3eed5c17457e90ea21e0fe1466208a
+7506,serebii,https://www.serebii.net/pokearth/paldea/westprovinceareatwo.shtml,2026-12-03,2026-12-03T16:55:03Z,f8ba8049d2606f7c51364864f6e4eaeba1b33e49b2c9f543efbbcb7bf5e53c30
+7507,pokepedia,https://www.pokepedia.fr/Zone_Ouest_n%C2%B0_2 (oldid 3593616),3593616,2026-12-03T16:55:03Z,24d9b4a2566ace3f5ea844c59dfa8278ae5c9d64416d39b69775645d2ab510f6
+7508,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Paradise_Barrens (oldid 4664564),4664564,2026-12-03T16:55:03Z,40f43d80c0820ff7901a100d3d26ca883e1fa2390ccbd011fe387d5995e53743
+7509,serebii,https://www.serebii.net/pokearth/kitakami/paradisebarrens.shtml,2026-12-03,2026-12-03T16:55:03Z,08c3e8bda2cfe786e93a4afa95e19853244c750881ee6e6f43850bd709114591
+7510,pokepedia,https://www.pokepedia.fr/Lande_de_la_Qui%C3%A9tude (oldid 3236334),3236334,2026-12-03T16:55:03Z,946b377038bfbed08df10e973e26d049c80b7efb5d1a531389dc3ecf24299c36
+7511,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Poco_Path (oldid 4664426),4664426,2026-12-03T16:55:03Z,e5e5e163b75dc939c0d5d9b11f5bc46d871a848a6c5db7a65fb27faffea563fa
+7512,serebii,https://www.serebii.net/pokearth/paldea/pocopath.shtml,2026-12-03,2026-12-03T16:55:03Z,b2f836173c0343f56bdf1331f36a0cb6597f282d5a7b3026f1521e548a8e21be
+7513,pokepedia,https://www.pokepedia.fr/Route_de_Cuchalaga (oldid 3126553),3126553,2026-12-03T16:55:03Z,30a6e709665e3eb41a69bcddce75b8a7803a0b550f3d1ce958531f4ffae8c0f8
+7514,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea) (oldid 4579959),4579959,2026-12-03T16:55:03Z,bddf3b61f67b47f8238902c80623f626880953a959ed6c1ef8fd79c7f4f2d040
+7515,serebii,https://www.serebii.net/pokearth/paldea/pokemonleague.shtml,2026-12-03,2026-12-03T16:55:03Z,5352a5c274a46f11d6f446c9c85309b8205e77033f6746a1bfcc934d581b27f8
+7516,pokepedia,https://www.pokepedia.fr/Ligue_Pok%C3%A9mon_(Paldea) (oldid 3172649),3172649,2026-12-03T16:55:03Z,a80ef4d299a972903ac5122843e82dc72af1bfa4f0d63c1095025dc5433d0084
+7517,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Research_Lab_(Kalos) (oldid 4664108),4664108,2026-12-03T16:55:03Z,d9beb5dd858f59a8179f13ad2a9f0d818a808d351e28770c32fde24f808e34c6
+7518,serebii,https://www.serebii.net/pokearth/lumiosecity/pokemonresearchlab.shtml,2026-12-03,2026-12-03T16:55:03Z,9d80c77cc2c8292057ad1f2bce8863e89ef35bad2062eaf9a71ebfd51da64f46
+7519,pokepedia,https://www.pokepedia.fr/Laboratoire_Pok%C3%A9mon_(Kalos) (oldid 3624799),3624799,2026-12-03T16:55:03Z,a0408b865e991b3ddb85ace2f6833e1e39f8462b3e76ad3053ee8cabc840989d
+7520,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Polar_Biome (oldid 4664596),4664596,2026-12-03T16:55:03Z,48055558b7b97939ee969dee8c8c0fce58a182311101c6b83f1ef6bf2ecf65e1
+7521,serebii,https://www.serebii.net/pokearth/terarium/polarbiome.shtml,2026-12-03,2026-12-03T16:55:03Z,c86684e7bccee7916bfc9d1961783bb1253c75ad4b0e268b4b59f27cbd9df1e6
+7522,pokepedia,https://www.pokepedia.fr/Zone_Polaire (oldid 3593632),3593632,2026-12-03T16:55:03Z,12145a4c0eb42a4399c5e424beb243e1905acd7d46220839e92a387972f39052
+7523,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Polar_Plaza (oldid 4664591),4664591,2026-12-03T16:55:03Z,b088a8eac869a2c5451f482c8546085fb8b649687c51df3d127e0b31fab5e47a
+7524,pokepedia,https://www.pokepedia.fr/Poste_Polaire (oldid 3568760),3568760,2026-12-03T16:55:03Z,638af5269235f26ef34dfb94cbf0c17f54258fd8c2829ce4c55b4e31f5433de0
+7525,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Reveler's_Road (oldid 4664556),4664556,2026-12-03T16:55:03Z,df31f23ef6dd15c0a5805d6ceed7ec119387cfecf31851dd2f0c961ffe3ec813
+7526,serebii,https://www.serebii.net/pokearth/kitakami/reveler'sroad.shtml,2026-12-03,2026-12-03T16:55:03Z,2cbc25969ae6060d92e8454442acd5f7db6be334c04f7c02588b2d86694e2e3f
+7527,pokepedia,https://www.pokepedia.fr/Sentier_de_la_Liesse (oldid 3605390),3605390,2026-12-03T16:55:03Z,512537f75db0e1130f3c8bca973d6ecd0412c75b2e5856bbfcb038aa8345952e
+7528,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rouge_Plaza (oldid 4664315),4664315,2026-12-03T16:55:03Z,c32878ae0754fe9f11001fbe4fc4573e3f296dedbb408e19b484073845b0348d
+7529,pokepedia,https://www.pokepedia.fr/Place_Rouge (oldid 3620196),3620196,2026-12-03T16:55:03Z,bd4429c87c293eafa92c0441fb30a6b0f15581e7ab09636e28e681058088dd47
+7530,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rouge_District (oldid 4680060),4680060,2026-12-03T16:55:03Z,c59755a0ca0de19f58a8134a293bb5747066d8fc9a1a2a0248e562fde8ca3ab7
+7531,serebii,https://www.serebii.net/pokearth/lumiosecity/rougedistrict.shtml,2026-12-03,2026-12-03T16:55:03Z,d9e7eab56c3e2f58a0d67b93ceece96b6a6eaef80a48658fdce5a5a933b9e0aa
+7532,pokepedia,https://www.pokepedia.fr/Maurouge (oldid 3626489),3626489,2026-12-03T16:55:03Z,930d2f1847c612a2444d07c1d9a97adf6d8f5680e4664a34cf2c72a80b393a1b
+7533,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rouge_Street (oldid 4664302),4664302,2026-12-03T16:55:03Z,91296bbc550d62990a9a696aa73bca96dcbddba1395a4a15850c758fc4dbee2a
+7534,pokepedia,https://www.pokepedia.fr/Avenue_Rouge (oldid 3619238),3619238,2026-12-03T16:55:03Z,32b2ccd81458a882c96b093b1dc9cbb2cb712c2db67f1b92c320f76421f1c67b
+7535,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Saison_Canal (oldid 4664061),4664061,2026-12-03T16:55:03Z,528277dfdda87ae30d8bbed30b0056b12674a2f5554df30c43d438cd0a121d61
+7536,pokepedia,https://www.pokepedia.fr/Canal_des_Saisons (oldid 3619196),3619196,2026-12-03T16:55:03Z,505c180b8f18597379bf3439c5975d731d07f55d351858c44a37b65c4181196c
+7537,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Saison_Canalside (oldid 4664381),4664381,2026-12-03T16:55:03Z,e3fbf7fae177a25921c7bd08715f9278fa94160356a4733863bc013f708f8f1d
+7538,pokepedia,https://www.pokepedia.fr/Quai_du_Canal_des_Saisons (oldid 3619242),3619242,2026-12-03T16:55:03Z,bcf66bc03d0abb1ddf9e797a41505eff26453b502ea8e343d98f7ed8cefc14a4
+7539,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Savanna_Biome (oldid 4664593),4664593,2026-12-03T16:55:03Z,3b0bcdf852a0a9fa7de20952854dcb1a3f514d7166c267cc146e3287c3d494a0
+7540,serebii,https://www.serebii.net/pokearth/terarium/savannabiome.shtml,2026-12-03,2026-12-03T16:55:03Z,bc522e8ad853a404dba2abb98a79630fc7901188458aac9727bc900f0a1c317b
+7541,pokepedia,https://www.pokepedia.fr/Zone_Savane (oldid 3593630),3593630,2026-12-03T16:55:03Z,e928d8d4a7372cbc1aff90b23150c5c26a96662ec86e16c68718fece9e2da2f9
+7542,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Savanna_Plaza (oldid 4664588),4664588,2026-12-03T16:55:03Z,804613a1c89373a9afa02e8156524c6d9a1fecd4d3423e880943a3315d05c6c4
+7543,pokepedia,https://www.pokepedia.fr/Poste_Savane (oldid 3108380),3108380,2026-12-03T16:55:03Z,0e14f5f90fef4e2a37a5d3bde9c160a43ce1319347f2c8552ea2dc2b4746eebd
+7544,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Socarrat_Trail (oldid 4664524),4664524,2026-12-03T16:55:03Z,67942d84eac7f7eb6f40fa467b0e53af9f615944f9164b0b69fdf40311bb902b
+7545,serebii,https://www.serebii.net/pokearth/paldea/socarrattrail.shtml,2026-12-03,2026-12-03T16:55:03Z,10240bb2dba35be2c249ff3ca0559220ba2d2e0fed15dc432a81b47f0cc5ff16
+7546,pokepedia,https://www.pokepedia.fr/For%C3%AAt_Toast%C3%A9e (oldid 3610460),3610460,2026-12-03T16:55:03Z,b93d5cc0c10627073df1e90323c1dde8842091c42aa19992b8b5b2627f013d45
+7547,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Boulevard (oldid 4664068),4664068,2026-12-03T16:55:03Z,2d2976f163af5f20054808261f9381e08c26e0ebf0b9df9040937f26efbe3e83
+7548,serebii,https://www.serebii.net/pokearth/lumiosecity/southboulevard.shtml,2026-12-03,2026-12-03T16:55:03Z,7faead5733357a9cabe639e34ce222cda28960a0d7af7b0a62aa3ae9a47c5cba
+7549,pokepedia,https://www.pokepedia.fr/Rue_M%C3%A9ridionale (oldid 3625241),3625241,2026-12-03T16:55:03Z,8a02d8bc9974ebc40c75f1285e9d90dd1934179c2665e4b9e976f7ef1b6ddb52
+7550,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/South_Paldean_Sea (oldid 4664490),4664490,2026-12-03T16:55:03Z,09903b4b3e1b13bf6318d4ac75db1029aa09cfcdf25b43cb9073751ecab0dbe9
+7551,serebii,https://www.serebii.net/pokearth/paldea/southpaldeansea.shtml,2026-12-03,2026-12-03T16:55:03Z,887a87c0e4a1f88daf61ff376a2152bd71f2f6888d5b8144d75cb293baa630a4
+7552,pokepedia,https://www.pokepedia.fr/Mer_du_Sud_de_Paldea (oldid 3593608),3593608,2026-12-03T16:55:03Z,ecbb6b2e06e48f1eb080b656e7d54675830ba028655cf444cdff803485168cbc
+7553,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Tagtree_Thicket (oldid 4671414),4671414,2026-12-03T16:55:03Z,0a79fd32f8f0ecd09e5066f680461216b3f5e1fafb9f22318410c442779dbaf3
+7554,serebii,https://www.serebii.net/pokearth/paldea/tagtreethicket.shtml,2026-12-03,2026-12-03T16:55:03Z,cad4a8753513e266fb81e1c855cefe539246b556206e9aac9be2b39666236e3a
+7555,pokepedia,https://www.pokepedia.fr/Bosquet_Tagu%C3%A9 (oldid 3202598),3202598,2026-12-03T16:55:03Z,d7bf4bd372856de32305ef059ccc2e4eb0faacadac63d9355c6d4fd969b2121a
+7556,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/The_Sewers (oldid 4664127),4664127,2026-12-03T16:55:03Z,0cbb38d7ced1fecc737d0c2e52e9cfbf7a261eccc39ce95cd15dae05c854b834
+7557,pokepedia,https://www.pokepedia.fr/%C3%89gouts_d'Illumis (oldid 3619234),3619234,2026-12-03T16:55:03Z,43f28b5054079250e63b550dcd6236939aed12a9c120933dda6dc0cf1d349f23
+7558,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Timeless_Woods (oldid 4664568),4664568,2026-12-03T16:55:03Z,a6e23231a7177818f386f1e948994de01bfd411d28c0ed09dd08746feccfe203
+7559,serebii,https://www.serebii.net/pokearth/kitakami/timelesswoods.shtml,2026-12-03,2026-12-03T16:55:03Z,cafa9c8e434a754509bc8eb8fbd447ae332e3fd616ddefb17420f77ca9d47ec8
+7560,pokepedia,https://www.pokepedia.fr/For%C3%AAt_Ternelle (oldid 3593619),3593619,2026-12-03T16:55:03Z,b6d019c96437a652af0fa1f7bfa2a2c3f19019cda3e87420ff78b0a106b8e49a
+7561,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Torchlit_Labyrinth (oldid 4664598),4664598,2026-12-03T16:55:03Z,f7307f4070f9e53a1ed6f89eafa6a2cb54d01bd92a90cf210c4c091d78131ea3
+7562,serebii,https://www.serebii.net/pokearth/terarium/torchlitlabyrinth.shtml,2026-12-03,2026-12-03T16:55:03Z,cf241c92a84a4df85dc5e588040fd973c03b752c65cda0539c305708ff209b27
+7563,pokepedia,https://www.pokepedia.fr/D%C3%A9dale_des_Torches (oldid 3593635),3593635,2026-12-03T16:55:03Z,1e991bcd26bc196ec23ded629211362efa39a0f307123478c2cf4d4f47402018
+7564,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Uva_Academy (oldid 4675630),4675630,2026-12-03T16:55:03Z,c07765fe6ef5815bb1b178bff1dd22e7802ae528ed4a4ab0b77a4339052a222c
+7565,serebii,https://www.serebii.net/pokearth/paldea/uvaacademy.shtml,2026-12-03,2026-12-03T16:55:03Z,251c6ef8e4f05cd1e7caa09ad6c3588c874307af25f4dafc1b9fbe5ae7f4f191
+7566,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Vernal_Avenue (oldid 4664055),4664055,2026-12-03T16:55:03Z,5eb54f8f4f6215171749c4ef01ebbffbfc785654e8bd8f0c90f1c3bf6e4ed65b
+7567,serebii,https://www.serebii.net/pokearth/lumiosecity/vernalavenue.shtml,2026-12-03,2026-12-03T16:55:03Z,7b04d2a124877dbc7107055fb4517edeb056f61c88f67e450143f2fdcc8b34ff
+7568,pokepedia,https://www.pokepedia.fr/Avenue_Flor%C3%A9al (oldid 3624337),3624337,2026-12-03T16:55:03Z,b9e9372d4d74aef2a84e5666b33a203400a6cc93144f9832700d593b4241fb9e
+7569,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Vert_District (oldid 4664065),4664065,2026-12-03T16:55:03Z,059e3b1ef322f4d98c3b1449aab8c53a38aae4828a4cc865034802fc3787a0a7
+7570,serebii,https://www.serebii.net/pokearth/lumiosecity/vertdistrict.shtml,2026-12-03,2026-12-03T16:55:03Z,736fabc56f4f846c8e6fa4fe4f6a428ba34e9469a48d1d865a9e0dcb8401f192
+7571,pokepedia,https://www.pokepedia.fr/Beau-Vert (oldid 3626494),3626494,2026-12-03T16:55:03Z,162063ea6f91429630155eadd35d5aaea43cb65909b8d1b20332bd3a71ebadf3
+7572,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Vert_Plaza (oldid 4664087),4664087,2026-12-03T16:55:03Z,abd34c9282ace7c4f88c9cdb7fc4d175da864598e76bb4f97e71b044fcb278ba
+7573,pokepedia,https://www.pokepedia.fr/Place_Verte (oldid 3620193),3620193,2026-12-03T16:55:03Z,01e1269953fa5b20772bf0d63ea3943dee4ee65b48d477e7819b0818c65b6767
+7574,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Vert_Street (oldid 4664067),4664067,2026-12-03T16:55:03Z,798aa55a1d59db6d6db229fbc7cbd66a8eb9c35618b64e031b78dd9116d58b73
+7575,pokepedia,https://www.pokepedia.fr/Avenue_Verte (oldid 3624321),3624321,2026-12-03T16:55:03Z,677e1b008b449a9a0e30e47fe21b84fe0093046edc1f69532e6f786cb1675f07
+7576,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/West_Paldean_Sea (oldid 4664499),4664499,2026-12-03T16:55:03Z,45070dc0b8d7fa144480a2bbba66b8e0683ca56f2f917762e8954de6a845ac34
+7577,serebii,https://www.serebii.net/pokearth/paldea/westpaldeansea.shtml,2026-12-03,2026-12-03T16:55:03Z,3241fe361809d8e98c9e099b72dc4bab909d8396ee8caaef8b9f6b0dea48d0a4
+7578,pokepedia,https://www.pokepedia.fr/Mer_de_l'Ouest_de_Paldea (oldid 3593612),3593612,2026-12-03T16:55:03Z,91f0ec6d89155c07f4198b3921bdcf2f0921c11a0cc099cfc58c1e051e0b38ff
+7579,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_1 (oldid 4664711),4664711,2026-12-03T16:55:03Z,46471b6bb01506700e233b80ac892fc8dcf7327b0bc613f8d5b2adb0cd1e30be
+7580,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone1.shtml,2026-12-03,2026-12-03T16:55:03Z,5079a8f7da4bfb5ac0742bcb6d1e6e7b547e8a4d1b823ad74973ad57326a94e3
+7581,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_1 (oldid 3619243),3619243,2026-12-03T16:55:03Z,1e4aef65c701d5d3df1be013d247f278159f0a4a9bcb7452c8518f0239f4b579
+7582,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_10 (oldid 4664129),4664129,2026-12-03T16:55:03Z,ef1232940c9a78fa9b2a6ead12415154043cf63b0f26679f59b786f3a2a4bb51
+7583,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone10.shtml,2026-12-03,2026-12-03T16:55:03Z,b0b8b3ac1b4f233245608c81e663a6ba2b9011cb7a72df83e5840845504840ce
+7584,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_10 (oldid 3621177),3621177,2026-12-03T16:55:03Z,534980d185834d9359fd07c5df7eefb7973dbc6f1a0fa0e343928ee97fc40ee6
+7585,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_11 (oldid 4664092),4664092,2026-12-03T16:55:03Z,300e38919554b7a7a9dd16a02966ded13f8d4b9fa6901018713fab4454cf66b8
+7586,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone11.shtml,2026-12-03,2026-12-03T16:55:03Z,df83f3fb7c244b6cbec25bab384a226f2c8bd6c282b40a6956c61a03c853e354
+7587,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_11 (oldid 3619584),3619584,2026-12-03T16:55:03Z,0e43393f962fbed87912962a1082aa403dc59f87645d0041dd8dbc6bfcf09d36
+7588,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_12 (oldid 4664130),4664130,2026-12-03T16:55:03Z,d5bc66bd4b7fbe0c742c4ea89cd96c96478c7d4f5526e217d0876412cc3b351f
+7589,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone12.shtml,2026-12-03,2026-12-03T16:55:03Z,2be47d173d2f112a3cc1a7efea0db5581a0b994fd2abafc80997cf34bd54228a
+7590,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_12 (oldid 3619427),3619427,2026-12-03T16:55:03Z,8e564c95f39961dca4005f8cc27043c797191349185a4dba9ebd608db3cb9420
+7591,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_13 (oldid 4664319),4664319,2026-12-03T16:55:03Z,0e8326ab8ac404b826e2a53a1a2e83fa706884de83c3847dfcf600da0f6ae924
+7592,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone13.shtml,2026-12-03,2026-12-03T16:55:03Z,c594411c4aea790447f68c624e3ef02a49bb758edbc169be2cb77a4ad718037b
+7593,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_13 (oldid 3619435),3619435,2026-12-03T16:55:03Z,eea96229f9eb2fa166d01eba71245283511a2aefe413c5cfa822d9640977e207
+7594,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_14 (oldid 4664291),4664291,2026-12-03T16:55:03Z,980520eef4f4d55d3924928a7baa289f37efdf932cff3e2b4bfb22eb2bad6de5
+7595,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone14.shtml,2026-12-03,2026-12-03T16:55:03Z,f8b60b3bd4ee12321febc3882d53e313c916fe6763f915cde401453688342554
+7596,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_14 (oldid 3619551),3619551,2026-12-03T16:55:03Z,b1b6e1cd9f37eaba4d807304aff35f79eb3d2f5ec4c976e3e3f2e50c587ebfdd
+7597,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_15 (oldid 4664385),4664385,2026-12-03T16:55:03Z,d4653dbb37d3d184a44f53107777269109a93c1c82a41c6eae4da1c3c0f69c44
+7598,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone15.shtml,2026-12-03,2026-12-03T16:55:03Z,a953583dfcd4a12ec5718436fc852b9049396199abf9db327ebc31dec3354ebe
+7599,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_15 (oldid 3619585),3619585,2026-12-03T16:55:03Z,e3afb5847a61547dd6284ca6ef9fbd57ff5786534aecf9a5b40ef3e28290ef05
+7600,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_16 (oldid 4664131),4664131,2026-12-03T16:55:03Z,d1672ff996e25c43135666936da29a1a6c87f371b2e1a04a862b3ef4cb0c2e7b
+7601,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone16.shtml,2026-12-03,2026-12-03T16:55:03Z,9d6765e1cd37653626149b6902958cb20f28514c7a7752eb38b942e0e738eb13
+7602,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_16 (oldid 3619417),3619417,2026-12-03T16:55:03Z,fc0b777d3fe075fe0ecbe39c8f1884114995f0c6e8fbc7b58598015c09d4a034
+7603,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_17 (oldid 4664093),4664093,2026-12-03T16:55:03Z,92d9d0e7a77d4a5e86b171aa417eb678e8607932e3efdc7f62232d537f83ca33
+7604,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone17.shtml,2026-12-03,2026-12-03T16:55:03Z,18357f1e06ca5e366ff4a7026f669564a9f2c27b34776482477e77adeb9ffbae
+7605,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_17 (oldid 3619250),3619250,2026-12-03T16:55:03Z,935a968b62b1fb1582512900f92a85790e0ba104d9659d2474156f17028aff14
+7606,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_18 (oldid 4664292),4664292,2026-12-03T16:55:03Z,f94ccfb87789396ef6fb314516489deb81f2e175e28cb9455e2f5bfbe79d51af
+7607,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone18.shtml,2026-12-03,2026-12-03T16:55:03Z,03bf9536b90f2e3d27656a842c4827e8989fe8f0203da0341fef870287265f88
+7608,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_19 (oldid 4664386),4664386,2026-12-03T16:55:03Z,b01e40a29ce7efc33b0aa12b887c0e0176155b765a99c463cc7117267910f308
+7609,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone19.shtml,2026-12-03,2026-12-03T16:55:03Z,94263dd664f88b954322814e18d689797b86e0f300dd26e41c592f80a25cc21f
+7610,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_19 (oldid 3619587),3619587,2026-12-03T16:55:03Z,7828ba87bd164d903442cb38c13f4603fa567eea9f52767f454452b4583b3bae
+7611,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_2 (oldid 4664090),4664090,2026-12-03T16:55:03Z,a617a5c23917008f6393ac1ff7f6369e25ba69a3a599fc82db1262bc0559335e
+7612,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone2.shtml,2026-12-03,2026-12-03T16:55:03Z,57158a07d8e5e7b5a15e0220b4c7493748c346f294bc93bc8efda91f3766561d
+7613,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_2 (oldid 3624322),3624322,2026-12-03T16:55:03Z,112560db8ca4929bbff31d5b679404ca2ff0ae4fa1f1a6057f046a620aa6748e
+7614,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_20 (oldid 4664393),4664393,2026-12-03T16:55:03Z,ae5f078ed461069f9633b458717ad87260abfa4022fdeaea6980e7925c66da5b
+7615,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone20.shtml,2026-12-03,2026-12-03T16:55:03Z,e165a0a66b1b6a1cb4ef3dbaacf7965b23b7ba95cbc903f6f001c98d2088de4a
+7616,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_20 (oldid 3619255),3619255,2026-12-03T16:55:03Z,4746a2a8380cf4b4fb4f5b20b6444cc32cad622558a58623b4423e6d4e839f9d
+7617,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_3 (oldid 4664317),4664317,2026-12-03T16:55:03Z,1406ef046c3bf766f05ba6b7924f6f67536a41889c8d2e9c3561511a2e1e8974
+7618,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone3.shtml,2026-12-03,2026-12-03T16:55:03Z,130198e8907776650c60cce629580efdcf5c94774e6c21be2a2890ec523a7f52
+7619,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_3 (oldid 3619432),3619432,2026-12-03T16:55:03Z,31d445fc143ec6bb6ec51a0772d6e8d04bed6d142da9fd0aa1dbcee164088377
+7620,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_4 (oldid 4664318),4664318,2026-12-03T16:55:03Z,1f04fae18ea78a21c33941d739512746efaf12f69b8494a09a759a1aa0112be4
+7621,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone4.shtml,2026-12-03,2026-12-03T16:55:03Z,e286448e870679cc768dc5b4b05e03ea8c55f3cc3663ef236cea33659468a4fe
+7622,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_4 (oldid 3621266),3621266,2026-12-03T16:55:03Z,21014a5e062c6444f33177e7cf172be0cc3f52f575c92c2f36de734fc5c120b6
+7623,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_5 (oldid 4664128),4664128,2026-12-03T16:55:03Z,c094069cc83c3d76ad368d2f0550863225f92e4eedeb2f3bcefa7b31db6f1751
+7624,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone5.shtml,2026-12-03,2026-12-03T16:55:03Z,a1432a251663c82f51bdd1b74ffee81f9c6d111d574f52c4fd1a1f628e3efedb
+7625,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_5 (oldid 3624335),3624335,2026-12-03T16:55:03Z,b4d58f0d3a040c6e3617e4523512282974f6d83c018627e712af19d6a1695885
+7626,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_6 (oldid 4664383),4664383,2026-12-03T16:55:03Z,2ef33de4610f005272e4afb80b9ce3eabb12f6fa95a04bb4b39649987b1886a2
+7627,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone6.shtml,2026-12-03,2026-12-03T16:55:03Z,9696e7da0d28d4b480e2eb641cfd5ee05c33cff2366f37caa1bf2d9c6ab948bc
+7628,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_6 (oldid 3619582),3619582,2026-12-03T16:55:03Z,350494127a78e428c588b896af89276d239c125935654a665ee6182893ede45a
+7629,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_7 (oldid 4664289),4664289,2026-12-03T16:55:03Z,199e2b1cb16c50fd74a4f590b5c36242da759deaa7763e8910a4d1a093e71f03
+7630,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone7.shtml,2026-12-03,2026-12-03T16:55:03Z,e856a162464b70f61b669477798700f2e280fb6feeb1fd00a613454b7d0e9d7d
+7631,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_7 (oldid 3619532),3619532,2026-12-03T16:55:03Z,fa8b4643e11a98868aeab2f662718cc71f375e33d436f3cabc2f60cb05604ac6
+7632,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_8 (oldid 4664384),4664384,2026-12-03T16:55:03Z,386dfde934db14b7aa8c00ccc9d5b0d665813730d926ee8f9dfe99cca598f98e
+7633,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone8.shtml,2026-12-03,2026-12-03T16:55:03Z,2c2e9262bae4a9a61562820004b58a34778818e10728a194c18f4c80f9f1b719
+7634,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_8 (oldid 3619583),3619583,2026-12-03T16:55:03Z,0a4cdec9e385b97061e48415914c38e226c669f3ff2dbcb09d2d58dbf73b37c0
+7635,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_9 (oldid 4664290),4664290,2026-12-03T16:55:03Z,a0ff015e8a31ea9ff4e951005f285b3deef09936ddf6e79e656244d33d631c14
+7636,serebii,https://www.serebii.net/pokearth/lumiosecity/wildzone9.shtml,2026-12-03,2026-12-03T16:55:03Z,c5615191ac3e125a68d1fb4992d772cb8a3d025a13eb7297dcaaf5d67f426c90
+7637,pokepedia,https://www.pokepedia.fr/Zone_sauvage_n%C2%B0_9 (oldid 3626496),3626496,2026-12-03T16:55:03Z,27418dad3abc69979adff4ecd9239b60f26cedc32823be49e53e45c526947c5a
+7638,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wistful_Fields (oldid 4664561),4664561,2026-12-03T16:55:03Z,572193958517f2c925d35a17e205c0e8e0ef5c8d93a571bb5f74d76674ee004f
+7639,serebii,https://www.serebii.net/pokearth/kitakami/wistfulfields.shtml,2026-12-03,2026-12-03T16:55:03Z,7a29b8c633851a5eb6ef4f319fbf2bcaaaca407c551673cc978cc3db1c9e6b65
+7640,pokepedia,https://www.pokepedia.fr/Plaine_des_Glycines (oldid 3170560),3170560,2026-12-03T16:55:03Z,3d44447db6de8001a20c9895ae7ebb1cba6becc17ddf532c69eec3dcc16789be
