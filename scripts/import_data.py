@@ -739,7 +739,7 @@ for aid, slug, gen in ab_rows:
 out["external_id"] = (["entity_type", "entity_id", "system", "value"], ext)
 
 # ----------------------------------------------------------------------------- later phases (same namespace, same rules)
-PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c,5a,5b,5c,5d,5e,5c2,6a").split(",") if p]
+PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c,5a,5b,5c,5d,5e,5c2,6a,6b").split(",") if p]
 for _ph in PHASES:
     exec(compile(open(ROOT / f"scripts/phases/phase{_ph}.py", encoding="utf-8").read(), f"phase{_ph}.py", "exec"), globals())
 PHASE_LABEL = os.environ.get("PHASE_LABEL", "Phase " + (PHASES[-1] if PHASES else "1"))

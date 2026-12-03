@@ -1,6 +1,6 @@
 """Phase 6 (maps, links only): resolve and check the page of each location on Bulbapedia, Serebii Pokéarth and Poképédia.
 
-  python3 scripts/fetch/fetch_location_links.py 6a      -> cache/maps/links_6a.json
+  python3 scripts/fetch/fetch_location_links.py 6a|6b   -> cache/maps/links_<lot>.json
   python3 scripts/fetch/fetch_location_links.py 6a --recheck-serebii   (Pokéarth pages only, existing cache)
 
 For each location of the lot (official English / French names already in the base, region_id):
@@ -17,7 +17,8 @@ from common import CACHE, read_csv, sha256_text
 
 UA = "pokedata-linkcheck/1.0 (+https://github.com/SIGjoueA/pokedata ; non-commercial fan database ; stores links only, no page content)"
 DELAY = 1.0
-LOTS = {"6a": ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss"]}
+LOTS = {"6a": ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss"],
+        "6b": ["bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe"]}
 REGION = {"kanto": "Kanto", "johto": "Johto", "hoenn": "Hoenn", "sinnoh": "Sinnoh", "unova": "Unova", "kalos": "Kalos", "alola": "Alola",
           "galar": "Galar", "hisui": "Hisui", "paldea": "Paldea"}
 API = {"bulbapedia": "https://bulbapedia.bulbagarden.net/w/api.php", "pokepedia": "https://www.pokepedia.fr/api.php"}
@@ -63,10 +64,13 @@ def norm(s):
 def variants(name):
     """Official name and its plain forms: '(RS)', '(exterior)' suffixes and ' / ' alternatives removed."""
     out = []
-    for v in [name, re.sub(r"\s*\([^()]*\)\s*$", "", name or ""), (name or "").split(" / ")[0], re.sub(r"\s*\([^()]*\)\s*", " ", (name or "").split(" / ")[0]).strip()]:
+    for v in [name, re.sub(r"\s*\([^()]*\)\s*$", "", name or ""), re.split(r"\s*/\s*", name or "")[0], re.sub(r"\s*\([^()]*\)\s*", " ", re.split(r"\s*/\s*", name or "")[0]).strip()]:
         v = (v or "").strip()
         if v and v not in out:
             out.append(v)
+    for v in list(out):   # typographic apostrophe (Hau’oli, Kala’e) -> the straight one used by the wikis and Serebii
+        if "’" in v and v.replace("’", "'") not in out:
+            out.append(v.replace("’", "'"))
     for v in list(out):   # Gen 1-4 spelling in capitals ('SLOWPOKE Well', 'Puits RAMOLOSS') -> 'Slowpoke Well', 'Puits Ramoloss'
         c = re.sub(r"\b([A-ZÀ-Ý])([A-ZÀ-Ý]{3,})\b", lambda m: m.group(1) + m.group(2).lower(), v)
         if c not in out:
@@ -153,9 +157,15 @@ def serebii_check(s):
     m = re.search(r"<title>([^<]*)</title>", body.decode("utf-8", "replace"), re.I)
     raw = (m.group(1) if m else "").strip()
     tparts = [x.strip() for x in raw.split(" - ")]
+    if len(tparts) >= 3 and "serebii" in tparts[-1].lower():      # generations 5+ : '<Location> - <Region> - Serebii.net Pokéarth'
+        name, region = " - ".join(tparts[:-2]), tparts[-2]
+    elif len(tparts) >= 3:                                        # generations 1-4 : 'Pokéarth - <Region> - <Location>'
+        name, region = " - ".join(tparts[2:]), tparts[1]
+    else:
+        name, region = None, None
     s.update(url=url, status=st, final_url=final,
              redirected=urllib.parse.unquote(final).rstrip("/") != urllib.parse.unquote(url).rstrip("/"),
-             title=tparts[-1] if len(tparts) >= 2 else None, title_region=tparts[1] if len(tparts) >= 3 else None,
+             title=name, title_region=region,
              checked_at=now(), revision=None, sha=sha256_text(f"{url}|{st}|{raw}"))
 
 
@@ -174,12 +184,20 @@ def main():
     out_path = CACHE / "maps" / f"links_{lot}.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     old = json.loads(out_path.read_text("utf-8")) if out_path.exists() and not refresh else {}
-    loc_ids = sorted({r["location_id"] for r in read_csv("location_game") if r["game_id"] in games})
+    loc_ids = {r["location_id"] for r in read_csv("location_game") if r["game_id"] in games}
+    for other in sorted((CACHE / "maps").glob("links_*.json")):   # a location is checked once, in the first lot where it appears
+        if other.name != out_path.name:
+            loc_ids -= set(json.loads(other.read_text("utf-8"))["locations"])
+    loc_ids = sorted(loc_ids)
     region = {r["id"]: r["region_id"] for r in read_csv("location")}
     names = {}
     for r in read_csv("translation"):
         if r["entity_type"] == "location" and r["field"] == "name" and not r.get("game_id") and r["language_id"] in ("en", "fr"):
             names[(r["entity_id"], r["language_id"])] = r["text"]
+    for l in loc_ids:   # a few locations have no official name in the base: Bulbapedia-style title from the identifier
+        if not names.get((l, "en")):
+            rg = region.get(l) or ""
+            names[(l, "en")] = " ".join(w.capitalize() for w in re.sub(rf"^{rg}-", "", l.split("--")[0]).split("-"))
     todo = [l for l in loc_ids if l not in old.get("locations", {})]
     print(lot, len(loc_ids), "locations,", len(todo), "to check", file=sys.stderr)
     locs = {l: {"region": region.get(l), "en": names.get((l, "en")), "fr": names.get((l, "fr"))} for l in todo}
