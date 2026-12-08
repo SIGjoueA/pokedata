@@ -903,7 +903,7 @@ def main():
     for r in q("SELECT row_key, note FROM discrepancy WHERE table_name='location_link' AND rule='open'"):
         k_ = json.loads(r["row_key"])
         if len(k_) == 3 and k_[0] == "location":
-            map_open[k_[1]].append({"source_id": k_[2], "note": r["note"]})
+            map_open[k_[1]].append({"source_id": k_[2], "note": r["note"]})   # filtered per game below (serebii-interactive[-game])
     # lot 6e: reference maps (game_map) and positions (map_position) -> "maps" and per-location "positions"
     maps_by_game = collections.defaultdict(list)
     for r in q("SELECT * FROM game_map ORDER BY id"):
@@ -922,7 +922,8 @@ def main():
             continue
         locs_ = [{"location_id": l, "links": [x for x in links_by_loc.get(l, []) if x.get("game_id") in (None, g)],
                   **({"positions": pos_by_loc[(g, l)]} if pos_by_loc.get((g, l)) else {}),
-                  **({"unresolved": map_open[l]} if map_open.get(l) else {})} for l in lids]
+                  **({"unresolved": [u for u in map_open[l] if not u["source_id"].startswith("serebii-interactive") or u["source_id"] == ("serebii-interactive" if g == "rb" else f"serebii-interactive-{g}")]}
+                     if [u for u in map_open.get(l, []) if not u["source_id"].startswith("serebii-interactive") or u["source_id"] == ("serebii-interactive" if g == "rb" else f"serebii-interactive-{g}")] else {})} for l in lids]
         nl = sum(len(x["links"]) for x in locs_)
         npos = sum(len(x.get("positions", [])) for x in locs_)
         write(f"map/{g}.json", {"game_id": g, "note": "liens vérifiés vers les pages des lieux (Bulbapedia, Serebii Pokéarth, Poképédia) : HTTP 200 sans redirection, "
