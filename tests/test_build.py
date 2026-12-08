@@ -348,10 +348,10 @@ class Api(unittest.TestCase):
         db = sqlite3.connect(BUILD / "pokedata.sqlite")
         q = lambda s_, *a: db.execute(s_, a).fetchall()
         n = q("SELECT category, COUNT(*) FROM form WHERE introduced_game_id='go' GROUP BY 1")
-        self.assertEqual(dict(n), {"go-costume": 111, "event": 3})
+        self.assertEqual(dict(n), {"go-costume": 115, "event": 3})   # 111 in lot 4c + 4 Winter 2026 costumes (lot 4d)
         self.assertEqual(q("SELECT COUNT(*) FROM form_game WHERE form_id IN (SELECT id FROM form WHERE introduced_game_id='go')")[0][0], 0)
-        self.assertEqual(q("SELECT COUNT(*) FROM go_costume")[0][0], 111)
-        self.assertEqual(q("SELECT COUNT(*) FROM go_pokemon WHERE form_id IN (SELECT id FROM form WHERE introduced_game_id='go')")[0][0], 114)
+        self.assertEqual(q("SELECT COUNT(*) FROM go_costume")[0][0], 115)
+        self.assertEqual(q("SELECT COUNT(*) FROM go_pokemon WHERE form_id IN (SELECT id FROM form WHERE introduced_game_id='go')")[0][0], 118)
         self.assertEqual(q("SELECT base_atk, base_def, base_sta FROM go_pokemon WHERE form_id='150-armored' AND valid_to IS NULL")[0],
                          (182, 278, 214))
         self.assertEqual(q("SELECT purify_stardust, purify_candy FROM go_pokemon WHERE form_id='249-apex' AND valid_to IS NULL")[0],
@@ -371,8 +371,8 @@ class Api(unittest.TestCase):
         v = q("SELECT COUNT(*) FROM verification WHERE table_name='form' AND row_key LIKE '%-apex%' AND status IN ('game-data','majority','unanimous','manual')")[0][0]
         self.assertTrue(v >= 2, v)
         cos = json.loads((API / "go" / "costumes.json").read_text("utf-8"))
-        self.assertEqual(cos["counts"]["forms"], 114)
-        self.assertEqual(cos["counts"]["costumes"], 111)
+        self.assertEqual(cos["counts"]["forms"], 118)
+        self.assertEqual(cos["counts"]["costumes"], 115)
         self.assertIn("249-apex", {f["form_id"] for f in cos["forms"]})
         pkm = json.loads((API / "go" / "pokemon.json").read_text("utf-8"))
         ids = {o["form_id"] for o in pkm}
@@ -1135,3 +1135,43 @@ class Phase6dLinks(unittest.TestCase):
         mi = json.loads((API / "map" / "index.json").read_text("utf-8"))
         self.assertEqual(len(mi["games"]), 27)
         self.assertEqual([g["game_id"] for g in mi["games"]][-5:], self.GAMES)
+
+
+class Phase4dGoDelta(unittest.TestCase):
+    """Phase 4, lot 4d: GO delta from the 2026-12-08 GAME_MASTER photo (schema 1.7.0 unchanged)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_rows(self):
+        # Pyukumuku: Soak (power 6 / energy 18 PvE, power 6 / energy +8 PvP, from lot 4a) and its new place in the quick moves
+        self.assertEqual(self.q("SELECT pve_power, pve_energy, pvp_power, pvp_energy FROM go_move_stats WHERE go_move_id='SOAK_FAST' AND valid_to IS NULL"), [(6, 18, 6, 8)])
+        self.assertEqual(self.q("SELECT status, valid_from FROM go_learnset WHERE form_id='771' AND go_move_id='SOAK_FAST'"), [("normal", "2026-12-08")])
+        # Mega Slowbro: exclusive move, Mega row re-dated, the old one closed
+        self.assertEqual(self.q("SELECT type_id, pve_power, pve_energy, pvp_power FROM go_move_stats WHERE go_move_id='TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO'"), [("water", 160, -100, None)])
+        self.assertEqual(self.q("SELECT valid_from, valid_to, json_extract(extra,'$.mega_move') FROM go_pokemon WHERE form_id='80-mega' ORDER BY valid_from"),
+                         [("2026-11-30", "2026-12-07", None), ("2026-12-08", None, "TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO")])
+        # Mega Clefable: 160 -> 192, history kept
+        self.assertEqual(self.q("SELECT valid_from, valid_to, pve_power FROM go_move_stats WHERE go_move_id='TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE' ORDER BY valid_from"),
+                         [("2026-11-30", "2026-12-07", 160), ("2026-12-08", None, 192)])
+        # Winter 2026 costumes: GAME_MASTER rows, no date / shiny flag, an open discrepancy each
+        fids = ["114-winter202601", "194-paldeawinter202601", "465-winter202601", "980-winter202601"]
+        for f in fids:
+            self.assertEqual(self.q("SELECT category FROM form WHERE id=?", f), [("go-costume",)])
+            self.assertEqual(self.q("SELECT first_seen, shiny FROM go_costume WHERE form_id=?", f), [(None, None)])
+            self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE form_id=?", f), [(0,)])
+            self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='go_costume' AND rule='open' AND row_key=json_array(?)", f), [(1,)])
+        self.assertEqual(self.q("SELECT base_atk, base_def, base_sta FROM go_pokemon WHERE form_id='980-winter202601'"), [(127, 151, 277)])
+        # every closed row still has its verification, and nothing Alola Circuit leaked in
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move WHERE id LIKE 'MULTI_ATTACK%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM form WHERE slug LIKE '%gotour-2027%' OR id LIKE '%gotour2027%'"), [(0,)])
+        self.assertEqual(self.q("SELECT value FROM go_setting WHERE key='gm.delta_date'"), [('"2026-12-08"',)])
+
+    def test_api(self):
+        p = json.loads((API / "pokemon" / "771" / "go.json").read_text("utf-8"))["forms"]["771"]
+        self.assertIn("SOAK_FAST", [m["id"] for m in p["moves"]["fast"]])
+        self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.1")
