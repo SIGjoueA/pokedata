@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.7.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.8.0")
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -409,7 +409,7 @@ class Battle(unittest.TestCase):
         return json.loads(r[0][0]) if r else None
 
     def test_schema_1_5_tables(self):
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.7.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.8.0")
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are filled by lot 5e (see Phase5eEffects)
@@ -908,7 +908,7 @@ class Phase5cRaids(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7", "raid_dens"):
             self.assertIn(k, ep)
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.7.0")
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.8.0")
 
 class Phase5c2Dens(unittest.TestCase):
     """Phase 5, lot 5c-2: Sword/Shield Dynamax dens, Max Lair and crystals (schema 1.6.0)."""
@@ -970,7 +970,7 @@ class Phase5c2Dens(unittest.TestCase):
         self.assertEqual(len(bosses["bosses"]), 930)
         self.assertTrue(all(b["kind"] == "tera-raid" for b in bosses["bosses"]))
         ep = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(ep["schema_version"], "1.7.0")
+        self.assertEqual(ep["schema_version"], "1.8.0")
         self.assertGreaterEqual(ep["data_version"], "2026.12.02.8")
         self.assertTrue(ep["endpoints"]["raid_dens"].endswith("raid/dens.json"))
 
@@ -1019,7 +1019,7 @@ class Phase6aLinks(unittest.TestCase):
 
     def test_api(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["schema_version"], "1.7.0")
+        self.assertEqual(idx["schema_version"], "1.8.0")
         self.assertGreaterEqual(idx["data_version"], "2026.12.03.1")
         self.assertTrue(idx["endpoints"]["map_index"].endswith("map/index.json"))
         self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
@@ -1209,10 +1209,12 @@ class Phase6ePilotRb(unittest.TestCase):
         pal = next(x for x in m["locations"] if x["location_id"] == "pallet-town")
         self.assertEqual(pal["positions"], [{"map_id": "pokered-rb-kanto-town-map", "area_id": "pallet-town", "x": 2.0, "y": 11.0}])
         self.assertIn("interactive", [l["kind"] for l in pal["links"]])
-        y = json.loads((API / "map" / "y.json").read_text("utf-8"))   # rb-only links and open items stay out of Yellow
+        y = json.loads((API / "map" / "y.json").read_text("utf-8"))   # lot 6e-3: Yellow has its own interactive links (game_id 'y'); rb's stay out
         self.assertEqual([x["id"] for x in y["maps"]], ["pokeyellow-y-kanto-town-map"])
-        self.assertFalse([l for x in y["locations"] for l in x["links"] if l["kind"] != "page"])
-        self.assertFalse([u for x in y["locations"] for u in x.get("unresolved", []) if u["source_id"].startswith("serebii-interactive")])
+        yl = [l for x in y["locations"] for l in x["links"] if l["kind"] != "page"]
+        self.assertEqual(len(yl), 38)
+        self.assertEqual({l["game_id"] for l in yl}, {"y"})
+        self.assertEqual({u["source_id"] for x in y["locations"] for u in x.get("unresolved", []) if u["source_id"].startswith("serebii-interactive")}, {"serebii-interactive-y"})
         mi = {g["game_id"]: g for g in json.loads((API / "map" / "index.json").read_text("utf-8"))["games"]}
         self.assertEqual((mi["rb"]["maps"], mi["rb"]["positions"]), (1, 42))
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.2")
@@ -1220,7 +1222,7 @@ class Phase6ePilotRb(unittest.TestCase):
 
 class Phase6e2RegionMaps(unittest.TestCase):
     """Phase 6, lot 6e-2: Yellow, Gold/Silver, Crystal, Ruby/Sapphire, Emerald, FireRed/LeafGreen (pret disassemblies, schema 1.7.0)."""
-    EXPECT = {"y": (1, 42, 0), "gs": (2, 82, 75), "c": (2, 82, 0), "rs": (1, 67, 46), "e": (1, 73, 0), "frlg": (4, 72, 65)}   # maps, positions, interactive links
+    EXPECT = {"y": (1, 42, 38), "gs": (2, 82, 75), "c": (2, 82, 76), "rs": (1, 67, 46), "e": (1, 73, 47), "frlg": (4, 72, 65)}   # maps, positions, interactive links
 
     def setUp(self):
         self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
@@ -1270,3 +1272,42 @@ class Phase6e2RegionMaps(unittest.TestCase):
         self.assertEqual({g: (mi[g]["maps"], mi[g]["positions"]) for g in self.EXPECT}, {g: (v[0], v[1]) for g, v in self.EXPECT.items()})
         self.assertNotIn("maps", json.loads((API / "map" / "hgss.json").read_text("utf-8")))
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.3")
+
+
+class LocationLinkUnique180(unittest.TestCase):
+    """Schema 1.8.0 (migration 0009): game_id in the uniqueness of location_link; NULL and '' are the same « no game »."""
+
+    def _db(self):
+        d = sqlite3.connect(":memory:")
+        for p in sorted((ROOT / "db" / "migrations").glob("*.sql")):
+            d.executescript(p.read_text("utf-8"))
+        d.execute("PRAGMA foreign_keys = OFF")
+        return d
+
+    def test_unique_index(self):
+        d = self._db()
+        ins = "INSERT INTO location_link (location_id, source_id, kind, language_id, url, game_id, checked_at) VALUES ('a','serebii','interactive','en','https://x',?, '2026-12-08T00:00:00Z')"
+        d.execute(ins, (None,))
+        for g in ("y", "rb"):
+            d.execute(ins, (g,))          # same link, other games: allowed
+        for g in (None, "", "y"):
+            with self.assertRaises(sqlite3.IntegrityError):
+                d.execute(ins, (g,))      # duplicate of NULL / '' / 'y'
+        d.close()
+
+    def test_rows_preserved(self):
+        db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.assertEqual(db.execute("SELECT COUNT(*) FROM location_link WHERE kind='page' AND game_id IS NULL").fetchone()[0], 2445)
+        self.assertEqual(db.execute("SELECT COUNT(*) FROM (SELECT 1 FROM location_link GROUP BY location_id, source_id, kind, language_id, url, ifnull(game_id,'') HAVING COUNT(*) > 1)").fetchone()[0], 0)
+        db.close()
+
+
+class DiscrepancyStableIds(unittest.TestCase):
+    """Lot 6e-3: discrepancy ids stay stable across imports (chosen_value NULL in memory = '' in the CSV)."""
+
+    def test_ids(self):
+        db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        rows = db.execute("SELECT id, opened_update_id, closed_update_id FROM discrepancy WHERE table_name='availability' AND note LIKE 'breed row%'").fetchall()
+        self.assertEqual(len(rows), 42)
+        self.assertEqual({(o, c) for _, o, c in rows}, {(33, 33)})
+        db.close()
