@@ -6,8 +6,8 @@
 # Repères : y = case de la town map (comme rb) ; gs/c = pixel écran du curseur (arguments de la macro landmark, 160 × 144) ;
 # rs/e/frlg = case de la grille de la carte de région (x, y, largeur, hauteur du JSON ; x, y = case en haut à gauche et `shape`
 # = rectangle en coins de cases quand la zone fait plus d'une case). Aucune image copiée.
-# Lien `interactive` : une seule ligne par URL (la contrainte UNIQUE de location_link n'inclut pas game_id) : le lien est porté
-# par le premier jeu de la génération (rb pour Kanto 1re génération, gs, rs, frlg) ; y, c et e partagent la même page.
+# Lien `interactive` : une ligne par jeu et par URL (schéma 1.8.0, migration 0009 : game_id fait partie de la clé d'unicité,
+# NULL et '' étant la même valeur « aucun jeu »). Lot 6e-3 : y, c et e reçoivent les leurs (mêmes pages que rb, gs, rs).
 import json, re, collections
 
 P6F = {"lot": "6e-2", "games": {}}
@@ -173,15 +173,13 @@ GAMES["frlg"] = sections("frlg", "dis:f_rm.json", {"dis:f_layout_kanto.h": "poke
                                                    "dis:f_layout_sevii_45.h": "pokefirered-frlg-sevii-45-region-map", "dis:f_layout_sevii_67.h": "pokefirered-frlg-sevii-67-region-map"},
                          "pokefirered", "Rouge Feu/Vert Feuille", {"kanto-sea-route-19": "route-19", "kanto-sea-route-20": "route-20", "kanto-sea-route-21": "route-21", "kanto-victory-road-2": "kanto-victory-road",
                                                                    "kanto-safari-zone": "kanto-safari-zone", "ss-anne": "s-s-anne", "trainer-tower-exterior": "trainer-tower", "viapos-chamber": "viapois-chamber"}, _FM)
-# link holder: first game of each Serebii page (UNIQUE key without game_id)
-HOLDER = {"gs": True, "rs": True, "frlg": True}
 SER_URL = {"dis:serebii-johto": "serebii-johto", "dis:serebii-hoenn": "serebii-hoenn", "dis:serebii-kanto2": "serebii-kanto2", "dis:serebii-kanto3": "serebii-kanto3"}
 _SER_RB = _MAN["serebii:pokearth-kanto-1st"]
 _MAN["dis:serebii-kanto1"] = {**_SER_RB, "path": _SER_RB["path"]}
 
 gm_hdr = ["id", "game_id", "source_id", "url", "width_px", "height_px", "coord_system", "retrieved_at", "note"]
 gm_rows, mp_rows, ll_new = list(out["game_map"][1]), list(out["map_position"][1]), []
-_prev_ll = {(r["location_id"], r["source_id"], r["kind"], r["language_id"], r["url"]): int(r["id"]) for r in read_csv("location_link")}
+_prev_ll = {(r["location_id"], r["source_id"], r["kind"], r["language_id"], r["url"], r["game_id"] or ""): int(r["id"]) for r in read_csv("location_link")}
 _next = max([int(r[0]) for r in out["location_link"][1]] + list(_prev_ll.values()) + [0]) + 1
 d_ser, A_ser = {}, {}
 for key in ("dis:serebii-johto", "dis:serebii-hoenn", "dis:serebii-kanto2", "dis:serebii-kanto3", "dis:serebii-kanto1"):
@@ -252,16 +250,16 @@ for g, (maps, P) in GAMES.items():
         p4_record("map_position", row_key(M, lid, areas[0]), row, "game-data", obs,
                   note=None if all(o[3] for o in obs) else "point du jeu hors du rectangle Serebii (dessin différent) : la donnée du jeu fait foi")
         st["per_map"][M] = st["per_map"].get(M, 0) + 1
-        # interactive link (holder games only; area on the Serebii page that points to the location's page)
-        if R_ and HOLDER.get(g):
+        # interactive link, one row per game (area on the Serebii page that points to the location's page)
+        if R_:
             url = SURL[sk]
-            k_ = (lid, "serebii", "interactive", "en", url)
+            k_ = (lid, "serebii", "interactive", "en", url, g)
             lr = [_prev_ll.get(k_), lid, "serebii", "interactive", "en", url, g, "Serebii.net Pokéarth", _MAN[sk]["retrieved_at"]]
             if lr[0] is None: lr[0] = _next; _next += 1
             ll_new.append(lr); st["links"] += 1
             p4_record("location_link", row_key(lr[0]), lr, "majority",
                       [("serebii", d_ser[sk], {"url": url, "status": 200, "area_href": _SEP[lid]}, True), (c["src"], c["d"], {"entry": ent}, True)])
-        elif not R_ and HOLDER.get(g):
+        elif not R_:
             discreps.append(("location_link", row_key("location", lid, f"serebii-interactive-{g}"), "url", canon(None), "open",
                              canon([{"source": "serebii", "document_id": d_ser[sk], "value": {"page": _SEP.get(lid), "map_page": SURL[sk]}}]),
                              "la carte Pokéarth n'a pas de zone vers la page publiée du lieu"))

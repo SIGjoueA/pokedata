@@ -85,7 +85,7 @@ for r in out["location_area"][1]: _areas[r[1]].append(r[0])
 assert all(len(_areas[l]) == 1 for l in pos), [l for l in pos if len(_areas[l]) != 1]
 mp_rows, ll_new, chk = [], [], collections.Counter()
 _ids = [int(r[0]) for r in out["location_link"][1]]
-_prev_ll = {(r["location_id"], r["source_id"], r["kind"], r["language_id"]): int(r["id"]) for r in read_csv("location_link")}
+_prev_ll = {(r["location_id"], r["source_id"], r["kind"], r["language_id"], r["game_id"] or ""): int(r["id"]) for r in read_csv("location_link")}
 _next = max(_ids + list(_prev_ll.values()) + [0]) + 1
 _title = re.search(r"<title>([^<]*)</title>", _h).group(1).strip()
 for lid in sorted(pos):
@@ -101,7 +101,7 @@ for lid in sorted(pos):
         obs.append(("serebii", d_se, {"area": [list(a[:4]) for a in R_], "title": R_[0][4], "projected": [round(px, 1), round(py, 1)], "inside": inside}, inside))
         chk["inside" if inside else "outside"] += 1
         # interactive link: Serebii's map points to the location's Pokéarth page (published in lot 6a) + pokered places it
-        lr = [_prev_ll.get((lid, "serebii", "interactive", "en")), lid, "serebii", "interactive", "en", _S["url"], "rb", _title, _S["retrieved_at"]]
+        lr = [_prev_ll.get((lid, "serebii", "interactive", "en", "rb")), lid, "serebii", "interactive", "en", _S["url"], "rb", _title, _S["retrieved_at"]]
         if lr[0] is None: lr[0] = _next; _next += 1
         ll_new.append(lr)
         p4_record("location_link", row_key(lr[0]), lr, "majority",
@@ -109,7 +109,7 @@ for lid in sorted(pos):
                    ("pokered", d_pr, {"on_town_map": k[1]}, True)])
     else:
         chk["no_area"] += 1
-        discreps.append(("location_link", row_key("location", lid, "serebii-interactive"), "url", canon(None), "open",
+        discreps.append(("location_link", row_key("location", lid, "serebii-interactive-rb"), "url", canon(None), "open",
                          canon([{"source": "serebii", "document_id": d_se, "value": {"page": _se_page.get(lid), "areas": sorted(h for h in SR if h.split(".")[0][:6] == (_se_page.get(lid) or "")[:6])}}]),
                          "la carte Pokéarth n'a pas de zone vers la page publiée du lieu"))
     p4_record("map_position", row_key(MAP_ID, lid, _areas[lid][0]), row, "game-data", obs,

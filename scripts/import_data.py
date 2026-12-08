@@ -12,7 +12,7 @@ import reference as R
 MAN = load_manifest()
 NOW = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 DATA_VERSION = os.environ.get("DATA_VERSION", datetime.date.today().strftime("%Y.%m.%d"))
-SCHEMA_VERSION = "1.7.0"   # 1.7.0 : liens vérifiés vers les pages de lieux, table location_link (migration 0008) ; 1.6.0 : condition structurée des effets de talents et d'objets (migration 0007) ; 1.5.0 : altérations, liens de capacités, effets de talents et d'objets (migration 0006) ; 1.4.0 : tables GO (migration 0005) ; 1.3.0 : statut de disponibilité form-change (migration 0004) ; 1.2.0 : statut de disponibilité npc-trade (migration 0003) ; 1.1.0 : movesets vérifiés par ensemble, provenance découpée par table (migration 0002)
+SCHEMA_VERSION = "1.8.0"   # 1.8.0 : game_id dans la clé d'unicité de location_link (migration 0009) ; 1.7.0 : liens vérifiés vers les pages de lieux, table location_link (migration 0008) ; 1.6.0 : condition structurée des effets de talents et d'objets (migration 0007) ; 1.5.0 : altérations, liens de capacités, effets de talents et d'objets (migration 0006) ; 1.4.0 : tables GO (migration 0005) ; 1.3.0 : statut de disponibilité form-change (migration 0004) ; 1.2.0 : statut de disponibilité npc-trade (migration 0003) ; 1.1.0 : movesets vérifiés par ensemble, provenance découpée par table (migration 0002)
 TIER = {s[0]: s[2] for s in R.SOURCES}
 PK = CACHE / "pokeapi/data/v2/csv"
 DUMP = CACHE / "pkhex-dump"
@@ -800,11 +800,13 @@ for t, rk, col, st, vh, fp in verifs:
         ver_rows.append([t, rk, col, st, vh, fp, NOW, update_id])
 out["verification"] = (["table_name", "row_key", "column_name", "status", "value_sha256", "sources_fingerprint", "verified_at", "update_id"], ver_rows)
 # discrepancies seen before keep the update in which they were opened
-prev_disc = {(r["table_name"], r["row_key"], r["column_name"], r["chosen_value"], r["alternatives"]): r for r in read_csv("discrepancy")}
+# chosen_value NULL in memory is written as '' in the CSV: normalize both sides so an existing row is found again (stable ids)
+_dc = lambda v: None if v in (None, "") else v
+prev_disc = {(r["table_name"], r["row_key"], r["column_name"], _dc(r["chosen_value"]), r["alternatives"]): r for r in read_csv("discrepancy")}
 disc_rows = []
 next_disc = max([int(r["id"]) for r in prev_disc.values()] + [0]) + 1
 for d in sorted(set(discreps)):
-    p = prev_disc.get((d[0], d[1], d[2], d[3], d[5]))
+    p = prev_disc.get((d[0], d[1], d[2], _dc(d[3]), d[5]))
     opened = int(p["opened_update_id"]) if p else update_id
     closed = (int(p["closed_update_id"]) if p and p["closed_update_id"] else update_id) if d[4] != "open" else None
     if p:
