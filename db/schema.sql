@@ -1,5 +1,5 @@
 -- =============================================================================
--- pokedata : schéma SQLite v1 (1.7.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026)
+-- pokedata : schéma SQLite v1 (1.7.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026, 1.8.0 le 08/12/2026)
 -- =============================================================================
 -- Projet de fans non officiel. Pokémon et tous les noms, textes et données de
 -- jeu associés © Nintendo, Creatures Inc., GAME FREAK inc. et The Pokémon
@@ -905,9 +905,11 @@ CREATE TABLE location_link (
   url          TEXT NOT NULL CHECK (url LIKE 'https://%'),
   game_id      TEXT REFERENCES game(id),
   title        TEXT,
-  checked_at   TEXT NOT NULL CHECK (checked_at GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]T*'),
-  UNIQUE (location_id, source_id, kind, language_id, url)
+  checked_at   TEXT NOT NULL CHECK (checked_at GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]T*')
 ) STRICT;
+-- 1.8.0 (migration 0009) : unicité élargie à game_id ; ifnull(game_id, '') traite NULL et '' comme « aucun jeu »
+-- (dans une contrainte UNIQUE, deux NULL sont distincts).
+CREATE UNIQUE INDEX location_link_unique ON location_link (location_id, source_id, kind, language_id, url, ifnull(game_id, ''));
 CREATE INDEX location_link_location ON location_link(location_id);
 CREATE INDEX location_link_game ON location_link(game_id);
 
