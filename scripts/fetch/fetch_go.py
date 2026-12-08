@@ -33,6 +33,20 @@ def gm(m):
         print(key, sha[:8], stamp, len(body))
 
 
+def gm_delta(m, tag="delta"):
+    """Second GAME_MASTER photo (alexelgt mirror only), kept beside the lot 4a photo: cache/go/gm-alexelgt-<tag>.json, manifest key
+    go-gm:alexelgt:<tag> (lot 4d: only the rows that change are re-dated)."""
+    repo, path, ts = GM["alexelgt"]
+    sha = json.loads(http_get(f"https://api.github.com/repos/{repo}/commits?per_page=1&path={path}"))[0]["sha"]
+    body = http_get(f"https://raw.githubusercontent.com/{repo}/{sha}/{path}")
+    t = http_get(f"https://raw.githubusercontent.com/{repo}/{sha}/{ts}").decode().strip()
+    stamp = int(json.loads(t)["uploadTime"]) if t.startswith("{") else int(t)
+    fn = GO / f"gm-alexelgt-{tag}.json"; fn.write_bytes(body)
+    m[f"go-gm:alexelgt:{tag}"] = {"source_id": "go-gm", "revision": sha, "retrieved_at": NOW, "path": str(fn.relative_to(ROOT)),
+                                  "url": f"https://github.com/{repo}/blob/{sha}/{path}", "sha256": sha256_bytes(body), "timestamp_ms": stamp}
+    print("alexelgt", tag, sha[:8], stamp, len(body))
+
+
 def mw(api, titles, size):
     out = {}
     for i in range(0, len(titles), size):
@@ -198,6 +212,7 @@ if __name__ == "__main__":
     m = load_manifest()
     steps = sys.argv[1:] or ["gm", "wikis"]
     if "gm" in steps: gm(m); save_manifest(m)
+    if "gmdelta" in steps: gm_delta(m); save_manifest(m)
     if "wikis" in steps: wikis(m)
     if "go4b" in steps: go4b(m)
     if "go4b2" in steps: go4b2(m)
