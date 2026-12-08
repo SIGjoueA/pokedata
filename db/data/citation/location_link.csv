@@ -7884,3 +7884,246 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 723565,location_link,[2829],*,7651,"{""area_href"":""/pokearth/hoenn/sootopoliscity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/hoenn/""}",1
 723566,location_link,[2830],*,7648,"{""entry"":""MAPSEC_SOUTHERN_ISLAND""}",1
 723567,location_link,[2830],*,7651,"{""area_href"":""/pokearth/hoenn/southernisland.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/hoenn/""}",1
+723572,location_link,[2831],*,7654,"{""area_href"":""/pokearth/sinnoh/lakeacuity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723573,location_link,[2831],*,7656,"{""entry"":""landmark acuity_cavern""}",1
+723574,location_link,[2832],*,7654,"{""area_href"":""/pokearth/sinnoh/acuitylakefront.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723575,location_link,[2832],*,7656,"{""entry"":""area acuity_lakefront""}",1
+723576,location_link,[2833],*,7654,"{""area_href"":""/pokearth/sinnoh/canalavecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723577,location_link,[2833],*,7656,"{""entry"":""area canalave_city""}",1
+723578,location_link,[2834],*,7654,"{""area_href"":""/pokearth/sinnoh/celestictown.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723579,location_link,[2834],*,7656,"{""entry"":""area celestic_town""}",1
+723580,location_link,[2835],*,7654,"{""area_href"":""/pokearth/sinnoh/eternacity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723581,location_link,[2835],*,7656,"{""entry"":""area eternia_city (cases non contiguës : première case ; cases [[9, 16], [9, 17], [10, 16]])""}",1
+723582,location_link,[2836],*,7654,"{""area_href"":""/pokearth/sinnoh/eternaforest.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723583,location_link,[2836],*,7656,"{""entry"":""area eterna_forest""}",1
+723584,location_link,[2837],*,7654,"{""area_href"":""/pokearth/sinnoh/flowerparadise.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723585,location_link,[2837],*,7656,"{""entry"":""area flower_paradise""}",1
+723586,location_link,[2838],*,7654,"{""area_href"":""/pokearth/sinnoh/fuegoironworks.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723587,location_link,[2838],*,7656,"{""entry"":""area fuego_ironworks; landmark fuego_ironworks""}",1
+723588,location_link,[2839],*,7654,"{""area_href"":""/pokearth/sinnoh/hearthomecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723589,location_link,[2839],*,7656,"{""entry"":""area hearthome_city""}",1
+723590,location_link,[2840],*,7654,"{""area_href"":""/pokearth/sinnoh/ironisland.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723591,location_link,[2840],*,7656,"{""entry"":""area iron_island; landmark iron_island""}",1
+723592,location_link,[2841],*,7654,"{""area_href"":""/pokearth/sinnoh/lakeverity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723593,location_link,[2841],*,7656,"{""entry"":""area verity_lakefront""}",1
+723594,location_link,[2842],*,7654,"{""area_href"":""/pokearth/sinnoh/newmoonisland.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723595,location_link,[2842],*,7656,"{""entry"":""area newmoon_island""}",1
+723596,location_link,[2843],*,7654,"{""area_href"":""/pokearth/sinnoh/oreburghcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723597,location_link,[2843],*,7656,"{""entry"":""area oreburgh_city (cases non contiguës : première case ; cases [[8, 23], [9, 23], [9, 24]])""}",1
+723598,location_link,[2844],*,7654,"{""area_href"":""/pokearth/sinnoh/resortarea.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723599,location_link,[2844],*,7656,"{""entry"":""area resort_area""}",1
+723600,location_link,[2845],*,7654,"{""area_href"":""/pokearth/sinnoh/pokemonleague.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723601,location_link,[2845],*,7656,"{""entry"":""area pokemon_league; landmark pokemon_league""}",1
+723602,location_link,[2846],*,7654,"{""area_href"":""/pokearth/sinnoh/route201.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723603,location_link,[2846],*,7656,"{""entry"":""area route_201""}",1
+723604,location_link,[2847],*,7654,"{""area_href"":""/pokearth/sinnoh/route202.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723605,location_link,[2847],*,7656,"{""entry"":""area route_202""}",1
+723606,location_link,[2848],*,7654,"{""area_href"":""/pokearth/sinnoh/route203.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723607,location_link,[2848],*,7656,"{""entry"":""area route_203""}",1
+723608,location_link,[2849],*,7654,"{""area_href"":""/pokearth/sinnoh/route204.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723609,location_link,[2849],*,7656,"{""entry"":""area route_204""}",1
+723610,location_link,[2850],*,7654,"{""area_href"":""/pokearth/sinnoh/route205.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723611,location_link,[2850],*,7656,"{""entry"":""area route_205_north; area route_205_south (cases non contiguës : première case ; cases [[6, 18], [6, 19], [6, 20], [8, 16]])""}",1
+723612,location_link,[2851],*,7654,"{""area_href"":""/pokearth/sinnoh/route206.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723613,location_link,[2851],*,7656,"{""entry"":""area route_206""}",1
+723614,location_link,[2852],*,7654,"{""area_href"":""/pokearth/sinnoh/route207.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723615,location_link,[2852],*,7656,"{""entry"":""area route_207""}",1
+723616,location_link,[2853],*,7654,"{""area_href"":""/pokearth/sinnoh/route208.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723617,location_link,[2853],*,7656,"{""entry"":""area route_208""}",1
+723618,location_link,[2854],*,7654,"{""area_href"":""/pokearth/sinnoh/route209.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723619,location_link,[2854],*,7656,"{""entry"":""area route_209 (cases non contiguës : première case ; cases [[16, 22], [17, 21], [17, 22]])""}",1
+723620,location_link,[2855],*,7654,"{""area_href"":""/pokearth/sinnoh/route210.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723621,location_link,[2855],*,7656,"{""entry"":""area route_210_north; area route_210_south (cases non contiguës : première case ; cases [[15, 16], [16, 16], [17, 16], [17, 17], [17, 18], [17, 19]])""}",1
+723622,location_link,[2856],*,7654,"{""area_href"":""/pokearth/sinnoh/route211.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723623,location_link,[2856],*,7656,"{""entry"":""area route_211 (cases non contiguës : première case ; cases [[11, 16], [13, 16]])""}",1
+723624,location_link,[2857],*,7654,"{""area_href"":""/pokearth/sinnoh/route212.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723625,location_link,[2857],*,7656,"{""entry"":""area route_212_north; area route_212_south (cases non contiguës : première case ; cases [[14, 23], [14, 24], [14, 25], [14, 26], [15, 26], [16, 26], [17, 26]])""}",1
+723626,location_link,[2858],*,7654,"{""area_href"":""/pokearth/sinnoh/route213.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723627,location_link,[2858],*,7656,"{""entry"":""area route_213""}",1
+723628,location_link,[2859],*,7654,"{""area_href"":""/pokearth/sinnoh/route214.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723629,location_link,[2859],*,7656,"{""entry"":""area route_214""}",1
+723630,location_link,[2860],*,7654,"{""area_href"":""/pokearth/sinnoh/route215.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723631,location_link,[2860],*,7656,"{""entry"":""area route_215""}",1
+723632,location_link,[2861],*,7654,"{""area_href"":""/pokearth/sinnoh/route216.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723633,location_link,[2861],*,7656,"{""entry"":""area route_216""}",1
+723634,location_link,[2862],*,7654,"{""area_href"":""/pokearth/sinnoh/route217.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723635,location_link,[2862],*,7656,"{""entry"":""area route_217""}",1
+723636,location_link,[2863],*,7654,"{""area_href"":""/pokearth/sinnoh/route218.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723637,location_link,[2863],*,7656,"{""entry"":""area route_218""}",1
+723638,location_link,[2864],*,7654,"{""area_href"":""/pokearth/sinnoh/route219.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723639,location_link,[2864],*,7656,"{""entry"":""area route_219""}",1
+723640,location_link,[2865],*,7654,"{""area_href"":""/pokearth/sinnoh/route221.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723641,location_link,[2865],*,7656,"{""entry"":""area route_221""}",1
+723642,location_link,[2866],*,7654,"{""area_href"":""/pokearth/sinnoh/route222.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723643,location_link,[2866],*,7656,"{""entry"":""area route_222""}",1
+723644,location_link,[2867],*,7654,"{""area_href"":""/pokearth/sinnoh/route224.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723645,location_link,[2867],*,7656,"{""entry"":""area route_224 (cases non contiguës : première case ; cases [[27, 16], [27, 17], [28, 15], [28, 16]])""}",1
+723646,location_link,[2868],*,7654,"{""area_href"":""/pokearth/sinnoh/route225.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723647,location_link,[2868],*,7656,"{""entry"":""area route_225""}",1
+723648,location_link,[2869],*,7654,"{""area_href"":""/pokearth/sinnoh/route227.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723649,location_link,[2869],*,7656,"{""entry"":""area route_227""}",1
+723650,location_link,[2870],*,7654,"{""area_href"":""/pokearth/sinnoh/route228.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723651,location_link,[2870],*,7656,"{""entry"":""area route_228""}",1
+723652,location_link,[2871],*,7654,"{""area_href"":""/pokearth/sinnoh/route229.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723653,location_link,[2871],*,7656,"{""entry"":""area route_229""}",1
+723654,location_link,[2872],*,7654,"{""area_href"":""/pokearth/sinnoh/route220.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723655,location_link,[2872],*,7656,"{""entry"":""area route_220""}",1
+723656,location_link,[2873],*,7654,"{""area_href"":""/pokearth/sinnoh/route223.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723657,location_link,[2873],*,7656,"{""entry"":""area route_223""}",1
+723658,location_link,[2874],*,7654,"{""area_href"":""/pokearth/sinnoh/route226.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723659,location_link,[2874],*,7656,"{""entry"":""area route_226""}",1
+723660,location_link,[2875],*,7654,"{""area_href"":""/pokearth/sinnoh/route230.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723661,location_link,[2875],*,7656,"{""entry"":""area route_230""}",1
+723662,location_link,[2876],*,7654,"{""area_href"":""/pokearth/sinnoh/victoryroad.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723663,location_link,[2876],*,7656,"{""entry"":""area victory_road; landmark victory_road""}",1
+723664,location_link,[2877],*,7654,"{""area_href"":""/pokearth/sinnoh/snowpointcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723665,location_link,[2877],*,7656,"{""entry"":""area snowpoint_city""}",1
+723666,location_link,[2878],*,7654,"{""area_href"":""/pokearth/sinnoh/starkmountain.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723667,location_link,[2878],*,7656,"{""entry"":""area stark_mountain; landmark stark_mountain""}",1
+723668,location_link,[2879],*,7654,"{""area_href"":""/pokearth/sinnoh/sunyshorecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723669,location_link,[2879],*,7656,"{""entry"":""area sunyshore_city""}",1
+723670,location_link,[2880],*,7654,"{""area_href"":""/pokearth/sinnoh/twinleaftown.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723671,location_link,[2880],*,7656,"{""entry"":""area twinleaf_town""}",1
+723672,location_link,[2881],*,7654,"{""area_href"":""/pokearth/sinnoh/valleywindworks.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723673,location_link,[2881],*,7656,"{""entry"":""area valley_windworks; landmark valley_windworks""}",1
+723674,location_link,[2882],*,7654,"{""area_href"":""/pokearth/sinnoh/lakevalor.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723675,location_link,[2882],*,7656,"{""entry"":""landmark valor_cavern""}",1
+723676,location_link,[2883],*,7654,"{""area_href"":""/pokearth/sinnoh/valorlakefront.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723677,location_link,[2883],*,7656,"{""entry"":""area valor_lakefront""}",1
+723678,location_link,[2884],*,7654,"{""area_href"":""/pokearth/sinnoh/veilstonecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723679,location_link,[2884],*,7656,"{""entry"":""area veilstone_city""}",1
+723680,location_link,[2885],*,7654,"{""area_href"":""/pokearth/sinnoh/lakeacuity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723681,location_link,[2886],*,7654,"{""area_href"":""/pokearth/sinnoh/acuitylakefront.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723682,location_link,[2887],*,7654,"{""area_href"":""/pokearth/sinnoh/canalavecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723683,location_link,[2888],*,7654,"{""area_href"":""/pokearth/sinnoh/celestictown.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723684,location_link,[2889],*,7654,"{""area_href"":""/pokearth/sinnoh/eternacity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723685,location_link,[2890],*,7654,"{""area_href"":""/pokearth/sinnoh/eternaforest.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723686,location_link,[2891],*,7654,"{""area_href"":""/pokearth/sinnoh/fuegoironworks.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723687,location_link,[2892],*,7654,"{""area_href"":""/pokearth/sinnoh/hearthomecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723688,location_link,[2893],*,7654,"{""area_href"":""/pokearth/sinnoh/ironisland.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723689,location_link,[2894],*,7654,"{""area_href"":""/pokearth/sinnoh/lakeacuity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723690,location_link,[2895],*,7654,"{""area_href"":""/pokearth/sinnoh/lakevalor.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723691,location_link,[2896],*,7654,"{""area_href"":""/pokearth/sinnoh/lakeverity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723692,location_link,[2897],*,7654,"{""area_href"":""/pokearth/sinnoh/oreburghcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723693,location_link,[2898],*,7654,"{""area_href"":""/pokearth/sinnoh/sendoffspring.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723694,location_link,[2899],*,7654,"{""area_href"":""/pokearth/sinnoh/pokemonleague.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723695,location_link,[2900],*,7654,"{""area_href"":""/pokearth/sinnoh/route201.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723696,location_link,[2901],*,7654,"{""area_href"":""/pokearth/sinnoh/route202.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723697,location_link,[2902],*,7654,"{""area_href"":""/pokearth/sinnoh/route203.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723698,location_link,[2903],*,7654,"{""area_href"":""/pokearth/sinnoh/route204.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723699,location_link,[2904],*,7654,"{""area_href"":""/pokearth/sinnoh/route205.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723700,location_link,[2905],*,7654,"{""area_href"":""/pokearth/sinnoh/route206.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723701,location_link,[2906],*,7654,"{""area_href"":""/pokearth/sinnoh/route207.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723702,location_link,[2907],*,7654,"{""area_href"":""/pokearth/sinnoh/route208.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723703,location_link,[2908],*,7654,"{""area_href"":""/pokearth/sinnoh/route209.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723704,location_link,[2909],*,7654,"{""area_href"":""/pokearth/sinnoh/route210.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723705,location_link,[2910],*,7654,"{""area_href"":""/pokearth/sinnoh/route211.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723706,location_link,[2911],*,7654,"{""area_href"":""/pokearth/sinnoh/route212.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723707,location_link,[2912],*,7654,"{""area_href"":""/pokearth/sinnoh/route213.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723708,location_link,[2913],*,7654,"{""area_href"":""/pokearth/sinnoh/route214.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723709,location_link,[2914],*,7654,"{""area_href"":""/pokearth/sinnoh/route215.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723710,location_link,[2915],*,7654,"{""area_href"":""/pokearth/sinnoh/route216.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723711,location_link,[2916],*,7654,"{""area_href"":""/pokearth/sinnoh/route217.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723712,location_link,[2917],*,7654,"{""area_href"":""/pokearth/sinnoh/route218.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723713,location_link,[2918],*,7654,"{""area_href"":""/pokearth/sinnoh/route219.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723714,location_link,[2919],*,7654,"{""area_href"":""/pokearth/sinnoh/route221.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723715,location_link,[2920],*,7654,"{""area_href"":""/pokearth/sinnoh/route222.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723716,location_link,[2921],*,7654,"{""area_href"":""/pokearth/sinnoh/route224.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723717,location_link,[2922],*,7654,"{""area_href"":""/pokearth/sinnoh/route225.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723718,location_link,[2923],*,7654,"{""area_href"":""/pokearth/sinnoh/route227.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723719,location_link,[2924],*,7654,"{""area_href"":""/pokearth/sinnoh/route228.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723720,location_link,[2925],*,7654,"{""area_href"":""/pokearth/sinnoh/route229.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723721,location_link,[2926],*,7654,"{""area_href"":""/pokearth/sinnoh/route220.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723722,location_link,[2927],*,7654,"{""area_href"":""/pokearth/sinnoh/route223.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723723,location_link,[2928],*,7654,"{""area_href"":""/pokearth/sinnoh/route226.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723724,location_link,[2929],*,7654,"{""area_href"":""/pokearth/sinnoh/route230.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723725,location_link,[2930],*,7654,"{""area_href"":""/pokearth/sinnoh/victoryroad.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723726,location_link,[2931],*,7654,"{""area_href"":""/pokearth/sinnoh/snowpointcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723727,location_link,[2932],*,7654,"{""area_href"":""/pokearth/sinnoh/starkmountain.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723728,location_link,[2933],*,7654,"{""area_href"":""/pokearth/sinnoh/sunyshorecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723729,location_link,[2934],*,7654,"{""area_href"":""/pokearth/sinnoh/twinleaftown.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723730,location_link,[2935],*,7654,"{""area_href"":""/pokearth/sinnoh/valleywindworks.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723731,location_link,[2936],*,7654,"{""area_href"":""/pokearth/sinnoh/lakevalor.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723732,location_link,[2937],*,7654,"{""area_href"":""/pokearth/sinnoh/valorlakefront.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723733,location_link,[2938],*,7650,"{""area_href"":""/pokearth/johto/azaleatown.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723734,location_link,[2939],*,7650,"{""area_href"":""/pokearth/johto/blackthorncity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723735,location_link,[2940],*,7655,"{""area_href"":""/pokearth/kanto/celadoncity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723736,location_link,[2941],*,7655,"{""area_href"":""/pokearth/kanto/ceruleancity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723737,location_link,[2942],*,7650,"{""area_href"":""/pokearth/johto/cherrygrovecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723738,location_link,[2943],*,7650,"{""area_href"":""/pokearth/johto/cianwoodcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723739,location_link,[2944],*,7655,"{""area_href"":""/pokearth/kanto/cinnabarisland.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723740,location_link,[2945],*,7650,"{""area_href"":""/pokearth/johto/darkcave.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723741,location_link,[2946],*,7655,"{""area_href"":""/pokearth/kanto/diglett'scave.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723742,location_link,[2947],*,7650,"{""area_href"":""/pokearth/johto/dragon'sden.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723743,location_link,[2948],*,7650,"{""area_href"":""/pokearth/johto/ecruteakcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723744,location_link,[2949],*,7655,"{""area_href"":""/pokearth/kanto/fuchsiacity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723745,location_link,[2950],*,7650,"{""area_href"":""/pokearth/johto/goldenrodcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723746,location_link,[2951],*,7650,"{""area_href"":""/pokearth/johto/icepath.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723747,location_link,[2952],*,7650,"{""area_href"":""/pokearth/johto/ilexforest.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723748,location_link,[2953],*,7650,"{""area_href"":""/pokearth/johto/route29.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723749,location_link,[2954],*,7650,"{""area_href"":""/pokearth/johto/route30.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723750,location_link,[2955],*,7650,"{""area_href"":""/pokearth/johto/route31.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723751,location_link,[2956],*,7650,"{""area_href"":""/pokearth/johto/route32.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723752,location_link,[2957],*,7650,"{""area_href"":""/pokearth/johto/route33.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723753,location_link,[2958],*,7650,"{""area_href"":""/pokearth/johto/route34.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723754,location_link,[2959],*,7650,"{""area_href"":""/pokearth/johto/route35.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723755,location_link,[2960],*,7650,"{""area_href"":""/pokearth/johto/route36.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723756,location_link,[2961],*,7650,"{""area_href"":""/pokearth/johto/route37.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723757,location_link,[2962],*,7650,"{""area_href"":""/pokearth/johto/route38.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723758,location_link,[2963],*,7650,"{""area_href"":""/pokearth/johto/route39.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723759,location_link,[2964],*,7650,"{""area_href"":""/pokearth/johto/route42.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723760,location_link,[2965],*,7650,"{""area_href"":""/pokearth/johto/route43.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723761,location_link,[2966],*,7650,"{""area_href"":""/pokearth/johto/route44.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723762,location_link,[2967],*,7650,"{""area_href"":""/pokearth/johto/route45.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723763,location_link,[2968],*,7650,"{""area_href"":""/pokearth/johto/route46.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723764,location_link,[2969],*,7650,"{""area_href"":""/pokearth/johto/route47.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723765,location_link,[2970],*,7650,"{""area_href"":""/pokearth/johto/route48.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723766,location_link,[2971],*,7650,"{""area_href"":""/pokearth/johto/route40.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723767,location_link,[2972],*,7650,"{""area_href"":""/pokearth/johto/route41.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723768,location_link,[2973],*,7655,"{""area_href"":""/pokearth/kanto/powerplant.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723769,location_link,[2974],*,7655,"{""area_href"":""/pokearth/kanto/route1.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723770,location_link,[2975],*,7655,"{""area_href"":""/pokearth/kanto/route10.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723771,location_link,[2976],*,7655,"{""area_href"":""/pokearth/kanto/route11.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723772,location_link,[2977],*,7655,"{""area_href"":""/pokearth/kanto/route12.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723773,location_link,[2978],*,7655,"{""area_href"":""/pokearth/kanto/route13.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723774,location_link,[2979],*,7655,"{""area_href"":""/pokearth/kanto/route14.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723775,location_link,[2980],*,7655,"{""area_href"":""/pokearth/kanto/route15.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723776,location_link,[2981],*,7655,"{""area_href"":""/pokearth/kanto/route16.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723777,location_link,[2982],*,7655,"{""area_href"":""/pokearth/kanto/route17.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723778,location_link,[2983],*,7655,"{""area_href"":""/pokearth/kanto/route18.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723779,location_link,[2984],*,7655,"{""area_href"":""/pokearth/kanto/route2.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723780,location_link,[2985],*,7655,"{""area_href"":""/pokearth/kanto/route22.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723781,location_link,[2986],*,7655,"{""area_href"":""/pokearth/kanto/route24.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723782,location_link,[2987],*,7655,"{""area_href"":""/pokearth/kanto/route25.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723783,location_link,[2988],*,7650,"{""area_href"":""/pokearth/kanto/route26.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723784,location_link,[2989],*,7655,"{""area_href"":""/pokearth/kanto/route27.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723785,location_link,[2990],*,7655,"{""area_href"":""/pokearth/kanto/route28.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723786,location_link,[2991],*,7655,"{""area_href"":""/pokearth/kanto/route3.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723787,location_link,[2992],*,7655,"{""area_href"":""/pokearth/kanto/route4.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723788,location_link,[2993],*,7655,"{""area_href"":""/pokearth/kanto/route5.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723789,location_link,[2994],*,7655,"{""area_href"":""/pokearth/kanto/route6.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723790,location_link,[2995],*,7655,"{""area_href"":""/pokearth/kanto/route7.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723791,location_link,[2996],*,7655,"{""area_href"":""/pokearth/kanto/route8.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723792,location_link,[2997],*,7655,"{""area_href"":""/pokearth/kanto/route9.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723793,location_link,[2998],*,7655,"{""area_href"":""/pokearth/kanto/route19.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723794,location_link,[2999],*,7655,"{""area_href"":""/pokearth/kanto/route20.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723795,location_link,[3000],*,7655,"{""area_href"":""/pokearth/kanto/route21.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723796,location_link,[3001],*,7655,"{""area_href"":""/pokearth/kanto/victoryroad.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723797,location_link,[3002],*,7650,"{""area_href"":""/pokearth/johto/lakeofrage.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723798,location_link,[3003],*,7655,"{""area_href"":""/pokearth/kanto/mt.moon.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723799,location_link,[3004],*,7650,"{""area_href"":""/pokearth/johto/mt.mortar.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723800,location_link,[3005],*,7650,"{""area_href"":""/pokearth/johto/mt.silver.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723801,location_link,[3006],*,7650,"{""area_href"":""/pokearth/johto/nationalpark.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723802,location_link,[3007],*,7650,"{""area_href"":""/pokearth/johto/newbarktown.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723803,location_link,[3008],*,7650,"{""area_href"":""/pokearth/johto/olivinecity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723804,location_link,[3009],*,7655,"{""area_href"":""/pokearth/kanto/pallettown.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723805,location_link,[3010],*,7655,"{""area_href"":""/pokearth/kanto/pewtercity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723806,location_link,[3011],*,7655,"{""area_href"":""/pokearth/kanto/rocktunnel.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723807,location_link,[3012],*,7650,"{""area_href"":""/pokearth/johto/ruinsofalph.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723808,location_link,[3013],*,7655,"{""area_href"":""/pokearth/kanto/saffroncity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723809,location_link,[3014],*,7655,"{""area_href"":""/pokearth/kanto/seafoamislands.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723810,location_link,[3015],*,7650,"{""area_href"":""/pokearth/johto/unioncave.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723811,location_link,[3016],*,7650,"{""area_href"":""/pokearth/johto/violetcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723812,location_link,[3017],*,7655,"{""area_href"":""/pokearth/kanto/viridiancity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723813,location_link,[3018],*,7655,"{""area_href"":""/pokearth/kanto/viridianforest.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+723814,location_link,[3019],*,7650,"{""area_href"":""/pokearth/johto/whirlislands.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/johto/""}",1

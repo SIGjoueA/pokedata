@@ -11,3 +11,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 722106,game_map,"[""pokegold-gs-kanto-town-map""]",*,7645,"{""coord_system"":""pixel-top-left"",""url"":""https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/maps/landmarks.asm""}",1
 722107,game_map,"[""pokeruby-rs-hoenn-region-map""]",*,7647,"{""coord_system"":""game-units"",""url"":""https://github.com/pret/pokeruby/blob/5784633ce4ef7ade1a7f2d2d0c288e3d5e6cdd7f/src/data/region_map/region_map_sections.json""}",1
 722108,game_map,"[""pokeyellow-y-kanto-town-map""]",*,7644,"{""coord_system"":""game-units"",""url"":""https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/maps/town_map_entries.asm""}",1
+723568,game_map,"[""pokeplatinum-pt-sinnoh-town-map""]",*,7656,"{""coord_system"":""game-units"",""url"":""https://github.com/pret/pokeplatinum/blob/79f40c44924565dc1e88a498db9728f633dabe01/res/town_map/town_map_data.json""}",1
+723569,game_map,"[""serebii-dp-sinnoh-pokearth""]",*,7654,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
+723570,game_map,"[""serebii-hgss-johto-pokearth""]",*,7650,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/johto/""}",1
+723571,game_map,"[""serebii-hgss-kanto-pokearth""]",*,7655,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1

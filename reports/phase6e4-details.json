@@ -1,0 +1,125 @@
+{
+ "games": {
+  "dp": {
+   "disagree": [],
+   "fit": {},
+   "links": 53,
+   "locations": 71,
+   "maps": 1,
+   "per_map": {
+    "serebii-dp-sinnoh-pokearth": 53
+   },
+   "positions": 53,
+   "pt_agree": {
+    "agree": 50,
+    "compared": 51
+   },
+   "pt_conflict": [
+    "resort-area"
+   ],
+   "serebii": {
+    "only": 53
+   },
+   "status": "single-source",
+   "unpositioned": [
+    "floaroma-meadow",
+    "great-marsh",
+    "maniac-tunnel",
+    "mining-museum",
+    "mt-coronet",
+    "old-chateau",
+    "oreburgh-gate",
+    "oreburgh-mine",
+    "pastoria-city",
+    "ravaged-path",
+    "resort-area",
+    "ruin-maniac-cave",
+    "snowpoint-temple",
+    "solaceon-ruins",
+    "spear-pillar",
+    "trophy-garden",
+    "turnback-cave",
+    "wayward-cave"
+   ]
+  },
+  "hgss": {
+   "disagree": [],
+   "fit": {},
+   "links": 82,
+   "locations": 97,
+   "maps": 2,
+   "per_map": {
+    "serebii-hgss-johto-pokearth": 41,
+    "serebii-hgss-kanto-pokearth": 41
+   },
+   "positions": 82,
+   "pt_conflict": [],
+   "serebii": {
+    "only": 82
+   },
+   "status": "single-source",
+   "unpositioned": [
+    "bell-tower",
+    "burned-tower",
+    "cerulean-cave",
+    "cliff-cave",
+    "cliff-edge-gate",
+    "embedded-tower",
+    "kanto-safari-zone",
+    "mt-silver-cave",
+    "safari-zone-gate",
+    "sinjoh-ruins",
+    "slowpoke-well",
+    "sprout-tower",
+    "team-rocket-hq",
+    "tohjo-falls",
+    "vermilion-city"
+   ]
+  },
+  "pt": {
+   "disagree": [
+    "resort-area"
+   ],
+   "fit": {
+    "pokeplatinum-pt-sinnoh-town-map": {
+     "inliers": 49,
+     "points": 54,
+     "x": [
+      6.942,
+      3.714
+     ],
+     "y": [
+      7.018,
+      -36.949
+     ]
+    }
+   },
+   "links": 54,
+   "locations": 78,
+   "maps": 1,
+   "per_map": {
+    "pokeplatinum-pt-sinnoh-town-map": 69
+   },
+   "positions": 69,
+   "pt_conflict": [],
+   "serebii": {
+    "agree": 53,
+    "disagree": 1,
+    "no_area": 15
+   },
+   "status": "game-data",
+   "unpositioned": [
+    "distortion-world",
+    "iceberg-ruins",
+    "iron-ruins",
+    "lake-acuity",
+    "lake-valor",
+    "maniac-tunnel",
+    "rock-peak-ruins",
+    "sendoff-spring",
+    "trophy-garden"
+   ]
+  }
+ },
+ "lot": "6e-4"
+}
