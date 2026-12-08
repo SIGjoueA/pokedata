@@ -1009,10 +1009,11 @@ class Phase6aLinks(unittest.TestCase):
         rows = self.q("SELECT id FROM location_link")
         ver = {r["row_key"]: r["status"] for r in self.q("SELECT row_key, status FROM verification WHERE table_name='location_link'")}
         cit = collections.Counter(r["row_key"] for r in self.q("SELECT row_key FROM citation WHERE table_name='location_link'"))
+        fb = {r["id"] for r in self.q("SELECT id FROM location_link WHERE kind='interactive' AND game_id IN ('dp','hgss')")}   # lot 6e-4: Serebii-only fallback games
         for r in rows:
             k = json.dumps([r["id"]], separators=(",", ":"))
-            self.assertIn(ver.get(k), ("unanimous", "majority"), k)
-            self.assertGreaterEqual(cit[k], 2, k)
+            self.assertIn(ver.get(k), ("single-source",) if r["id"] in fb else ("unanimous", "majority"), k)
+            self.assertGreaterEqual(cit[k], 1 if r["id"] in fb else 2, k)
         self.assertGreater(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open'"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy d JOIN location_link ll ON d.row_key = json_array('location', ll.location_id, ll.source_id) "
                                   "WHERE d.table_name='location_link'"), 0)
@@ -1060,7 +1061,7 @@ class Phase6bLinks(unittest.TestCase):
         self.assertEqual(self.one("SELECT group_concat(source_id) FROM (SELECT source_id FROM location_link WHERE location_id='lumiose-city' ORDER BY 1)"), "bulbapedia,pokepedia")
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND row_key='[\"location\",\"lumiose-city\",\"serebii\"]' AND rule='open'"), 1)
         self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='accumula-town' AND source_id='serebii'"), "https://www.serebii.net/pokearth/unova/accumulatown.shtml")
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority'))"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority')) AND NOT (ll.kind='interactive' AND ll.game_id IN ('dp','hgss'))"), 0)
 
     def test_api(self):
         for g in self.GAMES:
@@ -1090,7 +1091,7 @@ class Phase6cLinks(unittest.TestCase):
         missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
                            f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
         self.assertLessEqual(missing, 12)   # the rest are open cases in discrepancy
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority'))"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority')) AND NOT (ll.kind='interactive' AND ll.game_id IN ('dp','hgss'))"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM (SELECT location_id, source_id FROM location_link WHERE kind='page' GROUP BY 1, 2 HAVING COUNT(*) > 1)"), 0)
 
     def test_api(self):
@@ -1121,7 +1122,7 @@ class Phase6dLinks(unittest.TestCase):
         missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
                            f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
         self.assertLessEqual(missing, 20)   # the rest are open cases in discrepancy
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority'))"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority')) AND NOT (ll.kind='interactive' AND ll.game_id IN ('dp','hgss'))"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM (SELECT location_id, source_id FROM location_link WHERE kind='page' GROUP BY 1, 2 HAVING COUNT(*) > 1)"), 0)
         # Pokéarth pages of Legends Z-A are under /pokearth/lumiosecity/; the Kalos (X/Y) Lumiose page is not reused for them
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE source_id='serebii' AND url LIKE '%/pokearth/lumiosecity/%' AND location_id IN (SELECT location_id FROM location_game WHERE game_id IN ('xy','oras'))"), 0)
@@ -1239,10 +1240,11 @@ class Phase6e2RegionMaps(unittest.TestCase):
             # every position is on a location of the game, with the sole area of that location, verified as game data
             self.assertEqual(self.q("""SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id
                 LEFT JOIN location_game lg ON lg.location_id=p.location_id AND lg.game_id=m.game_id WHERE m.game_id=? AND lg.location_id IS NULL""", g), [(0,)], g)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%'"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name IN ('game_map','map_position') AND v.status<>'game-data'"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(12,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%' AND game_id NOT IN ('dp','hgss')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='game_map' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(16,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id IN ('pokeyellow','pokegold','pokecrystal','pokeruby','pokeemerald','pokefirered')"), [(6,)])
 
     def test_values(self):
@@ -1257,9 +1259,9 @@ class Phase6e2RegionMaps(unittest.TestCase):
         self.assertEqual(self.q("SELECT m.id FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id='frlg' AND p.location_id='five-island'"), [("pokefirered-frlg-sevii-45-region-map",)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM map_position WHERE shape IS NOT NULL AND NOT json_valid(shape)"), [(0,)])
         # Serebii disagreements are discrepancies (game data wins)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='map_position' AND rule='game-data'"), [(7 + 5 + 8 + 7 + 4 + 4 + 5,)])
-        # the Alola Circuit / unrelated games are untouched
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='map_position' AND rule='game-data'"), [(7 + 5 + 8 + 7 + 4 + 4 + 5 + 1,)])   # + 1: Platinum / Serebii (lot 6e-4)
+        # unrelated games are untouched
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss')"), [(0,)])
 
     def test_api(self):
         for g, (nm, npos, nl) in self.EXPECT.items():
@@ -1270,8 +1272,74 @@ class Phase6e2RegionMaps(unittest.TestCase):
             self.assertIn("maps_note", m)
         mi = {x["game_id"]: x for x in json.loads((API / "map" / "index.json").read_text("utf-8"))["games"]}
         self.assertEqual({g: (mi[g]["maps"], mi[g]["positions"]) for g in self.EXPECT}, {g: (v[0], v[1]) for g, v in self.EXPECT.items()})
-        self.assertNotIn("maps", json.loads((API / "map" / "hgss.json").read_text("utf-8")))
+        self.assertNotIn("maps", json.loads((API / "map" / "bw.json").read_text("utf-8")))
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.3")
+
+
+class Phase6e4Gen4Maps(unittest.TestCase):
+    """Phase 6, lot 6e-4: Platinum (game data, pret/pokeplatinum) and Diamond/Pearl, HeartGold/SoulSilver (Serebii-only fallback, single-source)."""
+    EXPECT = {"pt": (1, 69, 54), "dp": (1, 53, 53), "hgss": (2, 82, 82)}   # maps, positions, interactive links
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_counts(self):
+        for g, (nm, npos, nl) in self.EXPECT.items():
+            self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id=?", g), [(nm,)], g)
+            self.assertEqual(self.q("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id=?", g), [(npos,)], g)
+            self.assertEqual(self.q("SELECT COUNT(*) FROM location_link WHERE kind='interactive' AND game_id=?", g), [(nl,)], g)
+            self.assertEqual(self.q("""SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id
+                LEFT JOIN location_game lg ON lg.location_id=p.location_id AND lg.game_id=m.game_id WHERE m.game_id=? AND lg.location_id IS NULL""", g), [(0,)], g)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM location_link WHERE kind='interactive'"), [(54 + 53 + 82 + 38 + 38 + 75 + 76 + 46 + 47 + 65,)])
+
+    def test_provenance(self):
+        st = lambda g, t: dict(self.q(f"""SELECT v.status, COUNT(*) FROM {t} x JOIN game_map m ON m.id={'x.map_id' if t == 'map_position' else 'x.id'}
+            JOIN verification v ON v.table_name='{t}' AND v.row_key={'json_array(x.map_id, x.location_id, x.area_id)' if t == 'map_position' else 'json_array(x.id)'} WHERE m.game_id=? GROUP BY 1""", g))
+        self.assertEqual(st("pt", "map_position"), {"game-data": 69})
+        self.assertEqual(st("dp", "map_position"), {"single-source": 53})
+        self.assertEqual(st("hgss", "map_position"), {"single-source": 82})
+        self.assertEqual(st("pt", "game_map"), {"game-data": 1})
+        self.assertEqual(st("dp", "game_map"), {"single-source": 1})
+        self.assertEqual(st("hgss", "game_map"), {"single-source": 2})
+        # game data from the pinned pret commit; fallback maps cite Serebii only and say so
+        self.assertEqual(self.q("SELECT source_id, url FROM game_map WHERE game_id='pt'"),
+                         [("pokeplatinum", "https://github.com/pret/pokeplatinum/blob/79f40c44924565dc1e88a498db9728f633dabe01/res/town_map/town_map_data.json")])
+        self.assertEqual(self.q("SELECT DISTINCT source_id FROM game_map WHERE game_id IN ('dp','hgss')"), [("serebii",)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id IN ('dp','hgss') AND note NOT LIKE 'Repli%single-source%'"), [(0,)])
+        self.assertEqual(self.q("SELECT tier FROM source WHERE id='pokeplatinum'"), [(1,)])
+
+    def test_values(self):
+        pos = lambda g, l: self.q("SELECT p.x, p.y, p.shape FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id=? AND p.location_id=?", g, l)
+        self.assertEqual(pos("pt", "twinleaf-town"), [(3.0, 27.0, None)])
+        self.assertEqual(pos("pt", "sinnoh-route-201"), [(3.0, 26.0, "[[3,26],[5,26],[5,27],[3,27]]")])
+        self.assertEqual(pos("pt", "mt-coronet"), [(12.0, 12.0, None)])        # non contiguous cells: first cell
+        self.assertEqual(pos("dp", "twinleaf-town"), [(22.0, 150.0, "[[22,150],[30,150],[30,158],[22,158]]")])
+        self.assertEqual(pos("hgss", "azalea-town"), [(71.0, 129.0, "[[71,129],[79,129],[79,137],[71,137]]")])
+        self.assertEqual(pos("hgss", "pallet-town"), [(47.0, 103.0, "[[47,103],[56,103],[56,112],[47,112]]")])
+        self.assertEqual(pos("dp", "resort-area"), [])                           # Serebii rectangle = Twinleaf Town's, contradicted by Platinum
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position WHERE shape IS NOT NULL AND NOT json_valid(shape)"), [(0,)])
+
+    def test_discrepancies(self):
+        self.assertEqual(self.q("SELECT row_key FROM discrepancy WHERE table_name='map_position' AND rule='game-data' AND row_key LIKE '%pokeplatinum%'"),
+                         [('["pokeplatinum-pt-sinnoh-town-map","resort-area","resort-area"]',)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND row_key LIKE '%serebii-interactive-dp\"]'"), [(18,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND row_key LIKE '%serebii-interactive-pt\"]'"), [(15,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND row_key LIKE '%serebii-interactive-hgss\"]'"), [(15,)])
+
+    def test_api(self):
+        for g, (nm, npos, nl) in self.EXPECT.items():
+            m = json.loads((API / "map" / f"{g}.json").read_text("utf-8"))
+            self.assertEqual(len(m["maps"]), nm, g)
+            self.assertEqual(sum(len(x.get("positions", [])) for x in m["locations"]), npos, g)
+            self.assertEqual(sum(1 for x in m["locations"] for l in x["links"] if l["kind"] == "interactive"), nl, g)
+            self.assertTrue(all(l.get("game_id", g) == g for x in m["locations"] for l in x["links"]), g)
+        mi = {x["game_id"]: x for x in json.loads((API / "map" / "index.json").read_text("utf-8"))["games"]}
+        self.assertEqual({g: (mi[g]["maps"], mi[g]["positions"]) for g in self.EXPECT}, {g: (v[0], v[1]) for g, v in self.EXPECT.items()})
+        self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.09.1")
 
 
 class LocationLinkUnique180(unittest.TestCase):
