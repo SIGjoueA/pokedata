@@ -169,3 +169,7 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 32,location_link,*,*,verify,,38,
 32,map_position,*,*,verify,,42,
 32,source,*,*,verify,,1,
+33,game_map,*,*,verify,,11,
+33,location_link,*,*,verify,,186,
+33,map_position,*,*,verify,,418,
+33,source,*,*,verify,,6,

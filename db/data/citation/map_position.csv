@@ -79,3 +79,768 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 722095,map_position,"[""pokered-rb-kanto-town-map"",""viridian-city"",""viridian-city""]",*,7643,"{""area"":[[47,76,56,92]],""inside"":true,""projected"":[60.0,85.4],""title"":""Viridian City""}",1
 722096,map_position,"[""pokered-rb-kanto-town-map"",""viridian-forest"",""viridian-forest""]",*,7642,"{""entry"":""InternalMapEntries VIRIDIAN_FOREST"",""x"":2,""y"":4}",1
 722097,map_position,"[""pokered-rb-kanto-town-map"",""viridian-forest"",""viridian-forest""]",*,7643,"{""area"":[[47,64,56,71]],""inside"":true,""projected"":[60.0,59.1],""title"":""Viridian Forest""}",1
+722481,map_position,"[""pokecrystal-c-johto-town-map"",""azalea-town"",""azalea-town""]",*,7646,"{""entry"":""landmark #12 AzaleaTown"",""x"":68,""y"":124}",1
+722482,map_position,"[""pokecrystal-c-johto-town-map"",""azalea-town"",""azalea-town""]",*,7650,"{""area"":[[71,129,79,137]],""inside"":true,""projected"":[71.1,133.7],""title"":""Azalea Town""}",1
+722483,map_position,"[""pokecrystal-c-johto-town-map"",""blackthorn-city"",""blackthorn-city""]",*,7646,"{""entry"":""landmark #41 BlackthornCity"",""x"":132,""y"":44}",1
+722484,map_position,"[""pokecrystal-c-johto-town-map"",""blackthorn-city"",""blackthorn-city""]",*,7650,"{""area"":[[137,40,145,48]],""inside"":true,""projected"":[142.0,44.2],""title"":""Blackthorn City""}",1
+722485,map_position,"[""pokecrystal-c-johto-town-map"",""burned-tower"",""burned-tower""]",*,7646,"{""entry"":""landmark #24 BurnedTower"",""x"":66,""y"":42}",1
+722486,map_position,"[""pokecrystal-c-johto-town-map"",""cherrygrove-city"",""cherrygrove-city""]",*,7646,"{""entry"":""landmark #3 CherrygroveCity"",""x"":100,""y"":100}",1
+722487,map_position,"[""pokecrystal-c-johto-town-map"",""cherrygrove-city"",""cherrygrove-city""]",*,7650,"{""area"":[[105,109,113,117]],""inside"":true,""projected"":[106.5,106.8],""title"":""Cherrygrove City""}",1
+722488,map_position,"[""pokecrystal-c-johto-town-map"",""cianwood-city"",""cianwood-city""]",*,7646,"{""entry"":""landmark #33 CianwoodCity"",""x"":20,""y"":100}",1
+722489,map_position,"[""pokecrystal-c-johto-town-map"",""cianwood-city"",""cianwood-city""]",*,7650,"{""area"":[[8,96,16,104]],""inside"":true,""projected"":[17.9,106.8],""title"":""Cianwood City""}",1
+722490,map_position,"[""pokecrystal-c-johto-town-map"",""dark-cave"",""dark-cave""]",*,7646,"{""entry"":""landmark #44 DarkCave"",""x"":112,""y"":72}",1
+722491,map_position,"[""pokecrystal-c-johto-town-map"",""dark-cave"",""dark-cave""]",*,7650,"{""area"":[[116,60,136,69]],""inside"":true,""projected"":[119.8,75.5],""title"":""Dark Cave""}",1
+722492,map_position,"[""pokecrystal-c-johto-town-map"",""dragons-den"",""dragons-den""]",*,7646,"{""entry"":""landmark #42 DragonsDen"",""x"":132,""y"":36}",1
+722493,map_position,"[""pokecrystal-c-johto-town-map"",""dragons-den"",""dragons-den""]",*,7650,"{""area"":[[137,30,145,38]],""inside"":true,""projected"":[142.0,35.3],""title"":""Dragon's Den""}",1
+722494,map_position,"[""pokecrystal-c-johto-town-map"",""ecruteak-city"",""ecruteak-city""]",*,7646,"{""entry"":""landmark #22 EcruteakCity"",""x"":68,""y"":44}",1
+722495,map_position,"[""pokecrystal-c-johto-town-map"",""ecruteak-city"",""ecruteak-city""]",*,7650,"{""area"":[[66,40,81,48],[71,40,81,48]],""inside"":true,""projected"":[71.1,44.2],""title"":""Ecruteak City""}",1
+722496,map_position,"[""pokecrystal-c-johto-town-map"",""goldenrod-city"",""goldenrod-city""]",*,7646,"{""entry"":""landmark #16 GoldenrodCity"",""x"":52,""y"":92}",1
+722497,map_position,"[""pokecrystal-c-johto-town-map"",""goldenrod-city"",""goldenrod-city""]",*,7650,"{""area"":[[49,88,63,103]],""inside"":true,""projected"":[53.3,97.9],""title"":""Goldenrod City""}",1
+722498,map_position,"[""pokecrystal-c-johto-town-map"",""ice-path"",""ice-path""]",*,7646,"{""entry"":""landmark #40 IcePath"",""x"":130,""y"":38}",1
+722499,map_position,"[""pokecrystal-c-johto-town-map"",""ice-path"",""ice-path""]",*,7650,"{""area"":[[129,40,137,48]],""inside"":true,""projected"":[139.8,37.5],""title"":""Ice Path""}",1
+722500,map_position,"[""pokecrystal-c-johto-town-map"",""ilex-forest"",""ilex-forest""]",*,7646,"{""entry"":""landmark #14 IlexForest"",""x"":52,""y"":120}",1
+722501,map_position,"[""pokecrystal-c-johto-town-map"",""ilex-forest"",""ilex-forest""]",*,7650,"{""area"":[[53,129,61,137]],""inside"":true,""projected"":[53.3,129.2],""title"":""Ilex Forest""}",1
+722502,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-29"",""johto-route-29""]",*,7646,"{""entry"":""landmark #2 Route29"",""x"":128,""y"":100}",1
+722503,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-29"",""johto-route-29""]",*,7650,"{""area"":[[113,108,143,118]],""inside"":true,""projected"":[137.6,106.8],""title"":""Route 29""}",1
+722504,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-30"",""johto-route-30""]",*,7646,"{""entry"":""landmark #4 Route30"",""x"":100,""y"":80}",1
+722505,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-30"",""johto-route-30""]",*,7650,"{""area"":[[105,68,116,108]],""inside"":true,""projected"":[106.5,84.5],""title"":""Route 30""}",1
+722506,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-31"",""johto-route-31""]",*,7646,"{""entry"":""landmark #5 Route31"",""x"":96,""y"":60}",1
+722507,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-31"",""johto-route-31""]",*,7650,"{""area"":[[98,59,115,68]],""inside"":true,""projected"":[102.1,62.1],""title"":""Route 31""}",1
+722508,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-32"",""johto-route-32""]",*,7646,"{""entry"":""landmark #8 Route32"",""x"":84,""y"":92}",1
+722509,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-32"",""johto-route-32""]",*,7650,"{""area"":[[89,68,99,128]],""inside"":true,""projected"":[88.8,97.9],""title"":""Route 32""}",1
+722510,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-33"",""johto-route-33""]",*,7646,"{""entry"":""landmark #11 Route33"",""x"":82,""y"":124}",1
+722511,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-33"",""johto-route-33""]",*,7650,"{""area"":[[79,128,90,137]],""inside"":true,""projected"":[86.6,133.7],""title"":""Route 33""}",1
+722512,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-34"",""johto-route-34""]",*,7646,"{""entry"":""landmark #15 Route34"",""x"":52,""y"":112}",1
+722513,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-34"",""johto-route-34""]",*,7650,"{""area"":[[52,103,62,128]],""inside"":true,""projected"":[53.3,120.2],""title"":""Route 34""}",1
+722514,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-35"",""johto-route-35""]",*,7646,"{""entry"":""landmark #18 Route35"",""x"":52,""y"":76}",1
+722515,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-35"",""johto-route-35""]",*,7650,"{""area"":[[52,68,62,88]],""inside"":true,""projected"":[53.3,80.0],""title"":""Route 35""}",1
+722516,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-36"",""johto-route-36""]",*,7646,"{""entry"":""landmark #20 Route36"",""x"":64,""y"":60}",1
+722517,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-36"",""johto-route-36""]",*,7650,"{""area"":[[60,59,89,69]],""inside"":true,""projected"":[66.6,62.1],""title"":""Route 36""}",1
+722518,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-37"",""johto-route-37""]",*,7646,"{""entry"":""landmark #21 Route37"",""x"":68,""y"":52}",1
+722519,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-37"",""johto-route-37""]",*,7650,"{""area"":[[71,55,82,58]],""inside"":true,""projected"":[71.1,53.2],""title"":""Route 37""}",1
+722520,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-38"",""johto-route-38""]",*,7646,"{""entry"":""landmark #25 Route38"",""x"":52,""y"":44}",1
+722521,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-38"",""johto-route-38""]",*,7650,"{""area"":[[25,39,66,49]],""inside"":true,""projected"":[53.3,44.2],""title"":""Route 38""}",1
+722522,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-39"",""johto-route-39""]",*,7646,"{""entry"":""landmark #26 Route39"",""x"":36,""y"":48}",1
+722523,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-39"",""johto-route-39""]",*,7650,"{""area"":[[25,48,34,53]],""inside"":true,""projected"":[35.6,48.7],""title"":""Route 39""}",1
+722524,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-42"",""johto-route-42""]",*,7646,"{""entry"":""landmark #34 Route42"",""x"":92,""y"":44}",1
+722525,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-42"",""johto-route-42""]",*,7650,"{""area"":[[81,39,109,49]],""inside"":true,""projected"":[97.7,44.2],""title"":""Route 42""}",1
+722526,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-43"",""johto-route-43""]",*,7646,"{""entry"":""landmark #37 Route43"",""x"":108,""y"":36}",1
+722527,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-43"",""johto-route-43""]",*,7650,"{""area"":[[108,15,118,40]],""inside"":true,""projected"":[115.4,35.3],""title"":""Route 43""}",1
+722528,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-44"",""johto-route-44""]",*,7646,"{""entry"":""landmark #39 Route44"",""x"":120,""y"":44}",1
+722529,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-44"",""johto-route-44""]",*,7650,"{""area"":[[117,39,128,49]],""inside"":true,""projected"":[128.7,44.2],""title"":""Route 44""}",1
+722530,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-45"",""johto-route-45""]",*,7646,"{""entry"":""landmark #43 Route45"",""x"":132,""y"":64}",1
+722531,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-45"",""johto-route-45""]",*,7650,"{""area"":[[136,48,146,89]],""inside"":true,""projected"":[142.0,66.6],""title"":""Route 45""}",1
+722532,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-46"",""johto-route-46""]",*,7646,"{""entry"":""landmark #45 Route46"",""x"":124,""y"":88}",1
+722533,map_position,"[""pokecrystal-c-johto-town-map"",""johto-route-46"",""johto-route-46""]",*,7650,"{""area"":[[130,78,140,108]],""inside"":true,""projected"":[133.1,93.4],""title"":""Route 46""}",1
+722534,map_position,"[""pokecrystal-c-johto-town-map"",""johto-sea-route-40"",""johto-sea-route-40""]",*,7646,"{""entry"":""landmark #30 Route40"",""x"":28,""y"":64}",1
+722535,map_position,"[""pokecrystal-c-johto-town-map"",""johto-sea-route-40"",""johto-sea-route-40""]",*,7650,"{""area"":[[17,61,27,82]],""inside"":true,""projected"":[26.7,66.6],""title"":""Route 40""}",1
+722536,map_position,"[""pokecrystal-c-johto-town-map"",""johto-sea-route-41"",""johto-sea-route-41""]",*,7646,"{""entry"":""landmark #32 Route41"",""x"":28,""y"":100}",1
+722537,map_position,"[""pokecrystal-c-johto-town-map"",""johto-sea-route-41"",""johto-sea-route-41""]",*,7650,"{""area"":[[17,82,27,105]],""inside"":true,""projected"":[26.7,106.8],""title"":""Route 41""}",1
+722538,map_position,"[""pokecrystal-c-johto-town-map"",""lake-of-rage"",""lake-of-rage""]",*,7646,"{""entry"":""landmark #38 LakeOfRage"",""x"":108,""y"":28}",1
+722539,map_position,"[""pokecrystal-c-johto-town-map"",""lake-of-rage"",""lake-of-rage""]",*,7650,"{""area"":[[109,7,117,15]],""inside"":false,""projected"":[115.4,26.3],""title"":""Lake of Rage""}",0
+722540,map_position,"[""pokecrystal-c-johto-town-map"",""mahogany-town"",""mahogany-town""]",*,7646,"{""entry"":""landmark #36 MahoganyTown"",""x"":108,""y"":44}",1
+722541,map_position,"[""pokecrystal-c-johto-town-map"",""mahogany-town"",""mahogany-town""]",*,7650,"{""area"":[[109,40,117,48]],""inside"":true,""projected"":[115.4,44.2],""title"":""Mahogany Town""}",1
+722542,map_position,"[""pokecrystal-c-johto-town-map"",""mt-mortar"",""mt-mortar""]",*,7646,"{""entry"":""landmark #35 MtMortar"",""x"":84,""y"":44}",1
+722543,map_position,"[""pokecrystal-c-johto-town-map"",""mt-mortar"",""mt-mortar""]",*,7650,"{""area"":[[86,40,94,48]],""inside"":true,""projected"":[88.8,44.2],""title"":""Mt. Mortar""}",1
+722544,map_position,"[""pokecrystal-c-johto-town-map"",""mt-silver-cave"",""mt-silver-cave""]",*,7646,"{""entry"":""landmark #46 SilverCave"",""x"":148,""y"":68}",1
+722545,map_position,"[""pokecrystal-c-johto-town-map"",""national-park"",""national-park""]",*,7646,"{""entry"":""landmark #19 NationalPark"",""x"":52,""y"":60}",1
+722546,map_position,"[""pokecrystal-c-johto-town-map"",""national-park"",""national-park""]",*,7650,"{""area"":[[53,60,61,68]],""inside"":true,""projected"":[53.3,62.1],""title"":""National Park""}",1
+722547,map_position,"[""pokecrystal-c-johto-town-map"",""new-bark-town"",""new-bark-town""]",*,7646,"{""entry"":""landmark #1 NewBarkTown"",""x"":140,""y"":100}",1
+722548,map_position,"[""pokecrystal-c-johto-town-map"",""new-bark-town"",""new-bark-town""]",*,7650,"{""area"":[[144,109,152,117]],""inside"":true,""projected"":[150.9,106.8],""title"":""New Bark Town""}",1
+722549,map_position,"[""pokecrystal-c-johto-town-map"",""olivine-city"",""olivine-city""]",*,7646,"{""entry"":""landmark #27 OlivineCity"",""x"":36,""y"":60}",1
+722550,map_position,"[""pokecrystal-c-johto-town-map"",""olivine-city"",""olivine-city""]",*,7650,"{""area"":[[18,53,33,61]],""inside"":true,""projected"":[35.6,62.1],""title"":""Olivine City""}",1
+722551,map_position,"[""pokecrystal-c-johto-town-map"",""ruins-of-alph"",""ruins-of-alph""]",*,7646,"{""entry"":""landmark #9 RuinsOfAlph"",""x"":76,""y"":76}",1
+722552,map_position,"[""pokecrystal-c-johto-town-map"",""ruins-of-alph"",""ruins-of-alph""]",*,7650,"{""area"":[[81,76,89,84]],""inside"":true,""projected"":[79.9,80.0],""title"":""Ruins of Alph""}",1
+722553,map_position,"[""pokecrystal-c-johto-town-map"",""slowpoke-well"",""slowpoke-well""]",*,7646,"{""entry"":""landmark #13 SlowpokeWell"",""x"":70,""y"":122}",1
+722554,map_position,"[""pokecrystal-c-johto-town-map"",""sprout-tower"",""sprout-tower""]",*,7646,"{""entry"":""landmark #7 SproutTower"",""x"":85,""y"":58}",1
+722555,map_position,"[""pokecrystal-c-johto-town-map"",""union-cave"",""union-cave""]",*,7646,"{""entry"":""landmark #10 UnionCave"",""x"":84,""y"":124}",1
+722556,map_position,"[""pokecrystal-c-johto-town-map"",""union-cave"",""union-cave""]",*,7650,"{""area"":[[90,129,98,137]],""inside"":true,""projected"":[88.8,133.7],""title"":""Union Cave""}",1
+722557,map_position,"[""pokecrystal-c-johto-town-map"",""violet-city"",""violet-city""]",*,7646,"{""entry"":""landmark #6 VioletCity"",""x"":84,""y"":60}",1
+722558,map_position,"[""pokecrystal-c-johto-town-map"",""violet-city"",""violet-city""]",*,7650,"{""area"":[[90,60,97,68]],""inside"":true,""projected"":[88.8,62.1],""title"":""Violet City""}",1
+722559,map_position,"[""pokecrystal-c-johto-town-map"",""whirl-islands"",""whirl-islands""]",*,7646,"{""entry"":""landmark #31 WhirlIslands"",""x"":28,""y"":92}",1
+722560,map_position,"[""pokecrystal-c-johto-town-map"",""whirl-islands"",""whirl-islands""]",*,7650,"{""area"":[[18,88,26,96]],""inside"":true,""projected"":[26.7,97.9],""title"":""Whirl Islands""}",1
+722561,map_position,"[""pokecrystal-c-kanto-town-map"",""celadon-city"",""celadon-city""]",*,7646,"{""entry"":""landmark #71 CeladonCity"",""x"":76,""y"":68}",1
+722562,map_position,"[""pokecrystal-c-kanto-town-map"",""celadon-city"",""celadon-city""]",*,7652,"{""area"":[[104,64,111,72]],""inside"":false,""projected"":[90.3,66.4],""title"":""Celadon City""}",0
+722563,map_position,"[""pokecrystal-c-kanto-town-map"",""cerulean-city"",""cerulean-city""]",*,7646,"{""entry"":""landmark #55 CeruleanCity"",""x"":100,""y"":52}",1
+722564,map_position,"[""pokecrystal-c-kanto-town-map"",""cerulean-city"",""cerulean-city""]",*,7652,"{""area"":[[127,39,137,48]],""inside"":true,""projected"":[123.9,48.9],""title"":""Cerulean City""}",1
+722565,map_position,"[""pokecrystal-c-kanto-town-map"",""cinnabar-island"",""cinnabar-island""]",*,7646,"{""entry"":""landmark #85 CinnabarIsland"",""x"":52,""y"":132}",1
+722566,map_position,"[""pokecrystal-c-kanto-town-map"",""cinnabar-island"",""cinnabar-island""]",*,7652,"{""area"":[[47,128,55,136]],""inside"":true,""projected"":[56.7,136.4],""title"":""Cinnabar Island""}",1
+722567,map_position,"[""pokecrystal-c-kanto-town-map"",""digletts-cave"",""digletts-cave""]",*,7646,"{""entry"":""landmark #62 DiglettsCave"",""x"":88,""y"":60}",1
+722568,map_position,"[""pokecrystal-c-kanto-town-map"",""digletts-cave"",""digletts-cave""]",*,7652,"{""area"":[[136,88,144,96]],""inside"":false,""projected"":[107.1,57.7],""title"":""Diglett's Cave""}",0
+722569,map_position,"[""pokecrystal-c-kanto-town-map"",""fuchsia-city"",""fuchsia-city""]",*,7646,"{""entry"":""landmark #81 FuchsiaCity"",""x"":92,""y"":116}",1
+722570,map_position,"[""pokecrystal-c-kanto-town-map"",""fuchsia-city"",""fuchsia-city""]",*,7652,"{""area"":[[112,112,120,120]],""inside"":true,""projected"":[112.7,118.9],""title"":""Fuchsia City""}",1
+722571,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-power-plant"",""kanto-power-plant""]",*,7646,"{""entry"":""landmark #68 PowerPlant"",""x"":132,""y"":60}",1
+722572,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-power-plant"",""kanto-power-plant""]",*,7652,"{""area"":[[160,50,168,57]],""inside"":true,""projected"":[168.7,57.7],""title"":""Power Plant""}",1
+722573,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-1"",""kanto-route-1""]",*,7646,"{""entry"":""landmark #48 Route1"",""x"":52,""y"":92}",1
+722574,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-1"",""kanto-route-1""]",*,7652,"{""area"":[[47,92,56,103]],""inside"":true,""projected"":[56.7,92.6],""title"":""Route 1""}",1
+722575,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-10"",""kanto-route-10""]",*,7646,"{""entry"":""landmark #67 Route10"",""x"":132,""y"":56}",1
+722576,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-10"",""kanto-route-10""]",*,7652,"{""area"":[[159,39,168,64]],""inside"":true,""projected"":[168.7,53.3],""title"":""Route 10""}",1
+722577,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-11"",""kanto-route-11""]",*,7646,"{""entry"":""landmark #73 Route11"",""x"":116,""y"":84}",1
+722578,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-11"",""kanto-route-11""]",*,7652,"{""area"":[[144,87,159,96]],""inside"":true,""projected"":[146.3,83.9],""title"":""Route 11""}",1
+722579,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-12"",""kanto-route-12""]",*,7646,"{""entry"":""landmark #74 Route12"",""x"":132,""y"":80}",1
+722580,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-12"",""kanto-route-12""]",*,7652,"{""area"":[[159,72,168,104]],""inside"":true,""projected"":[168.7,79.5],""title"":""Route 12""}",1
+722581,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-13"",""kanto-route-13""]",*,7646,"{""entry"":""landmark #75 Route13"",""x"":124,""y"":100}",1
+722582,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-13"",""kanto-route-13""]",*,7652,"{""area"":[[143,103,168,112]],""inside"":true,""projected"":[157.5,101.4],""title"":""Route 13""}",1
+722583,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-14"",""kanto-route-14""]",*,7646,"{""entry"":""landmark #76 Route14"",""x"":116,""y"":112}",1
+722584,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-14"",""kanto-route-14""]",*,7652,"{""area"":[[135,103,145,120]],""inside"":true,""projected"":[146.3,114.5],""title"":""Route 14""}",1
+722585,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-15"",""kanto-route-15""]",*,7646,"{""entry"":""landmark #77 Route15"",""x"":104,""y"":116}",1
+722586,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-15"",""kanto-route-15""]",*,7652,"{""area"":[[120,111,135,120]],""inside"":true,""projected"":[129.5,118.9],""title"":""Route 15""}",1
+722587,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-16"",""kanto-route-16""]",*,7646,"{""entry"":""landmark #78 Route16"",""x"":68,""y"":68}",1
+722588,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-16"",""kanto-route-16""]",*,7652,"{""area"":[[71,63,103,72]],""inside"":true,""projected"":[79.1,66.4],""title"":""Route 16""}",1
+722589,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-17"",""kanto-route-17""]",*,7646,"{""entry"":""landmark #79 Route17"",""x"":68,""y"":92}",1
+722590,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-17"",""kanto-route-17""]",*,7652,"{""area"":[[71,72,80,112]],""inside"":true,""projected"":[79.1,92.6],""title"":""Route 17""}",1
+722591,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-18"",""kanto-route-18""]",*,7646,"{""entry"":""landmark #80 Route18"",""x"":80,""y"":116}",1
+722592,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-18"",""kanto-route-18""]",*,7652,"{""area"":[[71,111,112,120]],""inside"":true,""projected"":[95.9,118.9],""title"":""Route 18""}",1
+722593,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-2"",""kanto-route-2""]",*,7646,"{""entry"":""landmark #50 Route2"",""x"":52,""y"":64}",1
+722594,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-2"",""kanto-route-2""]",*,7652,"{""area"":[[47,71,56,76]],""inside"":false,""projected"":[56.7,62.0],""title"":""Route 2""}",0
+722595,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-22"",""kanto-route-22""]",*,7646,"{""entry"":""landmark #87 Route22"",""x"":36,""y"":68}",1
+722596,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-22"",""kanto-route-22""]",*,7652,"{""area"":[[31,79,48,88]],""inside"":false,""projected"":[34.3,66.4],""title"":""Route 22""}",0
+722597,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-24"",""kanto-route-24""]",*,7646,"{""entry"":""landmark #56 Route24"",""x"":100,""y"":44}",1
+722598,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-24"",""kanto-route-24""]",*,7652,"{""area"":[[127,23,136,40]],""inside"":true,""projected"":[123.9,40.2],""title"":""Route 24""}",1
+722599,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-25"",""kanto-route-25""]",*,7646,"{""entry"":""landmark #57 Route25"",""x"":108,""y"":36}",1
+722600,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-25"",""kanto-route-25""]",*,7652,"{""area"":[[136,23,152,33]],""inside"":true,""projected"":[135.1,31.5],""title"":""Route 25""}",1
+722601,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-26"",""kanto-route-26""]",*,7646,"{""entry"":""landmark #91 Route26"",""x"":28,""y"":92}",1
+722602,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-26"",""kanto-route-26""]",*,7652,"{""area"":[[22,88,32,108]],""inside"":true,""projected"":[23.1,92.6],""title"":""Route 26""}",1
+722603,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-27"",""kanto-route-27""]",*,7646,"{""entry"":""landmark #92 Route27"",""x"":20,""y"":100}",1
+722604,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-27"",""kanto-route-27""]",*,7652,"{""area"":[[0,103,32,118]],""inside"":true,""projected"":[11.9,101.4],""title"":""Route 27""}",1
+722605,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-28"",""kanto-route-28""]",*,7646,"{""entry"":""landmark #94 Route28"",""x"":20,""y"":68}",1
+722606,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-28"",""kanto-route-28""]",*,7652,"{""area"":[[8,79,23,88]],""inside"":false,""projected"":[11.9,66.4],""title"":""Route 28""}",0
+722607,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-3"",""kanto-route-3""]",*,7646,"{""entry"":""landmark #52 Route3"",""x"":64,""y"":52}",1
+722608,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-3"",""kanto-route-3""]",*,7652,"{""area"":[[63,47,88,56]],""inside"":true,""projected"":[73.5,48.9],""title"":""Route 3""}",1
+722609,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-4"",""kanto-route-4""]",*,7646,"{""entry"":""landmark #54 Route4"",""x"":88,""y"":52}",1
+722610,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-4"",""kanto-route-4""]",*,7652,"{""area"":[[79,39,88,48],[95,39,128,48]],""inside"":true,""projected"":[107.1,48.9],""title"":""Route 4""}",1
+722611,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-5"",""kanto-route-5""]",*,7646,"{""entry"":""landmark #58 Route5"",""x"":100,""y"":60}",1
+722612,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-5"",""kanto-route-5""]",*,7652,"{""area"":[[127,48,137,61]],""inside"":true,""projected"":[123.9,57.7],""title"":""Route 5""}",1
+722613,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-6"",""kanto-route-6""]",*,7646,"{""entry"":""landmark #60 Route6"",""x"":100,""y"":76}",1
+722614,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-6"",""kanto-route-6""]",*,7652,"{""area"":[[127,77,137,88]],""inside"":true,""projected"":[123.9,75.2],""title"":""Route 6""}",1
+722615,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-7"",""kanto-route-7""]",*,7646,"{""entry"":""landmark #63 Route7"",""x"":88,""y"":68}",1
+722616,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-7"",""kanto-route-7""]",*,7652,"{""area"":[[139,63,159,72]],""inside"":false,""projected"":[107.1,66.4],""title"":""Route 7""}",0
+722617,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-8"",""kanto-route-8""]",*,7646,"{""entry"":""landmark #64 Route8"",""x"":116,""y"":68}",1
+722618,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-8"",""kanto-route-8""]",*,7652,"{""area"":[[112,63,123,72]],""inside"":false,""projected"":[146.3,66.4],""title"":""Route 8""}",0
+722619,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-9"",""kanto-route-9""]",*,7646,"{""entry"":""landmark #65 Route9"",""x"":116,""y"":52}",1
+722620,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-route-9"",""kanto-route-9""]",*,7652,"{""area"":[[136,39,159,48]],""inside"":true,""projected"":[146.3,48.9],""title"":""Route 9""}",1
+722621,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7646,"{""entry"":""landmark #82 Route19"",""x"":92,""y"":128}",1
+722622,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7652,"{""area"":[[111,120,121,136]],""inside"":true,""projected"":[112.7,132.0],""title"":""Route 19""}",1
+722623,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7646,"{""entry"":""landmark #83 Route20"",""x"":76,""y"":132}",1
+722624,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7652,"{""area"":[[55,127,111,137]],""inside"":true,""projected"":[90.3,136.4],""title"":""Route 20""}",1
+722625,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7646,"{""entry"":""landmark #86 Route21"",""x"":52,""y"":120}",1
+722626,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7652,"{""area"":[[47,112,56,127]],""inside"":true,""projected"":[56.7,123.2],""title"":""Route 21""}",1
+722627,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-victory-road-1"",""kanto-victory-road-1""]",*,7646,"{""entry"":""landmark #88 VictoryRoad"",""x"":28,""y"":52}",1
+722628,map_position,"[""pokecrystal-c-kanto-town-map"",""kanto-victory-road-1"",""kanto-victory-road-1""]",*,7652,"{""area"":[[23,48,31,55]],""inside"":true,""projected"":[23.1,48.9],""title"":""Victory Road""}",1
+722629,map_position,"[""pokecrystal-c-kanto-town-map"",""mt-moon"",""mt-moon""]",*,7646,"{""entry"":""landmark #53 MtMoon"",""x"":76,""y"":52}",1
+722630,map_position,"[""pokecrystal-c-kanto-town-map"",""mt-moon"",""mt-moon""]",*,7652,"{""area"":[[88,39,96,48]],""inside"":true,""projected"":[90.3,48.9],""title"":""Mt. Moon""}",1
+722631,map_position,"[""pokecrystal-c-kanto-town-map"",""pallet-town"",""pallet-town""]",*,7646,"{""entry"":""landmark #47 PalletTown"",""x"":52,""y"":108}",1
+722632,map_position,"[""pokecrystal-c-kanto-town-map"",""pallet-town"",""pallet-town""]",*,7652,"{""area"":[[47,103,56,112]],""inside"":true,""projected"":[56.7,110.1],""title"":""Pallet Town""}",1
+722633,map_position,"[""pokecrystal-c-kanto-town-map"",""rock-tunnel"",""rock-tunnel""]",*,7646,"{""entry"":""landmark #66 RockTunnel"",""x"":132,""y"":52}",1
+722634,map_position,"[""pokecrystal-c-kanto-town-map"",""rock-tunnel"",""rock-tunnel""]",*,7652,"{""area"":[[160,40,168,47]],""inside"":true,""projected"":[168.7,48.9],""title"":""Rock Tunnel""}",1
+722635,map_position,"[""pokecrystal-c-kanto-town-map"",""tohjo-falls"",""tohjo-falls""]",*,7646,"{""entry"":""landmark #93 TohjoFalls"",""x"":12,""y"":100}",1
+722636,map_position,"[""pokecrystal-c-kanto-town-map"",""vermilion-city"",""vermilion-city""]",*,7646,"{""entry"":""landmark #61 VermilionCity"",""x"":100,""y"":84}",1
+722637,map_position,"[""pokecrystal-c-kanto-town-map"",""viridian-city"",""viridian-city""]",*,7646,"{""entry"":""landmark #49 ViridianCity"",""x"":52,""y"":76}",1
+722638,map_position,"[""pokecrystal-c-kanto-town-map"",""viridian-city"",""viridian-city""]",*,7652,"{""area"":[[47,76,56,92]],""inside"":true,""projected"":[56.7,75.2],""title"":""Viridian City""}",1
+722639,map_position,"[""pokeemerald-e-hoenn-region-map"",""abandoned-ship"",""abandoned-ship""]",*,7648,"{""entry"":""MAPSEC_ABANDONED_SHIP"",""x"":6,""y"":14}",1
+722640,map_position,"[""pokeemerald-e-hoenn-region-map"",""ancient-tomb"",""ancient-tomb""]",*,7648,"{""entry"":""MAPSEC_ANCIENT_TOMB"",""x"":13,""y"":2}",1
+722641,map_position,"[""pokeemerald-e-hoenn-region-map"",""artisan-cave"",""artisan-cave""]",*,7648,"{""entry"":""MAPSEC_ARTISAN_CAVE"",""x"":22,""y"":12}",1
+722642,map_position,"[""pokeemerald-e-hoenn-region-map"",""cave-of-origin"",""cave-of-origin""]",*,7648,"{""entry"":""MAPSEC_CAVE_OF_ORIGIN"",""x"":21,""y"":7}",1
+722643,map_position,"[""pokeemerald-e-hoenn-region-map"",""desert-ruins"",""desert-ruins""]",*,7648,"{""entry"":""MAPSEC_DESERT_RUINS"",""x"":8,""y"":3}",1
+722644,map_position,"[""pokeemerald-e-hoenn-region-map"",""desert-underpass"",""desert-underpass""]",*,7648,"{""entry"":""MAPSEC_DESERT_UNDERPASS"",""x"":2,""y"":0}",1
+722645,map_position,"[""pokeemerald-e-hoenn-region-map"",""dewford-town"",""dewford-town""]",*,7648,"{""entry"":""MAPSEC_DEWFORD_TOWN"",""x"":2,""y"":14}",1
+722646,map_position,"[""pokeemerald-e-hoenn-region-map"",""dewford-town"",""dewford-town""]",*,7651,"{""area"":[[38,185,46,193]],""inside"":true,""projected"":[35.2,184.9],""title"":""Dewford Town""}",1
+722647,map_position,"[""pokeemerald-e-hoenn-region-map"",""ever-grande-city"",""ever-grande-city""]",*,7648,"{""entry"":""MAPSEC_EVER_GRANDE_CITY"",""shape"":[[27,8],[28,8],[28,10],[27,10]],""x"":27,""y"":8}",1
+722648,map_position,"[""pokeemerald-e-hoenn-region-map"",""ever-grande-city"",""ever-grande-city""]",*,7651,"{""area"":[[268,130,276,144]],""inside"":true,""projected"":[257.9,128.9],""title"":""Evergrande City""}",1
+722649,map_position,"[""pokeemerald-e-hoenn-region-map"",""fiery-path"",""fiery-path""]",*,7648,"{""entry"":""MAPSEC_FIERY_PATH"",""x"":6,""y"":3}",1
+722650,map_position,"[""pokeemerald-e-hoenn-region-map"",""fortree-city"",""fortree-city""]",*,7648,"{""entry"":""MAPSEC_FORTREE_CITY"",""x"":12,""y"":0}",1
+722651,map_position,"[""pokeemerald-e-hoenn-region-map"",""fortree-city"",""fortree-city""]",*,7651,"{""area"":[[109,43,117,51]],""inside"":false,""projected"":[122.5,28.1],""title"":""Fortree City""}",0
+722652,map_position,"[""pokeemerald-e-hoenn-region-map"",""granite-cave"",""granite-cave""]",*,7648,"{""entry"":""MAPSEC_GRANITE_CAVE"",""x"":1,""y"":13}",1
+722653,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-altering-cave"",""hoenn-altering-cave""]",*,7648,"{""entry"":""MAPSEC_ALTERING_CAVE"",""x"":6,""y"":8}",1
+722654,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-battle-tower"",""hoenn-battle-tower""]",*,7648,"{""entry"":""MAPSEC_BATTLE_FRONTIER"",""x"":22,""y"":12}",1
+722655,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-101"",""hoenn-route-101""]",*,7648,"{""entry"":""MAPSEC_ROUTE_101"",""x"":4,""y"":10}",1
+722656,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-101"",""hoenn-route-101""]",*,7651,"{""area"":[[57,130,65,147]],""inside"":true,""projected"":[52.7,140.1],""title"":""Route 101""}",1
+722657,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-102"",""hoenn-route-102""]",*,7648,"{""entry"":""MAPSEC_ROUTE_102"",""shape"":[[2,9],[4,9],[4,10],[2,10]],""x"":2,""y"":9}",1
+722658,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-102"",""hoenn-route-102""]",*,7651,"{""area"":[[45,122,57,130]],""inside"":true,""projected"":[44.0,134.5],""title"":""Route 102""}",1
+722659,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-103"",""hoenn-route-103""]",*,7648,"{""entry"":""MAPSEC_ROUTE_103"",""shape"":[[4,8],[8,8],[8,9],[4,9]],""x"":4,""y"":8}",1
+722660,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-103"",""hoenn-route-103""]",*,7651,"{""area"":[[57,115,85,123]],""inside"":true,""projected"":[70.2,123.3],""title"":""Route 103""}",1
+722661,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-104"",""hoenn-route-104""]",*,7648,"{""entry"":""MAPSEC_ROUTE_104"",""shape"":[[0,7],[1,7],[1,10],[0,10]],""x"":0,""y"":7}",1
+722662,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-104"",""hoenn-route-104""]",*,7651,"{""area"":[[11,122,29,129],[11,97,19,122]],""inside"":true,""projected"":[22.1,123.3],""title"":""Route 104""}",1
+722663,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-105"",""hoenn-route-105""]",*,7648,"{""entry"":""MAPSEC_ROUTE_105"",""shape"":[[0,10],[1,10],[1,13],[0,13]],""x"":0,""y"":10}",1
+722664,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-105"",""hoenn-route-105""]",*,7651,"{""area"":[[11,129,19,177]],""inside"":true,""projected"":[22.1,156.9],""title"":""Route 105""}",1
+722665,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-106"",""hoenn-route-106""]",*,7648,"{""entry"":""MAPSEC_ROUTE_106"",""shape"":[[0,13],[2,13],[2,14],[0,14]],""x"":0,""y"":13}",1
+722666,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-106"",""hoenn-route-106""]",*,7651,"{""area"":[[11,177,46,185]],""inside"":true,""projected"":[26.5,179.3],""title"":""Route 106""}",1
+722667,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-107"",""hoenn-route-107""]",*,7648,"{""entry"":""MAPSEC_ROUTE_107"",""shape"":[[3,14],[6,14],[6,15],[3,15]],""x"":3,""y"":14}",1
+722668,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-107"",""hoenn-route-107""]",*,7651,"{""area"":[[46,186,61,192]],""inside"":true,""projected"":[57.1,190.5],""title"":""Route 107""}",1
+722669,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-108"",""hoenn-route-108""]",*,7648,"{""entry"":""MAPSEC_ROUTE_108"",""shape"":[[6,14],[8,14],[8,15],[6,15]],""x"":6,""y"":14}",1
+722670,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-108"",""hoenn-route-108""]",*,7651,"{""area"":[[61,186,85,192]],""inside"":true,""projected"":[78.9,190.5],""title"":""Route 108""}",1
+722671,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-109"",""hoenn-route-109""]",*,7648,"{""entry"":""MAPSEC_ROUTE_109"",""shape"":[[8,12],[9,12],[9,15],[8,15]],""x"":8,""y"":12}",1
+722672,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-109"",""hoenn-route-109""]",*,7651,"{""area"":[[85,155,93,193]],""inside"":true,""projected"":[92.0,179.3],""title"":""Route 109""}",1
+722673,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-110"",""hoenn-route-110""]",*,7648,"{""entry"":""MAPSEC_ROUTE_110"",""shape"":[[8,7],[9,7],[9,10],[8,10]],""x"":8,""y"":7}",1
+722674,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-110"",""hoenn-route-110""]",*,7651,"{""area"":[[85,104,93,140]],""inside"":true,""projected"":[92.0,123.3],""title"":""Route 110""}",1
+722675,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-111"",""hoenn-route-111""]",*,7648,"{""entry"":""MAPSEC_ROUTE_111"",""shape"":[[8,0],[9,0],[9,6],[8,6]],""x"":8,""y"":0}",1
+722676,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-111"",""hoenn-route-111""]",*,7651,"{""area"":[[85,43,93,89]],""inside"":true,""projected"":[92.0,61.7],""title"":""Route 111""}",1
+722677,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-112"",""hoenn-route-112""]",*,7648,"{""entry"":""MAPSEC_ROUTE_112"",""shape"":[[6,3],[8,3],[8,4],[6,4]],""x"":6,""y"":3}",1
+722678,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-112"",""hoenn-route-112""]",*,7651,"{""area"":[[72,64,85,72]],""inside"":true,""projected"":[78.9,67.3],""title"":""Route 112""}",1
+722679,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-113"",""hoenn-route-113""]",*,7648,"{""entry"":""MAPSEC_ROUTE_113"",""shape"":[[4,0],[8,0],[8,1],[4,1]],""x"":4,""y"":0}",1
+722680,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-113"",""hoenn-route-113""]",*,7651,"{""area"":[[59,43,85,51]],""inside"":true,""projected"":[70.2,33.7],""title"":""Route 113""}",1
+722681,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-114"",""hoenn-route-114""]",*,7648,"{""entry"":""MAPSEC_ROUTE_114"",""shape"":[[1,0],[3,0],[3,3],[1,3]],""x"":1,""y"":0}",1
+722682,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-114"",""hoenn-route-114""]",*,7651,"{""area"":[[27,43,44,51],[27,43,35,63]],""inside"":true,""projected"":[35.2,44.9],""title"":""Route 114""}",1
+722683,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-115"",""hoenn-route-115""]",*,7648,"{""entry"":""MAPSEC_ROUTE_115"",""shape"":[[0,2],[1,2],[1,5],[0,5]],""x"":0,""y"":2}",1
+722684,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-115"",""hoenn-route-115""]",*,7651,"{""area"":[[11,55,19,82]],""inside"":true,""projected"":[22.1,67.3],""title"":""Route 115""}",1
+722685,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-116"",""hoenn-route-116""]",*,7648,"{""entry"":""MAPSEC_ROUTE_116"",""shape"":[[1,5],[5,5],[5,6],[1,6]],""x"":1,""y"":5}",1
+722686,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-116"",""hoenn-route-116""]",*,7651,"{""area"":[[26,82,65,90]],""inside"":true,""projected"":[44.0,89.7],""title"":""Route 116""}",1
+722687,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-117"",""hoenn-route-117""]",*,7648,"{""entry"":""MAPSEC_ROUTE_117"",""shape"":[[5,6],[8,6],[8,7],[5,7]],""x"":5,""y"":6}",1
+722688,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-117"",""hoenn-route-117""]",*,7651,"{""area"":[[65,89,85,97]],""inside"":true,""projected"":[74.5,100.9],""title"":""Route 117""}",1
+722689,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-118"",""hoenn-route-118""]",*,7648,"{""entry"":""MAPSEC_ROUTE_118"",""shape"":[[10,6],[12,6],[12,7],[10,7]],""x"":10,""y"":6}",1
+722690,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-118"",""hoenn-route-118""]",*,7651,"{""area"":[[99,89,112,97]],""inside"":true,""projected"":[113.8,100.9],""title"":""Route 118""}",1
+722691,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-119"",""hoenn-route-119""]",*,7648,"{""entry"":""MAPSEC_ROUTE_119"",""shape"":[[11,0],[12,0],[12,6],[11,6]],""x"":11,""y"":0}",1
+722692,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-119"",""hoenn-route-119""]",*,7651,"{""area"":[[100,43,108,89]],""inside"":true,""projected"":[118.2,61.7],""title"":""Route 119""}",1
+722693,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-120"",""hoenn-route-120""]",*,7648,"{""entry"":""MAPSEC_ROUTE_120"",""shape"":[[13,0],[14,0],[14,4],[13,4]],""x"":13,""y"":0}",1
+722694,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-120"",""hoenn-route-120""]",*,7651,"{""area"":[[118,43,125,69]],""inside"":true,""projected"":[135.6,50.5],""title"":""Route 120""}",1
+722695,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-121"",""hoenn-route-121""]",*,7648,"{""entry"":""MAPSEC_ROUTE_121"",""shape"":[[14,3],[18,3],[18,4],[14,4]],""x"":14,""y"":3}",1
+722696,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-121"",""hoenn-route-121""]",*,7651,"{""area"":[[126,61,156,70]],""inside"":true,""projected"":[157.5,67.3],""title"":""Route 121""}",1
+722697,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-122"",""hoenn-route-122""]",*,7648,"{""entry"":""MAPSEC_ROUTE_122"",""shape"":[[16,4],[17,4],[17,6],[16,6]],""x"":16,""y"":4}",1
+722698,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-122"",""hoenn-route-122""]",*,7651,"{""area"":[[142,69,149,89]],""inside"":false,""projected"":[161.8,84.1],""title"":""Route 122""}",0
+722699,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-123"",""hoenn-route-123""]",*,7648,"{""entry"":""MAPSEC_ROUTE_123"",""shape"":[[12,6],[17,6],[17,7],[12,7]],""x"":12,""y"":6}",1
+722700,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-123"",""hoenn-route-123""]",*,7651,"{""area"":[[112,89,150,97]],""inside"":true,""projected"":[144.4,100.9],""title"":""Route 123""}",1
+722701,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-124"",""hoenn-route-124""]",*,7648,"{""entry"":""MAPSEC_ROUTE_124"",""shape"":[[20,3],[24,3],[24,6],[20,6]],""x"":20,""y"":3}",1
+722702,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-124"",""hoenn-route-124""]",*,7651,"{""area"":[[171,61,227,69],[183,69,227,86]],""inside"":true,""projected"":[209.9,78.5],""title"":""Route 124""}",1
+722703,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-125"",""hoenn-route-125""]",*,7648,"{""entry"":""MAPSEC_ROUTE_125"",""shape"":[[24,3],[26,3],[26,5],[24,5]],""x"":24,""y"":3}",1
+722704,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-125"",""hoenn-route-125""]",*,7651,"{""area"":[[227,61,242,79]],""inside"":true,""projected"":[236.1,72.9],""title"":""Route 125""}",1
+722705,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-126"",""hoenn-route-126""]",*,7648,"{""entry"":""MAPSEC_ROUTE_126"",""shape"":[[20,6],[23,6],[23,9],[20,9]],""x"":20,""y"":6}",1
+722706,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-126"",""hoenn-route-126""]",*,7651,"{""area"":[[183,86,223,134]],""inside"":true,""projected"":[205.5,112.1],""title"":""Route 126""}",1
+722707,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-127"",""hoenn-route-127""]",*,7648,"{""entry"":""MAPSEC_ROUTE_127"",""shape"":[[23,6],[26,6],[26,9],[23,9]],""x"":23,""y"":6}",1
+722708,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-127"",""hoenn-route-127""]",*,7651,"{""area"":[[223,86,241,136]],""inside"":true,""projected"":[231.7,112.1],""title"":""Route 127""}",1
+722709,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-128"",""hoenn-route-128""]",*,7648,"{""entry"":""MAPSEC_ROUTE_128"",""shape"":[[23,9],[27,9],[27,10],[23,10]],""x"":23,""y"":9}",1
+722710,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-128"",""hoenn-route-128""]",*,7651,"{""area"":[[223,136,268,144]],""inside"":true,""projected"":[236.1,134.5],""title"":""Route 128""}",1
+722711,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-129"",""hoenn-route-129""]",*,7648,"{""entry"":""MAPSEC_ROUTE_129"",""shape"":[[24,10],[26,10],[26,11],[24,11]],""x"":24,""y"":10}",1
+722712,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-129"",""hoenn-route-129""]",*,7651,"{""area"":[[222,144,242,155]],""inside"":true,""projected"":[236.1,145.7],""title"":""Route 129""}",1
+722713,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-130"",""hoenn-route-130""]",*,7648,"{""entry"":""MAPSEC_ROUTE_130"",""shape"":[[21,10],[24,10],[24,11],[21,11]],""x"":21,""y"":10}",1
+722714,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-130"",""hoenn-route-130""]",*,7651,"{""area"":[[204,147,222,155]],""inside"":true,""projected"":[214.2,145.7],""title"":""Route 130""}",1
+722715,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-131"",""hoenn-route-131""]",*,7648,"{""entry"":""MAPSEC_ROUTE_131"",""shape"":[[18,10],[21,10],[21,11],[18,11]],""x"":18,""y"":10}",1
+722716,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-131"",""hoenn-route-131""]",*,7651,"{""area"":[[180,147,204,155]],""inside"":true,""projected"":[188.0,145.7],""title"":""Route 131""}",1
+722717,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-132"",""hoenn-route-132""]",*,7648,"{""entry"":""MAPSEC_ROUTE_132"",""shape"":[[15,10],[17,10],[17,11],[15,11]],""x"":15,""y"":10}",1
+722718,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-132"",""hoenn-route-132""]",*,7651,"{""area"":[[153,147,172,155]],""inside"":true,""projected"":[157.5,145.7],""title"":""Route 132""}",1
+722719,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-133"",""hoenn-route-133""]",*,7648,"{""entry"":""MAPSEC_ROUTE_133"",""shape"":[[12,10],[15,10],[15,11],[12,11]],""x"":12,""y"":10}",1
+722720,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-133"",""hoenn-route-133""]",*,7651,"{""area"":[[131,147,153,155]],""inside"":true,""projected"":[135.6,145.7],""title"":""Route 133""}",1
+722721,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-134"",""hoenn-route-134""]",*,7648,"{""entry"":""MAPSEC_ROUTE_134"",""shape"":[[9,10],[12,10],[12,11],[9,11]],""x"":9,""y"":10}",1
+722722,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-route-134"",""hoenn-route-134""]",*,7651,"{""area"":[[100,147,131,155]],""inside"":true,""projected"":[109.4,145.7],""title"":""Route 134""}",1
+722723,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-safari-zone"",""hoenn-safari-zone""]",*,7648,"{""entry"":""MAPSEC_SAFARI_ZONE"",""x"":16,""y"":2}",1
+722724,map_position,"[""pokeemerald-e-hoenn-region-map"",""hoenn-victory-road"",""hoenn-victory-road""]",*,7648,"{""entry"":""MAPSEC_VICTORY_ROAD"",""x"":27,""y"":9}",1
+722725,map_position,"[""pokeemerald-e-hoenn-region-map"",""island-cave"",""island-cave""]",*,7648,"{""entry"":""MAPSEC_ISLAND_CAVE"",""x"":0,""y"":10}",1
+722726,map_position,"[""pokeemerald-e-hoenn-region-map"",""jagged-pass"",""jagged-pass""]",*,7648,"{""entry"":""MAPSEC_JAGGED_PASS"",""x"":6,""y"":3}",1
+722727,map_position,"[""pokeemerald-e-hoenn-region-map"",""lilycove-city"",""lilycove-city""]",*,7648,"{""entry"":""MAPSEC_LILYCOVE_CITY"",""shape"":[[18,3],[20,3],[20,4],[18,4]],""x"":18,""y"":3}",1
+722728,map_position,"[""pokeemerald-e-hoenn-region-map"",""lilycove-city"",""lilycove-city""]",*,7651,"{""area"":[[156,61,171,76]],""inside"":false,""projected"":[183.7,67.3],""title"":""Lilycove City""}",0
+722729,map_position,"[""pokeemerald-e-hoenn-region-map"",""littleroot-town"",""littleroot-town""]",*,7648,"{""entry"":""MAPSEC_LITTLEROOT_TOWN"",""x"":4,""y"":11}",1
+722730,map_position,"[""pokeemerald-e-hoenn-region-map"",""littleroot-town"",""littleroot-town""]",*,7651,"{""area"":[[57,147,65,155]],""inside"":true,""projected"":[52.7,151.3],""title"":""Littleroot Town""}",1
+722731,map_position,"[""pokeemerald-e-hoenn-region-map"",""magma-hideout"",""magma-hideout""]",*,7648,"{""entry"":""MAPSEC_MAGMA_HIDEOUT"",""x"":6,""y"":3}",1
+722732,map_position,"[""pokeemerald-e-hoenn-region-map"",""meteor-falls"",""meteor-falls""]",*,7648,"{""entry"":""MAPSEC_METEOR_FALLS"",""x"":0,""y"":3}",1
+722733,map_position,"[""pokeemerald-e-hoenn-region-map"",""meteor-falls"",""meteor-falls""]",*,7651,"{""area"":[[18,55,27,63]],""inside"":true,""projected"":[17.8,61.7],""title"":""Meteor Falls""}",1
+722734,map_position,"[""pokeemerald-e-hoenn-region-map"",""mirage-tower"",""mirage-tower""]",*,7648,"{""entry"":""MAPSEC_MIRAGE_TOWER"",""x"":8,""y"":2}",1
+722735,map_position,"[""pokeemerald-e-hoenn-region-map"",""mossdeep-city"",""mossdeep-city""]",*,7648,"{""entry"":""MAPSEC_MOSSDEEP_CITY"",""shape"":[[24,5],[26,5],[26,6],[24,6]],""x"":24,""y"":5}",1
+722736,map_position,"[""pokeemerald-e-hoenn-region-map"",""mossdeep-city"",""mossdeep-city""]",*,7651,"{""area"":[[227,79,242,87]],""inside"":true,""projected"":[236.1,89.7],""title"":""Mossdeep City""}",1
+722737,map_position,"[""pokeemerald-e-hoenn-region-map"",""mt-pyre"",""mt-pyre""]",*,7648,"{""entry"":""MAPSEC_MT_PYRE"",""x"":16,""y"":4}",1
+722738,map_position,"[""pokeemerald-e-hoenn-region-map"",""new-mauville"",""new-mauville""]",*,7648,"{""entry"":""MAPSEC_NEW_MAUVILLE"",""x"":8,""y"":7}",1
+722739,map_position,"[""pokeemerald-e-hoenn-region-map"",""pacifidlog-town"",""pacifidlog-town""]",*,7648,"{""entry"":""MAPSEC_PACIFIDLOG_TOWN"",""x"":17,""y"":10}",1
+722740,map_position,"[""pokeemerald-e-hoenn-region-map"",""pacifidlog-town"",""pacifidlog-town""]",*,7651,"{""area"":[[172,147,180,155]],""inside"":true,""projected"":[166.2,140.1],""title"":""Pacifidlog Town""}",1
+722741,map_position,"[""pokeemerald-e-hoenn-region-map"",""petalburg-city"",""petalburg-city""]",*,7648,"{""entry"":""MAPSEC_PETALBURG_CITY"",""x"":1,""y"":9}",1
+722742,map_position,"[""pokeemerald-e-hoenn-region-map"",""petalburg-city"",""petalburg-city""]",*,7651,"{""area"":[[30,122,45,130]],""inside"":true,""projected"":[26.5,128.9],""title"":""Petalburg City""}",1
+722743,map_position,"[""pokeemerald-e-hoenn-region-map"",""petalburg-woods"",""petalburg-woods""]",*,7648,"{""entry"":""MAPSEC_PETALBURG_WOODS"",""x"":0,""y"":8}",1
+722744,map_position,"[""pokeemerald-e-hoenn-region-map"",""rustboro-city"",""rustboro-city""]",*,7648,"{""entry"":""MAPSEC_RUSTBORO_CITY"",""shape"":[[0,5],[1,5],[1,7],[0,7]],""x"":0,""y"":5}",1
+722745,map_position,"[""pokeemerald-e-hoenn-region-map"",""rustboro-city"",""rustboro-city""]",*,7651,"{""area"":[[11,82,26,90],[11,82,19,97]],""inside"":true,""projected"":[22.1,95.3],""title"":""Rustboro City""}",1
+722746,map_position,"[""pokeemerald-e-hoenn-region-map"",""rusturf-tunnel"",""rusturf-tunnel""]",*,7648,"{""entry"":""MAPSEC_RUSTURF_TUNNEL"",""x"":2,""y"":5}",1
+722747,map_position,"[""pokeemerald-e-hoenn-region-map"",""seafloor-cavern"",""seafloor-cavern""]",*,7648,"{""entry"":""MAPSEC_SEAFLOOR_CAVERN"",""x"":24,""y"":9}",1
+722748,map_position,"[""pokeemerald-e-hoenn-region-map"",""shoal-cave"",""shoal-cave""]",*,7648,"{""entry"":""MAPSEC_SHOAL_CAVE"",""x"":24,""y"":4}",1
+722749,map_position,"[""pokeemerald-e-hoenn-region-map"",""sky-pillar"",""sky-pillar""]",*,7648,"{""entry"":""MAPSEC_SKY_PILLAR"",""x"":19,""y"":10}",1
+722750,map_position,"[""pokeemerald-e-hoenn-region-map"",""slateport-city"",""slateport-city""]",*,7648,"{""entry"":""MAPSEC_SLATEPORT_CITY"",""shape"":[[8,10],[9,10],[9,12],[8,12]],""x"":8,""y"":10}",1
+722751,map_position,"[""pokeemerald-e-hoenn-region-map"",""slateport-city"",""slateport-city""]",*,7651,"{""area"":[[85,140,100,155]],""inside"":true,""projected"":[92.0,151.3],""title"":""Slateport City""}",1
+722752,map_position,"[""pokeemerald-e-hoenn-region-map"",""sootopolis-city"",""sootopolis-city""]",*,7648,"{""entry"":""MAPSEC_SOOTOPOLIS_CITY"",""x"":21,""y"":7}",1
+722753,map_position,"[""pokeemerald-e-hoenn-region-map"",""sootopolis-city"",""sootopolis-city""]",*,7651,"{""area"":[[199,109,207,117]],""inside"":true,""projected"":[201.1,106.5],""title"":""Sootopolis City""}",1
+722754,map_position,"[""pokeemerald-e-hoenn-region-map"",""southern-island"",""southern-island""]",*,7648,"{""entry"":""MAPSEC_SOUTHERN_ISLAND"",""x"":12,""y"":14}",1
+722755,map_position,"[""pokeemerald-e-hoenn-region-map"",""southern-island"",""southern-island""]",*,7651,"{""area"":[[268,196,280,208]],""inside"":false,""projected"":[122.5,184.9],""title"":""Southern Island""}",0
+722756,map_position,"[""pokeemerald-e-hoenn-region-map"",""team-aqua-hideout"",""team-aqua-hideout""]",*,7648,"{""entry"":""MAPSEC_AQUA_HIDEOUT"",""x"":19,""y"":3}",1
+722757,map_position,"[""pokeemerald-e-hoenn-region-map"",""underwater-route-124"",""underwater-route-124""]",*,7648,"{""entry"":""MAPSEC_UNDERWATER_124"",""shape"":[[20,3],[24,3],[24,6],[20,6]],""x"":20,""y"":3}",1
+722758,map_position,"[""pokeemerald-e-hoenn-region-map"",""underwater-route-126"",""underwater-route-126""]",*,7648,"{""entry"":""MAPSEC_UNDERWATER_126"",""shape"":[[20,6],[23,6],[23,9],[20,9]],""x"":20,""y"":6}",1
+722759,map_position,"[""pokefirered-frlg-kanto-region-map"",""celadon-city"",""celadon-city""]",*,7649,"{""entry"":""MAPSEC_CELADON_CITY"",""x"":11,""y"":6}",1
+722760,map_position,"[""pokefirered-frlg-kanto-region-map"",""celadon-city"",""celadon-city""]",*,7653,"{""area"":[[104,64,111,72]],""inside"":true,""projected"":[105.2,65.6],""title"":""Celadon City""}",1
+722761,map_position,"[""pokefirered-frlg-kanto-region-map"",""cerulean-cave"",""cerulean-cave""]",*,7649,"{""entry"":""MAPSEC_CERULEAN_CAVE (grille du calque des donjons)"",""x"":14,""y"":3}",1
+722762,map_position,"[""pokefirered-frlg-kanto-region-map"",""cerulean-city"",""cerulean-city""]",*,7649,"{""entry"":""MAPSEC_CERULEAN_CITY"",""x"":14,""y"":3}",1
+722763,map_position,"[""pokefirered-frlg-kanto-region-map"",""cerulean-city"",""cerulean-city""]",*,7653,"{""area"":[[127,39,137,48]],""inside"":true,""projected"":[129.4,41.9],""title"":""Cerulean City""}",1
+722764,map_position,"[""pokefirered-frlg-kanto-region-map"",""cinnabar-island"",""cinnabar-island""]",*,7649,"{""entry"":""MAPSEC_CINNABAR_ISLAND"",""x"":4,""y"":14}",1
+722765,map_position,"[""pokefirered-frlg-kanto-region-map"",""cinnabar-island"",""cinnabar-island""]",*,7653,"{""area"":[[47,128,55,136]],""inside"":true,""projected"":[48.7,128.9],""title"":""Cinnabar Island""}",1
+722766,map_position,"[""pokefirered-frlg-kanto-region-map"",""digletts-cave"",""digletts-cave""]",*,7649,"{""entry"":""MAPSEC_DIGLETTS_CAVE (grille du calque des donjons, cases non contiguës : première case ; cases [[4, 5], [15, 9]])"",""x"":4,""y"":5}",1
+722767,map_position,"[""pokefirered-frlg-kanto-region-map"",""digletts-cave"",""digletts-cave""]",*,7653,"{""area"":[[136,88,144,96]],""inside"":false,""projected"":[48.7,57.7],""title"":""Diglett's Cave""}",0
+722768,map_position,"[""pokefirered-frlg-kanto-region-map"",""fuchsia-city"",""fuchsia-city""]",*,7649,"{""entry"":""MAPSEC_FUCHSIA_CITY"",""x"":12,""y"":12}",1
+722769,map_position,"[""pokefirered-frlg-kanto-region-map"",""fuchsia-city"",""fuchsia-city""]",*,7653,"{""area"":[[112,112,120,120]],""inside"":true,""projected"":[113.2,113.1],""title"":""Fuchsia City""}",1
+722770,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-power-plant"",""kanto-power-plant""]",*,7649,"{""entry"":""MAPSEC_POWER_PLANT (grille du calque des donjons)"",""x"":18,""y"":4}",1
+722771,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-power-plant"",""kanto-power-plant""]",*,7653,"{""area"":[[160,50,168,57]],""inside"":true,""projected"":[161.6,49.8],""title"":""Power Plant""}",1
+722772,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-1"",""kanto-route-1""]",*,7649,"{""entry"":""MAPSEC_ROUTE_1"",""shape"":[[4,9],[5,9],[5,11],[4,11]],""x"":4,""y"":9}",1
+722773,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-1"",""kanto-route-1""]",*,7653,"{""area"":[[47,92,56,103]],""inside"":true,""projected"":[52.8,97.2],""title"":""Route 1""}",1
+722774,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-10"",""kanto-route-10""]",*,7649,"{""entry"":""MAPSEC_ROUTE_10"",""shape"":[[18,3],[19,3],[19,6],[18,6]],""x"":18,""y"":3}",1
+722775,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-10"",""kanto-route-10""]",*,7653,"{""area"":[[159,39,168,64]],""inside"":true,""projected"":[165.6,53.8],""title"":""Route 10""}",1
+722776,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-11"",""kanto-route-11""]",*,7649,"{""entry"":""MAPSEC_ROUTE_11"",""shape"":[[15,9],[18,9],[18,10],[15,10]],""x"":15,""y"":9}",1
+722777,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-11"",""kanto-route-11""]",*,7653,"{""area"":[[144,87,159,96]],""inside"":true,""projected"":[149.5,93.3],""title"":""Route 11""}",1
+722778,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-12"",""kanto-route-12""]",*,7649,"{""entry"":""MAPSEC_ROUTE_12"",""shape"":[[18,7],[19,7],[19,12],[18,12]],""x"":18,""y"":7}",1
+722779,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-12"",""kanto-route-12""]",*,7653,"{""area"":[[159,72,168,104]],""inside"":true,""projected"":[165.6,93.3],""title"":""Route 12""}",1
+722780,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-13"",""kanto-route-13""]",*,7649,"{""entry"":""MAPSEC_ROUTE_13"",""shape"":[[16,11],[18,11],[18,12],[16,12]],""x"":16,""y"":11}",1
+722781,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-13"",""kanto-route-13""]",*,7653,"{""area"":[[143,103,168,112]],""inside"":true,""projected"":[153.5,109.1],""title"":""Route 13""}",1
+722782,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-14"",""kanto-route-14""]",*,7649,"{""entry"":""MAPSEC_ROUTE_14"",""shape"":[[15,11],[16,11],[16,13],[15,13]],""x"":15,""y"":11}",1
+722783,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-14"",""kanto-route-14""]",*,7653,"{""area"":[[135,103,145,120]],""inside"":true,""projected"":[141.5,113.1],""title"":""Route 14""}",1
+722784,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-15"",""kanto-route-15""]",*,7649,"{""entry"":""MAPSEC_ROUTE_15"",""shape"":[[13,12],[15,12],[15,13],[13,13]],""x"":13,""y"":12}",1
+722785,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-15"",""kanto-route-15""]",*,7653,"{""area"":[[120,111,135,120]],""inside"":true,""projected"":[129.4,117.0],""title"":""Route 15""}",1
+722786,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-16"",""kanto-route-16""]",*,7649,"{""entry"":""MAPSEC_ROUTE_16"",""shape"":[[7,6],[11,6],[11,7],[7,7]],""x"":7,""y"":6}",1
+722787,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-16"",""kanto-route-16""]",*,7653,"{""area"":[[71,63,103,72]],""inside"":true,""projected"":[89.0,69.6],""title"":""Route 16""}",1
+722788,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-17"",""kanto-route-17""]",*,7649,"{""entry"":""MAPSEC_ROUTE_17"",""shape"":[[7,7],[8,7],[8,12],[7,12]],""x"":7,""y"":7}",1
+722789,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-17"",""kanto-route-17""]",*,7653,"{""area"":[[71,72,80,112]],""inside"":true,""projected"":[77.0,93.3],""title"":""Route 17""}",1
+722790,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-18"",""kanto-route-18""]",*,7649,"{""entry"":""MAPSEC_ROUTE_18"",""shape"":[[7,12],[12,12],[12,13],[7,13]],""x"":7,""y"":12}",1
+722791,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-18"",""kanto-route-18""]",*,7653,"{""area"":[[71,111,112,120]],""inside"":true,""projected"":[93.1,117.0],""title"":""Route 18""}",1
+722792,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-2"",""kanto-route-2""]",*,7649,"{""entry"":""MAPSEC_ROUTE_2"",""shape"":[[4,5],[5,5],[5,8],[4,8]],""x"":4,""y"":5}",1
+722793,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-2"",""kanto-route-2""]",*,7653,"{""area"":[[47,71,56,76]],""inside"":true,""projected"":[52.8,69.6],""title"":""Route 2""}",1
+722794,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-22"",""kanto-route-22""]",*,7649,"{""entry"":""MAPSEC_ROUTE_22"",""shape"":[[2,8],[4,8],[4,9],[2,9]],""x"":2,""y"":8}",1
+722795,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-22"",""kanto-route-22""]",*,7653,"{""area"":[[31,79,48,88]],""inside"":true,""projected"":[40.7,85.4],""title"":""Route 22""}",1
+722796,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-23"",""kanto-route-23""]",*,7649,"{""entry"":""MAPSEC_ROUTE_23"",""shape"":[[2,4],[3,4],[3,8],[2,8]],""x"":2,""y"":4}",1
+722797,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-23"",""kanto-route-23""]",*,7653,"{""area"":[[22,55,32,79]],""inside"":true,""projected"":[36.6,65.6],""title"":""Route 23""}",1
+722798,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-24"",""kanto-route-24""]",*,7649,"{""entry"":""MAPSEC_ROUTE_24"",""shape"":[[14,1],[15,1],[15,3],[14,3]],""x"":14,""y"":1}",1
+722799,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-24"",""kanto-route-24""]",*,7653,"{""area"":[[127,23,136,40]],""inside"":true,""projected"":[133.4,34.0],""title"":""Route 24""}",1
+722800,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-25"",""kanto-route-25""]",*,7649,"{""entry"":""MAPSEC_ROUTE_25"",""shape"":[[15,1],[17,1],[17,2],[15,2]],""x"":15,""y"":1}",1
+722801,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-25"",""kanto-route-25""]",*,7653,"{""area"":[[136,23,152,33]],""inside"":true,""projected"":[145.5,30.1],""title"":""Route 25""}",1
+722802,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-3"",""kanto-route-3""]",*,7649,"{""entry"":""MAPSEC_ROUTE_3"",""shape"":[[5,4],[9,4],[9,5],[5,5]],""x"":5,""y"":4}",1
+722803,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-3"",""kanto-route-3""]",*,7653,"{""area"":[[63,47,88,56]],""inside"":true,""projected"":[72.9,53.8],""title"":""Route 3""}",1
+722804,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-4"",""kanto-route-4""]",*,7649,"{""entry"":""MAPSEC_ROUTE_4"",""shape"":[[8,3],[14,3],[14,4],[8,4]],""x"":8,""y"":3}",1
+722805,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-4"",""kanto-route-4""]",*,7653,"{""area"":[[79,39,88,48],[95,39,128,48]],""inside"":true,""projected"":[105.2,45.9],""title"":""Route 4""}",1
+722806,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-5"",""kanto-route-5""]",*,7649,"{""entry"":""MAPSEC_ROUTE_5"",""shape"":[[14,4],[15,4],[15,6],[14,6]],""x"":14,""y"":4}",1
+722807,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-5"",""kanto-route-5""]",*,7653,"{""area"":[[127,48,137,61]],""inside"":true,""projected"":[133.4,57.7],""title"":""Route 5""}",1
+722808,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-6"",""kanto-route-6""]",*,7649,"{""entry"":""MAPSEC_ROUTE_6"",""shape"":[[14,7],[15,7],[15,9],[14,9]],""x"":14,""y"":7}",1
+722809,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-6"",""kanto-route-6""]",*,7653,"{""area"":[[127,77,137,88]],""inside"":true,""projected"":[133.4,81.4],""title"":""Route 6""}",1
+722810,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-7"",""kanto-route-7""]",*,7649,"{""entry"":""MAPSEC_ROUTE_7"",""shape"":[[12,6],[14,6],[14,7],[12,7]],""x"":12,""y"":6}",1
+722811,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-7"",""kanto-route-7""]",*,7653,"{""area"":[[139,63,159,72]],""inside"":false,""projected"":[121.3,69.6],""title"":""Route 7""}",0
+722812,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-8"",""kanto-route-8""]",*,7649,"{""entry"":""MAPSEC_ROUTE_8"",""shape"":[[15,6],[18,6],[18,7],[15,7]],""x"":15,""y"":6}",1
+722813,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-8"",""kanto-route-8""]",*,7653,"{""area"":[[112,63,123,72]],""inside"":false,""projected"":[149.5,69.6],""title"":""Route 8""}",0
+722814,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-9"",""kanto-route-9""]",*,7649,"{""entry"":""MAPSEC_ROUTE_9"",""shape"":[[15,3],[18,3],[18,4],[15,4]],""x"":15,""y"":3}",1
+722815,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-route-9"",""kanto-route-9""]",*,7653,"{""area"":[[136,39,159,48]],""inside"":true,""projected"":[149.5,45.9],""title"":""Route 9""}",1
+722816,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-safari-zone"",""kanto-safari-zone""]",*,7649,"{""entry"":""MAPSEC_KANTO_SAFARI_ZONE (grille du calque des donjons)"",""x"":12,""y"":12}",1
+722817,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7649,"{""entry"":""MAPSEC_ROUTE_19"",""shape"":[[12,13],[13,13],[13,15],[12,15]],""x"":12,""y"":13}",1
+722818,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7653,"{""area"":[[111,120,121,136]],""inside"":true,""projected"":[117.3,128.9],""title"":""Route 19""}",1
+722819,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7649,"{""entry"":""MAPSEC_ROUTE_20"",""shape"":[[5,14],[12,14],[12,15],[5,15]],""x"":5,""y"":14}",1
+722820,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7653,"{""area"":[[55,127,111,137]],""inside"":true,""projected"":[85.0,132.8],""title"":""Route 20""}",1
+722821,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7649,"{""entry"":""MAPSEC_ROUTE_21"",""shape"":[[4,12],[5,12],[5,14],[4,14]],""x"":4,""y"":12}",1
+722822,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7653,"{""area"":[[47,112,56,127]],""inside"":true,""projected"":[52.8,121.0],""title"":""Route 21""}",1
+722823,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-victory-road-2"",""kanto-victory-road-2""]",*,7649,"{""entry"":""MAPSEC_KANTO_VICTORY_ROAD (grille du calque des donjons)"",""x"":2,""y"":4}",1
+722824,map_position,"[""pokefirered-frlg-kanto-region-map"",""kanto-victory-road-2"",""kanto-victory-road-2""]",*,7653,"{""area"":[[23,48,31,55]],""inside"":true,""projected"":[32.6,49.8],""title"":""Victory Road""}",1
+722825,map_position,"[""pokefirered-frlg-kanto-region-map"",""mt-moon"",""mt-moon""]",*,7649,"{""entry"":""MAPSEC_MT_MOON (grille du calque des donjons)"",""x"":9,""y"":3}",1
+722826,map_position,"[""pokefirered-frlg-kanto-region-map"",""mt-moon"",""mt-moon""]",*,7653,"{""area"":[[88,39,96,48]],""inside"":true,""projected"":[89.0,41.9],""title"":""Mt. Moon""}",1
+722827,map_position,"[""pokefirered-frlg-kanto-region-map"",""pallet-town"",""pallet-town""]",*,7649,"{""entry"":""MAPSEC_PALLET_TOWN"",""x"":4,""y"":11}",1
+722828,map_position,"[""pokefirered-frlg-kanto-region-map"",""pallet-town"",""pallet-town""]",*,7653,"{""area"":[[47,103,56,112]],""inside"":true,""projected"":[48.7,105.2],""title"":""Pallet Town""}",1
+722829,map_position,"[""pokefirered-frlg-kanto-region-map"",""pokemon-mansion"",""pokemon-mansion""]",*,7649,"{""entry"":""MAPSEC_POKEMON_MANSION (grille du calque des donjons)"",""x"":4,""y"":14}",1
+722830,map_position,"[""pokefirered-frlg-kanto-region-map"",""pokemon-tower"",""pokemon-tower""]",*,7649,"{""entry"":""MAPSEC_POKEMON_TOWER (grille du calque des donjons)"",""x"":18,""y"":6}",1
+722831,map_position,"[""pokefirered-frlg-kanto-region-map"",""pokemon-tower"",""pokemon-tower""]",*,7653,"{""area"":[[168,74,176,82]],""inside"":false,""projected"":[161.6,65.6],""title"":""Pokémon Tower""}",0
+722832,map_position,"[""pokefirered-frlg-kanto-region-map"",""rock-tunnel"",""rock-tunnel""]",*,7649,"{""entry"":""MAPSEC_ROCK_TUNNEL (grille du calque des donjons)"",""x"":18,""y"":3}",1
+722833,map_position,"[""pokefirered-frlg-kanto-region-map"",""rock-tunnel"",""rock-tunnel""]",*,7653,"{""area"":[[160,40,168,47]],""inside"":true,""projected"":[161.6,41.9],""title"":""Rock Tunnel""}",1
+722834,map_position,"[""pokefirered-frlg-kanto-region-map"",""saffron-city"",""saffron-city""]",*,7649,"{""entry"":""MAPSEC_SAFFRON_CITY"",""x"":14,""y"":6}",1
+722835,map_position,"[""pokefirered-frlg-kanto-region-map"",""saffron-city"",""saffron-city""]",*,7653,"{""area"":[[124,62,138,76]],""inside"":true,""projected"":[129.4,65.6],""title"":""Saffron City""}",1
+722836,map_position,"[""pokefirered-frlg-kanto-region-map"",""seafoam-islands"",""seafoam-islands""]",*,7649,"{""entry"":""MAPSEC_SEAFOAM_ISLANDS (grille du calque des donjons)"",""x"":8,""y"":14}",1
+722837,map_position,"[""pokefirered-frlg-kanto-region-map"",""seafoam-islands"",""seafoam-islands""]",*,7653,"{""area"":[[75,128,88,135]],""inside"":true,""projected"":[81.0,128.9],""title"":""Seafoam Islands""}",1
+722838,map_position,"[""pokefirered-frlg-kanto-region-map"",""vermilion-city"",""vermilion-city""]",*,7649,"{""entry"":""MAPSEC_VERMILION_CITY"",""x"":14,""y"":9}",1
+722839,map_position,"[""pokefirered-frlg-kanto-region-map"",""viridian-city"",""viridian-city""]",*,7649,"{""entry"":""MAPSEC_VIRIDIAN_CITY"",""x"":4,""y"":8}",1
+722840,map_position,"[""pokefirered-frlg-kanto-region-map"",""viridian-city"",""viridian-city""]",*,7653,"{""area"":[[47,76,56,92]],""inside"":true,""projected"":[48.7,81.4],""title"":""Viridian City""}",1
+722841,map_position,"[""pokefirered-frlg-kanto-region-map"",""viridian-forest"",""viridian-forest""]",*,7649,"{""entry"":""MAPSEC_VIRIDIAN_FOREST (grille du calque des donjons)"",""x"":4,""y"":6}",1
+722842,map_position,"[""pokefirered-frlg-kanto-region-map"",""viridian-forest"",""viridian-forest""]",*,7653,"{""area"":[[47,64,56,71]],""inside"":true,""projected"":[48.7,65.6],""title"":""Viridian Forest""}",1
+722843,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""berry-forest"",""berry-forest""]",*,7649,"{""entry"":""MAPSEC_BERRY_FOREST (grille du calque des donjons)"",""x"":14,""y"":12}",1
+722844,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""berry-forest"",""berry-forest""]",*,7653,"{""area"":[[121,266,130,275]],""inside"":true,""projected"":[126.7,267.8],""title"":""Berry Forest""}",1
+722845,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""bond-bridge"",""bond-bridge""]",*,7649,"{""entry"":""MAPSEC_BOND_BRIDGE"",""shape"":[[13,12],[17,12],[17,13],[13,13]],""x"":13,""y"":12}",1
+722846,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""bond-bridge"",""bond-bridge""]",*,7653,"{""area"":[[131,266,154,275]],""inside"":true,""projected"":[134.9,271.7],""title"":""Bond Bridge""}",1
+722847,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""cape-brink"",""cape-brink""]",*,7649,"{""entry"":""MAPSEC_CAPE_BRINK"",""shape"":[[9,7],[10,7],[10,9],[9,9]],""x"":9,""y"":7}",1
+722848,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""cape-brink"",""cape-brink""]",*,7653,"{""area"":[[82,226,90,243]],""inside"":true,""projected"":[89.5,235.9],""title"":""Cape Brink""}",1
+722849,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""kindle-road"",""kindle-road""]",*,7649,"{""entry"":""MAPSEC_KINDLE_ROAD"",""shape"":[[2,3],[3,3],[3,9],[2,9]],""x"":2,""y"":3}",1
+722850,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""kindle-road"",""kindle-road""]",*,7653,"{""area"":[[26,203,35,423]],""inside"":true,""projected"":[31.7,220.0],""title"":""Kindle Road""}",1
+722851,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""mt-ember"",""mt-ember""]",*,7649,"{""entry"":""MAPSEC_MT_EMBER (grille du calque des donjons)"",""x"":2,""y"":3}",1
+722852,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""mt-ember"",""mt-ember""]",*,7653,"{""area"":[[26,194,35,202]],""inside"":true,""projected"":[27.5,196.1],""title"":""Mt. Ember""}",1
+722853,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""one-island"",""one-island""]",*,7649,"{""entry"":""MAPSEC_ONE_ISLAND"",""x"":1,""y"":8}",1
+722854,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""one-island"",""one-island""]",*,7653,"{""area"":[[19,235,26,243]],""inside"":true,""projected"":[19.3,235.9],""title"":""One Island""}",1
+722855,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""three-isle-port"",""three-isle-port""]",*,7649,"{""entry"":""MAPSEC_THREE_ISLE_PORT"",""shape"":[[18,13],[20,13],[20,14],[18,14]],""x"":18,""y"":13}",1
+722856,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""three-isle-port"",""three-isle-port""]",*,7653,"{""area"":[[154,274,172,284]],""inside"":true,""projected"":[168.0,279.7],""title"":""Three Isle Port""}",1
+722857,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""treasure-beach"",""treasure-beach""]",*,7649,"{""entry"":""MAPSEC_TREASURE_BEACH"",""shape"":[[1,9],[2,9],[2,11],[1,11]],""x"":1,""y"":9}",1
+722858,map_position,"[""pokefirered-frlg-sevii-123-region-map"",""treasure-beach"",""treasure-beach""]",*,7653,"{""area"":[[17,243,27,259]],""inside"":true,""projected"":[23.4,251.8],""title"":""Treasure Beach""}",1
+722859,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""five-island"",""five-island""]",*,7649,"{""entry"":""MAPSEC_FIVE_ISLAND"",""x"":16,""y"":11}",1
+722860,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""five-island"",""five-island""]",*,7653,"{""area"":[[138,419,146,427]],""inside"":true,""projected"":[140.1,420.7],""title"":""Five Island""}",1
+722861,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""five-isle-meadow"",""five-isle-meadow""]",*,7649,"{""entry"":""MAPSEC_FIVE_ISLE_MEADOW"",""shape"":[[17,10],[18,10],[18,13],[17,13]],""x"":17,""y"":10}",1
+722862,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""five-isle-meadow"",""five-isle-meadow""]",*,7653,"{""area"":[[146,417,154,436]],""inside"":true,""projected"":[151.7,424.6],""title"":""Five Isle Meadow""}",1
+722863,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""four-island"",""four-island""]",*,7649,"{""entry"":""MAPSEC_FOUR_ISLAND"",""x"":3,""y"":4}",1
+722864,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""four-island"",""four-island""]",*,7653,"{""area"":[[35,363,43,371]],""inside"":true,""projected"":[39.4,367.0],""title"":""Four Island""}",1
+722865,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""icefall-cave"",""icefall-cave""]",*,7649,"{""entry"":""MAPSEC_ICEFALL_CAVE (grille du calque des donjons)"",""x"":3,""y"":4}",1
+722866,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""lost-cave"",""lost-cave""]",*,7649,"{""entry"":""MAPSEC_LOST_CAVE (grille du calque des donjons)"",""x"":18,""y"":9}",1
+722867,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""lost-cave"",""lost-cave""]",*,7653,"{""area"":[[155,402,162,410]],""inside"":true,""projected"":[155.5,405.4],""title"":""Lost Cave""}",1
+722868,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""memorial-pillar"",""memorial-pillar""]",*,7649,"{""entry"":""MAPSEC_MEMORIAL_PILLAR"",""shape"":[[18,12],[19,12],[19,15],[18,15]],""x"":18,""y"":12}",1
+722869,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""memorial-pillar"",""memorial-pillar""]",*,7653,"{""area"":[[154,426,163,452]],""inside"":true,""projected"":[159.4,439.9],""title"":""Memorial Pillar""}",1
+722870,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""navel-rock"",""navel-rock""]",*,7649,"{""entry"":""MAPSEC_NAVEL_ROCK"",""x"":10,""y"":8}",1
+722871,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""navel-rock"",""navel-rock""]",*,7653,"{""area"":[[86,391,103,406]],""inside"":true,""projected"":[93.6,397.7],""title"":""Navel Rock""}",1
+722872,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""resort-gorgeous"",""resort-gorgeous""]",*,7649,"{""entry"":""MAPSEC_RESORT_GORGEOUS"",""shape"":[[16,9],[19,9],[19,10],[16,10]],""x"":16,""y"":9}",1
+722873,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""resort-gorgeous"",""resort-gorgeous""]",*,7653,"{""area"":[[138,402,163,412]],""inside"":true,""projected"":[151.7,409.2],""title"":""Resort Gorgeous""}",1
+722874,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""water-labyrinth"",""water-labyrinth""]",*,7649,"{""entry"":""MAPSEC_WATER_LABYRINTH"",""shape"":[[14,10],[17,10],[17,11],[14,11]],""x"":14,""y"":10}",1
+722875,map_position,"[""pokefirered-frlg-sevii-45-region-map"",""water-labyrinth"",""water-labyrinth""]",*,7653,"{""area"":[[122,410,147,419]],""inside"":true,""projected"":[136.2,416.9],""title"":""Water Labyrinth""}",1
+722876,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""birth-island"",""birth-island""]",*,7649,"{""entry"":""MAPSEC_BIRTH_ISLAND"",""x"":18,""y"":13}",1
+722877,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""birth-island"",""birth-island""]",*,7653,"{""area"":[[150,558,168,607]],""inside"":true,""projected"":[156.2,590.1],""title"":""Birth Island""}",1
+722878,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""canyon-entrance"",""canyon-entrance""]",*,7649,"{""entry"":""MAPSEC_CANYON_ENTRANCE"",""x"":5,""y"":9}",1
+722879,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""canyon-entrance"",""canyon-entrance""]",*,7653,"{""area"":[[50,563,60,571]],""inside"":true,""projected"":[52.3,561.4],""title"":""Canyon Entrance""}",1
+722880,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""green-path"",""green-path""]",*,7649,"{""entry"":""MAPSEC_GREEN_PATH"",""shape"":[[15,3],[18,3],[18,4],[15,4]],""x"":15,""y"":3}",1
+722881,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""green-path"",""green-path""]",*,7653,"{""area"":[[130,423,147,514]],""inside"":false,""projected"":[144.2,522.1],""title"":""Green Path""}",0
+722882,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""kanto-altering-cave"",""kanto-altering-cave""]",*,7649,"{""entry"":""MAPSEC_ALTERING_CAVE (grille du calque des donjons)"",""x"":15,""y"":0}",1
+722883,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""outcast-island"",""outcast-island""]",*,7649,"{""entry"":""MAPSEC_OUTCAST_ISLAND"",""shape"":[[15,0],[16,0],[16,3],[15,3]],""x"":15,""y"":0}",1
+722884,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""outcast-island"",""outcast-island""]",*,7653,"{""area"":[[130,499,139,514]],""inside"":true,""projected"":[136.2,507.7],""title"":""Outcast Island""}",1
+722885,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""pattern-bush"",""pattern-bush""]",*,7649,"{""entry"":""MAPSEC_PATTERN_BUSH (grille du calque des donjons)"",""x"":17,""y"":3}",1
+722886,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""pattern-bush"",""pattern-bush""]",*,7653,"{""area"":[[147,514,154,523]],""inside"":true,""projected"":[148.2,518.5],""title"":""Pattern Bush""}",1
+722887,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""ruin-valley"",""ruin-valley""]",*,7649,"{""entry"":""MAPSEC_RUIN_VALLEY"",""shape"":[[16,7],[18,7],[18,9],[16,9]],""x"":16,""y"":7}",1
+722888,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""ruin-valley"",""ruin-valley""]",*,7653,"{""area"":[[138,546,155,564]],""inside"":true,""projected"":[148.2,554.3],""title"":""Ruin Valley""}",1
+722889,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""sevault-canyon"",""sevault-canyon""]",*,7649,"{""entry"":""MAPSEC_SEVAULT_CANYON"",""shape"":[[6,9],[7,9],[7,12],[6,12]],""x"":6,""y"":9}",1
+722890,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""tanoby-ruins"",""tanoby-ruins""]",*,7649,"{""entry"":""MAPSEC_TANOBY_RUINS"",""shape"":[[3,12],[10,12],[10,13],[3,13]],""x"":3,""y"":12}",1
+722891,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""tanoby-ruins"",""tanoby-ruins""]",*,7653,"{""area"":[[34,586,92,596]],""inside"":true,""projected"":[64.3,586.5],""title"":""Tanoby Ruins""}",1
+722892,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""trainer-tower-exterior"",""trainer-tower-exterior""]",*,7649,"{""entry"":""MAPSEC_TRAINER_TOWER"",""shape"":[[5,6],[6,6],[6,8],[5,8]],""x"":5,""y"":6}",1
+722893,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""trainer-tower-exterior"",""trainer-tower-exterior""]",*,7653,"{""area"":[[50,538,60,555]],""inside"":true,""projected"":[56.3,547.1],""title"":""Trainer Tower""}",1
+722894,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""water-path"",""water-path""]",*,7649,"{""entry"":""MAPSEC_WATER_PATH"",""shape"":[[18,3],[19,3],[19,8],[18,8]],""x"":18,""y"":3}",1
+722895,map_position,"[""pokefirered-frlg-sevii-67-region-map"",""water-path"",""water-path""]",*,7653,"{""area"":[[154,514,163,556]],""inside"":true,""projected"":[160.2,536.4],""title"":""Water Path""}",1
+722896,map_position,"[""pokegold-gs-johto-town-map"",""azalea-town"",""azalea-town""]",*,7645,"{""entry"":""landmark #12 AzaleaTown"",""x"":68,""y"":124}",1
+722897,map_position,"[""pokegold-gs-johto-town-map"",""azalea-town"",""azalea-town""]",*,7650,"{""area"":[[71,129,79,137]],""inside"":true,""projected"":[71.1,133.7],""title"":""Azalea Town""}",1
+722898,map_position,"[""pokegold-gs-johto-town-map"",""blackthorn-city"",""blackthorn-city""]",*,7645,"{""entry"":""landmark #40 BlackthornCity"",""x"":132,""y"":44}",1
+722899,map_position,"[""pokegold-gs-johto-town-map"",""blackthorn-city"",""blackthorn-city""]",*,7650,"{""area"":[[137,40,145,48]],""inside"":true,""projected"":[142.0,44.2],""title"":""Blackthorn City""}",1
+722900,map_position,"[""pokegold-gs-johto-town-map"",""burned-tower"",""burned-tower""]",*,7645,"{""entry"":""landmark #24 BurnedTower"",""x"":66,""y"":42}",1
+722901,map_position,"[""pokegold-gs-johto-town-map"",""cherrygrove-city"",""cherrygrove-city""]",*,7645,"{""entry"":""landmark #3 CherrygroveCity"",""x"":100,""y"":100}",1
+722902,map_position,"[""pokegold-gs-johto-town-map"",""cherrygrove-city"",""cherrygrove-city""]",*,7650,"{""area"":[[105,109,113,117]],""inside"":true,""projected"":[106.5,106.8],""title"":""Cherrygrove City""}",1
+722903,map_position,"[""pokegold-gs-johto-town-map"",""cianwood-city"",""cianwood-city""]",*,7645,"{""entry"":""landmark #32 CianwoodCity"",""x"":20,""y"":100}",1
+722904,map_position,"[""pokegold-gs-johto-town-map"",""cianwood-city"",""cianwood-city""]",*,7650,"{""area"":[[8,96,16,104]],""inside"":true,""projected"":[17.9,106.8],""title"":""Cianwood City""}",1
+722905,map_position,"[""pokegold-gs-johto-town-map"",""dark-cave"",""dark-cave""]",*,7645,"{""entry"":""landmark #43 DarkCave"",""x"":112,""y"":72}",1
+722906,map_position,"[""pokegold-gs-johto-town-map"",""dark-cave"",""dark-cave""]",*,7650,"{""area"":[[116,60,136,69]],""inside"":true,""projected"":[119.8,75.5],""title"":""Dark Cave""}",1
+722907,map_position,"[""pokegold-gs-johto-town-map"",""dragons-den"",""dragons-den""]",*,7645,"{""entry"":""landmark #41 DragonsDen"",""x"":132,""y"":36}",1
+722908,map_position,"[""pokegold-gs-johto-town-map"",""dragons-den"",""dragons-den""]",*,7650,"{""area"":[[137,30,145,38]],""inside"":true,""projected"":[142.0,35.3],""title"":""Dragon's Den""}",1
+722909,map_position,"[""pokegold-gs-johto-town-map"",""ecruteak-city"",""ecruteak-city""]",*,7645,"{""entry"":""landmark #22 EcruteakCity"",""x"":68,""y"":44}",1
+722910,map_position,"[""pokegold-gs-johto-town-map"",""ecruteak-city"",""ecruteak-city""]",*,7650,"{""area"":[[66,40,81,48],[71,40,81,48]],""inside"":true,""projected"":[71.1,44.2],""title"":""Ecruteak City""}",1
+722911,map_position,"[""pokegold-gs-johto-town-map"",""goldenrod-city"",""goldenrod-city""]",*,7645,"{""entry"":""landmark #16 GoldenrodCity"",""x"":52,""y"":92}",1
+722912,map_position,"[""pokegold-gs-johto-town-map"",""goldenrod-city"",""goldenrod-city""]",*,7650,"{""area"":[[49,88,63,103]],""inside"":true,""projected"":[53.3,97.9],""title"":""Goldenrod City""}",1
+722913,map_position,"[""pokegold-gs-johto-town-map"",""ice-path"",""ice-path""]",*,7645,"{""entry"":""landmark #39 IcePath"",""x"":130,""y"":38}",1
+722914,map_position,"[""pokegold-gs-johto-town-map"",""ice-path"",""ice-path""]",*,7650,"{""area"":[[129,40,137,48]],""inside"":true,""projected"":[139.8,37.5],""title"":""Ice Path""}",1
+722915,map_position,"[""pokegold-gs-johto-town-map"",""ilex-forest"",""ilex-forest""]",*,7645,"{""entry"":""landmark #14 IlexForest"",""x"":52,""y"":120}",1
+722916,map_position,"[""pokegold-gs-johto-town-map"",""ilex-forest"",""ilex-forest""]",*,7650,"{""area"":[[53,129,61,137]],""inside"":true,""projected"":[53.3,129.2],""title"":""Ilex Forest""}",1
+722917,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-29"",""johto-route-29""]",*,7645,"{""entry"":""landmark #2 Route29"",""x"":128,""y"":100}",1
+722918,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-29"",""johto-route-29""]",*,7650,"{""area"":[[113,108,143,118]],""inside"":true,""projected"":[137.6,106.8],""title"":""Route 29""}",1
+722919,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-30"",""johto-route-30""]",*,7645,"{""entry"":""landmark #4 Route30"",""x"":100,""y"":80}",1
+722920,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-30"",""johto-route-30""]",*,7650,"{""area"":[[105,68,116,108]],""inside"":true,""projected"":[106.5,84.5],""title"":""Route 30""}",1
+722921,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-31"",""johto-route-31""]",*,7645,"{""entry"":""landmark #5 Route31"",""x"":96,""y"":60}",1
+722922,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-31"",""johto-route-31""]",*,7650,"{""area"":[[98,59,115,68]],""inside"":true,""projected"":[102.1,62.1],""title"":""Route 31""}",1
+722923,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-32"",""johto-route-32""]",*,7645,"{""entry"":""landmark #8 Route32"",""x"":84,""y"":92}",1
+722924,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-32"",""johto-route-32""]",*,7650,"{""area"":[[89,68,99,128]],""inside"":true,""projected"":[88.8,97.9],""title"":""Route 32""}",1
+722925,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-33"",""johto-route-33""]",*,7645,"{""entry"":""landmark #11 Route33"",""x"":82,""y"":124}",1
+722926,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-33"",""johto-route-33""]",*,7650,"{""area"":[[79,128,90,137]],""inside"":true,""projected"":[86.6,133.7],""title"":""Route 33""}",1
+722927,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-34"",""johto-route-34""]",*,7645,"{""entry"":""landmark #15 Route34"",""x"":52,""y"":112}",1
+722928,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-34"",""johto-route-34""]",*,7650,"{""area"":[[52,103,62,128]],""inside"":true,""projected"":[53.3,120.2],""title"":""Route 34""}",1
+722929,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-35"",""johto-route-35""]",*,7645,"{""entry"":""landmark #18 Route35"",""x"":52,""y"":76}",1
+722930,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-35"",""johto-route-35""]",*,7650,"{""area"":[[52,68,62,88]],""inside"":true,""projected"":[53.3,80.0],""title"":""Route 35""}",1
+722931,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-36"",""johto-route-36""]",*,7645,"{""entry"":""landmark #20 Route36"",""x"":64,""y"":60}",1
+722932,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-36"",""johto-route-36""]",*,7650,"{""area"":[[60,59,89,69]],""inside"":true,""projected"":[66.6,62.1],""title"":""Route 36""}",1
+722933,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-37"",""johto-route-37""]",*,7645,"{""entry"":""landmark #21 Route37"",""x"":68,""y"":52}",1
+722934,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-37"",""johto-route-37""]",*,7650,"{""area"":[[71,55,82,58]],""inside"":true,""projected"":[71.1,53.2],""title"":""Route 37""}",1
+722935,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-38"",""johto-route-38""]",*,7645,"{""entry"":""landmark #25 Route38"",""x"":52,""y"":44}",1
+722936,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-38"",""johto-route-38""]",*,7650,"{""area"":[[25,39,66,49]],""inside"":true,""projected"":[53.3,44.2],""title"":""Route 38""}",1
+722937,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-39"",""johto-route-39""]",*,7645,"{""entry"":""landmark #26 Route39"",""x"":36,""y"":48}",1
+722938,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-39"",""johto-route-39""]",*,7650,"{""area"":[[25,48,34,53]],""inside"":true,""projected"":[35.6,48.7],""title"":""Route 39""}",1
+722939,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-42"",""johto-route-42""]",*,7645,"{""entry"":""landmark #33 Route42"",""x"":92,""y"":44}",1
+722940,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-42"",""johto-route-42""]",*,7650,"{""area"":[[81,39,109,49]],""inside"":true,""projected"":[97.7,44.2],""title"":""Route 42""}",1
+722941,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-43"",""johto-route-43""]",*,7645,"{""entry"":""landmark #36 Route43"",""x"":108,""y"":36}",1
+722942,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-43"",""johto-route-43""]",*,7650,"{""area"":[[108,15,118,40]],""inside"":true,""projected"":[115.4,35.3],""title"":""Route 43""}",1
+722943,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-44"",""johto-route-44""]",*,7645,"{""entry"":""landmark #38 Route44"",""x"":120,""y"":44}",1
+722944,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-44"",""johto-route-44""]",*,7650,"{""area"":[[117,39,128,49]],""inside"":true,""projected"":[128.7,44.2],""title"":""Route 44""}",1
+722945,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-45"",""johto-route-45""]",*,7645,"{""entry"":""landmark #42 Route45"",""x"":132,""y"":64}",1
+722946,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-45"",""johto-route-45""]",*,7650,"{""area"":[[136,48,146,89]],""inside"":true,""projected"":[142.0,66.6],""title"":""Route 45""}",1
+722947,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-46"",""johto-route-46""]",*,7645,"{""entry"":""landmark #44 Route46"",""x"":124,""y"":88}",1
+722948,map_position,"[""pokegold-gs-johto-town-map"",""johto-route-46"",""johto-route-46""]",*,7650,"{""area"":[[130,78,140,108]],""inside"":true,""projected"":[133.1,93.4],""title"":""Route 46""}",1
+722949,map_position,"[""pokegold-gs-johto-town-map"",""johto-sea-route-40"",""johto-sea-route-40""]",*,7645,"{""entry"":""landmark #29 Route40"",""x"":28,""y"":64}",1
+722950,map_position,"[""pokegold-gs-johto-town-map"",""johto-sea-route-40"",""johto-sea-route-40""]",*,7650,"{""area"":[[17,61,27,82]],""inside"":true,""projected"":[26.7,66.6],""title"":""Route 40""}",1
+722951,map_position,"[""pokegold-gs-johto-town-map"",""johto-sea-route-41"",""johto-sea-route-41""]",*,7645,"{""entry"":""landmark #31 Route41"",""x"":28,""y"":100}",1
+722952,map_position,"[""pokegold-gs-johto-town-map"",""johto-sea-route-41"",""johto-sea-route-41""]",*,7650,"{""area"":[[17,82,27,105]],""inside"":true,""projected"":[26.7,106.8],""title"":""Route 41""}",1
+722953,map_position,"[""pokegold-gs-johto-town-map"",""lake-of-rage"",""lake-of-rage""]",*,7645,"{""entry"":""landmark #37 LakeOfRage"",""x"":108,""y"":28}",1
+722954,map_position,"[""pokegold-gs-johto-town-map"",""lake-of-rage"",""lake-of-rage""]",*,7650,"{""area"":[[109,7,117,15]],""inside"":false,""projected"":[115.4,26.3],""title"":""Lake of Rage""}",0
+722955,map_position,"[""pokegold-gs-johto-town-map"",""mahogany-town"",""mahogany-town""]",*,7645,"{""entry"":""landmark #35 MahoganyTown"",""x"":108,""y"":44}",1
+722956,map_position,"[""pokegold-gs-johto-town-map"",""mahogany-town"",""mahogany-town""]",*,7650,"{""area"":[[109,40,117,48]],""inside"":true,""projected"":[115.4,44.2],""title"":""Mahogany Town""}",1
+722957,map_position,"[""pokegold-gs-johto-town-map"",""mt-mortar"",""mt-mortar""]",*,7645,"{""entry"":""landmark #34 MtMortar"",""x"":84,""y"":44}",1
+722958,map_position,"[""pokegold-gs-johto-town-map"",""mt-mortar"",""mt-mortar""]",*,7650,"{""area"":[[86,40,94,48]],""inside"":true,""projected"":[88.8,44.2],""title"":""Mt. Mortar""}",1
+722959,map_position,"[""pokegold-gs-johto-town-map"",""mt-silver-cave"",""mt-silver-cave""]",*,7645,"{""entry"":""landmark #45 SilverCave"",""x"":148,""y"":68}",1
+722960,map_position,"[""pokegold-gs-johto-town-map"",""national-park"",""national-park""]",*,7645,"{""entry"":""landmark #19 NationalPark"",""x"":52,""y"":60}",1
+722961,map_position,"[""pokegold-gs-johto-town-map"",""national-park"",""national-park""]",*,7650,"{""area"":[[53,60,61,68]],""inside"":true,""projected"":[53.3,62.1],""title"":""National Park""}",1
+722962,map_position,"[""pokegold-gs-johto-town-map"",""new-bark-town"",""new-bark-town""]",*,7645,"{""entry"":""landmark #1 NewBarkTown"",""x"":140,""y"":100}",1
+722963,map_position,"[""pokegold-gs-johto-town-map"",""new-bark-town"",""new-bark-town""]",*,7650,"{""area"":[[144,109,152,117]],""inside"":true,""projected"":[150.9,106.8],""title"":""New Bark Town""}",1
+722964,map_position,"[""pokegold-gs-johto-town-map"",""olivine-city"",""olivine-city""]",*,7645,"{""entry"":""landmark #27 OlivineCity"",""x"":36,""y"":60}",1
+722965,map_position,"[""pokegold-gs-johto-town-map"",""olivine-city"",""olivine-city""]",*,7650,"{""area"":[[18,53,33,61]],""inside"":true,""projected"":[35.6,62.1],""title"":""Olivine City""}",1
+722966,map_position,"[""pokegold-gs-johto-town-map"",""pallet-town"",""pallet-town""]",*,7645,"{""entry"":""landmark #46 PalletTown"",""x"":52,""y"":108}",1
+722967,map_position,"[""pokegold-gs-johto-town-map"",""ruins-of-alph"",""ruins-of-alph""]",*,7645,"{""entry"":""landmark #9 RuinsOfAlph"",""x"":76,""y"":76}",1
+722968,map_position,"[""pokegold-gs-johto-town-map"",""ruins-of-alph"",""ruins-of-alph""]",*,7650,"{""area"":[[81,76,89,84]],""inside"":true,""projected"":[79.9,80.0],""title"":""Ruins of Alph""}",1
+722969,map_position,"[""pokegold-gs-johto-town-map"",""slowpoke-well"",""slowpoke-well""]",*,7645,"{""entry"":""landmark #13 SlowpokeWell"",""x"":70,""y"":122}",1
+722970,map_position,"[""pokegold-gs-johto-town-map"",""sprout-tower"",""sprout-tower""]",*,7645,"{""entry"":""landmark #7 SproutTower"",""x"":85,""y"":58}",1
+722971,map_position,"[""pokegold-gs-johto-town-map"",""union-cave"",""union-cave""]",*,7645,"{""entry"":""landmark #10 UnionCave"",""x"":84,""y"":124}",1
+722972,map_position,"[""pokegold-gs-johto-town-map"",""union-cave"",""union-cave""]",*,7650,"{""area"":[[90,129,98,137]],""inside"":true,""projected"":[88.8,133.7],""title"":""Union Cave""}",1
+722973,map_position,"[""pokegold-gs-johto-town-map"",""violet-city"",""violet-city""]",*,7645,"{""entry"":""landmark #6 VioletCity"",""x"":84,""y"":60}",1
+722974,map_position,"[""pokegold-gs-johto-town-map"",""violet-city"",""violet-city""]",*,7650,"{""area"":[[90,60,97,68]],""inside"":true,""projected"":[88.8,62.1],""title"":""Violet City""}",1
+722975,map_position,"[""pokegold-gs-johto-town-map"",""whirl-islands"",""whirl-islands""]",*,7645,"{""entry"":""landmark #30 WhirlIslands"",""x"":28,""y"":92}",1
+722976,map_position,"[""pokegold-gs-johto-town-map"",""whirl-islands"",""whirl-islands""]",*,7650,"{""area"":[[18,88,26,96]],""inside"":true,""projected"":[26.7,97.9],""title"":""Whirl Islands""}",1
+722977,map_position,"[""pokegold-gs-kanto-town-map"",""celadon-city"",""celadon-city""]",*,7645,"{""entry"":""landmark #70 CeladonCity"",""x"":76,""y"":68}",1
+722978,map_position,"[""pokegold-gs-kanto-town-map"",""celadon-city"",""celadon-city""]",*,7652,"{""area"":[[104,64,111,72]],""inside"":false,""projected"":[90.2,67.5],""title"":""Celadon City""}",0
+722979,map_position,"[""pokegold-gs-kanto-town-map"",""cerulean-city"",""cerulean-city""]",*,7645,"{""entry"":""landmark #54 CeruleanCity"",""x"":100,""y"":52}",1
+722980,map_position,"[""pokegold-gs-kanto-town-map"",""cerulean-city"",""cerulean-city""]",*,7652,"{""area"":[[127,39,137,48]],""inside"":true,""projected"":[123.9,50.3],""title"":""Cerulean City""}",1
+722981,map_position,"[""pokegold-gs-kanto-town-map"",""cinnabar-island"",""cinnabar-island""]",*,7645,"{""entry"":""landmark #84 CinnabarIsland"",""x"":52,""y"":132}",1
+722982,map_position,"[""pokegold-gs-kanto-town-map"",""cinnabar-island"",""cinnabar-island""]",*,7652,"{""area"":[[47,128,55,136]],""inside"":true,""projected"":[56.5,136.0],""title"":""Cinnabar Island""}",1
+722983,map_position,"[""pokegold-gs-kanto-town-map"",""digletts-cave"",""digletts-cave""]",*,7645,"{""entry"":""landmark #61 DiglettsCave"",""x"":88,""y"":60}",1
+722984,map_position,"[""pokegold-gs-kanto-town-map"",""digletts-cave"",""digletts-cave""]",*,7652,"{""area"":[[136,88,144,96]],""inside"":false,""projected"":[107.0,58.9],""title"":""Diglett's Cave""}",0
+722985,map_position,"[""pokegold-gs-kanto-town-map"",""fuchsia-city"",""fuchsia-city""]",*,7645,"{""entry"":""landmark #80 FuchsiaCity"",""x"":92,""y"":116}",1
+722986,map_position,"[""pokegold-gs-kanto-town-map"",""fuchsia-city"",""fuchsia-city""]",*,7652,"{""area"":[[112,112,120,120]],""inside"":true,""projected"":[112.6,118.9],""title"":""Fuchsia City""}",1
+722987,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-1"",""kanto-route-1""]",*,7645,"{""entry"":""landmark #47 Route1"",""x"":52,""y"":92}",1
+722988,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-1"",""kanto-route-1""]",*,7652,"{""area"":[[47,92,56,103]],""inside"":true,""projected"":[56.5,93.2],""title"":""Route 1""}",1
+722989,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-10"",""kanto-route-10""]",*,7645,"{""entry"":""landmark #66 Route10"",""x"":132,""y"":56}",1
+722990,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-10"",""kanto-route-10""]",*,7652,"{""area"":[[159,39,168,64]],""inside"":true,""projected"":[168.7,54.6],""title"":""Route 10""}",1
+722991,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-11"",""kanto-route-11""]",*,7645,"{""entry"":""landmark #72 Route11"",""x"":116,""y"":84}",1
+722992,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-11"",""kanto-route-11""]",*,7652,"{""area"":[[144,87,159,96]],""inside"":true,""projected"":[146.3,84.6],""title"":""Route 11""}",1
+722993,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-12"",""kanto-route-12""]",*,7645,"{""entry"":""landmark #73 Route12"",""x"":132,""y"":80}",1
+722994,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-12"",""kanto-route-12""]",*,7652,"{""area"":[[159,72,168,104]],""inside"":true,""projected"":[168.7,80.3],""title"":""Route 12""}",1
+722995,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-13"",""kanto-route-13""]",*,7645,"{""entry"":""landmark #74 Route13"",""x"":124,""y"":100}",1
+722996,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-13"",""kanto-route-13""]",*,7652,"{""area"":[[143,103,168,112]],""inside"":true,""projected"":[157.5,101.7],""title"":""Route 13""}",1
+722997,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-14"",""kanto-route-14""]",*,7645,"{""entry"":""landmark #75 Route14"",""x"":116,""y"":112}",1
+722998,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-14"",""kanto-route-14""]",*,7652,"{""area"":[[135,103,145,120]],""inside"":true,""projected"":[146.3,114.6],""title"":""Route 14""}",1
+722999,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-15"",""kanto-route-15""]",*,7645,"{""entry"":""landmark #76 Route15"",""x"":104,""y"":116}",1
+723000,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-15"",""kanto-route-15""]",*,7652,"{""area"":[[120,111,135,120]],""inside"":true,""projected"":[129.5,118.9],""title"":""Route 15""}",1
+723001,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-16"",""kanto-route-16""]",*,7645,"{""entry"":""landmark #77 Route16"",""x"":68,""y"":68}",1
+723002,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-16"",""kanto-route-16""]",*,7652,"{""area"":[[71,63,103,72]],""inside"":true,""projected"":[79.0,67.5],""title"":""Route 16""}",1
+723003,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-17"",""kanto-route-17""]",*,7645,"{""entry"":""landmark #78 Route17"",""x"":68,""y"":92}",1
+723004,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-17"",""kanto-route-17""]",*,7652,"{""area"":[[71,72,80,112]],""inside"":true,""projected"":[79.0,93.2],""title"":""Route 17""}",1
+723005,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-18"",""kanto-route-18""]",*,7645,"{""entry"":""landmark #79 Route18"",""x"":80,""y"":116}",1
+723006,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-18"",""kanto-route-18""]",*,7652,"{""area"":[[71,111,112,120]],""inside"":true,""projected"":[95.8,118.9],""title"":""Route 18""}",1
+723007,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-2"",""kanto-route-2""]",*,7645,"{""entry"":""landmark #49 Route2"",""x"":52,""y"":64}",1
+723008,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-2"",""kanto-route-2""]",*,7652,"{""area"":[[47,71,56,76]],""inside"":true,""projected"":[56.5,63.2],""title"":""Route 2""}",1
+723009,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-22"",""kanto-route-22""]",*,7645,"{""entry"":""landmark #86 Route22"",""x"":36,""y"":68}",1
+723010,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-22"",""kanto-route-22""]",*,7652,"{""area"":[[31,79,48,88]],""inside"":false,""projected"":[34.1,67.5],""title"":""Route 22""}",0
+723011,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-24"",""kanto-route-24""]",*,7645,"{""entry"":""landmark #55 Route24"",""x"":100,""y"":44}",1
+723012,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-24"",""kanto-route-24""]",*,7652,"{""area"":[[127,23,136,40]],""inside"":true,""projected"":[123.9,41.8],""title"":""Route 24""}",1
+723013,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-25"",""kanto-route-25""]",*,7645,"{""entry"":""landmark #56 Route25"",""x"":108,""y"":36}",1
+723014,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-25"",""kanto-route-25""]",*,7652,"{""area"":[[136,23,152,33]],""inside"":true,""projected"":[135.1,33.2],""title"":""Route 25""}",1
+723015,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-26"",""kanto-route-26""]",*,7645,"{""entry"":""landmark #90 Route26"",""x"":28,""y"":92}",1
+723016,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-26"",""kanto-route-26""]",*,7652,"{""area"":[[22,88,32,108]],""inside"":true,""projected"":[22.9,93.2],""title"":""Route 26""}",1
+723017,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-27"",""kanto-route-27""]",*,7645,"{""entry"":""landmark #91 Route27"",""x"":20,""y"":100}",1
+723018,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-27"",""kanto-route-27""]",*,7652,"{""area"":[[0,103,32,118]],""inside"":true,""projected"":[11.7,101.7],""title"":""Route 27""}",1
+723019,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-28"",""kanto-route-28""]",*,7645,"{""entry"":""landmark #93 Route28"",""x"":20,""y"":68}",1
+723020,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-28"",""kanto-route-28""]",*,7652,"{""area"":[[8,79,23,88]],""inside"":false,""projected"":[11.7,67.5],""title"":""Route 28""}",0
+723021,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-3"",""kanto-route-3""]",*,7645,"{""entry"":""landmark #51 Route3"",""x"":64,""y"":52}",1
+723022,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-3"",""kanto-route-3""]",*,7652,"{""area"":[[63,47,88,56]],""inside"":true,""projected"":[73.4,50.3],""title"":""Route 3""}",1
+723023,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-4"",""kanto-route-4""]",*,7645,"{""entry"":""landmark #53 Route4"",""x"":88,""y"":52}",1
+723024,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-4"",""kanto-route-4""]",*,7652,"{""area"":[[79,39,88,48],[95,39,128,48]],""inside"":true,""projected"":[107.0,50.3],""title"":""Route 4""}",1
+723025,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-5"",""kanto-route-5""]",*,7645,"{""entry"":""landmark #57 Route5"",""x"":100,""y"":60}",1
+723026,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-5"",""kanto-route-5""]",*,7652,"{""area"":[[127,48,137,61]],""inside"":true,""projected"":[123.9,58.9],""title"":""Route 5""}",1
+723027,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-6"",""kanto-route-6""]",*,7645,"{""entry"":""landmark #59 Route6"",""x"":100,""y"":76}",1
+723028,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-6"",""kanto-route-6""]",*,7652,"{""area"":[[127,77,137,88]],""inside"":true,""projected"":[123.9,76.0],""title"":""Route 6""}",1
+723029,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-7"",""kanto-route-7""]",*,7645,"{""entry"":""landmark #62 Route7"",""x"":88,""y"":68}",1
+723030,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-7"",""kanto-route-7""]",*,7652,"{""area"":[[139,63,159,72]],""inside"":false,""projected"":[107.0,67.5],""title"":""Route 7""}",0
+723031,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-8"",""kanto-route-8""]",*,7645,"{""entry"":""landmark #63 Route8"",""x"":116,""y"":68}",1
+723032,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-8"",""kanto-route-8""]",*,7652,"{""area"":[[112,63,123,72]],""inside"":false,""projected"":[146.3,67.5],""title"":""Route 8""}",0
+723033,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-9"",""kanto-route-9""]",*,7645,"{""entry"":""landmark #64 Route9"",""x"":116,""y"":52}",1
+723034,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-route-9"",""kanto-route-9""]",*,7652,"{""area"":[[136,39,159,48]],""inside"":true,""projected"":[146.3,50.3],""title"":""Route 9""}",1
+723035,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7645,"{""entry"":""landmark #81 Route19"",""x"":92,""y"":128}",1
+723036,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7652,"{""area"":[[111,120,121,136]],""inside"":true,""projected"":[112.6,131.7],""title"":""Route 19""}",1
+723037,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7645,"{""entry"":""landmark #82 Route20"",""x"":76,""y"":132}",1
+723038,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7652,"{""area"":[[55,127,111,137]],""inside"":true,""projected"":[90.2,136.0],""title"":""Route 20""}",1
+723039,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7645,"{""entry"":""landmark #85 Route21"",""x"":52,""y"":120}",1
+723040,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7652,"{""area"":[[47,112,56,127]],""inside"":true,""projected"":[56.5,123.1],""title"":""Route 21""}",1
+723041,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-victory-road-1"",""kanto-victory-road-1""]",*,7645,"{""entry"":""landmark #87 VictoryRoad"",""x"":28,""y"":52}",1
+723042,map_position,"[""pokegold-gs-kanto-town-map"",""kanto-victory-road-1"",""kanto-victory-road-1""]",*,7652,"{""area"":[[23,48,31,55]],""inside"":true,""projected"":[22.9,50.3],""title"":""Victory Road""}",1
+723043,map_position,"[""pokegold-gs-kanto-town-map"",""mt-moon"",""mt-moon""]",*,7645,"{""entry"":""landmark #52 MtMoon"",""x"":76,""y"":52}",1
+723044,map_position,"[""pokegold-gs-kanto-town-map"",""mt-moon"",""mt-moon""]",*,7652,"{""area"":[[88,39,96,48]],""inside"":true,""projected"":[90.2,50.3],""title"":""Mt. Moon""}",1
+723045,map_position,"[""pokegold-gs-kanto-town-map"",""pewter-city"",""pewter-city""]",*,7645,"{""entry"":""landmark #50 PewterCity"",""x"":52,""y"":52}",1
+723046,map_position,"[""pokegold-gs-kanto-town-map"",""pewter-city"",""pewter-city""]",*,7652,"{""area"":[[47,46,56,62],[47,47,62,56]],""inside"":true,""projected"":[56.5,50.3],""title"":""Pewter City""}",1
+723047,map_position,"[""pokegold-gs-kanto-town-map"",""rock-tunnel"",""rock-tunnel""]",*,7645,"{""entry"":""landmark #65 RockTunnel"",""x"":132,""y"":52}",1
+723048,map_position,"[""pokegold-gs-kanto-town-map"",""rock-tunnel"",""rock-tunnel""]",*,7652,"{""area"":[[160,40,168,47]],""inside"":true,""projected"":[168.7,50.3],""title"":""Rock Tunnel""}",1
+723049,map_position,"[""pokegold-gs-kanto-town-map"",""tohjo-falls"",""tohjo-falls""]",*,7645,"{""entry"":""landmark #92 TohjoFalls"",""x"":12,""y"":100}",1
+723050,map_position,"[""pokegold-gs-kanto-town-map"",""vermilion-city"",""vermilion-city""]",*,7645,"{""entry"":""landmark #60 VermilionCity"",""x"":100,""y"":84}",1
+723051,map_position,"[""pokegold-gs-kanto-town-map"",""viridian-city"",""viridian-city""]",*,7645,"{""entry"":""landmark #48 ViridianCity"",""x"":52,""y"":76}",1
+723052,map_position,"[""pokegold-gs-kanto-town-map"",""viridian-city"",""viridian-city""]",*,7652,"{""area"":[[47,76,56,92]],""inside"":true,""projected"":[56.5,76.0],""title"":""Viridian City""}",1
+723053,map_position,"[""pokeruby-rs-hoenn-region-map"",""abandoned-ship"",""abandoned-ship""]",*,7647,"{""entry"":""MAPSEC_ABANDONED_SHIP"",""x"":6,""y"":14}",1
+723054,map_position,"[""pokeruby-rs-hoenn-region-map"",""ancient-tomb"",""ancient-tomb""]",*,7647,"{""entry"":""MAPSEC_ANCIENT_TOMB"",""x"":13,""y"":2}",1
+723055,map_position,"[""pokeruby-rs-hoenn-region-map"",""cave-of-origin"",""cave-of-origin""]",*,7647,"{""entry"":""MAPSEC_CAVE_OF_ORIGIN"",""x"":21,""y"":7}",1
+723056,map_position,"[""pokeruby-rs-hoenn-region-map"",""desert-ruins"",""desert-ruins""]",*,7647,"{""entry"":""MAPSEC_DESERT_RUINS"",""x"":8,""y"":3}",1
+723057,map_position,"[""pokeruby-rs-hoenn-region-map"",""dewford-town"",""dewford-town""]",*,7647,"{""entry"":""MAPSEC_DEWFORD_TOWN"",""x"":2,""y"":14}",1
+723058,map_position,"[""pokeruby-rs-hoenn-region-map"",""dewford-town"",""dewford-town""]",*,7651,"{""area"":[[38,185,46,193]],""inside"":true,""projected"":[34.8,184.9],""title"":""Dewford Town""}",1
+723059,map_position,"[""pokeruby-rs-hoenn-region-map"",""ever-grande-city"",""ever-grande-city""]",*,7647,"{""entry"":""MAPSEC_EVER_GRANDE_CITY"",""shape"":[[27,8],[28,8],[28,10],[27,10]],""x"":27,""y"":8}",1
+723060,map_position,"[""pokeruby-rs-hoenn-region-map"",""ever-grande-city"",""ever-grande-city""]",*,7651,"{""area"":[[268,130,276,144]],""inside"":true,""projected"":[258.0,128.9],""title"":""Evergrande City""}",1
+723061,map_position,"[""pokeruby-rs-hoenn-region-map"",""fiery-path"",""fiery-path""]",*,7647,"{""entry"":""MAPSEC_FIERY_PATH"",""x"":6,""y"":3}",1
+723062,map_position,"[""pokeruby-rs-hoenn-region-map"",""fortree-city"",""fortree-city""]",*,7647,"{""entry"":""MAPSEC_FORTREE_CITY"",""x"":12,""y"":0}",1
+723063,map_position,"[""pokeruby-rs-hoenn-region-map"",""fortree-city"",""fortree-city""]",*,7651,"{""area"":[[109,43,117,51]],""inside"":false,""projected"":[122.4,28.1],""title"":""Fortree City""}",0
+723064,map_position,"[""pokeruby-rs-hoenn-region-map"",""granite-cave"",""granite-cave""]",*,7647,"{""entry"":""MAPSEC_GRANITE_CAVE"",""x"":1,""y"":13}",1
+723065,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-101"",""hoenn-route-101""]",*,7647,"{""entry"":""MAPSEC_ROUTE_101"",""x"":4,""y"":10}",1
+723066,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-101"",""hoenn-route-101""]",*,7651,"{""area"":[[57,130,65,147]],""inside"":true,""projected"":[52.4,140.1],""title"":""Route 101""}",1
+723067,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-102"",""hoenn-route-102""]",*,7647,"{""entry"":""MAPSEC_ROUTE_102"",""shape"":[[2,9],[4,9],[4,10],[2,10]],""x"":2,""y"":9}",1
+723068,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-102"",""hoenn-route-102""]",*,7651,"{""area"":[[45,122,57,130]],""inside"":true,""projected"":[43.6,134.5],""title"":""Route 102""}",1
+723069,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-103"",""hoenn-route-103""]",*,7647,"{""entry"":""MAPSEC_ROUTE_103"",""shape"":[[4,8],[8,8],[8,9],[4,9]],""x"":4,""y"":8}",1
+723070,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-103"",""hoenn-route-103""]",*,7651,"{""area"":[[57,115,85,123]],""inside"":true,""projected"":[69.9,123.3],""title"":""Route 103""}",1
+723071,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-104"",""hoenn-route-104""]",*,7647,"{""entry"":""MAPSEC_ROUTE_104"",""shape"":[[0,7],[1,7],[1,10],[0,10]],""x"":0,""y"":7}",1
+723072,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-104"",""hoenn-route-104""]",*,7651,"{""area"":[[11,122,29,129],[11,97,19,122]],""inside"":true,""projected"":[21.7,123.3],""title"":""Route 104""}",1
+723073,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-105"",""hoenn-route-105""]",*,7647,"{""entry"":""MAPSEC_ROUTE_105"",""shape"":[[0,10],[1,10],[1,13],[0,13]],""x"":0,""y"":10}",1
+723074,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-105"",""hoenn-route-105""]",*,7651,"{""area"":[[11,129,19,177]],""inside"":true,""projected"":[21.7,156.9],""title"":""Route 105""}",1
+723075,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-106"",""hoenn-route-106""]",*,7647,"{""entry"":""MAPSEC_ROUTE_106"",""shape"":[[0,13],[2,13],[2,14],[0,14]],""x"":0,""y"":13}",1
+723076,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-106"",""hoenn-route-106""]",*,7651,"{""area"":[[11,177,46,185]],""inside"":true,""projected"":[26.1,179.3],""title"":""Route 106""}",1
+723077,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-107"",""hoenn-route-107""]",*,7647,"{""entry"":""MAPSEC_ROUTE_107"",""shape"":[[3,14],[6,14],[6,15],[3,15]],""x"":3,""y"":14}",1
+723078,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-107"",""hoenn-route-107""]",*,7651,"{""area"":[[46,186,61,192]],""inside"":true,""projected"":[56.7,190.5],""title"":""Route 107""}",1
+723079,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-108"",""hoenn-route-108""]",*,7647,"{""entry"":""MAPSEC_ROUTE_108"",""shape"":[[6,14],[8,14],[8,15],[6,15]],""x"":6,""y"":14}",1
+723080,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-108"",""hoenn-route-108""]",*,7651,"{""area"":[[61,186,85,192]],""inside"":true,""projected"":[78.6,190.5],""title"":""Route 108""}",1
+723081,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-109"",""hoenn-route-109""]",*,7647,"{""entry"":""MAPSEC_ROUTE_109"",""shape"":[[8,12],[9,12],[9,15],[8,15]],""x"":8,""y"":12}",1
+723082,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-109"",""hoenn-route-109""]",*,7651,"{""area"":[[85,155,93,193]],""inside"":true,""projected"":[91.7,179.3],""title"":""Route 109""}",1
+723083,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-110"",""hoenn-route-110""]",*,7647,"{""entry"":""MAPSEC_ROUTE_110"",""shape"":[[8,7],[9,7],[9,10],[8,10]],""x"":8,""y"":7}",1
+723084,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-110"",""hoenn-route-110""]",*,7651,"{""area"":[[85,104,93,140]],""inside"":true,""projected"":[91.7,123.3],""title"":""Route 110""}",1
+723085,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-111"",""hoenn-route-111""]",*,7647,"{""entry"":""MAPSEC_ROUTE_111"",""shape"":[[8,0],[9,0],[9,6],[8,6]],""x"":8,""y"":0}",1
+723086,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-111"",""hoenn-route-111""]",*,7651,"{""area"":[[85,43,93,89]],""inside"":true,""projected"":[91.7,61.7],""title"":""Route 111""}",1
+723087,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-112"",""hoenn-route-112""]",*,7647,"{""entry"":""MAPSEC_ROUTE_112"",""shape"":[[6,3],[8,3],[8,4],[6,4]],""x"":6,""y"":3}",1
+723088,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-112"",""hoenn-route-112""]",*,7651,"{""area"":[[72,64,85,72]],""inside"":true,""projected"":[78.6,67.3],""title"":""Route 112""}",1
+723089,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-113"",""hoenn-route-113""]",*,7647,"{""entry"":""MAPSEC_ROUTE_113"",""shape"":[[4,0],[8,0],[8,1],[4,1]],""x"":4,""y"":0}",1
+723090,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-113"",""hoenn-route-113""]",*,7651,"{""area"":[[59,43,85,51]],""inside"":true,""projected"":[69.9,33.7],""title"":""Route 113""}",1
+723091,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-114"",""hoenn-route-114""]",*,7647,"{""entry"":""MAPSEC_ROUTE_114"",""shape"":[[1,0],[3,0],[3,3],[1,3]],""x"":1,""y"":0}",1
+723092,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-114"",""hoenn-route-114""]",*,7651,"{""area"":[[27,43,44,51],[27,43,35,63]],""inside"":true,""projected"":[34.8,44.9],""title"":""Route 114""}",1
+723093,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-115"",""hoenn-route-115""]",*,7647,"{""entry"":""MAPSEC_ROUTE_115"",""shape"":[[0,2],[1,2],[1,5],[0,5]],""x"":0,""y"":2}",1
+723094,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-115"",""hoenn-route-115""]",*,7651,"{""area"":[[11,55,19,82]],""inside"":true,""projected"":[21.7,67.3],""title"":""Route 115""}",1
+723095,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-116"",""hoenn-route-116""]",*,7647,"{""entry"":""MAPSEC_ROUTE_116"",""shape"":[[1,5],[5,5],[5,6],[1,6]],""x"":1,""y"":5}",1
+723096,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-116"",""hoenn-route-116""]",*,7651,"{""area"":[[26,82,65,90]],""inside"":true,""projected"":[43.6,89.7],""title"":""Route 116""}",1
+723097,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-117"",""hoenn-route-117""]",*,7647,"{""entry"":""MAPSEC_ROUTE_117"",""shape"":[[5,6],[8,6],[8,7],[5,7]],""x"":5,""y"":6}",1
+723098,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-117"",""hoenn-route-117""]",*,7651,"{""area"":[[65,89,85,97]],""inside"":true,""projected"":[74.2,100.9],""title"":""Route 117""}",1
+723099,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-118"",""hoenn-route-118""]",*,7647,"{""entry"":""MAPSEC_ROUTE_118"",""shape"":[[10,6],[12,6],[12,7],[10,7]],""x"":10,""y"":6}",1
+723100,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-118"",""hoenn-route-118""]",*,7651,"{""area"":[[99,89,112,97]],""inside"":true,""projected"":[113.6,100.9],""title"":""Route 118""}",1
+723101,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-119"",""hoenn-route-119""]",*,7647,"{""entry"":""MAPSEC_ROUTE_119"",""shape"":[[11,0],[12,0],[12,6],[11,6]],""x"":11,""y"":0}",1
+723102,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-119"",""hoenn-route-119""]",*,7651,"{""area"":[[100,43,108,89]],""inside"":true,""projected"":[118.0,61.7],""title"":""Route 119""}",1
+723103,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-120"",""hoenn-route-120""]",*,7647,"{""entry"":""MAPSEC_ROUTE_120"",""shape"":[[13,0],[14,0],[14,4],[13,4]],""x"":13,""y"":0}",1
+723104,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-120"",""hoenn-route-120""]",*,7651,"{""area"":[[118,43,125,69]],""inside"":true,""projected"":[135.5,50.5],""title"":""Route 120""}",1
+723105,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-121"",""hoenn-route-121""]",*,7647,"{""entry"":""MAPSEC_ROUTE_121"",""shape"":[[14,3],[18,3],[18,4],[14,4]],""x"":14,""y"":3}",1
+723106,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-121"",""hoenn-route-121""]",*,7651,"{""area"":[[126,61,156,70]],""inside"":true,""projected"":[157.4,67.3],""title"":""Route 121""}",1
+723107,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-122"",""hoenn-route-122""]",*,7647,"{""entry"":""MAPSEC_ROUTE_122"",""shape"":[[16,4],[17,4],[17,6],[16,6]],""x"":16,""y"":4}",1
+723108,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-122"",""hoenn-route-122""]",*,7651,"{""area"":[[142,69,149,89]],""inside"":false,""projected"":[161.7,84.1],""title"":""Route 122""}",0
+723109,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-123"",""hoenn-route-123""]",*,7647,"{""entry"":""MAPSEC_ROUTE_123"",""shape"":[[12,6],[17,6],[17,7],[12,7]],""x"":12,""y"":6}",1
+723110,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-123"",""hoenn-route-123""]",*,7651,"{""area"":[[112,89,150,97]],""inside"":true,""projected"":[144.2,100.9],""title"":""Route 123""}",1
+723111,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-124"",""hoenn-route-124""]",*,7647,"{""entry"":""MAPSEC_ROUTE_124"",""shape"":[[20,3],[24,3],[24,6],[20,6]],""x"":20,""y"":3}",1
+723112,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-124"",""hoenn-route-124""]",*,7651,"{""area"":[[171,61,227,69],[183,69,227,86]],""inside"":true,""projected"":[209.9,78.5],""title"":""Route 124""}",1
+723113,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-125"",""hoenn-route-125""]",*,7647,"{""entry"":""MAPSEC_ROUTE_125"",""shape"":[[24,3],[26,3],[26,5],[24,5]],""x"":24,""y"":3}",1
+723114,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-125"",""hoenn-route-125""]",*,7651,"{""area"":[[227,61,242,79]],""inside"":true,""projected"":[236.1,72.9],""title"":""Route 125""}",1
+723115,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-126"",""hoenn-route-126""]",*,7647,"{""entry"":""MAPSEC_ROUTE_126"",""shape"":[[20,6],[23,6],[23,9],[20,9]],""x"":20,""y"":6}",1
+723116,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-126"",""hoenn-route-126""]",*,7651,"{""area"":[[183,86,223,134]],""inside"":true,""projected"":[205.5,112.1],""title"":""Route 126""}",1
+723117,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-127"",""hoenn-route-127""]",*,7647,"{""entry"":""MAPSEC_ROUTE_127"",""shape"":[[23,6],[26,6],[26,9],[23,9]],""x"":23,""y"":6}",1
+723118,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-127"",""hoenn-route-127""]",*,7651,"{""area"":[[223,86,241,136]],""inside"":true,""projected"":[231.8,112.1],""title"":""Route 127""}",1
+723119,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-128"",""hoenn-route-128""]",*,7647,"{""entry"":""MAPSEC_ROUTE_128"",""shape"":[[23,9],[27,9],[27,10],[23,10]],""x"":23,""y"":9}",1
+723120,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-128"",""hoenn-route-128""]",*,7651,"{""area"":[[223,136,268,144]],""inside"":true,""projected"":[236.1,134.5],""title"":""Route 128""}",1
+723121,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-129"",""hoenn-route-129""]",*,7647,"{""entry"":""MAPSEC_ROUTE_129"",""shape"":[[24,10],[26,10],[26,11],[24,11]],""x"":24,""y"":10}",1
+723122,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-129"",""hoenn-route-129""]",*,7651,"{""area"":[[222,144,242,155]],""inside"":true,""projected"":[236.1,145.7],""title"":""Route 129""}",1
+723123,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-130"",""hoenn-route-130""]",*,7647,"{""entry"":""MAPSEC_ROUTE_130"",""shape"":[[21,10],[24,10],[24,11],[21,11]],""x"":21,""y"":10}",1
+723124,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-130"",""hoenn-route-130""]",*,7651,"{""area"":[[204,147,222,155]],""inside"":true,""projected"":[214.2,145.7],""title"":""Route 130""}",1
+723125,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-131"",""hoenn-route-131""]",*,7647,"{""entry"":""MAPSEC_ROUTE_131"",""shape"":[[18,10],[21,10],[21,11],[18,11]],""x"":18,""y"":10}",1
+723126,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-131"",""hoenn-route-131""]",*,7651,"{""area"":[[180,147,204,155]],""inside"":true,""projected"":[188.0,145.7],""title"":""Route 131""}",1
+723127,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-132"",""hoenn-route-132""]",*,7647,"{""entry"":""MAPSEC_ROUTE_132"",""shape"":[[15,10],[17,10],[17,11],[15,11]],""x"":15,""y"":10}",1
+723128,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-132"",""hoenn-route-132""]",*,7651,"{""area"":[[153,147,172,155]],""inside"":true,""projected"":[157.4,145.7],""title"":""Route 132""}",1
+723129,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-133"",""hoenn-route-133""]",*,7647,"{""entry"":""MAPSEC_ROUTE_133"",""shape"":[[12,10],[15,10],[15,11],[12,11]],""x"":12,""y"":10}",1
+723130,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-133"",""hoenn-route-133""]",*,7651,"{""area"":[[131,147,153,155]],""inside"":true,""projected"":[135.5,145.7],""title"":""Route 133""}",1
+723131,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-134"",""hoenn-route-134""]",*,7647,"{""entry"":""MAPSEC_ROUTE_134"",""shape"":[[9,10],[12,10],[12,11],[9,11]],""x"":9,""y"":10}",1
+723132,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-route-134"",""hoenn-route-134""]",*,7651,"{""area"":[[100,147,131,155]],""inside"":true,""projected"":[109.2,145.7],""title"":""Route 134""}",1
+723133,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-safari-zone"",""hoenn-safari-zone""]",*,7647,"{""entry"":""MAPSEC_SAFARI_ZONE"",""x"":16,""y"":2}",1
+723134,map_position,"[""pokeruby-rs-hoenn-region-map"",""hoenn-victory-road"",""hoenn-victory-road""]",*,7647,"{""entry"":""MAPSEC_VICTORY_ROAD"",""x"":27,""y"":9}",1
+723135,map_position,"[""pokeruby-rs-hoenn-region-map"",""island-cave"",""island-cave""]",*,7647,"{""entry"":""MAPSEC_ISLAND_CAVE"",""x"":0,""y"":10}",1
+723136,map_position,"[""pokeruby-rs-hoenn-region-map"",""jagged-pass"",""jagged-pass""]",*,7647,"{""entry"":""MAPSEC_JAGGED_PASS"",""x"":6,""y"":3}",1
+723137,map_position,"[""pokeruby-rs-hoenn-region-map"",""lilycove-city"",""lilycove-city""]",*,7647,"{""entry"":""MAPSEC_LILYCOVE_CITY"",""shape"":[[18,3],[20,3],[20,4],[18,4]],""x"":18,""y"":3}",1
+723138,map_position,"[""pokeruby-rs-hoenn-region-map"",""lilycove-city"",""lilycove-city""]",*,7651,"{""area"":[[156,61,171,76]],""inside"":false,""projected"":[183.6,67.3],""title"":""Lilycove City""}",0
+723139,map_position,"[""pokeruby-rs-hoenn-region-map"",""meteor-falls"",""meteor-falls""]",*,7647,"{""entry"":""MAPSEC_METEOR_FALLS"",""x"":0,""y"":3}",1
+723140,map_position,"[""pokeruby-rs-hoenn-region-map"",""meteor-falls"",""meteor-falls""]",*,7651,"{""area"":[[18,55,27,63]],""inside"":true,""projected"":[17.3,61.7],""title"":""Meteor Falls""}",1
+723141,map_position,"[""pokeruby-rs-hoenn-region-map"",""mossdeep-city"",""mossdeep-city""]",*,7647,"{""entry"":""MAPSEC_MOSSDEEP_CITY"",""shape"":[[24,5],[26,5],[26,6],[24,6]],""x"":24,""y"":5}",1
+723142,map_position,"[""pokeruby-rs-hoenn-region-map"",""mossdeep-city"",""mossdeep-city""]",*,7651,"{""area"":[[227,79,242,87]],""inside"":true,""projected"":[236.1,89.7],""title"":""Mossdeep City""}",1
+723143,map_position,"[""pokeruby-rs-hoenn-region-map"",""mt-pyre"",""mt-pyre""]",*,7647,"{""entry"":""MAPSEC_MT_PYRE"",""x"":16,""y"":4}",1
+723144,map_position,"[""pokeruby-rs-hoenn-region-map"",""new-mauville"",""new-mauville""]",*,7647,"{""entry"":""MAPSEC_NEW_MAUVILLE"",""x"":8,""y"":7}",1
+723145,map_position,"[""pokeruby-rs-hoenn-region-map"",""pacifidlog-town"",""pacifidlog-town""]",*,7647,"{""entry"":""MAPSEC_PACIFIDLOG_TOWN"",""x"":17,""y"":10}",1
+723146,map_position,"[""pokeruby-rs-hoenn-region-map"",""pacifidlog-town"",""pacifidlog-town""]",*,7651,"{""area"":[[172,147,180,155]],""inside"":true,""projected"":[166.1,140.1],""title"":""Pacifidlog Town""}",1
+723147,map_position,"[""pokeruby-rs-hoenn-region-map"",""petalburg-city"",""petalburg-city""]",*,7647,"{""entry"":""MAPSEC_PETALBURG_CITY"",""x"":1,""y"":9}",1
+723148,map_position,"[""pokeruby-rs-hoenn-region-map"",""petalburg-city"",""petalburg-city""]",*,7651,"{""area"":[[30,122,45,130]],""inside"":true,""projected"":[26.1,128.9],""title"":""Petalburg City""}",1
+723149,map_position,"[""pokeruby-rs-hoenn-region-map"",""petalburg-woods"",""petalburg-woods""]",*,7647,"{""entry"":""MAPSEC_PETALBURG_WOODS"",""x"":0,""y"":8}",1
+723150,map_position,"[""pokeruby-rs-hoenn-region-map"",""rustboro-city"",""rustboro-city""]",*,7647,"{""entry"":""MAPSEC_RUSTBORO_CITY"",""shape"":[[0,5],[1,5],[1,7],[0,7]],""x"":0,""y"":5}",1
+723151,map_position,"[""pokeruby-rs-hoenn-region-map"",""rustboro-city"",""rustboro-city""]",*,7651,"{""area"":[[11,82,26,90],[11,82,19,97]],""inside"":true,""projected"":[21.7,95.3],""title"":""Rustboro City""}",1
+723152,map_position,"[""pokeruby-rs-hoenn-region-map"",""rusturf-tunnel"",""rusturf-tunnel""]",*,7647,"{""entry"":""MAPSEC_RUSTURF_TUNNEL"",""x"":2,""y"":5}",1
+723153,map_position,"[""pokeruby-rs-hoenn-region-map"",""seafloor-cavern"",""seafloor-cavern""]",*,7647,"{""entry"":""MAPSEC_SEAFLOOR_CAVERN"",""x"":24,""y"":9}",1
+723154,map_position,"[""pokeruby-rs-hoenn-region-map"",""shoal-cave"",""shoal-cave""]",*,7647,"{""entry"":""MAPSEC_SHOAL_CAVE"",""x"":24,""y"":4}",1
+723155,map_position,"[""pokeruby-rs-hoenn-region-map"",""sky-pillar"",""sky-pillar""]",*,7647,"{""entry"":""MAPSEC_SKY_PILLAR"",""x"":19,""y"":10}",1
+723156,map_position,"[""pokeruby-rs-hoenn-region-map"",""slateport-city"",""slateport-city""]",*,7647,"{""entry"":""MAPSEC_SLATEPORT_CITY"",""shape"":[[8,10],[9,10],[9,12],[8,12]],""x"":8,""y"":10}",1
+723157,map_position,"[""pokeruby-rs-hoenn-region-map"",""slateport-city"",""slateport-city""]",*,7651,"{""area"":[[85,140,100,155]],""inside"":true,""projected"":[91.7,151.3],""title"":""Slateport City""}",1
+723158,map_position,"[""pokeruby-rs-hoenn-region-map"",""sootopolis-city"",""sootopolis-city""]",*,7647,"{""entry"":""MAPSEC_SOOTOPOLIS_CITY"",""x"":21,""y"":7}",1
+723159,map_position,"[""pokeruby-rs-hoenn-region-map"",""sootopolis-city"",""sootopolis-city""]",*,7651,"{""area"":[[199,109,207,117]],""inside"":true,""projected"":[201.1,106.5],""title"":""Sootopolis City""}",1
+723160,map_position,"[""pokeruby-rs-hoenn-region-map"",""southern-island"",""southern-island""]",*,7647,"{""entry"":""MAPSEC_SOUTHERN_ISLAND"",""x"":12,""y"":14}",1
+723161,map_position,"[""pokeruby-rs-hoenn-region-map"",""southern-island"",""southern-island""]",*,7651,"{""area"":[[268,196,280,208]],""inside"":false,""projected"":[122.4,184.9],""title"":""Southern Island""}",0
+723162,map_position,"[""pokeruby-rs-hoenn-region-map"",""team-aqua-hideout"",""team-aqua-hideout""]",*,7647,"{""entry"":""MAPSEC_EVIL_TEAM_HIDEOUT"",""x"":19,""y"":3}",1
+723163,map_position,"[""pokeruby-rs-hoenn-region-map"",""team-magma-hideout"",""team-magma-hideout""]",*,7647,"{""entry"":""MAPSEC_EVIL_TEAM_HIDEOUT"",""x"":19,""y"":3}",1
+723164,map_position,"[""pokeruby-rs-hoenn-region-map"",""underwater-route-124"",""underwater-route-124""]",*,7647,"{""entry"":""MAPSEC_UNDERWATER_124"",""shape"":[[20,3],[24,3],[24,6],[20,6]],""x"":20,""y"":3}",1
+723165,map_position,"[""pokeruby-rs-hoenn-region-map"",""underwater-route-126"",""underwater-route-126""]",*,7647,"{""entry"":""MAPSEC_UNDERWATER_126"",""shape"":[[23,6],[26,6],[26,9],[23,9]],""x"":23,""y"":6}",1
+723166,map_position,"[""pokeyellow-y-kanto-town-map"",""celadon-city"",""celadon-city""]",*,7643,"{""area"":[[104,64,111,72]],""inside"":true,""projected"":[101.2,64.6],""title"":""Celadon City""}",1
+723167,map_position,"[""pokeyellow-y-kanto-town-map"",""celadon-city"",""celadon-city""]",*,7644,"{""entry"":""ExternalMapEntries CeladonCity"",""x"":7,""y"":5}",1
+723168,map_position,"[""pokeyellow-y-kanto-town-map"",""cerulean-cave"",""cerulean-cave""]",*,7644,"{""entry"":""InternalMapEntries CERULEAN_CAVE"",""x"":9,""y"":1}",1
+723169,map_position,"[""pokeyellow-y-kanto-town-map"",""cerulean-city"",""cerulean-city""]",*,7643,"{""area"":[[127,39,137,48]],""inside"":true,""projected"":[128.6,44.3],""title"":""Cerulean City""}",1
+723170,map_position,"[""pokeyellow-y-kanto-town-map"",""cerulean-city"",""cerulean-city""]",*,7644,"{""entry"":""ExternalMapEntries CeruleanCity"",""x"":10,""y"":2}",1
+723171,map_position,"[""pokeyellow-y-kanto-town-map"",""cinnabar-island"",""cinnabar-island""]",*,7643,"{""area"":[[47,128,55,136]],""inside"":true,""projected"":[55.5,132.1],""title"":""Cinnabar Island""}",1
+723172,map_position,"[""pokeyellow-y-kanto-town-map"",""cinnabar-island"",""cinnabar-island""]",*,7644,"{""entry"":""ExternalMapEntries CinnabarIsland"",""x"":2,""y"":15}",1
+723173,map_position,"[""pokeyellow-y-kanto-town-map"",""digletts-cave"",""digletts-cave""]",*,7643,"{""area"":[[136,88,144,96]],""inside"":false,""projected"":[64.6,57.8],""title"":""Diglett's Cave""}",0
+723174,map_position,"[""pokeyellow-y-kanto-town-map"",""digletts-cave"",""digletts-cave""]",*,7644,"{""entry"":""InternalMapEntries DIGLETTS_CAVE"",""x"":3,""y"":4}",1
+723175,map_position,"[""pokeyellow-y-kanto-town-map"",""fuchsia-city"",""fuchsia-city""]",*,7643,"{""area"":[[112,112,120,120]],""inside"":true,""projected"":[110.3,118.6],""title"":""Fuchsia City""}",1
+723176,map_position,"[""pokeyellow-y-kanto-town-map"",""fuchsia-city"",""fuchsia-city""]",*,7644,"{""entry"":""ExternalMapEntries FuchsiaCity"",""x"":8,""y"":13}",1
+723177,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-power-plant"",""kanto-power-plant""]",*,7643,"{""area"":[[160,50,168,57]],""inside"":true,""projected"":[174.2,57.8],""title"":""Power Plant""}",1
+723178,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-power-plant"",""kanto-power-plant""]",*,7644,"{""entry"":""InternalMapEntries POWER_PLANT"",""x"":15,""y"":4}",1
+723179,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-1"",""kanto-route-1""]",*,7643,"{""area"":[[47,92,56,103]],""inside"":true,""projected"":[55.5,98.3],""title"":""Route 1""}",1
+723180,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-1"",""kanto-route-1""]",*,7644,"{""entry"":""ExternalMapEntries Route1"",""x"":2,""y"":10}",1
+723181,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-10"",""kanto-route-10""]",*,7643,"{""area"":[[159,39,168,64]],""inside"":true,""projected"":[165.1,57.8],""title"":""Route 10""}",1
+723182,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-10"",""kanto-route-10""]",*,7644,"{""entry"":""ExternalMapEntries Route10"",""x"":14,""y"":4}",1
+723183,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-11"",""kanto-route-11""]",*,7643,"{""area"":[[144,87,159,96]],""inside"":true,""projected"":[146.8,91.6],""title"":""Route 11""}",1
+723184,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-11"",""kanto-route-11""]",*,7644,"{""entry"":""ExternalMapEntries Route11"",""x"":12,""y"":9}",1
+723185,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-12"",""kanto-route-12""]",*,7643,"{""area"":[[159,72,168,104]],""inside"":true,""projected"":[165.1,91.6],""title"":""Route 12""}",1
+723186,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-12"",""kanto-route-12""]",*,7644,"{""entry"":""ExternalMapEntries Route12"",""x"":14,""y"":9}",1
+723187,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-13"",""kanto-route-13""]",*,7643,"{""area"":[[143,103,168,112]],""inside"":true,""projected"":[156.0,105.1],""title"":""Route 13""}",1
+723188,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-13"",""kanto-route-13""]",*,7644,"{""entry"":""ExternalMapEntries Route13"",""x"":13,""y"":11}",1
+723189,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-14"",""kanto-route-14""]",*,7643,"{""area"":[[135,103,145,120]],""inside"":true,""projected"":[137.7,111.8],""title"":""Route 14""}",1
+723190,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-14"",""kanto-route-14""]",*,7644,"{""entry"":""ExternalMapEntries Route14"",""x"":11,""y"":12}",1
+723191,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-15"",""kanto-route-15""]",*,7643,"{""area"":[[120,111,135,120]],""inside"":true,""projected"":[128.6,118.6],""title"":""Route 15""}",1
+723192,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-15"",""kanto-route-15""]",*,7644,"{""entry"":""ExternalMapEntries Route15"",""x"":10,""y"":13}",1
+723193,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-16"",""kanto-route-16""]",*,7643,"{""area"":[[71,63,103,72]],""inside"":true,""projected"":[82.9,64.6],""title"":""Route 16""}",1
+723194,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-16"",""kanto-route-16""]",*,7644,"{""entry"":""ExternalMapEntries Route16"",""x"":5,""y"":5}",1
+723195,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-17"",""kanto-route-17""]",*,7643,"{""area"":[[71,72,80,112]],""inside"":true,""projected"":[73.8,84.8],""title"":""Route 17""}",1
+723196,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-17"",""kanto-route-17""]",*,7644,"{""entry"":""ExternalMapEntries Route17"",""x"":4,""y"":8}",1
+723197,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-18"",""kanto-route-18""]",*,7643,"{""area"":[[71,111,112,120]],""inside"":true,""projected"":[92.0,118.6],""title"":""Route 18""}",1
+723198,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-18"",""kanto-route-18""]",*,7644,"{""entry"":""ExternalMapEntries Route18"",""x"":6,""y"":13}",1
+723199,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-2"",""kanto-route-2""]",*,7643,"{""area"":[[47,71,56,76]],""inside"":true,""projected"":[55.5,71.3],""title"":""Route 2""}",1
+723200,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-2"",""kanto-route-2""]",*,7644,"{""entry"":""ExternalMapEntries Route2"",""x"":2,""y"":6}",1
+723201,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-22"",""kanto-route-22""]",*,7643,"{""area"":[[31,79,48,88]],""inside"":true,""projected"":[37.2,84.8],""title"":""Route 22""}",1
+723202,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-22"",""kanto-route-22""]",*,7644,"{""entry"":""ExternalMapEntries Route22"",""x"":0,""y"":8}",1
+723203,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-23"",""kanto-route-23""]",*,7643,"{""area"":[[22,55,32,79]],""inside"":true,""projected"":[37.2,71.3],""title"":""Route 23""}",1
+723204,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-23"",""kanto-route-23""]",*,7644,"{""entry"":""ExternalMapEntries Route23"",""x"":0,""y"":6}",1
+723205,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-24"",""kanto-route-24""]",*,7643,"{""area"":[[127,23,136,40]],""inside"":true,""projected"":[128.6,37.6],""title"":""Route 24""}",1
+723206,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-24"",""kanto-route-24""]",*,7644,"{""entry"":""ExternalMapEntries Route24"",""x"":10,""y"":1}",1
+723207,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-25"",""kanto-route-25""]",*,7643,"{""area"":[[136,23,152,33]],""inside"":true,""projected"":[137.7,30.8],""title"":""Route 25""}",1
+723208,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-25"",""kanto-route-25""]",*,7644,"{""entry"":""ExternalMapEntries Route25"",""x"":11,""y"":0}",1
+723209,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-3"",""kanto-route-3""]",*,7643,"{""area"":[[63,47,88,56]],""inside"":true,""projected"":[73.8,51.1],""title"":""Route 3""}",1
+723210,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-3"",""kanto-route-3""]",*,7644,"{""entry"":""ExternalMapEntries Route3"",""x"":4,""y"":3}",1
+723211,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-5"",""kanto-route-5""]",*,7643,"{""area"":[[127,48,137,61]],""inside"":true,""projected"":[128.6,51.1],""title"":""Route 5""}",1
+723212,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-5"",""kanto-route-5""]",*,7644,"{""entry"":""ExternalMapEntries Route5"",""x"":10,""y"":3}",1
+723213,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-6"",""kanto-route-6""]",*,7643,"{""area"":[[127,77,137,88]],""inside"":true,""projected"":[128.6,84.8],""title"":""Route 6""}",1
+723214,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-6"",""kanto-route-6""]",*,7644,"{""entry"":""ExternalMapEntries Route6"",""x"":10,""y"":8}",1
+723215,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-7"",""kanto-route-7""]",*,7643,"{""area"":[[139,63,159,72]],""inside"":false,""projected"":[110.3,64.6],""title"":""Route 7""}",0
+723216,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-7"",""kanto-route-7""]",*,7644,"{""entry"":""ExternalMapEntries Route7"",""x"":8,""y"":5}",1
+723217,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-8"",""kanto-route-8""]",*,7643,"{""area"":[[112,63,123,72]],""inside"":false,""projected"":[156.0,64.6],""title"":""Route 8""}",0
+723218,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-8"",""kanto-route-8""]",*,7644,"{""entry"":""ExternalMapEntries Route8"",""x"":13,""y"":5}",1
+723219,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-9"",""kanto-route-9""]",*,7643,"{""area"":[[136,39,159,48]],""inside"":true,""projected"":[156.0,44.3],""title"":""Route 9""}",1
+723220,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-route-9"",""kanto-route-9""]",*,7644,"{""entry"":""ExternalMapEntries Route9"",""x"":13,""y"":2}",1
+723221,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-safari-zone"",""kanto-safari-zone""]",*,7644,"{""entry"":""InternalMapEntries SAFARI_ZONE"",""x"":8,""y"":12}",1
+723222,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7643,"{""area"":[[111,120,121,136]],""inside"":false,""projected"":[92.0,132.1],""title"":""Route 19""}",0
+723223,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-sea-route-19"",""kanto-sea-route-19""]",*,7644,"{""entry"":""ExternalMapEntries Route19"",""x"":6,""y"":15}",1
+723224,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7643,"{""area"":[[55,127,111,137]],""inside"":true,""projected"":[73.8,132.1],""title"":""Route 20""}",1
+723225,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-sea-route-20"",""kanto-sea-route-20""]",*,7644,"{""entry"":""ExternalMapEntries Route20"",""x"":4,""y"":15}",1
+723226,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7643,"{""area"":[[47,112,56,127]],""inside"":true,""projected"":[55.5,118.6],""title"":""Route 21""}",1
+723227,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-sea-route-21"",""kanto-sea-route-21""]",*,7644,"{""entry"":""ExternalMapEntries Route21"",""x"":2,""y"":13}",1
+723228,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-victory-road-2"",""kanto-victory-road-2""]",*,7643,"{""area"":[[23,48,31,55]],""inside"":true,""projected"":[37.2,57.8],""title"":""Victory Road""}",1
+723229,map_position,"[""pokeyellow-y-kanto-town-map"",""kanto-victory-road-2"",""kanto-victory-road-2""]",*,7644,"{""entry"":""InternalMapEntries VICTORY_ROAD"",""x"":0,""y"":4}",1
+723230,map_position,"[""pokeyellow-y-kanto-town-map"",""mt-moon"",""mt-moon""]",*,7643,"{""area"":[[88,39,96,48]],""inside"":true,""projected"":[92.0,44.3],""title"":""Mt. Moon""}",1
+723231,map_position,"[""pokeyellow-y-kanto-town-map"",""mt-moon"",""mt-moon""]",*,7644,"{""entry"":""InternalMapEntries MT_MOON"",""x"":6,""y"":2}",1
+723232,map_position,"[""pokeyellow-y-kanto-town-map"",""pallet-town"",""pallet-town""]",*,7643,"{""area"":[[47,103,56,112]],""inside"":true,""projected"":[55.5,105.1],""title"":""Pallet Town""}",1
+723233,map_position,"[""pokeyellow-y-kanto-town-map"",""pallet-town"",""pallet-town""]",*,7644,"{""entry"":""ExternalMapEntries PalletTown"",""x"":2,""y"":11}",1
+723234,map_position,"[""pokeyellow-y-kanto-town-map"",""pokemon-mansion"",""pokemon-mansion""]",*,7644,"{""entry"":""InternalMapEntries POKEMON_MANSION"",""x"":2,""y"":15}",1
+723235,map_position,"[""pokeyellow-y-kanto-town-map"",""pokemon-tower"",""pokemon-tower""]",*,7643,"{""area"":[[168,74,176,82]],""inside"":false,""projected"":[174.2,64.6],""title"":""Pokémon Tower""}",0
+723236,map_position,"[""pokeyellow-y-kanto-town-map"",""pokemon-tower"",""pokemon-tower""]",*,7644,"{""entry"":""InternalMapEntries POKEMON_TOWER"",""x"":15,""y"":5}",1
+723237,map_position,"[""pokeyellow-y-kanto-town-map"",""rock-tunnel"",""rock-tunnel""]",*,7643,"{""area"":[[160,40,168,47]],""inside"":true,""projected"":[165.1,51.1],""title"":""Rock Tunnel""}",1
+723238,map_position,"[""pokeyellow-y-kanto-town-map"",""rock-tunnel"",""rock-tunnel""]",*,7644,"{""entry"":""InternalMapEntries ROCK_TUNNEL"",""x"":14,""y"":3}",1
+723239,map_position,"[""pokeyellow-y-kanto-town-map"",""seafoam-islands"",""seafoam-islands""]",*,7643,"{""area"":[[75,128,88,135]],""inside"":true,""projected"":[82.9,132.1],""title"":""Seafoam Islands""}",1
+723240,map_position,"[""pokeyellow-y-kanto-town-map"",""seafoam-islands"",""seafoam-islands""]",*,7644,"{""entry"":""InternalMapEntries SEAFOAM_ISLANDS"",""x"":5,""y"":15}",1
+723241,map_position,"[""pokeyellow-y-kanto-town-map"",""vermilion-city"",""vermilion-city""]",*,7644,"{""entry"":""ExternalMapEntries VermilionCity"",""x"":10,""y"":9}",1
+723242,map_position,"[""pokeyellow-y-kanto-town-map"",""viridian-city"",""viridian-city""]",*,7643,"{""area"":[[47,76,56,92]],""inside"":true,""projected"":[55.5,84.8],""title"":""Viridian City""}",1
+723243,map_position,"[""pokeyellow-y-kanto-town-map"",""viridian-city"",""viridian-city""]",*,7644,"{""entry"":""ExternalMapEntries ViridianCity"",""x"":2,""y"":8}",1
+723244,map_position,"[""pokeyellow-y-kanto-town-map"",""viridian-forest"",""viridian-forest""]",*,7643,"{""area"":[[47,64,56,71]],""inside"":true,""projected"":[55.5,57.8],""title"":""Viridian Forest""}",1
+723245,map_position,"[""pokeyellow-y-kanto-town-map"",""viridian-forest"",""viridian-forest""]",*,7644,"{""entry"":""InternalMapEntries VIRIDIAN_FOREST"",""x"":2,""y"":4}",1

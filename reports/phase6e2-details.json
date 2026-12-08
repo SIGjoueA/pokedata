@@ -1,0 +1,309 @@
+{
+ "games": {
+  "c": {
+   "disagree": [
+    "lake-of-rage",
+    "kanto-route-2",
+    "digletts-cave",
+    "kanto-route-7",
+    "kanto-route-8",
+    "celadon-city",
+    "kanto-route-22",
+    "kanto-route-28"
+   ],
+   "fit": {
+    "pokecrystal-c-johto-town-map": {
+     "inliers": 36,
+     "points": 38,
+     "x": [
+      1.108,
+      -4.308
+     ],
+     "y": [
+      1.118,
+      -4.976
+     ]
+    },
+    "pokecrystal-c-kanto-town-map": {
+     "inliers": 31,
+     "points": 38,
+     "x": [
+      1.399,
+      -16.039
+     ],
+     "y": [
+      1.093,
+      -7.888
+     ]
+    }
+   },
+   "links": 0,
+   "locations": 83,
+   "maps": 2,
+   "per_map": {
+    "pokecrystal-c-johto-town-map": 42,
+    "pokecrystal-c-kanto-town-map": 40
+   },
+   "positions": 82,
+   "serebii": {
+    "agree": 68,
+    "disagree": 8,
+    "no_area": 6
+   },
+   "unpositioned": [
+    "bell-tower"
+   ]
+  },
+  "e": {
+   "disagree": [
+    "fortree-city",
+    "hoenn-route-122",
+    "lilycove-city",
+    "southern-island"
+   ],
+   "fit": {
+    "pokeemerald-e-hoenn-region-map": {
+     "inliers": 44,
+     "points": 47,
+     "x": [
+      8.732,
+      17.757
+     ],
+     "y": [
+      11.204,
+      28.069
+     ]
+    }
+   },
+   "links": 0,
+   "locations": 78,
+   "maps": 1,
+   "per_map": {
+    "pokeemerald-e-hoenn-region-map": 73
+   },
+   "positions": 73,
+   "serebii": {
+    "agree": 43,
+    "disagree": 4,
+    "no_area": 26
+   },
+   "unpositioned": [
+    "birth-island",
+    "faraway-island",
+    "marine-cave",
+    "navel-rock",
+    "terra-cave"
+   ]
+  },
+  "frlg": {
+   "disagree": [
+    "digletts-cave",
+    "green-path",
+    "kanto-route-7",
+    "kanto-route-8",
+    "pokemon-tower"
+   ],
+   "fit": {
+    "pokefirered-frlg-kanto-region-map": {
+     "inliers": 35,
+     "points": 40,
+     "x": [
+      8.063,
+      16.483
+     ],
+     "y": [
+      7.902,
+      18.228
+     ]
+    },
+    "pokefirered-frlg-sevii-123-region-map": {
+     "inliers": 7,
+     "points": 8,
+     "x": [
+      8.263,
+      10.997
+     ],
+     "y": [
+      7.962,
+      172.212
+     ]
+    },
+    "pokefirered-frlg-sevii-45-region-map": {
+     "inliers": 8,
+     "points": 8,
+     "x": [
+      7.743,
+      16.17
+     ],
+     "y": [
+      7.67,
+      336.364
+     ]
+    },
+    "pokefirered-frlg-sevii-67-region-map": {
+     "inliers": 8,
+     "points": 9,
+     "x": [
+      7.989,
+      12.388
+     ],
+     "y": [
+      7.159,
+      497.002
+     ]
+    }
+   },
+   "links": 65,
+   "locations": 81,
+   "maps": 4,
+   "per_map": {
+    "pokefirered-frlg-kanto-region-map": 44,
+    "pokefirered-frlg-sevii-123-region-map": 8,
+    "pokefirered-frlg-sevii-45-region-map": 9,
+    "pokefirered-frlg-sevii-67-region-map": 11
+   },
+   "positions": 72,
+   "serebii": {
+    "agree": 60,
+    "disagree": 5,
+    "no_area": 7
+   },
+   "unpositioned": [
+    "dilford-chamber",
+    "liptoo-chamber",
+    "monean-chamber",
+    "rixy-chamber",
+    "scufib-chamber",
+    "silph-co",
+    "ss-anne",
+    "viapos-chamber",
+    "weepth-chamber"
+   ]
+  },
+  "gs": {
+   "disagree": [
+    "lake-of-rage",
+    "digletts-cave",
+    "kanto-route-7",
+    "kanto-route-8",
+    "celadon-city",
+    "kanto-route-22",
+    "kanto-route-28"
+   ],
+   "fit": {
+    "pokegold-gs-johto-town-map": {
+     "inliers": 36,
+     "points": 38,
+     "x": [
+      1.108,
+      -4.308
+     ],
+     "y": [
+      1.118,
+      -4.976
+     ]
+    },
+    "pokegold-gs-kanto-town-map": {
+     "inliers": 30,
+     "points": 37,
+     "x": [
+      1.403,
+      -16.399
+     ],
+     "y": [
+      1.071,
+      -5.343
+     ]
+    }
+   },
+   "links": 75,
+   "locations": 83,
+   "maps": 2,
+   "per_map": {
+    "pokegold-gs-johto-town-map": 43,
+    "pokegold-gs-kanto-town-map": 39
+   },
+   "positions": 82,
+   "serebii": {
+    "agree": 68,
+    "disagree": 7,
+    "no_area": 7
+   },
+   "unpositioned": [
+    "bell-tower"
+   ]
+  },
+  "rs": {
+   "disagree": [
+    "fortree-city",
+    "hoenn-route-122",
+    "lilycove-city",
+    "southern-island"
+   ],
+   "fit": {
+    "pokeruby-rs-hoenn-region-map": {
+     "inliers": 43,
+     "points": 46,
+     "x": [
+      8.751,
+      17.345
+     ],
+     "y": [
+      11.206,
+      28.063
+     ]
+    }
+   },
+   "links": 46,
+   "locations": 67,
+   "maps": 1,
+   "per_map": {
+    "pokeruby-rs-hoenn-region-map": 67
+   },
+   "positions": 67,
+   "serebii": {
+    "agree": 42,
+    "disagree": 4,
+    "no_area": 21
+   },
+   "unpositioned": []
+  },
+  "y": {
+   "disagree": [
+    "digletts-cave",
+    "kanto-route-7",
+    "kanto-route-8",
+    "kanto-sea-route-19",
+    "pokemon-tower"
+   ],
+   "fit": {
+    "pokeyellow-y-kanto-town-map": {
+     "inliers": 34,
+     "points": 38,
+     "x": [
+      9.133,
+      37.245
+     ],
+     "y": [
+      6.754,
+      30.797
+     ]
+    }
+   },
+   "links": 0,
+   "locations": 42,
+   "maps": 1,
+   "per_map": {
+    "pokeyellow-y-kanto-town-map": 42
+   },
+   "positions": 42,
+   "serebii": {
+    "agree": 33,
+    "disagree": 5,
+    "no_area": 4
+   },
+   "unpositioned": []
+  }
+ },
+ "lot": "6e-2"
+}
