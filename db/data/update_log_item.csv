@@ -165,3 +165,7 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 31,go_move_stats,*,*,verify,,3,
 31,go_pokemon,*,*,verify,,6,
 31,go_setting,*,*,verify,,2,
+32,game_map,*,*,verify,,1,
+32,location_link,*,*,verify,,38,
+32,map_position,*,*,verify,,42,
+32,source,*,*,verify,,1,

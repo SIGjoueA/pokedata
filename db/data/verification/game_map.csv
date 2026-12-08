@@ -1,0 +1,2 @@
+table_name,row_key,column_name,status,value_sha256,sources_fingerprint,verified_at,update_id
+game_map,"[""pokered-rb-kanto-town-map""]",*,game-data,af7bbf31dc5e48e5705368b41cb81cd8304276258875e7533670245457207117,cb22802c4c1e2994d36f610a81203dd00f8aec43b45adf888be7e176a1103f97,2026-12-08T19:32:46Z,32

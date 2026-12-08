@@ -6,5 +6,6 @@ pkhex,PKHeX.Core (tables personnelles et textes extraits des jeux),1,https://git
 pogowiki,Pokémon GO Wiki (Fandom),2,https://pokemongo.fandom.com,CC BY-SA 3.0,"Faits seulement, aucune prose reprise (movesets, attaques retirées)."
 pokeapi,PokeAPI (CSV),3,https://github.com/PokeAPI/pokeapi,BSD-3-Clause (code),Amorce et correspondance des identifiants.
 pokepedia,Poképédia,2,https://www.pokepedia.fr,CC BY-NC-SA 3.0 FR,"Faits seulement, aucune prose reprise."
+pokered,pret/pokered (désassemblage de Pokémon Rouge et Bleu),1,https://github.com/pret/pokered,Code du désassemblage : pas de licence ; données de jeu © Nintendo / Game Freak / TPC,"Données du jeu lues dans le désassemblage (commit épinglé) ; seuls des faits (coordonnées de la town map) sont repris, aucun code ni image."
 serebii,Serebii.net,2,https://www.serebii.net,Tous droits réservés,Faits seulement.
 showdown,Pokémon Showdown (data/),3,https://github.com/smogon/pokemon-showdown,MIT,Données par génération (mods).

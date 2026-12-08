@@ -1,0 +1,33 @@
+{
+ "check": {
+  "inside": 31,
+  "no_area": 4,
+  "outside": 7
+ },
+ "fit": {
+  "points": 38,
+  "x": [
+   8.677,
+   42.63
+  ],
+  "y": [
+   6.577,
+   32.76
+  ]
+ },
+ "game_id": "rb",
+ "interactive_links": 38,
+ "lot": "6e",
+ "outside": [
+  "digletts-cave",
+  "kanto-route-23",
+  "kanto-route-7",
+  "kanto-route-8",
+  "kanto-sea-route-19",
+  "kanto-victory-road-2",
+  "pokemon-tower"
+ ],
+ "positions": 42,
+ "rb_locations": 42,
+ "unpositioned": []
+}

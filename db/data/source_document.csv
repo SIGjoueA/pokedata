@@ -7633,3 +7633,5 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 7639,serebii,https://www.serebii.net/pokearth/kitakami/wistfulfields.shtml,2026-12-03,2026-12-03T16:55:03Z,7a29b8c633851a5eb6ef4f319fbf2bcaaaca407c551673cc978cc3db1c9e6b65
 7640,pokepedia,https://www.pokepedia.fr/Plaine_des_Glycines (oldid 3170560),3170560,2026-12-03T16:55:03Z,3d44447db6de8001a20c9895ae7ebb1cba6becc17ddf532c69eec3dcc16789be
 7641,go-gm,https://github.com/alexelgt/game_masters/blob/a25e2d4f16289418796e87d2c5d2dbf103d01ea7/GAME_MASTER.json (uploadTime 1796727329611),a25e2d4f16289418796e87d2c5d2dbf103d01ea7,2026-12-08T18:13:43Z,74953f7d5f946c3ec88da6076e4583589fa1b19f80ad8ca0954b2e5a477f3756
+7642,pokered,https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/maps/town_map_entries.asm (commit 1982c0c7c5),1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7,2026-12-08T19:32:46Z,c5f7e27610413bb57265eec403abc1b21a00f48b36d06a752724908be5c30456
+7643,serebii,https://www.serebii.net/pokearth/kanto/1st/,2026-12-08,2026-12-08T19:32:46Z,0ceb52848ae8c6a57b19ed773936a73f00cca13d4df0c958f23f1e406c8ace12

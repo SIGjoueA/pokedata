@@ -1,0 +1,2 @@
+id,table_name,row_key,column_name,document_id,observed_value,agrees
+721941,game_map,"[""pokered-rb-kanto-town-map""]",*,7642,"{""screen_px"":[160,144],""tile_px"":8,""url"":""https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/maps/town_map_entries.asm""}",1
