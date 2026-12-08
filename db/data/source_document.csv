@@ -7632,3 +7632,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 7638,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Wistful_Fields (oldid 4664561),4664561,2026-12-03T16:55:03Z,572193958517f2c925d35a17e205c0e8e0ef5c8d93a571bb5f74d76674ee004f
 7639,serebii,https://www.serebii.net/pokearth/kitakami/wistfulfields.shtml,2026-12-03,2026-12-03T16:55:03Z,7a29b8c633851a5eb6ef4f319fbf2bcaaaca407c551673cc978cc3db1c9e6b65
 7640,pokepedia,https://www.pokepedia.fr/Plaine_des_Glycines (oldid 3170560),3170560,2026-12-03T16:55:03Z,3d44447db6de8001a20c9895ae7ebb1cba6becc17ddf532c69eec3dcc16789be
+7641,go-gm,https://github.com/alexelgt/game_masters/blob/a25e2d4f16289418796e87d2c5d2dbf103d01ea7/GAME_MASTER.json (uploadTime 1796727329611),a25e2d4f16289418796e87d2c5d2dbf103d01ea7,2026-12-08T18:13:43Z,74953f7d5f946c3ec88da6076e4583589fa1b19f80ad8ca0954b2e5a477f3756

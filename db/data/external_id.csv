@@ -3760,6 +3760,8 @@ form,105-totem,slug,marowak-totem
 form,110-galar,pokeapi-form,10326
 form,110-galar,pokeapi-pokemon,10167
 form,110-galar,slug,weezing-galar
+form,114-winter202601,go-template,V0114_POKEMON_TANGELA_WINTER_2026_01
+form,114-winter202601,slug,tangela-winter-2026-01
 form,115-mega,pokeapi-form,10139
 form,115-mega,pokeapi-pokemon,10039
 form,115-mega,slug,kangaskhan-mega
@@ -3867,6 +3869,8 @@ form,19-alola,slug,rattata-alola
 form,194-paldea,pokeapi-form,10422
 form,194-paldea,pokeapi-pokemon,10253
 form,194-paldea,slug,wooper-paldea
+form,194-paldeawinter202601,go-template,V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01
+form,194-paldeawinter202601,slug,wooper-paldea-winter-2026-01
 form,196-dayscarf,go-template,V0196_POKEMON_ESPEON_GOFEST_2024_SSCARF
 form,196-dayscarf,slug,espeon-gofest-2024-sscarf
 form,197-nightscarf,go-template,V0197_POKEMON_UMBREON_GOFEST_2024_MSCARF
@@ -4370,6 +4374,8 @@ form,448-mega-z,slug,lucario-mega-z
 form,460-mega,pokeapi-form,10160
 form,460-mega,pokeapi-pokemon,10060
 form,460-mega,slug,abomasnow-mega
+form,465-winter202601,go-template,V0465_POKEMON_TANGROWTH_WINTER_2026_01
+form,465-winter202601,slug,tangrowth-winter-2026-01
 form,475-mega,pokeapi-form,10170
 form,475-mega,pokeapi-pokemon,10068
 form,475-mega,slug,gallade-mega
@@ -5575,6 +5581,8 @@ form,978-stretchy,slug,tatsugiri-stretchy
 form,978-stretchy-mega,pokeapi-form,10549
 form,978-stretchy-mega,pokeapi-pokemon,10324
 form,978-stretchy-mega,slug,tatsugiri-stretchy-mega
+form,980-winter202601,go-template,V0980_POKEMON_CLODSIRE_WINTER_2026_01
+form,980-winter202601,slug,clodsire-winter-2026-01
 form,982-three-segment,pokeapi-form,10424
 form,982-three-segment,pokeapi-pokemon,10255
 form,982-three-segment,slug,dudunsparce-three-segment

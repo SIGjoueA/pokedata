@@ -1,0 +1,38 @@
+{
+ "discrepancies": {
+  "go_costume:open": 4,
+  "go_move_stats:game-data": 1,
+  "go_pokemon:game-data": 1
+ },
+ "form": {
+  "go-costume": 4
+ },
+ "go_costume": {
+  "rows": 4
+ },
+ "go_learnset": {
+  "elite": 2,
+  "normal": 24,
+  "pyukumuku": 1
+ },
+ "go_move_stats": {
+  "closed": 1,
+  "opened": 1,
+  "slowbro_move": 1
+ },
+ "go_pokemon": {
+  "closed": 1,
+  "go-costume": 4,
+  "opened": 1
+ },
+ "observed": {
+  "slowbro_pvp": {
+   "buffs": {
+    "buffActivationChance": 1.0,
+    "targetAttackStatStageChange": -1
+   },
+   "energy": -40,
+   "power": 45.0
+  }
+ }
+}

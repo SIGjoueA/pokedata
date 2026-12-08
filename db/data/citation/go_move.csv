@@ -349,3 +349,4 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 623502,go_move,"[""TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO""]",*,1064,"{""kind"":""charged"",""template"":""VM_MOVE_TEMP_EVOLUTION_MEGA_X_V0150_POKEMON_MEWTWO"",""vfx"":""dynamic_punch""}",1
 623503,go_move,"[""TEMP_EVOLUTION_MEGA_Y_V0026_POKEMON_RAICHU""]",*,1064,"{""kind"":""charged"",""template"":""VM_MOVE_TEMP_EVOLUTION_MEGA_Y_V0026_POKEMON_RAICHU"",""vfx"":""zap_cannon""}",1
 623504,go_move,"[""TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO""]",*,1064,"{""kind"":""charged"",""template"":""VM_MOVE_TEMP_EVOLUTION_MEGA_Y_V0150_POKEMON_MEWTWO"",""vfx"":""futuresight""}",1
+721929,go_move,"[""TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO""]",*,7641,"{""kind"":""charged"",""template"":""VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"",""vfx"":""chilling_water""}",1

@@ -270,3 +270,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 635995,go_costume,"[""94-costume2020""]",*,3141,"{""shiny"":""2020-10-24""}",0
 635996,go_costume,"[""94-costume2020""]",*,3154,"{""observations"":[{""normal"":""2020-10-23""},{""shiny"":""2020-10-23""}]}",1
 635997,go_costume,"[""94-costume2020""]",*,3155,"{""observations"":[{""normal"":""2020-10-23""},{""shiny"":""2020-10-23""}]}",1
+721898,go_costume,"[""114-winter202601""]",*,7641,"{""event_key"":""Winter202601"",""template"":""V0114_POKEMON_TANGELA_WINTER_2026_01""}",1
+721899,go_costume,"[""194-paldeawinter202601""]",*,7641,"{""event_key"":""Winter202601"",""template"":""V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01""}",1
+721900,go_costume,"[""465-winter202601""]",*,7641,"{""event_key"":""Winter202601"",""template"":""V0465_POKEMON_TANGROWTH_WINTER_2026_01""}",1
+721901,go_costume,"[""980-winter202601""]",*,7641,"{""event_key"":""Winter202601"",""template"":""V0980_POKEMON_CLODSIRE_WINTER_2026_01""}",1

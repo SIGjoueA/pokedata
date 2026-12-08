@@ -4736,3 +4736,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 635724,form,"[""9-copy2019""]",*,3154,"{""msp"":""0009Copy2019""}",1
 635725,form,"[""94-costume2020""]",*,1064,"{""template"":""V0094_POKEMON_GENGAR_COSTUME_2020""}",1
 635726,form,"[""94-costume2020""]",*,3154,"{""msp"":""0094Costume2020""}",1
+721894,form,"[""114-winter202601""]",*,7641,"{""template"":""V0114_POKEMON_TANGELA_WINTER_2026_01""}",1
+721895,form,"[""194-paldeawinter202601""]",*,7641,"{""template"":""V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01""}",1
+721896,form,"[""465-winter202601""]",*,7641,"{""template"":""V0465_POKEMON_TANGROWTH_WINTER_2026_01""}",1
+721897,form,"[""980-winter202601""]",*,7641,"{""template"":""V0980_POKEMON_CLODSIRE_WINTER_2026_01""}",1

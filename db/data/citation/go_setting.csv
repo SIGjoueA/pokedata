@@ -16,3 +16,5 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 623526,go_setting,"[""lucky.trade_chance_base"",""2026-11-30""]",*,3116,"{""chance"":0.05}",1
 623527,go_setting,"[""lucky.trade_chance_base"",""2026-11-30""]",*,3123,"{""chance"":0.05}",1
 623528,go_setting,"[""trade.remote"",""2026-11-30""]",*,1064,"{""enabled"":true,""maxRemoteTradesPerDay"":1,""pokemonUntradableDays"":30,""requestedPokemonCount"":3,""taggingUnlockPointThreshold"":85,""timeLimitMinutes"":2880,""tradeExpiryReminderMinutes"":1440}",1
+721939,go_setting,"[""gm.delta_date"",""2026-12-08""]",*,7641,"{""key"":""gm.delta_date"",""value"":""2026-12-08""}",1
+721940,go_setting,"[""gm.delta_upload_ms"",""2026-12-08""]",*,7641,"{""key"":""gm.delta_upload_ms"",""value"":1796727329611}",1

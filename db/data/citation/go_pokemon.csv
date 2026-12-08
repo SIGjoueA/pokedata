@@ -4113,3 +4113,9 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 636987,go_pokemon,"[""9-copy2019"",""2026-11-30""]",*,1065,"{""atk"":171,""def"":207,""snapshot"":""2026-08-28"",""sta"":188}",1
 636988,go_pokemon,"[""94-costume2020"",""2026-11-30""]",*,1064,"{""atk"":261,""def"":149,""sta"":155,""template"":""V0094_POKEMON_GENGAR_COSTUME_2020"",""types"":[""ghost"",""poison""]}",1
 636989,go_pokemon,"[""94-costume2020"",""2026-11-30""]",*,1065,"{""atk"":261,""def"":149,""snapshot"":""2026-08-28"",""sta"":155}",1
+721933,go_pokemon,"[""114-winter202601"",""2026-12-08""]",*,7641,"{""atk"":183,""def"":169,""sta"":163,""template"":""V0114_POKEMON_TANGELA_WINTER_2026_01"",""types"":[""grass"",null]}",1
+721934,go_pokemon,"[""194-paldeawinter202601"",""2026-12-08""]",*,7641,"{""atk"":75,""def"":66,""sta"":146,""template"":""V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01"",""types"":[""poison"",""ground""]}",1
+721935,go_pokemon,"[""465-winter202601"",""2026-12-08""]",*,7641,"{""atk"":207,""def"":184,""sta"":225,""template"":""V0465_POKEMON_TANGROWTH_WINTER_2026_01"",""types"":[""grass"",null]}",1
+721936,go_pokemon,"[""80-mega"",""2026-12-08""]",*,1064,"{""mega_move"":null,""template"":""V0080_POKEMON_SLOWBRO_NORMAL""}",0
+721937,go_pokemon,"[""80-mega"",""2026-12-08""]",*,7641,"{""mega_move"":""TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"",""template"":""V0080_POKEMON_SLOWBRO_NORMAL""}",1
+721938,go_pokemon,"[""980-winter202601"",""2026-12-08""]",*,7641,"{""atk"":127,""def"":151,""sta"":277,""template"":""V0980_POKEMON_CLODSIRE_WINTER_2026_01"",""types"":[""poison"",""ground""]}",1

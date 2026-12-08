@@ -2,6 +2,8 @@ key,valid_from,valid_to,value,unit
 best_buddy.level_boost,2026-11-30,,1,level
 cp.formula,2026-11-30,,"""max(10, floor((base_atk+iv_atk) * sqrt(base_def+iv_def) * sqrt(base_sta+iv_sta) * cpm^2 / 10))""",
 cpm.half_level_rule,2026-11-30,,"""cpm(L+0.5) = sqrt((cpm(L)^2 + cpm(L+1)^2) / 2)""",
+gm.delta_date,2026-12-08,,"""2026-12-08""",
+gm.delta_upload_ms,2026-12-08,,1796727329611,ms
 gm.snapshot_date,2026-11-30,,"""2026-11-30""",
 gm.snapshot_upload_ms,2026-11-30,,1796063789732,ms
 lucky.powerup_stardust_discount,2026-11-30,,0.5,

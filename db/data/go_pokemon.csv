@@ -1031,6 +1031,7 @@ form_id,valid_from,valid_to,template_id,base_atk,base_def,base_sta,type1_id,type
 103-alola,2026-11-30,,V0103_POKEMON_EXEGGUTOR_ALOLA,230,153,216,grass,dragon,3.0,,50000,50,3000,3,,,,1,1
 105-alola,2026-11-30,,V0105_POKEMON_MAROWAK_ALOLA,144,186,155,fire,ghost,3.0,,50000,50,3000,3,,,,1,1
 110-galar,2026-11-30,,V0110_POKEMON_WEEZING_GALARIAN,174,197,163,poison,fairy,3.0,,50000,50,3000,3,,,,1,1
+114-winter202601,2026-12-08,,V0114_POKEMON_TANGELA_WINTER_2026_01,183,169,163,grass,,3.0,,50000,50,3000,3,,,,1,1
 115-mega,2026-11-30,,V0115_POKEMON_KANGASKHAN_NORMAL,246,210,233,normal,,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 121-mega,2026-11-30,,V0121_POKEMON_STARMIE_NORMAL,276,229,155,water,psychic,,,,,,,,,"{""mega_energy_cost"":300,""mega_energy_cost_subsequent"":60,""mega_move"":""TEMP_EVOLUTION_MEGA_V0121_POKEMON_STARMIE"",""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 122-galar,2026-11-30,,V0122_POKEMON_MR_MIME_GALARIAN,183,169,137,ice,psychic,5.0,,75000,75,3000,3,,,,1,1
@@ -1062,6 +1063,7 @@ form_id,valid_from,valid_to,template_id,base_atk,base_def,base_sta,type1_id,type
 185-holiday2025,2026-11-30,,V0185_POKEMON_SUDOWOODO_WINTER_2025,167,176,172,rock,,5.0,,75000,75,5000,5,,,,1,1
 19-alola,2026-11-30,,V0019_POKEMON_RATTATA_ALOLA,103,70,102,dark,normal,1.0,25,10000,25,1000,1,,,,1,1
 194-paldea,2026-11-30,,V0194_POKEMON_WOOPER_PALDEA,75,66,146,poison,ground,3.0,50,50000,50,3000,3,,,,1,1
+194-paldeawinter202601,2026-12-08,,V0194_POKEMON_WOOPER_PALDEA_WINTER_2026_01,75,66,146,poison,ground,3.0,50,50000,50,3000,3,,,,1,1
 196-dayscarf,2026-11-30,,V0196_POKEMON_ESPEON_GOFEST_2024_SSCARF,261,175,163,psychic,,5.0,,75000,75,,,,,,1,1
 197-nightscarf,2026-11-30,,V0197_POKEMON_UMBREON_GOFEST_2024_MSCARF,126,240,216,dark,,5.0,,75000,75,,,,,,1,1
 199-galar,2026-11-30,,V0199_POKEMON_SLOWKING_GALARIAN,190,180,216,poison,psychic,3.0,,50000,50,3000,3,,,,1,1
@@ -1235,6 +1237,7 @@ form_id,valid_from,valid_to,template_id,base_atk,base_def,base_sta,type1_id,type
 445-mega,2026-11-30,,V0445_POKEMON_GARCHOMP_NORMAL,339,222,239,dragon,ground,,,,,,,,,"{""mega_energy_cost"":300,""mega_energy_cost_subsequent"":60,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 448-mega,2026-11-30,,V0448_POKEMON_LUCARIO_NORMAL,310,175,172,fighting,steel,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 460-mega,2026-11-30,,V0460_POKEMON_ABOMASNOW_NORMAL,240,191,207,grass,ice,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
+465-winter202601,2026-12-08,,V0465_POKEMON_TANGROWTH_WINTER_2026_01,207,184,225,grass,,3.0,25,50000,50,3000,3,,,,1,1
 475-mega,2026-11-30,,V0475_POKEMON_GALLADE_NORMAL,326,230,169,psychic,fighting,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 479-fan,2026-11-30,,V0479_POKEMON_ROTOM_FAN,204,219,137,electric,flying,5.0,25,75000,75,,,,,,1,1
 479-frost,2026-11-30,,V0479_POKEMON_ROTOM_FROST,204,219,137,electric,ice,5.0,25,75000,75,,,,,,1,1
@@ -1463,7 +1466,8 @@ form_id,valid_from,valid_to,template_id,base_atk,base_def,base_sta,type1_id,type
 79-galar,2026-11-30,,V0079_POKEMON_SLOWPOKE_GALARIAN,109,98,207,psychic,,3.0,,50000,50,3000,3,,,,1,1
 79-y2020,2026-11-30,,V0079_POKEMON_SLOWPOKE_2020,109,98,207,water,psychic,3.0,50,50000,50,3000,3,,,,1,1
 80-galar,2026-11-30,,V0080_POKEMON_SLOWBRO_GALARIAN,182,156,216,poison,psychic,3.0,,50000,50,3000,3,,,,1,1
-80-mega,2026-11-30,,V0080_POKEMON_SLOWBRO_NORMAL,224,259,216,water,psychic,,,,,,,,,"{""mega_energy_cost"":100,""mega_energy_cost_subsequent"":20,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
+80-mega,2026-11-30,2026-12-07,V0080_POKEMON_SLOWBRO_NORMAL,224,259,216,water,psychic,,,,,,,,,"{""mega_energy_cost"":100,""mega_energy_cost_subsequent"":20,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
+80-mega,2026-12-08,,V0080_POKEMON_SLOWBRO_NORMAL,224,259,216,water,psychic,,,,,,,,,"{""mega_energy_cost"":100,""mega_energy_cost_subsequent"":20,""mega_move"":""TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"",""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 80-y2021,2026-11-30,,V0080_POKEMON_SLOWBRO_2021,177,180,216,water,psychic,3.0,,50000,50,3000,3,,,,1,1
 800-dawn,2026-11-30,,V0800_POKEMON_NECROZMA_DAWN_WINGS,277,220,200,psychic,ghost,20.0,,100000,100,,,,,,0,0
 800-dusk,2026-11-30,,V0800_POKEMON_NECROZMA_DUSK_MANE,277,220,200,psychic,steel,20.0,,100000,100,,,,,,0,0
@@ -1505,5 +1509,6 @@ form_id,valid_from,valid_to,template_id,base_atk,base_def,base_sta,type1_id,type
 964-hero,2026-11-30,,V0964_POKEMON_PALAFIN_HERO,322,196,225,water,,5.0,,75000,75,,,,,,1,1
 978-droopy,2026-11-30,,V0978_POKEMON_TATSUGIRI_DROOPY,226,166,169,dragon,water,5.0,,75000,75,,,,,,1,1
 978-stretchy,2026-11-30,,V0978_POKEMON_TATSUGIRI_STRETCHY,226,166,169,dragon,water,5.0,,75000,75,,,,,,1,1
+980-winter202601,2026-12-08,,V0980_POKEMON_CLODSIRE_WINTER_2026_01,127,151,277,poison,ground,3.0,,50000,50,,,,,,1,1
 982-three-segment,2026-11-30,,V0982_POKEMON_DUDUNSPARCE_THREE,188,150,268,normal,,3.0,,50000,50,,,,,,1,1
 999-roaming,2026-11-30,,V0999_POKEMON_GIMMIGHOUL_NORMAL,140,76,128,ghost,,5.0,,10000,25,,,,,,1,1
