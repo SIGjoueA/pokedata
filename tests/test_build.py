@@ -991,17 +991,17 @@ class Phase6aLinks(unittest.TestCase):
     def test_table_and_fk(self):
         self.assertGreater(self.one("SELECT COUNT(*) FROM location_link"), 800)
         self.assertEqual(self.q("PRAGMA foreign_key_check(location_link)"), [])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind<>'page' OR url NOT LIKE 'https://%'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind NOT IN ('page','interactive') OR url NOT LIKE 'https://%'"), 0)   # interactive: lot 6e
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE source_id NOT IN ('bulbapedia','serebii','pokepedia')"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE (source_id='pokepedia') <> (language_id='fr')"), 0)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE url LIKE '%/pokearth/%/1st/%'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind='page' AND url LIKE '%/pokearth/%/1st/%'"), 0)
         # every location of the lot has a link, except the open cases recorded in discrepancy
         lot = ",".join("?" * len(self.GAMES))
         self.assertGreaterEqual(self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg JOIN location_link ll ON ll.location_id=lg.location_id "
                                          f"WHERE lg.game_id IN ({lot})", *self.GAMES), 290)
         self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='mt-moon' AND source_id='bulbapedia'"),
                          "https://bulbapedia.bulbagarden.net/wiki/Mt._Moon")
-        self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='mt-moon' AND source_id='serebii'"),
+        self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='mt-moon' AND source_id='serebii' AND kind='page'"),
                          "https://www.serebii.net/pokearth/kanto/mt.moon.shtml")
 
     def test_two_sources_and_verification(self):
@@ -1032,7 +1032,7 @@ class Phase6aLinks(unittest.TestCase):
             self.assertEqual(len(m["locations"]), self.one("SELECT COUNT(*) FROM location_game WHERE game_id=?", g))
         rb = json.loads((API / "map" / "rb.json").read_text("utf-8"))
         moon = next(x for x in rb["locations"] if x["location_id"] == "mt-moon")
-        self.assertEqual(sorted(l["source_id"] for l in moon["links"]), ["bulbapedia", "pokepedia", "serebii"])
+        self.assertEqual(sorted(l["source_id"] for l in moon["links"] if l["kind"] == "page"), ["bulbapedia", "pokepedia", "serebii"])
         self.assertFalse((API / "map" / "champions.json").exists())
         self.assertFalse((API / "map" / "go.json").exists())
 
@@ -1052,7 +1052,7 @@ class Phase6bLinks(unittest.TestCase):
     def test_links(self):
         lot = ",".join("?" * len(self.GAMES))
         self.assertGreater(self.one("SELECT COUNT(*) FROM location_link"), 1500)   # 6b: 1526 ; 6c adds more
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind<>'page' OR game_id IS NOT NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE (kind='page' AND game_id IS NOT NULL) OR kind NOT IN ('page','interactive')"), 0)
         missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
                            f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
         self.assertLessEqual(missing, 6)   # the rest are open cases in discrepancy
@@ -1086,12 +1086,12 @@ class Phase6cLinks(unittest.TestCase):
     def test_links(self):
         lot = ",".join("?" * len(self.GAMES))
         self.assertGreater(self.one("SELECT COUNT(*) FROM location_link"), 1900)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind<>'page' OR game_id IS NOT NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE (kind='page' AND game_id IS NOT NULL) OR kind NOT IN ('page','interactive')"), 0)
         missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
                            f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
         self.assertLessEqual(missing, 12)   # the rest are open cases in discrepancy
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority'))"), 0)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM (SELECT location_id, source_id FROM location_link GROUP BY 1, 2 HAVING COUNT(*) > 1)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM (SELECT location_id, source_id FROM location_link WHERE kind='page' GROUP BY 1, 2 HAVING COUNT(*) > 1)"), 0)
 
     def test_api(self):
         for g in self.GAMES:
@@ -1117,12 +1117,12 @@ class Phase6dLinks(unittest.TestCase):
     def test_links(self):
         lot = ",".join("?" * len(self.GAMES))
         self.assertGreater(self.one("SELECT COUNT(*) FROM location_link"), 2300)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE kind<>'page' OR game_id IS NOT NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE (kind='page' AND game_id IS NOT NULL) OR kind NOT IN ('page','interactive')"), 0)
         missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
                            f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
         self.assertLessEqual(missing, 20)   # the rest are open cases in discrepancy
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link ll WHERE NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='location_link' AND v.row_key='['||ll.id||']' AND v.status IN ('unanimous','majority'))"), 0)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM (SELECT location_id, source_id FROM location_link GROUP BY 1, 2 HAVING COUNT(*) > 1)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM (SELECT location_id, source_id FROM location_link WHERE kind='page' GROUP BY 1, 2 HAVING COUNT(*) > 1)"), 0)
         # Pokéarth pages of Legends Z-A are under /pokearth/lumiosecity/; the Kalos (X/Y) Lumiose page is not reused for them
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE source_id='serebii' AND url LIKE '%/pokearth/lumiosecity/%' AND location_id IN (SELECT location_id FROM location_game WHERE game_id IN ('xy','oras'))"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE url LIKE '%/pokearth/lumiosecity/' OR url LIKE '%/pokearth/lumiosecity/index.shtml'"), 0)
@@ -1175,3 +1175,44 @@ class Phase4dGoDelta(unittest.TestCase):
         p = json.loads((API / "pokemon" / "771" / "go.json").read_text("utf-8"))["forms"]["771"]
         self.assertIn("SOAK_FAST", [m["id"] for m in p["moves"]["fast"]])
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.1")
+
+
+class Phase6ePilotRb(unittest.TestCase):
+    """Phase 6, lot 6e (pilot): Red/Blue town map (pret/pokered) in game_map, positions of the rb locations, Serebii interactive links."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_rows(self):
+        self.assertEqual(self.q("SELECT id, game_id, source_id, width_px, height_px, coord_system FROM game_map"),
+                         [("pokered-rb-kanto-town-map", "rb", "pokered", 160, 144, "game-units")])
+        self.assertTrue(self.q("SELECT url FROM game_map")[0][0].startswith("https://github.com/pret/pokered/blob/"))
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(42,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM location_game g LEFT JOIN map_position p ON p.location_id=g.location_id WHERE g.game_id='rb' AND p.x IS NULL"), [(0,)])
+        P = {r[0]: (r[1], r[2]) for r in self.q("SELECT location_id, x, y FROM map_position")}
+        self.assertEqual(P["pallet-town"], (2.0, 11.0))       # ExternalMapEntries
+        self.assertEqual(P["cerulean-cave"], (9.0, 1.0))      # InternalMapEntries
+        self.assertEqual(P["kanto-sea-route-20"], (4.0, 15.0))
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position WHERE x NOT BETWEEN 0 AND 15 OR y NOT BETWEEN 0 AND 15"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification WHERE table_name='map_position' AND status='game-data'"), [(42,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='map_position' AND rule='game-data'"), [(7,)])
+        self.assertEqual(self.q("SELECT COUNT(*), MIN(game_id), MAX(game_id), MIN(url) FROM location_link WHERE kind='interactive'"),
+                         [(38, "rb", "rb", "https://www.serebii.net/pokearth/kanto/1st/")])
+        self.assertEqual(self.q("SELECT name FROM source WHERE id='pokered'")[0][0][:12], "pret/pokered")
+
+    def test_api(self):
+        m = json.loads((API / "map" / "rb.json").read_text("utf-8"))
+        self.assertEqual([x["id"] for x in m["maps"]], ["pokered-rb-kanto-town-map"])
+        pal = next(x for x in m["locations"] if x["location_id"] == "pallet-town")
+        self.assertEqual(pal["positions"], [{"map_id": "pokered-rb-kanto-town-map", "area_id": "pallet-town", "x": 2.0, "y": 11.0}])
+        self.assertIn("interactive", [l["kind"] for l in pal["links"]])
+        y = json.loads((API / "map" / "y.json").read_text("utf-8"))   # rb-only map and links stay out of Yellow
+        self.assertNotIn("maps", y)
+        self.assertFalse([l for x in y["locations"] for l in x["links"] if l["kind"] != "page"])
+        mi = {g["game_id"]: g for g in json.loads((API / "map" / "index.json").read_text("utf-8"))["games"]}
+        self.assertEqual((mi["rb"]["maps"], mi["rb"]["positions"]), (1, 42))
+        self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.2")

@@ -904,17 +904,33 @@ def main():
         k_ = json.loads(r["row_key"])
         if len(k_) == 3 and k_[0] == "location":
             map_open[k_[1]].append({"source_id": k_[2], "note": r["note"]})
+    # lot 6e: reference maps (game_map) and positions (map_position) -> "maps" and per-location "positions"
+    maps_by_game = collections.defaultdict(list)
+    for r in q("SELECT * FROM game_map ORDER BY id"):
+        if okv("game_map", rk(r["id"])):
+            maps_by_game[r["game_id"]].append({k: r[k] for k in ("id", "source_id", "url", "width_px", "height_px", "coord_system", "retrieved_at", "note") if r[k] is not None})
+    pos_by_loc = collections.defaultdict(list)
+    for r in q("SELECT p.*, m.game_id FROM map_position p JOIN game_map m ON m.id = p.map_id ORDER BY p.map_id, p.location_id"):
+        if okv("map_position", rk(r["map_id"], r["location_id"], r["area_id"])):
+            pos_by_loc[(r["game_id"], r["location_id"])].append({"map_id": r["map_id"], **({"area_id": r["area_id"]} if r["area_id"] else {}),
+                                                                  **({"x": r["x"], "y": r["y"]} if r["x"] is not None else {}),
+                                                                  **({"shape": json.loads(r["shape"])} if r["shape"] else {})})
     map_index = []
     for g in MAP_GAMES:
         lids = [r["location_id"] for r in q("SELECT location_id FROM location_game WHERE game_id=? ORDER BY location_id", g)]
         if not lids:
             continue
-        locs_ = [{"location_id": l, "links": links_by_loc.get(l, []), **({"unresolved": map_open[l]} if map_open.get(l) else {})} for l in lids]
+        locs_ = [{"location_id": l, "links": [x for x in links_by_loc.get(l, []) if x.get("game_id") in (None, g)],
+                  **({"positions": pos_by_loc[(g, l)]} if pos_by_loc.get((g, l)) else {}),
+                  **({"unresolved": map_open[l]} if map_open.get(l) else {})} for l in lids]
         nl = sum(len(x["links"]) for x in locs_)
+        npos = sum(len(x.get("positions", [])) for x in locs_)
         write(f"map/{g}.json", {"game_id": g, "note": "liens vérifiés vers les pages des lieux (Bulbapedia, Serebii Pokéarth, Poképédia) : HTTP 200 sans redirection, "
                                                      "correspondance confirmée par deux sources sur trois ; aucune image ni texte de wiki ; unresolved = source sans lien publié",
+                                 **({"maps": maps_by_game[g], "maps_note": "carte de référence (lien seulement, aucune image) ; positions = coordonnées sur cette carte, dans son coord_system"} if maps_by_game.get(g) else {}),
                                  "locations": locs_})
-        map_index.append({"game_id": g, "file": f"map/{g}.json", "locations": len(lids), "locations_with_link": sum(1 for x in locs_ if x["links"]), "links": nl})
+        map_index.append({"game_id": g, "file": f"map/{g}.json", "locations": len(lids), "locations_with_link": sum(1 for x in locs_ if x["links"]), "links": nl,
+                          **({"maps": len(maps_by_game[g]), "positions": npos} if maps_by_game.get(g) else {})})
     if map_index:
         write("map/index.json", {"note": "phase 6, liens seulement ; un fichier par jeu traité", "games": map_index})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
