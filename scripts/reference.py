@@ -122,6 +122,8 @@ SOURCES = [
      "Données du jeu lues dans le désassemblage (commit épinglé) ; seuls des faits (coordonnées de la carte) sont repris, aucun code ni image."),
     ("bulbapedia", "Bulbapedia", 2, "https://bulbapedia.bulbagarden.net", "CC BY-NC-SA 2.5", "Faits seulement, aucune prose reprise."),
     ("serebii", "Serebii.net", 2, "https://www.serebii.net", "Tous droits réservés", "Faits seulement."),
+    ("projectpokemon", "Project Pokémon (documentation, SM Map Dex)", 3, "https://projectpokemon.org", "Tous droits réservés (wiki communautaire)",
+     "Faits seulement : identifiant de carte et coordonnées de points de vol extraits du jeu ; aucune image ni texte repris."),
     ("pokepedia", "Poképédia", 2, "https://www.pokepedia.fr", "CC BY-NC-SA 3.0 FR", "Faits seulement, aucune prose reprise."),
     ("pokeapi", "PokeAPI (CSV)", 3, "https://github.com/PokeAPI/pokeapi", "BSD-3-Clause (code)", "Amorce et correspondance des identifiants."),
     ("showdown", "Pokémon Showdown (data/)", 3, "https://github.com/smogon/pokemon-showdown", "MIT", "Données par génération (mods)."),
