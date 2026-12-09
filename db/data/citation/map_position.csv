@@ -1305,3 +1305,22 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 724477,map_position,"[""serebii-xy-kalos-pokearth"",""sea-spirits-den"",""sea-spirits-den""]",*,7658,"{""areas"":[{""points"":[[75,33],[86,44]],""shape"":""rect""}],""chosen"":""rect"",""href"":""/pokearth/kalos/seaspirit'sden.shtml"",""title"":""Sea Spirit's Den""}",1
 724478,map_position,"[""serebii-xy-kalos-pokearth"",""shalour-city"",""shalour-city""]",*,7658,"{""areas"":[{""points"":[[41,69],[54,83]],""shape"":""rect""}],""chosen"":""rect"",""href"":""/pokearth/kalos/shalourcity.shtml"",""title"":""Shalour City""}",1
 724479,map_position,"[""serebii-xy-kalos-pokearth"",""terminus-cave"",""terminus-cave""]",*,7658,"{""areas"":[{""points"":[[302,73],[313,84]],""shape"":""rect""}],""chosen"":""rect"",""href"":""/pokearth/kalos/terminuscave.shtml"",""title"":""Terminus Cave""}",1
+724484,map_position,"[""projectpokemon-sm-akala-fly"",""alola-route-7"",""alola-route-7""]",*,7659,"{""X"":28202.0,""Y"":0.0,""Z"":17408.0,""label"":""Route 7"",""map"":49}",1
+724485,map_position,"[""projectpokemon-sm-akala-fly"",""alola-route-8"",""alola-route-8""]",*,7659,"{""X"":18486.57,""Y"":0.0,""Z"":10386.39,""label"":""Route 8"",""map"":49}",1
+724486,map_position,"[""projectpokemon-sm-akala-fly"",""alola-route-9"",""alola-route-9""]",*,7659,"{""X"":11662.1,""Y"":0.0,""Z"":39963.9,""label"":""Route 9"",""map"":49}",1
+724487,map_position,"[""projectpokemon-sm-akala-fly"",""konikoni-city"",""konikoni-city""]",*,7659,"{""X"":9274.0,""Y"":0.0,""Z"":36830.0,""label"":""Konikoni City"",""map"":49}",1
+724488,map_position,"[""projectpokemon-sm-akala-fly"",""lush-jungle"",""lush-jungle""]",*,7659,"{""X"":21419.0,""Y"":0.0,""Z"":12238.0,""label"":""Route 5 Lush Jungle"",""map"":49}",1
+724489,map_position,"[""projectpokemon-sm-akala-fly"",""paniola-town"",""paniola-town""]",*,7659,"{""X"":19373.0,""Y"":0.0,""Z"":22274.0,""label"":""Paniola Town"",""map"":49}",1
+724490,map_position,"[""projectpokemon-sm-melemele-fly"",""hauoli-cemetery"",""hauoli-cemetery""]",*,7659,"{""X"":9249.0,""Y"":0.0,""Z"":14015.0,""label"":""Route 2 Hau'oli Cementery"",""map"":0}",1
+724491,map_position,"[""projectpokemon-sm-melemele-fly"",""hauoli-city--shopping-district"",""hauoli-city--shopping-district""]",*,7659,"{""X"":8531.505,""Y"":0.0,""Z"":18201.19,""label"":""Hau'oli City Shopping District"",""map"":0}",1
+724492,map_position,"[""projectpokemon-sm-melemele-fly"",""iki-town"",""iki-town""]",*,7659,"{""X"":18122.3,""Y"":0.0,""Z"":13724.6,""label"":""Iki Town"",""map"":0}",1
+724493,map_position,"[""projectpokemon-sm-melemele-fly"",""melemele-meadow"",""melemele-meadow""]",*,7659,"{""X"":19037.6,""Y"":0.0,""Z"":6979.0,""label"":""Melemele Meadow"",""map"":0}",1
+724494,map_position,"[""projectpokemon-sm-melemele-fly"",""ten-carat-hill"",""ten-carat-hill""]",*,7659,"{""X"":27578.7,""Y"":0.0,""Z"":23023.7,""label"":""Route 1 Ten Carat Hill"",""map"":0}",1
+724495,map_position,"[""projectpokemon-sm-melemele-fly"",""verdant-cavern"",""verdant-cavern""]",*,7659,"{""X"":13879.7,""Y"":0.0,""Z"":7593.2,""label"":""Route 2 Verdant Cave"",""map"":0}",1
+724496,map_position,"[""projectpokemon-sm-poni-fly"",""poni-meadow"",""poni-meadow""]",*,7659,"{""X"":31680.9,""Y"":0.0,""Z"":11500.87,""label"":""Poni Meadow"",""map"":168}",1
+724497,map_position,"[""projectpokemon-sm-poni-fly"",""seafolk-village"",""seafolk-village""]",*,7659,"{""X"":16024.92,""Y"":0.0,""Z"":17538.7,""label"":""Seafolk Village"",""map"":168}",1
+724498,map_position,"[""projectpokemon-sm-poni-fly"",""vast-poni-canyon"",""vast-poni-canyon""]",*,7659,"{""X"":24716.6,""Y"":0.0,""Z"":14276.3,""label"":""Vast Poni Canyon"",""map"":168}",1
+724499,map_position,"[""projectpokemon-sm-ulaula-fly"",""alola-route-12"",""alola-route-12""]",*,7659,"{""X"":31306.5,""Y"":0.0,""Z"":28674.95,""label"":""Route 12"",""map"":97}",1
+724500,map_position,"[""projectpokemon-sm-ulaula-fly"",""alola-route-16"",""alola-route-16""]",*,7659,"{""X"":5835.0,""Y"":0.0,""Z"":24174.5,""label"":""Route 16"",""map"":97}",1
+724501,map_position,"[""projectpokemon-sm-ulaula-fly"",""malie-city"",""malie-city""]",*,7659,"{""X"":25782.3,""Y"":0.0,""Z"":18065.57,""label"":""Malie City"",""map"":97}",1
+724502,map_position,"[""projectpokemon-sm-ulaula-fly"",""tapu-village"",""tapu-village""]",*,7659,"{""X"":12974.91,""Y"":0.0,""Z"":35026.52,""label"":""Tapu Village"",""map"":97}",1

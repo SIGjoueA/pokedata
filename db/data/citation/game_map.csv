@@ -19,3 +19,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 724074,game_map,"[""serebii-bw-unova-pokearth""]",*,7657,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/unova/""}",1
 724303,game_map,"[""serebii-oras-hoenn-pokearth""]",*,7651,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/hoenn/""}",1
 724304,game_map,"[""serebii-xy-kalos-pokearth""]",*,7658,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/kalos/""}",1
+724480,game_map,"[""projectpokemon-sm-akala-fly""]",*,7659,"{""coord_system"":""game-units"",""map_id"":49,""url"":""https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/""}",1
+724481,game_map,"[""projectpokemon-sm-melemele-fly""]",*,7659,"{""coord_system"":""game-units"",""map_id"":0,""url"":""https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/""}",1
+724482,game_map,"[""projectpokemon-sm-poni-fly""]",*,7659,"{""coord_system"":""game-units"",""map_id"":168,""url"":""https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/""}",1
+724483,game_map,"[""projectpokemon-sm-ulaula-fly""]",*,7659,"{""coord_system"":""game-units"",""map_id"":97,""url"":""https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/""}",1

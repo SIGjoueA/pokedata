@@ -7650,3 +7650,5 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 7656,pokeplatinum,https://github.com/pret/pokeplatinum/blob/79f40c44924565dc1e88a498db9728f633dabe01/res/town_map/town_map_data.json (commit 79f40c4492),79f40c44924565dc1e88a498db9728f633dabe01,2026-12-08T23:33:50Z,b5f6792e7993afa57df3d5b86c0af57488d23642576c4a224ba401bd762ba6b8
 7657,serebii,https://www.serebii.net/pokearth/unova/,2026-12-09,2026-12-09T18:16:36Z,aaf1de6614e96cc541649af6e426b5b493586a479bfb68242ed85247c9e47056
 7658,serebii,https://www.serebii.net/pokearth/kalos/,2026-12-09,2026-12-09T18:36:33Z,a0a29c296dad1f2291d974b807caca672a2372be3c47321c0c0dc93ff1b01661
+7659,projectpokemon,https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/,2026-12-09,2026-12-09T18:55:31Z,fb6f76541e4a9cf28571da9627940cd3f11c9cc99527d442cce0aece331e1a10
+7660,serebii,https://www.serebii.net/pokearth/alola/,2026-12-09,2026-12-09T18:55:31Z,9fc75b437478643d723ee110b0004f46df862c2e944e8ca3216b4ae336e1e61a
