@@ -181,3 +181,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 36,game_map,*,*,verify,,2,
 36,location_link,*,*,verify,,114,
 36,map_position,*,*,verify,,114,
+37,game_map,*,*,verify,,2,
+37,location_link,*,*,verify,,86,
+37,map_position,*,*,verify,,86,

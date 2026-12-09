@@ -1,0 +1,76 @@
+{
+ "fit_e_to_serebii_hoenn": {
+  "inliers": 44,
+  "points": 47,
+  "x": [
+   8.732,
+   17.757
+  ],
+  "y": [
+   11.204,
+   28.069
+  ]
+ },
+ "games": {
+  "oras": {
+   "check_e": {
+    "agree": 42,
+    "disagree": 3
+   },
+   "links": 47,
+   "locations": 80,
+   "maps": 1,
+   "positions": 47,
+   "unpositioned": [
+    "ancient-tomb",
+    "battle-resort",
+    "cave-of-origin",
+    "crescent-isle",
+    "desert-ruins",
+    "fabled-cave",
+    "fiery-path",
+    "gnarled-den",
+    "granite-cave",
+    "hoenn-safari-zone",
+    "hoenn-victory-road",
+    "island-cave",
+    "jagged-pass",
+    "mirage-spot-cave",
+    "mirage-spot-forest",
+    "mirage-spot-island",
+    "mirage-spot-mountain",
+    "mt-pyre",
+    "nameless-cavern",
+    "new-mauville",
+    "pathless-plain",
+    "petalburg-woods",
+    "rusturf-tunnel",
+    "scorched-slab",
+    "sea-mauville",
+    "seafloor-cavern",
+    "sealed-chamber",
+    "shoal-cave",
+    "sky-pillar",
+    "soaring-in-the-sky",
+    "team-aqua-hideout",
+    "team-magma-hideout",
+    "trackless-forest"
+   ]
+  },
+  "xy": {
+   "check_e": {},
+   "links": 39,
+   "locations": 44,
+   "maps": 1,
+   "positions": 39,
+   "unpositioned": [
+    "friend-safari",
+    "lumiose-city",
+    "team-flare-secret-hq",
+    "tower-of-mastery",
+    "unknown-dungeon"
+   ]
+  }
+ },
+ "lot": "6e-6"
+}
