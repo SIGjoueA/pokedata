@@ -1240,11 +1240,11 @@ class Phase6e2RegionMaps(unittest.TestCase):
             # every position is on a location of the game, with the sole area of that location, verified as game data
             self.assertEqual(self.q("""SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id
                 LEFT JOIN location_game lg ON lg.location_id=p.location_id AND lg.game_id=m.game_id WHERE m.game_id=? AND lg.location_id IS NULL""", g), [(0,)], g)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%' AND game_id NOT IN ('dp','hgss','bw','b2w2','xy','oras')"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='game_map' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%'"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%'"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(20,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2) + lot 6e-5 (bw 1, b2w2 1) + lot 6e-6 (xy 1, oras 1)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%' AND game_id NOT IN ('dp','hgss','bw','b2w2','xy','oras','sm')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='game_map' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(24,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2) + lot 6e-5 (bw 1, b2w2 1) + lot 6e-6 (xy 1, oras 1) + lot 6e-7 (sm 4)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47 + 19,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id IN ('pokeyellow','pokegold','pokecrystal','pokeruby','pokeemerald','pokefirered')"), [(6,)])
 
     def test_values(self):
@@ -1261,7 +1261,7 @@ class Phase6e2RegionMaps(unittest.TestCase):
         # Serebii disagreements are discrepancies (game data wins)
         self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='map_position' AND rule='game-data'"), [(7 + 5 + 8 + 7 + 4 + 4 + 5 + 1,)])   # + 1: Platinum / Serebii (lot 6e-4)
         # unrelated games are untouched
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss','bw','b2w2','xy','oras')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss','bw','b2w2','xy','oras','sm')"), [(0,)])
 
     def test_api(self):
         for g, (nm, npos, nl) in self.EXPECT.items():
@@ -1272,7 +1272,7 @@ class Phase6e2RegionMaps(unittest.TestCase):
             self.assertIn("maps_note", m)
         mi = {x["game_id"]: x for x in json.loads((API / "map" / "index.json").read_text("utf-8"))["games"]}
         self.assertEqual({g: (mi[g]["maps"], mi[g]["positions"]) for g in self.EXPECT}, {g: (v[0], v[1]) for g, v in self.EXPECT.items()})
-        self.assertNotIn("maps", json.loads((API / "map" / "sm.json").read_text("utf-8")))
+        self.assertNotIn("maps", json.loads((API / "map" / "usum.json").read_text("utf-8")))
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.3")
 
 
@@ -1451,6 +1451,53 @@ class Phase6e6Gen6Maps(unittest.TestCase):
         mi = {x["game_id"]: x for x in json.loads((API / "map" / "index.json").read_text("utf-8"))["games"]}
         self.assertEqual({g: (mi[g]["maps"], mi[g]["positions"]) for g in self.EXPECT}, {g: (v[0], v[1]) for g, v in self.EXPECT.items()})
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.09.3")
+
+
+class Phase6e7Gen7Maps(unittest.TestCase):
+    """Phase 6, lot 6e-7: Sun/Moon fly-to points (Project Pokémon, single-source, one map per island); no Serebii map (no <area>), nothing for Ultra Sun/Ultra Moon."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_counts_and_provenance(self):
+        self.assertEqual(self.q("SELECT id FROM game_map WHERE game_id='sm' ORDER BY 1"),
+                         [("projectpokemon-sm-akala-fly",), ("projectpokemon-sm-melemele-fly",), ("projectpokemon-sm-poni-fly",), ("projectpokemon-sm-ulaula-fly",)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id='sm'"), [(19,)])
+        self.assertEqual(self.q("SELECT m.id, COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id='sm' GROUP BY 1 ORDER BY 1"),
+                         [("projectpokemon-sm-akala-fly", 6), ("projectpokemon-sm-melemele-fly", 6), ("projectpokemon-sm-poni-fly", 3), ("projectpokemon-sm-ulaula-fly", 4)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id='usum'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM location_link WHERE kind='interactive' AND game_id IN ('sm','usum')"), [(0,)])   # Serebii /alola/ has no <area>
+        self.assertEqual(self.q("""SELECT DISTINCT v.status FROM map_position p JOIN game_map m ON m.id=p.map_id
+            JOIN verification v ON v.table_name='map_position' AND v.row_key=json_array(p.map_id, p.location_id, p.area_id) WHERE m.game_id='sm'"""), [("single-source",)])
+        self.assertEqual(self.q("SELECT DISTINCT source_id, coord_system, width_px FROM game_map WHERE game_id='sm'"), [("projectpokemon", "game-units", None)])
+        self.assertEqual(self.q("SELECT tier FROM source WHERE id='projectpokemon'"), [(3,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id='sm' AND note LIKE '%single-source%' AND note LIKE '%Serebii%'"), [(4,)])
+
+    def test_values(self):
+        pos = lambda l: self.q("SELECT p.x, p.y, p.shape FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id='sm' AND p.location_id=?", l)
+        self.assertEqual(pos("konikoni-city"), [(9274.0, 36830.0, None)])
+        self.assertEqual(pos("hauoli-city--shopping-district"), [(8531.505, 18201.19, None)])
+        self.assertEqual(pos("vast-poni-canyon"), [(24716.6, 14276.3, None)])
+        self.assertEqual(pos("alola-route-1"), [])        # three fly-to points: ambiguous, not published
+        self.assertEqual(pos("mount-lanakila"), [])       # fly-to point on its own map (119), not on an island map
+
+    def test_discrepancies(self):
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND row_key LIKE '%serebii-interactive-sm\"]'"), [(72,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND row_key LIKE '%serebii-interactive-usum\"]'"), [(86,)])
+
+    def test_api(self):
+        m = json.loads((API / "map" / "sm.json").read_text("utf-8"))
+        self.assertEqual(len(m["maps"]), 4)
+        self.assertEqual(sum(len(x.get("positions", [])) for x in m["locations"]), 19)
+        self.assertEqual(sum(1 for x in m["locations"] for l in x["links"] if l["kind"] == "interactive"), 0)
+        u = json.loads((API / "map" / "usum.json").read_text("utf-8"))
+        self.assertNotIn("maps", u)
+        self.assertEqual(sum(len(x.get("positions", [])) for x in u["locations"]), 0)
+        self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.09.4")
 
 
 class LocationLinkUnique180(unittest.TestCase):
