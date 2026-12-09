@@ -15,3 +15,5 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 723569,game_map,"[""serebii-dp-sinnoh-pokearth""]",*,7654,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/sinnoh/""}",1
 723570,game_map,"[""serebii-hgss-johto-pokearth""]",*,7650,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/johto/""}",1
 723571,game_map,"[""serebii-hgss-kanto-pokearth""]",*,7655,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/kanto/4th/""}",1
+724073,game_map,"[""serebii-b2w2-unova-pokearth""]",*,7657,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/unova/""}",1
+724074,game_map,"[""serebii-bw-unova-pokearth""]",*,7657,"{""coord_system"":""pixel-top-left"",""url"":""https://www.serebii.net/pokearth/unova/""}",1

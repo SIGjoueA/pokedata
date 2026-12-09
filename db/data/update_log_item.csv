@@ -178,3 +178,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 35,location_link,*,*,verify,,189,
 35,map_position,*,*,verify,,204,
 35,source,*,*,verify,,1,
+36,game_map,*,*,verify,,2,
+36,location_link,*,*,verify,,114,
+36,map_position,*,*,verify,,114,

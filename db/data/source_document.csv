@@ -7648,3 +7648,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 7654,serebii,https://www.serebii.net/pokearth/sinnoh/,2026-12-08,2026-12-08T23:33:50Z,a88178fbb9dae1f1f315b15b92030b21163c059d467654d96e544b40ef57c011
 7655,serebii,https://www.serebii.net/pokearth/kanto/4th/,2026-12-08,2026-12-08T23:33:50Z,0ceb52848ae8c6a57b19ed773936a73f00cca13d4df0c958f23f1e406c8ace12
 7656,pokeplatinum,https://github.com/pret/pokeplatinum/blob/79f40c44924565dc1e88a498db9728f633dabe01/res/town_map/town_map_data.json (commit 79f40c4492),79f40c44924565dc1e88a498db9728f633dabe01,2026-12-08T23:33:50Z,b5f6792e7993afa57df3d5b86c0af57488d23642576c4a224ba401bd762ba6b8
+7657,serebii,https://www.serebii.net/pokearth/unova/,2026-12-09,2026-12-09T18:16:36Z,aaf1de6614e96cc541649af6e426b5b493586a479bfb68242ed85247c9e47056

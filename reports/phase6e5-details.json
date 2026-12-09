@@ -1,0 +1,29 @@
+{
+ "games": {
+  "b2w2": {
+   "links": 63,
+   "locations": 69,
+   "maps": 1,
+   "positions": 63,
+   "unpositioned": [
+    "hidden-grotto",
+    "iceberg-chamber",
+    "iron-chamber",
+    "nature-preserve",
+    "rock-peak-chamber",
+    "underground-ruins"
+   ]
+  },
+  "bw": {
+   "links": 51,
+   "locations": 53,
+   "maps": 1,
+   "positions": 51,
+   "unpositioned": [
+    "cold-storage",
+    "trial-chamber"
+   ]
+  }
+ },
+ "lot": "6e-5"
+}
