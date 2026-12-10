@@ -187,3 +187,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 38,game_map,*,*,verify,,4,
 38,map_position,*,*,verify,,19,
 38,source,*,*,verify,,1,
+39,go_learnset,*,*,verify,,41,
+39,go_move,*,*,verify,,18,
+39,go_move_stats,*,*,verify,,44,

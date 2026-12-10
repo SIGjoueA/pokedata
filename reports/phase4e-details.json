@@ -1,0 +1,456 @@
+{
+ "discrepancies": {
+  "go_move_stats:game-data": 13
+ },
+ "go_learnset": {
+  "normal": 41
+ },
+ "go_move": {
+  "charged": 18
+ },
+ "go_move_stats": {
+  "new": 18,
+  "rebalanced": 13
+ },
+ "learnset_added": {
+  "121": [
+   "TRIPLE_AXEL:normal"
+  ],
+  "125": [
+   "CROSS_CHOP:normal",
+   "KARATE_CHOP_FAST:normal",
+   "WILD_CHARGE:normal"
+  ],
+  "139": [
+   "SCALD:normal"
+  ],
+  "180": [
+   "THUNDER_SHOCK_FAST:normal"
+  ],
+  "185": [
+   "LOW_KICK_FAST:normal"
+  ],
+  "185-holiday2025": [
+   "LOW_KICK_FAST:normal"
+  ],
+  "297": [
+   "CHILLING_WATER:normal"
+  ],
+  "348": [
+   "ROCK_SLIDE:normal"
+  ],
+  "36": [
+   "MYSTICAL_FIRE:normal"
+  ],
+  "377": [
+   "METEOR_BEAM:normal"
+  ],
+  "378": [
+   "ICE_BEAM:normal"
+  ],
+  "398": [
+   "BLAZE_KICK:normal"
+  ],
+  "460": [
+   "CHILLING_WATER:normal"
+  ],
+  "565": [
+   "LOW_KICK_FAST:normal",
+   "ROCK_SLIDE:normal"
+  ],
+  "603": [
+   "AQUA_TAIL:normal",
+   "LUNGE:normal",
+   "VOLT_SWITCH_FAST:normal"
+  ],
+  "604": [
+   "LUNGE:normal",
+   "PSYCHIC_FANGS:normal"
+  ],
+  "614": [
+   "BRICK_BREAK:normal"
+  ],
+  "614-winter2020": [
+   "BRICK_BREAK:normal"
+  ],
+  "667": [
+   "SWIFT:normal"
+  ],
+  "668": [
+   "SWIFT:normal"
+  ],
+  "668-female": [
+   "SWIFT:normal"
+  ],
+  "696": [
+   "PSYCHIC_FANGS:normal"
+  ],
+  "713": [
+   "CHILLING_WATER:normal"
+  ],
+  "75-alola": [
+   "EARTH_POWER:normal",
+   "ROCK_SLIDE:normal"
+  ],
+  "76-alola": [
+   "BRICK_BREAK:normal",
+   "ROCK_SLIDE:normal"
+  ],
+  "770": [
+   "CHILLING_WATER:normal"
+  ],
+  "780": [
+   "HEAT_WAVE:normal"
+  ],
+  "8": [
+   "WATERFALL_FAST:normal"
+  ],
+  "836": [
+   "DIG:normal",
+   "PSYCHIC_FANGS:normal",
+   "VOLT_SWITCH_FAST:normal"
+  ],
+  "934": [
+   "DYNAMIC_PUNCH:normal"
+  ],
+  "973": [
+   "TRIPLE_AXEL:normal"
+  ]
+ },
+ "new_moves": {
+  "MULTI_ATTACK_BUG": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "bug"
+  },
+  "MULTI_ATTACK_DARK": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "dark"
+  },
+  "MULTI_ATTACK_DRAGON": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "dragon"
+  },
+  "MULTI_ATTACK_ELECTRIC": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "electric"
+  },
+  "MULTI_ATTACK_FAIRY": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "fairy"
+  },
+  "MULTI_ATTACK_FIGHTING": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "fighting"
+  },
+  "MULTI_ATTACK_FIRE": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "fire"
+  },
+  "MULTI_ATTACK_FLYING": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "flying"
+  },
+  "MULTI_ATTACK_GHOST": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "ghost"
+  },
+  "MULTI_ATTACK_GRASS": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "grass"
+  },
+  "MULTI_ATTACK_GROUND": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "ground"
+  },
+  "MULTI_ATTACK_ICE": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "ice"
+  },
+  "MULTI_ATTACK_NORMAL": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "normal"
+  },
+  "MULTI_ATTACK_POISON": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "poison"
+  },
+  "MULTI_ATTACK_PSYCHIC": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "psychic"
+  },
+  "MULTI_ATTACK_ROCK": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "rock"
+  },
+  "MULTI_ATTACK_STEEL": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "steel"
+  },
+  "MULTI_ATTACK_WATER": {
+   "pve": [
+    125,
+    -33,
+    3000
+   ],
+   "pvp": [
+    75,
+    -40
+   ],
+   "type": "water"
+  }
+ },
+ "observed": {
+  "missing_moves": [
+   "MULTI_ATTACK_BUG",
+   "MULTI_ATTACK_DARK",
+   "MULTI_ATTACK_DRAGON",
+   "MULTI_ATTACK_ELECTRIC",
+   "MULTI_ATTACK_FAIRY",
+   "MULTI_ATTACK_FIGHTING",
+   "MULTI_ATTACK_FIRE",
+   "MULTI_ATTACK_FLYING",
+   "MULTI_ATTACK_GHOST",
+   "MULTI_ATTACK_GRASS",
+   "MULTI_ATTACK_GROUND",
+   "MULTI_ATTACK_ICE",
+   "MULTI_ATTACK_NORMAL",
+   "MULTI_ATTACK_POISON",
+   "MULTI_ATTACK_PSYCHIC",
+   "MULTI_ATTACK_ROCK",
+   "MULTI_ATTACK_STEEL",
+   "MULTI_ATTACK_WATER"
+  ]
+ },
+ "rebalanced": {
+  "BLEAKWIND_STORM": {
+   "pvp_power": {
+    "new": 70,
+    "old": 60
+   }
+  },
+  "BRUTAL_SWING": {
+   "pvp_power": {
+    "new": 60,
+    "old": 55
+   }
+  },
+  "CROSS_CHOP": {
+   "pvp_power": {
+    "new": 60,
+    "old": 55
+   }
+  },
+  "DIG": {
+   "pvp_energy": {
+    "new": -45,
+    "old": -50
+   }
+  },
+  "HEAT_WAVE": {
+   "pvp_power": {
+    "new": 85,
+    "old": 75
+   }
+  },
+  "MUD_BOMB": {
+   "pvp_energy": {
+    "new": -50,
+    "old": -45
+   },
+   "pvp_power": {
+    "new": 75,
+    "old": 65
+   }
+  },
+  "PSYSTRIKE": {
+   "pvp_energy": {
+    "new": -50,
+    "old": -45
+   }
+  },
+  "ROCK_SLIDE": {
+   "pvp_energy": {
+    "new": -40,
+    "old": -45
+   },
+   "pvp_power": {
+    "new": 70,
+    "old": 75
+   }
+  },
+  "ROCK_THROW_FAST": {
+   "pvp_energy": {
+    "new": 4,
+    "old": 5
+   }
+  },
+  "SANDSEAR_STORM": {
+   "pvp_power": {
+    "new": 70,
+    "old": 60
+   }
+  },
+  "SYNCHRONOISE": {
+   "pvp_energy": {
+    "new": -35,
+    "old": -50
+   },
+   "pvp_power": {
+    "new": 65,
+    "old": 80
+   }
+  },
+  "TRIPLE_AXEL": {
+   "pvp_energy": {
+    "new": -40,
+    "old": -45
+   }
+  },
+  "WILDBOLT_STORM": {
+   "pvp_power": {
+    "new": 70,
+    "old": 60
+   }
+  }
+ },
+ "rebalanced_fields": {
+  "pvp_energy": 7,
+  "pvp_power": 9
+ }
+}
