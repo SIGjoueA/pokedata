@@ -1,0 +1,61 @@
+{
+ "discrepancies": {
+  "go_move:move_id:open": 8,
+  "go_move:names:open": 33
+ },
+ "form_move_unmatched": [],
+ "go_max_form": {
+  "mega_skipped": 64,
+  "no_group": 14,
+  "rows": 1434
+ },
+ "go_max_form_groups": {
+  "1": 447,
+  "2": 513,
+  "3": 291,
+  "4": 177,
+  "8": 2,
+  "Z": 4
+ },
+ "go_max_form_move": {
+  "rows": 46
+ },
+ "go_max_move_level": {
+  "rows": 63
+ },
+ "go_max_type_move": {
+  "rows": 18
+ },
+ "go_max_visual": {
+  "rows": 73
+ },
+ "go_max_visual_modes": {
+  "BREAD_DOUGH_MODE": 12,
+  "BREAD_MODE": 60,
+  "BREAD_SPECIAL_MODE": 1
+ },
+ "go_mega_level": {
+  "generic": 4,
+  "rows": 159,
+  "species": 155
+ },
+ "go_move": {
+  "max": 62,
+  "max_partial_names": 33,
+  "max_unmapped": 8,
+  "rows": 62
+ },
+ "go_move_stats": {
+  "rows": 62
+ },
+ "group_field": {
+  "1": "GROUP_1",
+  "2": "GROUP_2",
+  "3": "GROUP_3",
+  "4": "GROUP_4",
+  "7": 7,
+  "8": 8,
+  "Z": 7
+ },
+ "visual_unmatched": []
+}
