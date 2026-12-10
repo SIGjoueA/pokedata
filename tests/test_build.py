@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.10.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -409,7 +409,7 @@ class Battle(unittest.TestCase):
         return json.loads(r[0][0]) if r else None
 
     def test_schema_1_5_tables(self):
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.10.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are filled by lot 5e (see Phase5eEffects)
@@ -908,7 +908,7 @@ class Phase5cRaids(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7", "raid_dens"):
             self.assertIn(k, ep)
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.10.0")
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
 
 class Phase5c2Dens(unittest.TestCase):
     """Phase 5, lot 5c-2: Sword/Shield Dynamax dens, Max Lair and crystals (schema 1.6.0)."""
@@ -970,7 +970,7 @@ class Phase5c2Dens(unittest.TestCase):
         self.assertEqual(len(bosses["bosses"]), 930)
         self.assertTrue(all(b["kind"] == "tera-raid" for b in bosses["bosses"]))
         ep = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(ep["schema_version"], "1.10.0")
+        self.assertEqual(ep["schema_version"], "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
         self.assertGreaterEqual(ep["data_version"], "2026.12.02.8")
         self.assertTrue(ep["endpoints"]["raid_dens"].endswith("raid/dens.json"))
 
@@ -1020,7 +1020,7 @@ class Phase6aLinks(unittest.TestCase):
 
     def test_api(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["schema_version"], "1.10.0")
+        self.assertEqual(idx["schema_version"], "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
         self.assertGreaterEqual(idx["data_version"], "2026.12.03.1")
         self.assertTrue(idx["endpoints"]["map_index"].endswith("map/index.json"))
         self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
@@ -1376,11 +1376,11 @@ class Phase6e2RegionMaps(unittest.TestCase):
             # every position is on a location of the game, with the sole area of that location, verified as game data
             self.assertEqual(self.q("""SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id
                 LEFT JOIN location_game lg ON lg.location_id=p.location_id AND lg.game_id=m.game_id WHERE m.game_id=? AND lg.location_id IS NULL""", g), [(0,)], g)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%' AND game_id NOT IN ('dp','hgss','bw','b2w2','xy','oras','sm')"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='game_map' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%'"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%'"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(24,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2) + lot 6e-5 (bw 1, b2w2 1) + lot 6e-6 (xy 1, oras 1) + lot 6e-7 (sm 4)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47 + 19,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%' AND game_id NOT IN ('dp','hgss','bw','b2w2','xy','oras','sm','za')"), [(0,)])   # za: lot 7a
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='game_map' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%' AND v.row_key NOT LIKE '%shinystash-%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%' AND v.row_key NOT LIKE '%shinystash-%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(24 + 4,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2) + lot 6e-5 (bw 1, b2w2 1) + lot 6e-6 (xy 1, oras 1) + lot 6e-7 (sm 4) + lot 7a (za 4)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47 + 19 + 89,)])   # + lot 7a (za 89)
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id IN ('pokeyellow','pokegold','pokecrystal','pokeruby','pokeemerald','pokefirered')"), [(6,)])
 
     def test_values(self):
@@ -1397,7 +1397,7 @@ class Phase6e2RegionMaps(unittest.TestCase):
         # Serebii disagreements are discrepancies (game data wins)
         self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='map_position' AND rule='game-data'"), [(7 + 5 + 8 + 7 + 4 + 4 + 5 + 1,)])   # + 1: Platinum / Serebii (lot 6e-4)
         # unrelated games are untouched
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss','bw','b2w2','xy','oras','sm')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss','bw','b2w2','xy','oras','sm','za')"), [(0,)])   # za: lot 7a
 
     def test_api(self):
         for g, (nm, npos, nl) in self.EXPECT.items():
@@ -1806,15 +1806,81 @@ class Phase6fLinks(unittest.TestCase):
     def test_discrepancies_and_log(self):
         # 15 interactive pairs without link nor discrepancy before the lot: one open discrepancy each (no link guessed)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND note LIKE '%contr_le du lot 6f%'"), 15)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND opened_update_id=(SELECT MAX(id) FROM update_log)"), 15)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND opened_update_id=(SELECT id FROM update_log WHERE data_version='2026.12.10.5')"), 15)
         # no open discrepancy for a (location, source) pair that has a page link
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy d JOIN location_link ll ON d.table_name='location_link' AND d.rule='open' AND d.row_key = "
                                   "'[\"location\",\"'||ll.location_id||'\",\"'||ll.source_id||'\"]' WHERE ll.kind='page'"), 0)
-        n = self.one("SELECT COUNT(*) FROM update_log_item WHERE table_name='location_link' AND action='insert' AND update_id=(SELECT MAX(id) FROM update_log)")
+        n = self.one("SELECT COUNT(*) FROM update_log_item WHERE table_name='location_link' AND action='insert' AND update_id=(SELECT id FROM update_log WHERE data_version='2026.12.10.5')")
         self.assertEqual(n, 279)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM update_log_item WHERE table_name='location_link' AND column_name='http' AND action='verify' AND update_id=(SELECT MAX(id) FROM update_log)"), 1)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM update_log_item WHERE table_name='location_link' AND column_name='http' AND action='verify' AND update_id=(SELECT id FROM update_log WHERE data_version='2026.12.10.5')"), 1)
 
     def test_api(self):
         rb = json.loads((API / "map" / "rb.json").read_text("utf-8"))
         moon = next(x for x in rb["locations"] if x["location_id"] == "mt-moon")
         self.assertIn("https://www.serebii.net/pokearth/kanto/1st/mt.moon.shtml", [l["url"] for l in moon["links"]])
+
+
+class Phase7aZaMaps(unittest.TestCase):
+    """Lot 7a: schema 1.11.0 (migration 0012) and Legends Z-A positions derived from Shiny-Stash-Live-Map, confirmed by Serebii (third-party extractions)."""
+    MAPS = ["serebii-za-lumiose-city", "shinystash-za-lysandre-labs", "shinystash-za-sewers", "shinystash-za-sewers-b"]
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def one(self, sql, *a): return self.db.execute(sql, a).fetchone()[0]
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+
+    def test_schema(self):
+        self.assertIn("z", [r[1] for r in self.q("PRAGMA table_info(map_position)")])
+        self.assertTrue({"parent_map_id", "layer_kind", "layer_order", "origin_x", "origin_z", "units_per_px"} <= {r[1] for r in self.q("PRAGMA table_info(game_map)")})
+        # older maps keep NULL in the new columns
+        self.assertEqual(self.one("SELECT COUNT(*) FROM game_map WHERE game_id<>'za' AND (layer_kind IS NOT NULL OR units_per_px IS NOT NULL OR parent_map_id IS NOT NULL)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id<>'za' AND p.z IS NOT NULL"), 0)
+
+    def test_maps(self):
+        rows = self.q("SELECT id, source_id, coord_system, parent_map_id, layer_kind, layer_order FROM game_map WHERE game_id='za' ORDER BY layer_order")
+        self.assertEqual([r[0] for r in rows], self.MAPS)
+        self.assertEqual([r[4] for r in rows], ["region", "interior", "underground", "underground"])
+        self.assertEqual({r[2] for r in rows}, {"game-units"})
+        self.assertEqual([r[3] for r in rows], [None] + ["serebii-za-lumiose-city"] * 3)
+        self.assertEqual(self.q("SELECT status FROM verification WHERE table_name='game_map' AND row_key=?", '["serebii-za-lumiose-city"]'), [("majority",)])
+        upp = self.one("SELECT units_per_px FROM game_map WHERE id='serebii-za-lumiose-city'")
+        self.assertAlmostEqual(upp, -1 / 3.94, places=3)
+        self.assertEqual(self.one("PRAGMA foreign_key_check(game_map)") if self.q("PRAGMA foreign_key_check(game_map)") else None, None)
+
+    def test_positions(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id='za'"), 89)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT location_id) FROM map_position WHERE map_id LIKE '%-za-%'"), 88)
+        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM map_position p JOIN verification v ON v.table_name='map_position' AND v.row_key=json_array(p.map_id, p.location_id, p.area_id) "
+                                "WHERE p.map_id LIKE '%-za-%' GROUP BY 1 ORDER BY 1"), [("majority", 78), ("single-source", 11)])
+        # every Z-A position is a base-game location, with an altitude; shapes are marked as derived convex hulls
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p WHERE p.map_id LIKE '%-za-%' AND NOT EXISTS (SELECT 1 FROM location_game g WHERE g.location_id=p.location_id AND g.game_id='za')"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE '%-za-%' AND (z IS NULL OR x IS NULL OR y IS NULL)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE '%-za-%' AND shape IS NOT NULL AND json_extract(shape, '$.derived')<>'convex-hull'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE '%-za-%' AND json_array_length(shape, '$.ring')>=3"), 80)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE '%-za-%' AND shape IS NULL"), 9)   # zones with too few distinct points for a hull
+        # values are rounded to 0.1
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE '%-za-%' AND (abs(x*10-round(x*10))>1e-6 OR abs(z*10-round(z*10))>1e-6)"), 0)
+        self.assertEqual(self.q("SELECT map_id FROM map_position WHERE location_id='the-sewers' ORDER BY map_id"), [("shinystash-za-sewers",), ("shinystash-za-sewers-b",)])
+
+    def test_provenance(self):
+        self.assertEqual(self.q("SELECT tier FROM source WHERE id='shinystash'"), [(2,)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name IN ('game_map','map_position') AND status='game-data' AND row_key LIKE '%-za-%'"), 0)
+        # a single-source position has an open discrepancy; a majority position has a Serebii citation that agrees
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='map_position' AND rule='open' AND row_key LIKE '%-za-%'"), 11)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.row_key LIKE '%-za-%' AND v.status='majority' AND NOT EXISTS "
+                                  "(SELECT 1 FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='map_position' AND c.row_key=v.row_key AND d.source_id='serebii' AND c.agrees=1)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM source_document WHERE source_id='shinystash' AND revision='548896d0cc3b5fd531bd970f0708ecda13338492'"), 5)
+
+    def test_api(self):
+        m = json.loads((API / "map" / "za.json").read_text("utf-8"))
+        self.assertEqual([x["id"] for x in m["maps"]], ["serebii-za-lumiose-city", "shinystash-za-lysandre-labs", "shinystash-za-sewers", "shinystash-za-sewers-b"])
+        self.assertEqual(m["maps"][1]["parent_map_id"], "serebii-za-lumiose-city")
+        self.assertIn("units_per_px", m["maps"][0])
+        ae = next(x for x in m["locations"] if x["location_id"] == "academie-etoile")
+        self.assertIn("z", ae["positions"][0])
+        idx = json.loads((API / "map" / "index.json").read_text("utf-8"))
+        za = next(g for g in idx["games"] if g["game_id"] == "za")
+        self.assertEqual((za["maps"], za["positions"]), (4, 89))
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.11.0")
+        rb = json.loads((API / "map" / "rb.json").read_text("utf-8"))   # existing fields unchanged
+        self.assertNotIn("layer_kind", rb["maps"][0])

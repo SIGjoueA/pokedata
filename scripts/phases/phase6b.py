@@ -92,7 +92,7 @@ for lid in sorted(_LK["locations"]):
 
 # stable ids: by (location, source); lot 6a rows keep theirs
 ll_rows.sort(key=lambda r: (r[1], _SITES.index(r[2])))
-_prev_ll = {(r["location_id"], r["source_id"], r["kind"], r["language_id"]): int(r["id"]) for r in read_csv("location_link")}
+_prev_ll = {(r["location_id"], r["source_id"], r["kind"], r["language_id"]): int(r["id"]) for r in read_csv("location_link") if not r["game_id"]}   # lot 7a fix: per-game rows (lot 6f) share this key
 _next = max(list(_prev_ll.values()) + [int(r[0]) for r in _prior] + [0]) + 1
 for r in ll_rows:
     k_ = (r[1], r[2], r[3], r[4])

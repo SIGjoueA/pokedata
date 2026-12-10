@@ -1,5 +1,5 @@
 -- =============================================================================
--- pokedata : schéma SQLite v1 (1.10.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026, 1.8.0 le 08/12/2026, 1.9.0 et 1.10.0 le 10/12/2026)
+-- pokedata : schéma SQLite v1 (1.11.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026, 1.8.0 le 08/12/2026, 1.9.0, 1.10.0 et 1.11.0 le 10/12/2026)
 -- =============================================================================
 -- Projet de fans non officiel. Pokémon et tous les noms, textes et données de
 -- jeu associés © Nintendo, Creatures Inc., GAME FREAK inc. et The Pokémon
@@ -1024,7 +1024,11 @@ CREATE TABLE game_map (
   coord_system TEXT NOT NULL DEFAULT 'pixel-top-left' CHECK (coord_system IN ('pixel-top-left','normalized','game-units')),
   retrieved_at TEXT,
   note        TEXT
-) STRICT;
+, parent_map_id TEXT REFERENCES game_map(id),   -- 1.11.0 (migration 0012) : carte qui contient celle-ci (intérieur, souterrain, étage) ; NULL = carte de région
+  layer_kind TEXT CHECK (layer_kind IS NULL OR layer_kind IN ('region','interior','underground','floor','dlc')),
+  layer_order INTEGER,                          -- rang d'affichage parmi les cartes d'un même parent (0 = base), pas une altitude
+  origin_x REAL, origin_z REAL,                 -- coordonnées du jeu du pixel (0, 0) de l'image de référence
+  units_per_px REAL) STRICT;                    -- unités du jeu par pixel (négatif = axe inversé) : px = (x - origin_x) / units_per_px, py = (y - origin_z) / units_per_px
 
 CREATE TABLE map_position (
   map_id      TEXT NOT NULL REFERENCES game_map(id),
@@ -1032,7 +1036,8 @@ CREATE TABLE map_position (
   area_id     TEXT REFERENCES location_area(id),
   x           REAL,                   -- point (centre) …
   y           REAL,
-  shape       TEXT CHECK (shape IS NULL OR json_valid(shape)), -- … ou polygone [[x,y],…]
+  shape       TEXT CHECK (shape IS NULL OR json_valid(shape)), z REAL, -- … ou polygone [[x,y],…], ou enveloppe dérivée {"derived": "convex-hull", "ring": [[x,y],…]} (1.11.0)
+                                      -- z (1.11.0, migration 0012) : altitude en unités du jeu ; carte 'game-units' : x = X, y = Z, z = Y du jeu
   PRIMARY KEY (map_id, location_id, area_id)
 ) STRICT;
 

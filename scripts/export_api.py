@@ -1054,12 +1054,13 @@ def main():
     maps_by_game = collections.defaultdict(list)
     for r in q("SELECT * FROM game_map ORDER BY id"):
         if okv("game_map", rk(r["id"])):
-            maps_by_game[r["game_id"]].append({k: r[k] for k in ("id", "source_id", "url", "width_px", "height_px", "coord_system", "retrieved_at", "note") if r[k] is not None})
+            maps_by_game[r["game_id"]].append({k: r[k] for k in ("id", "source_id", "url", "width_px", "height_px", "coord_system", "retrieved_at", "note",
+                                                                    "parent_map_id", "layer_kind", "layer_order", "origin_x", "origin_z", "units_per_px") if r[k] is not None})   # 1.11.0: layers and reference frame
     pos_by_loc = collections.defaultdict(list)
     for r in q("SELECT p.*, m.game_id FROM map_position p JOIN game_map m ON m.id = p.map_id ORDER BY p.map_id, p.location_id"):
         if okv("map_position", rk(r["map_id"], r["location_id"], r["area_id"])):
             pos_by_loc[(r["game_id"], r["location_id"])].append({"map_id": r["map_id"], **({"area_id": r["area_id"]} if r["area_id"] else {}),
-                                                                  **({"x": r["x"], "y": r["y"]} if r["x"] is not None else {}),
+                                                                  **({"x": r["x"], "y": r["y"]} if r["x"] is not None else {}), **({"z": r["z"]} if r["z"] is not None else {}),
                                                                   **({"shape": json.loads(r["shape"])} if r["shape"] else {})})
     map_index = []
     for g in MAP_GAMES:

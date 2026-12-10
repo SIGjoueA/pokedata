@@ -235,11 +235,15 @@ P6F["interactive_audit"] = {g: {**{k: v for k, v in a.items() if k != "uncovered
 
 # --- update_log items (written by import_data.py after the per-table `verify` items)
 _dn = lambda: None
+_seen_items = {(r["table_name"], r["row_key"], r["column_name"], r["action"], r["new_value"] or None) for r in read_csv("update_log_item")}   # a rebuild does not log again
 for rk_, col_, act_, o_, n_ in _log:
-    EXTRA_UPDATE_ITEMS.append(["location_link", rk_, col_, act_, o_, n_, None])
+    if ("location_link", rk_, col_, act_, n_) not in _seen_items:
+        EXTRA_UPDATE_ITEMS.append(["location_link", rk_, col_, act_, o_, n_, None])
 _chk_n = sum(1 for u, e in _RU.items() if e.get("status") is not None)
-EXTRA_UPDATE_ITEMS.append(["location_link", "*", "http", "verify", None,
-                           f"{_chk_n} URL contrôlées le 10/12/2026 sans suivre les redirections ({sum(1 for e in _RU.values() if e['status'] == 200 and not e.get('location'))} en HTTP 200)", None])
+_http_item = ["location_link", "*", "http", "verify", None,
+              f"{_chk_n} URL contrôlées le 10/12/2026 sans suivre les redirections ({sum(1 for e in _RU.values() if e['status'] == 200 and not e.get('location'))} en HTTP 200)", None]
+if ("location_link", "*", "http", "verify", _http_item[5]) not in _seen_items:
+    EXTRA_UPDATE_ITEMS.append(_http_item)
 P6F["urls_checked"] = _chk_n
 P6F["pergame_added"] = dict(P6F["pergame_added"]); P6F["pergame_missing"] = {g: len(v) for g, v in P6F["pergame_missing"].items()}
 P6F["not_rechecked"] = sorted(set(P6F["not_rechecked"]))
