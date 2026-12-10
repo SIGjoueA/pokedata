@@ -84,6 +84,7 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/battle/natures.json` | 25 natures : stats modifiées, noms en 10 langues |
 | `api/v1/battle/gmax.json` | 33 capacités G-Max (ids réservés 20001–20033, hors numéros officiels ; 34 formes Gigamax) |
 | `api/v1/battle/variants.json` | Liens capacité de base → Z typé ou exclusif, Max, G-Max (`form_id` obligatoire pour un G-Max) |
+| `api/v1/battle/formats.json` | Règlements de Pokémon Champions (version 1.3.0) : M-A à M-D avec dates (Bulbapedia et Serebii), liste des 417 formes du règlement M-D (`verification` `majority` ou `single-source`) |
 | `api/v1/type/index.json`, `game/index.json`, `game/{id}.json` | référentiels (`game/{id}.json` : règles et verrous de chromatiques) |
 | `api/v1/search/{lang}.json` | index de recherche `[nom normalisé, nom, id]` |
 | `api/v1/meta/{sources,changelog,verification,languages}.json` | provenance, journal, statuts |
