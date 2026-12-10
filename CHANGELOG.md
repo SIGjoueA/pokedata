@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.10.3 — Phase 5, lot 5f : saisons, coupes et calendrier de la Ligue de Combat GO, antres de distribution Épée/Bouclier (schéma 1.10.0, migration 0011 ; GAME_MASTER du 2026-12-08)
+
+- Type : release · schéma 1.10.0 · 2026-12-10T06:16:26Z → 2026-12-10T06:16:26Z (UTC)
+- Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 8565 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 843 lieux, 68105 rencontres, 54519 lignes de disponibilité, 1513 formes GO, 431 attaques GO, 9778 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3637 sorties GO, 63339 traductions ; 7519 écarts notés ; 9227 données (re)vérifiées.
+- Statuts de vérification : disputed 87, game-data 278517, majority 4210, manual 565, single-source 703, unanimous 89381
+- Lignes : species 1025, form 1706, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 176, move 953, move_game 8565, machine 2061, learnset 645613, location 843, encounter 68105, availability 54519, shiny_rule 23, translation 63339, discrepancy 7519, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1074, move_variant_link 4944, raid_tier 56, raid_boss 7142
+
 ## 2026.12.10.2 — Phase 4, lot 4f : Pokémon GO, niveaux de Méga et combats Max (schéma 1.9.0, migration 0010 ; GAME_MASTER du 2026-12-08)
 
 - Type : release · schéma 1.9.0 · 2026-12-10T02:50:59Z → 2026-12-10T02:50:59Z (UTC)

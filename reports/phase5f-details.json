@@ -1,0 +1,92 @@
+{
+ "cup_kinds": {
+  "default": 4,
+  "safari": 29,
+  "vs-seeker": 82
+ },
+ "cup_pokemon_banlist": {
+  "rows": 738
+ },
+ "cup_pokemon_banned": {
+  "rows": 2444
+ },
+ "cup_pokemon_whitelist": {
+  "rows": 4553
+ },
+ "discrepancies_added": 16,
+ "distribution_events": 68,
+ "duplicate_entries_merged": {
+  "banlist": 1,
+  "banned": 2,
+  "whitelist": 3
+ },
+ "go_cup": {
+  "rows": 115
+ },
+ "go_cup_pokemon": {
+  "rows": 7735
+ },
+ "go_cup_schedule": {
+  "rows": 33
+ },
+ "go_season": {
+  "rows": 32
+ },
+ "go_setting": {
+  "ranking_rulesets": 23,
+  "rows": 25
+ },
+ "no_wiki_entry": {
+  "pogowiki:Season 29": 1,
+  "serebii:Preseason": 1
+ },
+ "open": {
+  "cup list entry partly skipped": 13,
+  "cup list entry skipped": 1,
+  "season label": 1
+ },
+ "pkhex_entries": {
+  "Dist_SH": 1179,
+  "Dist_SW": 1171
+ },
+ "raid_boss": {
+  "rows": 1286
+ },
+ "raid_boss_shared_sword_shield": {
+  "rows": 1064
+ },
+ "raid_boss_single_version": {
+  "rows": 222
+ },
+ "raid_tier": {
+  "rows": 1
+ },
+ "schedule_weeks": 13,
+ "season_kinds": {
+  "gap": 1,
+  "interlude": 1,
+  "preseason": 1,
+  "season": 29
+ },
+ "sentinel_skipped": {
+  "ends_at": "2099-01-01T20:00:00Z"
+ },
+ "unmapped_list": [],
+ "unresolved_entries": {
+  "banlist (forms)": 12,
+  "whitelist (forms)": 1,
+  "whitelist (species)": 1
+ },
+ "unresolved_entries_total": 14,
+ "wiki_end_agrees": {
+  "pogowiki": 30,
+  "serebii": 29
+ },
+ "wiki_end_differs": {
+  "serebii": 1
+ },
+ "wiki_entries": {
+  "pogowiki": 30,
+  "serebii": 30
+ }
+}

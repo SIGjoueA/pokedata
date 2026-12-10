@@ -134,3 +134,4 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 714776,raid_tier,"[""swisle"",""3"",""max-raid""]",*,5227,"{""bosses"":294,""game"":""swisle"",""tier"":""3""}",1
 714777,raid_tier,"[""swisle"",""4"",""max-raid""]",*,5227,"{""bosses"":347,""game"":""swisle"",""tier"":""4""}",1
 714778,raid_tier,"[""swisle"",""5"",""max-raid""]",*,5227,"{""bosses"":351,""game"":""swisle"",""tier"":""5""}",1
+735809,raid_tier,"[""sw"",""event"",""max-raid""]",*,7661,"{""bosses"":1286,""game"":""sw"",""tier"":""event""}",1

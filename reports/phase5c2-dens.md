@@ -4,13 +4,13 @@ Pas de nouvelle table : les boss vont dans `raid_boss` (kind `max-raid`), les pa
 
 ## Lignes
 
-- `raid_boss` : 5856 au total, dont 930 Téra (inchangés) et 4926 max-raid.
+- `raid_boss` : 7142 au total, dont 930 Téra (inchangés) et 6212 max-raid.
 - Antres 1–5★ (tables 1–197) : 4640 lignes.
 - Antres Dynamax de la Couronneige (Max Lair, tier `lair`, lieu `max-lair`) : 273 lignes, données du jeu, sans taux.
 - Cristaux de la Couronneige (tier `crystal`) : 13 lignes, données du jeu, sans taux.
 - Taux publié (`rate_pct`) : 3959 lignes. Les autres restent vides (somme confirmée mais répartition inconnue, ou les deux sources divergent, ou une seule source).
 - Lieu publié (`location_id`) : 1693 lignes (un seul lieu d'accord). Plusieurs lieux d'accord vont dans `extra.locations`.
-- Gigamax : 76 lignes.
+- Gigamax : 320 lignes.
 - `raid_tier` : 12 paliers ajoutés (jeux `swisle` et `swcrown`, et tiers `lair` / `crystal` ; les 1–5★ de `sw` existaient déjà). Règles vides : niveaux, PV et boucliers restent reportés.
 
 ## Couverture des sources
@@ -30,6 +30,7 @@ Pas de nouvelle table : les boss vont dans `raid_boss` (kind `max-raid`), les pa
 | `sw` | `3` | 459 |
 | `sw` | `4` | 471 |
 | `sw` | `5` | 605 |
+| `sw` | `event` | 1286 |
 | `swcrown` | `1` | 85 |
 | `swcrown` | `2` | 160 |
 | `swcrown` | `3` | 236 |

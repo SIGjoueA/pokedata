@@ -1,0 +1,93 @@
+id,table_name,row_key,column_name,document_id,observed_value,agrees
+734406,go_season,"[0,""2026-12-08""]",*,4436,"{""ends"":{""day"":13,""month"":3},""period"":""Preseason""}",1
+734407,go_season,"[0,""2026-12-08""]",*,7641,"{""end_ms"":1584129600000,""ordinal"":0,""seasonTitle"":null,""start_ms"":null,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734408,go_season,"[1,""2026-12-08""]",*,7641,"{""end_ms"":1584130832000,""ordinal"":1,""seasonTitle"":null,""start_ms"":1584129600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734409,go_season,"[10,""2026-12-08""]",*,4436,"{""ends"":{""day"":29,""month"":11},""period"":""Season 9""}",1
+734410,go_season,"[10,""2026-12-08""]",*,4438,"{""ends"":{""day"":29,""month"":11},""period"":""Season 9""}",1
+734411,go_season,"[10,""2026-12-08""]",*,7641,"{""end_ms"":1638219600000,""ordinal"":10,""seasonTitle"":null,""start_ms"":1630353600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734412,go_season,"[11,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":3},""period"":""Season 10""}",1
+734413,go_season,"[11,""2026-12-08""]",*,4438,"{""ends"":{""day"":28,""month"":2},""period"":""Season 10""}",1
+734414,go_season,"[11,""2026-12-08""]",*,7641,"{""end_ms"":1646168400000,""ordinal"":11,""seasonTitle"":null,""start_ms"":1638219600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734415,go_season,"[12,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":6},""period"":""Interlude Season""}",1
+734416,go_season,"[12,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":6},""period"":""Interlude Season""}",1
+734417,go_season,"[12,""2026-12-08""]",*,7641,"{""end_ms"":1654113600000,""ordinal"":12,""seasonTitle"":null,""start_ms"":1646168400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734418,go_season,"[13,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":9},""period"":""Season 11""}",1
+734419,go_season,"[13,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":9},""period"":""Season 11""}",1
+734420,go_season,"[13,""2026-12-08""]",*,7641,"{""end_ms"":1662062400000,""ordinal"":13,""seasonTitle"":null,""start_ms"":1654113600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734421,go_season,"[14,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":12},""period"":""Season 12""}",1
+734422,go_season,"[14,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":12},""period"":""Season 12""}",1
+734423,go_season,"[14,""2026-12-08""]",*,7641,"{""end_ms"":1669928400000,""ordinal"":14,""seasonTitle"":null,""start_ms"":1662062400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734424,go_season,"[15,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":3},""period"":""Season 13""}",1
+734425,go_season,"[15,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":3},""period"":""Season 13""}",1
+734426,go_season,"[15,""2026-12-08""]",*,7641,"{""end_ms"":1677704400000,""ordinal"":15,""seasonTitle"":null,""start_ms"":1669928400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734427,go_season,"[16,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":6},""period"":""Season 14""}",1
+734428,go_season,"[16,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":6},""period"":""Season 14""}",1
+734429,go_season,"[16,""2026-12-08""]",*,7641,"{""end_ms"":1685649600000,""ordinal"":16,""seasonTitle"":null,""start_ms"":1677704400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734430,go_season,"[17,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":9},""period"":""Season 15""}",1
+734431,go_season,"[17,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":9},""period"":""Season 15""}",1
+734432,go_season,"[17,""2026-12-08""]",*,7641,"{""end_ms"":1693598400000,""ordinal"":17,""seasonTitle"":null,""start_ms"":1685649600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734433,go_season,"[18,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":12},""period"":""Season 16""}",1
+734434,go_season,"[18,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":12},""period"":""Season 16""}",1
+734435,go_season,"[18,""2026-12-08""]",*,7641,"{""end_ms"":1701464400000,""ordinal"":18,""seasonTitle"":null,""start_ms"":1693598400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734436,go_season,"[19,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":3},""period"":""Season 17""}",1
+734437,go_season,"[19,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":3},""period"":""Season 17""}",1
+734438,go_season,"[19,""2026-12-08""]",*,7641,"{""end_ms"":1709326800000,""ordinal"":19,""seasonTitle"":null,""start_ms"":1701464400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734439,go_season,"[2,""2026-12-08""]",*,4436,"{""ends"":{""day"":11,""month"":5},""period"":""Season 1""}",1
+734440,go_season,"[2,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":5},""period"":""Season 1""}",0
+734441,go_season,"[2,""2026-12-08""]",*,7641,"{""end_ms"":1589227200000,""ordinal"":2,""seasonTitle"":null,""start_ms"":1584130832000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734442,go_season,"[20,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":6},""period"":""Season 18""}",1
+734443,go_season,"[20,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":6},""period"":""Season 18""}",1
+734444,go_season,"[20,""2026-12-08""]",*,7641,"{""end_ms"":1717272000000,""ordinal"":20,""seasonTitle"":null,""start_ms"":1709326800000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734445,go_season,"[21,""2026-12-08""]",*,4436,"{""ends"":{""day"":3,""month"":9},""period"":""Season 19""}",1
+734446,go_season,"[21,""2026-12-08""]",*,4438,"{""ends"":{""day"":3,""month"":9},""period"":""Season 19""}",1
+734447,go_season,"[21,""2026-12-08""]",*,7641,"{""end_ms"":1725393600000,""ordinal"":21,""seasonTitle"":null,""start_ms"":1717272000000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734448,go_season,"[22,""2026-12-08""]",*,4436,"{""ends"":{""day"":3,""month"":12},""period"":""Season 20""}",1
+734449,go_season,"[22,""2026-12-08""]",*,4438,"{""ends"":{""day"":3,""month"":12},""period"":""Season 20""}",1
+734450,go_season,"[22,""2026-12-08""]",*,7641,"{""end_ms"":1733259600000,""ordinal"":22,""seasonTitle"":null,""start_ms"":1725393600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734451,go_season,"[23,""2026-12-08""]",*,4436,"{""ends"":{""day"":4,""month"":3},""period"":""Season 21""}",1
+734452,go_season,"[23,""2026-12-08""]",*,4438,"{""ends"":{""day"":4,""month"":3},""period"":""Season 21""}",1
+734453,go_season,"[23,""2026-12-08""]",*,7641,"{""end_ms"":1741122000000,""ordinal"":23,""seasonTitle"":null,""start_ms"":1733259600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734454,go_season,"[24,""2026-12-08""]",*,4436,"{""ends"":{""day"":3,""month"":6},""period"":""Season 22""}",1
+734455,go_season,"[24,""2026-12-08""]",*,4438,"{""ends"":{""day"":3,""month"":6},""period"":""Season 22""}",1
+734456,go_season,"[24,""2026-12-08""]",*,7641,"{""end_ms"":1748980800000,""ordinal"":24,""seasonTitle"":null,""start_ms"":1741122000000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734457,go_season,"[25,""2026-12-08""]",*,4436,"{""ends"":{""day"":2,""month"":9},""period"":""Season 23""}",1
+734458,go_season,"[25,""2026-12-08""]",*,4438,"{""ends"":{""day"":2,""month"":9},""period"":""Season 23""}",1
+734459,go_season,"[25,""2026-12-08""]",*,7641,"{""end_ms"":1756843200000,""ordinal"":25,""seasonTitle"":null,""start_ms"":1748980800000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734460,go_season,"[26,""2026-12-08""]",*,4436,"{""ends"":{""day"":2,""month"":12},""period"":""Season 24""}",1
+734461,go_season,"[26,""2026-12-08""]",*,4438,"{""ends"":{""day"":2,""month"":12},""period"":""Season 24""}",1
+734462,go_season,"[26,""2026-12-08""]",*,7641,"{""end_ms"":1764709200000,""ordinal"":26,""seasonTitle"":null,""start_ms"":1756843200000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734463,go_season,"[27,""2026-12-08""]",*,4436,"{""ends"":{""day"":3,""month"":3},""period"":""Season 25""}",1
+734464,go_season,"[27,""2026-12-08""]",*,4438,"{""ends"":{""day"":3,""month"":3},""period"":""Season 25""}",1
+734465,go_season,"[27,""2026-12-08""]",*,7641,"{""end_ms"":1772571600000,""ordinal"":27,""seasonTitle"":null,""start_ms"":1764709200000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734466,go_season,"[28,""2026-12-08""]",*,4436,"{""ends"":{""day"":2,""month"":6},""period"":""Season 26""}",1
+734467,go_season,"[28,""2026-12-08""]",*,4438,"{""ends"":{""day"":2,""month"":6},""period"":""Season 26""}",1
+734468,go_season,"[28,""2026-12-08""]",*,7641,"{""end_ms"":1780430400000,""ordinal"":28,""seasonTitle"":null,""start_ms"":1772571600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734469,go_season,"[29,""2026-12-08""]",*,4436,"{""ends"":{""day"":8,""month"":9},""period"":""Season 27""}",1
+734470,go_season,"[29,""2026-12-08""]",*,4438,"{""ends"":{""day"":8,""month"":9},""period"":""Season 27""}",1
+734471,go_season,"[29,""2026-12-08""]",*,7641,"{""end_ms"":1788897600000,""ordinal"":29,""seasonTitle"":null,""start_ms"":1780430400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734472,go_season,"[3,""2026-12-08""]",*,4436,"{""ends"":{""day"":27,""month"":7},""period"":""Season 2""}",1
+734473,go_season,"[3,""2026-12-08""]",*,4438,"{""ends"":{""day"":27,""month"":7},""period"":""Season 2""}",1
+734474,go_season,"[3,""2026-12-08""]",*,7641,"{""end_ms"":1595880000000,""ordinal"":3,""seasonTitle"":null,""start_ms"":1589227200000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734475,go_season,"[30,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":12},""period"":""Season 28""}",1
+734476,go_season,"[30,""2026-12-08""]",*,4438,"{""ends"":{""day"":2,""month"":12},""period"":""Season 28""}",1
+734477,go_season,"[30,""2026-12-08""]",*,7641,"{""end_ms"":1796158800000,""ordinal"":30,""seasonTitle"":null,""start_ms"":1788897600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734478,go_season,"[31,""2026-12-08""]",*,4438,"{""ends"":{""day"":2,""month"":3},""period"":""Season 29""}",1
+734479,go_season,"[31,""2026-12-08""]",*,7641,"{""end_ms"":1804021200000,""ordinal"":31,""seasonTitle"":""25"",""start_ms"":1796158800000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734480,go_season,"[4,""2026-12-08""]",*,4436,"{""ends"":{""day"":14,""month"":9},""period"":""Season 3""}",1
+734481,go_season,"[4,""2026-12-08""]",*,4438,"{""ends"":{""day"":14,""month"":9},""period"":""Season 3""}",1
+734482,go_season,"[4,""2026-12-08""]",*,7641,"{""end_ms"":1600113600000,""ordinal"":4,""seasonTitle"":null,""start_ms"":1595880000000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734483,go_season,"[5,""2026-12-08""]",*,4436,"{""ends"":{""day"":9,""month"":11},""period"":""Season 4""}",1
+734484,go_season,"[5,""2026-12-08""]",*,4438,"{""ends"":{""day"":9,""month"":11},""period"":""Season 4""}",1
+734485,go_season,"[5,""2026-12-08""]",*,7641,"{""end_ms"":1604955600000,""ordinal"":5,""seasonTitle"":null,""start_ms"":1600113600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734486,go_season,"[6,""2026-12-08""]",*,4436,"{""ends"":{""day"":30,""month"":11},""period"":""Season 5""}",1
+734487,go_season,"[6,""2026-12-08""]",*,4438,"{""ends"":{""day"":30,""month"":11},""period"":""Season 5""}",1
+734488,go_season,"[6,""2026-12-08""]",*,7641,"{""end_ms"":1606770000000,""ordinal"":6,""seasonTitle"":null,""start_ms"":1604955600000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734489,go_season,"[7,""2026-12-08""]",*,4436,"{""ends"":{""day"":1,""month"":3},""period"":""Season 6""}",1
+734490,go_season,"[7,""2026-12-08""]",*,4438,"{""ends"":{""day"":1,""month"":3},""period"":""Season 6""}",1
+734491,go_season,"[7,""2026-12-08""]",*,7641,"{""end_ms"":1614632400000,""ordinal"":7,""seasonTitle"":null,""start_ms"":1606770000000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734492,go_season,"[8,""2026-12-08""]",*,4436,"{""ends"":{""day"":31,""month"":5},""period"":""Season 7""}",1
+734493,go_season,"[8,""2026-12-08""]",*,4438,"{""ends"":{""day"":30,""month"":5},""period"":""Season 7""}",1
+734494,go_season,"[8,""2026-12-08""]",*,7641,"{""end_ms"":1622491200000,""ordinal"":8,""seasonTitle"":null,""start_ms"":1614632400000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1
+734495,go_season,"[9,""2026-12-08""]",*,4436,"{""ends"":{""day"":30,""month"":8},""period"":""Season 8""}",1
+734496,go_season,"[9,""2026-12-08""]",*,4438,"{""ends"":{""day"":30,""month"":8},""period"":""Season 8""}",1
+734497,go_season,"[9,""2026-12-08""]",*,7641,"{""end_ms"":1630353600000,""ordinal"":9,""seasonTitle"":null,""start_ms"":1622491200000,""template"":""COMBAT_COMPETITIVE_SEASON_SETTINGS""}",1

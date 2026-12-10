@@ -7652,3 +7652,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 7658,serebii,https://www.serebii.net/pokearth/kalos/,2026-12-09,2026-12-09T18:36:33Z,a0a29c296dad1f2291d974b807caca672a2372be3c47321c0c0dc93ff1b01661
 7659,projectpokemon,https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/,2026-12-09,2026-12-09T18:55:31Z,fb6f76541e4a9cf28571da9627940cd3f11c9cc99527d442cce0aece331e1a10
 7660,serebii,https://www.serebii.net/pokearth/alola/,2026-12-09,2026-12-09T18:55:31Z,9fc75b437478643d723ee110b0004f46df862c2e944e8ca3216b4ae336e1e61a
+7661,pkhex,"PKHeX.Core 26.10.18 · Encounters8Nest (Dist_SW, Dist_SH)",PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,d609a5b32708079bf3daeca0a895cef5e71684099a6c9e92cb43ba3ab03c91d3

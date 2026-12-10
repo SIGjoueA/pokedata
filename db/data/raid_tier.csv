@@ -42,6 +42,7 @@ sw,2,max-raid,,,,,"{""max_kos"":4,""max_turns"":10}"
 sw,3,max-raid,,,,,"{""max_kos"":4,""max_turns"":10}"
 sw,4,max-raid,,,,,"{""max_kos"":4,""max_turns"":10}"
 sw,5,max-raid,,,,,"{""max_kos"":4,""max_turns"":10}"
+sw,event,max-raid,,,,,
 swcrown,1,max-raid,,,,,
 swcrown,2,max-raid,,,,,
 swcrown,3,max-raid,,,,,

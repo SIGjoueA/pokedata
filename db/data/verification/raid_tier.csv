@@ -42,6 +42,7 @@ raid_tier,"[""sw"",""2"",""max-raid""]",*,unanimous,f04dea1ee3348c9743c94cced4cc
 raid_tier,"[""sw"",""3"",""max-raid""]",*,unanimous,5be1a2d662f65bf697a5729f72ed9f14536d51e1bb23ad0395c9aea803e2b077,69baa747f9886defc24edaff63b409df0b4334e9b0a6fdcd235cac88ac63f8cb,2026-12-02T12:48:05Z,22
 raid_tier,"[""sw"",""4"",""max-raid""]",*,unanimous,d2b18c490093a99569814a277206a3ba39c7e28ae7ee9b9aa01e48ea2e13fa9b,69baa747f9886defc24edaff63b409df0b4334e9b0a6fdcd235cac88ac63f8cb,2026-12-02T12:48:05Z,22
 raid_tier,"[""sw"",""5"",""max-raid""]",*,unanimous,b1c7c8d8b08174242032fc8a20298a7155941acef421e4ec86d32987f3c7bd04,69baa747f9886defc24edaff63b409df0b4334e9b0a6fdcd235cac88ac63f8cb,2026-12-02T12:48:05Z,22
+raid_tier,"[""sw"",""event"",""max-raid""]",*,game-data,c08af7389ee1920fbeeab4e075d232d1107c7151e67005768975dcd06192c1f6,2e400e5a7b86aeec97a240cc0cabc7a154f1d18b29c8a4a09413c6cb4012d906,2026-12-10T06:16:26Z,41
 raid_tier,"[""swcrown"",""1"",""max-raid""]",*,game-data,5d0683bc74b72c85890ecbf8432146248d65fb7d3c73b25f9639d5467436f6ea,4dce9089897a22090bb959a06a9fa79ac0b745591427caadc57cccfabe2883a7,2026-12-02T18:19:28Z,26
 raid_tier,"[""swcrown"",""2"",""max-raid""]",*,game-data,dc8d816f72ff1829e9e4aa005a6de03b3bb84de3697283d63924b747fbe833bc,b6f28187f7fa147394efaccb244c156c63a4e102e4983e5bf17b0bd07a6a75f9,2026-12-02T18:19:28Z,26
 raid_tier,"[""swcrown"",""3"",""max-raid""]",*,game-data,beaf63782fa2315084c1d9c0cd31778ca285be510660b7403a24bc5ea8c1a4d5,6cfed80b7043199910c8b91324bb89e5f2cec62438d351b2254156e1d40eb941,2026-12-02T18:19:28Z,26
