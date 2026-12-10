@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.8.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.9.0")
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -409,7 +409,7 @@ class Battle(unittest.TestCase):
         return json.loads(r[0][0]) if r else None
 
     def test_schema_1_5_tables(self):
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.8.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.9.0")
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are filled by lot 5e (see Phase5eEffects)
@@ -908,7 +908,7 @@ class Phase5cRaids(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7", "raid_dens"):
             self.assertIn(k, ep)
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.8.0")
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.9.0")
 
 class Phase5c2Dens(unittest.TestCase):
     """Phase 5, lot 5c-2: Sword/Shield Dynamax dens, Max Lair and crystals (schema 1.6.0)."""
@@ -970,7 +970,7 @@ class Phase5c2Dens(unittest.TestCase):
         self.assertEqual(len(bosses["bosses"]), 930)
         self.assertTrue(all(b["kind"] == "tera-raid" for b in bosses["bosses"]))
         ep = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(ep["schema_version"], "1.8.0")
+        self.assertEqual(ep["schema_version"], "1.9.0")
         self.assertGreaterEqual(ep["data_version"], "2026.12.02.8")
         self.assertTrue(ep["endpoints"]["raid_dens"].endswith("raid/dens.json"))
 
@@ -1020,7 +1020,7 @@ class Phase6aLinks(unittest.TestCase):
 
     def test_api(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["schema_version"], "1.8.0")
+        self.assertEqual(idx["schema_version"], "1.9.0")
         self.assertGreaterEqual(idx["data_version"], "2026.12.03.1")
         self.assertTrue(idx["endpoints"]["map_index"].endswith("map/index.json"))
         self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
@@ -1213,7 +1213,7 @@ class Phase4eGoCatchup(unittest.TestCase):
             self.assertEqual(a, b, m)
             self.assertEqual(self.q("SELECT COUNT(*) FROM verification WHERE table_name='go_move_stats' AND status='game-data' AND row_key=json_array(?, '2026-12-08')", m), [(1,)], m)
             self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='go_move_stats' AND rule='game-data' AND row_key=json_array(?, '2026-12-08')", m), [(1,)], m)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move_stats WHERE valid_from='2026-12-08' AND valid_to IS NULL AND go_move_id NOT LIKE 'MULTI_ATTACK_%'"), [(13 + 2,)])  # + the Mega Slowbro and Clefable rows of lot 4d
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move_stats WHERE valid_from='2026-12-08' AND valid_to IS NULL AND go_move_id NOT LIKE 'MULTI_ATTACK_%' AND go_move_id NOT LIKE 'VN_BM_%'"), [(13 + 2,)])  # + the Mega Slowbro and Clefable rows of lot 4d (Max moves: lot 4f)
         # one open row per move, and a bump never leaves a hole in the history
         self.assertEqual(self.q("SELECT COUNT(*) FROM (SELECT go_move_id FROM go_move_stats WHERE valid_to IS NULL GROUP BY go_move_id HAVING COUNT(*)<>1)"), [(0,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM go_move_stats WHERE valid_to IS NULL"), [(self.q("SELECT COUNT(*) FROM go_move")[0][0],)])
@@ -1240,6 +1240,78 @@ class Phase4eGoCatchup(unittest.TestCase):
         self.assertEqual((r["pvp"]["power"], r["pvp"]["energy"], r["valid_from"]), (70, -40, "2026-12-08"))
         self.assertIn("MULTI_ATTACK_WATER", [m["id"] for m in json.loads((API / "go" / "moves.json").read_text("utf-8"))])
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.10.1")
+
+
+class Phase4fGoMegaMax(unittest.TestCase):
+    """Phase 4, lot 4f: GO Mega levels and Max battles from the 2026-12-08 GAME_MASTER photo (schema 1.9.0, migration 0010)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_counts_and_provenance(self):
+        n = {"go_mega_level": 159, "go_max_type_move": 18, "go_max_form_move": 46, "go_max_move_level": 63, "go_max_form": 1434, "go_max_visual": 73}
+        for t, c in n.items():
+            self.assertEqual(self.q(f"SELECT COUNT(*), MIN(valid_from), MAX(valid_from), COUNT(valid_to) FROM {t}"), [(c, "2026-12-08", "2026-12-08", 0)], t)
+            self.assertEqual(self.q("SELECT COUNT(*) FROM verification WHERE table_name=? AND status='game-data'", t), [(c,)], t)
+            self.assertEqual(self.q("SELECT COUNT(DISTINCT row_key) FROM citation WHERE table_name=? AND agrees=1", t), [(c,)], t)
+        self.assertEqual(self.q("SELECT COUNT(*), COUNT(move_id) FROM go_move WHERE kind='max'"), [(62, 54)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move_stats s JOIN go_move m ON m.id=s.go_move_id WHERE m.kind='max' AND s.pve_power IS NULL AND s.pvp_power IS NULL AND s.pve_duration_ms=2500"), [(62,)])
+
+    def test_mega_levels(self):
+        self.assertEqual(self.q("SELECT level, points_required, cooldown_ms, cooldown_bypass_cost, mega_energy_cost_per_point, same_type_extra_catch_candy, same_type_extra_catch_xp, same_type_extra_catch_xl_chance "
+                                "FROM go_mega_level WHERE species_id IS NULL ORDER BY level"),
+                         [(0, None, 1209600000, 200, None, 1, None, None), (1, 1, 604800000, 40, None, 1, None, None), (2, 7, 432000000, 20, 80, 1, 50, 0.1), (3, 30, 259200000, 10, 40, 2, 100, 0.25)])
+        self.assertEqual(self.q("SELECT level, cooldown_ms, cooldown_bypass_cost, mega_energy_cost_to_unlock, self_cp_boost_additional_level, same_type_extra_catch_candy, json_extract(extra,'$.ftue_expiration_ms') "
+                                "FROM go_mega_level WHERE species_id=36 AND level=4"), [(4, 86400000, 5, 5000, 10, 3, 1775001600000)])
+        self.assertEqual(self.q("SELECT COUNT(DISTINCT species_id), SUM(level=4) FROM go_mega_level WHERE species_id IS NOT NULL"), [(34, 19)])
+        self.assertEqual(self.q("SELECT MIN(same_type_attack_boost), MAX(same_type_attack_boost), MIN(different_type_attack_boost), MAX(different_type_attack_boost) FROM go_mega_level"), [(1.3, 1.3, 1.1, 1.1)])
+        # every species row belongs to a species with a Mega / Primal form in GO (Kyogre and Groudon: Primal)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_mega_level l WHERE species_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM go_pokemon p JOIN form f ON f.id=p.form_id "
+                                "WHERE f.species_id=l.species_id AND json_extract(p.extra,'$.temp_evolution') IS NOT NULL)"), [(0,)])
+
+    def test_max(self):
+        self.assertEqual(self.q("SELECT go_move_id FROM go_max_type_move WHERE type_id='fire'"), [("VN_BM_001",)])
+        self.assertEqual(self.q("SELECT move_id, type_id FROM go_move m JOIN go_move_stats s ON s.go_move_id=m.id WHERE m.id IN ('VN_BM_001','VN_BM_019','VN_BM_060','VN_BM_062') ORDER BY m.id"),
+                         [(757, "fire"), (20001, "fire"), (781, "steel"), (744, "dragon")])
+        self.assertEqual(self.q("SELECT slot, go_move_id FROM go_max_form_move WHERE form_id='888-crowned' ORDER BY slot"), [("a", "VN_BM_060"), ("b", "VN_BM_054"), ("c", "VN_BM_055")])
+        self.assertEqual(self.q("SELECT go_move_id FROM go_max_form_move WHERE form_id='6'"), [("VN_BM_019",)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_max_form_move m JOIN go_pokemon p ON p.form_id=m.form_id AND json_extract(p.extra,'$.temp_evolution') IS NOT NULL"), [(0,)])
+        self.assertEqual(self.q("SELECT level, max_particles, candy, xl_candy, stardust, xp_reward FROM go_max_move_level WHERE tier_group='1' AND slot='b' ORDER BY level"),
+                         [(1, 400, 50, None, None, 4000), (2, 600, 100, None, None, 6000), (3, 800, None, 40, None, 8000)])
+        self.assertEqual(self.q("SELECT level, max_particles, candy, xl_candy, stardust FROM go_max_move_level WHERE tier_group='Z' AND slot='a' ORDER BY level"),
+                         [(1, None, 1, None, 1), (2, None, 130, None, 50000), (3, None, None, 55, 100000)])
+        self.assertEqual(self.q("SELECT tier_group FROM go_max_form WHERE form_id IN ('6','888-crowned','890') ORDER BY form_id"), [("1",), ("Z",), ("8",)])
+        self.assertEqual(self.q("SELECT mode FROM go_max_visual WHERE form_id='6' ORDER BY mode"), [("BREAD_DOUGH_MODE",), ("BREAD_MODE",)])
+        self.assertEqual(self.q("SELECT json_extract(visual,'$.breadEncounterVisualData.scale') FROM go_max_visual WHERE form_id='6' AND mode='BREAD_MODE'"), [(11.14,)])
+
+    def test_discrepancies(self):
+        self.assertEqual(self.q("SELECT column_name, COUNT(*) FROM discrepancy WHERE table_name='go_move' AND rule='open' AND row_key LIKE '[\"VN_BM_%' GROUP BY 1 ORDER BY 1"),
+                         [("move_id", 8), ("names", 33)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM translation WHERE entity_type='move' AND entity_id IN (SELECT CAST(move_id AS TEXT) FROM go_move WHERE kind='max' AND move_id < 20000) AND field='name'"),
+                         [(10 * 21,)])   # 18 type Max moves, Behemoth Blade, Behemoth Bash, Dynamax Cannon: ten languages each
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move WHERE kind='max' AND move_id IS NULL AND id BETWEEN 'VN_BM_052' AND 'VN_BM_059'"), [(8,)])
+
+    def test_api(self):
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual((idx["counts"]["go_mega_levels"], idx["counts"]["go_max_moves"], idx["counts"]["go_max_forms"], idx["counts"]["go_moves"]), (159, 62, 1434, 369))
+        for k in ("go_mega_levels", "go_max_moves", "go_max_forms"): self.assertIn(k, idx["endpoints"])
+        ml = json.loads((API / "go" / "mega-levels.json").read_text("utf-8"))
+        self.assertEqual((len(ml["generic"]), len(ml["species"]), ml["species"]["150"]["forms"]), (4, 34, ["150-mega-x", "150-mega-y"]))
+        mx = json.loads((API / "go" / "max-moves.json").read_text("utf-8"))
+        m1 = next(m for m in mx["moves"] if m["id"] == "VN_BM_001")
+        self.assertEqual((m1["names"]["fr"], len(m1["names"]), m1["types"], "power" in m1["pve"]), ("Pyromax", 10, ["fire"], False))
+        self.assertEqual(len(mx["open_questions"]), 41)
+        self.assertNotIn("VN_BM_001", [m["id"] for m in json.loads((API / "go" / "moves.json").read_text("utf-8"))])
+        f = json.loads((API / "pokemon" / "6" / "go.json").read_text("utf-8"))["forms"]
+        self.assertEqual((f["6"]["max"]["tier_group"], f["6"]["max"]["moves"]), ("1", {"a": "VN_BM_019"}))
+        self.assertNotIn("max", f["6-mega-x"])
+        c = json.loads((API / "pokemon" / "36" / "go.json").read_text("utf-8"))["forms"]["36-mega"]
+        self.assertEqual([l["level"] for l in c["mega_levels"]], [0, 1, 2, 3, 4])
+        self.assertIn("mega", c)      # existing fields unchanged
 
 
 class Phase6ePilotRb(unittest.TestCase):
