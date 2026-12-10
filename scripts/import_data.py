@@ -739,7 +739,7 @@ for aid, slug, gen in ab_rows:
 out["external_id"] = (["entity_type", "entity_id", "system", "value"], ext)
 
 # ----------------------------------------------------------------------------- later phases (same namespace, same rules)
-PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c,5a,5b,5c,5d,5e,5c2,6a,6b,6c,6d,4d,6e,6e2,6e4,6e5,6e6,6e7,4e,4f,5f,5g").split(",") if p]
+PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c,5a,5b,5c,5d,5e,5c2,6a,6b,6c,6d,4d,6e,6e2,6e4,6e5,6e6,6e7,4e,4f,5f,5g,6f").split(",") if p]
 for _ph in PHASES:
     exec(compile(open(ROOT / f"scripts/phases/phase{_ph}.py", encoding="utf-8").read(), f"phase{_ph}.py", "exec"), globals())
 PHASE_LABEL = os.environ.get("PHASE_LABEL", "Phase " + (PHASES[-1] if PHASES else "1"))
@@ -839,6 +839,7 @@ if changed:
     items = [[update_id, t, "*", "*", "verify", None, str(n), None] for t, n in sorted(changed_by_table.items())]
     prev_items = [[int(r["update_id"]), r["table_name"], r["row_key"], r["column_name"], r["action"], r["old_value"] or None,
                    r["new_value"] or None, r["document_ids"] or None] for r in read_csv("update_log_item")]
+    items += [[update_id, *x] for x in globals().get("EXTRA_UPDATE_ITEMS", [])]   # per-row changes and checks recorded by a phase (6f)
     out["update_log_item"] = (["update_id", "table_name", "row_key", "column_name", "action", "old_value", "new_value", "document_ids"], prev_items + items)
 
 for name, (hdr, rows) in out.items():
