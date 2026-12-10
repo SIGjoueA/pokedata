@@ -64,6 +64,7 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/raid/bosses.json` | 930 boss Téra (1–6★, distribution, 7★) issus de PKHeX |
 | `api/v1/raid/tera7.json` | Boss Téra 7★ ; dates uniquement si deux sources s'accordent |
 | `api/v1/raid/dens.json` | Antres Dynamax d'Épée/Bouclier (Zone Sauvage, Île Isolarmure, Couronneige), Antres Dynamax (Max Lair) et cristaux ; taux et lieux seulement si Serebii et Bulbapedia s'accordent |
+| `api/v1/raid/distribution.json` | Antres de distribution d'Épée/Bouclier (PKHeX, 68 événements, 1 286 boss) : espèce, forme, niveau, niveau Dynamax, IV garantis, talent, Gigamax, attaques ; ni dates, ni étoiles, ni taux (absents des données du jeu) |
 | `api/v1/map/{game_id}.json` | Liens vérifiés vers la page de chaque lieu sur Bulbapedia, Serebii Pokéarth et Poképédia (HTTP 200, sans redirection, confirmés par deux sources sur trois ; schéma 1.7.0), jeux de Rouge/Bleu à Légendes Z-A, DLC compris (lots 6a à 6d) ; liste dans `api/v1/map/index.json` |
 | `api/v1/go/pvp.json` | Ligues PvP de GO (Super, Hyper, Master), boucliers, minuteurs ; la priorité de l'attaque chargée reste non publiée |
 | `api/v1/battle/constants/go-pvp.json` | Vue des constantes `pvp.*` du jeu `go` |
@@ -73,6 +74,8 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/go/costumes.json` | Formes propres à GO : 111 costumes, Apex Lugia / Ho-Oh, Mewtwo armuré (noms, première sortie et chromatique seulement si deux sources s'accordent) |
 | `api/v1/go/mega-levels.json` | Niveaux de Méga de GO (schéma 1.9.0) : gabarits génériques et propres à 34 espèces, points requis, délai et coût pour l'écourter, énergie, bonus d'attaque et de capture ; aussi dans `pokemon/{id}/go.json` (`mega_levels`, formes Méga) |
 | `api/v1/go/max-moves.json`, `go/max-forms.json` | Combats Max de GO (schéma 1.9.0) : attaques Max (sans puissance, absente du GAME_MASTER), attaque Max de chaque type, attaques propres à une forme (G-Max…), coûts des niveaux par groupe, groupe et réglages d'affichage de chaque forme ; aussi dans `pokemon/{id}/go.json` (`max`) |
+| `api/v1/go/seasons.json` | Saisons de la Ligue de Combat GO (schéma 1.10.0) : 32 périodes entre fins de saison du GAME_MASTER (numéro public des wikis, `gm_title`), règles de rang (`ranking_rules`) et ajustements de fin de saison |
+| `api/v1/go/cups.json`, `go/cup-schedule.json` | Ligues et coupes GO (115 gabarits `COMBAT_LEAGUE_*` : PC max, niveau max, types, fenêtre de capture, Méga-Évolutions, listes d'espèces `[species_id, form_id \| null]`) et calendrier hebdomadaire du Chasseur de VS (13 semaines) |
 | `api/v1/type/charts.json` | Tables des types : `gen1`, `gen2-5`, `gen6+` et celle de Pokémon GO |
 | `api/v1/battle/index.json` | Index des données de combat (compteurs, questions ouvertes) |
 | `api/v1/battle/constants.json`, `battle/constants/{game_id}.json` | Constantes de combat par jeu : critiques, STAB, Téracristal, étages, formules, durées, constantes GO |
