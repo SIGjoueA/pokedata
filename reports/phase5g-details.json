@@ -1,0 +1,104 @@
+{
+ "battle_format": {
+  "majority": 4
+ },
+ "battle_format_form": {
+  "majority": 350,
+  "single-source:bulbapedia": 64,
+  "single-source:serebii": 3
+ },
+ "discrepancies_added": 67,
+ "regulations_seen": {
+  "bulbapedia": [
+   "M-A",
+   "M-B",
+   "M-C",
+   "M-D"
+  ],
+  "serebii": [
+   "M-A",
+   "M-B",
+   "M-C",
+   "M-D"
+  ]
+ },
+ "since_version": {
+  "1.0.2": 310,
+  "1.1.0": 39,
+  "1.2.0": 34,
+  "1.3.0": 29,
+  "unknown": 2
+ },
+ "skipped_labels": {
+  "bulbapedia": [
+   {
+    "label": "Mega",
+    "reason": "label covers several forms",
+    "species": 678
+   },
+   {
+    "label": "Mega",
+    "reason": "label covers several forms",
+    "species": 978
+   },
+   {
+    "label": "Ruby Cream",
+    "reason": "label covers several forms",
+    "species": 869
+   },
+   {
+    "label": "Matcha Cream",
+    "reason": "label covers several forms",
+    "species": 869
+   },
+   {
+    "label": "Mint Cream",
+    "reason": "label covers several forms",
+    "species": 869
+   },
+   {
+    "label": "Lemon Cream",
+    "reason": "label covers several forms",
+    "species": 869
+   },
+   {
+    "label": "Salted Cream",
+    "reason": "label covers several forms",
+    "species": 869
+   },
+   {
+    "label": "Ruby Swirl",
+    "reason": "label covers several forms",
+    "species": 869
+   },
+   {
+    "label": "Caramel Swirl",
+    "reason": "label covers several forms",
+    "species": 869
+   },
+   {
+    "label": "Rainbow Swirl",
+    "reason": "label covers several forms",
+    "species": 869
+   }
+  ],
+  "serebii": [
+   {
+    "name": "Tauros",
+    "reason": "label covers several forms",
+    "species": 128,
+    "suffix": "-p"
+   },
+   {
+    "name": "Mega Meowstic",
+    "reason": "label covers several forms",
+    "species": 678,
+    "suffix": "-m"
+   }
+  ]
+ },
+ "version": {
+  "bulbapedia_latest": "1.3.0",
+  "serebii_latest": "1.3.0"
+ }
+}

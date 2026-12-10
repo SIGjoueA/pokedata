@@ -1,0 +1,9 @@
+id,table_name,row_key,column_name,document_id,observed_value,agrees
+735810,battle_format,"[""champions-reg-m-a""]",*,7663,"{""end"":""2026-06-17"",""set"":""M-A"",""start"":""2026-04-08""}",1
+735811,battle_format,"[""champions-reg-m-a""]",*,7666,"{""end"":""2026-06-17"",""set"":""M-A"",""start"":""2026-04-08""}",1
+735812,battle_format,"[""champions-reg-m-b""]",*,7663,"{""end"":""2026-09-09"",""set"":""M-B"",""start"":""2026-06-17""}",1
+735813,battle_format,"[""champions-reg-m-b""]",*,7666,"{""end"":""2026-09-09"",""set"":""M-B"",""start"":""2026-06-17""}",1
+735814,battle_format,"[""champions-reg-m-c""]",*,7663,"{""end"":""2026-12-02"",""set"":""M-C"",""start"":""2026-09-09""}",1
+735815,battle_format,"[""champions-reg-m-c""]",*,7666,"{""end"":""2026-12-02"",""set"":""M-C"",""start"":""2026-09-09""}",1
+735816,battle_format,"[""champions-reg-m-d""]",*,7663,"{""end"":""2027-03-03"",""set"":""M-D"",""start"":""2026-12-02""}",1
+735817,battle_format,"[""champions-reg-m-d""]",*,7666,"{""end"":""2027-03-03"",""set"":""M-D"",""start"":""2026-12-02""}",1

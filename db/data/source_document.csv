@@ -7653,3 +7653,9 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 7659,projectpokemon,https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/,2026-12-09,2026-12-09T18:55:31Z,fb6f76541e4a9cf28571da9627940cd3f11c9cc99527d442cce0aece331e1a10
 7660,serebii,https://www.serebii.net/pokearth/alola/,2026-12-09,2026-12-09T18:55:31Z,9fc75b437478643d723ee110b0004f46df862c2e944e8ca3216b4ae336e1e61a
 7661,pkhex,"PKHeX.Core 26.10.18 · Encounters8Nest (Dist_SW, Dist_SH)",PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,d609a5b32708079bf3daeca0a895cef5e71684099a6c9e92cb43ba3ab03c91d3
+7662,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Champions (oldid 4685364),4685364,2026-12-10T11:50:17Z,b5954877c9e34697d03f48dbea949f11250cb975ec95cadadebd4c0fad288dbf
+7663,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Regulation_Sets_in_Pok%C3%A9mon_Champions (oldid 4677184),4677184,2026-12-10T11:50:17Z,0fd4cf0c5a09d845cbbef9f6c206ca6d111f38b4447faff1a4c14adfef45cf9b
+7664,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Champions (oldid 4680477),4680477,2026-12-10T11:50:17Z,ea7df513c1c06f7e53a896fbc5f62646b6994476a8bd5364efe66add4aebed4b
+7665,serebii,https://www.serebii.net/pokemonchampions/patch.shtml (oldid 2026-12-10),2026-12-10,2026-12-10T11:50:17Z,4cb594e043af94c1ddfdc6a8915e0317384155704a30d80e1444692c6d469ca5
+7666,serebii,https://www.serebii.net/pokemonchampions/rankedbattle.shtml (oldid 2026-12-10),2026-12-10,2026-12-10T11:50:17Z,811622b9860710cbd3a02e10a2a2726c6898047ef63ef2efb947978e2f629ef8
+7667,serebii,https://www.serebii.net/pokemonchampions/pokemon.shtml (oldid 2026-12-10),2026-12-10,2026-12-10T11:50:17Z,32fe72ab8615b397c2d6ac57cf19fb83250ca89aef02727132402507ef29e6b7

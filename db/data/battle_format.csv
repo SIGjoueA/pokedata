@@ -1,0 +1,5 @@
+id,game_id,start_date,end_date,rules
+champions-reg-m-a,champions,2026-04-08,2026-06-17,"{""regulation_set"":""M-A""}"
+champions-reg-m-b,champions,2026-06-17,2026-09-09,"{""regulation_set"":""M-B""}"
+champions-reg-m-c,champions,2026-09-09,2026-12-02,"{""regulation_set"":""M-C""}"
+champions-reg-m-d,champions,2026-12-02,2027-03-03,"{""regulation_set"":""M-D""}"

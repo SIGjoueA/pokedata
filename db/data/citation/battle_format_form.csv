@@ -1,0 +1,768 @@
+id,table_name,row_key,column_name,document_id,observed_value,agrees
+735818,battle_format_form,"[""champions-reg-m-d"",""1000""]",*,7664,"{""form"":""1000"",""label"":null,""since"":""1.1.0"",""species"":1000}",1
+735819,battle_format_form,"[""champions-reg-m-d"",""1000""]",*,7667,"{""form"":""1000"",""name"":""Gholdengo"",""species"":1000}",1
+735820,battle_format_form,"[""champions-reg-m-d"",""1013""]",*,7664,"{""form"":""1013"",""label"":null,""since"":""1.0.2"",""species"":1013}",1
+735821,battle_format_form,"[""champions-reg-m-d"",""1013""]",*,7667,"{""form"":""1013"",""name"":""Sinistcha"",""species"":1013}",1
+735822,battle_format_form,"[""champions-reg-m-d"",""1013-masterpiece""]",*,7664,"{""form"":""1013-masterpiece"",""label"":""Masterpiece Form"",""since"":""1.0.2"",""species"":1013}",1
+735823,battle_format_form,"[""champions-reg-m-d"",""1018""]",*,7664,"{""form"":""1018"",""label"":null,""since"":""1.0.2"",""species"":1018}",1
+735824,battle_format_form,"[""champions-reg-m-d"",""1018""]",*,7667,"{""form"":""1018"",""name"":""Archaludon"",""species"":1018}",1
+735825,battle_format_form,"[""champions-reg-m-d"",""1019""]",*,7664,"{""form"":""1019"",""label"":null,""since"":""1.0.2"",""species"":1019}",1
+735826,battle_format_form,"[""champions-reg-m-d"",""1019""]",*,7667,"{""form"":""1019"",""name"":""Hydrapple"",""species"":1019}",1
+735827,battle_format_form,"[""champions-reg-m-d"",""115""]",*,7664,"{""form"":""115"",""label"":null,""since"":""1.0.2"",""species"":115}",1
+735828,battle_format_form,"[""champions-reg-m-d"",""115""]",*,7667,"{""form"":""115"",""name"":""Kangaskhan"",""species"":115}",1
+735829,battle_format_form,"[""champions-reg-m-d"",""115-mega""]",*,7664,"{""form"":""115-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":115}",1
+735830,battle_format_form,"[""champions-reg-m-d"",""115-mega""]",*,7667,"{""form"":""115-mega"",""name"":""Mega Kangaskhan"",""species"":115}",1
+735831,battle_format_form,"[""champions-reg-m-d"",""121""]",*,7664,"{""form"":""121"",""label"":null,""since"":""1.0.2"",""species"":121}",1
+735832,battle_format_form,"[""champions-reg-m-d"",""121""]",*,7667,"{""form"":""121"",""name"":""Starmie"",""species"":121}",1
+735833,battle_format_form,"[""champions-reg-m-d"",""121-mega""]",*,7664,"{""form"":""121-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":121}",1
+735834,battle_format_form,"[""champions-reg-m-d"",""121-mega""]",*,7667,"{""form"":""121-mega"",""name"":""Mega Starmie"",""species"":121}",1
+735835,battle_format_form,"[""champions-reg-m-d"",""122""]",*,7664,"{""form"":""122"",""label"":null,""since"":""1.2.0"",""species"":122}",1
+735836,battle_format_form,"[""champions-reg-m-d"",""122""]",*,7667,"{""form"":""122"",""name"":""Mr. Mime"",""species"":122}",1
+735837,battle_format_form,"[""champions-reg-m-d"",""127""]",*,7664,"{""form"":""127"",""label"":null,""since"":""1.0.2"",""species"":127}",1
+735838,battle_format_form,"[""champions-reg-m-d"",""127""]",*,7667,"{""form"":""127"",""name"":""Pinsir"",""species"":127}",1
+735839,battle_format_form,"[""champions-reg-m-d"",""127-mega""]",*,7664,"{""form"":""127-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":127}",1
+735840,battle_format_form,"[""champions-reg-m-d"",""127-mega""]",*,7667,"{""form"":""127-mega"",""name"":""Mega Pinsir"",""species"":127}",1
+735841,battle_format_form,"[""champions-reg-m-d"",""128""]",*,7664,"{""form"":""128"",""label"":null,""since"":""1.0.2"",""species"":128}",1
+735842,battle_format_form,"[""champions-reg-m-d"",""128""]",*,7667,"{""form"":""128"",""name"":""Tauros"",""species"":128}",1
+735843,battle_format_form,"[""champions-reg-m-d"",""128-paldea-aqua-breed""]",*,7664,"{""form"":""128-paldea-aqua-breed"",""label"":""Paldea Aqua"",""since"":""1.0.2"",""species"":128}",1
+735844,battle_format_form,"[""champions-reg-m-d"",""128-paldea-blaze-breed""]",*,7664,"{""form"":""128-paldea-blaze-breed"",""label"":""Paldea Blaze"",""since"":""1.0.2"",""species"":128}",1
+735845,battle_format_form,"[""champions-reg-m-d"",""128-paldea-combat-breed""]",*,7664,"{""form"":""128-paldea-combat-breed"",""label"":""Paldea Combat"",""since"":""1.0.2"",""species"":128}",1
+735846,battle_format_form,"[""champions-reg-m-d"",""130""]",*,7664,"{""form"":""130"",""label"":null,""since"":""1.0.2"",""species"":130}",1
+735847,battle_format_form,"[""champions-reg-m-d"",""130""]",*,7667,"{""form"":""130"",""name"":""Gyarados"",""species"":130}",1
+735848,battle_format_form,"[""champions-reg-m-d"",""130-mega""]",*,7664,"{""form"":""130-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":130}",1
+735849,battle_format_form,"[""champions-reg-m-d"",""130-mega""]",*,7667,"{""form"":""130-mega"",""name"":""Mega Gyarados"",""species"":130}",1
+735850,battle_format_form,"[""champions-reg-m-d"",""132""]",*,7664,"{""form"":""132"",""label"":null,""since"":""1.0.2"",""species"":132}",1
+735851,battle_format_form,"[""champions-reg-m-d"",""132""]",*,7667,"{""form"":""132"",""name"":""Ditto"",""species"":132}",1
+735852,battle_format_form,"[""champions-reg-m-d"",""134""]",*,7664,"{""form"":""134"",""label"":null,""since"":""1.0.2"",""species"":134}",1
+735853,battle_format_form,"[""champions-reg-m-d"",""134""]",*,7667,"{""form"":""134"",""name"":""Vaporeon"",""species"":134}",1
+735854,battle_format_form,"[""champions-reg-m-d"",""135""]",*,7664,"{""form"":""135"",""label"":null,""since"":""1.0.2"",""species"":135}",1
+735855,battle_format_form,"[""champions-reg-m-d"",""135""]",*,7667,"{""form"":""135"",""name"":""Jolteon"",""species"":135}",1
+735856,battle_format_form,"[""champions-reg-m-d"",""136""]",*,7664,"{""form"":""136"",""label"":null,""since"":""1.0.2"",""species"":136}",1
+735857,battle_format_form,"[""champions-reg-m-d"",""136""]",*,7667,"{""form"":""136"",""name"":""Flareon"",""species"":136}",1
+735858,battle_format_form,"[""champions-reg-m-d"",""142""]",*,7664,"{""form"":""142"",""label"":null,""since"":""1.0.2"",""species"":142}",1
+735859,battle_format_form,"[""champions-reg-m-d"",""142""]",*,7667,"{""form"":""142"",""name"":""Aerodactyl"",""species"":142}",1
+735860,battle_format_form,"[""champions-reg-m-d"",""142-mega""]",*,7664,"{""form"":""142-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":142}",1
+735861,battle_format_form,"[""champions-reg-m-d"",""142-mega""]",*,7667,"{""form"":""142-mega"",""name"":""Mega Aerodactyl"",""species"":142}",1
+735862,battle_format_form,"[""champions-reg-m-d"",""143""]",*,7664,"{""form"":""143"",""label"":null,""since"":""1.0.2"",""species"":143}",1
+735863,battle_format_form,"[""champions-reg-m-d"",""143""]",*,7667,"{""form"":""143"",""name"":""Snorlax"",""species"":143}",1
+735864,battle_format_form,"[""champions-reg-m-d"",""149""]",*,7664,"{""form"":""149"",""label"":null,""since"":""1.0.2"",""species"":149}",1
+735865,battle_format_form,"[""champions-reg-m-d"",""149""]",*,7667,"{""form"":""149"",""name"":""Dragonite"",""species"":149}",1
+735866,battle_format_form,"[""champions-reg-m-d"",""149-mega""]",*,7664,"{""form"":""149-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":149}",1
+735867,battle_format_form,"[""champions-reg-m-d"",""149-mega""]",*,7667,"{""form"":""149-mega"",""name"":""Mega Dragonite"",""species"":149}",1
+735868,battle_format_form,"[""champions-reg-m-d"",""15""]",*,7664,"{""form"":""15"",""label"":null,""since"":""1.0.2"",""species"":15}",1
+735869,battle_format_form,"[""champions-reg-m-d"",""15""]",*,7667,"{""form"":""15"",""name"":""Beedrill"",""species"":15}",1
+735870,battle_format_form,"[""champions-reg-m-d"",""15-mega""]",*,7664,"{""form"":""15-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":15}",1
+735871,battle_format_form,"[""champions-reg-m-d"",""15-mega""]",*,7667,"{""form"":""15-mega"",""name"":""Mega Beedrill"",""species"":15}",1
+735872,battle_format_form,"[""champions-reg-m-d"",""154""]",*,7664,"{""form"":""154"",""label"":null,""since"":""1.0.2"",""species"":154}",1
+735873,battle_format_form,"[""champions-reg-m-d"",""154""]",*,7667,"{""form"":""154"",""name"":""Meganium"",""species"":154}",1
+735874,battle_format_form,"[""champions-reg-m-d"",""154-mega""]",*,7664,"{""form"":""154-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":154}",1
+735875,battle_format_form,"[""champions-reg-m-d"",""154-mega""]",*,7667,"{""form"":""154-mega"",""name"":""Mega Meganium"",""species"":154}",1
+735876,battle_format_form,"[""champions-reg-m-d"",""157""]",*,7664,"{""form"":""157"",""label"":null,""since"":""1.0.2"",""species"":157}",1
+735877,battle_format_form,"[""champions-reg-m-d"",""157""]",*,7667,"{""form"":""157"",""name"":""Typhlosion"",""species"":157}",1
+735878,battle_format_form,"[""champions-reg-m-d"",""157-hisui""]",*,7664,"{""form"":""157-hisui"",""label"":""Hisui"",""since"":""1.0.2"",""species"":157}",1
+735879,battle_format_form,"[""champions-reg-m-d"",""157-hisui""]",*,7667,"{""form"":""157-hisui"",""name"":""Typhlosion"",""species"":157}",1
+735880,battle_format_form,"[""champions-reg-m-d"",""160""]",*,7664,"{""form"":""160"",""label"":null,""since"":""1.0.2"",""species"":160}",1
+735881,battle_format_form,"[""champions-reg-m-d"",""160""]",*,7667,"{""form"":""160"",""name"":""Feraligatr"",""species"":160}",1
+735882,battle_format_form,"[""champions-reg-m-d"",""160-mega""]",*,7664,"{""form"":""160-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":160}",1
+735883,battle_format_form,"[""champions-reg-m-d"",""160-mega""]",*,7667,"{""form"":""160-mega"",""name"":""Mega Feraligatr"",""species"":160}",1
+735884,battle_format_form,"[""champions-reg-m-d"",""168""]",*,7664,"{""form"":""168"",""label"":null,""since"":""1.0.2"",""species"":168}",1
+735885,battle_format_form,"[""champions-reg-m-d"",""168""]",*,7667,"{""form"":""168"",""name"":""Ariados"",""species"":168}",1
+735886,battle_format_form,"[""champions-reg-m-d"",""18""]",*,7664,"{""form"":""18"",""label"":null,""since"":""1.0.2"",""species"":18}",1
+735887,battle_format_form,"[""champions-reg-m-d"",""18""]",*,7667,"{""form"":""18"",""name"":""Pidgeot"",""species"":18}",1
+735888,battle_format_form,"[""champions-reg-m-d"",""18-mega""]",*,7664,"{""form"":""18-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":18}",1
+735889,battle_format_form,"[""champions-reg-m-d"",""18-mega""]",*,7667,"{""form"":""18-mega"",""name"":""Mega Pidgeot"",""species"":18}",1
+735890,battle_format_form,"[""champions-reg-m-d"",""181""]",*,7664,"{""form"":""181"",""label"":null,""since"":""1.0.2"",""species"":181}",1
+735891,battle_format_form,"[""champions-reg-m-d"",""181""]",*,7667,"{""form"":""181"",""name"":""Ampharos"",""species"":181}",1
+735892,battle_format_form,"[""champions-reg-m-d"",""181-mega""]",*,7664,"{""form"":""181-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":181}",1
+735893,battle_format_form,"[""champions-reg-m-d"",""181-mega""]",*,7667,"{""form"":""181-mega"",""name"":""Mega Ampharos"",""species"":181}",1
+735894,battle_format_form,"[""champions-reg-m-d"",""184""]",*,7664,"{""form"":""184"",""label"":null,""since"":""1.0.2"",""species"":184}",1
+735895,battle_format_form,"[""champions-reg-m-d"",""184""]",*,7667,"{""form"":""184"",""name"":""Azumarill"",""species"":184}",1
+735896,battle_format_form,"[""champions-reg-m-d"",""186""]",*,7664,"{""form"":""186"",""label"":null,""since"":""1.0.2"",""species"":186}",1
+735897,battle_format_form,"[""champions-reg-m-d"",""186""]",*,7667,"{""form"":""186"",""name"":""Politoed"",""species"":186}",1
+735898,battle_format_form,"[""champions-reg-m-d"",""196""]",*,7664,"{""form"":""196"",""label"":null,""since"":""1.0.2"",""species"":196}",1
+735899,battle_format_form,"[""champions-reg-m-d"",""196""]",*,7667,"{""form"":""196"",""name"":""Espeon"",""species"":196}",1
+735900,battle_format_form,"[""champions-reg-m-d"",""197""]",*,7664,"{""form"":""197"",""label"":null,""since"":""1.0.2"",""species"":197}",1
+735901,battle_format_form,"[""champions-reg-m-d"",""197""]",*,7667,"{""form"":""197"",""name"":""Umbreon"",""species"":197}",1
+735902,battle_format_form,"[""champions-reg-m-d"",""199""]",*,7664,"{""form"":""199"",""label"":null,""since"":""1.0.2"",""species"":199}",1
+735903,battle_format_form,"[""champions-reg-m-d"",""199""]",*,7667,"{""form"":""199"",""name"":""Slowking"",""species"":199}",1
+735904,battle_format_form,"[""champions-reg-m-d"",""199-galar""]",*,7664,"{""form"":""199-galar"",""label"":""Galar"",""since"":""1.0.2"",""species"":199}",1
+735905,battle_format_form,"[""champions-reg-m-d"",""199-galar""]",*,7667,"{""form"":""199-galar"",""name"":""Slowking"",""species"":199}",1
+735906,battle_format_form,"[""champions-reg-m-d"",""205""]",*,7664,"{""form"":""205"",""label"":null,""since"":""1.0.2"",""species"":205}",1
+735907,battle_format_form,"[""champions-reg-m-d"",""205""]",*,7667,"{""form"":""205"",""name"":""Forretress"",""species"":205}",1
+735908,battle_format_form,"[""champions-reg-m-d"",""208""]",*,7664,"{""form"":""208"",""label"":null,""since"":""1.0.2"",""species"":208}",1
+735909,battle_format_form,"[""champions-reg-m-d"",""208""]",*,7667,"{""form"":""208"",""name"":""Steelix"",""species"":208}",1
+735910,battle_format_form,"[""champions-reg-m-d"",""208-mega""]",*,7664,"{""form"":""208-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":208}",1
+735911,battle_format_form,"[""champions-reg-m-d"",""208-mega""]",*,7667,"{""form"":""208-mega"",""name"":""Mega Steelix"",""species"":208}",1
+735912,battle_format_form,"[""champions-reg-m-d"",""211""]",*,7664,"{""form"":""211"",""label"":null,""since"":""1.1.0"",""species"":211}",1
+735913,battle_format_form,"[""champions-reg-m-d"",""211""]",*,7667,"{""form"":""211"",""name"":""Qwilfish"",""species"":211}",1
+735914,battle_format_form,"[""champions-reg-m-d"",""212""]",*,7664,"{""form"":""212"",""label"":null,""since"":""1.0.2"",""species"":212}",1
+735915,battle_format_form,"[""champions-reg-m-d"",""212""]",*,7667,"{""form"":""212"",""name"":""Scizor"",""species"":212}",1
+735916,battle_format_form,"[""champions-reg-m-d"",""212-mega""]",*,7664,"{""form"":""212-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":212}",1
+735917,battle_format_form,"[""champions-reg-m-d"",""212-mega""]",*,7667,"{""form"":""212-mega"",""name"":""Mega Scizor"",""species"":212}",1
+735918,battle_format_form,"[""champions-reg-m-d"",""214""]",*,7664,"{""form"":""214"",""label"":null,""since"":""1.0.2"",""species"":214}",1
+735919,battle_format_form,"[""champions-reg-m-d"",""214""]",*,7667,"{""form"":""214"",""name"":""Heracross"",""species"":214}",1
+735920,battle_format_form,"[""champions-reg-m-d"",""214-mega""]",*,7664,"{""form"":""214-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":214}",1
+735921,battle_format_form,"[""champions-reg-m-d"",""214-mega""]",*,7667,"{""form"":""214-mega"",""name"":""Mega Heracross"",""species"":214}",1
+735922,battle_format_form,"[""champions-reg-m-d"",""227""]",*,7664,"{""form"":""227"",""label"":null,""since"":""1.0.2"",""species"":227}",1
+735923,battle_format_form,"[""champions-reg-m-d"",""227""]",*,7667,"{""form"":""227"",""name"":""Skarmory"",""species"":227}",1
+735924,battle_format_form,"[""champions-reg-m-d"",""227-mega""]",*,7664,"{""form"":""227-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":227}",1
+735925,battle_format_form,"[""champions-reg-m-d"",""227-mega""]",*,7667,"{""form"":""227-mega"",""name"":""Mega Skarmory"",""species"":227}",1
+735926,battle_format_form,"[""champions-reg-m-d"",""229""]",*,7664,"{""form"":""229"",""label"":null,""since"":""1.0.2"",""species"":229}",1
+735927,battle_format_form,"[""champions-reg-m-d"",""229""]",*,7667,"{""form"":""229"",""name"":""Houndoom"",""species"":229}",1
+735928,battle_format_form,"[""champions-reg-m-d"",""229-mega""]",*,7664,"{""form"":""229-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":229}",1
+735929,battle_format_form,"[""champions-reg-m-d"",""229-mega""]",*,7667,"{""form"":""229-mega"",""name"":""Mega Houndoom"",""species"":229}",1
+735930,battle_format_form,"[""champions-reg-m-d"",""24""]",*,7664,"{""form"":""24"",""label"":null,""since"":""1.0.2"",""species"":24}",1
+735931,battle_format_form,"[""champions-reg-m-d"",""24""]",*,7667,"{""form"":""24"",""name"":""Arbok"",""species"":24}",1
+735932,battle_format_form,"[""champions-reg-m-d"",""248""]",*,7664,"{""form"":""248"",""label"":null,""since"":""1.0.2"",""species"":248}",1
+735933,battle_format_form,"[""champions-reg-m-d"",""248""]",*,7667,"{""form"":""248"",""name"":""Tyranitar"",""species"":248}",1
+735934,battle_format_form,"[""champions-reg-m-d"",""248-mega""]",*,7664,"{""form"":""248-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":248}",1
+735935,battle_format_form,"[""champions-reg-m-d"",""248-mega""]",*,7667,"{""form"":""248-mega"",""name"":""Mega Tyranitar"",""species"":248}",1
+735936,battle_format_form,"[""champions-reg-m-d"",""25""]",*,7664,"{""form"":""25"",""label"":null,""since"":""1.0.2"",""species"":25}",1
+735937,battle_format_form,"[""champions-reg-m-d"",""25""]",*,7667,"{""form"":""25"",""name"":""Pikachu"",""species"":25}",1
+735938,battle_format_form,"[""champions-reg-m-d"",""254""]",*,7664,"{""form"":""254"",""label"":null,""since"":""1.1.0"",""species"":254}",1
+735939,battle_format_form,"[""champions-reg-m-d"",""254""]",*,7667,"{""form"":""254"",""name"":""Sceptile"",""species"":254}",1
+735940,battle_format_form,"[""champions-reg-m-d"",""254-mega""]",*,7664,"{""form"":""254-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":254}",1
+735941,battle_format_form,"[""champions-reg-m-d"",""254-mega""]",*,7667,"{""form"":""254-mega"",""name"":""Mega Sceptile"",""species"":254}",1
+735942,battle_format_form,"[""champions-reg-m-d"",""257""]",*,7664,"{""form"":""257"",""label"":null,""since"":""1.1.0"",""species"":257}",1
+735943,battle_format_form,"[""champions-reg-m-d"",""257""]",*,7667,"{""form"":""257"",""name"":""Blaziken"",""species"":257}",1
+735944,battle_format_form,"[""champions-reg-m-d"",""257-mega""]",*,7664,"{""form"":""257-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":257}",1
+735945,battle_format_form,"[""champions-reg-m-d"",""257-mega""]",*,7667,"{""form"":""257-mega"",""name"":""Mega Blaziken"",""species"":257}",1
+735946,battle_format_form,"[""champions-reg-m-d"",""26""]",*,7664,"{""form"":""26"",""label"":null,""since"":""1.0.2"",""species"":26}",1
+735947,battle_format_form,"[""champions-reg-m-d"",""26""]",*,7667,"{""form"":""26"",""name"":""Raichu"",""species"":26}",1
+735948,battle_format_form,"[""champions-reg-m-d"",""26-alola""]",*,7664,"{""form"":""26-alola"",""label"":""Alola"",""since"":""1.0.2"",""species"":26}",1
+735949,battle_format_form,"[""champions-reg-m-d"",""26-alola""]",*,7667,"{""form"":""26-alola"",""name"":""Raichu"",""species"":26}",1
+735950,battle_format_form,"[""champions-reg-m-d"",""26-mega-x""]",*,7664,"{""form"":""26-mega-x"",""label"":""Mega X"",""since"":""1.1.0"",""species"":26}",1
+735951,battle_format_form,"[""champions-reg-m-d"",""26-mega-x""]",*,7667,"{""form"":""26-mega-x"",""name"":""Mega Raichu X"",""species"":26}",1
+735952,battle_format_form,"[""champions-reg-m-d"",""26-mega-y""]",*,7664,"{""form"":""26-mega-y"",""label"":""Mega Y"",""since"":""1.1.0"",""species"":26}",1
+735953,battle_format_form,"[""champions-reg-m-d"",""26-mega-y""]",*,7667,"{""form"":""26-mega-y"",""name"":""Mega Raichu Y"",""species"":26}",1
+735954,battle_format_form,"[""champions-reg-m-d"",""260""]",*,7664,"{""form"":""260"",""label"":null,""since"":""1.1.0"",""species"":260}",1
+735955,battle_format_form,"[""champions-reg-m-d"",""260""]",*,7667,"{""form"":""260"",""name"":""Swampert"",""species"":260}",1
+735956,battle_format_form,"[""champions-reg-m-d"",""260-mega""]",*,7664,"{""form"":""260-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":260}",1
+735957,battle_format_form,"[""champions-reg-m-d"",""260-mega""]",*,7667,"{""form"":""260-mega"",""name"":""Mega Swampert"",""species"":260}",1
+735958,battle_format_form,"[""champions-reg-m-d"",""279""]",*,7664,"{""form"":""279"",""label"":null,""since"":""1.0.2"",""species"":279}",1
+735959,battle_format_form,"[""champions-reg-m-d"",""279""]",*,7667,"{""form"":""279"",""name"":""Pelipper"",""species"":279}",1
+735960,battle_format_form,"[""champions-reg-m-d"",""282""]",*,7664,"{""form"":""282"",""label"":null,""since"":""1.0.2"",""species"":282}",1
+735961,battle_format_form,"[""champions-reg-m-d"",""282""]",*,7667,"{""form"":""282"",""name"":""Gardevoir"",""species"":282}",1
+735962,battle_format_form,"[""champions-reg-m-d"",""282-mega""]",*,7664,"{""form"":""282-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":282}",1
+735963,battle_format_form,"[""champions-reg-m-d"",""282-mega""]",*,7667,"{""form"":""282-mega"",""name"":""Mega Gardevoir"",""species"":282}",1
+735964,battle_format_form,"[""champions-reg-m-d"",""3""]",*,7664,"{""form"":""3"",""label"":null,""since"":""1.0.2"",""species"":3}",1
+735965,battle_format_form,"[""champions-reg-m-d"",""3""]",*,7667,"{""form"":""3"",""name"":""Venusaur"",""species"":3}",1
+735966,battle_format_form,"[""champions-reg-m-d"",""3-mega""]",*,7664,"{""form"":""3-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":3}",1
+735967,battle_format_form,"[""champions-reg-m-d"",""3-mega""]",*,7667,"{""form"":""3-mega"",""name"":""Mega Venusaur"",""species"":3}",1
+735968,battle_format_form,"[""champions-reg-m-d"",""302""]",*,7664,"{""form"":""302"",""label"":null,""since"":""1.0.2"",""species"":302}",1
+735969,battle_format_form,"[""champions-reg-m-d"",""302""]",*,7667,"{""form"":""302"",""name"":""Sableye"",""species"":302}",1
+735970,battle_format_form,"[""champions-reg-m-d"",""302-mega""]",*,7664,"{""form"":""302-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":302}",1
+735971,battle_format_form,"[""champions-reg-m-d"",""302-mega""]",*,7667,"{""form"":""302-mega"",""name"":""Mega Sableye"",""species"":302}",1
+735972,battle_format_form,"[""champions-reg-m-d"",""303""]",*,7664,"{""form"":""303"",""label"":null,""since"":""1.1.0"",""species"":303}",1
+735973,battle_format_form,"[""champions-reg-m-d"",""303""]",*,7667,"{""form"":""303"",""name"":""Mawile"",""species"":303}",1
+735974,battle_format_form,"[""champions-reg-m-d"",""303-mega""]",*,7664,"{""form"":""303-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":303}",1
+735975,battle_format_form,"[""champions-reg-m-d"",""303-mega""]",*,7667,"{""form"":""303-mega"",""name"":""Mega Mawile"",""species"":303}",1
+735976,battle_format_form,"[""champions-reg-m-d"",""306""]",*,7664,"{""form"":""306"",""label"":null,""since"":""1.0.2"",""species"":306}",1
+735977,battle_format_form,"[""champions-reg-m-d"",""306""]",*,7667,"{""form"":""306"",""name"":""Aggron"",""species"":306}",1
+735978,battle_format_form,"[""champions-reg-m-d"",""306-mega""]",*,7664,"{""form"":""306-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":306}",1
+735979,battle_format_form,"[""champions-reg-m-d"",""306-mega""]",*,7667,"{""form"":""306-mega"",""name"":""Mega Aggron"",""species"":306}",1
+735980,battle_format_form,"[""champions-reg-m-d"",""308""]",*,7664,"{""form"":""308"",""label"":null,""since"":""1.0.2"",""species"":308}",1
+735981,battle_format_form,"[""champions-reg-m-d"",""308""]",*,7667,"{""form"":""308"",""name"":""Medicham"",""species"":308}",1
+735982,battle_format_form,"[""champions-reg-m-d"",""308-mega""]",*,7664,"{""form"":""308-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":308}",1
+735983,battle_format_form,"[""champions-reg-m-d"",""308-mega""]",*,7667,"{""form"":""308-mega"",""name"":""Mega Medicham"",""species"":308}",1
+735984,battle_format_form,"[""champions-reg-m-d"",""310""]",*,7664,"{""form"":""310"",""label"":null,""since"":""1.0.2"",""species"":310}",1
+735985,battle_format_form,"[""champions-reg-m-d"",""310""]",*,7667,"{""form"":""310"",""name"":""Manectric"",""species"":310}",1
+735986,battle_format_form,"[""champions-reg-m-d"",""310-mega""]",*,7664,"{""form"":""310-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":310}",1
+735987,battle_format_form,"[""champions-reg-m-d"",""310-mega""]",*,7667,"{""form"":""310-mega"",""name"":""Mega Manectric"",""species"":310}",1
+735988,battle_format_form,"[""champions-reg-m-d"",""317""]",*,7664,"{""form"":""317"",""label"":null,""since"":""1.2.0"",""species"":317}",1
+735989,battle_format_form,"[""champions-reg-m-d"",""317""]",*,7667,"{""form"":""317"",""name"":""Swalot"",""species"":317}",1
+735990,battle_format_form,"[""champions-reg-m-d"",""319""]",*,7664,"{""form"":""319"",""label"":null,""since"":""1.0.2"",""species"":319}",1
+735991,battle_format_form,"[""champions-reg-m-d"",""319""]",*,7667,"{""form"":""319"",""name"":""Sharpedo"",""species"":319}",1
+735992,battle_format_form,"[""champions-reg-m-d"",""319-mega""]",*,7664,"{""form"":""319-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":319}",1
+735993,battle_format_form,"[""champions-reg-m-d"",""319-mega""]",*,7667,"{""form"":""319-mega"",""name"":""Mega Sharpedo"",""species"":319}",1
+735994,battle_format_form,"[""champions-reg-m-d"",""323""]",*,7664,"{""form"":""323"",""label"":null,""since"":""1.0.2"",""species"":323}",1
+735995,battle_format_form,"[""champions-reg-m-d"",""323""]",*,7667,"{""form"":""323"",""name"":""Camerupt"",""species"":323}",1
+735996,battle_format_form,"[""champions-reg-m-d"",""323-mega""]",*,7664,"{""form"":""323-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":323}",1
+735997,battle_format_form,"[""champions-reg-m-d"",""323-mega""]",*,7667,"{""form"":""323-mega"",""name"":""Mega Camerupt"",""species"":323}",1
+735998,battle_format_form,"[""champions-reg-m-d"",""324""]",*,7664,"{""form"":""324"",""label"":null,""since"":""1.0.2"",""species"":324}",1
+735999,battle_format_form,"[""champions-reg-m-d"",""324""]",*,7667,"{""form"":""324"",""name"":""Torkoal"",""species"":324}",1
+736000,battle_format_form,"[""champions-reg-m-d"",""326""]",*,7664,"{""form"":""326"",""label"":null,""since"":""1.3.0"",""species"":326}",1
+736001,battle_format_form,"[""champions-reg-m-d"",""326""]",*,7667,"{""form"":""326"",""name"":""Grumpig"",""species"":326}",1
+736002,battle_format_form,"[""champions-reg-m-d"",""330""]",*,7664,"{""form"":""330"",""label"":null,""since"":""1.3.0"",""species"":330}",1
+736003,battle_format_form,"[""champions-reg-m-d"",""330""]",*,7667,"{""form"":""330"",""name"":""Flygon"",""species"":330}",1
+736004,battle_format_form,"[""champions-reg-m-d"",""334""]",*,7664,"{""form"":""334"",""label"":null,""since"":""1.0.2"",""species"":334}",1
+736005,battle_format_form,"[""champions-reg-m-d"",""334""]",*,7667,"{""form"":""334"",""name"":""Altaria"",""species"":334}",1
+736006,battle_format_form,"[""champions-reg-m-d"",""334-mega""]",*,7664,"{""form"":""334-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":334}",1
+736007,battle_format_form,"[""champions-reg-m-d"",""334-mega""]",*,7667,"{""form"":""334-mega"",""name"":""Mega Altaria"",""species"":334}",1
+736008,battle_format_form,"[""champions-reg-m-d"",""335""]",*,7664,"{""form"":""335"",""label"":null,""since"":""1.3.0"",""species"":335}",1
+736009,battle_format_form,"[""champions-reg-m-d"",""335""]",*,7667,"{""form"":""335"",""name"":""Zangoose"",""species"":335}",1
+736010,battle_format_form,"[""champions-reg-m-d"",""336""]",*,7664,"{""form"":""336"",""label"":null,""since"":""1.3.0"",""species"":336}",1
+736011,battle_format_form,"[""champions-reg-m-d"",""336""]",*,7667,"{""form"":""336"",""name"":""Seviper"",""species"":336}",1
+736012,battle_format_form,"[""champions-reg-m-d"",""350""]",*,7664,"{""form"":""350"",""label"":null,""since"":""1.0.2"",""species"":350}",1
+736013,battle_format_form,"[""champions-reg-m-d"",""350""]",*,7667,"{""form"":""350"",""name"":""Milotic"",""species"":350}",1
+736014,battle_format_form,"[""champions-reg-m-d"",""351""]",*,7664,"{""form"":""351"",""label"":null,""since"":""1.0.2"",""species"":351}",1
+736015,battle_format_form,"[""champions-reg-m-d"",""351""]",*,7667,"{""form"":""351"",""name"":""Castform"",""species"":351}",1
+736016,battle_format_form,"[""champions-reg-m-d"",""351-rainy""]",*,7664,"{""form"":""351-rainy"",""label"":""Rainy"",""since"":""1.0.2"",""species"":351}",1
+736017,battle_format_form,"[""champions-reg-m-d"",""351-snowy""]",*,7664,"{""form"":""351-snowy"",""label"":""Snowy"",""since"":""1.0.2"",""species"":351}",1
+736018,battle_format_form,"[""champions-reg-m-d"",""351-sunny""]",*,7664,"{""form"":""351-sunny"",""label"":""Sunny"",""since"":""1.0.2"",""species"":351}",1
+736019,battle_format_form,"[""champions-reg-m-d"",""352""]",*,7664,"{""form"":""352"",""label"":null,""since"":""1.3.0"",""species"":352}",1
+736020,battle_format_form,"[""champions-reg-m-d"",""352""]",*,7667,"{""form"":""352"",""name"":""Kecleon"",""species"":352}",1
+736021,battle_format_form,"[""champions-reg-m-d"",""354""]",*,7664,"{""form"":""354"",""label"":null,""since"":""1.0.2"",""species"":354}",1
+736022,battle_format_form,"[""champions-reg-m-d"",""354""]",*,7667,"{""form"":""354"",""name"":""Banette"",""species"":354}",1
+736023,battle_format_form,"[""champions-reg-m-d"",""354-mega""]",*,7664,"{""form"":""354-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":354}",1
+736024,battle_format_form,"[""champions-reg-m-d"",""354-mega""]",*,7667,"{""form"":""354-mega"",""name"":""Mega Banette"",""species"":354}",1
+736025,battle_format_form,"[""champions-reg-m-d"",""358""]",*,7664,"{""form"":""358"",""label"":null,""since"":""1.0.2"",""species"":358}",1
+736026,battle_format_form,"[""champions-reg-m-d"",""358""]",*,7667,"{""form"":""358"",""name"":""Chimecho"",""species"":358}",1
+736027,battle_format_form,"[""champions-reg-m-d"",""358-mega""]",*,7664,"{""form"":""358-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":358}",1
+736028,battle_format_form,"[""champions-reg-m-d"",""358-mega""]",*,7667,"{""form"":""358-mega"",""name"":""Mega Chimecho"",""species"":358}",1
+736029,battle_format_form,"[""champions-reg-m-d"",""359""]",*,7664,"{""form"":""359"",""label"":null,""since"":""1.0.2"",""species"":359}",1
+736030,battle_format_form,"[""champions-reg-m-d"",""359""]",*,7667,"{""form"":""359"",""name"":""Absol"",""species"":359}",1
+736031,battle_format_form,"[""champions-reg-m-d"",""359-mega""]",*,7664,"{""form"":""359-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":359}",1
+736032,battle_format_form,"[""champions-reg-m-d"",""359-mega""]",*,7667,"{""form"":""359-mega"",""name"":""Mega Absol"",""species"":359}",1
+736033,battle_format_form,"[""champions-reg-m-d"",""359-mega-z""]",*,7664,"{""form"":""359-mega-z"",""label"":""Mega Z"",""since"":""1.2.0"",""species"":359}",1
+736034,battle_format_form,"[""champions-reg-m-d"",""359-mega-z""]",*,7667,"{""form"":""359-mega-z"",""name"":""Mega Absol Z"",""species"":359}",1
+736035,battle_format_form,"[""champions-reg-m-d"",""36""]",*,7664,"{""form"":""36"",""label"":null,""since"":""1.0.2"",""species"":36}",1
+736036,battle_format_form,"[""champions-reg-m-d"",""36""]",*,7667,"{""form"":""36"",""name"":""Clefable"",""species"":36}",1
+736037,battle_format_form,"[""champions-reg-m-d"",""36-mega""]",*,7664,"{""form"":""36-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":36}",1
+736038,battle_format_form,"[""champions-reg-m-d"",""36-mega""]",*,7667,"{""form"":""36-mega"",""name"":""Mega Clefable"",""species"":36}",1
+736039,battle_format_form,"[""champions-reg-m-d"",""362""]",*,7664,"{""form"":""362"",""label"":null,""since"":""1.0.2"",""species"":362}",1
+736040,battle_format_form,"[""champions-reg-m-d"",""362""]",*,7667,"{""form"":""362"",""name"":""Glalie"",""species"":362}",1
+736041,battle_format_form,"[""champions-reg-m-d"",""362-mega""]",*,7664,"{""form"":""362-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":362}",1
+736042,battle_format_form,"[""champions-reg-m-d"",""362-mega""]",*,7667,"{""form"":""362-mega"",""name"":""Mega Glalie"",""species"":362}",1
+736043,battle_format_form,"[""champions-reg-m-d"",""373""]",*,7664,"{""form"":""373"",""label"":null,""since"":""1.2.0"",""species"":373}",1
+736044,battle_format_form,"[""champions-reg-m-d"",""373""]",*,7667,"{""form"":""373"",""name"":""Salamence"",""species"":373}",1
+736045,battle_format_form,"[""champions-reg-m-d"",""373-mega""]",*,7664,"{""form"":""373-mega"",""label"":""Mega"",""since"":""1.2.0"",""species"":373}",1
+736046,battle_format_form,"[""champions-reg-m-d"",""373-mega""]",*,7667,"{""form"":""373-mega"",""name"":""Mega Salamence"",""species"":373}",1
+736047,battle_format_form,"[""champions-reg-m-d"",""376""]",*,7664,"{""form"":""376"",""label"":null,""since"":""1.1.0"",""species"":376}",1
+736048,battle_format_form,"[""champions-reg-m-d"",""376""]",*,7667,"{""form"":""376"",""name"":""Metagross"",""species"":376}",1
+736049,battle_format_form,"[""champions-reg-m-d"",""376-mega""]",*,7664,"{""form"":""376-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":376}",1
+736050,battle_format_form,"[""champions-reg-m-d"",""376-mega""]",*,7667,"{""form"":""376-mega"",""name"":""Mega Metagross"",""species"":376}",1
+736051,battle_format_form,"[""champions-reg-m-d"",""377""]",*,7664,"{""form"":""377"",""label"":null,""since"":""1.3.0"",""species"":377}",1
+736052,battle_format_form,"[""champions-reg-m-d"",""377""]",*,7667,"{""form"":""377"",""name"":""Regirock"",""species"":377}",1
+736053,battle_format_form,"[""champions-reg-m-d"",""378""]",*,7664,"{""form"":""378"",""label"":null,""since"":""1.3.0"",""species"":378}",1
+736054,battle_format_form,"[""champions-reg-m-d"",""378""]",*,7667,"{""form"":""378"",""name"":""Regice"",""species"":378}",1
+736055,battle_format_form,"[""champions-reg-m-d"",""379""]",*,7664,"{""form"":""379"",""label"":null,""since"":""1.3.0"",""species"":379}",1
+736056,battle_format_form,"[""champions-reg-m-d"",""379""]",*,7667,"{""form"":""379"",""name"":""Registeel"",""species"":379}",1
+736057,battle_format_form,"[""champions-reg-m-d"",""38""]",*,7664,"{""form"":""38"",""label"":null,""since"":""1.0.2"",""species"":38}",1
+736058,battle_format_form,"[""champions-reg-m-d"",""38""]",*,7667,"{""form"":""38"",""name"":""Ninetales"",""species"":38}",1
+736059,battle_format_form,"[""champions-reg-m-d"",""38-alola""]",*,7664,"{""form"":""38-alola"",""label"":""Alola"",""since"":""1.0.2"",""species"":38}",1
+736060,battle_format_form,"[""champions-reg-m-d"",""38-alola""]",*,7667,"{""form"":""38-alola"",""name"":""Ninetales"",""species"":38}",1
+736061,battle_format_form,"[""champions-reg-m-d"",""380""]",*,7664,"{""form"":""380"",""label"":null,""since"":""1.3.0"",""species"":380}",1
+736062,battle_format_form,"[""champions-reg-m-d"",""380""]",*,7667,"{""form"":""380"",""name"":""Latias"",""species"":380}",1
+736063,battle_format_form,"[""champions-reg-m-d"",""380-mega""]",*,7664,"{""form"":""380-mega"",""label"":""Mega"",""since"":""1.3.0"",""species"":380}",1
+736064,battle_format_form,"[""champions-reg-m-d"",""380-mega""]",*,7667,"{""form"":""380-mega"",""name"":""Mega Latias"",""species"":380}",1
+736065,battle_format_form,"[""champions-reg-m-d"",""381""]",*,7664,"{""form"":""381"",""label"":null,""since"":""1.3.0"",""species"":381}",1
+736066,battle_format_form,"[""champions-reg-m-d"",""381""]",*,7667,"{""form"":""381"",""name"":""Latios"",""species"":381}",1
+736067,battle_format_form,"[""champions-reg-m-d"",""381-mega""]",*,7664,"{""form"":""381-mega"",""label"":""Mega"",""since"":""1.3.0"",""species"":381}",1
+736068,battle_format_form,"[""champions-reg-m-d"",""381-mega""]",*,7667,"{""form"":""381-mega"",""name"":""Mega Latios"",""species"":381}",1
+736069,battle_format_form,"[""champions-reg-m-d"",""389""]",*,7664,"{""form"":""389"",""label"":null,""since"":""1.0.2"",""species"":389}",1
+736070,battle_format_form,"[""champions-reg-m-d"",""389""]",*,7667,"{""form"":""389"",""name"":""Torterra"",""species"":389}",1
+736071,battle_format_form,"[""champions-reg-m-d"",""392""]",*,7664,"{""form"":""392"",""label"":null,""since"":""1.0.2"",""species"":392}",1
+736072,battle_format_form,"[""champions-reg-m-d"",""392""]",*,7667,"{""form"":""392"",""name"":""Infernape"",""species"":392}",1
+736073,battle_format_form,"[""champions-reg-m-d"",""395""]",*,7664,"{""form"":""395"",""label"":null,""since"":""1.0.2"",""species"":395}",1
+736074,battle_format_form,"[""champions-reg-m-d"",""395""]",*,7667,"{""form"":""395"",""name"":""Empoleon"",""species"":395}",1
+736075,battle_format_form,"[""champions-reg-m-d"",""398""]",*,7664,"{""form"":""398"",""label"":null,""since"":""1.1.0"",""species"":398}",1
+736076,battle_format_form,"[""champions-reg-m-d"",""398""]",*,7667,"{""form"":""398"",""name"":""Staraptor"",""species"":398}",1
+736077,battle_format_form,"[""champions-reg-m-d"",""398-mega""]",*,7664,"{""form"":""398-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":398}",1
+736078,battle_format_form,"[""champions-reg-m-d"",""398-mega""]",*,7667,"{""form"":""398-mega"",""name"":""Mega Staraptor"",""species"":398}",1
+736079,battle_format_form,"[""champions-reg-m-d"",""40""]",*,7664,"{""form"":""40"",""label"":null,""since"":""1.2.0"",""species"":40}",1
+736080,battle_format_form,"[""champions-reg-m-d"",""40""]",*,7667,"{""form"":""40"",""name"":""Wigglytuff"",""species"":40}",1
+736081,battle_format_form,"[""champions-reg-m-d"",""405""]",*,7664,"{""form"":""405"",""label"":null,""since"":""1.0.2"",""species"":405}",1
+736082,battle_format_form,"[""champions-reg-m-d"",""405""]",*,7667,"{""form"":""405"",""name"":""Luxray"",""species"":405}",1
+736083,battle_format_form,"[""champions-reg-m-d"",""407""]",*,7664,"{""form"":""407"",""label"":null,""since"":""1.0.2"",""species"":407}",1
+736084,battle_format_form,"[""champions-reg-m-d"",""407""]",*,7667,"{""form"":""407"",""name"":""Roserade"",""species"":407}",1
+736085,battle_format_form,"[""champions-reg-m-d"",""409""]",*,7664,"{""form"":""409"",""label"":null,""since"":""1.0.2"",""species"":409}",1
+736086,battle_format_form,"[""champions-reg-m-d"",""409""]",*,7667,"{""form"":""409"",""name"":""Rampardos"",""species"":409}",1
+736087,battle_format_form,"[""champions-reg-m-d"",""411""]",*,7664,"{""form"":""411"",""label"":null,""since"":""1.0.2"",""species"":411}",1
+736088,battle_format_form,"[""champions-reg-m-d"",""411""]",*,7667,"{""form"":""411"",""name"":""Bastiodon"",""species"":411}",1
+736089,battle_format_form,"[""champions-reg-m-d"",""428""]",*,7664,"{""form"":""428"",""label"":null,""since"":""1.0.2"",""species"":428}",1
+736090,battle_format_form,"[""champions-reg-m-d"",""428""]",*,7667,"{""form"":""428"",""name"":""Lopunny"",""species"":428}",1
+736091,battle_format_form,"[""champions-reg-m-d"",""428-mega""]",*,7664,"{""form"":""428-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":428}",1
+736092,battle_format_form,"[""champions-reg-m-d"",""428-mega""]",*,7667,"{""form"":""428-mega"",""name"":""Mega Lopunny"",""species"":428}",1
+736093,battle_format_form,"[""champions-reg-m-d"",""442""]",*,7664,"{""form"":""442"",""label"":null,""since"":""1.0.2"",""species"":442}",1
+736094,battle_format_form,"[""champions-reg-m-d"",""442""]",*,7667,"{""form"":""442"",""name"":""Spiritomb"",""species"":442}",1
+736095,battle_format_form,"[""champions-reg-m-d"",""445""]",*,7664,"{""form"":""445"",""label"":null,""since"":""1.0.2"",""species"":445}",1
+736096,battle_format_form,"[""champions-reg-m-d"",""445""]",*,7667,"{""form"":""445"",""name"":""Garchomp"",""species"":445}",1
+736097,battle_format_form,"[""champions-reg-m-d"",""445-mega""]",*,7664,"{""form"":""445-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":445}",1
+736098,battle_format_form,"[""champions-reg-m-d"",""445-mega""]",*,7667,"{""form"":""445-mega"",""name"":""Mega Garchomp"",""species"":445}",1
+736099,battle_format_form,"[""champions-reg-m-d"",""445-mega-z""]",*,7664,"{""form"":""445-mega-z"",""label"":""Mega Z"",""since"":""1.2.0"",""species"":445}",1
+736100,battle_format_form,"[""champions-reg-m-d"",""445-mega-z""]",*,7667,"{""form"":""445-mega-z"",""name"":""Mega Garchomp Z"",""species"":445}",1
+736101,battle_format_form,"[""champions-reg-m-d"",""448""]",*,7664,"{""form"":""448"",""label"":null,""since"":""1.0.2"",""species"":448}",1
+736102,battle_format_form,"[""champions-reg-m-d"",""448""]",*,7667,"{""form"":""448"",""name"":""Lucario"",""species"":448}",1
+736103,battle_format_form,"[""champions-reg-m-d"",""448-mega""]",*,7664,"{""form"":""448-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":448}",1
+736104,battle_format_form,"[""champions-reg-m-d"",""448-mega""]",*,7667,"{""form"":""448-mega"",""name"":""Mega Lucario"",""species"":448}",1
+736105,battle_format_form,"[""champions-reg-m-d"",""448-mega-z""]",*,7664,"{""form"":""448-mega-z"",""label"":""Mega Z"",""since"":""1.2.0"",""species"":448}",1
+736106,battle_format_form,"[""champions-reg-m-d"",""448-mega-z""]",*,7667,"{""form"":""448-mega-z"",""name"":""Mega Lucario Z"",""species"":448}",1
+736107,battle_format_form,"[""champions-reg-m-d"",""45""]",*,7664,"{""form"":""45"",""label"":null,""since"":""1.1.0"",""species"":45}",1
+736108,battle_format_form,"[""champions-reg-m-d"",""45""]",*,7667,"{""form"":""45"",""name"":""Vileplume"",""species"":45}",1
+736109,battle_format_form,"[""champions-reg-m-d"",""450""]",*,7664,"{""form"":""450"",""label"":null,""since"":""1.0.2"",""species"":450}",1
+736110,battle_format_form,"[""champions-reg-m-d"",""450""]",*,7667,"{""form"":""450"",""name"":""Hippowdon"",""species"":450}",1
+736111,battle_format_form,"[""champions-reg-m-d"",""454""]",*,7664,"{""form"":""454"",""label"":null,""since"":""1.0.2"",""species"":454}",1
+736112,battle_format_form,"[""champions-reg-m-d"",""454""]",*,7667,"{""form"":""454"",""name"":""Toxicroak"",""species"":454}",1
+736113,battle_format_form,"[""champions-reg-m-d"",""460""]",*,7664,"{""form"":""460"",""label"":null,""since"":""1.0.2"",""species"":460}",1
+736114,battle_format_form,"[""champions-reg-m-d"",""460""]",*,7667,"{""form"":""460"",""name"":""Abomasnow"",""species"":460}",1
+736115,battle_format_form,"[""champions-reg-m-d"",""460-mega""]",*,7664,"{""form"":""460-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":460}",1
+736116,battle_format_form,"[""champions-reg-m-d"",""460-mega""]",*,7667,"{""form"":""460-mega"",""name"":""Mega Abomasnow"",""species"":460}",1
+736117,battle_format_form,"[""champions-reg-m-d"",""461""]",*,7664,"{""form"":""461"",""label"":null,""since"":""1.0.2"",""species"":461}",1
+736118,battle_format_form,"[""champions-reg-m-d"",""461""]",*,7667,"{""form"":""461"",""name"":""Weavile"",""species"":461}",1
+736119,battle_format_form,"[""champions-reg-m-d"",""464""]",*,7664,"{""form"":""464"",""label"":null,""since"":""1.0.2"",""species"":464}",1
+736120,battle_format_form,"[""champions-reg-m-d"",""464""]",*,7667,"{""form"":""464"",""name"":""Rhyperior"",""species"":464}",1
+736121,battle_format_form,"[""champions-reg-m-d"",""470""]",*,7664,"{""form"":""470"",""label"":null,""since"":""1.0.2"",""species"":470}",1
+736122,battle_format_form,"[""champions-reg-m-d"",""470""]",*,7667,"{""form"":""470"",""name"":""Leafeon"",""species"":470}",1
+736123,battle_format_form,"[""champions-reg-m-d"",""471""]",*,7664,"{""form"":""471"",""label"":null,""since"":""1.0.2"",""species"":471}",1
+736124,battle_format_form,"[""champions-reg-m-d"",""471""]",*,7667,"{""form"":""471"",""name"":""Glaceon"",""species"":471}",1
+736125,battle_format_form,"[""champions-reg-m-d"",""472""]",*,7664,"{""form"":""472"",""label"":null,""since"":""1.0.2"",""species"":472}",1
+736126,battle_format_form,"[""champions-reg-m-d"",""472""]",*,7667,"{""form"":""472"",""name"":""Gliscor"",""species"":472}",1
+736127,battle_format_form,"[""champions-reg-m-d"",""473""]",*,7664,"{""form"":""473"",""label"":null,""since"":""1.0.2"",""species"":473}",1
+736128,battle_format_form,"[""champions-reg-m-d"",""473""]",*,7667,"{""form"":""473"",""name"":""Mamoswine"",""species"":473}",1
+736129,battle_format_form,"[""champions-reg-m-d"",""474""]",*,7664,"{""form"":""474"",""label"":null,""since"":""1.3.0"",""species"":474}",1
+736130,battle_format_form,"[""champions-reg-m-d"",""474""]",*,7667,"{""form"":""474"",""name"":""Porygon-Z"",""species"":474}",1
+736131,battle_format_form,"[""champions-reg-m-d"",""475""]",*,7664,"{""form"":""475"",""label"":null,""since"":""1.0.2"",""species"":475}",1
+736132,battle_format_form,"[""champions-reg-m-d"",""475""]",*,7667,"{""form"":""475"",""name"":""Gallade"",""species"":475}",1
+736133,battle_format_form,"[""champions-reg-m-d"",""475-mega""]",*,7664,"{""form"":""475-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":475}",1
+736134,battle_format_form,"[""champions-reg-m-d"",""475-mega""]",*,7667,"{""form"":""475-mega"",""name"":""Mega Gallade"",""species"":475}",1
+736135,battle_format_form,"[""champions-reg-m-d"",""478""]",*,7664,"{""form"":""478"",""label"":null,""since"":""1.0.2"",""species"":478}",1
+736136,battle_format_form,"[""champions-reg-m-d"",""478""]",*,7667,"{""form"":""478"",""name"":""Froslass"",""species"":478}",1
+736137,battle_format_form,"[""champions-reg-m-d"",""478-mega""]",*,7664,"{""form"":""478-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":478}",1
+736138,battle_format_form,"[""champions-reg-m-d"",""478-mega""]",*,7667,"{""form"":""478-mega"",""name"":""Mega Froslass"",""species"":478}",1
+736139,battle_format_form,"[""champions-reg-m-d"",""479""]",*,7664,"{""form"":""479"",""label"":null,""since"":""1.0.2"",""species"":479}",1
+736140,battle_format_form,"[""champions-reg-m-d"",""479""]",*,7667,"{""form"":""479"",""name"":""Rotom"",""species"":479}",1
+736141,battle_format_form,"[""champions-reg-m-d"",""479-fan""]",*,7664,"{""form"":""479-fan"",""label"":""Fan"",""since"":""1.0.2"",""species"":479}",1
+736142,battle_format_form,"[""champions-reg-m-d"",""479-frost""]",*,7664,"{""form"":""479-frost"",""label"":""Frost"",""since"":""1.0.2"",""species"":479}",1
+736143,battle_format_form,"[""champions-reg-m-d"",""479-heat""]",*,7664,"{""form"":""479-heat"",""label"":""Heat"",""since"":""1.0.2"",""species"":479}",1
+736144,battle_format_form,"[""champions-reg-m-d"",""479-mow""]",*,7664,"{""form"":""479-mow"",""label"":""Mow"",""since"":""1.0.2"",""species"":479}",1
+736145,battle_format_form,"[""champions-reg-m-d"",""479-wash""]",*,7664,"{""form"":""479-wash"",""label"":""Wash"",""since"":""1.0.2"",""species"":479}",1
+736146,battle_format_form,"[""champions-reg-m-d"",""485""]",*,7664,"{""form"":""485"",""label"":null,""since"":""1.3.0"",""species"":485}",1
+736147,battle_format_form,"[""champions-reg-m-d"",""485""]",*,7667,"{""form"":""485"",""name"":""Heatran"",""species"":485}",1
+736148,battle_format_form,"[""champions-reg-m-d"",""485-mega""]",*,7664,"{""form"":""485-mega"",""label"":""Mega"",""since"":""1.3.0"",""species"":485}",1
+736149,battle_format_form,"[""champions-reg-m-d"",""485-mega""]",*,7667,"{""form"":""485-mega"",""name"":""Mega Heatran"",""species"":485}",1
+736150,battle_format_form,"[""champions-reg-m-d"",""486""]",*,7664,"{""form"":""486"",""label"":null,""since"":""1.3.0"",""species"":486}",1
+736151,battle_format_form,"[""champions-reg-m-d"",""486""]",*,7667,"{""form"":""486"",""name"":""Regigigas"",""species"":486}",1
+736152,battle_format_form,"[""champions-reg-m-d"",""497""]",*,7664,"{""form"":""497"",""label"":null,""since"":""1.0.2"",""species"":497}",1
+736153,battle_format_form,"[""champions-reg-m-d"",""497""]",*,7667,"{""form"":""497"",""name"":""Serperior"",""species"":497}",1
+736154,battle_format_form,"[""champions-reg-m-d"",""500""]",*,7664,"{""form"":""500"",""label"":null,""since"":""1.0.2"",""species"":500}",1
+736155,battle_format_form,"[""champions-reg-m-d"",""500""]",*,7667,"{""form"":""500"",""name"":""Emboar"",""species"":500}",1
+736156,battle_format_form,"[""champions-reg-m-d"",""500-mega""]",*,7664,"{""form"":""500-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":500}",1
+736157,battle_format_form,"[""champions-reg-m-d"",""500-mega""]",*,7667,"{""form"":""500-mega"",""name"":""Mega Emboar"",""species"":500}",1
+736158,battle_format_form,"[""champions-reg-m-d"",""503""]",*,7664,"{""form"":""503"",""label"":null,""since"":""1.0.2"",""species"":503}",1
+736159,battle_format_form,"[""champions-reg-m-d"",""503""]",*,7667,"{""form"":""503"",""name"":""Samurott"",""species"":503}",1
+736160,battle_format_form,"[""champions-reg-m-d"",""503-hisui""]",*,7664,"{""form"":""503-hisui"",""label"":""Hisui"",""since"":""1.0.2"",""species"":503}",1
+736161,battle_format_form,"[""champions-reg-m-d"",""503-hisui""]",*,7667,"{""form"":""503-hisui"",""name"":""Samurott"",""species"":503}",1
+736162,battle_format_form,"[""champions-reg-m-d"",""505""]",*,7664,"{""form"":""505"",""label"":null,""since"":""1.0.2"",""species"":505}",1
+736163,battle_format_form,"[""champions-reg-m-d"",""505""]",*,7667,"{""form"":""505"",""name"":""Watchog"",""species"":505}",1
+736164,battle_format_form,"[""champions-reg-m-d"",""510""]",*,7664,"{""form"":""510"",""label"":null,""since"":""1.0.2"",""species"":510}",1
+736165,battle_format_form,"[""champions-reg-m-d"",""510""]",*,7667,"{""form"":""510"",""name"":""Liepard"",""species"":510}",1
+736166,battle_format_form,"[""champions-reg-m-d"",""512""]",*,7664,"{""form"":""512"",""label"":null,""since"":""1.0.2"",""species"":512}",1
+736167,battle_format_form,"[""champions-reg-m-d"",""512""]",*,7667,"{""form"":""512"",""name"":""Simisage"",""species"":512}",1
+736168,battle_format_form,"[""champions-reg-m-d"",""514""]",*,7664,"{""form"":""514"",""label"":null,""since"":""1.0.2"",""species"":514}",1
+736169,battle_format_form,"[""champions-reg-m-d"",""514""]",*,7667,"{""form"":""514"",""name"":""Simisear"",""species"":514}",1
+736170,battle_format_form,"[""champions-reg-m-d"",""516""]",*,7664,"{""form"":""516"",""label"":null,""since"":""1.0.2"",""species"":516}",1
+736171,battle_format_form,"[""champions-reg-m-d"",""516""]",*,7667,"{""form"":""516"",""name"":""Simipour"",""species"":516}",1
+736172,battle_format_form,"[""champions-reg-m-d"",""518""]",*,7664,"{""form"":""518"",""label"":null,""since"":""1.1.0"",""species"":518}",1
+736173,battle_format_form,"[""champions-reg-m-d"",""518""]",*,7667,"{""form"":""518"",""name"":""Musharna"",""species"":518}",1
+736174,battle_format_form,"[""champions-reg-m-d"",""53""]",*,7664,"{""form"":""53"",""label"":null,""since"":""1.2.0"",""species"":53}",1
+736175,battle_format_form,"[""champions-reg-m-d"",""53""]",*,7667,"{""form"":""53"",""name"":""Persian"",""species"":53}",1
+736176,battle_format_form,"[""champions-reg-m-d"",""53-alola""]",*,7664,"{""form"":""53-alola"",""label"":""Alola"",""since"":""1.2.0"",""species"":53}",1
+736177,battle_format_form,"[""champions-reg-m-d"",""53-alola""]",*,7667,"{""form"":""53-alola"",""name"":""Persian"",""species"":53}",1
+736178,battle_format_form,"[""champions-reg-m-d"",""530""]",*,7664,"{""form"":""530"",""label"":null,""since"":""1.0.2"",""species"":530}",1
+736179,battle_format_form,"[""champions-reg-m-d"",""530""]",*,7667,"{""form"":""530"",""name"":""Excadrill"",""species"":530}",1
+736180,battle_format_form,"[""champions-reg-m-d"",""530-mega""]",*,7664,"{""form"":""530-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":530}",1
+736181,battle_format_form,"[""champions-reg-m-d"",""530-mega""]",*,7667,"{""form"":""530-mega"",""name"":""Mega Excadrill"",""species"":530}",1
+736182,battle_format_form,"[""champions-reg-m-d"",""531""]",*,7664,"{""form"":""531"",""label"":null,""since"":""1.0.2"",""species"":531}",1
+736183,battle_format_form,"[""champions-reg-m-d"",""531""]",*,7667,"{""form"":""531"",""name"":""Audino"",""species"":531}",1
+736184,battle_format_form,"[""champions-reg-m-d"",""531-mega""]",*,7664,"{""form"":""531-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":531}",1
+736185,battle_format_form,"[""champions-reg-m-d"",""531-mega""]",*,7667,"{""form"":""531-mega"",""name"":""Mega Audino"",""species"":531}",1
+736186,battle_format_form,"[""champions-reg-m-d"",""534""]",*,7664,"{""form"":""534"",""label"":null,""since"":""1.0.2"",""species"":534}",1
+736187,battle_format_form,"[""champions-reg-m-d"",""534""]",*,7667,"{""form"":""534"",""name"":""Conkeldurr"",""species"":534}",1
+736188,battle_format_form,"[""champions-reg-m-d"",""545""]",*,7664,"{""form"":""545"",""label"":null,""since"":""1.1.0"",""species"":545}",1
+736189,battle_format_form,"[""champions-reg-m-d"",""545""]",*,7667,"{""form"":""545"",""name"":""Scolipede"",""species"":545}",1
+736190,battle_format_form,"[""champions-reg-m-d"",""545-mega""]",*,7664,"{""form"":""545-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":545}",1
+736191,battle_format_form,"[""champions-reg-m-d"",""545-mega""]",*,7667,"{""form"":""545-mega"",""name"":""Mega Scolipede"",""species"":545}",1
+736192,battle_format_form,"[""champions-reg-m-d"",""547""]",*,7664,"{""form"":""547"",""label"":null,""since"":""1.0.2"",""species"":547}",1
+736193,battle_format_form,"[""champions-reg-m-d"",""547""]",*,7667,"{""form"":""547"",""name"":""Whimsicott"",""species"":547}",1
+736194,battle_format_form,"[""champions-reg-m-d"",""553""]",*,7664,"{""form"":""553"",""label"":null,""since"":""1.0.2"",""species"":553}",1
+736195,battle_format_form,"[""champions-reg-m-d"",""553""]",*,7667,"{""form"":""553"",""name"":""Krookodile"",""species"":553}",1
+736196,battle_format_form,"[""champions-reg-m-d"",""560""]",*,7664,"{""form"":""560"",""label"":null,""since"":""1.1.0"",""species"":560}",1
+736197,battle_format_form,"[""champions-reg-m-d"",""560""]",*,7667,"{""form"":""560"",""name"":""Scrafty"",""species"":560}",1
+736198,battle_format_form,"[""champions-reg-m-d"",""560-mega""]",*,7664,"{""form"":""560-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":560}",1
+736199,battle_format_form,"[""champions-reg-m-d"",""560-mega""]",*,7667,"{""form"":""560-mega"",""name"":""Mega Scrafty"",""species"":560}",1
+736200,battle_format_form,"[""champions-reg-m-d"",""563""]",*,7664,"{""form"":""563"",""label"":null,""since"":""1.0.2"",""species"":563}",1
+736201,battle_format_form,"[""champions-reg-m-d"",""563""]",*,7667,"{""form"":""563"",""name"":""Cofagrigus"",""species"":563}",1
+736202,battle_format_form,"[""champions-reg-m-d"",""569""]",*,7664,"{""form"":""569"",""label"":null,""since"":""1.0.2"",""species"":569}",1
+736203,battle_format_form,"[""champions-reg-m-d"",""569""]",*,7667,"{""form"":""569"",""name"":""Garbodor"",""species"":569}",1
+736204,battle_format_form,"[""champions-reg-m-d"",""571""]",*,7664,"{""form"":""571"",""label"":null,""since"":""1.0.2"",""species"":571}",1
+736205,battle_format_form,"[""champions-reg-m-d"",""571""]",*,7667,"{""form"":""571"",""name"":""Zoroark"",""species"":571}",1
+736206,battle_format_form,"[""champions-reg-m-d"",""571-hisui""]",*,7664,"{""form"":""571-hisui"",""label"":""Hisui"",""since"":""1.0.2"",""species"":571}",1
+736207,battle_format_form,"[""champions-reg-m-d"",""571-hisui""]",*,7667,"{""form"":""571-hisui"",""name"":""Zoroark"",""species"":571}",1
+736208,battle_format_form,"[""champions-reg-m-d"",""579""]",*,7664,"{""form"":""579"",""label"":null,""since"":""1.0.2"",""species"":579}",1
+736209,battle_format_form,"[""champions-reg-m-d"",""579""]",*,7667,"{""form"":""579"",""name"":""Reuniclus"",""species"":579}",1
+736210,battle_format_form,"[""champions-reg-m-d"",""584""]",*,7664,"{""form"":""584"",""label"":null,""since"":""1.0.2"",""species"":584}",1
+736211,battle_format_form,"[""champions-reg-m-d"",""584""]",*,7667,"{""form"":""584"",""name"":""Vanilluxe"",""species"":584}",1
+736212,battle_format_form,"[""champions-reg-m-d"",""587""]",*,7664,"{""form"":""587"",""label"":null,""since"":""1.0.2"",""species"":587}",1
+736213,battle_format_form,"[""champions-reg-m-d"",""587""]",*,7667,"{""form"":""587"",""name"":""Emolga"",""species"":587}",1
+736214,battle_format_form,"[""champions-reg-m-d"",""59""]",*,7664,"{""form"":""59"",""label"":null,""since"":""1.0.2"",""species"":59}",1
+736215,battle_format_form,"[""champions-reg-m-d"",""59""]",*,7667,"{""form"":""59"",""name"":""Arcanine"",""species"":59}",1
+736216,battle_format_form,"[""champions-reg-m-d"",""59-hisui""]",*,7664,"{""form"":""59-hisui"",""label"":""Hisui"",""since"":""1.0.2"",""species"":59}",1
+736217,battle_format_form,"[""champions-reg-m-d"",""59-hisui""]",*,7667,"{""form"":""59-hisui"",""name"":""Arcanine"",""species"":59}",1
+736218,battle_format_form,"[""champions-reg-m-d"",""6""]",*,7664,"{""form"":""6"",""label"":null,""since"":""1.0.2"",""species"":6}",1
+736219,battle_format_form,"[""champions-reg-m-d"",""6""]",*,7667,"{""form"":""6"",""name"":""Charizard"",""species"":6}",1
+736220,battle_format_form,"[""champions-reg-m-d"",""6-mega-x""]",*,7664,"{""form"":""6-mega-x"",""label"":""Mega X"",""since"":""1.0.2"",""species"":6}",1
+736221,battle_format_form,"[""champions-reg-m-d"",""6-mega-x""]",*,7667,"{""form"":""6-mega-x"",""name"":""Mega Charizard X"",""species"":6}",1
+736222,battle_format_form,"[""champions-reg-m-d"",""6-mega-y""]",*,7664,"{""form"":""6-mega-y"",""label"":""Mega Y"",""since"":""1.0.2"",""species"":6}",1
+736223,battle_format_form,"[""champions-reg-m-d"",""6-mega-y""]",*,7667,"{""form"":""6-mega-y"",""name"":""Mega Charizard Y"",""species"":6}",1
+736224,battle_format_form,"[""champions-reg-m-d"",""604""]",*,7664,"{""form"":""604"",""label"":null,""since"":""1.1.0"",""species"":604}",1
+736225,battle_format_form,"[""champions-reg-m-d"",""604""]",*,7667,"{""form"":""604"",""name"":""Eelektross"",""species"":604}",1
+736226,battle_format_form,"[""champions-reg-m-d"",""604-mega""]",*,7664,"{""form"":""604-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":604}",1
+736227,battle_format_form,"[""champions-reg-m-d"",""604-mega""]",*,7667,"{""form"":""604-mega"",""name"":""Mega Eelektross"",""species"":604}",1
+736228,battle_format_form,"[""champions-reg-m-d"",""609""]",*,7664,"{""form"":""609"",""label"":null,""since"":""1.0.2"",""species"":609}",1
+736229,battle_format_form,"[""champions-reg-m-d"",""609""]",*,7667,"{""form"":""609"",""name"":""Chandelure"",""species"":609}",1
+736230,battle_format_form,"[""champions-reg-m-d"",""609-mega""]",*,7664,"{""form"":""609-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":609}",1
+736231,battle_format_form,"[""champions-reg-m-d"",""609-mega""]",*,7667,"{""form"":""609-mega"",""name"":""Mega Chandelure"",""species"":609}",1
+736232,battle_format_form,"[""champions-reg-m-d"",""614""]",*,7664,"{""form"":""614"",""label"":null,""since"":""1.0.2"",""species"":614}",1
+736233,battle_format_form,"[""champions-reg-m-d"",""614""]",*,7667,"{""form"":""614"",""name"":""Beartic"",""species"":614}",1
+736234,battle_format_form,"[""champions-reg-m-d"",""615""]",*,7664,"{""form"":""615"",""label"":null,""since"":""1.3.0"",""species"":615}",1
+736235,battle_format_form,"[""champions-reg-m-d"",""615""]",*,7667,"{""form"":""615"",""name"":""Cryogonal"",""species"":615}",1
+736236,battle_format_form,"[""champions-reg-m-d"",""618""]",*,7664,"{""form"":""618"",""label"":null,""since"":""1.0.2"",""species"":618}",1
+736237,battle_format_form,"[""champions-reg-m-d"",""618""]",*,7667,"{""form"":""618"",""name"":""Stunfisk"",""species"":618}",1
+736238,battle_format_form,"[""champions-reg-m-d"",""618-galar""]",*,7664,"{""form"":""618-galar"",""label"":""Galar"",""since"":""1.0.2"",""species"":618}",1
+736239,battle_format_form,"[""champions-reg-m-d"",""618-galar""]",*,7667,"{""form"":""618-galar"",""name"":""Stunfisk"",""species"":618}",1
+736240,battle_format_form,"[""champions-reg-m-d"",""623""]",*,7664,"{""form"":""623"",""label"":null,""since"":""1.0.2"",""species"":623}",1
+736241,battle_format_form,"[""champions-reg-m-d"",""623""]",*,7667,"{""form"":""623"",""name"":""Golurk"",""species"":623}",1
+736242,battle_format_form,"[""champions-reg-m-d"",""623-mega""]",*,7664,"{""form"":""623-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":623}",1
+736243,battle_format_form,"[""champions-reg-m-d"",""623-mega""]",*,7667,"{""form"":""623-mega"",""name"":""Mega Golurk"",""species"":623}",1
+736244,battle_format_form,"[""champions-reg-m-d"",""635""]",*,7664,"{""form"":""635"",""label"":null,""since"":""1.0.2"",""species"":635}",1
+736245,battle_format_form,"[""champions-reg-m-d"",""635""]",*,7667,"{""form"":""635"",""name"":""Hydreigon"",""species"":635}",1
+736246,battle_format_form,"[""champions-reg-m-d"",""637""]",*,7664,"{""form"":""637"",""label"":null,""since"":""1.0.2"",""species"":637}",1
+736247,battle_format_form,"[""champions-reg-m-d"",""637""]",*,7667,"{""form"":""637"",""name"":""Volcarona"",""species"":637}",1
+736248,battle_format_form,"[""champions-reg-m-d"",""638""]",*,7664,"{""form"":""638"",""label"":null,""since"":""1.3.0"",""species"":638}",1
+736249,battle_format_form,"[""champions-reg-m-d"",""638""]",*,7667,"{""form"":""638"",""name"":""Cobalion"",""species"":638}",1
+736250,battle_format_form,"[""champions-reg-m-d"",""639""]",*,7664,"{""form"":""639"",""label"":null,""since"":""1.3.0"",""species"":639}",1
+736251,battle_format_form,"[""champions-reg-m-d"",""639""]",*,7667,"{""form"":""639"",""name"":""Terrakion"",""species"":639}",1
+736252,battle_format_form,"[""champions-reg-m-d"",""640""]",*,7664,"{""form"":""640"",""label"":null,""since"":""1.3.0"",""species"":640}",1
+736253,battle_format_form,"[""champions-reg-m-d"",""640""]",*,7667,"{""form"":""640"",""name"":""Virizion"",""species"":640}",1
+736254,battle_format_form,"[""champions-reg-m-d"",""65""]",*,7664,"{""form"":""65"",""label"":null,""since"":""1.0.2"",""species"":65}",1
+736255,battle_format_form,"[""champions-reg-m-d"",""65""]",*,7667,"{""form"":""65"",""name"":""Alakazam"",""species"":65}",1
+736256,battle_format_form,"[""champions-reg-m-d"",""65-mega""]",*,7664,"{""form"":""65-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":65}",1
+736257,battle_format_form,"[""champions-reg-m-d"",""65-mega""]",*,7667,"{""form"":""65-mega"",""name"":""Mega Alakazam"",""species"":65}",1
+736258,battle_format_form,"[""champions-reg-m-d"",""652""]",*,7664,"{""form"":""652"",""label"":null,""since"":""1.0.2"",""species"":652}",1
+736259,battle_format_form,"[""champions-reg-m-d"",""652""]",*,7667,"{""form"":""652"",""name"":""Chesnaught"",""species"":652}",1
+736260,battle_format_form,"[""champions-reg-m-d"",""652-mega""]",*,7664,"{""form"":""652-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":652}",1
+736261,battle_format_form,"[""champions-reg-m-d"",""652-mega""]",*,7667,"{""form"":""652-mega"",""name"":""Mega Chesnaught"",""species"":652}",1
+736262,battle_format_form,"[""champions-reg-m-d"",""655""]",*,7664,"{""form"":""655"",""label"":null,""since"":""1.0.2"",""species"":655}",1
+736263,battle_format_form,"[""champions-reg-m-d"",""655""]",*,7667,"{""form"":""655"",""name"":""Delphox"",""species"":655}",1
+736264,battle_format_form,"[""champions-reg-m-d"",""655-mega""]",*,7664,"{""form"":""655-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":655}",1
+736265,battle_format_form,"[""champions-reg-m-d"",""655-mega""]",*,7667,"{""form"":""655-mega"",""name"":""Mega Delphox"",""species"":655}",1
+736266,battle_format_form,"[""champions-reg-m-d"",""658""]",*,7664,"{""form"":""658"",""label"":null,""since"":null,""species"":658}",1
+736267,battle_format_form,"[""champions-reg-m-d"",""658""]",*,7667,"{""form"":""658"",""name"":""Greninja"",""species"":658}",1
+736268,battle_format_form,"[""champions-reg-m-d"",""658-battle-bond""]",*,7664,"{""form"":""658-battle-bond"",""label"":""Battle Bond"",""since"":""1.3.0"",""species"":658}",1
+736269,battle_format_form,"[""champions-reg-m-d"",""658-mega""]",*,7664,"{""form"":""658-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":658}",1
+736270,battle_format_form,"[""champions-reg-m-d"",""658-mega""]",*,7667,"{""form"":""658-mega"",""name"":""Mega Greninja"",""species"":658}",1
+736271,battle_format_form,"[""champions-reg-m-d"",""660""]",*,7664,"{""form"":""660"",""label"":null,""since"":""1.0.2"",""species"":660}",1
+736272,battle_format_form,"[""champions-reg-m-d"",""660""]",*,7667,"{""form"":""660"",""name"":""Diggersby"",""species"":660}",1
+736273,battle_format_form,"[""champions-reg-m-d"",""663""]",*,7664,"{""form"":""663"",""label"":null,""since"":""1.0.2"",""species"":663}",1
+736274,battle_format_form,"[""champions-reg-m-d"",""663""]",*,7667,"{""form"":""663"",""name"":""Talonflame"",""species"":663}",1
+736275,battle_format_form,"[""champions-reg-m-d"",""666""]",*,7664,"{""form"":""666"",""label"":""Meadow Pattern"",""since"":""1.0.2"",""species"":666}",1
+736276,battle_format_form,"[""champions-reg-m-d"",""666""]",*,7667,"{""form"":""666"",""name"":""Vivillon"",""species"":666}",1
+736277,battle_format_form,"[""champions-reg-m-d"",""666-archipelago""]",*,7664,"{""form"":""666-archipelago"",""label"":""Archipelago"",""since"":""1.0.2"",""species"":666}",1
+736278,battle_format_form,"[""champions-reg-m-d"",""666-continental""]",*,7664,"{""form"":""666-continental"",""label"":""Continental"",""since"":""1.0.2"",""species"":666}",1
+736279,battle_format_form,"[""champions-reg-m-d"",""666-elegant""]",*,7664,"{""form"":""666-elegant"",""label"":""Elegant"",""since"":""1.0.2"",""species"":666}",1
+736280,battle_format_form,"[""champions-reg-m-d"",""666-fancy""]",*,7664,"{""form"":""666-fancy"",""label"":""Fancy"",""since"":""1.0.2"",""species"":666}",1
+736281,battle_format_form,"[""champions-reg-m-d"",""666-garden""]",*,7664,"{""form"":""666-garden"",""label"":""Garden"",""since"":""1.0.2"",""species"":666}",1
+736282,battle_format_form,"[""champions-reg-m-d"",""666-high-plains""]",*,7664,"{""form"":""666-high-plains"",""label"":""High Plains"",""since"":""1.0.2"",""species"":666}",1
+736283,battle_format_form,"[""champions-reg-m-d"",""666-icy-snow""]",*,7664,"{""form"":""666-icy-snow"",""label"":""Icy Snow"",""since"":""1.0.2"",""species"":666}",1
+736284,battle_format_form,"[""champions-reg-m-d"",""666-jungle""]",*,7664,"{""form"":""666-jungle"",""label"":""Jungle"",""since"":""1.0.2"",""species"":666}",1
+736285,battle_format_form,"[""champions-reg-m-d"",""666-marine""]",*,7664,"{""form"":""666-marine"",""label"":""Marine"",""since"":""1.0.2"",""species"":666}",1
+736286,battle_format_form,"[""champions-reg-m-d"",""666-modern""]",*,7664,"{""form"":""666-modern"",""label"":""Modern"",""since"":""1.0.2"",""species"":666}",1
+736287,battle_format_form,"[""champions-reg-m-d"",""666-monsoon""]",*,7664,"{""form"":""666-monsoon"",""label"":""Monsoon"",""since"":""1.0.2"",""species"":666}",1
+736288,battle_format_form,"[""champions-reg-m-d"",""666-ocean""]",*,7664,"{""form"":""666-ocean"",""label"":""Ocean"",""since"":""1.0.2"",""species"":666}",1
+736289,battle_format_form,"[""champions-reg-m-d"",""666-poke-ball""]",*,7664,"{""form"":""666-poke-ball"",""label"":""Poké Ball"",""since"":""1.0.2"",""species"":666}",1
+736290,battle_format_form,"[""champions-reg-m-d"",""666-polar""]",*,7664,"{""form"":""666-polar"",""label"":""Polar"",""since"":""1.0.2"",""species"":666}",1
+736291,battle_format_form,"[""champions-reg-m-d"",""666-river""]",*,7664,"{""form"":""666-river"",""label"":""River"",""since"":""1.0.2"",""species"":666}",1
+736292,battle_format_form,"[""champions-reg-m-d"",""666-sandstorm""]",*,7664,"{""form"":""666-sandstorm"",""label"":""Sandstorm"",""since"":""1.0.2"",""species"":666}",1
+736293,battle_format_form,"[""champions-reg-m-d"",""666-savanna""]",*,7664,"{""form"":""666-savanna"",""label"":""Savanna"",""since"":""1.0.2"",""species"":666}",1
+736294,battle_format_form,"[""champions-reg-m-d"",""666-sun""]",*,7664,"{""form"":""666-sun"",""label"":""Sun"",""since"":""1.0.2"",""species"":666}",1
+736295,battle_format_form,"[""champions-reg-m-d"",""666-tundra""]",*,7664,"{""form"":""666-tundra"",""label"":""Tundra"",""since"":""1.0.2"",""species"":666}",1
+736296,battle_format_form,"[""champions-reg-m-d"",""668""]",*,7664,"{""form"":""668"",""label"":null,""since"":""1.1.0"",""species"":668}",1
+736297,battle_format_form,"[""champions-reg-m-d"",""668""]",*,7667,"{""form"":""668"",""name"":""Pyroar"",""species"":668}",1
+736298,battle_format_form,"[""champions-reg-m-d"",""668-female""]",*,7664,"{""form"":""668-female"",""label"":""Female"",""since"":""1.1.0"",""species"":668}",1
+736299,battle_format_form,"[""champions-reg-m-d"",""668-mega""]",*,7664,"{""form"":""668-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":668}",1
+736300,battle_format_form,"[""champions-reg-m-d"",""668-mega""]",*,7667,"{""form"":""668-mega"",""name"":""Mega Pyroar"",""species"":668}",1
+736301,battle_format_form,"[""champions-reg-m-d"",""670-eternal""]",*,7664,"{""form"":""670-eternal"",""label"":""Eternal"",""since"":""1.0.2"",""species"":670}",1
+736302,battle_format_form,"[""champions-reg-m-d"",""670-eternal""]",*,7667,"{""form"":""670-eternal"",""name"":""Floette"",""species"":670}",1
+736303,battle_format_form,"[""champions-reg-m-d"",""670-mega""]",*,7664,"{""form"":""670-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":670}",1
+736304,battle_format_form,"[""champions-reg-m-d"",""670-mega""]",*,7667,"{""form"":""670-mega"",""name"":""Mega Floette"",""species"":670}",1
+736305,battle_format_form,"[""champions-reg-m-d"",""671""]",*,7664,"{""form"":""671"",""label"":null,""since"":""1.0.2"",""species"":671}",1
+736306,battle_format_form,"[""champions-reg-m-d"",""671""]",*,7667,"{""form"":""671"",""name"":""Florges"",""species"":671}",1
+736307,battle_format_form,"[""champions-reg-m-d"",""671-blue""]",*,7664,"{""form"":""671-blue"",""label"":""Blue"",""since"":""1.0.2"",""species"":671}",1
+736308,battle_format_form,"[""champions-reg-m-d"",""671-orange""]",*,7664,"{""form"":""671-orange"",""label"":""Orange"",""since"":""1.0.2"",""species"":671}",1
+736309,battle_format_form,"[""champions-reg-m-d"",""671-white""]",*,7664,"{""form"":""671-white"",""label"":""White"",""since"":""1.0.2"",""species"":671}",1
+736310,battle_format_form,"[""champions-reg-m-d"",""671-yellow""]",*,7664,"{""form"":""671-yellow"",""label"":""Yellow"",""since"":""1.0.2"",""species"":671}",1
+736311,battle_format_form,"[""champions-reg-m-d"",""673""]",*,7664,"{""form"":""673"",""label"":null,""since"":""1.2.0"",""species"":673}",1
+736312,battle_format_form,"[""champions-reg-m-d"",""673""]",*,7667,"{""form"":""673"",""name"":""Gogoat"",""species"":673}",1
+736313,battle_format_form,"[""champions-reg-m-d"",""675""]",*,7664,"{""form"":""675"",""label"":null,""since"":""1.0.2"",""species"":675}",1
+736314,battle_format_form,"[""champions-reg-m-d"",""675""]",*,7667,"{""form"":""675"",""name"":""Pangoro"",""species"":675}",1
+736315,battle_format_form,"[""champions-reg-m-d"",""676""]",*,7664,"{""form"":""676"",""label"":null,""since"":""1.0.2"",""species"":676}",1
+736316,battle_format_form,"[""champions-reg-m-d"",""676""]",*,7667,"{""form"":""676"",""name"":""Furfrou"",""species"":676}",1
+736317,battle_format_form,"[""champions-reg-m-d"",""676-dandy""]",*,7664,"{""form"":""676-dandy"",""label"":""Dandy"",""since"":""1.0.2"",""species"":676}",1
+736318,battle_format_form,"[""champions-reg-m-d"",""676-debutante""]",*,7664,"{""form"":""676-debutante"",""label"":""Debutante"",""since"":""1.0.2"",""species"":676}",1
+736319,battle_format_form,"[""champions-reg-m-d"",""676-diamond""]",*,7664,"{""form"":""676-diamond"",""label"":""Diamond"",""since"":""1.0.2"",""species"":676}",1
+736320,battle_format_form,"[""champions-reg-m-d"",""676-heart""]",*,7664,"{""form"":""676-heart"",""label"":""Heart"",""since"":""1.0.2"",""species"":676}",1
+736321,battle_format_form,"[""champions-reg-m-d"",""676-kabuki""]",*,7664,"{""form"":""676-kabuki"",""label"":""Kabuki"",""since"":""1.0.2"",""species"":676}",1
+736322,battle_format_form,"[""champions-reg-m-d"",""676-la-reine""]",*,7664,"{""form"":""676-la-reine"",""label"":""La Reine"",""since"":""1.0.2"",""species"":676}",1
+736323,battle_format_form,"[""champions-reg-m-d"",""676-matron""]",*,7664,"{""form"":""676-matron"",""label"":""Matron"",""since"":""1.0.2"",""species"":676}",1
+736324,battle_format_form,"[""champions-reg-m-d"",""676-pharaoh""]",*,7664,"{""form"":""676-pharaoh"",""label"":""Pharaoh"",""since"":""1.0.2"",""species"":676}",1
+736325,battle_format_form,"[""champions-reg-m-d"",""676-star""]",*,7664,"{""form"":""676-star"",""label"":""Star"",""since"":""1.0.2"",""species"":676}",1
+736326,battle_format_form,"[""champions-reg-m-d"",""678""]",*,7664,"{""form"":""678"",""label"":null,""since"":""1.0.2"",""species"":678}",1
+736327,battle_format_form,"[""champions-reg-m-d"",""678""]",*,7667,"{""form"":""678"",""name"":""Meowstic"",""species"":678}",1
+736328,battle_format_form,"[""champions-reg-m-d"",""678-female""]",*,7664,"{""form"":""678-female"",""label"":""Female"",""since"":""1.0.2"",""species"":678}",1
+736329,battle_format_form,"[""champions-reg-m-d"",""68""]",*,7664,"{""form"":""68"",""label"":null,""since"":""1.0.2"",""species"":68}",1
+736330,battle_format_form,"[""champions-reg-m-d"",""68""]",*,7667,"{""form"":""68"",""name"":""Machamp"",""species"":68}",1
+736331,battle_format_form,"[""champions-reg-m-d"",""681""]",*,7664,"{""form"":""681"",""label"":null,""since"":""1.0.2"",""species"":681}",1
+736332,battle_format_form,"[""champions-reg-m-d"",""681""]",*,7667,"{""form"":""681"",""name"":""Aegislash"",""species"":681}",1
+736333,battle_format_form,"[""champions-reg-m-d"",""681-blade""]",*,7664,"{""form"":""681-blade"",""label"":""Blade"",""since"":""1.0.2"",""species"":681}",1
+736334,battle_format_form,"[""champions-reg-m-d"",""683""]",*,7664,"{""form"":""683"",""label"":null,""since"":""1.0.2"",""species"":683}",1
+736335,battle_format_form,"[""champions-reg-m-d"",""683""]",*,7667,"{""form"":""683"",""name"":""Aromatisse"",""species"":683}",1
+736336,battle_format_form,"[""champions-reg-m-d"",""685""]",*,7664,"{""form"":""685"",""label"":null,""since"":""1.0.2"",""species"":685}",1
+736337,battle_format_form,"[""champions-reg-m-d"",""685""]",*,7667,"{""form"":""685"",""name"":""Slurpuff"",""species"":685}",1
+736338,battle_format_form,"[""champions-reg-m-d"",""687""]",*,7664,"{""form"":""687"",""label"":null,""since"":""1.1.0"",""species"":687}",1
+736339,battle_format_form,"[""champions-reg-m-d"",""687""]",*,7667,"{""form"":""687"",""name"":""Malamar"",""species"":687}",1
+736340,battle_format_form,"[""champions-reg-m-d"",""687-mega""]",*,7664,"{""form"":""687-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":687}",1
+736341,battle_format_form,"[""champions-reg-m-d"",""687-mega""]",*,7667,"{""form"":""687-mega"",""name"":""Mega Malamar"",""species"":687}",1
+736342,battle_format_form,"[""champions-reg-m-d"",""689""]",*,7664,"{""form"":""689"",""label"":null,""since"":""1.1.0"",""species"":689}",1
+736343,battle_format_form,"[""champions-reg-m-d"",""689""]",*,7667,"{""form"":""689"",""name"":""Barbaracle"",""species"":689}",1
+736344,battle_format_form,"[""champions-reg-m-d"",""689-mega""]",*,7664,"{""form"":""689-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":689}",1
+736345,battle_format_form,"[""champions-reg-m-d"",""689-mega""]",*,7667,"{""form"":""689-mega"",""name"":""Mega Barbaracle"",""species"":689}",1
+736346,battle_format_form,"[""champions-reg-m-d"",""691""]",*,7664,"{""form"":""691"",""label"":null,""since"":""1.1.0"",""species"":691}",1
+736347,battle_format_form,"[""champions-reg-m-d"",""691""]",*,7667,"{""form"":""691"",""name"":""Dragalge"",""species"":691}",1
+736348,battle_format_form,"[""champions-reg-m-d"",""691-mega""]",*,7664,"{""form"":""691-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":691}",1
+736349,battle_format_form,"[""champions-reg-m-d"",""691-mega""]",*,7667,"{""form"":""691-mega"",""name"":""Mega Dragalge"",""species"":691}",1
+736350,battle_format_form,"[""champions-reg-m-d"",""693""]",*,7664,"{""form"":""693"",""label"":null,""since"":""1.0.2"",""species"":693}",1
+736351,battle_format_form,"[""champions-reg-m-d"",""693""]",*,7667,"{""form"":""693"",""name"":""Clawitzer"",""species"":693}",1
+736352,battle_format_form,"[""champions-reg-m-d"",""695""]",*,7664,"{""form"":""695"",""label"":null,""since"":""1.0.2"",""species"":695}",1
+736353,battle_format_form,"[""champions-reg-m-d"",""695""]",*,7667,"{""form"":""695"",""name"":""Heliolisk"",""species"":695}",1
+736354,battle_format_form,"[""champions-reg-m-d"",""697""]",*,7664,"{""form"":""697"",""label"":null,""since"":""1.0.2"",""species"":697}",1
+736355,battle_format_form,"[""champions-reg-m-d"",""697""]",*,7667,"{""form"":""697"",""name"":""Tyrantrum"",""species"":697}",1
+736356,battle_format_form,"[""champions-reg-m-d"",""699""]",*,7664,"{""form"":""699"",""label"":null,""since"":""1.0.2"",""species"":699}",1
+736357,battle_format_form,"[""champions-reg-m-d"",""699""]",*,7667,"{""form"":""699"",""name"":""Aurorus"",""species"":699}",1
+736358,battle_format_form,"[""champions-reg-m-d"",""700""]",*,7664,"{""form"":""700"",""label"":null,""since"":""1.0.2"",""species"":700}",1
+736359,battle_format_form,"[""champions-reg-m-d"",""700""]",*,7667,"{""form"":""700"",""name"":""Sylveon"",""species"":700}",1
+736360,battle_format_form,"[""champions-reg-m-d"",""701""]",*,7664,"{""form"":""701"",""label"":null,""since"":""1.0.2"",""species"":701}",1
+736361,battle_format_form,"[""champions-reg-m-d"",""701""]",*,7667,"{""form"":""701"",""name"":""Hawlucha"",""species"":701}",1
+736362,battle_format_form,"[""champions-reg-m-d"",""701-mega""]",*,7664,"{""form"":""701-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":701}",1
+736363,battle_format_form,"[""champions-reg-m-d"",""701-mega""]",*,7667,"{""form"":""701-mega"",""name"":""Mega Hawlucha"",""species"":701}",1
+736364,battle_format_form,"[""champions-reg-m-d"",""702""]",*,7664,"{""form"":""702"",""label"":null,""since"":""1.0.2"",""species"":702}",1
+736365,battle_format_form,"[""champions-reg-m-d"",""702""]",*,7667,"{""form"":""702"",""name"":""Dedenne"",""species"":702}",1
+736366,battle_format_form,"[""champions-reg-m-d"",""706""]",*,7664,"{""form"":""706"",""label"":null,""since"":""1.0.2"",""species"":706}",1
+736367,battle_format_form,"[""champions-reg-m-d"",""706""]",*,7667,"{""form"":""706"",""name"":""Goodra"",""species"":706}",1
+736368,battle_format_form,"[""champions-reg-m-d"",""706-hisui""]",*,7664,"{""form"":""706-hisui"",""label"":""Hisui"",""since"":""1.0.2"",""species"":706}",1
+736369,battle_format_form,"[""champions-reg-m-d"",""706-hisui""]",*,7667,"{""form"":""706-hisui"",""name"":""Goodra"",""species"":706}",1
+736370,battle_format_form,"[""champions-reg-m-d"",""707""]",*,7664,"{""form"":""707"",""label"":null,""since"":""1.0.2"",""species"":707}",1
+736371,battle_format_form,"[""champions-reg-m-d"",""707""]",*,7667,"{""form"":""707"",""name"":""Klefki"",""species"":707}",1
+736372,battle_format_form,"[""champions-reg-m-d"",""709""]",*,7664,"{""form"":""709"",""label"":null,""since"":""1.0.2"",""species"":709}",1
+736373,battle_format_form,"[""champions-reg-m-d"",""709""]",*,7667,"{""form"":""709"",""name"":""Trevenant"",""species"":709}",1
+736374,battle_format_form,"[""champions-reg-m-d"",""71""]",*,7664,"{""form"":""71"",""label"":null,""since"":""1.0.2"",""species"":71}",1
+736375,battle_format_form,"[""champions-reg-m-d"",""71""]",*,7667,"{""form"":""71"",""name"":""Victreebel"",""species"":71}",1
+736376,battle_format_form,"[""champions-reg-m-d"",""71-mega""]",*,7664,"{""form"":""71-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":71}",1
+736377,battle_format_form,"[""champions-reg-m-d"",""71-mega""]",*,7667,"{""form"":""71-mega"",""name"":""Mega Victreebel"",""species"":71}",1
+736378,battle_format_form,"[""champions-reg-m-d"",""711""]",*,7664,"{""form"":""711"",""label"":null,""since"":""1.0.2"",""species"":711}",1
+736379,battle_format_form,"[""champions-reg-m-d"",""711""]",*,7667,"{""form"":""711"",""name"":""Gourgeist"",""species"":711}",1
+736380,battle_format_form,"[""champions-reg-m-d"",""711-large""]",*,7664,"{""form"":""711-large"",""label"":""Large"",""since"":""1.0.2"",""species"":711}",1
+736381,battle_format_form,"[""champions-reg-m-d"",""711-small""]",*,7664,"{""form"":""711-small"",""label"":""Small"",""since"":""1.0.2"",""species"":711}",1
+736382,battle_format_form,"[""champions-reg-m-d"",""711-super""]",*,7664,"{""form"":""711-super"",""label"":""Jumbo"",""since"":""1.0.2"",""species"":711}",1
+736383,battle_format_form,"[""champions-reg-m-d"",""713""]",*,7664,"{""form"":""713"",""label"":null,""since"":""1.0.2"",""species"":713}",1
+736384,battle_format_form,"[""champions-reg-m-d"",""713""]",*,7667,"{""form"":""713"",""name"":""Avalugg"",""species"":713}",1
+736385,battle_format_form,"[""champions-reg-m-d"",""713-hisui""]",*,7664,"{""form"":""713-hisui"",""label"":""Hisui"",""since"":""1.0.2"",""species"":713}",1
+736386,battle_format_form,"[""champions-reg-m-d"",""713-hisui""]",*,7667,"{""form"":""713-hisui"",""name"":""Avalugg"",""species"":713}",1
+736387,battle_format_form,"[""champions-reg-m-d"",""715""]",*,7664,"{""form"":""715"",""label"":null,""since"":""1.0.2"",""species"":715}",1
+736388,battle_format_form,"[""champions-reg-m-d"",""715""]",*,7667,"{""form"":""715"",""name"":""Noivern"",""species"":715}",1
+736389,battle_format_form,"[""champions-reg-m-d"",""724""]",*,7664,"{""form"":""724"",""label"":null,""since"":""1.0.2"",""species"":724}",1
+736390,battle_format_form,"[""champions-reg-m-d"",""724""]",*,7667,"{""form"":""724"",""name"":""Decidueye"",""species"":724}",1
+736391,battle_format_form,"[""champions-reg-m-d"",""724-hisui""]",*,7664,"{""form"":""724-hisui"",""label"":""Hisui"",""since"":""1.0.2"",""species"":724}",1
+736392,battle_format_form,"[""champions-reg-m-d"",""724-hisui""]",*,7667,"{""form"":""724-hisui"",""name"":""Decidueye"",""species"":724}",1
+736393,battle_format_form,"[""champions-reg-m-d"",""727""]",*,7664,"{""form"":""727"",""label"":null,""since"":""1.0.2"",""species"":727}",1
+736394,battle_format_form,"[""champions-reg-m-d"",""727""]",*,7667,"{""form"":""727"",""name"":""Incineroar"",""species"":727}",1
+736395,battle_format_form,"[""champions-reg-m-d"",""730""]",*,7664,"{""form"":""730"",""label"":null,""since"":""1.0.2"",""species"":730}",1
+736396,battle_format_form,"[""champions-reg-m-d"",""730""]",*,7667,"{""form"":""730"",""name"":""Primarina"",""species"":730}",1
+736397,battle_format_form,"[""champions-reg-m-d"",""733""]",*,7664,"{""form"":""733"",""label"":null,""since"":""1.0.2"",""species"":733}",1
+736398,battle_format_form,"[""champions-reg-m-d"",""733""]",*,7667,"{""form"":""733"",""name"":""Toucannon"",""species"":733}",1
+736399,battle_format_form,"[""champions-reg-m-d"",""740""]",*,7664,"{""form"":""740"",""label"":null,""since"":""1.0.2"",""species"":740}",1
+736400,battle_format_form,"[""champions-reg-m-d"",""740""]",*,7667,"{""form"":""740"",""name"":""Crabominable"",""species"":740}",1
+736401,battle_format_form,"[""champions-reg-m-d"",""740-mega""]",*,7664,"{""form"":""740-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":740}",1
+736402,battle_format_form,"[""champions-reg-m-d"",""740-mega""]",*,7667,"{""form"":""740-mega"",""name"":""Mega Crabominable"",""species"":740}",1
+736403,battle_format_form,"[""champions-reg-m-d"",""745""]",*,7664,"{""form"":""745"",""label"":null,""since"":""1.0.2"",""species"":745}",1
+736404,battle_format_form,"[""champions-reg-m-d"",""745""]",*,7667,"{""form"":""745"",""name"":""Lycanroc"",""species"":745}",1
+736405,battle_format_form,"[""champions-reg-m-d"",""745-dusk""]",*,7664,"{""form"":""745-dusk"",""label"":""Dusk"",""since"":""1.0.2"",""species"":745}",1
+736406,battle_format_form,"[""champions-reg-m-d"",""745-midnight""]",*,7664,"{""form"":""745-midnight"",""label"":""Midnight"",""since"":""1.0.2"",""species"":745}",1
+736407,battle_format_form,"[""champions-reg-m-d"",""748""]",*,7664,"{""form"":""748"",""label"":null,""since"":""1.0.2"",""species"":748}",1
+736408,battle_format_form,"[""champions-reg-m-d"",""748""]",*,7667,"{""form"":""748"",""name"":""Toxapex"",""species"":748}",1
+736409,battle_format_form,"[""champions-reg-m-d"",""750""]",*,7664,"{""form"":""750"",""label"":null,""since"":""1.0.2"",""species"":750}",1
+736410,battle_format_form,"[""champions-reg-m-d"",""750""]",*,7667,"{""form"":""750"",""name"":""Mudsdale"",""species"":750}",1
+736411,battle_format_form,"[""champions-reg-m-d"",""752""]",*,7664,"{""form"":""752"",""label"":null,""since"":""1.0.2"",""species"":752}",1
+736412,battle_format_form,"[""champions-reg-m-d"",""752""]",*,7667,"{""form"":""752"",""name"":""Araquanid"",""species"":752}",1
+736413,battle_format_form,"[""champions-reg-m-d"",""758""]",*,7664,"{""form"":""758"",""label"":null,""since"":""1.0.2"",""species"":758}",1
+736414,battle_format_form,"[""champions-reg-m-d"",""758""]",*,7667,"{""form"":""758"",""name"":""Salazzle"",""species"":758}",1
+736415,battle_format_form,"[""champions-reg-m-d"",""763""]",*,7664,"{""form"":""763"",""label"":null,""since"":""1.0.2"",""species"":763}",1
+736416,battle_format_form,"[""champions-reg-m-d"",""763""]",*,7667,"{""form"":""763"",""name"":""Tsareena"",""species"":763}",1
+736417,battle_format_form,"[""champions-reg-m-d"",""765""]",*,7664,"{""form"":""765"",""label"":null,""since"":""1.0.2"",""species"":765}",1
+736418,battle_format_form,"[""champions-reg-m-d"",""765""]",*,7667,"{""form"":""765"",""name"":""Oranguru"",""species"":765}",1
+736419,battle_format_form,"[""champions-reg-m-d"",""766""]",*,7664,"{""form"":""766"",""label"":null,""since"":""1.0.2"",""species"":766}",1
+736420,battle_format_form,"[""champions-reg-m-d"",""766""]",*,7667,"{""form"":""766"",""name"":""Passimian"",""species"":766}",1
+736421,battle_format_form,"[""champions-reg-m-d"",""768""]",*,7664,"{""form"":""768"",""label"":null,""since"":""1.2.0"",""species"":768}",1
+736422,battle_format_form,"[""champions-reg-m-d"",""768""]",*,7667,"{""form"":""768"",""name"":""Golisopod"",""species"":768}",1
+736423,battle_format_form,"[""champions-reg-m-d"",""768-mega""]",*,7664,"{""form"":""768-mega"",""label"":""Mega"",""since"":""1.2.0"",""species"":768}",1
+736424,battle_format_form,"[""champions-reg-m-d"",""768-mega""]",*,7667,"{""form"":""768-mega"",""name"":""Mega Golisopod"",""species"":768}",1
+736425,battle_format_form,"[""champions-reg-m-d"",""778""]",*,7664,"{""form"":""778"",""label"":null,""since"":""1.0.2"",""species"":778}",1
+736426,battle_format_form,"[""champions-reg-m-d"",""778""]",*,7667,"{""form"":""778"",""name"":""Mimikyu"",""species"":778}",1
+736427,battle_format_form,"[""champions-reg-m-d"",""780""]",*,7664,"{""form"":""780"",""label"":null,""since"":""1.0.2"",""species"":780}",1
+736428,battle_format_form,"[""champions-reg-m-d"",""780""]",*,7667,"{""form"":""780"",""name"":""Drampa"",""species"":780}",1
+736429,battle_format_form,"[""champions-reg-m-d"",""780-mega""]",*,7664,"{""form"":""780-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":780}",1
+736430,battle_format_form,"[""champions-reg-m-d"",""780-mega""]",*,7667,"{""form"":""780-mega"",""name"":""Mega Drampa"",""species"":780}",1
+736431,battle_format_form,"[""champions-reg-m-d"",""784""]",*,7664,"{""form"":""784"",""label"":null,""since"":""1.0.2"",""species"":784}",1
+736432,battle_format_form,"[""champions-reg-m-d"",""784""]",*,7667,"{""form"":""784"",""name"":""Kommo-o"",""species"":784}",1
+736433,battle_format_form,"[""champions-reg-m-d"",""80""]",*,7664,"{""form"":""80"",""label"":null,""since"":""1.0.2"",""species"":80}",1
+736434,battle_format_form,"[""champions-reg-m-d"",""80""]",*,7667,"{""form"":""80"",""name"":""Slowbro"",""species"":80}",1
+736435,battle_format_form,"[""champions-reg-m-d"",""80-galar""]",*,7664,"{""form"":""80-galar"",""label"":""Galar"",""since"":""1.0.2"",""species"":80}",1
+736436,battle_format_form,"[""champions-reg-m-d"",""80-galar""]",*,7667,"{""form"":""80-galar"",""name"":""Slowbro"",""species"":80}",1
+736437,battle_format_form,"[""champions-reg-m-d"",""80-mega""]",*,7664,"{""form"":""80-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":80}",1
+736438,battle_format_form,"[""champions-reg-m-d"",""80-mega""]",*,7667,"{""form"":""80-mega"",""name"":""Mega Slowbro"",""species"":80}",1
+736439,battle_format_form,"[""champions-reg-m-d"",""812""]",*,7664,"{""form"":""812"",""label"":null,""since"":""1.2.0"",""species"":812}",1
+736440,battle_format_form,"[""champions-reg-m-d"",""812""]",*,7667,"{""form"":""812"",""name"":""Rillaboom"",""species"":812}",1
+736441,battle_format_form,"[""champions-reg-m-d"",""815""]",*,7664,"{""form"":""815"",""label"":null,""since"":""1.2.0"",""species"":815}",1
+736442,battle_format_form,"[""champions-reg-m-d"",""815""]",*,7667,"{""form"":""815"",""name"":""Cinderace"",""species"":815}",1
+736443,battle_format_form,"[""champions-reg-m-d"",""818""]",*,7664,"{""form"":""818"",""label"":null,""since"":""1.2.0"",""species"":818}",1
+736444,battle_format_form,"[""champions-reg-m-d"",""818""]",*,7667,"{""form"":""818"",""name"":""Inteleon"",""species"":818}",1
+736445,battle_format_form,"[""champions-reg-m-d"",""823""]",*,7664,"{""form"":""823"",""label"":null,""since"":""1.0.2"",""species"":823}",1
+736446,battle_format_form,"[""champions-reg-m-d"",""823""]",*,7667,"{""form"":""823"",""name"":""Corviknight"",""species"":823}",1
+736447,battle_format_form,"[""champions-reg-m-d"",""828""]",*,7664,"{""form"":""828"",""label"":null,""since"":""1.2.0"",""species"":828}",1
+736448,battle_format_form,"[""champions-reg-m-d"",""828""]",*,7667,"{""form"":""828"",""name"":""Thievul"",""species"":828}",1
+736449,battle_format_form,"[""champions-reg-m-d"",""83""]",*,7664,"{""form"":""83"",""label"":null,""since"":""1.2.0"",""species"":83}",1
+736450,battle_format_form,"[""champions-reg-m-d"",""83""]",*,7667,"{""form"":""83"",""name"":""Farfetch'd"",""species"":83}",1
+736451,battle_format_form,"[""champions-reg-m-d"",""841""]",*,7664,"{""form"":""841"",""label"":null,""since"":""1.0.2"",""species"":841}",1
+736452,battle_format_form,"[""champions-reg-m-d"",""841""]",*,7667,"{""form"":""841"",""name"":""Flapple"",""species"":841}",1
+736453,battle_format_form,"[""champions-reg-m-d"",""842""]",*,7664,"{""form"":""842"",""label"":null,""since"":""1.0.2"",""species"":842}",1
+736454,battle_format_form,"[""champions-reg-m-d"",""842""]",*,7667,"{""form"":""842"",""name"":""Appletun"",""species"":842}",1
+736455,battle_format_form,"[""champions-reg-m-d"",""844""]",*,7664,"{""form"":""844"",""label"":null,""since"":""1.0.2"",""species"":844}",1
+736456,battle_format_form,"[""champions-reg-m-d"",""844""]",*,7667,"{""form"":""844"",""name"":""Sandaconda"",""species"":844}",1
+736457,battle_format_form,"[""champions-reg-m-d"",""849""]",*,7664,"{""form"":""849"",""label"":null,""since"":""1.2.0"",""species"":849}",1
+736458,battle_format_form,"[""champions-reg-m-d"",""849""]",*,7667,"{""form"":""849"",""name"":""Toxtricity"",""species"":849}",1
+736459,battle_format_form,"[""champions-reg-m-d"",""849-low-key""]",*,7664,"{""form"":""849-low-key"",""label"":""Low Key"",""since"":""1.2.0"",""species"":849}",1
+736460,battle_format_form,"[""champions-reg-m-d"",""853""]",*,7664,"{""form"":""853"",""label"":null,""since"":""1.2.0"",""species"":853}",1
+736461,battle_format_form,"[""champions-reg-m-d"",""853""]",*,7667,"{""form"":""853"",""name"":""Grapploct"",""species"":853}",1
+736462,battle_format_form,"[""champions-reg-m-d"",""855""]",*,7664,"{""form"":""855"",""label"":null,""since"":""1.0.2"",""species"":855}",1
+736463,battle_format_form,"[""champions-reg-m-d"",""855""]",*,7667,"{""form"":""855"",""name"":""Polteageist"",""species"":855}",1
+736464,battle_format_form,"[""champions-reg-m-d"",""858""]",*,7664,"{""form"":""858"",""label"":null,""since"":""1.0.2"",""species"":858}",1
+736465,battle_format_form,"[""champions-reg-m-d"",""858""]",*,7667,"{""form"":""858"",""name"":""Hatterene"",""species"":858}",1
+736466,battle_format_form,"[""champions-reg-m-d"",""861""]",*,7664,"{""form"":""861"",""label"":null,""since"":""1.1.0"",""species"":861}",1
+736467,battle_format_form,"[""champions-reg-m-d"",""861""]",*,7667,"{""form"":""861"",""name"":""Grimmsnarl"",""species"":861}",1
+736468,battle_format_form,"[""champions-reg-m-d"",""863""]",*,7664,"{""form"":""863"",""label"":null,""since"":""1.2.0"",""species"":863}",1
+736469,battle_format_form,"[""champions-reg-m-d"",""863""]",*,7667,"{""form"":""863"",""name"":""Perrserker"",""species"":863}",1
+736470,battle_format_form,"[""champions-reg-m-d"",""865""]",*,7664,"{""form"":""865"",""label"":null,""since"":""1.2.0"",""species"":865}",1
+736471,battle_format_form,"[""champions-reg-m-d"",""865""]",*,7667,"{""form"":""865"",""name"":""Sirfetch'd"",""species"":865}",1
+736472,battle_format_form,"[""champions-reg-m-d"",""866""]",*,7664,"{""form"":""866"",""label"":null,""since"":""1.0.2"",""species"":866}",1
+736473,battle_format_form,"[""champions-reg-m-d"",""866""]",*,7667,"{""form"":""866"",""name"":""Mr. Rime"",""species"":866}",1
+736474,battle_format_form,"[""champions-reg-m-d"",""867""]",*,7664,"{""form"":""867"",""label"":null,""since"":""1.0.2"",""species"":867}",1
+736475,battle_format_form,"[""champions-reg-m-d"",""867""]",*,7667,"{""form"":""867"",""name"":""Runerigus"",""species"":867}",1
+736476,battle_format_form,"[""champions-reg-m-d"",""869""]",*,7664,"{""form"":""869"",""label"":null,""since"":""1.0.2"",""species"":869}",1
+736477,battle_format_form,"[""champions-reg-m-d"",""869""]",*,7667,"{""form"":""869"",""name"":""Alcremie"",""species"":869}",1
+736478,battle_format_form,"[""champions-reg-m-d"",""870""]",*,7664,"{""form"":""870"",""label"":null,""since"":""1.1.0"",""species"":870}",1
+736479,battle_format_form,"[""champions-reg-m-d"",""870""]",*,7667,"{""form"":""870"",""name"":""Falinks"",""species"":870}",1
+736480,battle_format_form,"[""champions-reg-m-d"",""870-mega""]",*,7664,"{""form"":""870-mega"",""label"":""Mega"",""since"":""1.1.0"",""species"":870}",1
+736481,battle_format_form,"[""champions-reg-m-d"",""870-mega""]",*,7667,"{""form"":""870-mega"",""name"":""Mega Falinks"",""species"":870}",1
+736482,battle_format_form,"[""champions-reg-m-d"",""871""]",*,7664,"{""form"":""871"",""label"":null,""since"":""1.2.0"",""species"":871}",1
+736483,battle_format_form,"[""champions-reg-m-d"",""871""]",*,7667,"{""form"":""871"",""name"":""Pincurchin"",""species"":871}",1
+736484,battle_format_form,"[""champions-reg-m-d"",""876""]",*,7664,"{""form"":""876"",""label"":null,""since"":""1.2.0"",""species"":876}",1
+736485,battle_format_form,"[""champions-reg-m-d"",""876""]",*,7667,"{""form"":""876"",""name"":""Indeedee"",""species"":876}",1
+736486,battle_format_form,"[""champions-reg-m-d"",""876-female""]",*,7664,"{""form"":""876-female"",""label"":""Female"",""since"":""1.2.0"",""species"":876}",1
+736487,battle_format_form,"[""champions-reg-m-d"",""877""]",*,7664,"{""form"":""877"",""label"":null,""since"":""1.0.2"",""species"":877}",1
+736488,battle_format_form,"[""champions-reg-m-d"",""877""]",*,7667,"{""form"":""877"",""name"":""Morpeko"",""species"":877}",1
+736489,battle_format_form,"[""champions-reg-m-d"",""877-hangry""]",*,7664,"{""form"":""877-hangry"",""label"":""Hangry"",""since"":""1.0.2"",""species"":877}",1
+736490,battle_format_form,"[""champions-reg-m-d"",""887""]",*,7664,"{""form"":""887"",""label"":null,""since"":""1.0.2"",""species"":887}",1
+736491,battle_format_form,"[""champions-reg-m-d"",""887""]",*,7667,"{""form"":""887"",""name"":""Dragapult"",""species"":887}",1
+736492,battle_format_form,"[""champions-reg-m-d"",""894""]",*,7664,"{""form"":""894"",""label"":null,""since"":""1.3.0"",""species"":894}",1
+736493,battle_format_form,"[""champions-reg-m-d"",""894""]",*,7667,"{""form"":""894"",""name"":""Regieleki"",""species"":894}",1
+736494,battle_format_form,"[""champions-reg-m-d"",""895""]",*,7664,"{""form"":""895"",""label"":null,""since"":""1.3.0"",""species"":895}",1
+736495,battle_format_form,"[""champions-reg-m-d"",""895""]",*,7667,"{""form"":""895"",""name"":""Regidrago"",""species"":895}",1
+736496,battle_format_form,"[""champions-reg-m-d"",""899""]",*,7664,"{""form"":""899"",""label"":null,""since"":""1.0.2"",""species"":899}",1
+736497,battle_format_form,"[""champions-reg-m-d"",""899""]",*,7667,"{""form"":""899"",""name"":""Wyrdeer"",""species"":899}",1
+736498,battle_format_form,"[""champions-reg-m-d"",""9""]",*,7664,"{""form"":""9"",""label"":null,""since"":""1.0.2"",""species"":9}",1
+736499,battle_format_form,"[""champions-reg-m-d"",""9""]",*,7667,"{""form"":""9"",""name"":""Blastoise"",""species"":9}",1
+736500,battle_format_form,"[""champions-reg-m-d"",""9-mega""]",*,7664,"{""form"":""9-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":9}",1
+736501,battle_format_form,"[""champions-reg-m-d"",""9-mega""]",*,7667,"{""form"":""9-mega"",""name"":""Mega Blastoise"",""species"":9}",1
+736502,battle_format_form,"[""champions-reg-m-d"",""900""]",*,7664,"{""form"":""900"",""label"":null,""since"":""1.0.2"",""species"":900}",1
+736503,battle_format_form,"[""champions-reg-m-d"",""900""]",*,7667,"{""form"":""900"",""name"":""Kleavor"",""species"":900}",1
+736504,battle_format_form,"[""champions-reg-m-d"",""902""]",*,7664,"{""form"":""902"",""label"":null,""since"":""1.0.2"",""species"":902}",1
+736505,battle_format_form,"[""champions-reg-m-d"",""902""]",*,7667,"{""form"":""902"",""name"":""Basculegion"",""species"":902}",1
+736506,battle_format_form,"[""champions-reg-m-d"",""902-female""]",*,7664,"{""form"":""902-female"",""label"":""Female"",""since"":""1.0.2"",""species"":902}",1
+736507,battle_format_form,"[""champions-reg-m-d"",""903""]",*,7664,"{""form"":""903"",""label"":null,""since"":""1.0.2"",""species"":903}",1
+736508,battle_format_form,"[""champions-reg-m-d"",""903""]",*,7667,"{""form"":""903"",""name"":""Sneasler"",""species"":903}",1
+736509,battle_format_form,"[""champions-reg-m-d"",""904""]",*,7664,"{""form"":""904"",""label"":null,""since"":""1.1.0"",""species"":904}",1
+736510,battle_format_form,"[""champions-reg-m-d"",""904""]",*,7667,"{""form"":""904"",""name"":""Overqwil"",""species"":904}",1
+736511,battle_format_form,"[""champions-reg-m-d"",""908""]",*,7664,"{""form"":""908"",""label"":null,""since"":""1.0.2"",""species"":908}",1
+736512,battle_format_form,"[""champions-reg-m-d"",""908""]",*,7667,"{""form"":""908"",""name"":""Meowscarada"",""species"":908}",1
+736513,battle_format_form,"[""champions-reg-m-d"",""911""]",*,7664,"{""form"":""911"",""label"":null,""since"":""1.0.2"",""species"":911}",1
+736514,battle_format_form,"[""champions-reg-m-d"",""911""]",*,7667,"{""form"":""911"",""name"":""Skeledirge"",""species"":911}",1
+736515,battle_format_form,"[""champions-reg-m-d"",""914""]",*,7664,"{""form"":""914"",""label"":null,""since"":""1.0.2"",""species"":914}",1
+736516,battle_format_form,"[""champions-reg-m-d"",""914""]",*,7667,"{""form"":""914"",""name"":""Quaquaval"",""species"":914}",1
+736517,battle_format_form,"[""champions-reg-m-d"",""923""]",*,7664,"{""form"":""923"",""label"":null,""since"":null,""species"":923}",1
+736518,battle_format_form,"[""champions-reg-m-d"",""923""]",*,7667,"{""form"":""923"",""name"":""Pawmot"",""species"":923}",1
+736519,battle_format_form,"[""champions-reg-m-d"",""925""]",*,7664,"{""form"":""925"",""label"":null,""since"":""1.0.2"",""species"":925}",1
+736520,battle_format_form,"[""champions-reg-m-d"",""925""]",*,7667,"{""form"":""925"",""name"":""Maushold"",""species"":925}",1
+736521,battle_format_form,"[""champions-reg-m-d"",""925-family-of-three""]",*,7664,"{""form"":""925-family-of-three"",""label"":""Three"",""since"":""1.0.2"",""species"":925}",1
+736522,battle_format_form,"[""champions-reg-m-d"",""930""]",*,7664,"{""form"":""930"",""label"":null,""since"":""1.2.0"",""species"":930}",1
+736523,battle_format_form,"[""champions-reg-m-d"",""930""]",*,7667,"{""form"":""930"",""name"":""Arboliva"",""species"":930}",1
+736524,battle_format_form,"[""champions-reg-m-d"",""931""]",*,7664,"{""form"":""931"",""label"":null,""since"":""1.2.0"",""species"":931}",1
+736525,battle_format_form,"[""champions-reg-m-d"",""931""]",*,7667,"{""form"":""931"",""name"":""Squawkabilly"",""species"":931}",1
+736526,battle_format_form,"[""champions-reg-m-d"",""931-blue-plumage""]",*,7664,"{""form"":""931-blue-plumage"",""label"":""Blue"",""since"":""1.2.0"",""species"":931}",1
+736527,battle_format_form,"[""champions-reg-m-d"",""931-white-plumage""]",*,7664,"{""form"":""931-white-plumage"",""label"":""White"",""since"":""1.2.0"",""species"":931}",1
+736528,battle_format_form,"[""champions-reg-m-d"",""931-yellow-plumage""]",*,7664,"{""form"":""931-yellow-plumage"",""label"":""Yellow"",""since"":""1.2.0"",""species"":931}",1
+736529,battle_format_form,"[""champions-reg-m-d"",""934""]",*,7664,"{""form"":""934"",""label"":null,""since"":""1.0.2"",""species"":934}",1
+736530,battle_format_form,"[""champions-reg-m-d"",""934""]",*,7667,"{""form"":""934"",""name"":""Garganacl"",""species"":934}",1
+736531,battle_format_form,"[""champions-reg-m-d"",""936""]",*,7664,"{""form"":""936"",""label"":null,""since"":""1.0.2"",""species"":936}",1
+736532,battle_format_form,"[""champions-reg-m-d"",""936""]",*,7667,"{""form"":""936"",""name"":""Armarouge"",""species"":936}",1
+736533,battle_format_form,"[""champions-reg-m-d"",""937""]",*,7664,"{""form"":""937"",""label"":null,""since"":""1.0.2"",""species"":937}",1
+736534,battle_format_form,"[""champions-reg-m-d"",""937""]",*,7667,"{""form"":""937"",""name"":""Ceruledge"",""species"":937}",1
+736535,battle_format_form,"[""champions-reg-m-d"",""939""]",*,7664,"{""form"":""939"",""label"":null,""since"":""1.0.2"",""species"":939}",1
+736536,battle_format_form,"[""champions-reg-m-d"",""939""]",*,7667,"{""form"":""939"",""name"":""Bellibolt"",""species"":939}",1
+736537,battle_format_form,"[""champions-reg-m-d"",""94""]",*,7664,"{""form"":""94"",""label"":null,""since"":""1.0.2"",""species"":94}",1
+736538,battle_format_form,"[""champions-reg-m-d"",""94""]",*,7667,"{""form"":""94"",""name"":""Gengar"",""species"":94}",1
+736539,battle_format_form,"[""champions-reg-m-d"",""94-mega""]",*,7664,"{""form"":""94-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":94}",1
+736540,battle_format_form,"[""champions-reg-m-d"",""94-mega""]",*,7667,"{""form"":""94-mega"",""name"":""Mega Gengar"",""species"":94}",1
+736541,battle_format_form,"[""champions-reg-m-d"",""943""]",*,7664,"{""form"":""943"",""label"":null,""since"":""1.2.0"",""species"":943}",1
+736542,battle_format_form,"[""champions-reg-m-d"",""943""]",*,7667,"{""form"":""943"",""name"":""Mabosstiff"",""species"":943}",1
+736543,battle_format_form,"[""champions-reg-m-d"",""945""]",*,7664,"{""form"":""945"",""label"":null,""since"":""1.3.0"",""species"":945}",1
+736544,battle_format_form,"[""champions-reg-m-d"",""945""]",*,7667,"{""form"":""945"",""name"":""Grafaiai"",""species"":945}",1
+736545,battle_format_form,"[""champions-reg-m-d"",""952""]",*,7664,"{""form"":""952"",""label"":null,""since"":""1.0.2"",""species"":952}",1
+736546,battle_format_form,"[""champions-reg-m-d"",""952""]",*,7667,"{""form"":""952"",""name"":""Scovillain"",""species"":952}",1
+736547,battle_format_form,"[""champions-reg-m-d"",""952-mega""]",*,7664,"{""form"":""952-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":952}",1
+736548,battle_format_form,"[""champions-reg-m-d"",""952-mega""]",*,7667,"{""form"":""952-mega"",""name"":""Mega Scovillain"",""species"":952}",1
+736549,battle_format_form,"[""champions-reg-m-d"",""956""]",*,7664,"{""form"":""956"",""label"":null,""since"":""1.0.2"",""species"":956}",1
+736550,battle_format_form,"[""champions-reg-m-d"",""956""]",*,7667,"{""form"":""956"",""name"":""Espathra"",""species"":956}",1
+736551,battle_format_form,"[""champions-reg-m-d"",""959""]",*,7664,"{""form"":""959"",""label"":null,""since"":""1.0.2"",""species"":959}",1
+736552,battle_format_form,"[""champions-reg-m-d"",""959""]",*,7667,"{""form"":""959"",""name"":""Tinkaton"",""species"":959}",1
+736553,battle_format_form,"[""champions-reg-m-d"",""964""]",*,7664,"{""form"":""964"",""label"":null,""since"":""1.0.2"",""species"":964}",1
+736554,battle_format_form,"[""champions-reg-m-d"",""964""]",*,7667,"{""form"":""964"",""name"":""Palafin"",""species"":964}",1
+736555,battle_format_form,"[""champions-reg-m-d"",""964-hero""]",*,7664,"{""form"":""964-hero"",""label"":""Hero"",""since"":""1.0.2"",""species"":964}",1
+736556,battle_format_form,"[""champions-reg-m-d"",""968""]",*,7664,"{""form"":""968"",""label"":null,""since"":""1.0.2"",""species"":968}",1
+736557,battle_format_form,"[""champions-reg-m-d"",""968""]",*,7667,"{""form"":""968"",""name"":""Orthworm"",""species"":968}",1
+736558,battle_format_form,"[""champions-reg-m-d"",""970""]",*,7664,"{""form"":""970"",""label"":null,""since"":""1.0.2"",""species"":970}",1
+736559,battle_format_form,"[""champions-reg-m-d"",""970""]",*,7667,"{""form"":""970"",""name"":""Glimmora"",""species"":970}",1
+736560,battle_format_form,"[""champions-reg-m-d"",""970-mega""]",*,7664,"{""form"":""970-mega"",""label"":""Mega"",""since"":""1.0.2"",""species"":970}",1
+736561,battle_format_form,"[""champions-reg-m-d"",""970-mega""]",*,7667,"{""form"":""970-mega"",""name"":""Mega Glimmora"",""species"":970}",1
+736562,battle_format_form,"[""champions-reg-m-d"",""972""]",*,7664,"{""form"":""972"",""label"":null,""since"":""1.1.0"",""species"":972}",1
+736563,battle_format_form,"[""champions-reg-m-d"",""972""]",*,7667,"{""form"":""972"",""name"":""Houndstone"",""species"":972}",1
+736564,battle_format_form,"[""champions-reg-m-d"",""973""]",*,7664,"{""form"":""973"",""label"":null,""since"":""1.3.0"",""species"":973}",1
+736565,battle_format_form,"[""champions-reg-m-d"",""973""]",*,7667,"{""form"":""973"",""name"":""Flamigo"",""species"":973}",1
+736566,battle_format_form,"[""champions-reg-m-d"",""977""]",*,7664,"{""form"":""977"",""label"":null,""since"":""1.3.0"",""species"":977}",1
+736567,battle_format_form,"[""champions-reg-m-d"",""977""]",*,7667,"{""form"":""977"",""name"":""Dondozo"",""species"":977}",1
+736568,battle_format_form,"[""champions-reg-m-d"",""978""]",*,7664,"{""form"":""978"",""label"":null,""since"":""1.3.0"",""species"":978}",1
+736569,battle_format_form,"[""champions-reg-m-d"",""978""]",*,7667,"{""form"":""978"",""name"":""Tatsugiri"",""species"":978}",1
+736570,battle_format_form,"[""champions-reg-m-d"",""978-curly-mega""]",*,7667,"{""form"":""978-curly-mega"",""name"":""Mega Tatsugiri"",""species"":978}",1
+736571,battle_format_form,"[""champions-reg-m-d"",""978-droopy""]",*,7664,"{""form"":""978-droopy"",""label"":""Droopy"",""since"":""1.3.0"",""species"":978}",1
+736572,battle_format_form,"[""champions-reg-m-d"",""978-droopy-mega""]",*,7667,"{""form"":""978-droopy-mega"",""name"":""Mega Tatsugiri"",""species"":978}",1
+736573,battle_format_form,"[""champions-reg-m-d"",""978-stretchy""]",*,7664,"{""form"":""978-stretchy"",""label"":""Stretchy"",""since"":""1.3.0"",""species"":978}",1
+736574,battle_format_form,"[""champions-reg-m-d"",""978-stretchy-mega""]",*,7667,"{""form"":""978-stretchy-mega"",""name"":""Mega Tatsugiri"",""species"":978}",1
+736575,battle_format_form,"[""champions-reg-m-d"",""979""]",*,7664,"{""form"":""979"",""label"":null,""since"":""1.1.0"",""species"":979}",1
+736576,battle_format_form,"[""champions-reg-m-d"",""979""]",*,7667,"{""form"":""979"",""name"":""Annihilape"",""species"":979}",1
+736577,battle_format_form,"[""champions-reg-m-d"",""981""]",*,7664,"{""form"":""981"",""label"":null,""since"":""1.0.2"",""species"":981}",1
+736578,battle_format_form,"[""champions-reg-m-d"",""981""]",*,7667,"{""form"":""981"",""name"":""Farigiraf"",""species"":981}",1
+736579,battle_format_form,"[""champions-reg-m-d"",""983""]",*,7664,"{""form"":""983"",""label"":null,""since"":""1.0.2"",""species"":983}",1
+736580,battle_format_form,"[""champions-reg-m-d"",""983""]",*,7667,"{""form"":""983"",""name"":""Kingambit"",""species"":983}",1
+736581,battle_format_form,"[""champions-reg-m-d"",""998""]",*,7664,"{""form"":""998"",""label"":null,""since"":""1.2.0"",""species"":998}",1
+736582,battle_format_form,"[""champions-reg-m-d"",""998""]",*,7667,"{""form"":""998"",""name"":""Baxcalibur"",""species"":998}",1
+736583,battle_format_form,"[""champions-reg-m-d"",""998-mega""]",*,7664,"{""form"":""998-mega"",""label"":""Mega"",""since"":""1.2.0"",""species"":998}",1
+736584,battle_format_form,"[""champions-reg-m-d"",""998-mega""]",*,7667,"{""form"":""998-mega"",""name"":""Mega Baxcalibur"",""species"":998}",1

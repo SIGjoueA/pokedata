@@ -1,0 +1,5 @@
+table_name,row_key,column_name,status,value_sha256,sources_fingerprint,verified_at,update_id
+battle_format,"[""champions-reg-m-a""]",*,majority,39aa0f0f4a03877643cff9baff7037dc7f61855d9d56275ea405d0d206ccf094,c11559a5cf0e1dedeff73bad651901ffbaf3063614780f9652f47eaf3a962772,2026-12-10T11:50:17Z,42
+battle_format,"[""champions-reg-m-b""]",*,majority,9c703c859b17f4b7ee750f948899670a3160eca82c15d2a1cf94d268407208e7,a1a66e4ae89d4400a05a301d46459c36df65ffcf8cf8026cb699cd171d83c7d1,2026-12-10T11:50:17Z,42
+battle_format,"[""champions-reg-m-c""]",*,majority,8aac6aff16a2d6b6976706ffd6eeb91fc6a983d1ab95ab9fefd237c76ef46056,7abb918fdd868f63ffab716065efc0bbceb306365d4344caf337ba3942f4f3a7,2026-12-10T11:50:17Z,42
+battle_format,"[""champions-reg-m-d""]",*,majority,3535ae53685260594e671b6ad89a64c65b9f60975c4a4a229c73876767926e5c,cd1aa0d76368ecaca78ca855275c3eb3a083c186fed7a92aae9b8d3d1e6e96d1,2026-12-10T11:50:17Z,42

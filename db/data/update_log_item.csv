@@ -205,3 +205,5 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 41,go_setting,*,*,verify,,25,
 41,raid_boss,*,*,verify,,1286,
 41,raid_tier,*,*,verify,,1,
+42,battle_format,*,*,verify,,4,
+42,battle_format_form,*,*,verify,,417,
