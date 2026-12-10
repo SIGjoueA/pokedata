@@ -8327,3 +8327,1119 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 724388,location_link,[3217],*,7651,"{""area_href"":""/pokearth/hoenn/slateportcity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/hoenn/""}",1
 724389,location_link,[3218],*,7651,"{""area_href"":""/pokearth/hoenn/sootopoliscity.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/hoenn/""}",1
 724390,location_link,[3219],*,7651,"{""area_href"":""/pokearth/hoenn/southernisland.shtml"",""status"":200,""url"":""https://www.serebii.net/pokearth/hoenn/""}",1
+736585,location_link,[3220],*,5487,"{""confirms"":""Berry Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736586,location_link,[3220],*,5489,"{""confirms"":""Berry Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736587,location_link,[3220],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Berry Forest""}",1
+736588,location_link,[3220],*,7668,"{""game"":""frlg"",""status"":200,""title"":""Berry Forest"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/berryforest.shtml""}",1
+736589,location_link,[3221],*,5490,"{""confirms"":""Birth Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736590,location_link,[3221],*,5492,"{""confirms"":""Birth Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736591,location_link,[3221],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Birth Island""}",1
+736592,location_link,[3221],*,7669,"{""game"":""frlg"",""status"":200,""title"":""Birth Island"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/birthisland.shtml""}",1
+736593,location_link,[3222],*,5496,"{""confirms"":""Bond Bridge"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736594,location_link,[3222],*,5498,"{""confirms"":""Bond Bridge"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736595,location_link,[3222],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Bond Bridge""}",1
+736596,location_link,[3222],*,7670,"{""game"":""frlg"",""status"":200,""title"":""Bond Bridge"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/bondbridge.shtml""}",1
+736597,location_link,[3223],*,5505,"{""confirms"":""Canyon Entrance"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736598,location_link,[3223],*,5507,"{""confirms"":""Canyon Entrance"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736599,location_link,[3223],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Canyon Entrance""}",1
+736600,location_link,[3223],*,7671,"{""game"":""frlg"",""status"":200,""title"":""Canyon Entrance"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/canyonentrance.shtml""}",1
+736601,location_link,[3224],*,5508,"{""confirms"":""Cape Brink"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736602,location_link,[3224],*,5510,"{""confirms"":""Cape Brink"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736603,location_link,[3224],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Cape Brink""}",1
+736604,location_link,[3224],*,7672,"{""game"":""frlg"",""status"":200,""title"":""Cape Brink"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/capebrink.shtml""}",1
+736605,location_link,[3225],*,5514,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736606,location_link,[3225],*,5516,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736607,location_link,[3225],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Celadon City""}",1
+736608,location_link,[3225],*,7673,"{""game"":""c"",""status"":200,""title"":""Celadon City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/celadoncity.shtml""}",1
+736609,location_link,[3226],*,5514,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736610,location_link,[3226],*,5516,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736611,location_link,[3226],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Celadon City""}",1
+736612,location_link,[3226],*,7674,"{""game"":""frlg"",""status"":200,""title"":""Celadon City"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/celadoncity.shtml""}",1
+736613,location_link,[3227],*,5514,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736614,location_link,[3227],*,5516,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736615,location_link,[3227],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Celadon City""}",1
+736616,location_link,[3227],*,7673,"{""game"":""gs"",""status"":200,""title"":""Celadon City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/celadoncity.shtml""}",1
+736617,location_link,[3228],*,5514,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736618,location_link,[3228],*,5516,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736619,location_link,[3228],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Celadon City""}",1
+736620,location_link,[3228],*,7675,"{""game"":""hgss"",""status"":200,""title"":""Celadon City"",""url"":""https://www.serebii.net/pokearth/kanto/4th/celadoncity.shtml""}",1
+736621,location_link,[3229],*,5514,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736622,location_link,[3229],*,5516,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736623,location_link,[3229],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Celadon City""}",1
+736624,location_link,[3229],*,7676,"{""game"":""rb"",""status"":200,""title"":""Celadon City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/celadoncity.shtml""}",1
+736625,location_link,[3230],*,5514,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736626,location_link,[3230],*,5516,"{""confirms"":""Celadon City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736627,location_link,[3230],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Celadon City""}",1
+736628,location_link,[3230],*,7676,"{""game"":""y"",""status"":200,""title"":""Celadon City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/celadoncity.shtml""}",1
+736629,location_link,[3231],*,5520,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736630,location_link,[3231],*,5522,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736631,location_link,[3231],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Cerulean Cave""}",1
+736632,location_link,[3231],*,7677,"{""game"":""frlg"",""status"":200,""title"":""Cerulean Cave"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/ceruleancave.shtml""}",1
+736633,location_link,[3232],*,5520,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736634,location_link,[3232],*,5522,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736635,location_link,[3232],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Cerulean Cave""}",1
+736636,location_link,[3232],*,7678,"{""game"":""hgss"",""status"":200,""title"":""Cerulean Cave"",""url"":""https://www.serebii.net/pokearth/kanto/4th/ceruleancave.shtml""}",1
+736637,location_link,[3233],*,5520,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736638,location_link,[3233],*,5522,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736639,location_link,[3233],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Cerulean Cave""}",1
+736640,location_link,[3233],*,7679,"{""game"":""rb"",""status"":200,""title"":""Cerulean Cave"",""url"":""https://www.serebii.net/pokearth/kanto/1st/ceruleancave.shtml""}",1
+736641,location_link,[3234],*,5520,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736642,location_link,[3234],*,5522,"{""confirms"":""Cerulean Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736643,location_link,[3234],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Cerulean Cave""}",1
+736644,location_link,[3234],*,7679,"{""game"":""y"",""status"":200,""title"":""Cerulean Cave"",""url"":""https://www.serebii.net/pokearth/kanto/1st/ceruleancave.shtml""}",1
+736645,location_link,[3235],*,5523,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736646,location_link,[3235],*,5525,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736647,location_link,[3235],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Cerulean City""}",1
+736648,location_link,[3235],*,7680,"{""game"":""c"",""status"":200,""title"":""Cerulean City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/ceruleancity.shtml""}",1
+736649,location_link,[3236],*,5523,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736650,location_link,[3236],*,5525,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736651,location_link,[3236],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Cerulean City""}",1
+736652,location_link,[3236],*,7681,"{""game"":""frlg"",""status"":200,""title"":""Cerulean City"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/ceruleancity.shtml""}",1
+736653,location_link,[3237],*,5523,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736654,location_link,[3237],*,5525,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736655,location_link,[3237],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Cerulean City""}",1
+736656,location_link,[3237],*,7680,"{""game"":""gs"",""status"":200,""title"":""Cerulean City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/ceruleancity.shtml""}",1
+736657,location_link,[3238],*,5523,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736658,location_link,[3238],*,5525,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736659,location_link,[3238],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Cerulean City""}",1
+736660,location_link,[3238],*,7682,"{""game"":""hgss"",""status"":200,""title"":""Cerulean City"",""url"":""https://www.serebii.net/pokearth/kanto/4th/ceruleancity.shtml""}",1
+736661,location_link,[3239],*,5523,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736662,location_link,[3239],*,5525,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736663,location_link,[3239],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Cerulean City""}",1
+736664,location_link,[3239],*,7683,"{""game"":""rb"",""status"":200,""title"":""Cerulean City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/ceruleancity.shtml""}",1
+736665,location_link,[3240],*,5523,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736666,location_link,[3240],*,5525,"{""confirms"":""Cerulean City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736667,location_link,[3240],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Cerulean City""}",1
+736668,location_link,[3240],*,7683,"{""game"":""y"",""status"":200,""title"":""Cerulean City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/ceruleancity.shtml""}",1
+736669,location_link,[3241],*,5532,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736670,location_link,[3241],*,5534,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736671,location_link,[3241],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Cinnabar Island""}",1
+736672,location_link,[3241],*,7684,"{""game"":""c"",""status"":200,""title"":""Cinnabar Island"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/cinnabarisland.shtml""}",1
+736673,location_link,[3242],*,5532,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736674,location_link,[3242],*,5534,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736675,location_link,[3242],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Cinnabar Island""}",1
+736676,location_link,[3242],*,7685,"{""game"":""frlg"",""status"":200,""title"":""Cinnabar Island"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/cinnabarisland.shtml""}",1
+736677,location_link,[3243],*,5532,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736678,location_link,[3243],*,5534,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736679,location_link,[3243],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Cinnabar Island""}",1
+736680,location_link,[3243],*,7684,"{""game"":""gs"",""status"":200,""title"":""Cinnabar Island"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/cinnabarisland.shtml""}",1
+736681,location_link,[3244],*,5532,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736682,location_link,[3244],*,5534,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736683,location_link,[3244],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Cinnabar Island""}",1
+736684,location_link,[3244],*,7686,"{""game"":""hgss"",""status"":200,""title"":""Cinnabar Island"",""url"":""https://www.serebii.net/pokearth/kanto/4th/cinnabarisland.shtml""}",1
+736685,location_link,[3245],*,5532,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736686,location_link,[3245],*,5534,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736687,location_link,[3245],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Cinnabar Island""}",1
+736688,location_link,[3245],*,7687,"{""game"":""rb"",""status"":200,""title"":""Cinnabar Island"",""url"":""https://www.serebii.net/pokearth/kanto/1st/cinnabarisland.shtml""}",1
+736689,location_link,[3246],*,5532,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736690,location_link,[3246],*,5534,"{""confirms"":""Cinnabar Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736691,location_link,[3246],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Cinnabar Island""}",1
+736692,location_link,[3246],*,7687,"{""game"":""y"",""status"":200,""title"":""Cinnabar Island"",""url"":""https://www.serebii.net/pokearth/kanto/1st/cinnabarisland.shtml""}",1
+736693,location_link,[3247],*,5552,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736694,location_link,[3247],*,5554,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736695,location_link,[3247],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Diglett's Cave""}",1
+736696,location_link,[3247],*,7688,"{""game"":""c"",""status"":200,""title"":""Diglett's Cave"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/diglett'scave.shtml""}",1
+736697,location_link,[3248],*,5552,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736698,location_link,[3248],*,5554,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736699,location_link,[3248],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Diglett's Cave""}",1
+736700,location_link,[3248],*,7689,"{""game"":""frlg"",""status"":200,""title"":""Diglett's Cave"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/diglett'scave.shtml""}",1
+736701,location_link,[3249],*,5552,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736702,location_link,[3249],*,5554,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736703,location_link,[3249],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Diglett's Cave""}",1
+736704,location_link,[3249],*,7688,"{""game"":""gs"",""status"":200,""title"":""Diglett's Cave"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/diglett'scave.shtml""}",1
+736705,location_link,[3250],*,5552,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736706,location_link,[3250],*,5554,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736707,location_link,[3250],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Diglett's Cave""}",1
+736708,location_link,[3250],*,7690,"{""game"":""hgss"",""status"":200,""title"":""Diglett's Cave"",""url"":""https://www.serebii.net/pokearth/kanto/4th/diglett'scave.shtml""}",1
+736709,location_link,[3251],*,5552,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736710,location_link,[3251],*,5554,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736711,location_link,[3251],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Diglett's Cave""}",1
+736712,location_link,[3251],*,7691,"{""game"":""rb"",""status"":200,""title"":""Diglett's Cave"",""url"":""https://www.serebii.net/pokearth/kanto/1st/diglett'scave.shtml""}",1
+736713,location_link,[3252],*,5552,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736714,location_link,[3252],*,5554,"{""confirms"":""Diglett's Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736715,location_link,[3252],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Diglett's Cave""}",1
+736716,location_link,[3252],*,7691,"{""game"":""y"",""status"":200,""title"":""Diglett's Cave"",""url"":""https://www.serebii.net/pokearth/kanto/1st/diglett'scave.shtml""}",1
+736717,location_link,[3253],*,5584,"{""confirms"":""Five Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736718,location_link,[3253],*,5586,"{""confirms"":""Five Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736719,location_link,[3253],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Five Island""}",1
+736720,location_link,[3253],*,7692,"{""game"":""frlg"",""status"":200,""title"":""Five Island"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/fiveisland.shtml""}",1
+736721,location_link,[3254],*,5587,"{""confirms"":""Five Isle Meadow"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736722,location_link,[3254],*,5589,"{""confirms"":""Five Isle Meadow"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736723,location_link,[3254],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Five Isle Meadow""}",1
+736724,location_link,[3254],*,7693,"{""game"":""frlg"",""status"":200,""title"":""Five Isle Meadow"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/fiveislemeadow.shtml""}",1
+736725,location_link,[3255],*,5599,"{""confirms"":""Four Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736726,location_link,[3255],*,5601,"{""confirms"":""Four Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736727,location_link,[3255],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Four Island""}",1
+736728,location_link,[3255],*,7694,"{""game"":""frlg"",""status"":200,""title"":""Four Island"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/fourisland.shtml""}",1
+736729,location_link,[3256],*,5602,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736730,location_link,[3256],*,5604,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736731,location_link,[3256],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Fuchsia City""}",1
+736732,location_link,[3256],*,7695,"{""game"":""c"",""status"":200,""title"":""Fuchsia City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/fuchsiacity.shtml""}",1
+736733,location_link,[3257],*,5602,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736734,location_link,[3257],*,5604,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736735,location_link,[3257],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Fuchsia City""}",1
+736736,location_link,[3257],*,7696,"{""game"":""frlg"",""status"":200,""title"":""Fuchsia City"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/fuchsiacity.shtml""}",1
+736737,location_link,[3258],*,5602,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736738,location_link,[3258],*,5604,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736739,location_link,[3258],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Fuchsia City""}",1
+736740,location_link,[3258],*,7695,"{""game"":""gs"",""status"":200,""title"":""Fuchsia City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/fuchsiacity.shtml""}",1
+736741,location_link,[3259],*,5602,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736742,location_link,[3259],*,5604,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736743,location_link,[3259],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Fuchsia City""}",1
+736744,location_link,[3259],*,7697,"{""game"":""hgss"",""status"":200,""title"":""Fuchsia City"",""url"":""https://www.serebii.net/pokearth/kanto/4th/fuchsiacity.shtml""}",1
+736745,location_link,[3260],*,5602,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736746,location_link,[3260],*,5604,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736747,location_link,[3260],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Fuchsia City""}",1
+736748,location_link,[3260],*,7698,"{""game"":""rb"",""status"":200,""title"":""Fuchsia City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/fuchsiacity.shtml""}",1
+736749,location_link,[3261],*,5602,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736750,location_link,[3261],*,5604,"{""confirms"":""Fuchsia City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736751,location_link,[3261],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Fuchsia City""}",1
+736752,location_link,[3261],*,7698,"{""game"":""y"",""status"":200,""title"":""Fuchsia City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/fuchsiacity.shtml""}",1
+736753,location_link,[3262],*,5617,"{""confirms"":""Green Path"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736754,location_link,[3262],*,5619,"{""confirms"":""Green Path"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736755,location_link,[3262],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Green Path""}",1
+736756,location_link,[3262],*,7699,"{""game"":""frlg"",""status"":200,""title"":""Green Path"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/greenpath.shtml""}",1
+736757,location_link,[3263],*,5742,"{""confirms"":""Icefall Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736758,location_link,[3263],*,5744,"{""confirms"":""Icefall Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736759,location_link,[3263],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Icefall Cave""}",1
+736760,location_link,[3263],*,7700,"{""game"":""frlg"",""status"":200,""title"":""Icefall Cave"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/icefallcave.shtml""}",1
+736761,location_link,[3264],*,5623,"{""confirms"":""Altering Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736762,location_link,[3264],*,5625,"{""confirms"":""Altering Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736763,location_link,[3264],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Altering Cave""}",1
+736764,location_link,[3264],*,7701,"{""game"":""frlg"",""status"":200,""title"":""Altering Cave"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/alteringcave.shtml""}",1
+736765,location_link,[3265],*,5819,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736766,location_link,[3265],*,5821,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736767,location_link,[3265],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Power Plant""}",1
+736768,location_link,[3265],*,7702,"{""game"":""c"",""status"":200,""title"":""Power Plant"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/powerplant.shtml""}",1
+736769,location_link,[3266],*,5819,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736770,location_link,[3266],*,5821,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736771,location_link,[3266],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Power Plant""}",1
+736772,location_link,[3266],*,7703,"{""game"":""frlg"",""status"":200,""title"":""Power Plant"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/powerplant.shtml""}",1
+736773,location_link,[3267],*,5819,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736774,location_link,[3267],*,5821,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736775,location_link,[3267],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Power Plant""}",1
+736776,location_link,[3267],*,7704,"{""game"":""hgss"",""status"":200,""title"":""Power Plant"",""url"":""https://www.serebii.net/pokearth/kanto/4th/powerplant.shtml""}",1
+736777,location_link,[3268],*,5819,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736778,location_link,[3268],*,5821,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736779,location_link,[3268],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Power Plant""}",1
+736780,location_link,[3268],*,7705,"{""game"":""rb"",""status"":200,""title"":""Power Plant"",""url"":""https://www.serebii.net/pokearth/kanto/1st/powerplant.shtml""}",1
+736781,location_link,[3269],*,5819,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736782,location_link,[3269],*,5821,"{""confirms"":""Power Plant"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736783,location_link,[3269],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Power Plant""}",1
+736784,location_link,[3269],*,7705,"{""game"":""y"",""status"":200,""title"":""Power Plant"",""url"":""https://www.serebii.net/pokearth/kanto/1st/powerplant.shtml""}",1
+736785,location_link,[3270],*,5822,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736786,location_link,[3270],*,5824,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736787,location_link,[3270],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 1""}",1
+736788,location_link,[3270],*,7706,"{""game"":""c"",""status"":200,""title"":""Route 1"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route1.shtml""}",1
+736789,location_link,[3271],*,5822,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736790,location_link,[3271],*,5824,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736791,location_link,[3271],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 1""}",1
+736792,location_link,[3271],*,7707,"{""game"":""frlg"",""status"":200,""title"":""Route 1"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route1.shtml""}",1
+736793,location_link,[3272],*,5822,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736794,location_link,[3272],*,5824,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736795,location_link,[3272],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 1""}",1
+736796,location_link,[3272],*,7706,"{""game"":""gs"",""status"":200,""title"":""Route 1"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route1.shtml""}",1
+736797,location_link,[3273],*,5822,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736798,location_link,[3273],*,5824,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736799,location_link,[3273],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 1""}",1
+736800,location_link,[3273],*,7708,"{""game"":""hgss"",""status"":200,""title"":""Route 1"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route1.shtml""}",1
+736801,location_link,[3274],*,5822,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736802,location_link,[3274],*,5824,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736803,location_link,[3274],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 1""}",1
+736804,location_link,[3274],*,7709,"{""game"":""rb"",""status"":200,""title"":""Route 1"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route1.shtml""}",1
+736805,location_link,[3275],*,5822,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736806,location_link,[3275],*,5824,"{""confirms"":""Route 1"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736807,location_link,[3275],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 1""}",1
+736808,location_link,[3275],*,7709,"{""game"":""y"",""status"":200,""title"":""Route 1"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route1.shtml""}",1
+736809,location_link,[3276],*,5825,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736810,location_link,[3276],*,5827,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736811,location_link,[3276],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 10""}",1
+736812,location_link,[3276],*,7710,"{""game"":""c"",""status"":200,""title"":""Route 10"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route10.shtml""}",1
+736813,location_link,[3277],*,5825,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736814,location_link,[3277],*,5827,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736815,location_link,[3277],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 10""}",1
+736816,location_link,[3277],*,7711,"{""game"":""frlg"",""status"":200,""title"":""Route 10"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route10.shtml""}",1
+736817,location_link,[3278],*,5825,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736818,location_link,[3278],*,5827,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736819,location_link,[3278],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 10""}",1
+736820,location_link,[3278],*,7710,"{""game"":""gs"",""status"":200,""title"":""Route 10"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route10.shtml""}",1
+736821,location_link,[3279],*,5825,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736822,location_link,[3279],*,5827,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736823,location_link,[3279],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 10""}",1
+736824,location_link,[3279],*,7712,"{""game"":""hgss"",""status"":200,""title"":""Route 10"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route10.shtml""}",1
+736825,location_link,[3280],*,5825,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736826,location_link,[3280],*,5827,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736827,location_link,[3280],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 10""}",1
+736828,location_link,[3280],*,7713,"{""game"":""rb"",""status"":200,""title"":""Route 10"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route10.shtml""}",1
+736829,location_link,[3281],*,5825,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736830,location_link,[3281],*,5827,"{""confirms"":""Route 10"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736831,location_link,[3281],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 10""}",1
+736832,location_link,[3281],*,7713,"{""game"":""y"",""status"":200,""title"":""Route 10"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route10.shtml""}",1
+736833,location_link,[3282],*,5828,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736834,location_link,[3282],*,5830,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736835,location_link,[3282],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 11""}",1
+736836,location_link,[3282],*,7714,"{""game"":""c"",""status"":200,""title"":""Route 11"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route11.shtml""}",1
+736837,location_link,[3283],*,5828,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736838,location_link,[3283],*,5830,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736839,location_link,[3283],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 11""}",1
+736840,location_link,[3283],*,7715,"{""game"":""frlg"",""status"":200,""title"":""Route 11"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route11.shtml""}",1
+736841,location_link,[3284],*,5828,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736842,location_link,[3284],*,5830,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736843,location_link,[3284],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 11""}",1
+736844,location_link,[3284],*,7714,"{""game"":""gs"",""status"":200,""title"":""Route 11"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route11.shtml""}",1
+736845,location_link,[3285],*,5828,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736846,location_link,[3285],*,5830,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736847,location_link,[3285],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 11""}",1
+736848,location_link,[3285],*,7716,"{""game"":""hgss"",""status"":200,""title"":""Route 11"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route11.shtml""}",1
+736849,location_link,[3286],*,5828,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736850,location_link,[3286],*,5830,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736851,location_link,[3286],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 11""}",1
+736852,location_link,[3286],*,7717,"{""game"":""rb"",""status"":200,""title"":""Route 11"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route11.shtml""}",1
+736853,location_link,[3287],*,5828,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736854,location_link,[3287],*,5830,"{""confirms"":""Route 11"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736855,location_link,[3287],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 11""}",1
+736856,location_link,[3287],*,7717,"{""game"":""y"",""status"":200,""title"":""Route 11"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route11.shtml""}",1
+736857,location_link,[3288],*,5831,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736858,location_link,[3288],*,5833,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736859,location_link,[3288],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 12""}",1
+736860,location_link,[3288],*,7718,"{""game"":""c"",""status"":200,""title"":""Route 12"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route12.shtml""}",1
+736861,location_link,[3289],*,5831,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736862,location_link,[3289],*,5833,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736863,location_link,[3289],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 12""}",1
+736864,location_link,[3289],*,7719,"{""game"":""frlg"",""status"":200,""title"":""Route 12"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route12.shtml""}",1
+736865,location_link,[3290],*,5831,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736866,location_link,[3290],*,5833,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736867,location_link,[3290],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 12""}",1
+736868,location_link,[3290],*,7718,"{""game"":""gs"",""status"":200,""title"":""Route 12"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route12.shtml""}",1
+736869,location_link,[3291],*,5831,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736870,location_link,[3291],*,5833,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736871,location_link,[3291],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 12""}",1
+736872,location_link,[3291],*,7720,"{""game"":""hgss"",""status"":200,""title"":""Route 12"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route12.shtml""}",1
+736873,location_link,[3292],*,5831,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736874,location_link,[3292],*,5833,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736875,location_link,[3292],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 12""}",1
+736876,location_link,[3292],*,7721,"{""game"":""rb"",""status"":200,""title"":""Route 12"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route12.shtml""}",1
+736877,location_link,[3293],*,5831,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736878,location_link,[3293],*,5833,"{""confirms"":""Route 12"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736879,location_link,[3293],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 12""}",1
+736880,location_link,[3293],*,7721,"{""game"":""y"",""status"":200,""title"":""Route 12"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route12.shtml""}",1
+736881,location_link,[3294],*,5834,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736882,location_link,[3294],*,5836,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736883,location_link,[3294],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 13""}",1
+736884,location_link,[3294],*,7722,"{""game"":""c"",""status"":200,""title"":""Route 13"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route13.shtml""}",1
+736885,location_link,[3295],*,5834,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736886,location_link,[3295],*,5836,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736887,location_link,[3295],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 13""}",1
+736888,location_link,[3295],*,7723,"{""game"":""frlg"",""status"":200,""title"":""Route 13"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route13.shtml""}",1
+736889,location_link,[3296],*,5834,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736890,location_link,[3296],*,5836,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736891,location_link,[3296],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 13""}",1
+736892,location_link,[3296],*,7722,"{""game"":""gs"",""status"":200,""title"":""Route 13"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route13.shtml""}",1
+736893,location_link,[3297],*,5834,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736894,location_link,[3297],*,5836,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736895,location_link,[3297],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 13""}",1
+736896,location_link,[3297],*,7724,"{""game"":""hgss"",""status"":200,""title"":""Route 13"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route13.shtml""}",1
+736897,location_link,[3298],*,5834,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736898,location_link,[3298],*,5836,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736899,location_link,[3298],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 13""}",1
+736900,location_link,[3298],*,7725,"{""game"":""rb"",""status"":200,""title"":""Route 13"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route13.shtml""}",1
+736901,location_link,[3299],*,5834,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736902,location_link,[3299],*,5836,"{""confirms"":""Route 13"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736903,location_link,[3299],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 13""}",1
+736904,location_link,[3299],*,7725,"{""game"":""y"",""status"":200,""title"":""Route 13"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route13.shtml""}",1
+736905,location_link,[3300],*,5837,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736906,location_link,[3300],*,5839,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736907,location_link,[3300],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 14""}",1
+736908,location_link,[3300],*,7726,"{""game"":""c"",""status"":200,""title"":""Route 14"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route14.shtml""}",1
+736909,location_link,[3301],*,5837,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736910,location_link,[3301],*,5839,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736911,location_link,[3301],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 14""}",1
+736912,location_link,[3301],*,7727,"{""game"":""frlg"",""status"":200,""title"":""Route 14"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route14.shtml""}",1
+736913,location_link,[3302],*,5837,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736914,location_link,[3302],*,5839,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736915,location_link,[3302],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 14""}",1
+736916,location_link,[3302],*,7726,"{""game"":""gs"",""status"":200,""title"":""Route 14"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route14.shtml""}",1
+736917,location_link,[3303],*,5837,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736918,location_link,[3303],*,5839,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736919,location_link,[3303],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 14""}",1
+736920,location_link,[3303],*,7728,"{""game"":""hgss"",""status"":200,""title"":""Route 14"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route14.shtml""}",1
+736921,location_link,[3304],*,5837,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736922,location_link,[3304],*,5839,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736923,location_link,[3304],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 14""}",1
+736924,location_link,[3304],*,7729,"{""game"":""rb"",""status"":200,""title"":""Route 14"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route14.shtml""}",1
+736925,location_link,[3305],*,5837,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736926,location_link,[3305],*,5839,"{""confirms"":""Route 14"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736927,location_link,[3305],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 14""}",1
+736928,location_link,[3305],*,7729,"{""game"":""y"",""status"":200,""title"":""Route 14"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route14.shtml""}",1
+736929,location_link,[3306],*,5840,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736930,location_link,[3306],*,5842,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736931,location_link,[3306],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 15""}",1
+736932,location_link,[3306],*,7730,"{""game"":""c"",""status"":200,""title"":""Route 15"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route15.shtml""}",1
+736933,location_link,[3307],*,5840,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736934,location_link,[3307],*,5842,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736935,location_link,[3307],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 15""}",1
+736936,location_link,[3307],*,7731,"{""game"":""frlg"",""status"":200,""title"":""Route 15"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route15.shtml""}",1
+736937,location_link,[3308],*,5840,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736938,location_link,[3308],*,5842,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736939,location_link,[3308],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 15""}",1
+736940,location_link,[3308],*,7730,"{""game"":""gs"",""status"":200,""title"":""Route 15"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route15.shtml""}",1
+736941,location_link,[3309],*,5840,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736942,location_link,[3309],*,5842,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736943,location_link,[3309],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 15""}",1
+736944,location_link,[3309],*,7732,"{""game"":""hgss"",""status"":200,""title"":""Route 15"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route15.shtml""}",1
+736945,location_link,[3310],*,5840,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736946,location_link,[3310],*,5842,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736947,location_link,[3310],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 15""}",1
+736948,location_link,[3310],*,7733,"{""game"":""rb"",""status"":200,""title"":""Route 15"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route15.shtml""}",1
+736949,location_link,[3311],*,5840,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736950,location_link,[3311],*,5842,"{""confirms"":""Route 15"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736951,location_link,[3311],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 15""}",1
+736952,location_link,[3311],*,7733,"{""game"":""y"",""status"":200,""title"":""Route 15"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route15.shtml""}",1
+736953,location_link,[3312],*,5843,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736954,location_link,[3312],*,5845,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736955,location_link,[3312],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 16""}",1
+736956,location_link,[3312],*,7734,"{""game"":""c"",""status"":200,""title"":""Route 16"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route16.shtml""}",1
+736957,location_link,[3313],*,5843,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736958,location_link,[3313],*,5845,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736959,location_link,[3313],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 16""}",1
+736960,location_link,[3313],*,7735,"{""game"":""frlg"",""status"":200,""title"":""Route 16"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route16.shtml""}",1
+736961,location_link,[3314],*,5843,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736962,location_link,[3314],*,5845,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736963,location_link,[3314],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 16""}",1
+736964,location_link,[3314],*,7734,"{""game"":""gs"",""status"":200,""title"":""Route 16"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route16.shtml""}",1
+736965,location_link,[3315],*,5843,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736966,location_link,[3315],*,5845,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736967,location_link,[3315],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 16""}",1
+736968,location_link,[3315],*,7736,"{""game"":""hgss"",""status"":200,""title"":""Route 16"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route16.shtml""}",1
+736969,location_link,[3316],*,5843,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736970,location_link,[3316],*,5845,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736971,location_link,[3316],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 16""}",1
+736972,location_link,[3316],*,7737,"{""game"":""rb"",""status"":200,""title"":""Route 16"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route16.shtml""}",1
+736973,location_link,[3317],*,5843,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736974,location_link,[3317],*,5845,"{""confirms"":""Route 16"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736975,location_link,[3317],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 16""}",1
+736976,location_link,[3317],*,7737,"{""game"":""y"",""status"":200,""title"":""Route 16"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route16.shtml""}",1
+736977,location_link,[3318],*,5846,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736978,location_link,[3318],*,5848,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736979,location_link,[3318],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 17""}",1
+736980,location_link,[3318],*,7738,"{""game"":""c"",""status"":200,""title"":""Route 17"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route17.shtml""}",1
+736981,location_link,[3319],*,5846,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736982,location_link,[3319],*,5848,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736983,location_link,[3319],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 17""}",1
+736984,location_link,[3319],*,7739,"{""game"":""frlg"",""status"":200,""title"":""Route 17"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route17.shtml""}",1
+736985,location_link,[3320],*,5846,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736986,location_link,[3320],*,5848,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736987,location_link,[3320],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 17""}",1
+736988,location_link,[3320],*,7738,"{""game"":""gs"",""status"":200,""title"":""Route 17"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route17.shtml""}",1
+736989,location_link,[3321],*,5846,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736990,location_link,[3321],*,5848,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736991,location_link,[3321],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 17""}",1
+736992,location_link,[3321],*,7740,"{""game"":""hgss"",""status"":200,""title"":""Route 17"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route17.shtml""}",1
+736993,location_link,[3322],*,5846,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736994,location_link,[3322],*,5848,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736995,location_link,[3322],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 17""}",1
+736996,location_link,[3322],*,7741,"{""game"":""rb"",""status"":200,""title"":""Route 17"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route17.shtml""}",1
+736997,location_link,[3323],*,5846,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736998,location_link,[3323],*,5848,"{""confirms"":""Route 17"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+736999,location_link,[3323],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 17""}",1
+737000,location_link,[3323],*,7741,"{""game"":""y"",""status"":200,""title"":""Route 17"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route17.shtml""}",1
+737001,location_link,[3324],*,5849,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737002,location_link,[3324],*,5851,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737003,location_link,[3324],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 18""}",1
+737004,location_link,[3324],*,7742,"{""game"":""c"",""status"":200,""title"":""Route 18"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route18.shtml""}",1
+737005,location_link,[3325],*,5849,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737006,location_link,[3325],*,5851,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737007,location_link,[3325],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 18""}",1
+737008,location_link,[3325],*,7743,"{""game"":""frlg"",""status"":200,""title"":""Route 18"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route18.shtml""}",1
+737009,location_link,[3326],*,5849,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737010,location_link,[3326],*,5851,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737011,location_link,[3326],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 18""}",1
+737012,location_link,[3326],*,7742,"{""game"":""gs"",""status"":200,""title"":""Route 18"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route18.shtml""}",1
+737013,location_link,[3327],*,5849,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737014,location_link,[3327],*,5851,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737015,location_link,[3327],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 18""}",1
+737016,location_link,[3327],*,7744,"{""game"":""hgss"",""status"":200,""title"":""Route 18"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route18.shtml""}",1
+737017,location_link,[3328],*,5849,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737018,location_link,[3328],*,5851,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737019,location_link,[3328],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 18""}",1
+737020,location_link,[3328],*,7745,"{""game"":""rb"",""status"":200,""title"":""Route 18"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route18.shtml""}",1
+737021,location_link,[3329],*,5849,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737022,location_link,[3329],*,5851,"{""confirms"":""Route 18"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737023,location_link,[3329],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 18""}",1
+737024,location_link,[3329],*,7745,"{""game"":""y"",""status"":200,""title"":""Route 18"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route18.shtml""}",1
+737025,location_link,[3330],*,5852,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737026,location_link,[3330],*,5854,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737027,location_link,[3330],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 2""}",1
+737028,location_link,[3330],*,7746,"{""game"":""c"",""status"":200,""title"":""Route 2"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route2.shtml""}",1
+737029,location_link,[3331],*,5852,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737030,location_link,[3331],*,5854,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737031,location_link,[3331],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 2""}",1
+737032,location_link,[3331],*,7747,"{""game"":""frlg"",""status"":200,""title"":""Route 2"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route2.shtml""}",1
+737033,location_link,[3332],*,5852,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737034,location_link,[3332],*,5854,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737035,location_link,[3332],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 2""}",1
+737036,location_link,[3332],*,7746,"{""game"":""gs"",""status"":200,""title"":""Route 2"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route2.shtml""}",1
+737037,location_link,[3333],*,5852,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737038,location_link,[3333],*,5854,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737039,location_link,[3333],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 2""}",1
+737040,location_link,[3333],*,7748,"{""game"":""hgss"",""status"":200,""title"":""Route 2"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route2.shtml""}",1
+737041,location_link,[3334],*,5852,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737042,location_link,[3334],*,5854,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737043,location_link,[3334],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 2""}",1
+737044,location_link,[3334],*,7749,"{""game"":""rb"",""status"":200,""title"":""Route 2"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route2.shtml""}",1
+737045,location_link,[3335],*,5852,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737046,location_link,[3335],*,5854,"{""confirms"":""Route 2"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737047,location_link,[3335],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 2""}",1
+737048,location_link,[3335],*,7749,"{""game"":""y"",""status"":200,""title"":""Route 2"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route2.shtml""}",1
+737049,location_link,[3336],*,5855,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737050,location_link,[3336],*,5857,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737051,location_link,[3336],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 22""}",1
+737052,location_link,[3336],*,7750,"{""game"":""c"",""status"":200,""title"":""Route 22"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route22.shtml""}",1
+737053,location_link,[3337],*,5855,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737054,location_link,[3337],*,5857,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737055,location_link,[3337],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 22""}",1
+737056,location_link,[3337],*,7751,"{""game"":""frlg"",""status"":200,""title"":""Route 22"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route22.shtml""}",1
+737057,location_link,[3338],*,5855,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737058,location_link,[3338],*,5857,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737059,location_link,[3338],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 22""}",1
+737060,location_link,[3338],*,7750,"{""game"":""gs"",""status"":200,""title"":""Route 22"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route22.shtml""}",1
+737061,location_link,[3339],*,5855,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737062,location_link,[3339],*,5857,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737063,location_link,[3339],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 22""}",1
+737064,location_link,[3339],*,7752,"{""game"":""hgss"",""status"":200,""title"":""Route 22"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route22.shtml""}",1
+737065,location_link,[3340],*,5855,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737066,location_link,[3340],*,5857,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737067,location_link,[3340],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 22""}",1
+737068,location_link,[3340],*,7753,"{""game"":""rb"",""status"":200,""title"":""Route 22"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route22.shtml""}",1
+737069,location_link,[3341],*,5855,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737070,location_link,[3341],*,5857,"{""confirms"":""Route 22"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737071,location_link,[3341],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 22""}",1
+737072,location_link,[3341],*,7753,"{""game"":""y"",""status"":200,""title"":""Route 22"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route22.shtml""}",1
+737073,location_link,[3342],*,5858,"{""confirms"":""Route 23"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737074,location_link,[3342],*,5860,"{""confirms"":""Route 23"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737075,location_link,[3342],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 23""}",1
+737076,location_link,[3342],*,7754,"{""game"":""frlg"",""status"":200,""title"":""Route 23"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route23.shtml""}",1
+737077,location_link,[3343],*,5858,"{""confirms"":""Route 23"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737078,location_link,[3343],*,5860,"{""confirms"":""Route 23"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737079,location_link,[3343],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 23""}",1
+737080,location_link,[3343],*,7755,"{""game"":""rb"",""status"":200,""title"":""Route 23"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route23.shtml""}",1
+737081,location_link,[3344],*,5858,"{""confirms"":""Route 23"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737082,location_link,[3344],*,5860,"{""confirms"":""Route 23"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737083,location_link,[3344],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 23""}",1
+737084,location_link,[3344],*,7755,"{""game"":""y"",""status"":200,""title"":""Route 23"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route23.shtml""}",1
+737085,location_link,[3345],*,5861,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737086,location_link,[3345],*,5863,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737087,location_link,[3345],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 24""}",1
+737088,location_link,[3345],*,7756,"{""game"":""c"",""status"":200,""title"":""Route 24"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route24.shtml""}",1
+737089,location_link,[3346],*,5861,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737090,location_link,[3346],*,5863,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737091,location_link,[3346],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 24""}",1
+737092,location_link,[3346],*,7757,"{""game"":""frlg"",""status"":200,""title"":""Route 24"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route24.shtml""}",1
+737093,location_link,[3347],*,5861,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737094,location_link,[3347],*,5863,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737095,location_link,[3347],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 24""}",1
+737096,location_link,[3347],*,7756,"{""game"":""gs"",""status"":200,""title"":""Route 24"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route24.shtml""}",1
+737097,location_link,[3348],*,5861,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737098,location_link,[3348],*,5863,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737099,location_link,[3348],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 24""}",1
+737100,location_link,[3348],*,7758,"{""game"":""hgss"",""status"":200,""title"":""Route 24"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route24.shtml""}",1
+737101,location_link,[3349],*,5861,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737102,location_link,[3349],*,5863,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737103,location_link,[3349],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 24""}",1
+737104,location_link,[3349],*,7759,"{""game"":""rb"",""status"":200,""title"":""Route 24"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route24.shtml""}",1
+737105,location_link,[3350],*,5861,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737106,location_link,[3350],*,5863,"{""confirms"":""Route 24"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737107,location_link,[3350],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 24""}",1
+737108,location_link,[3350],*,7759,"{""game"":""y"",""status"":200,""title"":""Route 24"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route24.shtml""}",1
+737109,location_link,[3351],*,5864,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737110,location_link,[3351],*,5866,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737111,location_link,[3351],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 25""}",1
+737112,location_link,[3351],*,7760,"{""game"":""c"",""status"":200,""title"":""Route 25"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route25.shtml""}",1
+737113,location_link,[3352],*,5864,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737114,location_link,[3352],*,5866,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737115,location_link,[3352],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 25""}",1
+737116,location_link,[3352],*,7761,"{""game"":""frlg"",""status"":200,""title"":""Route 25"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route25.shtml""}",1
+737117,location_link,[3353],*,5864,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737118,location_link,[3353],*,5866,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737119,location_link,[3353],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 25""}",1
+737120,location_link,[3353],*,7760,"{""game"":""gs"",""status"":200,""title"":""Route 25"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route25.shtml""}",1
+737121,location_link,[3354],*,5864,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737122,location_link,[3354],*,5866,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737123,location_link,[3354],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 25""}",1
+737124,location_link,[3354],*,7762,"{""game"":""hgss"",""status"":200,""title"":""Route 25"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route25.shtml""}",1
+737125,location_link,[3355],*,5864,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737126,location_link,[3355],*,5866,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737127,location_link,[3355],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 25""}",1
+737128,location_link,[3355],*,7763,"{""game"":""rb"",""status"":200,""title"":""Route 25"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route25.shtml""}",1
+737129,location_link,[3356],*,5864,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737130,location_link,[3356],*,5866,"{""confirms"":""Route 25"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737131,location_link,[3356],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 25""}",1
+737132,location_link,[3356],*,7763,"{""game"":""y"",""status"":200,""title"":""Route 25"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route25.shtml""}",1
+737133,location_link,[3357],*,5867,"{""confirms"":""Route 26"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737134,location_link,[3357],*,5869,"{""confirms"":""Route 26"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737135,location_link,[3357],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 26""}",1
+737136,location_link,[3357],*,7764,"{""game"":""c"",""status"":200,""title"":""Route 26"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route26.shtml""}",1
+737137,location_link,[3358],*,5867,"{""confirms"":""Route 26"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737138,location_link,[3358],*,5869,"{""confirms"":""Route 26"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737139,location_link,[3358],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 26""}",1
+737140,location_link,[3358],*,7764,"{""game"":""gs"",""status"":200,""title"":""Route 26"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route26.shtml""}",1
+737141,location_link,[3359],*,5867,"{""confirms"":""Route 26"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737142,location_link,[3359],*,5869,"{""confirms"":""Route 26"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737143,location_link,[3359],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 26""}",1
+737144,location_link,[3359],*,7765,"{""game"":""hgss"",""status"":200,""title"":""Route 26"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route26.shtml""}",1
+737145,location_link,[3360],*,5870,"{""confirms"":""Route 27"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737146,location_link,[3360],*,5872,"{""confirms"":""Route 27"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737147,location_link,[3360],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 27""}",1
+737148,location_link,[3360],*,7766,"{""game"":""c"",""status"":200,""title"":""Route 27"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route27.shtml""}",1
+737149,location_link,[3361],*,5870,"{""confirms"":""Route 27"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737150,location_link,[3361],*,5872,"{""confirms"":""Route 27"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737151,location_link,[3361],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 27""}",1
+737152,location_link,[3361],*,7766,"{""game"":""gs"",""status"":200,""title"":""Route 27"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route27.shtml""}",1
+737153,location_link,[3362],*,5870,"{""confirms"":""Route 27"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737154,location_link,[3362],*,5872,"{""confirms"":""Route 27"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737155,location_link,[3362],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 27""}",1
+737156,location_link,[3362],*,7767,"{""game"":""hgss"",""status"":200,""title"":""Route 27"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route27.shtml""}",1
+737157,location_link,[3363],*,5873,"{""confirms"":""Route 28"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737158,location_link,[3363],*,5875,"{""confirms"":""Route 28"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737159,location_link,[3363],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 28""}",1
+737160,location_link,[3363],*,7768,"{""game"":""c"",""status"":200,""title"":""Route 28"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route28.shtml""}",1
+737161,location_link,[3364],*,5873,"{""confirms"":""Route 28"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737162,location_link,[3364],*,5875,"{""confirms"":""Route 28"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737163,location_link,[3364],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 28""}",1
+737164,location_link,[3364],*,7768,"{""game"":""gs"",""status"":200,""title"":""Route 28"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route28.shtml""}",1
+737165,location_link,[3365],*,5873,"{""confirms"":""Route 28"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737166,location_link,[3365],*,5875,"{""confirms"":""Route 28"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737167,location_link,[3365],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 28""}",1
+737168,location_link,[3365],*,7769,"{""game"":""hgss"",""status"":200,""title"":""Route 28"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route28.shtml""}",1
+737169,location_link,[3366],*,5876,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737170,location_link,[3366],*,5878,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737171,location_link,[3366],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 3""}",1
+737172,location_link,[3366],*,7770,"{""game"":""c"",""status"":200,""title"":""Route 3"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route3.shtml""}",1
+737173,location_link,[3367],*,5876,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737174,location_link,[3367],*,5878,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737175,location_link,[3367],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 3""}",1
+737176,location_link,[3367],*,7771,"{""game"":""frlg"",""status"":200,""title"":""Route 3"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route3.shtml""}",1
+737177,location_link,[3368],*,5876,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737178,location_link,[3368],*,5878,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737179,location_link,[3368],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 3""}",1
+737180,location_link,[3368],*,7770,"{""game"":""gs"",""status"":200,""title"":""Route 3"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route3.shtml""}",1
+737181,location_link,[3369],*,5876,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737182,location_link,[3369],*,5878,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737183,location_link,[3369],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 3""}",1
+737184,location_link,[3369],*,7772,"{""game"":""hgss"",""status"":200,""title"":""Route 3"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route3.shtml""}",1
+737185,location_link,[3370],*,5876,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737186,location_link,[3370],*,5878,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737187,location_link,[3370],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 3""}",1
+737188,location_link,[3370],*,7773,"{""game"":""rb"",""status"":200,""title"":""Route 3"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route3.shtml""}",1
+737189,location_link,[3371],*,5876,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737190,location_link,[3371],*,5878,"{""confirms"":""Route 3"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737191,location_link,[3371],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 3""}",1
+737192,location_link,[3371],*,7773,"{""game"":""y"",""status"":200,""title"":""Route 3"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route3.shtml""}",1
+737193,location_link,[3372],*,5879,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737194,location_link,[3372],*,5881,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737195,location_link,[3372],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 4""}",1
+737196,location_link,[3372],*,7774,"{""game"":""c"",""status"":200,""title"":""Route 4"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route4.shtml""}",1
+737197,location_link,[3373],*,5879,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737198,location_link,[3373],*,5881,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737199,location_link,[3373],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 4""}",1
+737200,location_link,[3373],*,7775,"{""game"":""frlg"",""status"":200,""title"":""Route 4"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route4.shtml""}",1
+737201,location_link,[3374],*,5879,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737202,location_link,[3374],*,5881,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737203,location_link,[3374],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 4""}",1
+737204,location_link,[3374],*,7774,"{""game"":""gs"",""status"":200,""title"":""Route 4"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route4.shtml""}",1
+737205,location_link,[3375],*,5879,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737206,location_link,[3375],*,5881,"{""confirms"":""Route 4"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737207,location_link,[3375],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 4""}",1
+737208,location_link,[3375],*,7776,"{""game"":""hgss"",""status"":200,""title"":""Route 4"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route4.shtml""}",1
+737209,location_link,[3376],*,5882,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737210,location_link,[3376],*,5884,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737211,location_link,[3376],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 5""}",1
+737212,location_link,[3376],*,7777,"{""game"":""c"",""status"":200,""title"":""Route 5"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route5.shtml""}",1
+737213,location_link,[3377],*,5882,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737214,location_link,[3377],*,5884,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737215,location_link,[3377],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 5""}",1
+737216,location_link,[3377],*,7778,"{""game"":""frlg"",""status"":200,""title"":""Route 5"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route5.shtml""}",1
+737217,location_link,[3378],*,5882,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737218,location_link,[3378],*,5884,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737219,location_link,[3378],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 5""}",1
+737220,location_link,[3378],*,7777,"{""game"":""gs"",""status"":200,""title"":""Route 5"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route5.shtml""}",1
+737221,location_link,[3379],*,5882,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737222,location_link,[3379],*,5884,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737223,location_link,[3379],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 5""}",1
+737224,location_link,[3379],*,7779,"{""game"":""hgss"",""status"":200,""title"":""Route 5"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route5.shtml""}",1
+737225,location_link,[3380],*,5882,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737226,location_link,[3380],*,5884,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737227,location_link,[3380],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 5""}",1
+737228,location_link,[3380],*,7780,"{""game"":""rb"",""status"":200,""title"":""Route 5"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route5.shtml""}",1
+737229,location_link,[3381],*,5882,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737230,location_link,[3381],*,5884,"{""confirms"":""Route 5"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737231,location_link,[3381],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 5""}",1
+737232,location_link,[3381],*,7780,"{""game"":""y"",""status"":200,""title"":""Route 5"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route5.shtml""}",1
+737233,location_link,[3382],*,5885,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737234,location_link,[3382],*,5887,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737235,location_link,[3382],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 6""}",1
+737236,location_link,[3382],*,7781,"{""game"":""c"",""status"":200,""title"":""Route 6"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route6.shtml""}",1
+737237,location_link,[3383],*,5885,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737238,location_link,[3383],*,5887,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737239,location_link,[3383],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 6""}",1
+737240,location_link,[3383],*,7782,"{""game"":""frlg"",""status"":200,""title"":""Route 6"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route6.shtml""}",1
+737241,location_link,[3384],*,5885,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737242,location_link,[3384],*,5887,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737243,location_link,[3384],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 6""}",1
+737244,location_link,[3384],*,7781,"{""game"":""gs"",""status"":200,""title"":""Route 6"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route6.shtml""}",1
+737245,location_link,[3385],*,5885,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737246,location_link,[3385],*,5887,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737247,location_link,[3385],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 6""}",1
+737248,location_link,[3385],*,7783,"{""game"":""hgss"",""status"":200,""title"":""Route 6"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route6.shtml""}",1
+737249,location_link,[3386],*,5885,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737250,location_link,[3386],*,5887,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737251,location_link,[3386],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 6""}",1
+737252,location_link,[3386],*,7784,"{""game"":""rb"",""status"":200,""title"":""Route 6"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route6.shtml""}",1
+737253,location_link,[3387],*,5885,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737254,location_link,[3387],*,5887,"{""confirms"":""Route 6"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737255,location_link,[3387],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 6""}",1
+737256,location_link,[3387],*,7784,"{""game"":""y"",""status"":200,""title"":""Route 6"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route6.shtml""}",1
+737257,location_link,[3388],*,5888,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737258,location_link,[3388],*,5890,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737259,location_link,[3388],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 7""}",1
+737260,location_link,[3388],*,7785,"{""game"":""c"",""status"":200,""title"":""Route 7"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route7.shtml""}",1
+737261,location_link,[3389],*,5888,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737262,location_link,[3389],*,5890,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737263,location_link,[3389],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 7""}",1
+737264,location_link,[3389],*,7786,"{""game"":""frlg"",""status"":200,""title"":""Route 7"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route7.shtml""}",1
+737265,location_link,[3390],*,5888,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737266,location_link,[3390],*,5890,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737267,location_link,[3390],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 7""}",1
+737268,location_link,[3390],*,7785,"{""game"":""gs"",""status"":200,""title"":""Route 7"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route7.shtml""}",1
+737269,location_link,[3391],*,5888,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737270,location_link,[3391],*,5890,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737271,location_link,[3391],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 7""}",1
+737272,location_link,[3391],*,7787,"{""game"":""hgss"",""status"":200,""title"":""Route 7"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route7.shtml""}",1
+737273,location_link,[3392],*,5888,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737274,location_link,[3392],*,5890,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737275,location_link,[3392],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 7""}",1
+737276,location_link,[3392],*,7788,"{""game"":""rb"",""status"":200,""title"":""Route 7"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route7.shtml""}",1
+737277,location_link,[3393],*,5888,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737278,location_link,[3393],*,5890,"{""confirms"":""Route 7"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737279,location_link,[3393],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 7""}",1
+737280,location_link,[3393],*,7788,"{""game"":""y"",""status"":200,""title"":""Route 7"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route7.shtml""}",1
+737281,location_link,[3394],*,5891,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737282,location_link,[3394],*,5893,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737283,location_link,[3394],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 8""}",1
+737284,location_link,[3394],*,7789,"{""game"":""c"",""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route8.shtml""}",1
+737285,location_link,[3395],*,5891,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737286,location_link,[3395],*,5893,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737287,location_link,[3395],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 8""}",1
+737288,location_link,[3395],*,7790,"{""game"":""frlg"",""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route8.shtml""}",1
+737289,location_link,[3396],*,5891,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737290,location_link,[3396],*,5893,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737291,location_link,[3396],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 8""}",1
+737292,location_link,[3396],*,7789,"{""game"":""gs"",""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route8.shtml""}",1
+737293,location_link,[3397],*,5891,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737294,location_link,[3397],*,5893,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737295,location_link,[3397],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 8""}",1
+737296,location_link,[3397],*,7791,"{""game"":""hgss"",""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route8.shtml""}",1
+737297,location_link,[3398],*,5891,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737298,location_link,[3398],*,5893,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737299,location_link,[3398],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 8""}",1
+737300,location_link,[3398],*,7792,"{""game"":""rb"",""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route8.shtml""}",1
+737301,location_link,[3399],*,5891,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737302,location_link,[3399],*,5893,"{""confirms"":""Route 8"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737303,location_link,[3399],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 8""}",1
+737304,location_link,[3399],*,7792,"{""game"":""y"",""status"":200,""title"":""Route 8"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route8.shtml""}",1
+737305,location_link,[3400],*,5894,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737306,location_link,[3400],*,5896,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737307,location_link,[3400],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 9""}",1
+737308,location_link,[3400],*,7793,"{""game"":""c"",""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route9.shtml""}",1
+737309,location_link,[3401],*,5894,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737310,location_link,[3401],*,5896,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737311,location_link,[3401],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 9""}",1
+737312,location_link,[3401],*,7794,"{""game"":""frlg"",""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route9.shtml""}",1
+737313,location_link,[3402],*,5894,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737314,location_link,[3402],*,5896,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737315,location_link,[3402],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 9""}",1
+737316,location_link,[3402],*,7793,"{""game"":""gs"",""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route9.shtml""}",1
+737317,location_link,[3403],*,5894,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737318,location_link,[3403],*,5896,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737319,location_link,[3403],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 9""}",1
+737320,location_link,[3403],*,7795,"{""game"":""hgss"",""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route9.shtml""}",1
+737321,location_link,[3404],*,5894,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737322,location_link,[3404],*,5896,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737323,location_link,[3404],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 9""}",1
+737324,location_link,[3404],*,7796,"{""game"":""rb"",""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route9.shtml""}",1
+737325,location_link,[3405],*,5894,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737326,location_link,[3405],*,5896,"{""confirms"":""Route 9"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737327,location_link,[3405],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 9""}",1
+737328,location_link,[3405],*,7796,"{""game"":""y"",""status"":200,""title"":""Route 9"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route9.shtml""}",1
+737329,location_link,[3406],*,5897,"{""confirms"":""Safari Zone"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737330,location_link,[3406],*,5899,"{""confirms"":""Safari Zone"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737331,location_link,[3406],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Safari Zone""}",1
+737332,location_link,[3406],*,7797,"{""game"":""frlg"",""status"":200,""title"":""Safari Zone"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/safarizone.shtml""}",1
+737333,location_link,[3407],*,5897,"{""confirms"":""Safari Zone"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737334,location_link,[3407],*,5899,"{""confirms"":""Safari Zone"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737335,location_link,[3407],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Safari Zone""}",1
+737336,location_link,[3407],*,7798,"{""game"":""rb"",""status"":200,""title"":""Safari Zone"",""url"":""https://www.serebii.net/pokearth/kanto/1st/safarizone.shtml""}",1
+737337,location_link,[3408],*,5897,"{""confirms"":""Safari Zone"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737338,location_link,[3408],*,5899,"{""confirms"":""Safari Zone"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737339,location_link,[3408],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Safari Zone""}",1
+737340,location_link,[3408],*,7798,"{""game"":""y"",""status"":200,""title"":""Safari Zone"",""url"":""https://www.serebii.net/pokearth/kanto/1st/safarizone.shtml""}",1
+737341,location_link,[3409],*,5900,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737342,location_link,[3409],*,5902,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737343,location_link,[3409],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 19""}",1
+737344,location_link,[3409],*,7799,"{""game"":""c"",""status"":200,""title"":""Route 19"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route19.shtml""}",1
+737345,location_link,[3410],*,5900,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737346,location_link,[3410],*,5902,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737347,location_link,[3410],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 19""}",1
+737348,location_link,[3410],*,7800,"{""game"":""frlg"",""status"":200,""title"":""Route 19"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route19.shtml""}",1
+737349,location_link,[3411],*,5900,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737350,location_link,[3411],*,5902,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737351,location_link,[3411],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 19""}",1
+737352,location_link,[3411],*,7799,"{""game"":""gs"",""status"":200,""title"":""Route 19"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route19.shtml""}",1
+737353,location_link,[3412],*,5900,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737354,location_link,[3412],*,5902,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737355,location_link,[3412],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 19""}",1
+737356,location_link,[3412],*,7801,"{""game"":""hgss"",""status"":200,""title"":""Route 19"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route19.shtml""}",1
+737357,location_link,[3413],*,5900,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737358,location_link,[3413],*,5902,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737359,location_link,[3413],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 19""}",1
+737360,location_link,[3413],*,7802,"{""game"":""rb"",""status"":200,""title"":""Route 19"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route19.shtml""}",1
+737361,location_link,[3414],*,5900,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737362,location_link,[3414],*,5902,"{""confirms"":""Route 19"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737363,location_link,[3414],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 19""}",1
+737364,location_link,[3414],*,7802,"{""game"":""y"",""status"":200,""title"":""Route 19"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route19.shtml""}",1
+737365,location_link,[3415],*,5903,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737366,location_link,[3415],*,5905,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737367,location_link,[3415],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 20""}",1
+737368,location_link,[3415],*,7803,"{""game"":""c"",""status"":200,""title"":""Route 20"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route20.shtml""}",1
+737369,location_link,[3416],*,5903,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737370,location_link,[3416],*,5905,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737371,location_link,[3416],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 20""}",1
+737372,location_link,[3416],*,7804,"{""game"":""frlg"",""status"":200,""title"":""Route 20"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route20.shtml""}",1
+737373,location_link,[3417],*,5903,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737374,location_link,[3417],*,5905,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737375,location_link,[3417],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 20""}",1
+737376,location_link,[3417],*,7803,"{""game"":""gs"",""status"":200,""title"":""Route 20"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route20.shtml""}",1
+737377,location_link,[3418],*,5903,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737378,location_link,[3418],*,5905,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737379,location_link,[3418],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 20""}",1
+737380,location_link,[3418],*,7805,"{""game"":""hgss"",""status"":200,""title"":""Route 20"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route20.shtml""}",1
+737381,location_link,[3419],*,5903,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737382,location_link,[3419],*,5905,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737383,location_link,[3419],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 20""}",1
+737384,location_link,[3419],*,7806,"{""game"":""rb"",""status"":200,""title"":""Route 20"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route20.shtml""}",1
+737385,location_link,[3420],*,5903,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737386,location_link,[3420],*,5905,"{""confirms"":""Route 20"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737387,location_link,[3420],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 20""}",1
+737388,location_link,[3420],*,7806,"{""game"":""y"",""status"":200,""title"":""Route 20"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route20.shtml""}",1
+737389,location_link,[3421],*,5906,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737390,location_link,[3421],*,5908,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737391,location_link,[3421],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 21""}",1
+737392,location_link,[3421],*,7807,"{""game"":""c"",""status"":200,""title"":""Route 21"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route21.shtml""}",1
+737393,location_link,[3422],*,5906,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737394,location_link,[3422],*,5908,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737395,location_link,[3422],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Route 21""}",1
+737396,location_link,[3422],*,7808,"{""game"":""frlg"",""status"":200,""title"":""Route 21"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/route21.shtml""}",1
+737397,location_link,[3423],*,5906,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737398,location_link,[3423],*,5908,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737399,location_link,[3423],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Route 21""}",1
+737400,location_link,[3423],*,7807,"{""game"":""gs"",""status"":200,""title"":""Route 21"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/route21.shtml""}",1
+737401,location_link,[3424],*,5906,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737402,location_link,[3424],*,5908,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737403,location_link,[3424],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Route 21""}",1
+737404,location_link,[3424],*,7809,"{""game"":""hgss"",""status"":200,""title"":""Route 21"",""url"":""https://www.serebii.net/pokearth/kanto/4th/route21.shtml""}",1
+737405,location_link,[3425],*,5906,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737406,location_link,[3425],*,5908,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737407,location_link,[3425],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 21""}",1
+737408,location_link,[3425],*,7810,"{""game"":""rb"",""status"":200,""title"":""Route 21"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route21.shtml""}",1
+737409,location_link,[3426],*,5906,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737410,location_link,[3426],*,5908,"{""confirms"":""Route 21"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737411,location_link,[3426],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Route 21""}",1
+737412,location_link,[3426],*,7810,"{""game"":""y"",""status"":200,""title"":""Route 21"",""url"":""https://www.serebii.net/pokearth/kanto/1st/route21.shtml""}",1
+737413,location_link,[3427],*,5909,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737414,location_link,[3427],*,5911,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737415,location_link,[3427],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Victory Road""}",1
+737416,location_link,[3427],*,7811,"{""game"":""c"",""status"":200,""title"":""Victory Road"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/victoryroad.shtml""}",1
+737417,location_link,[3428],*,5909,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737418,location_link,[3428],*,5911,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737419,location_link,[3428],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Victory Road""}",1
+737420,location_link,[3428],*,7811,"{""game"":""gs"",""status"":200,""title"":""Victory Road"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/victoryroad.shtml""}",1
+737421,location_link,[3429],*,5909,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737422,location_link,[3429],*,5911,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737423,location_link,[3429],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Victory Road""}",1
+737424,location_link,[3429],*,7812,"{""game"":""hgss"",""status"":200,""title"":""Victory Road"",""url"":""https://www.serebii.net/pokearth/kanto/4th/victoryroad.shtml""}",1
+737425,location_link,[3430],*,5909,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737426,location_link,[3430],*,5911,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737427,location_link,[3430],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Victory Road""}",1
+737428,location_link,[3430],*,7813,"{""game"":""frlg"",""status"":200,""title"":""Victory Road"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/victoryroad.shtml""}",1
+737429,location_link,[3431],*,5909,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737430,location_link,[3431],*,5911,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737431,location_link,[3431],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Victory Road""}",1
+737432,location_link,[3431],*,7814,"{""game"":""rb"",""status"":200,""title"":""Victory Road"",""url"":""https://www.serebii.net/pokearth/kanto/1st/victoryroad.shtml""}",1
+737433,location_link,[3432],*,5909,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737434,location_link,[3432],*,5911,"{""confirms"":""Victory Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737435,location_link,[3432],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Victory Road""}",1
+737436,location_link,[3432],*,7814,"{""game"":""y"",""status"":200,""title"":""Victory Road"",""url"":""https://www.serebii.net/pokearth/kanto/1st/victoryroad.shtml""}",1
+737437,location_link,[3433],*,5912,"{""confirms"":""Kindle Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737438,location_link,[3433],*,5914,"{""confirms"":""Kindle Road"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737439,location_link,[3433],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Kindle Road""}",1
+737440,location_link,[3433],*,7815,"{""game"":""frlg"",""status"":200,""title"":""Kindle Road"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/kindleroad.shtml""}",1
+737441,location_link,[3434],*,5930,"{""confirms"":""Lost Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737442,location_link,[3434],*,5932,"{""confirms"":""Lost Cave"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737443,location_link,[3434],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Lost Cave""}",1
+737444,location_link,[3434],*,7816,"{""game"":""frlg"",""status"":200,""title"":""Lost Cave"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/lostcave.shtml""}",1
+737445,location_link,[3435],*,5945,"{""confirms"":""Memorial Pillar"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737446,location_link,[3435],*,5947,"{""confirms"":""Memorial Pillar"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737447,location_link,[3435],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Memorial Pillar""}",1
+737448,location_link,[3435],*,7817,"{""game"":""frlg"",""status"":200,""title"":""Memorial Pillar"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/memorialpillar.shtml""}",1
+737449,location_link,[3436],*,5961,"{""confirms"":""Mt. Ember"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737450,location_link,[3436],*,5963,"{""confirms"":""Mt. Ember"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737451,location_link,[3436],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Mt. Ember""}",1
+737452,location_link,[3436],*,7818,"{""game"":""frlg"",""status"":200,""title"":""Mt. Ember"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/mt.ember.shtml""}",1
+737453,location_link,[3437],*,5964,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737454,location_link,[3437],*,5966,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737455,location_link,[3437],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Mt. Moon""}",1
+737456,location_link,[3437],*,7819,"{""game"":""c"",""status"":200,""title"":""Mt. Moon"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/mt.moon.shtml""}",1
+737457,location_link,[3438],*,5964,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737458,location_link,[3438],*,5966,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737459,location_link,[3438],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Mt. Moon""}",1
+737460,location_link,[3438],*,7820,"{""game"":""frlg"",""status"":200,""title"":""Mt. Moon"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/mt.moon.shtml""}",1
+737461,location_link,[3439],*,5964,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737462,location_link,[3439],*,5966,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737463,location_link,[3439],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Mt. Moon""}",1
+737464,location_link,[3439],*,7819,"{""game"":""gs"",""status"":200,""title"":""Mt. Moon"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/mt.moon.shtml""}",1
+737465,location_link,[3440],*,5964,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737466,location_link,[3440],*,5966,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737467,location_link,[3440],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Mt. Moon""}",1
+737468,location_link,[3440],*,7821,"{""game"":""hgss"",""status"":200,""title"":""Mt. Moon"",""url"":""https://www.serebii.net/pokearth/kanto/4th/mt.moon.shtml""}",1
+737469,location_link,[3441],*,5964,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737470,location_link,[3441],*,5966,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737471,location_link,[3441],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Mt. Moon""}",1
+737472,location_link,[3441],*,7822,"{""game"":""rb"",""status"":200,""title"":""Mt. Moon"",""url"":""https://www.serebii.net/pokearth/kanto/1st/mt.moon.shtml""}",1
+737473,location_link,[3442],*,5964,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737474,location_link,[3442],*,5966,"{""confirms"":""Mt. Moon"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737475,location_link,[3442],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Mt. Moon""}",1
+737476,location_link,[3442],*,7822,"{""game"":""y"",""status"":200,""title"":""Mt. Moon"",""url"":""https://www.serebii.net/pokearth/kanto/1st/mt.moon.shtml""}",1
+737477,location_link,[3443],*,5981,"{""confirms"":""Navel Rock"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737478,location_link,[3443],*,5983,"{""confirms"":""Navel Rock"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737479,location_link,[3443],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Navel Rock""}",1
+737480,location_link,[3443],*,7823,"{""game"":""frlg"",""status"":200,""title"":""Navel Rock"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/navelrock.shtml""}",1
+737481,location_link,[3444],*,5999,"{""confirms"":""One Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737482,location_link,[3444],*,6001,"{""confirms"":""One Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737483,location_link,[3444],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""One Island""}",1
+737484,location_link,[3444],*,7824,"{""game"":""frlg"",""status"":200,""title"":""One Island"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/oneisland.shtml""}",1
+737485,location_link,[3445],*,6011,"{""confirms"":""Outcast Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737486,location_link,[3445],*,6013,"{""confirms"":""Outcast Island"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737487,location_link,[3445],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Outcast Island""}",1
+737488,location_link,[3445],*,7825,"{""game"":""frlg"",""status"":200,""title"":""Outcast Island"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/outcastisland.shtml""}",1
+737489,location_link,[3446],*,6017,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737490,location_link,[3446],*,6019,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737491,location_link,[3446],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Pallet Town""}",1
+737492,location_link,[3446],*,7826,"{""game"":""c"",""status"":200,""title"":""Pallet Town"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/pallettown.shtml""}",1
+737493,location_link,[3447],*,6017,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737494,location_link,[3447],*,6019,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737495,location_link,[3447],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Pallet Town""}",1
+737496,location_link,[3447],*,7827,"{""game"":""frlg"",""status"":200,""title"":""Pallet Town"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/pallettown.shtml""}",1
+737497,location_link,[3448],*,6017,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737498,location_link,[3448],*,6019,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737499,location_link,[3448],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Pallet Town""}",1
+737500,location_link,[3448],*,7826,"{""game"":""gs"",""status"":200,""title"":""Pallet Town"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/pallettown.shtml""}",1
+737501,location_link,[3449],*,6017,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737502,location_link,[3449],*,6019,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737503,location_link,[3449],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Pallet Town""}",1
+737504,location_link,[3449],*,7828,"{""game"":""hgss"",""status"":200,""title"":""Pallet Town"",""url"":""https://www.serebii.net/pokearth/kanto/4th/pallettown.shtml""}",1
+737505,location_link,[3450],*,6017,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737506,location_link,[3450],*,6019,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737507,location_link,[3450],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Pallet Town""}",1
+737508,location_link,[3450],*,7829,"{""game"":""rb"",""status"":200,""title"":""Pallet Town"",""url"":""https://www.serebii.net/pokearth/kanto/1st/pallettown.shtml""}",1
+737509,location_link,[3451],*,6017,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737510,location_link,[3451],*,6019,"{""confirms"":""Pallet Town"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737511,location_link,[3451],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Pallet Town""}",1
+737512,location_link,[3451],*,7829,"{""game"":""y"",""status"":200,""title"":""Pallet Town"",""url"":""https://www.serebii.net/pokearth/kanto/1st/pallettown.shtml""}",1
+737513,location_link,[3452],*,6023,"{""confirms"":""Pattern Bush"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737514,location_link,[3452],*,6025,"{""confirms"":""Pattern Bush"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737515,location_link,[3452],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Pattern Bush""}",1
+737516,location_link,[3452],*,7830,"{""game"":""frlg"",""status"":200,""title"":""Pattern Bush"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/patternbush.shtml""}",1
+737517,location_link,[3453],*,6032,"{""confirms"":""Pewter City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737518,location_link,[3453],*,6034,"{""confirms"":""Pewter City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737519,location_link,[3453],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Pewter City""}",1
+737520,location_link,[3453],*,7831,"{""game"":""gs"",""status"":200,""title"":""Pewter City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/pewtercity.shtml""}",1
+737521,location_link,[3454],*,6032,"{""confirms"":""Pewter City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737522,location_link,[3454],*,6034,"{""confirms"":""Pewter City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737523,location_link,[3454],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Pewter City""}",1
+737524,location_link,[3454],*,7832,"{""game"":""hgss"",""status"":200,""title"":""Pewter City"",""url"":""https://www.serebii.net/pokearth/kanto/4th/pewtercity.shtml""}",1
+737525,location_link,[3455],*,6035,"{""confirms"":""Pokémon Mansion"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737526,location_link,[3455],*,6037,"{""confirms"":""Pokémon Mansion"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737527,location_link,[3455],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Pokémon Mansion""}",1
+737528,location_link,[3455],*,7833,"{""game"":""frlg"",""status"":200,""title"":""Pokémon Mansion"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/pokemonmansion.shtml""}",1
+737529,location_link,[3456],*,6035,"{""confirms"":""Pokémon Mansion"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737530,location_link,[3456],*,6037,"{""confirms"":""Pokémon Mansion"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737531,location_link,[3456],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Pokémon Mansion""}",1
+737532,location_link,[3456],*,7834,"{""game"":""rb"",""status"":200,""title"":""Pokémon Mansion"",""url"":""https://www.serebii.net/pokearth/kanto/1st/pokemonmansion.shtml""}",1
+737533,location_link,[3457],*,6035,"{""confirms"":""Pokémon Mansion"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737534,location_link,[3457],*,6037,"{""confirms"":""Pokémon Mansion"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737535,location_link,[3457],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Pokémon Mansion""}",1
+737536,location_link,[3457],*,7834,"{""game"":""y"",""status"":200,""title"":""Pokémon Mansion"",""url"":""https://www.serebii.net/pokearth/kanto/1st/pokemonmansion.shtml""}",1
+737537,location_link,[3458],*,6038,"{""confirms"":""Pokémon Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737538,location_link,[3458],*,6040,"{""confirms"":""Pokémon Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737539,location_link,[3458],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Pokémon Tower""}",1
+737540,location_link,[3458],*,7835,"{""game"":""frlg"",""status"":200,""title"":""Pokémon Tower"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/pokemontower.shtml""}",1
+737541,location_link,[3459],*,6038,"{""confirms"":""Pokémon Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737542,location_link,[3459],*,6040,"{""confirms"":""Pokémon Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737543,location_link,[3459],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Pokémon Tower""}",1
+737544,location_link,[3459],*,7836,"{""game"":""rb"",""status"":200,""title"":""Pokémon Tower"",""url"":""https://www.serebii.net/pokearth/kanto/1st/pokemontower.shtml""}",1
+737545,location_link,[3460],*,6038,"{""confirms"":""Pokémon Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737546,location_link,[3460],*,6040,"{""confirms"":""Pokémon Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737547,location_link,[3460],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Pokémon Tower""}",1
+737548,location_link,[3460],*,7836,"{""game"":""y"",""status"":200,""title"":""Pokémon Tower"",""url"":""https://www.serebii.net/pokearth/kanto/1st/pokemontower.shtml""}",1
+737549,location_link,[3461],*,6047,"{""confirms"":""Resort Gorgeous"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737550,location_link,[3461],*,6049,"{""confirms"":""Resort Gorgeous"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737551,location_link,[3461],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Resort Gorgeous""}",1
+737552,location_link,[3461],*,7837,"{""game"":""frlg"",""status"":200,""title"":""Resort Gorgeous"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/resortgorgeous.shtml""}",1
+737553,location_link,[3462],*,6052,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737554,location_link,[3462],*,6054,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737555,location_link,[3462],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Rock Tunnel""}",1
+737556,location_link,[3462],*,7838,"{""game"":""c"",""status"":200,""title"":""Rock Tunnel"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/rocktunnel.shtml""}",1
+737557,location_link,[3463],*,6052,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737558,location_link,[3463],*,6054,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737559,location_link,[3463],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Rock Tunnel""}",1
+737560,location_link,[3463],*,7839,"{""game"":""frlg"",""status"":200,""title"":""Rock Tunnel"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/rocktunnel.shtml""}",1
+737561,location_link,[3464],*,6052,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737562,location_link,[3464],*,6054,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737563,location_link,[3464],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Rock Tunnel""}",1
+737564,location_link,[3464],*,7838,"{""game"":""gs"",""status"":200,""title"":""Rock Tunnel"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/rocktunnel.shtml""}",1
+737565,location_link,[3465],*,6052,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737566,location_link,[3465],*,6054,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737567,location_link,[3465],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Rock Tunnel""}",1
+737568,location_link,[3465],*,7840,"{""game"":""hgss"",""status"":200,""title"":""Rock Tunnel"",""url"":""https://www.serebii.net/pokearth/kanto/4th/rocktunnel.shtml""}",1
+737569,location_link,[3466],*,6052,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737570,location_link,[3466],*,6054,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737571,location_link,[3466],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Rock Tunnel""}",1
+737572,location_link,[3466],*,7841,"{""game"":""rb"",""status"":200,""title"":""Rock Tunnel"",""url"":""https://www.serebii.net/pokearth/kanto/1st/rocktunnel.shtml""}",1
+737573,location_link,[3467],*,6052,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737574,location_link,[3467],*,6054,"{""confirms"":""Rock Tunnel"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737575,location_link,[3467],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Rock Tunnel""}",1
+737576,location_link,[3467],*,7841,"{""game"":""y"",""status"":200,""title"":""Rock Tunnel"",""url"":""https://www.serebii.net/pokearth/kanto/1st/rocktunnel.shtml""}",1
+737577,location_link,[3468],*,6055,"{""confirms"":""Ruin Valley"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737578,location_link,[3468],*,6057,"{""confirms"":""Ruin Valley"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737579,location_link,[3468],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Ruin Valley""}",1
+737580,location_link,[3468],*,7842,"{""game"":""frlg"",""status"":200,""title"":""Ruin Valley"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/ruinvalley.shtml""}",1
+737581,location_link,[3469],*,6070,"{""confirms"":""Saffron City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737582,location_link,[3469],*,6072,"{""confirms"":""Saffron City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737583,location_link,[3469],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Saffron City""}",1
+737584,location_link,[3469],*,7843,"{""game"":""frlg"",""status"":200,""title"":""Saffron City"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/saffroncity.shtml""}",1
+737585,location_link,[3470],*,6070,"{""confirms"":""Saffron City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737586,location_link,[3470],*,6072,"{""confirms"":""Saffron City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737587,location_link,[3470],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Saffron City""}",1
+737588,location_link,[3470],*,7844,"{""game"":""hgss"",""status"":200,""title"":""Saffron City"",""url"":""https://www.serebii.net/pokearth/kanto/4th/saffroncity.shtml""}",1
+737589,location_link,[3471],*,6076,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737590,location_link,[3471],*,6078,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737591,location_link,[3471],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Seafoam Islands""}",1
+737592,location_link,[3471],*,7845,"{""game"":""frlg"",""status"":200,""title"":""Seafoam Islands"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/seafoamislands.shtml""}",1
+737593,location_link,[3472],*,6076,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737594,location_link,[3472],*,6078,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737595,location_link,[3472],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Seafoam Islands""}",1
+737596,location_link,[3472],*,7846,"{""game"":""hgss"",""status"":200,""title"":""Seafoam Islands"",""url"":""https://www.serebii.net/pokearth/kanto/4th/seafoamislands.shtml""}",1
+737597,location_link,[3473],*,6076,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737598,location_link,[3473],*,6078,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737599,location_link,[3473],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Seafoam Islands""}",1
+737600,location_link,[3473],*,7847,"{""game"":""rb"",""status"":200,""title"":""Seafoam Islands"",""url"":""https://www.serebii.net/pokearth/kanto/1st/seafoamislands.shtml""}",1
+737601,location_link,[3474],*,6076,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737602,location_link,[3474],*,6078,"{""confirms"":""Seafoam Islands"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737603,location_link,[3474],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Seafoam Islands""}",1
+737604,location_link,[3474],*,7847,"{""game"":""y"",""status"":200,""title"":""Seafoam Islands"",""url"":""https://www.serebii.net/pokearth/kanto/1st/seafoamislands.shtml""}",1
+737605,location_link,[3475],*,6088,"{""confirms"":""Silph Co."",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737606,location_link,[3475],*,6090,"{""confirms"":""Silph Co."",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737607,location_link,[3475],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Silph Co.""}",1
+737608,location_link,[3475],*,7848,"{""game"":""frlg"",""status"":200,""title"":""Silph Co."",""url"":""https://www.serebii.net/pokearth/kanto/3rd/silphco.shtml""}",1
+737609,location_link,[3476],*,6220,"{""confirms"":""SS Anne"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737610,location_link,[3476],*,6222,"{""confirms"":""SS Anne"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737611,location_link,[3476],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""SS Anne""}",1
+737612,location_link,[3476],*,7849,"{""game"":""frlg"",""status"":200,""title"":""SS Anne"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/ssanne.shtml""}",1
+737613,location_link,[3477],*,6229,"{""confirms"":""Tanoby Ruins"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737614,location_link,[3477],*,6231,"{""confirms"":""Tanoby Ruins"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737615,location_link,[3477],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Tanoby Ruins""}",1
+737616,location_link,[3477],*,7850,"{""game"":""frlg"",""status"":200,""title"":""Tanoby Ruins"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/tanobyruins.shtml""}",1
+737617,location_link,[3478],*,6239,"{""confirms"":""Three Isle Port"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737618,location_link,[3478],*,6241,"{""confirms"":""Three Isle Port"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737619,location_link,[3478],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Three Isle Port""}",1
+737620,location_link,[3478],*,7851,"{""game"":""frlg"",""status"":200,""title"":""Three Isle Port"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/threeisleport.shtml""}",1
+737621,location_link,[3479],*,6244,"{""confirms"":""Trainer Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737622,location_link,[3479],*,6246,"{""confirms"":""Trainer Tower"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737623,location_link,[3479],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Trainer Tower""}",1
+737624,location_link,[3479],*,7852,"{""game"":""frlg"",""status"":200,""title"":""Trainer Tower"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/trainertower.shtml""}",1
+737625,location_link,[3480],*,6247,"{""confirms"":""Treasure Beach"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737626,location_link,[3480],*,6249,"{""confirms"":""Treasure Beach"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737627,location_link,[3480],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Treasure Beach""}",1
+737628,location_link,[3480],*,7853,"{""game"":""frlg"",""status"":200,""title"":""Treasure Beach"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/treasurebeach.shtml""}",1
+737629,location_link,[3481],*,6273,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737630,location_link,[3481],*,6275,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737631,location_link,[3481],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Vermillion City""}",1
+737632,location_link,[3481],*,7854,"{""game"":""c"",""status"":200,""title"":""Vermillion City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/vermillioncity.shtml""}",1
+737633,location_link,[3482],*,6273,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737634,location_link,[3482],*,6275,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737635,location_link,[3482],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Vermillion City""}",1
+737636,location_link,[3482],*,7855,"{""game"":""frlg"",""status"":200,""title"":""Vermillion City"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/vermillioncity.shtml""}",1
+737637,location_link,[3483],*,6273,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737638,location_link,[3483],*,6275,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737639,location_link,[3483],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Vermillion City""}",1
+737640,location_link,[3483],*,7854,"{""game"":""gs"",""status"":200,""title"":""Vermillion City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/vermillioncity.shtml""}",1
+737641,location_link,[3484],*,6273,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737642,location_link,[3484],*,6275,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737643,location_link,[3484],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Vermillion City""}",1
+737644,location_link,[3484],*,7856,"{""game"":""hgss"",""status"":200,""title"":""Vermillion City"",""url"":""https://www.serebii.net/pokearth/kanto/4th/vermillioncity.shtml""}",1
+737645,location_link,[3485],*,6273,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737646,location_link,[3485],*,6275,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737647,location_link,[3485],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Vermillion City""}",1
+737648,location_link,[3485],*,7857,"{""game"":""rb"",""status"":200,""title"":""Vermillion City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/vermillioncity.shtml""}",1
+737649,location_link,[3486],*,6273,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737650,location_link,[3486],*,6275,"{""confirms"":""Vermillion City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737651,location_link,[3486],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Vermillion City""}",1
+737652,location_link,[3486],*,7857,"{""game"":""y"",""status"":200,""title"":""Vermillion City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/vermillioncity.shtml""}",1
+737653,location_link,[3487],*,6279,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737654,location_link,[3487],*,6281,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737655,location_link,[3487],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Viridian City""}",1
+737656,location_link,[3487],*,7858,"{""game"":""c"",""status"":200,""title"":""Viridian City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/viridiancity.shtml""}",1
+737657,location_link,[3488],*,6279,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737658,location_link,[3488],*,6281,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737659,location_link,[3488],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Viridian City""}",1
+737660,location_link,[3488],*,7859,"{""game"":""frlg"",""status"":200,""title"":""Viridian City"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/viridiancity.shtml""}",1
+737661,location_link,[3489],*,6279,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737662,location_link,[3489],*,6281,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737663,location_link,[3489],*,7652,"{""directory"":""/pokearth/kanto/2nd/"",""lists"":""Viridian City""}",1
+737664,location_link,[3489],*,7858,"{""game"":""gs"",""status"":200,""title"":""Viridian City"",""url"":""https://www.serebii.net/pokearth/kanto/2nd/viridiancity.shtml""}",1
+737665,location_link,[3490],*,6279,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737666,location_link,[3490],*,6281,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737667,location_link,[3490],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Viridian City""}",1
+737668,location_link,[3490],*,7860,"{""game"":""hgss"",""status"":200,""title"":""Viridian City"",""url"":""https://www.serebii.net/pokearth/kanto/4th/viridiancity.shtml""}",1
+737669,location_link,[3491],*,6279,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737670,location_link,[3491],*,6281,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737671,location_link,[3491],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Viridian City""}",1
+737672,location_link,[3491],*,7861,"{""game"":""rb"",""status"":200,""title"":""Viridian City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/viridiancity.shtml""}",1
+737673,location_link,[3492],*,6279,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737674,location_link,[3492],*,6281,"{""confirms"":""Viridian City"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737675,location_link,[3492],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Viridian City""}",1
+737676,location_link,[3492],*,7861,"{""game"":""y"",""status"":200,""title"":""Viridian City"",""url"":""https://www.serebii.net/pokearth/kanto/1st/viridiancity.shtml""}",1
+737677,location_link,[3493],*,6282,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737678,location_link,[3493],*,6284,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737679,location_link,[3493],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Viridian Forest""}",1
+737680,location_link,[3493],*,7862,"{""game"":""frlg"",""status"":200,""title"":""Viridian Forest"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/viridianforest.shtml""}",1
+737681,location_link,[3494],*,6282,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737682,location_link,[3494],*,6284,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737683,location_link,[3494],*,7655,"{""directory"":""/pokearth/kanto/4th/"",""lists"":""Viridian Forest""}",1
+737684,location_link,[3494],*,7863,"{""game"":""hgss"",""status"":200,""title"":""Viridian Forest"",""url"":""https://www.serebii.net/pokearth/kanto/4th/viridianforest.shtml""}",1
+737685,location_link,[3495],*,6282,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737686,location_link,[3495],*,6284,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737687,location_link,[3495],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Viridian Forest""}",1
+737688,location_link,[3495],*,7864,"{""game"":""rb"",""status"":200,""title"":""Viridian Forest"",""url"":""https://www.serebii.net/pokearth/kanto/1st/viridianforest.shtml""}",1
+737689,location_link,[3496],*,6282,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737690,location_link,[3496],*,6284,"{""confirms"":""Viridian Forest"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737691,location_link,[3496],*,7643,"{""directory"":""/pokearth/kanto/1st/"",""lists"":""Viridian Forest""}",1
+737692,location_link,[3496],*,7864,"{""game"":""y"",""status"":200,""title"":""Viridian Forest"",""url"":""https://www.serebii.net/pokearth/kanto/1st/viridianforest.shtml""}",1
+737693,location_link,[3497],*,6285,"{""confirms"":""Water Labyrinth"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737694,location_link,[3497],*,6287,"{""confirms"":""Water Labyrinth"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737695,location_link,[3497],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Water Labyrinth""}",1
+737696,location_link,[3497],*,7865,"{""game"":""frlg"",""status"":200,""title"":""Water Labyrinth"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/waterlabyrinth.shtml""}",1
+737697,location_link,[3498],*,6288,"{""confirms"":""Water Path"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737698,location_link,[3498],*,6290,"{""confirms"":""Water Path"",""via"":""same name as the Pokéarth page of the location, same region""}",1
+737699,location_link,[3498],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Water Path""}",1
+737700,location_link,[3498],*,7866,"{""game"":""frlg"",""status"":200,""title"":""Water Path"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/waterpath.shtml""}",1

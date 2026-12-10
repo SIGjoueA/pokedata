@@ -1,0 +1,234 @@
+{
+ "added": [],
+ "by_game_pergame": {
+  "c": 39,
+  "frlg": 73,
+  "gs": 39,
+  "hgss": 44,
+  "rb": 42,
+  "y": 42
+ },
+ "checked": {
+  "bulbapedia": 371,
+  "links_http_ok": 1085,
+  "pokepedia": 368,
+  "serebii": 346
+ },
+ "corrected": [],
+ "interactive_audit": {
+  "b2w2": {
+   "interactive": 63,
+   "locations": 68,
+   "open": 5,
+   "uncovered": 0,
+   "uncovered_ids": []
+  },
+  "bw": {
+   "interactive": 51,
+   "locations": 52,
+   "open": 1,
+   "uncovered": 0,
+   "uncovered_ids": []
+  },
+  "c": {
+   "interactive": 76,
+   "locations": 81,
+   "open": 4,
+   "uncovered": 1,
+   "uncovered_ids": [
+    "bell-tower"
+   ]
+  },
+  "dp": {
+   "interactive": 53,
+   "locations": 69,
+   "open": 16,
+   "uncovered": 0,
+   "uncovered_ids": []
+  },
+  "e": {
+   "interactive": 47,
+   "locations": 70,
+   "open": 18,
+   "uncovered": 5,
+   "uncovered_ids": [
+    "birth-island",
+    "faraway-island",
+    "marine-cave",
+    "navel-rock",
+    "terra-cave"
+   ]
+  },
+  "frlg": {
+   "interactive": 65,
+   "locations": 74,
+   "open": 7,
+   "uncovered": 2,
+   "uncovered_ids": [
+    "silph-co",
+    "ss-anne"
+   ]
+  },
+  "gs": {
+   "interactive": 75,
+   "locations": 81,
+   "open": 5,
+   "uncovered": 1,
+   "uncovered_ids": [
+    "bell-tower"
+   ]
+  },
+  "hgss": {
+   "interactive": 82,
+   "locations": 94,
+   "open": 12,
+   "uncovered": 0,
+   "uncovered_ids": []
+  },
+  "pt": {
+   "interactive": 54,
+   "locations": 73,
+   "open": 13,
+   "uncovered": 6,
+   "uncovered_ids": [
+    "distortion-world",
+    "lake-acuity",
+    "lake-valor",
+    "maniac-tunnel",
+    "sendoff-spring",
+    "trophy-garden"
+   ]
+  },
+  "rb": {
+   "interactive": 38,
+   "locations": 42,
+   "open": 4,
+   "uncovered": 0,
+   "uncovered_ids": []
+  },
+  "rs": {
+   "interactive": 46,
+   "locations": 60,
+   "open": 14,
+   "uncovered": 0,
+   "uncovered_ids": []
+  },
+  "y": {
+   "interactive": 38,
+   "locations": 42,
+   "open": 4,
+   "uncovered": 0,
+   "uncovered_ids": []
+  }
+ },
+ "links_total": 3498,
+ "locations_changed": 0,
+ "lot": "6f",
+ "not_rechecked": [],
+ "opened": [
+  [
+   "bell-tower",
+   "c"
+  ],
+  [
+   "bell-tower",
+   "gs"
+  ],
+  [
+   "birth-island",
+   "e"
+  ],
+  [
+   "distortion-world",
+   "pt"
+  ],
+  [
+   "faraway-island",
+   "e"
+  ],
+  [
+   "lake-acuity",
+   "pt"
+  ],
+  [
+   "lake-valor",
+   "pt"
+  ],
+  [
+   "maniac-tunnel",
+   "pt"
+  ],
+  [
+   "marine-cave",
+   "e"
+  ],
+  [
+   "navel-rock",
+   "e"
+  ],
+  [
+   "sendoff-spring",
+   "pt"
+  ],
+  [
+   "silph-co",
+   "frlg"
+  ],
+  [
+   "ss-anne",
+   "frlg"
+  ],
+  [
+   "terra-cave",
+   "e"
+  ],
+  [
+   "trophy-garden",
+   "pt"
+  ]
+ ],
+ "pergame_added": {
+  "c": 39,
+  "frlg": 73,
+  "gs": 39,
+  "hgss": 44,
+  "rb": 42,
+  "y": 42
+ },
+ "pergame_missing": {
+  "frlg": 1,
+  "hgss": 1
+ },
+ "pergame_missing_titles": {
+  "frlg": {
+   "sevault-canyon": [
+    "Sevault Canyon",
+    []
+   ]
+  },
+  "hgss": {
+   "kanto-safari-zone": [
+    "Safari Zone",
+    []
+   ]
+  }
+ },
+ "removed": [],
+ "resolved": [],
+ "scope_games": [
+  "b2w2",
+  "bw",
+  "c",
+  "dp",
+  "e",
+  "frlg",
+  "gs",
+  "hgss",
+  "pt",
+  "rb",
+  "rs",
+  "y"
+ ],
+ "urls_checked": 1293,
+ "verification_upgraded": []
+}
