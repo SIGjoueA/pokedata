@@ -1730,3 +1730,38 @@ class Phase5fSeasonsCupsDist(unittest.TestCase):
         idx = json.loads((API / "index.json").read_text("utf-8"))
         self.assertEqual(idx["endpoints"]["go_seasons"], idx["endpoints"]["go_index"].replace("index", "seasons"))
         self.assertEqual(json.loads((API / "raid" / "index.json").read_text("utf-8"))["counts"]["den_bosses"], 4926)
+
+
+class Phase5gChampions(unittest.TestCase):
+    """Phase 5, lot 5g: Pokemon Champions 1.3.0, regulation sets M-A to M-D and the M-D roster (battle_format, battle_format_form; no new table)."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def one(self, sql, *a): return self.db.execute(sql, a).fetchone()[0]
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+
+    def test_formats(self):
+        self.assertEqual(self.q("SELECT id, start_date, end_date FROM battle_format WHERE game_id='champions' ORDER BY start_date"),
+                         [("champions-reg-m-a", "2026-04-08", "2026-06-17"), ("champions-reg-m-b", "2026-06-17", "2026-09-09"),
+                          ("champions-reg-m-c", "2026-09-09", "2026-12-02"), ("champions-reg-m-d", "2026-12-02", "2027-03-03")])
+        self.assertEqual(json.loads(self.one("SELECT rules FROM battle_format WHERE id='champions-reg-m-d'")), {"regulation_set": "M-D"})
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='battle_format' AND status='majority'"), 4)
+
+    def test_roster(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM battle_format_form WHERE format_id='champions-reg-m-d' AND allowed=1"), 417)
+        self.assertEqual(self.q("SELECT status, COUNT(*) FROM verification WHERE table_name='battle_format_form' GROUP BY status ORDER BY status"),
+                         [("majority", 350), ("single-source", 67)])
+        for f in ("6-mega-x", "26-alola", "380-mega", "485-mega", "978-stretchy-mega", "670-eternal", "711-super"):
+            self.assertEqual(self.one("SELECT COUNT(*) FROM battle_format_form WHERE form_id=?", f), 1, f)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM battle_format_form WHERE form_id LIKE '869-%'"), 0)   # Alcremie creams: ambiguous labels, skipped
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='battle_format_form' AND rule='open'"), 67)
+        self.assertEqual(self.one("PRAGMA foreign_key_check(battle_format_form)") if self.q("PRAGMA foreign_key_check(battle_format_form)") else None, None)
+
+    def test_api(self):
+        d = json.loads((API / "battle" / "formats.json").read_text("utf-8"))
+        self.assertEqual([f["id"] for f in d["formats"]], ["champions-reg-m-a", "champions-reg-m-b", "champions-reg-m-c", "champions-reg-m-d"])
+        self.assertEqual(len(d["formats"][3]["forms"]), 417)
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertTrue(idx["endpoints"]["battle_formats"].endswith("/api/v1/battle/formats.json"))
+        self.assertEqual(idx["counts"]["battle_formats"], 4)
+        self.assertEqual(json.loads((API / "battle" / "index.json").read_text("utf-8"))["files"]["formats"], "battle/formats.json")

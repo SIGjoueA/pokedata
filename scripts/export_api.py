@@ -925,6 +925,25 @@ def main():
                     "item_effects": sum(len(a["effects"]) for a in it_list), "items_with_effects": len(it_list)}
         else:
             _b5e, _c5e = {}, {}
+        # lot 5g : Pokemon Champions 1.3.0, regulation sets and the M-D roster (battle_format, battle_format_form)
+        fmts = {}
+        for r in q("SELECT * FROM battle_format ORDER BY game_id, start_date, id"):
+            if okv("battle_format", rk(r["id"])):
+                st_ = status("battle_format", rk(r["id"]))
+                fmts[r["id"]] = {"id": r["id"], "game_id": r["game_id"], **{c: r[c] for c in ("start_date", "end_date") if r[c]},
+                                 **(json.loads(r["rules"]) if r["rules"] else {}), **({"verification": st_} if st_ else {}), "forms": []}
+        for r in q("SELECT f.*, s.species_id FROM battle_format_form f JOIN form s ON s.id = f.form_id ORDER BY f.format_id, s.species_id, f.form_id"):
+            if r["format_id"] in fmts and okv("battle_format_form", rk(r["format_id"], r["form_id"])):
+                fmts[r["format_id"]]["forms"].append({"form_id": r["form_id"], "species_id": r["species_id"], "allowed": bool(r["allowed"]),
+                                                      "verification": status("battle_format_form", rk(r["format_id"], r["form_id"]))})
+        if fmts:
+            fq = [{"table": r["table_name"], "row": json.loads(r["row_key"]), "note": r["note"]}
+                  for r in q("SELECT * FROM discrepancy WHERE table_name IN ('battle_format','battle_format_form') AND rule='open' ORDER BY id")]
+            write("battle/formats.json", {"note": "règlements de Pokémon Champions (version 1.3.0) : dates confirmées par Bulbapedia et Serebii ; forms = liste du règlement M-D "
+                                                  "(verification 'majority' = les deux sources, 'single-source' = une seule, avec un écart ouvert) ; aucune donnée de jeu extraite",
+                                          "formats": list(fmts.values()), "open_questions": fq})
+            _b5e = {**_b5e, "formats": "battle/formats.json"}
+            _c5e = {**_c5e, "formats": len(fmts), "format_forms": sum(len(f_["forms"]) for f_ in fmts.values())}
         write("battle/index.json", {"files": {"constants": "battle/constants.json", "constants_game": "battle/constants/{game_id}.json", "field_effects": "battle/field-effects.json",
                                               "status": "battle/status.json", "natures": "battle/natures.json", "type_charts": "type/charts.json",
                                               "gmax": "battle/gmax.json", "variants": "battle/variants.json", **_b5e},
@@ -1068,7 +1087,7 @@ def main():
               "machines": db.execute("SELECT COUNT(*) FROM machine").fetchone()[0],
               "learnset_forms": len(lsets), "learnset_rows": nls,
               "locations": len(locs), "location_games": len(loc_games), "encounters": nenc,
-              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), "raid_tiers": len(rtiers), "raid_bosses": len(rboss), "raid_tera7": len(tera7), "raid_dens": ndens, "raid_den_bosses": len(rden), "location_links": nlinks, "map_games": len(map_index), **go_counts}
+              "availability_rows": sum(len(x) for sp in avail.values() for f in sp.values() for x in f.values()), "raid_tiers": len(rtiers), "raid_bosses": len(rboss), "raid_tera7": len(tera7), "raid_dens": ndens, "raid_den_bosses": len(rden), "location_links": nlinks, "map_games": len(map_index), **go_counts, **({"battle_formats": _c5e["formats"], "battle_format_forms": _c5e["format_forms"]} if _c5e.get("formats") else {})}
     write("index.json", {"api_version": "v1", "schema_version": meta["schema_version"], "data_version": dv,
                          "generated_at": meta["generated_at"], "license": {"code": "MIT", "notice": meta["license_notice"]},
                          "counts": counts, "download": dl,
@@ -1088,7 +1107,7 @@ def main():
                              "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_pvp": "go/pvp.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "go_mega_levels": "go/mega-levels.json", "go_max_moves": "go/max-moves.json", "go_max_forms": "go/max-forms.json", "go_seasons": "go/seasons.json", "go_cups": "go/cups.json", "go_cup_schedule": "go/cup-schedule.json", "type_charts": "type/charts.json",
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json", "battle_constants_go_pvp": "battle/constants/go-pvp.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
-                             "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json", "battle_abilities": "battle/abilities.json", "battle_items": "battle/items.json",
+                             "battle_gmax": "battle/gmax.json", "battle_formats": "battle/formats.json", "battle_variants": "battle/variants.json", "battle_abilities": "battle/abilities.json", "battle_items": "battle/items.json",
                              "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json", "raid_dens": "raid/dens.json", "raid_distribution": "raid/distribution.json", "map_index": "map/index.json", "map": "map/{game_id}.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
