@@ -12,7 +12,7 @@ import reference as R
 MAN = load_manifest()
 NOW = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 DATA_VERSION = os.environ.get("DATA_VERSION", datetime.date.today().strftime("%Y.%m.%d"))
-SCHEMA_VERSION = "1.8.0"   # 1.8.0 : game_id dans la clé d'unicité de location_link (migration 0009) ; 1.7.0 : liens vérifiés vers les pages de lieux, table location_link (migration 0008) ; 1.6.0 : condition structurée des effets de talents et d'objets (migration 0007) ; 1.5.0 : altérations, liens de capacités, effets de talents et d'objets (migration 0006) ; 1.4.0 : tables GO (migration 0005) ; 1.3.0 : statut de disponibilité form-change (migration 0004) ; 1.2.0 : statut de disponibilité npc-trade (migration 0003) ; 1.1.0 : movesets vérifiés par ensemble, provenance découpée par table (migration 0002)
+SCHEMA_VERSION = "1.9.0"   # 1.9.0 : niveaux de Méga et combats Max de GO (migration 0010) ; 1.8.0 : game_id dans la clé d'unicité de location_link (migration 0009) ; 1.7.0 : liens vérifiés vers les pages de lieux, table location_link (migration 0008) ; 1.6.0 : condition structurée des effets de talents et d'objets (migration 0007) ; 1.5.0 : altérations, liens de capacités, effets de talents et d'objets (migration 0006) ; 1.4.0 : tables GO (migration 0005) ; 1.3.0 : statut de disponibilité form-change (migration 0004) ; 1.2.0 : statut de disponibilité npc-trade (migration 0003) ; 1.1.0 : movesets vérifiés par ensemble, provenance découpée par table (migration 0002)
 TIER = {s[0]: s[2] for s in R.SOURCES}
 PK = CACHE / "pokeapi/data/v2/csv"
 DUMP = CACHE / "pkhex-dump"
@@ -739,7 +739,7 @@ for aid, slug, gen in ab_rows:
 out["external_id"] = (["entity_type", "entity_id", "system", "value"], ext)
 
 # ----------------------------------------------------------------------------- later phases (same namespace, same rules)
-PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c,5a,5b,5c,5d,5e,5c2,6a,6b,6c,6d,4d,6e,6e2,6e4,6e5,6e6,6e7,4e").split(",") if p]
+PHASES = [p for p in os.environ.get("PHASES", "1b,2,2b,3,4,4b,4b2,4c,5a,5b,5c,5d,5e,5c2,6a,6b,6c,6d,4d,6e,6e2,6e4,6e5,6e6,6e7,4e,4f").split(",") if p]
 for _ph in PHASES:
     exec(compile(open(ROOT / f"scripts/phases/phase{_ph}.py", encoding="utf-8").read(), f"phase{_ph}.py", "exec"), globals())
 PHASE_LABEL = os.environ.get("PHASE_LABEL", "Phase " + (PHASES[-1] if PHASES else "1"))

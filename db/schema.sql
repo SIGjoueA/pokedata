@@ -1,5 +1,5 @@
 -- =============================================================================
--- pokedata : schéma SQLite v1 (1.7.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026, 1.8.0 le 08/12/2026)
+-- pokedata : schéma SQLite v1 (1.9.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026, 1.8.0 le 08/12/2026, 1.9.0 le 10/12/2026)
 -- =============================================================================
 -- Projet de fans non officiel. Pokémon et tous les noms, textes et données de
 -- jeu associés © Nintendo, Creatures Inc., GAME FREAK inc. et The Pokémon
@@ -644,6 +644,88 @@ CREATE TABLE go_setting (
 CREATE INDEX go_learnset_move ON go_learnset(go_move_id);
 CREATE INDEX go_release_variant ON go_release(variant, release_status);
 CREATE INDEX go_pokemon_current ON go_pokemon(form_id, valid_to);
+
+-- Ajouts du schéma 1.9.0 (migration 0010, lot 4f) : niveaux de Méga et combats Max de GO
+-- go_mega_level : MEGA_EVOLUTION_LEVEL_<n>[_V####_POKEMON_*] ; species_id NULL = gabarit générique.
+-- go_max_type_move : BREAD_MOVE_MAPPING_SETTINGS ; go_max_form_move : SOURDOUGH_MOVE_MAPPING_SETTINGS
+-- (emplacement a = attaque, b et c = remplacements optionnels) ; go_max_move_level :
+-- BREAD_MOVE_LEVEL_SETTINGS_GROUP_* (coûts, pas de puissance) ; go_max_form : breadTierGroup ;
+-- go_max_visual : BREAD_POKEMON_SCALING_SETTINGS (JSON brut). Attaques Max : go_move kind 'max'.
+CREATE TABLE go_mega_level (
+  template_id   TEXT NOT NULL,
+  valid_from    TEXT NOT NULL,
+  valid_to      TEXT,
+  species_id    INTEGER REFERENCES species(id),
+  level         INTEGER NOT NULL CHECK (level BETWEEN 0 AND 4),
+  points_required          INTEGER,
+  points_per_mega_evolution INTEGER,
+  points_limit_per_period  INTEGER,
+  cooldown_ms              INTEGER,
+  cooldown_bypass_cost     INTEGER,
+  cooldown_bypass_rounding INTEGER,
+  mega_energy_cost_per_point INTEGER,
+  mega_energy_cost_to_unlock INTEGER,
+  same_type_attack_boost      REAL,
+  different_type_attack_boost REAL,
+  same_type_extra_catch_candy INTEGER,
+  same_type_extra_catch_xp    INTEGER,
+  same_type_extra_catch_xl_chance REAL,
+  self_cp_boost_additional_level INTEGER,
+  extra         TEXT CHECK (extra IS NULL OR json_valid(extra)),
+  PRIMARY KEY (template_id, valid_from)
+) STRICT;
+CREATE UNIQUE INDEX go_mega_level_unique ON go_mega_level (ifnull(species_id, 0), level, valid_from);
+
+CREATE TABLE go_max_type_move (
+  type_id     TEXT NOT NULL REFERENCES type(id),
+  valid_from  TEXT NOT NULL,
+  valid_to    TEXT,
+  go_move_id  TEXT NOT NULL REFERENCES go_move(id),
+  PRIMARY KEY (type_id, valid_from)
+) STRICT;
+
+CREATE TABLE go_max_form_move (
+  form_id     TEXT NOT NULL REFERENCES form(id),
+  slot        TEXT NOT NULL CHECK (slot IN ('a','b','c')),
+  valid_from  TEXT NOT NULL,
+  valid_to    TEXT,
+  go_move_id  TEXT NOT NULL REFERENCES go_move(id),
+  PRIMARY KEY (form_id, slot, valid_from)
+) STRICT;
+
+CREATE TABLE go_max_move_level (
+  tier_group  TEXT NOT NULL,
+  slot        TEXT NOT NULL CHECK (slot IN ('a','b','c')),
+  level       INTEGER NOT NULL CHECK (level BETWEEN 1 AND 3),
+  valid_from  TEXT NOT NULL,
+  valid_to    TEXT,
+  max_particles INTEGER,
+  candy       INTEGER,
+  xl_candy    INTEGER,
+  stardust    INTEGER,
+  xp_reward   INTEGER,
+  PRIMARY KEY (tier_group, slot, level, valid_from)
+) STRICT;
+
+CREATE TABLE go_max_form (
+  form_id     TEXT NOT NULL REFERENCES form(id),
+  valid_from  TEXT NOT NULL,
+  valid_to    TEXT,
+  tier_group  TEXT NOT NULL,
+  PRIMARY KEY (form_id, valid_from)
+) STRICT;
+
+CREATE TABLE go_max_visual (
+  form_id     TEXT NOT NULL REFERENCES form(id),
+  mode        TEXT NOT NULL CHECK (mode IN ('BREAD_MODE','BREAD_DOUGH_MODE','BREAD_DOUGH_MODE_2','BREAD_SPECIAL_MODE')),
+  valid_from  TEXT NOT NULL,
+  valid_to    TEXT,
+  visual      TEXT NOT NULL CHECK (json_valid(visual)),
+  PRIMARY KEY (form_id, mode, valid_from)
+) STRICT;
+
+CREATE INDEX go_max_form_move_move ON go_max_form_move(go_move_id);
+CREATE INDEX go_max_form_tier ON go_max_form(tier_group);
 
 -- -----------------------------------------------------------------------------
 -- 10. Combats, raids et formats
