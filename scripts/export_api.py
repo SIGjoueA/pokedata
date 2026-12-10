@@ -430,7 +430,7 @@ def main():
         def cp_at(b, iv, L):
             return max(10, int((b[0] + iv[0]) * math.sqrt(b[1] + iv[1]) * math.sqrt(b[2] + iv[2]) * cpm[L] ** 2 / 10))
         gmoves = {}
-        for r in q("SELECT m.id, m.move_id, m.kind, s.* FROM go_move m JOIN go_move_stats s ON s.go_move_id = m.id AND s.valid_to IS NULL ORDER BY m.id"):
+        for r in q("SELECT m.id, m.move_id, m.kind, s.* FROM go_move m JOIN go_move_stats s ON s.go_move_id = m.id AND s.valid_to IS NULL WHERE m.kind != 'max' ORDER BY m.id"):
             if not (okv("go_move", rk(r["id"])) and okv("go_move_stats", rk(r["id"], r["valid_from"]))):
                 continue
             pve = {k: r["pve_" + k] for k in ("power", "energy", "duration_ms", "damage_window_start_ms", "damage_window_end_ms") if r["pve_" + k] is not None}
@@ -511,6 +511,51 @@ def main():
         for fid, o in gpk.items():
             by_sp[o["species_id"]][fid] = o
         write("go/pokemon.json", sorted(gpk.values(), key=lambda o: (o["species_id"], o["form_id"])))
+        # ---------------------------------------------------------------- lot 4f: Mega levels and Max battles (schema 1.9.0)
+        ML_F = ("level", "points_required", "points_per_mega_evolution", "points_limit_per_period", "cooldown_ms", "cooldown_bypass_cost",
+                "cooldown_bypass_rounding", "mega_energy_cost_per_point", "mega_energy_cost_to_unlock", "same_type_attack_boost",
+                "different_type_attack_boost", "same_type_extra_catch_candy", "same_type_extra_catch_xp", "same_type_extra_catch_xl_chance",
+                "self_cp_boost_additional_level")
+        ml_gen, ml_sp = [], collections.defaultdict(list)
+        for r in q("SELECT * FROM go_mega_level WHERE valid_to IS NULL ORDER BY species_id, level"):
+            if not okv("go_mega_level", rk(r["template_id"], r["valid_from"])): continue
+            o = {"template_id": r["template_id"], **{c: r[c] for c in ML_F if r[c] is not None}, **(json.loads(r["extra"]) if r["extra"] else {})}
+            (ml_sp[r["species_id"]] if r["species_id"] is not None else ml_gen).append(o)
+        mega_forms = collections.defaultdict(list)
+        for fid, o in gpk.items():
+            if "mega" in o: mega_forms[o["species_id"]].append(fid)
+        mx_moves = {}
+        for r in q("SELECT m.id, m.move_id, s.* FROM go_move m JOIN go_move_stats s ON s.go_move_id = m.id AND s.valid_to IS NULL WHERE m.kind = 'max' ORDER BY m.id"):
+            if okv("go_move", rk(r["id"])) and okv("go_move_stats", rk(r["id"], r["valid_from"])):
+                mx_moves[r["id"]] = {"id": r["id"], "type": r["type_id"], "move_id": r["move_id"],
+                                     "names": names.get(("move", str(r["move_id"])), {}) if r["move_id"] else {}, "valid_from": r["valid_from"],
+                                     "pve": {k: r["pve_" + k] for k in ("duration_ms", "damage_window_start_ms", "damage_window_end_ms") if r["pve_" + k] is not None},
+                                     "types": [], "forms": []}
+        mx_type = {}
+        for r in q("SELECT * FROM go_max_type_move WHERE valid_to IS NULL ORDER BY type_id"):
+            if okv("go_max_type_move", rk(r["type_id"], r["valid_from"])) and r["go_move_id"] in mx_moves:
+                mx_type[r["type_id"]] = r["go_move_id"]; mx_moves[r["go_move_id"]]["types"].append(r["type_id"])
+        maxf = collections.defaultdict(dict)
+        for r in q("SELECT * FROM go_max_form WHERE valid_to IS NULL ORDER BY form_id"):
+            if okv("go_max_form", rk(r["form_id"], r["valid_from"])) and r["form_id"] in gpk: maxf[r["form_id"]]["tier_group"] = r["tier_group"]
+        for r in q("SELECT * FROM go_max_form_move WHERE valid_to IS NULL ORDER BY form_id, slot"):
+            if okv("go_max_form_move", rk(r["form_id"], r["slot"], r["valid_from"])) and r["form_id"] in gpk and r["go_move_id"] in mx_moves:
+                maxf[r["form_id"]].setdefault("moves", {})[r["slot"]] = r["go_move_id"]
+                mx_moves[r["go_move_id"]]["forms"].append({"form_id": r["form_id"], "slot": r["slot"]})
+        for r in q("SELECT * FROM go_max_visual WHERE valid_to IS NULL ORDER BY form_id, mode"):
+            if okv("go_max_visual", rk(r["form_id"], r["mode"], r["valid_from"])) and r["form_id"] in gpk:
+                maxf[r["form_id"]].setdefault("visual", {})[r["mode"]] = json.loads(r["visual"])
+        mx_cost = collections.defaultdict(lambda: collections.defaultdict(list))
+        for r in q("SELECT * FROM go_max_move_level WHERE valid_to IS NULL ORDER BY tier_group, slot, level"):
+            if okv("go_max_move_level", rk(r["tier_group"], r["slot"], r["level"], r["valid_from"])):
+                mx_cost[r["tier_group"]][r["slot"]].append({"level": r["level"], **{c: r[c] for c in ("max_particles", "candy", "xl_candy", "stardust", "xp_reward") if r[c] is not None}})
+        mx_open = [{"row": json.loads(r["row_key"]), "column": r["column_name"], "note": r["note"]}
+                   for r in q("SELECT * FROM discrepancy WHERE table_name='go_move' AND rule='open' AND row_key LIKE '[\"VN_BM_%' ORDER BY id")]
+        MX_NOTE = ("combats Max de GO depuis le GAME_MASTER : attaques Max (gabarits VN_BM_###, sans puissance dans le fichier), attaque Max de chaque type "
+                   "(BREAD_MOVE_MAPPING_SETTINGS), attaques propres à une forme (SOURDOUGH_MOVE_MAPPING_SETTINGS : emplacement a = attaque, b et c = "
+                   "remplacements optionnels, dont les gabarits ont le vfx max_shield et max_heal), coûts par niveau des emplacements a, b, c "
+                   "(BREAD_MOVE_LEVEL_SETTINGS_GROUP_* : aSettings, bSettings, cSettings ; max_particles = mpCost). Aucune capacité Dynamax ou Gigamax "
+                   "n'est déclarée par le fichier : la présence d'une forme ici n'en est pas une.")
         CP_LEVELS = [15.0, 20.0, 25.0, 30.0, 35.0, 40.0, 41.0, 45.0, 50.0, 51.0]
         IV91 = [(a, d, s) for a in range(16) for d in range(16) for s in range(16) if a + d + s >= 41]
         half = sorted(L for L in cpm if L <= 51)
@@ -518,6 +563,8 @@ def main():
             forms_go = {}
             for fid, o in sorted(fo.items(), key=lambda kv: (len(kv[0]), kv[0])):
                 forms_go[fid] = {**o, "moves": learn.get(fid, {"fast": [], "charged": []}),
+                                 **({"mega_levels": ml_sp[sid]} if "mega" in o and ml_sp.get(sid) else {}),
+                                 **({"max": maxf[fid]} if fid in maxf else {}),
                                  **({"evolutions": go_evo[fid]} if fid in go_evo else {}),
                                  **({"releases": go_rel[fid]} if fid in go_rel else {}),
                                  **({"open_questions": ls_disc[fid]} if fid in ls_disc else {})}
@@ -555,6 +602,17 @@ def main():
                                           "moves": "go/moves.json", "move": "go/move/{id}.json", "cpm": "go/cpm.json",
                                           "trade": "go/trade.json", "raids": "go/raids.json", "type_charts": "type/charts.json"},
                                 "species": sorted(by_sp)}
+        if ml_gen or ml_sp:
+            write("go/mega-levels.json", {"snapshot": snap, "note": "niveaux de Méga de GO (MEGA_EVOLUTION_LEVEL_*) : generic = gabarits sans pokemonId ; species = gabarits propres à une espèce, avec ses formes Méga / Primo",
+                                          "generic": ml_gen, "species": {str(k_): {"forms": sorted(mega_forms.get(k_, [])), "levels": v_} for k_, v_ in sorted(ml_sp.items())}})
+            go_index["files"]["mega_levels"] = "go/mega-levels.json"
+            go_counts["go_mega_levels"] = len(ml_gen) + sum(len(v_) for v_ in ml_sp.values())
+        if mx_moves:
+            write("go/max-moves.json", {"snapshot": snap, "note": MX_NOTE, "moves": list(mx_moves.values()), "type_moves": mx_type,
+                                        "level_costs": {g_: dict(v_) for g_, v_ in sorted(mx_cost.items())}, "open_questions": mx_open})
+            write("go/max-forms.json", {"snapshot": snap, "note": MX_NOTE, "forms": [{"form_id": f_, "species_id": gpk[f_]["species_id"], **maxf[f_]} for f_ in sorted(maxf, key=lambda f_: (gpk[f_]["species_id"], f_))]})
+            go_index["files"]["max_moves"] = "go/max-moves.json"; go_index["files"]["max_forms"] = "go/max-forms.json"
+            go_counts["go_max_moves"] = len(mx_moves); go_counts["go_max_forms"] = len(maxf)
         # ---------------------------------------------------------------- lot 4b: friendship, trades, IV floors, lucky, raids
         def vst(table, k_):
             st_ = status(table, k_)
@@ -958,7 +1016,7 @@ def main():
                              "pokemon_locations": "pokemon/{id}/locations.json",
                              "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
                              "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
-                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_pvp": "go/pvp.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "type_charts": "type/charts.json",
+                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_pvp": "go/pvp.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "go_mega_levels": "go/mega-levels.json", "go_max_moves": "go/max-moves.json", "go_max_forms": "go/max-forms.json", "type_charts": "type/charts.json",
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json", "battle_constants_go_pvp": "battle/constants/go-pvp.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
                              "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json", "battle_abilities": "battle/abilities.json", "battle_items": "battle/items.json",

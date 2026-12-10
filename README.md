@@ -71,6 +71,8 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 | `api/v1/battle/items.json` | Effets de combat structurés des objets tenus (jeu `sv`), avec la même condition facultative |
 | `api/v1/go/releases.json` | Sorties GO : formes présentes, chromatiques, Obscur, Purifié |
 | `api/v1/go/costumes.json` | Formes propres à GO : 111 costumes, Apex Lugia / Ho-Oh, Mewtwo armuré (noms, première sortie et chromatique seulement si deux sources s'accordent) |
+| `api/v1/go/mega-levels.json` | Niveaux de Méga de GO (schéma 1.9.0) : gabarits génériques et propres à 34 espèces, points requis, délai et coût pour l'écourter, énergie, bonus d'attaque et de capture ; aussi dans `pokemon/{id}/go.json` (`mega_levels`, formes Méga) |
+| `api/v1/go/max-moves.json`, `go/max-forms.json` | Combats Max de GO (schéma 1.9.0) : attaques Max (sans puissance, absente du GAME_MASTER), attaque Max de chaque type, attaques propres à une forme (G-Max…), coûts des niveaux par groupe, groupe et réglages d'affichage de chaque forme ; aussi dans `pokemon/{id}/go.json` (`max`) |
 | `api/v1/type/charts.json` | Tables des types : `gen1`, `gen2-5`, `gen6+` et celle de Pokémon GO |
 | `api/v1/battle/index.json` | Index des données de combat (compteurs, questions ouvertes) |
 | `api/v1/battle/constants.json`, `battle/constants/{game_id}.json` | Constantes de combat par jeu : critiques, STAB, Téracristal, étages, formules, durées, constantes GO |
