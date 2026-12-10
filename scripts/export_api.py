@@ -422,7 +422,7 @@ def main():
     # ------------------------------------------------------------------ Pokémon GO (schema 1.4.0, lot 4a)
     go_counts = {}
     go_set = {r["key"]: json.loads(r["value"]) for r in q("SELECT * FROM go_setting WHERE valid_to IS NULL ORDER BY key")
-              if okv("go_setting", rk(r["key"], r["valid_from"]))}
+              if okv("go_setting", rk(r["key"], r["valid_from"])) and not r["key"].startswith("pvp.")}
     if go_set:
         snap = go_set.get("gm.snapshot_date")
         cpm = {r["level"]: r["cpm"] for r in q("SELECT * FROM go_cp_multiplier ORDER BY level") if okv("go_cp_multiplier", rk(r["level"]))}
@@ -613,6 +613,59 @@ def main():
             write("go/max-forms.json", {"snapshot": snap, "note": MX_NOTE, "forms": [{"form_id": f_, "species_id": gpk[f_]["species_id"], **maxf[f_]} for f_ in sorted(maxf, key=lambda f_: (gpk[f_]["species_id"], f_))]})
             go_index["files"]["max_moves"] = "go/max-moves.json"; go_index["files"]["max_forms"] = "go/max-forms.json"
             go_counts["go_max_moves"] = len(mx_moves); go_counts["go_max_forms"] = len(maxf)
+        # ---------------------------------------------------------------- lot 5f: Battle League seasons, cups, schedule (schema 1.10.0)
+        def _vs(table, k_):
+            st_ = status(table, k_)
+            return {"verification": st_} if st_ and st_ != "game-data" else {}
+        seasons = []
+        for r in q("SELECT * FROM go_season WHERE valid_to IS NULL ORDER BY ordinal"):
+            k_ = rk(r["ordinal"], r["valid_from"])
+            if okv("go_season", k_):
+                seasons.append({"ordinal": r["ordinal"], "kind": r["kind"], **{c: r[c] for c in ("number", "starts_at", "ends_at", "gm_title") if r[c] is not None}, **_vs("go_season", k_)})
+        rank_rules = {r["key"][len("pvp.ranking."):]: json.loads(r["value"]) for r in q("SELECT * FROM go_setting WHERE valid_to IS NULL AND key LIKE 'pvp.ranking.%' ORDER BY key")
+                      if okv("go_setting", rk(r["key"], r["valid_from"]))}
+        season_adj = {r["key"][len("pvp.season."):]: json.loads(r["value"]) for r in q("SELECT * FROM go_setting WHERE valid_to IS NULL AND key LIKE 'pvp.season.%' ORDER BY key")
+                      if okv("go_setting", rk(r["key"], r["valid_from"]))}
+        pvp_open = [{"table": r["table_name"], "row": json.loads(r["row_key"]), "column": r["column_name"], "note": r["note"],
+                     "values": [{"source": a.get("source"), "value": a.get("value")} for a in json.loads(r["alternatives"] or "[]")]}
+                    for r in q("SELECT * FROM discrepancy WHERE table_name IN ('go_season','go_cup','go_cup_pokemon','go_cup_schedule') AND rule='open' ORDER BY id")]
+        cups = {}
+        for r in q("SELECT * FROM go_cup WHERE valid_to IS NULL ORDER BY id"):
+            k_ = rk(r["id"], r["valid_from"])
+            if not okv("go_cup", k_): continue
+            cups[r["id"]] = {"id": r["id"], "kind": r["kind"], "title_key": r["title_key"], "league_type": r["league_type"], "badge": r["badge"],
+                             **({"parent_id": r["parent_id"]} if r["parent_id"] else {}), "enabled": bool(r["enabled"]), "team_size": r["team_size"], "cp_max": r["cp_max"],
+                             **({"level_max": r["level_max"]} if r["level_max"] is not None else {}), "unique_species": bool(r["unique_species"]),
+                             **{c: json.loads(r[c]) for c in ("types", "banned_classes", "unlock") if r[c]},
+                             **{c: r[c] for c in ("caught_after", "caught_before") if r[c]},
+                             **{c: bool(r[c]) for c in ("allow_temp_evos", "remove_temp_evo_cp_boost", "temp_evo_cp_downscaling") if r[c] is not None},
+                             "whitelist": [], "banlist": [], "banned": [], **_vs("go_cup", k_)}
+        for r in q("SELECT * FROM go_cup_pokemon WHERE valid_to IS NULL ORDER BY cup_id, list, species_id, form_id"):
+            if r["cup_id"] in cups and okv("go_cup_pokemon", rk(r["cup_id"], r["list"], r["species_id"], r["form_id"], r["valid_from"])):
+                cups[r["cup_id"]][r["list"]].append([r["species_id"], r["form_id"]])
+        for c_ in cups.values():
+            for l_ in ("whitelist", "banlist", "banned"):
+                if not c_[l_]: del c_[l_]
+        sched = collections.defaultdict(list)
+        for r in q("SELECT * FROM go_cup_schedule WHERE valid_to IS NULL ORDER BY starts_at, cup_id"):
+            if okv("go_cup_schedule", rk(r["starts_at"], r["cup_id"], r["valid_from"])):
+                sched[(r["season_ordinal"], r["week"], r["starts_at"], r["ends_at"])].append(r["cup_id"])
+        SEASON_NOTE = ("saisons de la Ligue de Combat GO : périodes entre deux fins de saison consécutives du GAME_MASTER (COMBAT_COMPETITIVE_SEASON_SETTINGS) ; "
+                       "number = numéro public (Pokémon GO Wiki et Serebii, dont les dates de fin concordent avec le GAME_MASTER) ; gm_title = seasonTitle du calendrier tel quel ; "
+                       "ranking_rules = COMBAT_RANKING_SETTINGS (default, puis un jeu de règles par suffixe Sn du GAME_MASTER, non relié à un numéro de saison) ; "
+                       "season_adjustment = ajustements de cote et de rang de fin de saison")
+        if seasons:
+            write("go/seasons.json", {"snapshot": snap, "note": SEASON_NOTE, "seasons": seasons, "ranking_rules": rank_rules, "season_adjustment": season_adj, "open_questions": pvp_open})
+            go_index["files"]["seasons"] = "go/seasons.json"; go_counts["go_seasons"] = len(seasons)
+        if cups:
+            write("go/cups.json", {"snapshot": snap, "note": "ligues et coupes de la Ligue de Combat GO (COMBAT_LEAGUE_* du GAME_MASTER) : conditions de l'équipe, listes d'espèces [species_id, form_id | null] "
+                                                            "(form_id null = toutes les formes ; whitelist = seules ces espèces, banlist / banned = interdites) ; les textes des titres ne sont pas dans le GAME_MASTER (title_key)",
+                                   "cups": list(cups.values()), "open_questions": pvp_open})
+            write("go/cup-schedule.json", {"snapshot": snap, "note": "calendrier hebdomadaire des coupes du Chasseur de VS (VS_SEEKER_SCHEDULE_SETTINGS), dates en UTC",
+                                           "weeks": [{"season_ordinal": o_, "week": w_, "starts_at": a_, "ends_at": b_, "cups": v_} for (o_, w_, a_, b_), v_ in sorted(sched.items(), key=lambda kv: kv[0][2])]})
+            go_index["files"]["cups"] = "go/cups.json"; go_index["files"]["cup_schedule"] = "go/cup-schedule.json"
+            go_counts["go_cups"] = len(cups); go_counts["go_cup_list_entries"] = sum(len(c_.get(l_, [])) for c_ in cups.values() for l_ in ("whitelist", "banlist", "banned"))
+            go_counts["go_cup_schedule_weeks"] = len(sched and {(k_[2], k_[3]) for k_ in sched})
         # ---------------------------------------------------------------- lot 4b: friendship, trades, IV floors, lucky, raids
         def vst(table, k_):
             st_ = status(table, k_)
@@ -884,7 +937,7 @@ def main():
     def _vst(table, k_):
         st_ = status(table, k_)
         return {"verification": st_} if st_ and st_ != "game-data" else {}
-    rtiers, rboss, tera7, rden = [], [], [], []
+    rtiers, rboss, tera7, rden, rdist = [], [], [], [], []
     for r in q("SELECT * FROM raid_tier ORDER BY game_id, kind, tier"):
         k_ = rk(r["game_id"], r["tier"], r["kind"])
         if okv("raid_tier", k_):
@@ -900,6 +953,8 @@ def main():
              **{c: r[c] for c in ("version_id", "location_id", "tera_type_id", "rate_pct", "start_at", "end_at") if r[c] is not None},
              **({"moves": json.loads(r["moves"])} if r["moves"] else {}),
              **({"extra": json.loads(r["extra"])} if r["extra"] else {}), **_vst("raid_boss", k_)}
+        if r["kind"] == "max-raid" and r["tier"] == "event":
+            rdist.append(o); continue
         if r["kind"] == "max-raid":
             rden.append(o); continue
         rboss.append(o)
@@ -940,9 +995,23 @@ def main():
                                          "taux et lieux publies seulement quand Serebii et Bulbapedia s'accordent ; Antres Dynamax (Max Lair) et cristaux depuis PKHeX",
                                  "dens": dens, "max_lair": lair, "crystals": crystal,
                                  "open_questions": [o for o in oq_raid if o["table"] == "raid_boss" and o["row"] and o["row"][0] == "den"]})
+    ndist = 0
+    if rdist:
+        ev_ = collections.defaultdict(list)
+        for o in rdist:
+            ex = dict(o.get("extra") or {})
+            slim = {c: o[c] for c in ("id", "form_id", "version_id", "is_gigantamax", "shiny_possible", "moves", "verification") if c in o}
+            slim.update({k_: v_ for k_, v_ in ex.items() if k_ in ("level", "ability", "flawless_ivs", "dynamax_level", "shiny")})
+            ev_[ex["event_index"]].append(slim)
+        ndist = len(ev_)
+        write("raid/distribution.json", {"note": "antres de distribution d'Epee/Bouclier (PKHeX EncounterStatic8ND, tables Dist_SW et Dist_SH) : un evenement = event_index ; version_id absent = Epee et Bouclier ; "
+                                                 "ni dates, ni etoiles, ni taux (absents des donnees du jeu) ; moves = identifiants de capacites de la serie principale",
+                                         "game_id": "sw", "tier": "event", "events": [{"event_index": k_, "bosses": ev_[k_]} for k_ in sorted(ev_)]})
     if rtiers or rboss:
-        write("raid/index.json", {"files": {"tiers": "raid/tiers.json", "bosses": "raid/bosses.json", "tera7": "raid/tera7.json", "dens": "raid/dens.json", "go_raids": "go/raids.json"},
-                                  "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7), "den_tables": ndens, "den_bosses": len(rden)}})
+        write("raid/index.json", {"files": {"tiers": "raid/tiers.json", "bosses": "raid/bosses.json", "tera7": "raid/tera7.json", "dens": "raid/dens.json", "go_raids": "go/raids.json",
+                                            **({"distribution": "raid/distribution.json"} if rdist else {})},
+                                  "counts": {"tiers": len(rtiers), "bosses": len(rboss), "tera7": len(tera7), "den_tables": ndens, "den_bosses": len(rden),
+                                             **({"distribution_events": ndist, "distribution_bosses": len(rdist)} if rdist else {})}})
     # phase 6 (cartes, liens seulement) : map/{game_id}.json pour les jeux des lots déjà traités
     MAP_GAMES = ["rb", "y", "gs", "c", "rs", "e", "frlg", "dp", "pt", "hgss",   # lot 6a
                  "bw", "b2w2", "xy", "oras", "sm", "usum", "lgpe",   # lot 6b
@@ -1016,11 +1085,11 @@ def main():
                              "pokemon_locations": "pokemon/{id}/locations.json",
                              "go_index": "go/index.json", "go_pokemon": "go/pokemon.json", "pokemon_go": "pokemon/{id}/go.json",
                              "pokemon_go_cp": "pokemon/{id}/go-cp.json", "go_moves": "go/moves.json", "go_move": "go/move/{id}.json",
-                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_pvp": "go/pvp.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "go_mega_levels": "go/mega-levels.json", "go_max_moves": "go/max-moves.json", "go_max_forms": "go/max-forms.json", "type_charts": "type/charts.json",
+                             "go_cpm": "go/cpm.json", "go_trade": "go/trade.json", "go_raids": "go/raids.json", "go_pvp": "go/pvp.json", "go_releases": "go/releases.json", "go_costumes": "go/costumes.json", "go_mega_levels": "go/mega-levels.json", "go_max_moves": "go/max-moves.json", "go_max_forms": "go/max-forms.json", "go_seasons": "go/seasons.json", "go_cups": "go/cups.json", "go_cup_schedule": "go/cup-schedule.json", "type_charts": "type/charts.json",
                              "battle_index": "battle/index.json", "battle_constants": "battle/constants.json", "battle_constants_game": "battle/constants/{game_id}.json", "battle_constants_go_pvp": "battle/constants/go-pvp.json",
                              "battle_field_effects": "battle/field-effects.json", "battle_status": "battle/status.json", "battle_natures": "battle/natures.json",
                              "battle_gmax": "battle/gmax.json", "battle_variants": "battle/variants.json", "battle_abilities": "battle/abilities.json", "battle_items": "battle/items.json",
-                             "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json", "raid_dens": "raid/dens.json", "map_index": "map/index.json", "map": "map/{game_id}.json",
+                             "raid_index": "raid/index.json", "raid_tiers": "raid/tiers.json", "raid_bosses": "raid/bosses.json", "raid_tera7": "raid/tera7.json", "raid_dens": "raid/dens.json", "raid_distribution": "raid/distribution.json", "map_index": "map/index.json", "map": "map/{game_id}.json",
                              "sources": "meta/sources.json", "changelog": "meta/changelog.json", "verification": "meta/verification.json",
                              "languages": "meta/languages.json", "download": "download.json"}.items()}})
     if (ROOT / "docs").exists():

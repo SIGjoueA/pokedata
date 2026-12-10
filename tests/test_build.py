@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.9.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.10.0")
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -409,7 +409,7 @@ class Battle(unittest.TestCase):
         return json.loads(r[0][0]) if r else None
 
     def test_schema_1_5_tables(self):
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.9.0")
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.10.0")
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are filled by lot 5e (see Phase5eEffects)
@@ -835,7 +835,7 @@ class Phase5cRaids(unittest.TestCase):
 
     def test_boss_count_and_fk(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='tera-raid'"), 930)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss"), 5856)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss"), 7142)   # 5856 + 1286 distribution dens (lot 5f)
         self.assertEqual(self.one("""SELECT COUNT(*) FROM raid_boss b
             LEFT JOIN raid_tier t ON t.game_id=b.game_id AND t.tier=b.tier AND t.kind=b.kind
             WHERE t.game_id IS NULL"""), 0)
@@ -847,7 +847,7 @@ class Phase5cRaids(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='sv' AND kind='tera-raid'"), 7)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='svmask' AND kind='tera-raid'"), 6)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='svdisk' AND kind='tera-raid'"), 6)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='sw' AND kind='max-raid'"), 5)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='sw' AND kind='max-raid' AND tier <> 'event'"), 5)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='go' AND kind='go-max-battle'"), 6)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='go' AND kind IN ('go-raid','go-shadow-raid')"), 13)
         r = self.q("SELECT boss_level, rules FROM raid_tier WHERE game_id='sv' AND tier='6' AND kind='tera-raid'")[0]
@@ -908,7 +908,7 @@ class Phase5cRaids(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7", "raid_dens"):
             self.assertIn(k, ep)
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.9.0")
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.10.0")
 
 class Phase5c2Dens(unittest.TestCase):
     """Phase 5, lot 5c-2: Sword/Shield Dynamax dens, Max Lair and crystals (schema 1.6.0)."""
@@ -923,14 +923,14 @@ class Phase5c2Dens(unittest.TestCase):
         self.db.close()
 
     def test_counts_and_fk(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid'"), 4926)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND tier <> 'event'"), 4926)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND tier='lair'"), 273)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND tier='crystal'"), 13)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND tier IN ('1','2','3','4','5')"), 4640)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND game_id='sw'"), 2313)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND game_id='sw' AND tier <> 'event'"), 2313)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND game_id='swisle'"), 1274)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND game_id='swcrown'"), 1339)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE kind='max-raid'"), 17)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE kind='max-raid' AND tier <> 'event'"), 17)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='swisle' AND kind='max-raid'"), 5)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='swcrown' AND kind='max-raid'"), 7)
         self.assertEqual(self.one("""SELECT COUNT(*) FROM raid_boss b
@@ -945,7 +945,7 @@ class Phase5c2Dens(unittest.TestCase):
     def test_rates_locations_and_discrepancies(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND rate_pct IS NOT NULL"), 3959)
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND location_id IS NOT NULL"), 1693)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND is_gigantamax=1"), 76)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND tier <> 'event' AND is_gigantamax=1"), 76)
         # Max Lair and crystals are game data only: no published rate
         self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE kind='max-raid' AND tier IN ('lair','crystal') AND rate_pct IS NOT NULL"), 0)
         self.assertEqual(self.one("SELECT location_id FROM raid_boss WHERE kind='max-raid' AND tier='lair' LIMIT 1"), "max-lair")
@@ -970,7 +970,7 @@ class Phase5c2Dens(unittest.TestCase):
         self.assertEqual(len(bosses["bosses"]), 930)
         self.assertTrue(all(b["kind"] == "tera-raid" for b in bosses["bosses"]))
         ep = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(ep["schema_version"], "1.9.0")
+        self.assertEqual(ep["schema_version"], "1.10.0")
         self.assertGreaterEqual(ep["data_version"], "2026.12.02.8")
         self.assertTrue(ep["endpoints"]["raid_dens"].endswith("raid/dens.json"))
 
@@ -1020,7 +1020,7 @@ class Phase6aLinks(unittest.TestCase):
 
     def test_api(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["schema_version"], "1.9.0")
+        self.assertEqual(idx["schema_version"], "1.10.0")
         self.assertGreaterEqual(idx["data_version"], "2026.12.03.1")
         self.assertTrue(idx["endpoints"]["map_index"].endswith("map/index.json"))
         self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
@@ -1673,3 +1673,60 @@ class DiscrepancyStableIds(unittest.TestCase):
         self.assertEqual(len(rows), 42)
         self.assertEqual({(o, c) for _, o, c in rows}, {(33, 33)})
         db.close()
+
+
+class Phase5fSeasonsCupsDist(unittest.TestCase):
+    """Phase 5, lot 5f: GO Battle League seasons, cups, schedule, rank rules and the Sword/Shield distribution dens (schema 1.10.0, migration 0011)."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite"); cls.db.row_factory = None
+        cls.db.execute("PRAGMA foreign_keys = ON")
+    def one(self, sql, *a): return self.db.execute(sql, a).fetchone()[0]
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+
+    def test_seasons(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_season"), 32)
+        self.assertEqual(self.q("SELECT kind, COUNT(*) FROM go_season GROUP BY kind ORDER BY kind"), [("gap", 1), ("interlude", 1), ("preseason", 1), ("season", 29)])
+        self.assertEqual(self.q("SELECT starts_at, ends_at, gm_title FROM go_season WHERE number = 29"), [("2026-12-01T21:00:00Z", "2027-03-02T21:00:00Z", "25")])
+        self.assertEqual(self.q("SELECT number FROM go_season WHERE ordinal = 13"), [(11,)])   # Season 11 follows the interlude (ordinal 12)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_season WHERE ends_at >= '2099'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_season s JOIN go_season p ON p.ordinal = s.ordinal - 1 WHERE s.starts_at <> p.ends_at"), 0)
+
+    def test_cups(self):
+        self.assertEqual(self.q("SELECT kind, COUNT(*) FROM go_cup GROUP BY kind ORDER BY kind"), [("default", 4), ("safari", 29), ("vs-seeker", 82)])
+        self.assertEqual(self.q("SELECT cp_max, team_size, league_type, badge, allow_temp_evos FROM go_cup WHERE id='COMBAT_LEAGUE_DEFAULT_GREAT'"), [(1500, 3, "standard", "great", 1)])
+        self.assertEqual(self.one("SELECT cp_max FROM go_cup WHERE id='COMBAT_LEAGUE_VS_SEEKER_GREAT_LITTLE'"), 500)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_cup WHERE parent_id IS NOT NULL AND parent_id NOT IN (SELECT id FROM go_cup)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_cup WHERE types IS NOT NULL"), 30)
+        self.assertEqual(self.q("SELECT list, COUNT(*) FROM go_cup_pokemon GROUP BY list ORDER BY list"), [("banlist", 738), ("banned", 2444), ("whitelist", 4553)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_cup_pokemon WHERE cup_id NOT IN (SELECT id FROM go_cup)"), 0)
+        self.assertEqual(self.one("PRAGMA foreign_key_check(go_cup_pokemon)") if self.q("PRAGMA foreign_key_check(go_cup_pokemon)") else None, None)
+
+    def test_schedule_and_ranking(self):
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT starts_at) FROM go_cup_schedule"), 13)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_cup_schedule"), 33)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_cup_schedule WHERE season_ordinal <> 31 OR season_ordinal IS NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_cup_schedule WHERE cup_id NOT IN (SELECT id FROM go_cup)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_setting WHERE key LIKE 'pvp.ranking.%'"), 23)
+        self.assertEqual(json.loads(self.one("SELECT value FROM go_setting WHERE key='pvp.season.rating_adjustment'")), 0.9)
+
+    def test_distribution_dens(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE game_id='sw' AND tier='event' AND kind='max-raid'"), 1286)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_boss WHERE tier='event' AND version_id IS NULL"), 1064)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT json_extract(extra, '$.event_index')) FROM raid_boss WHERE tier='event'"), 68)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM raid_tier WHERE game_id='sw' AND tier='event'"), 1)
+
+    def test_provenance_and_api(self):
+        for t, n in (("go_season", 32), ("go_cup", 115), ("go_cup_pokemon", 7735), ("go_cup_schedule", 33)):
+            self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name=?", t), n)
+            self.assertEqual(self.one("SELECT COUNT(DISTINCT row_key) FROM citation WHERE table_name=?", t), n)
+        s = json.loads((API / "go" / "seasons.json").read_text("utf-8"))
+        self.assertEqual(len(s["seasons"]), 32); self.assertEqual(len(s["ranking_rules"]), 23)
+        c = json.loads((API / "go" / "cups.json").read_text("utf-8"))
+        self.assertEqual(len(c["cups"]), 115)
+        self.assertEqual(len(json.loads((API / "go" / "cup-schedule.json").read_text("utf-8"))["weeks"]), 13)
+        d = json.loads((API / "raid" / "distribution.json").read_text("utf-8"))
+        self.assertEqual(len(d["events"]), 68); self.assertEqual(sum(len(e["bosses"]) for e in d["events"]), 1286)
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["endpoints"]["go_seasons"], idx["endpoints"]["go_index"].replace("index", "seasons"))
+        self.assertEqual(json.loads((API / "raid" / "index.json").read_text("utf-8"))["counts"]["den_bosses"], 4926)

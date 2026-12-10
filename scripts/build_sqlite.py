@@ -11,7 +11,7 @@ ORDER = ["language", "generation", "region", "game", "version", "game_language",
          "evolution_method", "location", "location_area", "location_game", "encounter_method", "encounter_condition",
          "encounter", "encounter_condition_link", "availability", "shiny_rule", "shiny_lock", "go_cp_multiplier",
          "go_pokemon", "go_release", "go_move", "go_move_stats", "go_learnset", "go_costume", "go_power_up_cost",
-         "go_friendship_level", "go_trade_cost", "go_iv_floor", "go_setting", "go_mega_level", "go_max_type_move", "go_max_form_move", "go_max_move_level", "go_max_form", "go_max_visual", "battle_constant",
+         "go_friendship_level", "go_trade_cost", "go_iv_floor", "go_setting", "go_mega_level", "go_max_type_move", "go_max_form_move", "go_max_move_level", "go_max_form", "go_max_visual", "go_season", "go_cup", "go_cup_pokemon", "go_cup_schedule", "battle_constant",
          "field_effect", "field_effect_modifier", "status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect", "raid_tier", "raid_boss", "battle_format", "battle_format_form",
          "source", "game_map", "map_position", "location_link", "translation", "external_id", "nature", "update_log",
          "source_document", "citation", "verification", "discrepancy", "update_log_item"]
