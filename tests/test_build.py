@@ -1167,8 +1167,7 @@ class Phase4dGoDelta(unittest.TestCase):
             self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE form_id=?", f), [(0,)])
             self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='go_costume' AND rule='open' AND row_key=json_array(?)", f), [(1,)])
         self.assertEqual(self.q("SELECT base_atk, base_def, base_sta FROM go_pokemon WHERE form_id='980-winter202601'"), [(127, 151, 277)])
-        # every closed row still has its verification, and nothing Alola Circuit leaked in
-        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move WHERE id LIKE 'MULTI_ATTACK%'"), [(0,)])
+        # every closed row still has its verification, and nothing Alola Circuit leaked in (the Multi-Attack moves came with lot 4e, see Phase4eGoCatchup)
         self.assertEqual(self.q("SELECT COUNT(*) FROM form WHERE slug LIKE '%gotour-2027%' OR id LIKE '%gotour2027%'"), [(0,)])
         self.assertEqual(self.q("SELECT value FROM go_setting WHERE key='gm.delta_date'"), [('"2026-12-08"',)])
 
@@ -1176,6 +1175,71 @@ class Phase4dGoDelta(unittest.TestCase):
         p = json.loads((API / "pokemon" / "771" / "go.json").read_text("utf-8"))["forms"]["771"]
         self.assertIn("SOAK_FAST", [m["id"] for m in p["moves"]["fast"]])
         self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.08.1")
+
+
+class Phase4eGoCatchup(unittest.TestCase):
+    """Phase 4, lot 4e: GO catch-up against the 2026-12-08 GAME_MASTER photo (schema 1.8.0 unchanged): 18 Multi-Attack moves, 13 PvP rebalancings, 41 movepool additions."""
+
+    REBAL = {  # move: (old PvP power, old energy, new power, new energy)
+        "BLEAKWIND_STORM": (60, -45, 70, -45), "BRUTAL_SWING": (55, -35, 60, -35), "CROSS_CHOP": (55, -35, 60, -35), "DIG": (70, -50, 70, -45),
+        "HEAT_WAVE": (75, -45, 85, -45), "MUD_BOMB": (65, -45, 75, -50), "PSYSTRIKE": (90, -45, 90, -50), "ROCK_SLIDE": (75, -45, 70, -40),
+        "ROCK_THROW_FAST": (8, 5, 8, 4), "SANDSEAR_STORM": (60, -45, 70, -45), "SYNCHRONOISE": (80, -50, 65, -35), "TRIPLE_AXEL": (60, -45, 60, -40),
+        "WILDBOLT_STORM": (60, -45, 70, -45)}
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_multi_attack(self):
+        self.assertEqual(self.q("SELECT COUNT(*), COUNT(DISTINCT move_id), MIN(move_id), MIN(kind), MAX(kind) FROM go_move WHERE id LIKE 'MULTI_ATTACK_%'"), [(18, 1, 718, "charged", "charged")])
+        self.assertEqual(self.q("SELECT COUNT(*), COUNT(DISTINCT type_id), MIN(valid_from), MAX(valid_to), MIN(pve_power), MAX(pve_power), MIN(pve_energy), MAX(pve_energy), MIN(pve_duration_ms), "
+                                "MIN(pve_damage_window_start_ms), MIN(pve_damage_window_end_ms), MIN(pvp_power), MAX(pvp_power), MIN(pvp_energy), MAX(pvp_energy) "
+                                "FROM go_move_stats WHERE go_move_id LIKE 'MULTI_ATTACK_%'"), [(18, 18, "2026-12-08", None, 125, 125, -33, -33, 3000, 1600, 2000, 75, 75, -40, -40)])
+        self.assertEqual(self.q("SELECT type_id FROM go_move_stats WHERE go_move_id='MULTI_ATTACK_FAIRY'"), [("fairy",)])
+        # ten language names come from the main-series move (718), none are duplicated for GO
+        self.assertEqual(self.q("SELECT COUNT(DISTINCT language_id) FROM translation WHERE entity_type='move' AND entity_id='718' AND field='name'"), [(10,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_learnset WHERE go_move_id LIKE 'MULTI_ATTACK_%'"), [(0,)])      # no Pokémon of the GAME_MASTER lists them
+        self.assertEqual(self.q("SELECT COUNT(*) FROM verification WHERE table_name IN ('go_move','go_move_stats') AND status='game-data' AND row_key LIKE '%MULTI_ATTACK_%'"), [(36,)])
+
+    def test_rebalancings(self):
+        for m, (op, oe, np_, ne) in self.REBAL.items():
+            self.assertEqual(self.q("SELECT valid_from, valid_to, pvp_power, pvp_energy FROM go_move_stats WHERE go_move_id=? ORDER BY valid_from", m),
+                             [("2026-11-30", "2026-12-07", op, oe), ("2026-12-08", None, np_, ne)], m)
+            # the PvE side is untouched by the rebalancing
+            a, b = self.q("SELECT pve_power, pve_energy, pve_duration_ms, type_id FROM go_move_stats WHERE go_move_id=? ORDER BY valid_from", m)
+            self.assertEqual(a, b, m)
+            self.assertEqual(self.q("SELECT COUNT(*) FROM verification WHERE table_name='go_move_stats' AND status='game-data' AND row_key=json_array(?, '2026-12-08')", m), [(1,)], m)
+            self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='go_move_stats' AND rule='game-data' AND row_key=json_array(?, '2026-12-08')", m), [(1,)], m)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move_stats WHERE valid_from='2026-12-08' AND valid_to IS NULL AND go_move_id NOT LIKE 'MULTI_ATTACK_%'"), [(13 + 2,)])  # + the Mega Slowbro and Clefable rows of lot 4d
+        # one open row per move, and a bump never leaves a hole in the history
+        self.assertEqual(self.q("SELECT COUNT(*) FROM (SELECT go_move_id FROM go_move_stats WHERE valid_to IS NULL GROUP BY go_move_id HAVING COUNT(*)<>1)"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move_stats WHERE valid_to IS NULL"), [(self.q("SELECT COUNT(*) FROM go_move")[0][0],)])
+        # nothing else moved: the new pair is the only change of the Mega move of lot 4d
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_move_stats WHERE valid_to='2026-12-07'"), [(13 + 1,)])
+
+    def test_learnset(self):
+        self.assertEqual(self.q("SELECT status, COUNT(*) FROM go_learnset WHERE valid_from='2026-12-08' AND form_id NOT IN ('771','114-winter202601','194-paldeawinter202601','465-winter202601','980-winter202601') GROUP BY status"),
+                         [("normal", 41)])
+        self.assertEqual(self.q("SELECT go_move_id FROM go_learnset WHERE form_id='125' AND valid_from='2026-12-08' ORDER BY 1"), [("CROSS_CHOP",), ("KARATE_CHOP_FAST",), ("WILD_CHARGE",)])
+        self.assertEqual(self.q("SELECT go_move_id FROM go_learnset WHERE form_id='836' AND valid_from='2026-12-08' ORDER BY 1"), [("DIG",), ("PSYCHIC_FANGS",), ("VOLT_SWITCH_FAST",)])
+        self.assertEqual(self.q("SELECT form_id, go_move_id FROM go_learnset WHERE form_id IN ('75-alola','76-alola') AND valid_from='2026-12-08' ORDER BY 1, 2"),
+                         [("75-alola", "EARTH_POWER"), ("75-alola", "ROCK_SLIDE"), ("76-alola", "BRICK_BREAK"), ("76-alola", "ROCK_SLIDE")])
+        # no duplicate (form, move), no closed learnset row created, Megas still have no movepool of their own
+        self.assertEqual(self.q("SELECT COUNT(*) FROM (SELECT form_id, go_move_id, status FROM go_learnset WHERE valid_to IS NULL GROUP BY 1,2,3 HAVING COUNT(*)>1)"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_learnset WHERE form_id LIKE '%-mega'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_learnset l WHERE valid_from='2026-12-08' AND NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='go_learnset' AND v.status='game-data' AND v.row_key=json_array(l.form_id, l.go_move_id, '2026-12-08'))"), [(0,)])
+
+    def test_api(self):
+        a = json.loads((API / "go" / "move" / "MULTI_ATTACK_FIRE.json").read_text("utf-8"))
+        self.assertEqual((a["move_id"], a["kind"], a["type"], a["pvp"], a["pve"]["power"]), (718, "charged", "fire", {"energy": -40, "power": 75}, 125))
+        self.assertEqual(a["names"]["fr"], "Coup Varia-Type"); self.assertEqual(len(a["names"]), 10)
+        r = json.loads((API / "go" / "move" / "ROCK_SLIDE.json").read_text("utf-8"))
+        self.assertEqual((r["pvp"]["power"], r["pvp"]["energy"], r["valid_from"]), (70, -40, "2026-12-08"))
+        self.assertIn("MULTI_ATTACK_WATER", [m["id"] for m in json.loads((API / "go" / "moves.json").read_text("utf-8"))])
+        self.assertGreaterEqual(json.loads((API / "index.json").read_text("utf-8"))["data_version"], "2026.12.10.1")
 
 
 class Phase6ePilotRb(unittest.TestCase):
