@@ -23,3 +23,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 724481,game_map,"[""projectpokemon-sm-melemele-fly""]",*,7659,"{""coord_system"":""game-units"",""map_id"":0,""url"":""https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/""}",1
 724482,game_map,"[""projectpokemon-sm-poni-fly""]",*,7659,"{""coord_system"":""game-units"",""map_id"":168,""url"":""https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/""}",1
 724483,game_map,"[""projectpokemon-sm-ulaula-fly""]",*,7659,"{""coord_system"":""game-units"",""map_id"":97,""url"":""https://projectpokemon.org/home/docs/gen-7/sm-map-dex-r6/""}",1
+737701,game_map,"[""serebii-za-lumiose-city""]",*,7871,"{""file"":""t1_point_spawners.txt"",""map"":""Lumiose City"",""transform"":[4096.0,4096.0,3940.0,3940.0,1000.0,1000.0,-1.0,-1.0,500.0,500.0]}",1
+737702,game_map,"[""serebii-za-lumiose-city""]",*,7872,"{""fit_x"":[-3.93998,76.381],""fit_z"":[-3.93998,76.375],""grid_px"":4096,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/lumiosecity/""}",1
+737703,game_map,"[""shinystash-za-lysandre-labs""]",*,7871,"{""file"":""t2_point_spawners.txt"",""map"":""Lysandre Labs"",""transform"":[2160.0,2160.0,1662.0,2041.0,161.50001054317156,198.32823196065772,-1.0,-1.0,-3.0,-80.0]}",1
+737704,game_map,"[""shinystash-za-sewers""]",*,7871,"{""file"":""t3_point_spawners.txt"",""map"":""The Sewers"",""transform"":[2160.0,2160.0,1364.0,1975.0,220.0,318.5483870967742,1.0,1.0,1.0,146.0]}",1
+737705,game_map,"[""shinystash-za-sewers-b""]",*,7871,"{""file"":""t4_point_spawners.txt"",""map"":""The Sewers B"",""transform"":[2160.0,2160.0,1521.0,1966.0,91.00000388888905,117.62393665059558,1.0,1.0,39.0,45.0]}",1

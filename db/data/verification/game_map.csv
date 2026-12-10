@@ -23,3 +23,7 @@ game_map,"[""serebii-hgss-johto-pokearth""]",*,single-source,269f8f58a01229ff9e3
 game_map,"[""serebii-hgss-kanto-pokearth""]",*,single-source,30ce7fa9b86819def35d729b79e29f9d54feda14a788c4512974d00dd78b0f1b,3bc8944d8766137b70306d809b6238867ce153d06cbd9c846b444d2365684e7c,2026-12-08T23:33:50Z,35
 game_map,"[""serebii-oras-hoenn-pokearth""]",*,single-source,e962168662fbef360c0f7f09c5c3df2234155814b5eaf33cb76ffaea963fe5a7,e92053f4dec3df5a844291b70cd56a273fafabbec850d659693afd9ea622f81d,2026-12-09T18:36:33Z,37
 game_map,"[""serebii-xy-kalos-pokearth""]",*,single-source,a68391b788acdabea7c9bf2c4d2d00c4d7b5b894f3ef1ab8ffda92ef4542e537,d974884fc5f04f9f0dd857919b2a1bc840a43aa84c8ee9018e1d7fce49737785,2026-12-09T18:36:33Z,37
+game_map,"[""serebii-za-lumiose-city""]",*,majority,1943cd6b8c6312715eb1a7e9781502fa9e930eca2ff6aada5e178327a8fff914,f1370916516d2739edbce4d6f18dcd84d2ad35ab5132c9d8f5b217c0e9009990,2026-12-10T23:11:53Z,44
+game_map,"[""shinystash-za-lysandre-labs""]",*,single-source,1c31157c7883322934cd1352ae48531108c03aacf601ebc614112f129c6d6bf5,02ad1fe92bf0639fc0009758f3f40a4d746f5df2141f7ea3324b3470c64474fb,2026-12-10T23:11:53Z,44
+game_map,"[""shinystash-za-sewers""]",*,single-source,2fffb42816ad07a8eb8e6866d80e139cafabd8ecce796cc20a41c1bed58e1af4,7b31a0dcf8fe950543fd48b75c05ec1c77dc5a48f1d145a9ae83ad81f0706f07,2026-12-10T23:11:53Z,44
+game_map,"[""shinystash-za-sewers-b""]",*,single-source,066740797acbc236385a2b2ecdf72500d06700fcf5322567bb0a1510255bceb8,a825ee6371c21c93e219542481724397ee1eb3c75fa641c25458390d91db9822,2026-12-10T23:11:53Z,44
