@@ -3,11 +3,12 @@
   "locations_sv": 36,
   "locations_svdisk": 30,
   "locations_svmask": 18,
-  "majority": 35,
+  "majority": 20,
   "placed_sv": 20,
   "placed_svdisk": 4,
   "placed_svmask": 11,
   "positions": 35,
+  "single-source": 15,
   "skipped": 0
  },
  "fit": {
@@ -127,6 +128,7 @@
   "svmask",
   "svdisk"
  ],
+ "independence_rule": "règle d'indépendance (§56) : Serebii recopie l'extraction de RaidCrawler (mêmes antres), son accord ne fait pas une majorité ; seule une seconde extraction (sv-live-map, à Paldea) le peut",
  "lot": "7b",
  "maps": [
   {
@@ -233,6 +235,7 @@
     10
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 10,
    "location_id": "asado-desert",
    "map": "serebii-sv-paldea",
@@ -246,6 +249,7 @@
     18
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 15,
    "location_id": "casseroya-lake",
    "map": "serebii-sv-paldea",
@@ -259,6 +263,7 @@
     17
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 12,
    "location_id": "dalizapa-passage",
    "map": "serebii-sv-paldea",
@@ -272,6 +277,7 @@
     15
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 21,
    "location_id": "paldea-east-province-area-one",
    "map": "serebii-sv-paldea",
@@ -288,6 +294,7 @@
     16
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 10,
    "location_id": "paldea-east-province-area-two",
    "map": "serebii-sv-paldea",
@@ -301,6 +308,7 @@
     14
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 15,
    "location_id": "paldea-east-province-area-three",
    "map": "serebii-sv-paldea",
@@ -314,6 +322,7 @@
     19
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 22,
    "location_id": "glaseado-mountain",
    "map": "serebii-sv-paldea",
@@ -327,6 +336,7 @@
     21
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 13,
    "location_id": "paldea-north-province-area-one",
    "map": "serebii-sv-paldea",
@@ -340,6 +350,7 @@
     22
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 22,
    "location_id": "paldea-north-province-area-two",
    "map": "serebii-sv-paldea",
@@ -356,6 +367,7 @@
     20
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 7,
    "location_id": "paldea-north-province-area-three",
    "map": "serebii-sv-paldea",
@@ -369,6 +381,7 @@
     1
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 11,
    "location_id": "paldea-south-province-area-one",
    "map": "serebii-sv-paldea",
@@ -382,6 +395,7 @@
     4
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 12,
    "location_id": "paldea-south-province-area-two",
    "map": "serebii-sv-paldea",
@@ -395,6 +409,7 @@
     8
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 20,
    "location_id": "paldea-south-province-area-three",
    "map": "serebii-sv-paldea",
@@ -408,6 +423,7 @@
     5
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 21,
    "location_id": "paldea-south-province-area-four",
    "map": "serebii-sv-paldea",
@@ -421,6 +437,7 @@
     7
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 13,
    "location_id": "paldea-south-province-area-five",
    "map": "serebii-sv-paldea",
@@ -434,6 +451,7 @@
     6
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 11,
    "location_id": "paldea-south-province-area-six",
    "map": "serebii-sv-paldea",
@@ -447,6 +465,7 @@
     13
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 5,
    "location_id": "tagtree-thicket",
    "map": "serebii-sv-paldea",
@@ -460,6 +479,7 @@
     9
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 32,
    "location_id": "paldea-west-province-area-one",
    "map": "serebii-sv-paldea",
@@ -477,6 +497,7 @@
     11
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 11,
    "location_id": "paldea-west-province-area-two",
    "map": "serebii-sv-paldea",
@@ -490,6 +511,7 @@
     12
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 17,
    "location_id": "paldea-west-province-area-three",
    "map": "serebii-sv-paldea",
@@ -503,132 +525,143 @@
     2
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 20,
    "location_id": "apple-hills",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 20,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Crystal Pool": {
    "areas": [
     6
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 11,
    "location_id": "crystal-pool",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 11,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Fellhorn Gorge": {
    "areas": [
     9
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 25,
    "location_id": "fellhorn-gorge",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 25,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Infernal Pass": {
    "areas": [
     5
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 60,
    "location_id": "infernal-pass",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 60,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Kitakami Road": {
    "areas": [
     1
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 20,
    "location_id": "kitakami-road",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 20,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Mossfell Confluence": {
    "areas": [
     8
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 33,
    "location_id": "mossfell-confluence",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 33,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Oni Mountain": {
    "areas": [
     4
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 14,
    "location_id": "oni-mountain",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 14,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Paradise Barrens": {
    "areas": [
     10
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 32,
    "location_id": "paradise-barrens",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 32,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Reveler's Road": {
    "areas": [
     3
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 58,
    "location_id": "revelers-road",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 58,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Timeless Woods": {
    "areas": [
     11
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 70,
    "location_id": "timeless-woods",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 70,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Septentria (Kitakami): Wistful Fields": {
    "areas": [
     7
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 58,
    "location_id": "wistful-fields",
    "map": "serebii-svmask-kitakami",
    "serebii_matched": 58,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Terarium (Myrtille): Canyon Biome": {
    "areas": [
@@ -636,12 +669,13 @@
     7
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 60,
    "location_id": "canyon-biome",
    "map": "serebii-svdisk-terarium",
    "serebii_matched": 60,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Terarium (Myrtille): Coastal Biome": {
    "areas": [
@@ -649,12 +683,13 @@
     6
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 60,
    "location_id": "coastal-biome",
    "map": "serebii-svdisk-terarium",
    "serebii_matched": 60,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Terarium (Myrtille): Polar Biome": {
    "areas": [
@@ -662,12 +697,13 @@
     8
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 60,
    "location_id": "polar-biome",
    "map": "serebii-svdisk-terarium",
    "serebii_matched": 60,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Terarium (Myrtille): Savanna Biome": {
    "areas": [
@@ -675,12 +711,13 @@
     5
    ],
    "centre_diff": 0.0,
+   "confirmed": true,
    "dens": 60,
    "location_id": "savanna-biome",
    "map": "serebii-svdisk-terarium",
    "serebii_matched": 60,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   }
  }
 }

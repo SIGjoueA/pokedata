@@ -1,9 +1,9 @@
 {
  "counts": {
   "locations_placed": 88,
-  "majority": 78,
   "positions": 89,
-  "single-source": 11,
+  "serebii_confirms": 78,
+  "single-source": 89,
   "skipped": 0,
   "za_locations": 91
  },
@@ -42,6 +42,7 @@
   ]
  },
  "game": "za",
+ "independence_rule": "règle d'indépendance (§56) : Serebii recopie l'extraction de Shiny-Stash-Live-Map (mêmes points), son accord ne fait pas une majorité : une seule extraction (single-source)",
  "lot": "7a",
  "maps": [
   {
@@ -107,150 +108,169 @@
    "location_id": "academie-etoile",
    "matched": 3,
    "points": 3,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Autumnal Avenue": {
    "centre_diff": 0.004,
    "location_id": "autumnal-avenue",
    "matched": 4,
    "points": 4,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Aymlis Park": {
    "centre_diff": 0.004,
    "location_id": "aymlis-park",
    "matched": 15,
    "points": 15,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 1": {
    "centre_diff": 0.003,
    "location_id": "bleu-sector-1",
    "matched": 1,
    "points": 1,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 3": {
    "centre_diff": 0.003,
    "location_id": "bleu-sector-3",
    "matched": 15,
    "points": 15,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 4": {
    "centre_diff": 0.004,
    "location_id": "bleu-sector-4",
    "matched": 17,
    "points": 17,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 5": {
    "centre_diff": 1.585,
    "location_id": "bleu-sector-5",
    "matched": 20,
    "points": 21,
+   "serebii_confirms": true,
    "share": 0.952,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 6": {
    "centre_diff": 1.238,
    "location_id": "bleu-sector-6",
    "matched": 10,
    "points": 11,
+   "serebii_confirms": true,
    "share": 0.909,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 7": {
    "centre_diff": 0.004,
    "location_id": "bleu-sector-7",
    "matched": 23,
    "points": 23,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 8": {
    "centre_diff": 0.004,
    "location_id": "bleu-sector-8",
    "matched": 12,
    "points": 12,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Sector 9": {
    "centre_diff": 1.487,
    "location_id": "bleu-sector-9",
    "matched": 6,
    "points": 7,
+   "serebii_confirms": true,
    "share": 0.857,
-   "status": "majority"
+   "status": "single-source"
   },
   "Bleu Street": {
    "centre_diff": 0.004,
    "location_id": "bleu-street",
    "matched": 1,
    "points": 1,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Centrico Plaza": {
    "centre_diff": 0.003,
    "location_id": "centrico-plaza",
    "matched": 1,
    "points": 1,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Coulant Waterway": {
    "centre_diff": 0.002,
    "location_id": "coulant-waterway",
    "matched": 2,
    "points": 2,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Espace Vide": {
    "centre_diff": 0.004,
    "location_id": "espace-vide",
    "matched": 1,
    "points": 1,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Estival Avenue": {
    "centre_diff": 0.004,
    "location_id": "estival-avenue",
    "matched": 2,
    "points": 2,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Hibernal Avenue": {
    "centre_diff": 0.003,
    "location_id": "hibernal-avenue",
    "matched": 5,
    "points": 5,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 1": {
    "centre_diff": 0.003,
    "location_id": "jaune-sector-1",
    "matched": 3,
    "points": 3,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 10": {
    "centre_diff": 18.068,
    "location_id": "jaune-sector-10",
    "matched": 2,
    "points": 3,
+   "serebii_confirms": false,
    "share": 0.667,
    "status": "single-source"
   },
@@ -259,30 +279,34 @@
    "location_id": "jaune-sector-11",
    "matched": 10,
    "points": 10,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 12": {
    "centre_diff": 0.001,
    "location_id": "jaune-sector-12",
    "matched": 4,
    "points": 4,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 2": {
    "centre_diff": 1.654,
    "location_id": "jaune-sector-2",
    "matched": 16,
    "points": 17,
+   "serebii_confirms": true,
    "share": 0.941,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 3": {
    "centre_diff": 5.213,
    "location_id": "jaune-sector-3",
    "matched": 5,
    "points": 7,
+   "serebii_confirms": false,
    "share": 0.714,
    "status": "single-source"
   },
@@ -291,56 +315,63 @@
    "location_id": "jaune-sector-4",
    "matched": 14,
    "points": 15,
+   "serebii_confirms": true,
    "share": 0.933,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 5": {
    "centre_diff": 2.63,
    "location_id": "jaune-sector-5",
    "matched": 16,
    "points": 17,
+   "serebii_confirms": true,
    "share": 0.941,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 6": {
    "centre_diff": 0.002,
    "location_id": "jaune-sector-6",
    "matched": 13,
    "points": 13,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 7": {
    "centre_diff": 1.106,
    "location_id": "jaune-sector-7",
    "matched": 20,
    "points": 21,
+   "serebii_confirms": true,
    "share": 0.952,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 8": {
    "centre_diff": 0.002,
    "location_id": "jaune-sector-8",
    "matched": 8,
    "points": 8,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Sector 9": {
    "centre_diff": 2.812,
    "location_id": "jaune-sector-9",
    "matched": 23,
    "points": 24,
+   "serebii_confirms": true,
    "share": 0.958,
-   "status": "majority"
+   "status": "single-source"
   },
   "Jaune Street": {
    "centre_diff": 0.002,
    "location_id": "jaune-street",
    "matched": 20,
    "points": 20,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Lysandre Labs: Lysandre Labs": {
    "location_id": "lysandre-labs",
@@ -352,150 +383,169 @@
    "location_id": "magenta-plaza",
    "matched": 1,
    "points": 1,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 1": {
    "centre_diff": 0.004,
    "location_id": "magenta-sector-1",
    "matched": 11,
    "points": 11,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 2": {
    "centre_diff": 4.083,
    "location_id": "magenta-sector-2",
    "matched": 6,
    "points": 7,
+   "serebii_confirms": true,
    "share": 0.857,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 3": {
    "centre_diff": 4.451,
    "location_id": "magenta-sector-3",
    "matched": 15,
    "points": 17,
+   "serebii_confirms": true,
    "share": 0.882,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 4": {
    "centre_diff": 0.774,
    "location_id": "magenta-sector-4",
    "matched": 15,
    "points": 16,
+   "serebii_confirms": true,
    "share": 0.938,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 6": {
    "centre_diff": 0.005,
    "location_id": "magenta-sector-6",
    "matched": 20,
    "points": 20,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 7": {
    "centre_diff": 0.005,
    "location_id": "magenta-sector-7",
    "matched": 12,
    "points": 12,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 8": {
    "centre_diff": 3.43,
    "location_id": "magenta-sector-8",
    "matched": 12,
    "points": 13,
+   "serebii_confirms": true,
    "share": 0.923,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Sector 9": {
    "centre_diff": 1.587,
    "location_id": "magenta-sector-9",
    "matched": 8,
    "points": 9,
+   "serebii_confirms": true,
    "share": 0.889,
-   "status": "majority"
+   "status": "single-source"
   },
   "Magenta Street": {
    "centre_diff": 1.799,
    "location_id": "magenta-street",
    "matched": 8,
    "points": 9,
+   "serebii_confirms": true,
    "share": 0.889,
-   "status": "majority"
+   "status": "single-source"
   },
   "North Boulevard": {
    "centre_diff": 0.004,
    "location_id": "north-boulevard",
    "matched": 11,
    "points": 11,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Plaza": {
    "centre_diff": 0.004,
    "location_id": "rouge-plaza",
    "matched": 2,
    "points": 2,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Sector 1": {
    "centre_diff": 0.004,
    "location_id": "rouge-sector-1",
    "matched": 17,
    "points": 17,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Sector 2": {
    "centre_diff": 0.003,
    "location_id": "rouge-sector-2",
    "matched": 12,
    "points": 12,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Sector 3": {
    "centre_diff": 0.005,
    "location_id": "rouge-sector-3",
    "matched": 18,
    "points": 18,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Sector 4": {
    "centre_diff": 0.005,
    "location_id": "rouge-sector-4",
    "matched": 7,
    "points": 7,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Sector 5": {
    "centre_diff": 0.004,
    "location_id": "rouge-sector-5",
    "matched": 9,
    "points": 9,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Sector 6": {
    "centre_diff": 1.363,
    "location_id": "rouge-sector-6",
    "matched": 15,
    "points": 16,
+   "serebii_confirms": true,
    "share": 0.938,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Sector 7": {
    "centre_diff": 0.683,
    "location_id": "rouge-sector-7",
    "matched": 7,
    "points": 9,
+   "serebii_confirms": false,
    "share": 0.778,
    "status": "single-source"
   },
@@ -504,40 +554,45 @@
    "location_id": "rouge-sector-8",
    "matched": 23,
    "points": 23,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Rouge Street": {
    "centre_diff": 0.004,
    "location_id": "rouge-street",
    "matched": 4,
    "points": 4,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Saison Canal": {
    "centre_diff": 0.001,
    "location_id": "saison-canal",
    "matched": 7,
    "points": 7,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Saison Canalside": {
    "centre_diff": 0.002,
    "location_id": "saison-canalside",
    "matched": 4,
    "points": 4,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "South Boulevard": {
    "centre_diff": 0.004,
    "location_id": "south-boulevard",
    "matched": 7,
    "points": 7,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "The Sewers B: The Sewers": {
    "location_id": "the-sewers",
@@ -554,102 +609,115 @@
    "location_id": "vernal-avenue",
    "matched": 5,
    "points": 5,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert District": {
    "centre_diff": 0.002,
    "location_id": "vert-district",
    "matched": 1,
    "points": 1,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 1": {
    "centre_diff": 0.002,
    "location_id": "vert-sector-1",
    "matched": 19,
    "points": 19,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 2": {
    "centre_diff": 0.003,
    "location_id": "vert-sector-2",
    "matched": 8,
    "points": 8,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 3": {
    "centre_diff": 0.865,
    "location_id": "vert-sector-3",
    "matched": 17,
    "points": 19,
+   "serebii_confirms": true,
    "share": 0.895,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 4": {
    "centre_diff": 0.003,
    "location_id": "vert-sector-4",
    "matched": 24,
    "points": 24,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 5": {
    "centre_diff": 0.512,
    "location_id": "vert-sector-5",
    "matched": 13,
    "points": 15,
+   "serebii_confirms": true,
    "share": 0.867,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 6": {
    "centre_diff": 0.001,
    "location_id": "vert-sector-6",
    "matched": 22,
    "points": 22,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 7": {
    "centre_diff": 0.002,
    "location_id": "vert-sector-7",
    "matched": 15,
    "points": 15,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 8": {
    "centre_diff": 3.204,
    "location_id": "vert-sector-8",
    "matched": 22,
    "points": 23,
+   "serebii_confirms": true,
    "share": 0.957,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Sector 9": {
    "centre_diff": 0.003,
    "location_id": "vert-sector-9",
    "matched": 28,
    "points": 28,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Vert Street": {
    "centre_diff": 0.003,
    "location_id": "vert-street",
    "matched": 5,
    "points": 5,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 1": {
    "centre_diff": 5.18,
    "location_id": "wild-zone-1",
    "matched": 16,
    "points": 17,
+   "serebii_confirms": false,
    "share": 0.941,
    "status": "single-source"
   },
@@ -658,70 +726,79 @@
    "location_id": "wild-zone-10",
    "matched": 20,
    "points": 23,
+   "serebii_confirms": true,
    "share": 0.87,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 11": {
    "centre_diff": 1.069,
    "location_id": "wild-zone-11",
    "matched": 21,
    "points": 23,
+   "serebii_confirms": true,
    "share": 0.913,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 12": {
    "centre_diff": 4.251,
    "location_id": "wild-zone-12",
    "matched": 16,
    "points": 19,
+   "serebii_confirms": true,
    "share": 0.842,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 13": {
    "centre_diff": 0.018,
    "location_id": "wild-zone-13",
    "matched": 13,
    "points": 13,
+   "serebii_confirms": true,
    "share": 1.0,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 14": {
    "centre_diff": 1.143,
    "location_id": "wild-zone-14",
    "matched": 16,
    "points": 17,
+   "serebii_confirms": true,
    "share": 0.941,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 15": {
    "centre_diff": 0.763,
    "location_id": "wild-zone-15",
    "matched": 17,
    "points": 20,
+   "serebii_confirms": true,
    "share": 0.85,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 16": {
    "centre_diff": 2.225,
    "location_id": "wild-zone-16",
    "matched": 13,
    "points": 14,
+   "serebii_confirms": true,
    "share": 0.929,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 17": {
    "centre_diff": 0.168,
    "location_id": "wild-zone-17",
    "matched": 12,
    "points": 13,
+   "serebii_confirms": true,
    "share": 0.923,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 18": {
    "centre_diff": 64.226,
    "location_id": "wild-zone-18",
    "matched": 7,
    "points": 12,
+   "serebii_confirms": false,
    "share": 0.583,
    "status": "single-source"
   },
@@ -730,22 +807,25 @@
    "location_id": "wild-zone-19",
    "matched": 14,
    "points": 16,
+   "serebii_confirms": true,
    "share": 0.875,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 2": {
    "centre_diff": 3.937,
    "location_id": "wild-zone-2",
    "matched": 24,
    "points": 26,
+   "serebii_confirms": true,
    "share": 0.923,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 20": {
    "centre_diff": 7.454,
    "location_id": "wild-zone-20",
    "matched": 31,
    "points": 42,
+   "serebii_confirms": false,
    "share": 0.738,
    "status": "single-source"
   },
@@ -754,6 +834,7 @@
    "location_id": "wild-zone-3",
    "matched": 14,
    "points": 21,
+   "serebii_confirms": false,
    "share": 0.667,
    "status": "single-source"
   },
@@ -762,22 +843,25 @@
    "location_id": "wild-zone-4",
    "matched": 29,
    "points": 31,
+   "serebii_confirms": true,
    "share": 0.935,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 5": {
    "centre_diff": 1.542,
    "location_id": "wild-zone-5",
    "matched": 18,
    "points": 22,
+   "serebii_confirms": true,
    "share": 0.818,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 6": {
    "centre_diff": 6.054,
    "location_id": "wild-zone-6",
    "matched": 16,
    "points": 20,
+   "serebii_confirms": false,
    "share": 0.8,
    "status": "single-source"
   },
@@ -786,24 +870,27 @@
    "location_id": "wild-zone-7",
    "matched": 10,
    "points": 11,
+   "serebii_confirms": true,
    "share": 0.909,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 8": {
    "centre_diff": 1.835,
    "location_id": "wild-zone-8",
    "matched": 9,
    "points": 10,
+   "serebii_confirms": true,
    "share": 0.9,
-   "status": "majority"
+   "status": "single-source"
   },
   "Wild Zone 9": {
    "centre_diff": 2.665,
    "location_id": "wild-zone-9",
    "matched": 20,
    "points": 24,
+   "serebii_confirms": true,
    "share": 0.833,
-   "status": "majority"
+   "status": "single-source"
   }
  }
 }

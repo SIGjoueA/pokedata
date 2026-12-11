@@ -29,8 +29,19 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 737704,game_map,"[""shinystash-za-sewers""]",*,7871,"{""file"":""t3_point_spawners.txt"",""map"":""The Sewers"",""transform"":[2160.0,2160.0,1364.0,1975.0,220.0,318.5483870967742,1.0,1.0,1.0,146.0]}",1
 737705,game_map,"[""shinystash-za-sewers-b""]",*,7871,"{""file"":""t4_point_spawners.txt"",""map"":""The Sewers B"",""transform"":[2160.0,2160.0,1521.0,1966.0,91.00000388888905,117.62393665059558,1.0,1.0,39.0,45.0]}",1
 737881,game_map,"[""serebii-sv-paldea""]",*,7875,"{""dens"":300,""file"":""den_locations_base.json"",""map"":""Paldea""}",1
-737882,game_map,"[""serebii-sv-paldea""]",*,7876,"{""fit_x"":[1.0,0.0],""fit_z"":[1.0,5500.0],""grid_px"":4096,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/paldea/""}",1
 737883,game_map,"[""serebii-svdisk-terarium""]",*,7879,"{""dens"":240,""file"":""den_locations_blueberry.json"",""map"":""Terarium (Myrtille)""}",1
-737884,game_map,"[""serebii-svdisk-terarium""]",*,7880,"{""fit_x"":[1.0,-0.0],""fit_z"":[1.0,2000.0],""grid_px"":4096,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/terarium/""}",1
 737885,game_map,"[""serebii-svmask-kitakami""]",*,7877,"{""dens"":401,""file"":""den_locations_kitakami.json"",""map"":""Septentria (Kitakami)""}",1
-737886,game_map,"[""serebii-svmask-kitakami""]",*,7878,"{""fit_x"":[1.0,0.1],""fit_z"":[1.0,2000.1],""grid_px"":4096,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/kitakami/""}",1
+738012,game_map,"[""serebii-la-alabaster-icelands""]",*,6944,"{""fit_x"":[0.999997,0.013],""fit_z"":[1.000004,0.007],""grid_px"":2048,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/hisui/alabastericelands.shtml""}",1
+738013,game_map,"[""serebii-la-alabaster-icelands""]",*,7885,"{""area"":""ha_area05"",""spawners"":353}",1
+738014,game_map,"[""serebii-la-cobalt-coastlands""]",*,6979,"{""fit_x"":[0.999997,0.012],""fit_z"":[1.000008,0.004],""grid_px"":2048,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/hisui/cobaltcoastlands.shtml""}",1
+738015,game_map,"[""serebii-la-cobalt-coastlands""]",*,7883,"{""area"":""ha_area03"",""spawners"":454}",1
+738016,game_map,"[""serebii-la-coronet-highlands""]",*,6982,"{""fit_x"":[0.999998,0.011],""fit_z"":[0.99999,0.016],""grid_px"":2048,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/hisui/coronethighlands.shtml""}",1
+738017,game_map,"[""serebii-la-coronet-highlands""]",*,7884,"{""area"":""ha_area04"",""spawners"":312}",1
+738018,game_map,"[""serebii-la-crimson-mirelands""]",*,6987,"{""fit_x"":[0.999996,0.012],""fit_z"":[0.999999,0.009],""grid_px"":2048,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/hisui/crimsonmirelands.shtml""}",1
+738019,game_map,"[""serebii-la-crimson-mirelands""]",*,7882,"{""area"":""ha_area02"",""spawners"":446}",1
+738020,game_map,"[""serebii-la-obsidian-fieldlands""]",*,7191,"{""fit_x"":[0.999998,0.01],""fit_z"":[1.000001,0.011],""grid_px"":2048,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/hisui/obsidianfieldlands.shtml""}",1
+738021,game_map,"[""serebii-la-obsidian-fieldlands""]",*,7881,"{""area"":""ha_area01"",""spawners"":356}",1
+738022,game_map,"[""serebii-sv-paldea""]",*,7874,"{""dens"":300,""fit"":{""max"":251.3,""median"":1.485,""p90"":1.551},""independent"":true}",1
+738023,game_map,"[""serebii-sv-paldea""]",*,7876,"{""fit_x"":[1.0,0.0],""fit_z"":[1.0,5500.0],""grid_px"":4096,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/paldea/""}",1
+738024,game_map,"[""serebii-svdisk-terarium""]",*,7880,"{""fit_x"":[1.0,-0.0],""fit_z"":[1.0,2000.0],""grid_px"":4096,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/terarium/""}",1
+738025,game_map,"[""serebii-svmask-kitakami""]",*,7878,"{""fit_x"":[1.0,0.1],""fit_z"":[1.0,2000.1],""grid_px"":4096,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/kitakami/""}",1
