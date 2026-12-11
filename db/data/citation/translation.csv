@@ -125233,3 +125233,1029 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 701920,translation,"[""item"",""731"",""name"",""zh-Hans"",null,null]",text,76,"""妖精宝石""",1
 701921,translation,"[""item"",""731"",""name"",""zh-Hant"",null,null]",text,73,"""妖精寶石""",1
 701922,translation,"[""item"",""731"",""name"",""zh-Hant"",null,null]",text,76,"""妖精寶石""",1
+738778,translation,"[""location"",""aipom-hill"",""name"",""de"",""la"",null]",text,1017,"""Griffel-Hügel""",1
+738779,translation,"[""location"",""aipom-hill"",""name"",""de"",""la"",null]",text,1020,"""Griffel-Hügel""",1
+738780,translation,"[""location"",""aipom-hill"",""name"",""de"",null,null]",text,1017,"""Griffel-Hügel""",1
+738781,translation,"[""location"",""aipom-hill"",""name"",""de"",null,null]",text,1020,"""Griffel-Hügel""",1
+738782,translation,"[""location"",""aipom-hill"",""name"",""en"",""la"",null]",text,1017,"""Aipom Hill""",1
+738783,translation,"[""location"",""aipom-hill"",""name"",""en"",""la"",null]",text,1020,"""Aipom Hill""",1
+738784,translation,"[""location"",""aipom-hill"",""name"",""en"",null,null]",text,1017,"""Aipom Hill""",1
+738785,translation,"[""location"",""aipom-hill"",""name"",""en"",null,null]",text,1020,"""Aipom Hill""",1
+738786,translation,"[""location"",""aipom-hill"",""name"",""es"",""la"",null]",text,1020,"""Cerro Aipom""",1
+738787,translation,"[""location"",""aipom-hill"",""name"",""es"",null,null]",text,1020,"""Cerro Aipom""",1
+738788,translation,"[""location"",""aipom-hill"",""name"",""fr"",""la"",null]",text,1017,"""Mont des Capumain""",1
+738789,translation,"[""location"",""aipom-hill"",""name"",""fr"",""la"",null]",text,1020,"""Mont des Capumain""",1
+738790,translation,"[""location"",""aipom-hill"",""name"",""fr"",null,null]",text,1017,"""Mont des Capumain""",1
+738791,translation,"[""location"",""aipom-hill"",""name"",""fr"",null,null]",text,1020,"""Mont des Capumain""",1
+738792,translation,"[""location"",""aipom-hill"",""name"",""it"",""la"",null]",text,1020,"""Monte degli Aipom""",1
+738793,translation,"[""location"",""aipom-hill"",""name"",""it"",null,null]",text,1020,"""Monte degli Aipom""",1
+738794,translation,"[""location"",""aipom-hill"",""name"",""ja"",""la"",null]",text,1020,"""エイパムやま""",1
+738795,translation,"[""location"",""aipom-hill"",""name"",""ja"",null,null]",text,1020,"""エイパムやま""",1
+738796,translation,"[""location"",""aipom-hill"",""name"",""ko"",""la"",null]",text,1020,"""에이팜산""",1
+738797,translation,"[""location"",""aipom-hill"",""name"",""ko"",null,null]",text,1020,"""에이팜산""",1
+738798,translation,"[""location"",""aipom-hill"",""name"",""zh-Hans"",""la"",null]",text,1020,"""长尾怪手山""",1
+738799,translation,"[""location"",""aipom-hill"",""name"",""zh-Hans"",null,null]",text,1020,"""长尾怪手山""",1
+738800,translation,"[""location"",""aipom-hill"",""name"",""zh-Hant"",""la"",null]",text,1020,"""長尾怪手山""",1
+738801,translation,"[""location"",""aipom-hill"",""name"",""zh-Hant"",null,null]",text,1020,"""長尾怪手山""",1
+738802,translation,"[""location"",""aspiration-hill"",""name"",""de"",""la"",null]",text,1017,"""Ambitionshügel""",1
+738803,translation,"[""location"",""aspiration-hill"",""name"",""de"",""la"",null]",text,1020,"""Ambitionshügel""",1
+738804,translation,"[""location"",""aspiration-hill"",""name"",""de"",null,null]",text,1017,"""Ambitionshügel""",1
+738805,translation,"[""location"",""aspiration-hill"",""name"",""de"",null,null]",text,1020,"""Ambitionshügel""",1
+738806,translation,"[""location"",""aspiration-hill"",""name"",""en"",""la"",null]",text,1017,"""Aspiration Hill""",1
+738807,translation,"[""location"",""aspiration-hill"",""name"",""en"",""la"",null]",text,1020,"""Aspiration Hill""",1
+738808,translation,"[""location"",""aspiration-hill"",""name"",""en"",null,null]",text,1017,"""Aspiration Hill""",1
+738809,translation,"[""location"",""aspiration-hill"",""name"",""en"",null,null]",text,1020,"""Aspiration Hill""",1
+738810,translation,"[""location"",""aspiration-hill"",""name"",""es"",""la"",null]",text,1020,"""Colina del Anhelo""",1
+738811,translation,"[""location"",""aspiration-hill"",""name"",""es"",null,null]",text,1020,"""Colina del Anhelo""",1
+738812,translation,"[""location"",""aspiration-hill"",""name"",""fr"",""la"",null]",text,1017,"""Colline Ambition""",1
+738813,translation,"[""location"",""aspiration-hill"",""name"",""fr"",""la"",null]",text,1020,"""Colline Ambition""",1
+738814,translation,"[""location"",""aspiration-hill"",""name"",""fr"",null,null]",text,1017,"""Colline Ambition""",1
+738815,translation,"[""location"",""aspiration-hill"",""name"",""fr"",null,null]",text,1020,"""Colline Ambition""",1
+738816,translation,"[""location"",""aspiration-hill"",""name"",""it"",""la"",null]",text,1020,"""Colle Ambizione""",1
+738817,translation,"[""location"",""aspiration-hill"",""name"",""it"",null,null]",text,1020,"""Colle Ambizione""",1
+738818,translation,"[""location"",""aspiration-hill"",""name"",""ja"",""la"",null]",text,1020,"""たいしざか""",1
+738819,translation,"[""location"",""aspiration-hill"",""name"",""ja"",null,null]",text,1020,"""たいしざか""",1
+738820,translation,"[""location"",""aspiration-hill"",""name"",""ko"",""la"",null]",text,1020,"""포부의 언덕""",1
+738821,translation,"[""location"",""aspiration-hill"",""name"",""ko"",null,null]",text,1020,"""포부의 언덕""",1
+738822,translation,"[""location"",""aspiration-hill"",""name"",""zh-Hans"",""la"",null]",text,1020,"""大志坡""",1
+738823,translation,"[""location"",""aspiration-hill"",""name"",""zh-Hans"",null,null]",text,1020,"""大志坡""",1
+738824,translation,"[""location"",""aspiration-hill"",""name"",""zh-Hant"",""la"",null]",text,1020,"""大志坡""",1
+738825,translation,"[""location"",""aspiration-hill"",""name"",""zh-Hant"",null,null]",text,1020,"""大志坡""",1
+738826,translation,"[""location"",""avalanche-slopes"",""name"",""de"",""la"",null]",text,1017,"""Lawinenhügel""",1
+738827,translation,"[""location"",""avalanche-slopes"",""name"",""de"",""la"",null]",text,1020,"""Lawinenhügel""",1
+738828,translation,"[""location"",""avalanche-slopes"",""name"",""de"",null,null]",text,1017,"""Lawinenhügel""",1
+738829,translation,"[""location"",""avalanche-slopes"",""name"",""de"",null,null]",text,1020,"""Lawinenhügel""",1
+738830,translation,"[""location"",""avalanche-slopes"",""name"",""en"",""la"",null]",text,1017,"""Avalanche Slopes""",1
+738831,translation,"[""location"",""avalanche-slopes"",""name"",""en"",""la"",null]",text,1020,"""Avalanche Slopes""",1
+738832,translation,"[""location"",""avalanche-slopes"",""name"",""en"",null,null]",text,1017,"""Avalanche Slopes""",1
+738833,translation,"[""location"",""avalanche-slopes"",""name"",""en"",null,null]",text,1020,"""Avalanche Slopes""",1
+738834,translation,"[""location"",""avalanche-slopes"",""name"",""es"",""la"",null]",text,1020,"""Desfiladero Alud""",1
+738835,translation,"[""location"",""avalanche-slopes"",""name"",""es"",null,null]",text,1020,"""Desfiladero Alud""",1
+738836,translation,"[""location"",""avalanche-slopes"",""name"",""fr"",""la"",null]",text,1017,"""Pente de l'Avalanche""",1
+738837,translation,"[""location"",""avalanche-slopes"",""name"",""fr"",""la"",null]",text,1020,"""Pente de l’Avalanche""",1
+738838,translation,"[""location"",""avalanche-slopes"",""name"",""fr"",null,null]",text,1017,"""Pente de l'Avalanche""",1
+738839,translation,"[""location"",""avalanche-slopes"",""name"",""fr"",null,null]",text,1020,"""Pente de l’Avalanche""",1
+738840,translation,"[""location"",""avalanche-slopes"",""name"",""it"",""la"",null]",text,1020,"""Pendio Valanga""",1
+738841,translation,"[""location"",""avalanche-slopes"",""name"",""it"",null,null]",text,1020,"""Pendio Valanga""",1
+738842,translation,"[""location"",""avalanche-slopes"",""name"",""ja"",""la"",null]",text,1020,"""なだれざか""",1
+738843,translation,"[""location"",""avalanche-slopes"",""name"",""ja"",null,null]",text,1020,"""なだれざか""",1
+738844,translation,"[""location"",""avalanche-slopes"",""name"",""ko"",""la"",null]",text,1020,"""눈사태 언덕""",1
+738845,translation,"[""location"",""avalanche-slopes"",""name"",""ko"",null,null]",text,1020,"""눈사태 언덕""",1
+738846,translation,"[""location"",""avalanche-slopes"",""name"",""zh-Hans"",""la"",null]",text,1020,"""雪崩坡""",1
+738847,translation,"[""location"",""avalanche-slopes"",""name"",""zh-Hans"",null,null]",text,1020,"""雪崩坡""",1
+738848,translation,"[""location"",""avalanche-slopes"",""name"",""zh-Hant"",""la"",null]",text,1020,"""雪崩坡""",1
+738849,translation,"[""location"",""avalanche-slopes"",""name"",""zh-Hant"",null,null]",text,1020,"""雪崩坡""",1
+738850,translation,"[""location"",""bathers-lagoon"",""name"",""de"",""la"",null]",text,1017,"""Badelagune""",1
+738851,translation,"[""location"",""bathers-lagoon"",""name"",""de"",""la"",null]",text,1020,"""Badelagune""",1
+738852,translation,"[""location"",""bathers-lagoon"",""name"",""de"",null,null]",text,1017,"""Badelagune""",1
+738853,translation,"[""location"",""bathers-lagoon"",""name"",""de"",null,null]",text,1020,"""Badelagune""",1
+738854,translation,"[""location"",""bathers-lagoon"",""name"",""en"",""la"",null]",text,1017,"""Bathers' Lagoon""",1
+738855,translation,"[""location"",""bathers-lagoon"",""name"",""en"",""la"",null]",text,1020,"""Bathers’ Lagoon""",1
+738856,translation,"[""location"",""bathers-lagoon"",""name"",""en"",null,null]",text,1017,"""Bathers' Lagoon""",1
+738857,translation,"[""location"",""bathers-lagoon"",""name"",""en"",null,null]",text,1020,"""Bathers’ Lagoon""",1
+738858,translation,"[""location"",""bathers-lagoon"",""name"",""es"",""la"",null]",text,1020,"""Albuferas Chapuzón""",1
+738859,translation,"[""location"",""bathers-lagoon"",""name"",""es"",null,null]",text,1020,"""Albuferas Chapuzón""",1
+738860,translation,"[""location"",""bathers-lagoon"",""name"",""fr"",""la"",null]",text,1017,"""Lagune des Bains""",1
+738861,translation,"[""location"",""bathers-lagoon"",""name"",""fr"",""la"",null]",text,1020,"""Lagune des Bains""",1
+738862,translation,"[""location"",""bathers-lagoon"",""name"",""fr"",null,null]",text,1017,"""Lagune des Bains""",1
+738863,translation,"[""location"",""bathers-lagoon"",""name"",""fr"",null,null]",text,1020,"""Lagune des Bains""",1
+738864,translation,"[""location"",""bathers-lagoon"",""name"",""it"",""la"",null]",text,1020,"""Laguna Bagnetto""",1
+738865,translation,"[""location"",""bathers-lagoon"",""name"",""it"",null,null]",text,1020,"""Laguna Bagnetto""",1
+738866,translation,"[""location"",""bathers-lagoon"",""name"",""ja"",""la"",null]",text,1020,"""みずあびがた""",1
+738867,translation,"[""location"",""bathers-lagoon"",""name"",""ja"",null,null]",text,1020,"""みずあびがた""",1
+738868,translation,"[""location"",""bathers-lagoon"",""name"",""ko"",""la"",null]",text,1020,"""미역감기 석호""",1
+738869,translation,"[""location"",""bathers-lagoon"",""name"",""ko"",null,null]",text,1020,"""미역감기 석호""",1
+738870,translation,"[""location"",""bathers-lagoon"",""name"",""zh-Hans"",""la"",null]",text,1020,"""戏水潟湖""",1
+738871,translation,"[""location"",""bathers-lagoon"",""name"",""zh-Hans"",null,null]",text,1020,"""戏水潟湖""",1
+738872,translation,"[""location"",""bathers-lagoon"",""name"",""zh-Hant"",""la"",null]",text,1020,"""戲水潟湖""",1
+738873,translation,"[""location"",""bathers-lagoon"",""name"",""zh-Hant"",null,null]",text,1020,"""戲水潟湖""",1
+738874,translation,"[""location"",""bolderoll-ravine"",""name"",""de"",""la"",null]",text,1017,"""Geröllberge""",1
+738875,translation,"[""location"",""bolderoll-ravine"",""name"",""de"",""la"",null]",text,1020,"""Geröllberge""",1
+738876,translation,"[""location"",""bolderoll-ravine"",""name"",""de"",null,null]",text,1017,"""Geröllberge""",1
+738877,translation,"[""location"",""bolderoll-ravine"",""name"",""de"",null,null]",text,1020,"""Geröllberge""",1
+738878,translation,"[""location"",""bolderoll-ravine"",""name"",""en"",""la"",null]",text,1017,"""Bolderoll Ravine""",1
+738879,translation,"[""location"",""bolderoll-ravine"",""name"",""en"",""la"",null]",text,1020,"""Bolderoll Ravine""",1
+738880,translation,"[""location"",""bolderoll-ravine"",""name"",""en"",null,null]",text,1017,"""Bolderoll Ravine""",1
+738881,translation,"[""location"",""bolderoll-ravine"",""name"",""en"",null,null]",text,1020,"""Bolderoll Ravine""",1
+738882,translation,"[""location"",""bolderoll-ravine"",""name"",""es"",""la"",null]",text,1020,"""Cordillera Derrumbe""",1
+738883,translation,"[""location"",""bolderoll-ravine"",""name"",""es"",null,null]",text,1020,"""Cordillera Derrumbe""",1
+738884,translation,"[""location"",""bolderoll-ravine"",""name"",""fr"",""la"",null]",text,1017,"""Mont des Gringoles""",1
+738885,translation,"[""location"",""bolderoll-ravine"",""name"",""fr"",""la"",null]",text,1020,"""Mont des Gringoles""",1
+738886,translation,"[""location"",""bolderoll-ravine"",""name"",""fr"",null,null]",text,1017,"""Mont des Gringoles""",1
+738887,translation,"[""location"",""bolderoll-ravine"",""name"",""fr"",null,null]",text,1020,"""Mont des Gringoles""",1
+738888,translation,"[""location"",""bolderoll-ravine"",""name"",""it"",""la"",null]",text,1020,"""Massiccio Rotolio""",1
+738889,translation,"[""location"",""bolderoll-ravine"",""name"",""it"",null,null]",text,1020,"""Massiccio Rotolio""",1
+738890,translation,"[""location"",""bolderoll-ravine"",""name"",""ja"",""la"",null]",text,1020,"""ゴロゴロさんち""",1
+738891,translation,"[""location"",""bolderoll-ravine"",""name"",""ja"",null,null]",text,1020,"""ゴロゴロさんち""",1
+738892,translation,"[""location"",""bolderoll-ravine"",""name"",""ko"",""la"",null]",text,1020,"""데굴데굴 산지""",1
+738893,translation,"[""location"",""bolderoll-ravine"",""name"",""ko"",null,null]",text,1020,"""데굴데굴 산지""",1
+738894,translation,"[""location"",""bolderoll-ravine"",""name"",""zh-Hans"",""la"",null]",text,1020,"""隆隆山地""",1
+738895,translation,"[""location"",""bolderoll-ravine"",""name"",""zh-Hans"",null,null]",text,1020,"""隆隆山地""",1
+738896,translation,"[""location"",""bolderoll-ravine"",""name"",""zh-Hant"",""la"",null]",text,1020,"""隆隆山地""",1
+738897,translation,"[""location"",""bolderoll-ravine"",""name"",""zh-Hant"",null,null]",text,1020,"""隆隆山地""",1
+738898,translation,"[""location"",""castaway-shore"",""name"",""de"",""la"",null]",text,1017,"""Küste der Verirrten""",1
+738899,translation,"[""location"",""castaway-shore"",""name"",""de"",""la"",null]",text,1020,"""Küste der Verirrten""",1
+738900,translation,"[""location"",""castaway-shore"",""name"",""de"",null,null]",text,1017,"""Küste der Verirrten""",1
+738901,translation,"[""location"",""castaway-shore"",""name"",""de"",null,null]",text,1020,"""Küste der Verirrten""",1
+738902,translation,"[""location"",""castaway-shore"",""name"",""en"",""la"",null]",text,1017,"""Castaway Shore""",1
+738903,translation,"[""location"",""castaway-shore"",""name"",""en"",""la"",null]",text,1020,"""Castaway Shore""",1
+738904,translation,"[""location"",""castaway-shore"",""name"",""en"",null,null]",text,1017,"""Castaway Shore""",1
+738905,translation,"[""location"",""castaway-shore"",""name"",""en"",null,null]",text,1020,"""Castaway Shore""",1
+738906,translation,"[""location"",""castaway-shore"",""name"",""es"",""la"",null]",text,1020,"""Playa del Errante""",1
+738907,translation,"[""location"",""castaway-shore"",""name"",""es"",null,null]",text,1020,"""Playa del Errante""",1
+738908,translation,"[""location"",""castaway-shore"",""name"",""fr"",""la"",null]",text,1017,"""Plage de l'Errance""",1
+738909,translation,"[""location"",""castaway-shore"",""name"",""fr"",""la"",null]",text,1020,"""Plage de l’Errance""",1
+738910,translation,"[""location"",""castaway-shore"",""name"",""fr"",null,null]",text,1017,"""Plage de l'Errance""",1
+738911,translation,"[""location"",""castaway-shore"",""name"",""fr"",null,null]",text,1020,"""Plage de l’Errance""",1
+738912,translation,"[""location"",""castaway-shore"",""name"",""it"",""la"",null]",text,1020,"""Lido degli Sperduti""",1
+738913,translation,"[""location"",""castaway-shore"",""name"",""it"",null,null]",text,1020,"""Lido degli Sperduti""",1
+738914,translation,"[""location"",""castaway-shore"",""name"",""ja"",""la"",null]",text,1020,"""まいごのいそべ""",1
+738915,translation,"[""location"",""castaway-shore"",""name"",""ja"",null,null]",text,1020,"""まいごのいそべ""",1
+738916,translation,"[""location"",""castaway-shore"",""name"",""ko"",""la"",null]",text,1020,"""미아의 바위해변""",1
+738917,translation,"[""location"",""castaway-shore"",""name"",""ko"",null,null]",text,1020,"""미아의 바위해변""",1
+738918,translation,"[""location"",""castaway-shore"",""name"",""zh-Hans"",""la"",null]",text,1020,"""离散石滩""",1
+738919,translation,"[""location"",""castaway-shore"",""name"",""zh-Hans"",null,null]",text,1020,"""离散石滩""",1
+738920,translation,"[""location"",""castaway-shore"",""name"",""zh-Hant"",""la"",null]",text,1020,"""離散石灘""",1
+738921,translation,"[""location"",""castaway-shore"",""name"",""zh-Hant"",null,null]",text,1020,"""離散石灘""",1
+738922,translation,"[""location"",""celestica-trail"",""name"",""de"",""la"",null]",text,1017,"""Elysien-Bergpfad""",1
+738923,translation,"[""location"",""celestica-trail"",""name"",""de"",""la"",null]",text,1020,"""Elysien-Bergpfad""",1
+738924,translation,"[""location"",""celestica-trail"",""name"",""de"",null,null]",text,1017,"""Elysien-Bergpfad""",1
+738925,translation,"[""location"",""celestica-trail"",""name"",""de"",null,null]",text,1020,"""Elysien-Bergpfad""",1
+738926,translation,"[""location"",""celestica-trail"",""name"",""en"",""la"",null]",text,1017,"""Celestica Trail""",1
+738927,translation,"[""location"",""celestica-trail"",""name"",""en"",""la"",null]",text,1020,"""Celestica Trail""",1
+738928,translation,"[""location"",""celestica-trail"",""name"",""en"",null,null]",text,1017,"""Celestica Trail""",1
+738929,translation,"[""location"",""celestica-trail"",""name"",""en"",null,null]",text,1020,"""Celestica Trail""",1
+738930,translation,"[""location"",""celestica-trail"",""name"",""es"",""la"",null]",text,1020,"""Senda Celestial""",1
+738931,translation,"[""location"",""celestica-trail"",""name"",""es"",null,null]",text,1020,"""Senda Celestial""",1
+738932,translation,"[""location"",""celestica-trail"",""name"",""fr"",""la"",null]",text,1017,"""Sentier Céleste""",1
+738933,translation,"[""location"",""celestica-trail"",""name"",""fr"",""la"",null]",text,1020,"""Sentier Céleste""",1
+738934,translation,"[""location"",""celestica-trail"",""name"",""fr"",null,null]",text,1017,"""Sentier Céleste""",1
+738935,translation,"[""location"",""celestica-trail"",""name"",""fr"",null,null]",text,1020,"""Sentier Céleste""",1
+738936,translation,"[""location"",""celestica-trail"",""name"",""it"",""la"",null]",text,1020,"""Sentiero Memordei""",1
+738937,translation,"[""location"",""celestica-trail"",""name"",""it"",null,null]",text,1020,"""Sentiero Memordei""",1
+738938,translation,"[""location"",""celestica-trail"",""name"",""ja"",""la"",null]",text,1020,"""カミナギさんどう""",1
+738939,translation,"[""location"",""celestica-trail"",""name"",""ja"",null,null]",text,1020,"""カミナギさんどう""",1
+738940,translation,"[""location"",""celestica-trail"",""name"",""ko"",""la"",null]",text,1020,"""공신 산길""",1
+738941,translation,"[""location"",""celestica-trail"",""name"",""ko"",null,null]",text,1020,"""공신 산길""",1
+738942,translation,"[""location"",""celestica-trail"",""name"",""zh-Hans"",""la"",null]",text,1020,"""神阖山道""",1
+738943,translation,"[""location"",""celestica-trail"",""name"",""zh-Hans"",null,null]",text,1020,"""神阖山道""",1
+738944,translation,"[""location"",""celestica-trail"",""name"",""zh-Hant"",""la"",null]",text,1020,"""神闔山道""",1
+738945,translation,"[""location"",""celestica-trail"",""name"",""zh-Hant"",null,null]",text,1020,"""神闔山道""",1
+738946,translation,"[""location"",""clamberclaw-cliffs"",""name"",""de"",""la"",null]",text,1017,"""Kletterklippe""",1
+738947,translation,"[""location"",""clamberclaw-cliffs"",""name"",""de"",""la"",null]",text,1020,"""Kletterklippe""",1
+738948,translation,"[""location"",""clamberclaw-cliffs"",""name"",""de"",null,null]",text,1017,"""Kletterklippe""",1
+738949,translation,"[""location"",""clamberclaw-cliffs"",""name"",""de"",null,null]",text,1020,"""Kletterklippe""",1
+738950,translation,"[""location"",""clamberclaw-cliffs"",""name"",""en"",""la"",null]",text,1017,"""Clamberclaw Cliffs""",1
+738951,translation,"[""location"",""clamberclaw-cliffs"",""name"",""en"",""la"",null]",text,1020,"""Clamberclaw Cliffs""",1
+738952,translation,"[""location"",""clamberclaw-cliffs"",""name"",""en"",null,null]",text,1017,"""Clamberclaw Cliffs""",1
+738953,translation,"[""location"",""clamberclaw-cliffs"",""name"",""en"",null,null]",text,1020,"""Clamberclaw Cliffs""",1
+738954,translation,"[""location"",""clamberclaw-cliffs"",""name"",""es"",""la"",null]",text,1020,"""Risco Riscoso""",1
+738955,translation,"[""location"",""clamberclaw-cliffs"",""name"",""es"",null,null]",text,1020,"""Risco Riscoso""",1
+738956,translation,"[""location"",""clamberclaw-cliffs"",""name"",""fr"",""la"",null]",text,1017,"""Falaise Cascade""",0
+738957,translation,"[""location"",""clamberclaw-cliffs"",""name"",""fr"",""la"",null]",text,1020,"""Falaise Calade""",1
+738958,translation,"[""location"",""clamberclaw-cliffs"",""name"",""fr"",null,null]",text,1017,"""Falaise Cascade""",0
+738959,translation,"[""location"",""clamberclaw-cliffs"",""name"",""fr"",null,null]",text,1020,"""Falaise Calade""",1
+738960,translation,"[""location"",""clamberclaw-cliffs"",""name"",""it"",""la"",null]",text,1020,"""Scarpate Scalande""",1
+738961,translation,"[""location"",""clamberclaw-cliffs"",""name"",""it"",null,null]",text,1020,"""Scarpate Scalande""",1
+738962,translation,"[""location"",""clamberclaw-cliffs"",""name"",""ja"",""la"",null]",text,1020,"""がけのぼりがけ""",1
+738963,translation,"[""location"",""clamberclaw-cliffs"",""name"",""ja"",null,null]",text,1020,"""がけのぼりがけ""",1
+738964,translation,"[""location"",""clamberclaw-cliffs"",""name"",""ko"",""la"",null]",text,1020,"""등반 절벽""",1
+738965,translation,"[""location"",""clamberclaw-cliffs"",""name"",""ko"",null,null]",text,1020,"""등반 절벽""",1
+738966,translation,"[""location"",""clamberclaw-cliffs"",""name"",""zh-Hans"",""la"",null]",text,1020,"""攀崖崖""",1
+738967,translation,"[""location"",""clamberclaw-cliffs"",""name"",""zh-Hans"",null,null]",text,1020,"""攀崖崖""",1
+738968,translation,"[""location"",""clamberclaw-cliffs"",""name"",""zh-Hant"",""la"",null]",text,1020,"""攀崖崖""",1
+738969,translation,"[""location"",""clamberclaw-cliffs"",""name"",""zh-Hant"",null,null]",text,1020,"""攀崖崖""",1
+738970,translation,"[""location"",""cloudcap-pass"",""name"",""de"",""la"",null]",text,1017,"""Gipfelschwadentunnel""",1
+738971,translation,"[""location"",""cloudcap-pass"",""name"",""de"",""la"",null]",text,1020,"""Gipfelschwadentunnel""",1
+738972,translation,"[""location"",""cloudcap-pass"",""name"",""de"",null,null]",text,1017,"""Gipfelschwadentunnel""",1
+738973,translation,"[""location"",""cloudcap-pass"",""name"",""de"",null,null]",text,1020,"""Gipfelschwadentunnel""",1
+738974,translation,"[""location"",""cloudcap-pass"",""name"",""en"",""la"",null]",text,1017,"""Cloudcap Pass""",1
+738975,translation,"[""location"",""cloudcap-pass"",""name"",""en"",""la"",null]",text,1020,"""Cloudcap Pass""",1
+738976,translation,"[""location"",""cloudcap-pass"",""name"",""en"",null,null]",text,1017,"""Cloudcap Pass""",1
+738977,translation,"[""location"",""cloudcap-pass"",""name"",""en"",null,null]",text,1020,"""Cloudcap Pass""",1
+738978,translation,"[""location"",""cloudcap-pass"",""name"",""es"",""la"",null]",text,1020,"""Paso Píleo""",1
+738979,translation,"[""location"",""cloudcap-pass"",""name"",""es"",null,null]",text,1020,"""Paso Píleo""",1
+738980,translation,"[""location"",""cloudcap-pass"",""name"",""fr"",""la"",null]",text,1017,"""Passage des Nuages""",1
+738981,translation,"[""location"",""cloudcap-pass"",""name"",""fr"",""la"",null]",text,1020,"""Passage des Nuages""",1
+738982,translation,"[""location"",""cloudcap-pass"",""name"",""fr"",null,null]",text,1017,"""Passage des Nuages""",1
+738983,translation,"[""location"",""cloudcap-pass"",""name"",""fr"",null,null]",text,1020,"""Passage des Nuages""",1
+738984,translation,"[""location"",""cloudcap-pass"",""name"",""it"",""la"",null]",text,1020,"""Passo Nubiloso""",1
+738985,translation,"[""location"",""cloudcap-pass"",""name"",""it"",null,null]",text,1020,"""Passo Nubiloso""",1
+738986,translation,"[""location"",""cloudcap-pass"",""name"",""ja"",""la"",null]",text,1020,"""かさぐものきりとおし""",1
+738987,translation,"[""location"",""cloudcap-pass"",""name"",""ja"",null,null]",text,1020,"""かさぐものきりとおし""",1
+738988,translation,"[""location"",""cloudcap-pass"",""name"",""ko"",""la"",null]",text,1020,"""삿갓구름 산길""",1
+738989,translation,"[""location"",""cloudcap-pass"",""name"",""ko"",null,null]",text,1020,"""삿갓구름 산길""",1
+738990,translation,"[""location"",""cloudcap-pass"",""name"",""zh-Hans"",""la"",null]",text,1020,"""笠云锥道""",1
+738991,translation,"[""location"",""cloudcap-pass"",""name"",""zh-Hans"",null,null]",text,1020,"""笠云锥道""",1
+738992,translation,"[""location"",""cloudcap-pass"",""name"",""zh-Hant"",""la"",null]",text,1020,"""笠雲錐道""",1
+738993,translation,"[""location"",""cloudcap-pass"",""name"",""zh-Hant"",null,null]",text,1020,"""笠雲錐道""",1
+738994,translation,"[""location"",""cloudpool-ridge"",""name"",""de"",""la"",null]",text,1017,"""Wolkenmeerkamm""",1
+738995,translation,"[""location"",""cloudpool-ridge"",""name"",""de"",""la"",null]",text,1020,"""Wolkenmeerkamm""",1
+738996,translation,"[""location"",""cloudpool-ridge"",""name"",""de"",null,null]",text,1017,"""Wolkenmeerkamm""",1
+738997,translation,"[""location"",""cloudpool-ridge"",""name"",""de"",null,null]",text,1020,"""Wolkenmeerkamm""",1
+738998,translation,"[""location"",""cloudpool-ridge"",""name"",""en"",""la"",null]",text,1017,"""Cloudpool Ridge""",1
+738999,translation,"[""location"",""cloudpool-ridge"",""name"",""en"",""la"",null]",text,1020,"""Cloudpool Ridge""",1
+739000,translation,"[""location"",""cloudpool-ridge"",""name"",""en"",null,null]",text,1017,"""Cloudpool Ridge""",1
+739001,translation,"[""location"",""cloudpool-ridge"",""name"",""en"",null,null]",text,1020,"""Cloudpool Ridge""",1
+739002,translation,"[""location"",""cloudpool-ridge"",""name"",""es"",""la"",null]",text,1020,"""Rellano Nebuloso""",1
+739003,translation,"[""location"",""cloudpool-ridge"",""name"",""es"",null,null]",text,1020,"""Rellano Nebuloso""",1
+739004,translation,"[""location"",""cloudpool-ridge"",""name"",""fr"",""la"",null]",text,1017,"""Col Mer-de-Nuages""",1
+739005,translation,"[""location"",""cloudpool-ridge"",""name"",""fr"",""la"",null]",text,1020,"""Col Mer-de-Nuages""",1
+739006,translation,"[""location"",""cloudpool-ridge"",""name"",""fr"",null,null]",text,1017,"""Col Mer-de-Nuages""",1
+739007,translation,"[""location"",""cloudpool-ridge"",""name"",""fr"",null,null]",text,1020,"""Col Mer-de-Nuages""",1
+739008,translation,"[""location"",""cloudpool-ridge"",""name"",""it"",""la"",null]",text,1020,"""Cresta Mardinubi""",1
+739009,translation,"[""location"",""cloudpool-ridge"",""name"",""it"",null,null]",text,1020,"""Cresta Mardinubi""",1
+739010,translation,"[""location"",""cloudpool-ridge"",""name"",""ja"",""la"",null]",text,1020,"""うんかいとうげ""",1
+739011,translation,"[""location"",""cloudpool-ridge"",""name"",""ja"",null,null]",text,1020,"""うんかいとうげ""",1
+739012,translation,"[""location"",""cloudpool-ridge"",""name"",""ko"",""la"",null]",text,1020,"""구름바다 고개""",1
+739013,translation,"[""location"",""cloudpool-ridge"",""name"",""ko"",null,null]",text,1020,"""구름바다 고개""",1
+739014,translation,"[""location"",""cloudpool-ridge"",""name"",""zh-Hans"",""la"",null]",text,1020,"""云海山道""",1
+739015,translation,"[""location"",""cloudpool-ridge"",""name"",""zh-Hans"",null,null]",text,1020,"""云海山道""",1
+739016,translation,"[""location"",""cloudpool-ridge"",""name"",""zh-Hant"",""la"",null]",text,1020,"""雲海山道""",1
+739017,translation,"[""location"",""cloudpool-ridge"",""name"",""zh-Hant"",null,null]",text,1020,"""雲海山道""",1
+739018,translation,"[""location"",""cottonsedge-prairie"",""name"",""de"",""la"",null]",text,1017,"""Wollgraswiese""",1
+739019,translation,"[""location"",""cottonsedge-prairie"",""name"",""de"",""la"",null]",text,1020,"""Wollgraswiese""",1
+739020,translation,"[""location"",""cottonsedge-prairie"",""name"",""de"",null,null]",text,1017,"""Wollgraswiese""",1
+739021,translation,"[""location"",""cottonsedge-prairie"",""name"",""de"",null,null]",text,1020,"""Wollgraswiese""",1
+739022,translation,"[""location"",""cottonsedge-prairie"",""name"",""en"",""la"",null]",text,1017,"""Cottonsedge Prairie""",1
+739023,translation,"[""location"",""cottonsedge-prairie"",""name"",""en"",""la"",null]",text,1020,"""Cottonsedge Prairie""",1
+739024,translation,"[""location"",""cottonsedge-prairie"",""name"",""en"",null,null]",text,1017,"""Cottonsedge Prairie""",1
+739025,translation,"[""location"",""cottonsedge-prairie"",""name"",""en"",null,null]",text,1020,"""Cottonsedge Prairie""",1
+739026,translation,"[""location"",""cottonsedge-prairie"",""name"",""es"",""la"",null]",text,1020,"""Prado Erióforo""",1
+739027,translation,"[""location"",""cottonsedge-prairie"",""name"",""es"",null,null]",text,1020,"""Prado Erióforo""",1
+739028,translation,"[""location"",""cottonsedge-prairie"",""name"",""fr"",""la"",null]",text,1017,"""Lande Herbacoton""",1
+739029,translation,"[""location"",""cottonsedge-prairie"",""name"",""fr"",""la"",null]",text,1020,"""Lande Herbacoton""",1
+739030,translation,"[""location"",""cottonsedge-prairie"",""name"",""fr"",null,null]",text,1017,"""Lande Herbacoton""",1
+739031,translation,"[""location"",""cottonsedge-prairie"",""name"",""fr"",null,null]",text,1020,"""Lande Herbacoton""",1
+739032,translation,"[""location"",""cottonsedge-prairie"",""name"",""it"",""la"",null]",text,1020,"""Prato dei Pennacchi""",1
+739033,translation,"[""location"",""cottonsedge-prairie"",""name"",""it"",null,null]",text,1020,"""Prato dei Pennacchi""",1
+739034,translation,"[""location"",""cottonsedge-prairie"",""name"",""ja"",""la"",null]",text,1020,"""けやりのそうげん""",1
+739035,translation,"[""location"",""cottonsedge-prairie"",""name"",""ja"",null,null]",text,1020,"""けやりのそうげん""",1
+739036,translation,"[""location"",""cottonsedge-prairie"",""name"",""ko"",""la"",null]",text,1020,"""황새풀 초원""",1
+739037,translation,"[""location"",""cottonsedge-prairie"",""name"",""ko"",null,null]",text,1020,"""황새풀 초원""",1
+739038,translation,"[""location"",""cottonsedge-prairie"",""name"",""zh-Hans"",""la"",null]",text,1020,"""羊胡草原""",1
+739039,translation,"[""location"",""cottonsedge-prairie"",""name"",""zh-Hans"",null,null]",text,1020,"""羊胡草原""",1
+739040,translation,"[""location"",""cottonsedge-prairie"",""name"",""zh-Hant"",""la"",null]",text,1020,"""羊鬍草原""",1
+739041,translation,"[""location"",""cottonsedge-prairie"",""name"",""zh-Hant"",null,null]",text,1020,"""羊鬍草原""",1
+739042,translation,"[""location"",""crevasse-passage"",""name"",""de"",""la"",null]",text,1020,"""Gletscherpassage""",1
+739043,translation,"[""location"",""crevasse-passage"",""name"",""de"",null,null]",text,1020,"""Gletscherpassage""",1
+739044,translation,"[""location"",""crevasse-passage"",""name"",""en"",""la"",null]",text,1020,"""Crevasse Passage""",1
+739045,translation,"[""location"",""crevasse-passage"",""name"",""en"",null,null]",text,1020,"""Crevasse Passage""",1
+739046,translation,"[""location"",""crevasse-passage"",""name"",""es"",""la"",null]",text,1020,"""Pasaje de la Grieta""",1
+739047,translation,"[""location"",""crevasse-passage"",""name"",""es"",null,null]",text,1020,"""Pasaje de la Grieta""",1
+739048,translation,"[""location"",""crevasse-passage"",""name"",""fr"",""la"",null]",text,1020,"""Voie de Glace""",1
+739049,translation,"[""location"",""crevasse-passage"",""name"",""fr"",null,null]",text,1020,"""Voie de Glace""",1
+739050,translation,"[""location"",""crevasse-passage"",""name"",""it"",""la"",null]",text,1020,"""Via del Crepaccio""",1
+739051,translation,"[""location"",""crevasse-passage"",""name"",""it"",null,null]",text,1020,"""Via del Crepaccio""",1
+739052,translation,"[""location"",""crevasse-passage"",""name"",""ja"",""la"",null]",text,1020,"""クレバスのぬけみち""",1
+739053,translation,"[""location"",""crevasse-passage"",""name"",""ja"",null,null]",text,1020,"""クレバスのぬけみち""",1
+739054,translation,"[""location"",""crevasse-passage"",""name"",""ko"",""la"",null]",text,1020,"""크레바스 샛길""",1
+739055,translation,"[""location"",""crevasse-passage"",""name"",""ko"",null,null]",text,1020,"""크레바스 샛길""",1
+739056,translation,"[""location"",""crevasse-passage"",""name"",""zh-Hans"",""la"",null]",text,1020,"""冰隙小径""",1
+739057,translation,"[""location"",""crevasse-passage"",""name"",""zh-Hans"",null,null]",text,1020,"""冰隙小径""",1
+739058,translation,"[""location"",""crevasse-passage"",""name"",""zh-Hant"",""la"",null]",text,1020,"""冰隙小徑""",1
+739059,translation,"[""location"",""crevasse-passage"",""name"",""zh-Hant"",null,null]",text,1020,"""冰隙小徑""",1
+739060,translation,"[""location"",""crossing-slope"",""name"",""de"",""la"",null]",text,1017,"""Übergangshang""",1
+739061,translation,"[""location"",""crossing-slope"",""name"",""de"",""la"",null]",text,1020,"""Übergangshang""",1
+739062,translation,"[""location"",""crossing-slope"",""name"",""de"",null,null]",text,1017,"""Übergangshang""",1
+739063,translation,"[""location"",""crossing-slope"",""name"",""de"",null,null]",text,1020,"""Übergangshang""",1
+739064,translation,"[""location"",""crossing-slope"",""name"",""en"",""la"",null]",text,1017,"""Crossing Slope""",1
+739065,translation,"[""location"",""crossing-slope"",""name"",""en"",""la"",null]",text,1020,"""Crossing Slope""",1
+739066,translation,"[""location"",""crossing-slope"",""name"",""en"",null,null]",text,1017,"""Crossing Slope""",1
+739067,translation,"[""location"",""crossing-slope"",""name"",""en"",null,null]",text,1020,"""Crossing Slope""",1
+739068,translation,"[""location"",""crossing-slope"",""name"",""es"",""la"",null]",text,1020,"""Paso Costanero""",1
+739069,translation,"[""location"",""crossing-slope"",""name"",""es"",null,null]",text,1020,"""Paso Costanero""",1
+739070,translation,"[""location"",""crossing-slope"",""name"",""fr"",""la"",null]",text,1017,"""Coteau du Passage""",1
+739071,translation,"[""location"",""crossing-slope"",""name"",""fr"",""la"",null]",text,1020,"""Coteau du Passage""",1
+739072,translation,"[""location"",""crossing-slope"",""name"",""fr"",null,null]",text,1017,"""Coteau du Passage""",1
+739073,translation,"[""location"",""crossing-slope"",""name"",""fr"",null,null]",text,1020,"""Coteau du Passage""",1
+739074,translation,"[""location"",""crossing-slope"",""name"",""it"",""la"",null]",text,1020,"""Clivo del Passaggio""",1
+739075,translation,"[""location"",""crossing-slope"",""name"",""it"",null,null]",text,1020,"""Clivo del Passaggio""",1
+739076,translation,"[""location"",""crossing-slope"",""name"",""ja"",""la"",null]",text,1020,"""わたりのなぞえ""",1
+739077,translation,"[""location"",""crossing-slope"",""name"",""ja"",null,null]",text,1020,"""わたりのなぞえ""",1
+739078,translation,"[""location"",""crossing-slope"",""name"",""ko"",""la"",null]",text,1020,"""건넘의 비탈""",1
+739079,translation,"[""location"",""crossing-slope"",""name"",""ko"",null,null]",text,1020,"""건넘의 비탈""",1
+739080,translation,"[""location"",""crossing-slope"",""name"",""zh-Hans"",""la"",null]",text,1020,"""通海坡""",1
+739081,translation,"[""location"",""crossing-slope"",""name"",""zh-Hans"",null,null]",text,1020,"""通海坡""",1
+739082,translation,"[""location"",""crossing-slope"",""name"",""zh-Hant"",""la"",null]",text,1020,"""通海坡""",1
+739083,translation,"[""location"",""crossing-slope"",""name"",""zh-Hant"",null,null]",text,1020,"""通海坡""",1
+739084,translation,"[""location"",""deertrack-heights"",""name"",""de"",""la"",null]",text,1017,"""Geweihanhöhe""",1
+739085,translation,"[""location"",""deertrack-heights"",""name"",""de"",""la"",null]",text,1020,"""Geweihanhöhe""",1
+739086,translation,"[""location"",""deertrack-heights"",""name"",""de"",null,null]",text,1017,"""Geweihanhöhe""",1
+739087,translation,"[""location"",""deertrack-heights"",""name"",""de"",null,null]",text,1020,"""Geweihanhöhe""",1
+739088,translation,"[""location"",""deertrack-heights"",""name"",""en"",""la"",null]",text,1017,"""Deertrack Heights""",1
+739089,translation,"[""location"",""deertrack-heights"",""name"",""en"",""la"",null]",text,1020,"""Deertrack Heights""",1
+739090,translation,"[""location"",""deertrack-heights"",""name"",""en"",null,null]",text,1017,"""Deertrack Heights""",1
+739091,translation,"[""location"",""deertrack-heights"",""name"",""en"",null,null]",text,1020,"""Deertrack Heights""",1
+739092,translation,"[""location"",""deertrack-heights"",""name"",""es"",""la"",null]",text,1020,"""Loma del Venado""",1
+739093,translation,"[""location"",""deertrack-heights"",""name"",""es"",null,null]",text,1020,"""Loma del Venado""",1
+739094,translation,"[""location"",""deertrack-heights"",""name"",""fr"",""la"",null]",text,1017,"""Plateau Cer-Mont""",1
+739095,translation,"[""location"",""deertrack-heights"",""name"",""fr"",""la"",null]",text,1020,"""Plateau Cer-Mont""",1
+739096,translation,"[""location"",""deertrack-heights"",""name"",""fr"",null,null]",text,1017,"""Plateau Cer-Mont""",1
+739097,translation,"[""location"",""deertrack-heights"",""name"",""fr"",null,null]",text,1020,"""Plateau Cer-Mont""",1
+739098,translation,"[""location"",""deertrack-heights"",""name"",""it"",""la"",null]",text,1020,"""Altura Grancorno""",1
+739099,translation,"[""location"",""deertrack-heights"",""name"",""it"",null,null]",text,1020,"""Altura Grancorno""",1
+739100,translation,"[""location"",""deertrack-heights"",""name"",""ja"",""la"",null]",text,1020,"""シシのたかだい""",1
+739101,translation,"[""location"",""deertrack-heights"",""name"",""ja"",null,null]",text,1020,"""シシのたかだい""",1
+739102,translation,"[""location"",""deertrack-heights"",""name"",""ko"",""la"",null]",text,1020,"""큰뿔 고지""",1
+739103,translation,"[""location"",""deertrack-heights"",""name"",""ko"",null,null]",text,1020,"""큰뿔 고지""",1
+739104,translation,"[""location"",""deertrack-heights"",""name"",""zh-Hans"",""la"",null]",text,1020,"""角鹿高岗""",1
+739105,translation,"[""location"",""deertrack-heights"",""name"",""zh-Hans"",null,null]",text,1020,"""角鹿高岗""",1
+739106,translation,"[""location"",""deertrack-heights"",""name"",""zh-Hant"",""la"",null]",text,1020,"""角鹿高崗""",1
+739107,translation,"[""location"",""deertrack-heights"",""name"",""zh-Hant"",null,null]",text,1020,"""角鹿高崗""",1
+739108,translation,"[""location"",""deertrack-path"",""name"",""de"",""la"",null]",text,1017,"""Geweihbergweg""",1
+739109,translation,"[""location"",""deertrack-path"",""name"",""de"",""la"",null]",text,1020,"""Geweihbergweg""",1
+739110,translation,"[""location"",""deertrack-path"",""name"",""de"",null,null]",text,1017,"""Geweihbergweg""",1
+739111,translation,"[""location"",""deertrack-path"",""name"",""de"",null,null]",text,1020,"""Geweihbergweg""",1
+739112,translation,"[""location"",""deertrack-path"",""name"",""en"",""la"",null]",text,1017,"""Deertrack Path""",1
+739113,translation,"[""location"",""deertrack-path"",""name"",""en"",""la"",null]",text,1020,"""Deertrack Path""",1
+739114,translation,"[""location"",""deertrack-path"",""name"",""en"",null,null]",text,1017,"""Deertrack Path""",1
+739115,translation,"[""location"",""deertrack-path"",""name"",""en"",null,null]",text,1020,"""Deertrack Path""",1
+739116,translation,"[""location"",""deertrack-path"",""name"",""es"",""la"",null]",text,1020,"""Senda del Venado""",1
+739117,translation,"[""location"",""deertrack-path"",""name"",""es"",null,null]",text,1020,"""Senda del Venado""",1
+739118,translation,"[""location"",""deertrack-path"",""name"",""fr"",""la"",null]",text,1017,"""Sentier Cer-Mont""",1
+739119,translation,"[""location"",""deertrack-path"",""name"",""fr"",""la"",null]",text,1020,"""Sentier Cer-Mont""",1
+739120,translation,"[""location"",""deertrack-path"",""name"",""fr"",null,null]",text,1017,"""Sentier Cer-Mont""",1
+739121,translation,"[""location"",""deertrack-path"",""name"",""fr"",null,null]",text,1020,"""Sentier Cer-Mont""",1
+739122,translation,"[""location"",""deertrack-path"",""name"",""it"",""la"",null]",text,1020,"""Sentiero Grancorno""",1
+739123,translation,"[""location"",""deertrack-path"",""name"",""it"",null,null]",text,1020,"""Sentiero Grancorno""",1
+739124,translation,"[""location"",""deertrack-path"",""name"",""ja"",""la"",null]",text,1020,"""シシのやまみち""",1
+739125,translation,"[""location"",""deertrack-path"",""name"",""ja"",null,null]",text,1020,"""シシのやまみち""",1
+739126,translation,"[""location"",""deertrack-path"",""name"",""ko"",""la"",null]",text,1020,"""큰뿔 산길""",1
+739127,translation,"[""location"",""deertrack-path"",""name"",""ko"",null,null]",text,1020,"""큰뿔 산길""",1
+739128,translation,"[""location"",""deertrack-path"",""name"",""zh-Hans"",""la"",null]",text,1020,"""角鹿山道""",1
+739129,translation,"[""location"",""deertrack-path"",""name"",""zh-Hans"",null,null]",text,1020,"""角鹿山道""",1
+739130,translation,"[""location"",""deertrack-path"",""name"",""zh-Hant"",""la"",null]",text,1020,"""角鹿山道""",1
+739131,translation,"[""location"",""deertrack-path"",""name"",""zh-Hant"",null,null]",text,1020,"""角鹿山道""",1
+739132,translation,"[""location"",""diamond-heath"",""name"",""de"",""la"",null]",text,1017,"""Diamant-Ebene""",1
+739133,translation,"[""location"",""diamond-heath"",""name"",""de"",""la"",null]",text,1020,"""Diamant-Ebene""",1
+739134,translation,"[""location"",""diamond-heath"",""name"",""de"",null,null]",text,1017,"""Diamant-Ebene""",1
+739135,translation,"[""location"",""diamond-heath"",""name"",""de"",null,null]",text,1020,"""Diamant-Ebene""",1
+739136,translation,"[""location"",""diamond-heath"",""name"",""en"",""la"",null]",text,1017,"""Diamond Heath""",1
+739137,translation,"[""location"",""diamond-heath"",""name"",""en"",""la"",null]",text,1020,"""Diamond Heath""",1
+739138,translation,"[""location"",""diamond-heath"",""name"",""en"",null,null]",text,1017,"""Diamond Heath""",1
+739139,translation,"[""location"",""diamond-heath"",""name"",""en"",null,null]",text,1020,"""Diamond Heath""",1
+739140,translation,"[""location"",""diamond-heath"",""name"",""es"",""la"",null]",text,1020,"""Llanura Diamante""",1
+739141,translation,"[""location"",""diamond-heath"",""name"",""es"",null,null]",text,1020,"""Llanura Diamante""",1
+739142,translation,"[""location"",""diamond-heath"",""name"",""fr"",""la"",null]",text,1017,"""Lisière du Hameau""",1
+739143,translation,"[""location"",""diamond-heath"",""name"",""fr"",""la"",null]",text,1020,"""Lisière du Hameau""",1
+739144,translation,"[""location"",""diamond-heath"",""name"",""fr"",null,null]",text,1017,"""Lisière du Hameau""",1
+739145,translation,"[""location"",""diamond-heath"",""name"",""fr"",null,null]",text,1020,"""Lisière du Hameau""",1
+739146,translation,"[""location"",""diamond-heath"",""name"",""it"",""la"",null]",text,1020,"""Radura Diamante""",1
+739147,translation,"[""location"",""diamond-heath"",""name"",""it"",null,null]",text,1020,"""Radura Diamante""",1
+739148,translation,"[""location"",""diamond-heath"",""name"",""ja"",""la"",null]",text,1020,"""コンゴウのさとやま""",1
+739149,translation,"[""location"",""diamond-heath"",""name"",""ja"",null,null]",text,1020,"""コンゴウのさとやま""",1
+739150,translation,"[""location"",""diamond-heath"",""name"",""ko"",""la"",null]",text,1020,"""금강부락 뒷산""",1
+739151,translation,"[""location"",""diamond-heath"",""name"",""ko"",null,null]",text,1020,"""금강부락 뒷산""",1
+739152,translation,"[""location"",""diamond-heath"",""name"",""zh-Hans"",""la"",null]",text,1020,"""金刚后山""",1
+739153,translation,"[""location"",""diamond-heath"",""name"",""zh-Hans"",null,null]",text,1020,"""金刚后山""",1
+739154,translation,"[""location"",""diamond-heath"",""name"",""zh-Hant"",""la"",null]",text,1020,"""金剛後山""",1
+739155,translation,"[""location"",""diamond-heath"",""name"",""zh-Hant"",null,null]",text,1020,"""金剛後山""",1
+739156,translation,"[""location"",""droning-meadow"",""name"",""de"",""la"",null]",text,1017,"""Surrende Felder""",1
+739157,translation,"[""location"",""droning-meadow"",""name"",""de"",""la"",null]",text,1020,"""Surrende Felder""",1
+739158,translation,"[""location"",""droning-meadow"",""name"",""de"",null,null]",text,1017,"""Surrende Felder""",1
+739159,translation,"[""location"",""droning-meadow"",""name"",""de"",null,null]",text,1020,"""Surrende Felder""",1
+739160,translation,"[""location"",""droning-meadow"",""name"",""en"",""la"",null]",text,1017,"""Droning Meadow""",1
+739161,translation,"[""location"",""droning-meadow"",""name"",""en"",""la"",null]",text,1020,"""Droning Meadow""",1
+739162,translation,"[""location"",""droning-meadow"",""name"",""en"",null,null]",text,1017,"""Droning Meadow""",1
+739163,translation,"[""location"",""droning-meadow"",""name"",""en"",null,null]",text,1020,"""Droning Meadow""",1
+739164,translation,"[""location"",""droning-meadow"",""name"",""es"",""la"",null]",text,1020,"""Pradera Aleteo""",1
+739165,translation,"[""location"",""droning-meadow"",""name"",""es"",null,null]",text,1020,"""Pradera Aleteo""",1
+739166,translation,"[""location"",""droning-meadow"",""name"",""fr"",""la"",null]",text,1017,"""Champ Bourdonne""",1
+739167,translation,"[""location"",""droning-meadow"",""name"",""fr"",""la"",null]",text,1020,"""Champ Bourdonne""",1
+739168,translation,"[""location"",""droning-meadow"",""name"",""fr"",null,null]",text,1017,"""Champ Bourdonne""",1
+739169,translation,"[""location"",""droning-meadow"",""name"",""fr"",null,null]",text,1020,"""Champ Bourdonne""",1
+739170,translation,"[""location"",""droning-meadow"",""name"",""it"",""la"",null]",text,1020,"""Piana del Frullo""",1
+739171,translation,"[""location"",""droning-meadow"",""name"",""it"",null,null]",text,1020,"""Piana del Frullo""",1
+739172,translation,"[""location"",""droning-meadow"",""name"",""ja"",""la"",null]",text,1020,"""はおとのはら""",1
+739173,translation,"[""location"",""droning-meadow"",""name"",""ja"",null,null]",text,1020,"""はおとのはら""",1
+739174,translation,"[""location"",""droning-meadow"",""name"",""ko"",""la"",null]",text,1020,"""날갯소리 들판""",1
+739175,translation,"[""location"",""droning-meadow"",""name"",""ko"",null,null]",text,1020,"""날갯소리 들판""",1
+739176,translation,"[""location"",""droning-meadow"",""name"",""zh-Hans"",""la"",null]",text,1020,"""羽音原野""",1
+739177,translation,"[""location"",""droning-meadow"",""name"",""zh-Hans"",null,null]",text,1020,"""羽音原野""",1
+739178,translation,"[""location"",""droning-meadow"",""name"",""zh-Hant"",""la"",null]",text,1020,"""羽音原野""",1
+739179,translation,"[""location"",""droning-meadow"",""name"",""zh-Hant"",null,null]",text,1020,"""羽音原野""",1
+739180,translation,"[""location"",""ginkgo-landing"",""name"",""de"",""la"",null]",text,1017,"""Ginkgo-Strand""",1
+739181,translation,"[""location"",""ginkgo-landing"",""name"",""de"",""la"",null]",text,1020,"""Ginkgo-Strand""",1
+739182,translation,"[""location"",""ginkgo-landing"",""name"",""de"",null,null]",text,1017,"""Ginkgo-Strand""",1
+739183,translation,"[""location"",""ginkgo-landing"",""name"",""de"",null,null]",text,1020,"""Ginkgo-Strand""",1
+739184,translation,"[""location"",""ginkgo-landing"",""name"",""en"",""la"",null]",text,1017,"""Ginkgo Landing""",1
+739185,translation,"[""location"",""ginkgo-landing"",""name"",""en"",""la"",null]",text,1020,"""Ginkgo Landing""",1
+739186,translation,"[""location"",""ginkgo-landing"",""name"",""en"",null,null]",text,1017,"""Ginkgo Landing""",1
+739187,translation,"[""location"",""ginkgo-landing"",""name"",""en"",null,null]",text,1020,"""Ginkgo Landing""",1
+739188,translation,"[""location"",""ginkgo-landing"",""name"",""es"",""la"",null]",text,1020,"""Playa Ginkgo""",1
+739189,translation,"[""location"",""ginkgo-landing"",""name"",""es"",null,null]",text,1020,"""Playa Ginkgo""",1
+739190,translation,"[""location"",""ginkgo-landing"",""name"",""fr"",""la"",null]",text,1017,"""Place Ginkgo""",0
+739191,translation,"[""location"",""ginkgo-landing"",""name"",""fr"",""la"",null]",text,1020,"""Plage Ginkgo""",1
+739192,translation,"[""location"",""ginkgo-landing"",""name"",""fr"",null,null]",text,1017,"""Place Ginkgo""",0
+739193,translation,"[""location"",""ginkgo-landing"",""name"",""fr"",null,null]",text,1020,"""Plage Ginkgo""",1
+739194,translation,"[""location"",""ginkgo-landing"",""name"",""it"",""la"",null]",text,1020,"""Spiaggia Ginkgo""",1
+739195,translation,"[""location"",""ginkgo-landing"",""name"",""it"",null,null]",text,1020,"""Spiaggia Ginkgo""",1
+739196,translation,"[""location"",""ginkgo-landing"",""name"",""ja"",""la"",null]",text,1020,"""イチョウのはまべ""",1
+739197,translation,"[""location"",""ginkgo-landing"",""name"",""ja"",null,null]",text,1020,"""イチョウのはまべ""",1
+739198,translation,"[""location"",""ginkgo-landing"",""name"",""ko"",""la"",null]",text,1020,"""은행 해변""",1
+739199,translation,"[""location"",""ginkgo-landing"",""name"",""ko"",null,null]",text,1020,"""은행 해변""",1
+739200,translation,"[""location"",""ginkgo-landing"",""name"",""zh-Hans"",""la"",null]",text,1020,"""银杏沙滩""",1
+739201,translation,"[""location"",""ginkgo-landing"",""name"",""zh-Hans"",null,null]",text,1020,"""银杏沙滩""",1
+739202,translation,"[""location"",""ginkgo-landing"",""name"",""zh-Hant"",""la"",null]",text,1020,"""銀杏沙灘""",1
+739203,translation,"[""location"",""ginkgo-landing"",""name"",""zh-Hant"",null,null]",text,1020,"""銀杏沙灘""",1
+739204,translation,"[""location"",""glacier-terrace"",""name"",""de"",""la"",null]",text,1017,"""Gletscherstufen""",1
+739205,translation,"[""location"",""glacier-terrace"",""name"",""de"",""la"",null]",text,1020,"""Gletscherstufen""",1
+739206,translation,"[""location"",""glacier-terrace"",""name"",""de"",null,null]",text,1017,"""Gletscherstufen""",1
+739207,translation,"[""location"",""glacier-terrace"",""name"",""de"",null,null]",text,1020,"""Gletscherstufen""",1
+739208,translation,"[""location"",""glacier-terrace"",""name"",""en"",""la"",null]",text,1017,"""Glacier Terrace""",1
+739209,translation,"[""location"",""glacier-terrace"",""name"",""en"",""la"",null]",text,1020,"""Glacier Terrace""",1
+739210,translation,"[""location"",""glacier-terrace"",""name"",""en"",null,null]",text,1017,"""Glacier Terrace""",1
+739211,translation,"[""location"",""glacier-terrace"",""name"",""en"",null,null]",text,1020,"""Glacier Terrace""",1
+739212,translation,"[""location"",""glacier-terrace"",""name"",""es"",""la"",null]",text,1020,"""Terraza Glaciar""",1
+739213,translation,"[""location"",""glacier-terrace"",""name"",""es"",null,null]",text,1020,"""Terraza Glaciar""",1
+739214,translation,"[""location"",""glacier-terrace"",""name"",""fr"",""la"",null]",text,1017,"""Terrasse du Glacier""",1
+739215,translation,"[""location"",""glacier-terrace"",""name"",""fr"",""la"",null]",text,1020,"""Terrasse du Glacier""",1
+739216,translation,"[""location"",""glacier-terrace"",""name"",""fr"",null,null]",text,1017,"""Terrasse du Glacier""",1
+739217,translation,"[""location"",""glacier-terrace"",""name"",""fr"",null,null]",text,1020,"""Terrasse du Glacier""",1
+739218,translation,"[""location"",""glacier-terrace"",""name"",""it"",""la"",null]",text,1020,"""Scala del Ghiacciaio""",1
+739219,translation,"[""location"",""glacier-terrace"",""name"",""it"",null,null]",text,1020,"""Scala del Ghiacciaio""",1
+739220,translation,"[""location"",""glacier-terrace"",""name"",""ja"",""la"",null]",text,1020,"""ひょうがのだんきゅう""",1
+739221,translation,"[""location"",""glacier-terrace"",""name"",""ja"",null,null]",text,1020,"""ひょうがのだんきゅう""",1
+739222,translation,"[""location"",""glacier-terrace"",""name"",""ko"",""la"",null]",text,1020,"""빙하 단구""",1
+739223,translation,"[""location"",""glacier-terrace"",""name"",""ko"",null,null]",text,1020,"""빙하 단구""",1
+739224,translation,"[""location"",""glacier-terrace"",""name"",""zh-Hans"",""la"",null]",text,1020,"""冰河阶坡""",1
+739225,translation,"[""location"",""glacier-terrace"",""name"",""zh-Hans"",null,null]",text,1020,"""冰河阶坡""",1
+739226,translation,"[""location"",""glacier-terrace"",""name"",""zh-Hant"",""la"",null]",text,1020,"""冰河階坡""",1
+739227,translation,"[""location"",""glacier-terrace"",""name"",""zh-Hant"",null,null]",text,1020,"""冰河階坡""",1
+739228,translation,"[""location"",""golden-lowlands"",""name"",""de"",""la"",null]",text,1017,"""Güldene Felder""",1
+739229,translation,"[""location"",""golden-lowlands"",""name"",""de"",""la"",null]",text,1020,"""Güldene Felder""",1
+739230,translation,"[""location"",""golden-lowlands"",""name"",""de"",null,null]",text,1017,"""Güldene Felder""",1
+739231,translation,"[""location"",""golden-lowlands"",""name"",""de"",null,null]",text,1020,"""Güldene Felder""",1
+739232,translation,"[""location"",""golden-lowlands"",""name"",""en"",""la"",null]",text,1017,"""Golden Lowlands""",1
+739233,translation,"[""location"",""golden-lowlands"",""name"",""en"",""la"",null]",text,1020,"""Golden Lowlands""",1
+739234,translation,"[""location"",""golden-lowlands"",""name"",""en"",null,null]",text,1017,"""Golden Lowlands""",1
+739235,translation,"[""location"",""golden-lowlands"",""name"",""en"",null,null]",text,1020,"""Golden Lowlands""",1
+739236,translation,"[""location"",""golden-lowlands"",""name"",""es"",""la"",null]",text,1020,"""Pradera Áurea""",1
+739237,translation,"[""location"",""golden-lowlands"",""name"",""es"",null,null]",text,1020,"""Pradera Áurea""",1
+739238,translation,"[""location"",""golden-lowlands"",""name"",""fr"",""la"",null]",text,1017,"""Plaine d'Or""",1
+739239,translation,"[""location"",""golden-lowlands"",""name"",""fr"",""la"",null]",text,1020,"""Plaine d’Or""",1
+739240,translation,"[""location"",""golden-lowlands"",""name"",""fr"",null,null]",text,1017,"""Plaine d'Or""",1
+739241,translation,"[""location"",""golden-lowlands"",""name"",""fr"",null,null]",text,1020,"""Plaine d’Or""",1
+739242,translation,"[""location"",""golden-lowlands"",""name"",""it"",""la"",null]",text,1020,"""Bassopiano Dorato""",1
+739243,translation,"[""location"",""golden-lowlands"",""name"",""it"",null,null]",text,1020,"""Bassopiano Dorato""",1
+739244,translation,"[""location"",""golden-lowlands"",""name"",""ja"",""la"",null]",text,1020,"""こんじきのへいや""",1
+739245,translation,"[""location"",""golden-lowlands"",""name"",""ja"",null,null]",text,1020,"""こんじきのへいや""",1
+739246,translation,"[""location"",""golden-lowlands"",""name"",""ko"",""la"",null]",text,1020,"""금색 평야""",1
+739247,translation,"[""location"",""golden-lowlands"",""name"",""ko"",null,null]",text,1020,"""금색 평야""",1
+739248,translation,"[""location"",""golden-lowlands"",""name"",""zh-Hans"",""la"",null]",text,1020,"""金色平野""",1
+739249,translation,"[""location"",""golden-lowlands"",""name"",""zh-Hans"",null,null]",text,1020,"""金色平野""",1
+739250,translation,"[""location"",""golden-lowlands"",""name"",""zh-Hant"",""la"",null]",text,1020,"""金色平野""",1
+739251,translation,"[""location"",""golden-lowlands"",""name"",""zh-Hant"",null,null]",text,1020,"""金色平野""",1
+739252,translation,"[""location"",""heavenward-lookout"",""name"",""de"",""la"",null]",text,1017,"""Sakralplateau""",1
+739253,translation,"[""location"",""heavenward-lookout"",""name"",""de"",""la"",null]",text,1020,"""Sakralplateau""",1
+739254,translation,"[""location"",""heavenward-lookout"",""name"",""de"",null,null]",text,1017,"""Sakralplateau""",1
+739255,translation,"[""location"",""heavenward-lookout"",""name"",""de"",null,null]",text,1020,"""Sakralplateau""",1
+739256,translation,"[""location"",""heavenward-lookout"",""name"",""en"",""la"",null]",text,1017,"""Heavenward Lookout""",1
+739257,translation,"[""location"",""heavenward-lookout"",""name"",""en"",""la"",null]",text,1020,"""Heavenward Lookout""",1
+739258,translation,"[""location"",""heavenward-lookout"",""name"",""en"",null,null]",text,1017,"""Heavenward Lookout""",1
+739259,translation,"[""location"",""heavenward-lookout"",""name"",""en"",null,null]",text,1020,"""Heavenward Lookout""",1
+739260,translation,"[""location"",""heavenward-lookout"",""name"",""es"",""la"",null]",text,1020,"""Loma Sagrada""",1
+739261,translation,"[""location"",""heavenward-lookout"",""name"",""es"",null,null]",text,1020,"""Loma Sagrada""",1
+739262,translation,"[""location"",""heavenward-lookout"",""name"",""fr"",""la"",null]",text,1017,"""Hauts de l'Humilité""",1
+739263,translation,"[""location"",""heavenward-lookout"",""name"",""fr"",""la"",null]",text,1020,"""Hauts de l’Humilité""",1
+739264,translation,"[""location"",""heavenward-lookout"",""name"",""fr"",null,null]",text,1017,"""Hauts de l'Humilité""",1
+739265,translation,"[""location"",""heavenward-lookout"",""name"",""fr"",null,null]",text,1020,"""Hauts de l’Humilité""",1
+739266,translation,"[""location"",""heavenward-lookout"",""name"",""it"",""la"",null]",text,1020,"""Altura del Divino""",1
+739267,translation,"[""location"",""heavenward-lookout"",""name"",""it"",null,null]",text,1020,"""Altura del Divino""",1
+739268,translation,"[""location"",""heavenward-lookout"",""name"",""ja"",""la"",null]",text,1020,"""しんぜんのたかだい""",1
+739269,translation,"[""location"",""heavenward-lookout"",""name"",""ja"",null,null]",text,1020,"""しんぜんのたかだい""",1
+739270,translation,"[""location"",""heavenward-lookout"",""name"",""ko"",""la"",null]",text,1020,"""신전 고지""",1
+739271,translation,"[""location"",""heavenward-lookout"",""name"",""ko"",null,null]",text,1020,"""신전 고지""",1
+739272,translation,"[""location"",""heavenward-lookout"",""name"",""zh-Hans"",""la"",null]",text,1020,"""神前高岗""",1
+739273,translation,"[""location"",""heavenward-lookout"",""name"",""zh-Hans"",null,null]",text,1020,"""神前高岗""",1
+739274,translation,"[""location"",""heavenward-lookout"",""name"",""zh-Hant"",""la"",null]",text,1020,"""神前高崗""",1
+739275,translation,"[""location"",""heavenward-lookout"",""name"",""zh-Hant"",null,null]",text,1020,"""神前高崗""",1
+739276,translation,"[""location"",""hideaway-bay"",""name"",""de"",""la"",null]",text,1017,"""Versteckte Bucht""",1
+739277,translation,"[""location"",""hideaway-bay"",""name"",""de"",""la"",null]",text,1020,"""Versteckte Bucht""",1
+739278,translation,"[""location"",""hideaway-bay"",""name"",""de"",null,null]",text,1017,"""Versteckte Bucht""",1
+739279,translation,"[""location"",""hideaway-bay"",""name"",""de"",null,null]",text,1020,"""Versteckte Bucht""",1
+739280,translation,"[""location"",""hideaway-bay"",""name"",""en"",""la"",null]",text,1017,"""Hideaway Bay""",1
+739281,translation,"[""location"",""hideaway-bay"",""name"",""en"",""la"",null]",text,1020,"""Hideaway Bay""",1
+739282,translation,"[""location"",""hideaway-bay"",""name"",""en"",null,null]",text,1017,"""Hideaway Bay""",1
+739283,translation,"[""location"",""hideaway-bay"",""name"",""en"",null,null]",text,1020,"""Hideaway Bay""",1
+739284,translation,"[""location"",""hideaway-bay"",""name"",""es"",""la"",null]",text,1020,"""Cala Oculta""",1
+739285,translation,"[""location"",""hideaway-bay"",""name"",""es"",null,null]",text,1020,"""Cala Oculta""",1
+739286,translation,"[""location"",""hideaway-bay"",""name"",""fr"",""la"",null]",text,1017,"""Crique Paisible""",1
+739287,translation,"[""location"",""hideaway-bay"",""name"",""fr"",""la"",null]",text,1020,"""Crique Paisible""",1
+739288,translation,"[""location"",""hideaway-bay"",""name"",""fr"",null,null]",text,1017,"""Crique Paisible""",1
+739289,translation,"[""location"",""hideaway-bay"",""name"",""fr"",null,null]",text,1020,"""Crique Paisible""",1
+739290,translation,"[""location"",""hideaway-bay"",""name"",""it"",""la"",null]",text,1020,"""Cala Celata""",1
+739291,translation,"[""location"",""hideaway-bay"",""name"",""it"",null,null]",text,1020,"""Cala Celata""",1
+739292,translation,"[""location"",""hideaway-bay"",""name"",""ja"",""la"",null]",text,1020,"""うらのはま""",1
+739293,translation,"[""location"",""hideaway-bay"",""name"",""ja"",null,null]",text,1020,"""うらのはま""",1
+739294,translation,"[""location"",""hideaway-bay"",""name"",""ko"",""la"",null]",text,1020,"""숨겨진 해변""",1
+739295,translation,"[""location"",""hideaway-bay"",""name"",""ko"",null,null]",text,1020,"""숨겨진 해변""",1
+739296,translation,"[""location"",""hideaway-bay"",""name"",""zh-Hans"",""la"",null]",text,1020,"""后浦""",1
+739297,translation,"[""location"",""hideaway-bay"",""name"",""zh-Hans"",null,null]",text,1020,"""后浦""",1
+739298,translation,"[""location"",""hideaway-bay"",""name"",""zh-Hant"",""la"",null]",text,1020,"""後浦""",1
+739299,translation,"[""location"",""hideaway-bay"",""name"",""zh-Hant"",null,null]",text,1020,"""後浦""",1
+739300,translation,"[""location"",""hisui-lake-acuity"",""name"",""de"",""la"",null]",text,1017,"""See der Stärke""",1
+739301,translation,"[""location"",""hisui-lake-acuity"",""name"",""de"",""la"",null]",text,1020,"""See der Stärke""",1
+739302,translation,"[""location"",""hisui-lake-acuity"",""name"",""de"",null,null]",text,1017,"""See der Stärke""",1
+739303,translation,"[""location"",""hisui-lake-acuity"",""name"",""de"",null,null]",text,1020,"""See der Stärke""",1
+739304,translation,"[""location"",""hisui-lake-acuity"",""name"",""en"",""la"",null]",text,1017,"""Lake Acuity""",1
+739305,translation,"[""location"",""hisui-lake-acuity"",""name"",""en"",""la"",null]",text,1020,"""Lake Acuity""",1
+739306,translation,"[""location"",""hisui-lake-acuity"",""name"",""en"",null,null]",text,1017,"""Lake Acuity""",1
+739307,translation,"[""location"",""hisui-lake-acuity"",""name"",""en"",null,null]",text,1020,"""Lake Acuity""",1
+739308,translation,"[""location"",""hisui-lake-acuity"",""name"",""es"",""la"",null]",text,1020,"""Lago Agudeza""",1
+739309,translation,"[""location"",""hisui-lake-acuity"",""name"",""es"",null,null]",text,1020,"""Lago Agudeza""",1
+739310,translation,"[""location"",""hisui-lake-acuity"",""name"",""fr"",""la"",null]",text,1017,"""Lac Savoir""",1
+739311,translation,"[""location"",""hisui-lake-acuity"",""name"",""fr"",""la"",null]",text,1020,"""Lac Savoir""",1
+739312,translation,"[""location"",""hisui-lake-acuity"",""name"",""fr"",null,null]",text,1017,"""Lac Savoir""",1
+739313,translation,"[""location"",""hisui-lake-acuity"",""name"",""fr"",null,null]",text,1020,"""Lac Savoir""",1
+739314,translation,"[""location"",""hisui-lake-acuity"",""name"",""it"",""la"",null]",text,1020,"""Lago Arguzia""",1
+739315,translation,"[""location"",""hisui-lake-acuity"",""name"",""it"",null,null]",text,1020,"""Lago Arguzia""",1
+739316,translation,"[""location"",""hisui-lake-acuity"",""name"",""ja"",""la"",null]",text,1020,"""エイチこ""",1
+739317,translation,"[""location"",""hisui-lake-acuity"",""name"",""ja"",null,null]",text,1020,"""エイチこ""",1
+739318,translation,"[""location"",""hisui-lake-acuity"",""name"",""ko"",""la"",null]",text,1020,"""예지호수""",1
+739319,translation,"[""location"",""hisui-lake-acuity"",""name"",""ko"",null,null]",text,1020,"""예지호수""",1
+739320,translation,"[""location"",""hisui-lake-acuity"",""name"",""zh-Hans"",""la"",null]",text,1020,"""睿智湖""",1
+739321,translation,"[""location"",""hisui-lake-acuity"",""name"",""zh-Hans"",null,null]",text,1020,"""睿智湖""",1
+739322,translation,"[""location"",""hisui-lake-acuity"",""name"",""zh-Hant"",""la"",null]",text,1020,"""睿智湖""",1
+739323,translation,"[""location"",""hisui-lake-acuity"",""name"",""zh-Hant"",null,null]",text,1020,"""睿智湖""",1
+739324,translation,"[""location"",""hisui-lake-valor"",""name"",""de"",""la"",null]",text,1017,"""See der Kühnheit""",1
+739325,translation,"[""location"",""hisui-lake-valor"",""name"",""de"",""la"",null]",text,1020,"""See der Kühnheit""",1
+739326,translation,"[""location"",""hisui-lake-valor"",""name"",""de"",null,null]",text,1017,"""See der Kühnheit""",1
+739327,translation,"[""location"",""hisui-lake-valor"",""name"",""de"",null,null]",text,1020,"""See der Kühnheit""",1
+739328,translation,"[""location"",""hisui-lake-valor"",""name"",""en"",""la"",null]",text,1017,"""Lake Valor""",1
+739329,translation,"[""location"",""hisui-lake-valor"",""name"",""en"",""la"",null]",text,1020,"""Lake Valor""",1
+739330,translation,"[""location"",""hisui-lake-valor"",""name"",""en"",null,null]",text,1017,"""Lake Valor""",1
+739331,translation,"[""location"",""hisui-lake-valor"",""name"",""en"",null,null]",text,1020,"""Lake Valor""",1
+739332,translation,"[""location"",""hisui-lake-valor"",""name"",""es"",""la"",null]",text,1020,"""Lago Valor""",1
+739333,translation,"[""location"",""hisui-lake-valor"",""name"",""es"",null,null]",text,1020,"""Lago Valor""",1
+739334,translation,"[""location"",""hisui-lake-valor"",""name"",""fr"",""la"",null]",text,1017,"""Lac Courage""",1
+739335,translation,"[""location"",""hisui-lake-valor"",""name"",""fr"",""la"",null]",text,1020,"""Lac Courage""",1
+739336,translation,"[""location"",""hisui-lake-valor"",""name"",""fr"",null,null]",text,1017,"""Lac Courage""",1
+739337,translation,"[""location"",""hisui-lake-valor"",""name"",""fr"",null,null]",text,1020,"""Lac Courage""",1
+739338,translation,"[""location"",""hisui-lake-valor"",""name"",""it"",""la"",null]",text,1020,"""Lago Valore""",1
+739339,translation,"[""location"",""hisui-lake-valor"",""name"",""it"",null,null]",text,1020,"""Lago Valore""",1
+739340,translation,"[""location"",""hisui-lake-valor"",""name"",""ja"",""la"",null]",text,1020,"""リッシこ""",1
+739341,translation,"[""location"",""hisui-lake-valor"",""name"",""ja"",null,null]",text,1020,"""リッシこ""",1
+739342,translation,"[""location"",""hisui-lake-valor"",""name"",""ko"",""la"",null]",text,1020,"""입지호수""",1
+739343,translation,"[""location"",""hisui-lake-valor"",""name"",""ko"",null,null]",text,1020,"""입지호수""",1
+739344,translation,"[""location"",""hisui-lake-valor"",""name"",""zh-Hans"",""la"",null]",text,1020,"""立志湖""",1
+739345,translation,"[""location"",""hisui-lake-valor"",""name"",""zh-Hans"",null,null]",text,1020,"""立志湖""",1
+739346,translation,"[""location"",""hisui-lake-valor"",""name"",""zh-Hant"",""la"",null]",text,1020,"""立志湖""",1
+739347,translation,"[""location"",""hisui-lake-valor"",""name"",""zh-Hant"",null,null]",text,1020,"""立志湖""",1
+739348,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""de"",""la"",null]",text,1017,"""Trostu-Ruinen""",0
+739349,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""de"",""la"",null]",text,1020,"""Ruinen des Trostes""",1
+739350,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""de"",null,null]",text,1017,"""Trostu-Ruinen""",0
+739351,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""de"",null,null]",text,1020,"""Ruinen des Trostes""",1
+739352,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""en"",""la"",null]",text,1017,"""Solaceon Ruins""",1
+739353,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""en"",""la"",null]",text,1020,"""Solaceon Ruins""",1
+739354,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""en"",null,null]",text,1017,"""Solaceon Ruins""",1
+739355,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""en"",null,null]",text,1020,"""Solaceon Ruins""",1
+739356,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""es"",""la"",null]",text,1020,"""Ruinas Sosiego""",1
+739357,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""es"",null,null]",text,1020,"""Ruinas Sosiego""",1
+739358,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""fr"",""la"",null]",text,1017,"""Ruines de Bonville""",0
+739359,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""fr"",""la"",null]",text,1020,"""Ruines Bonvivre""",1
+739360,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""fr"",null,null]",text,1017,"""Ruines de Bonville""",0
+739361,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""fr"",null,null]",text,1020,"""Ruines Bonvivre""",1
+739362,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""it"",""la"",null]",text,1020,"""Rovine Flemma""",1
+739363,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""it"",null,null]",text,1020,"""Rovine Flemma""",1
+739364,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""ja"",""la"",null]",text,1020,"""ズイのいせき""",1
+739365,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""ja"",null,null]",text,1020,"""ズイのいせき""",1
+739366,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""ko"",""la"",null]",text,1020,"""신수유적""",1
+739367,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""ko"",null,null]",text,1020,"""신수유적""",1
+739368,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""zh-Hans"",""la"",null]",text,1020,"""随意遗迹""",1
+739369,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""zh-Hans"",null,null]",text,1020,"""随意遗迹""",1
+739370,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""zh-Hant"",""la"",null]",text,1020,"""隨意遺跡""",1
+739371,translation,"[""location"",""hisui-solaceon-ruins"",""name"",""zh-Hant"",null,null]",text,1020,"""隨意遺跡""",1
+739372,translation,"[""location"",""holm-of-trials"",""name"",""de"",""la"",null]",text,1017,"""Prüfungsbarre""",1
+739373,translation,"[""location"",""holm-of-trials"",""name"",""de"",""la"",null]",text,1020,"""Prüfungsbarre""",1
+739374,translation,"[""location"",""holm-of-trials"",""name"",""de"",null,null]",text,1017,"""Prüfungsbarre""",1
+739375,translation,"[""location"",""holm-of-trials"",""name"",""de"",null,null]",text,1020,"""Prüfungsbarre""",1
+739376,translation,"[""location"",""holm-of-trials"",""name"",""en"",""la"",null]",text,1017,"""Holm of Trials""",1
+739377,translation,"[""location"",""holm-of-trials"",""name"",""en"",""la"",null]",text,1020,"""Holm of Trials""",1
+739378,translation,"[""location"",""holm-of-trials"",""name"",""en"",null,null]",text,1017,"""Holm of Trials""",1
+739379,translation,"[""location"",""holm-of-trials"",""name"",""en"",null,null]",text,1020,"""Holm of Trials""",1
+739380,translation,"[""location"",""holm-of-trials"",""name"",""es"",""la"",null]",text,1020,"""Banco del Juicio""",1
+739381,translation,"[""location"",""holm-of-trials"",""name"",""es"",null,null]",text,1020,"""Banco del Juicio""",1
+739382,translation,"[""location"",""holm-of-trials"",""name"",""fr"",""la"",null]",text,1017,"""Île de l’Épreuve""",1
+739383,translation,"[""location"",""holm-of-trials"",""name"",""fr"",""la"",null]",text,1020,"""Île de l’Épreuve""",1
+739384,translation,"[""location"",""holm-of-trials"",""name"",""fr"",null,null]",text,1017,"""Île de l’Épreuve""",1
+739385,translation,"[""location"",""holm-of-trials"",""name"",""fr"",null,null]",text,1020,"""Île de l’Épreuve""",1
+739386,translation,"[""location"",""holm-of-trials"",""name"",""it"",""la"",null]",text,1020,"""Isolotto della Prova""",1
+739387,translation,"[""location"",""holm-of-trials"",""name"",""it"",null,null]",text,1020,"""Isolotto della Prova""",1
+739388,translation,"[""location"",""holm-of-trials"",""name"",""ja"",""la"",null]",text,1020,"""しれんのなかす""",1
+739389,translation,"[""location"",""holm-of-trials"",""name"",""ja"",null,null]",text,1020,"""しれんのなかす""",1
+739390,translation,"[""location"",""holm-of-trials"",""name"",""ko"",""la"",null]",text,1020,"""시련의 모래톱""",1
+739391,translation,"[""location"",""holm-of-trials"",""name"",""ko"",null,null]",text,1020,"""시련의 모래톱""",1
+739392,translation,"[""location"",""holm-of-trials"",""name"",""zh-Hans"",""la"",null]",text,1020,"""试炼沙洲""",1
+739393,translation,"[""location"",""holm-of-trials"",""name"",""zh-Hans"",null,null]",text,1020,"""试炼沙洲""",1
+739394,translation,"[""location"",""holm-of-trials"",""name"",""zh-Hant"",""la"",null]",text,1020,"""試煉沙洲""",1
+739395,translation,"[""location"",""holm-of-trials"",""name"",""zh-Hant"",null,null]",text,1020,"""試煉沙洲""",1
+739396,translation,"[""location"",""icepeak-cavern"",""name"",""de"",""la"",null]",text,1017,"""Eisgipfelhöhle""",1
+739397,translation,"[""location"",""icepeak-cavern"",""name"",""de"",""la"",null]",text,1020,"""Eisgipfelhöhle""",1
+739398,translation,"[""location"",""icepeak-cavern"",""name"",""de"",null,null]",text,1017,"""Eisgipfelhöhle""",1
+739399,translation,"[""location"",""icepeak-cavern"",""name"",""de"",null,null]",text,1020,"""Eisgipfelhöhle""",1
+739400,translation,"[""location"",""icepeak-cavern"",""name"",""en"",""la"",null]",text,1017,"""Icepeak Cavern""",1
+739401,translation,"[""location"",""icepeak-cavern"",""name"",""en"",""la"",null]",text,1020,"""Icepeak Cavern""",1
+739402,translation,"[""location"",""icepeak-cavern"",""name"",""en"",null,null]",text,1017,"""Icepeak Cavern""",1
+739403,translation,"[""location"",""icepeak-cavern"",""name"",""en"",null,null]",text,1020,"""Icepeak Cavern""",1
+739404,translation,"[""location"",""icepeak-cavern"",""name"",""es"",""la"",null]",text,1020,"""Gruta Glacial""",1
+739405,translation,"[""location"",""icepeak-cavern"",""name"",""es"",null,null]",text,1020,"""Gruta Glacial""",1
+739406,translation,"[""location"",""icepeak-cavern"",""name"",""fr"",""la"",null]",text,1017,"""Souterrain de Givre""",1
+739407,translation,"[""location"",""icepeak-cavern"",""name"",""fr"",""la"",null]",text,1020,"""Souterrain de Givre""",1
+739408,translation,"[""location"",""icepeak-cavern"",""name"",""fr"",null,null]",text,1017,"""Souterrain de Givre""",1
+739409,translation,"[""location"",""icepeak-cavern"",""name"",""fr"",null,null]",text,1020,"""Souterrain de Givre""",1
+739410,translation,"[""location"",""icepeak-cavern"",""name"",""it"",""la"",null]",text,1020,"""Cunicolo dei Ghiacci""",1
+739411,translation,"[""location"",""icepeak-cavern"",""name"",""it"",null,null]",text,1020,"""Cunicolo dei Ghiacci""",1
+739412,translation,"[""location"",""icepeak-cavern"",""name"",""ja"",""la"",null]",text,1020,"""ひょうざんのちかどう""",1
+739413,translation,"[""location"",""icepeak-cavern"",""name"",""ja"",null,null]",text,1020,"""ひょうざんのちかどう""",1
+739414,translation,"[""location"",""icepeak-cavern"",""name"",""ko"",""la"",null]",text,1020,"""빙산 지하도""",1
+739415,translation,"[""location"",""icepeak-cavern"",""name"",""ko"",null,null]",text,1020,"""빙산 지하도""",1
+739416,translation,"[""location"",""icepeak-cavern"",""name"",""zh-Hans"",""la"",null]",text,1020,"""冰山地道""",1
+739417,translation,"[""location"",""icepeak-cavern"",""name"",""zh-Hans"",null,null]",text,1020,"""冰山地道""",1
+739418,translation,"[""location"",""icepeak-cavern"",""name"",""zh-Hant"",""la"",null]",text,1020,"""冰山地道""",1
+739419,translation,"[""location"",""icepeak-cavern"",""name"",""zh-Hant"",null,null]",text,1020,"""冰山地道""",1
+739420,translation,"[""location"",""oreburrow-tunnel"",""name"",""de"",""la"",null]",text,1017,"""Erztunnel""",1
+739421,translation,"[""location"",""oreburrow-tunnel"",""name"",""de"",""la"",null]",text,1020,"""Erztunnel""",1
+739422,translation,"[""location"",""oreburrow-tunnel"",""name"",""de"",null,null]",text,1017,"""Erztunnel""",1
+739423,translation,"[""location"",""oreburrow-tunnel"",""name"",""de"",null,null]",text,1020,"""Erztunnel""",1
+739424,translation,"[""location"",""oreburrow-tunnel"",""name"",""en"",""la"",null]",text,1017,"""Oreburrow Tunnel""",1
+739425,translation,"[""location"",""oreburrow-tunnel"",""name"",""en"",""la"",null]",text,1020,"""Oreburrow Tunnel""",1
+739426,translation,"[""location"",""oreburrow-tunnel"",""name"",""en"",null,null]",text,1017,"""Oreburrow Tunnel""",1
+739427,translation,"[""location"",""oreburrow-tunnel"",""name"",""en"",null,null]",text,1020,"""Oreburrow Tunnel""",1
+739428,translation,"[""location"",""oreburrow-tunnel"",""name"",""es"",""la"",null]",text,1020,"""Gruta Pirita""",1
+739429,translation,"[""location"",""oreburrow-tunnel"",""name"",""es"",null,null]",text,1020,"""Gruta Pirita""",1
+739430,translation,"[""location"",""oreburrow-tunnel"",""name"",""fr"",""la"",null]",text,1017,"""Tunnel de Fer""",1
+739431,translation,"[""location"",""oreburrow-tunnel"",""name"",""fr"",""la"",null]",text,1020,"""Tunnel de Fer""",1
+739432,translation,"[""location"",""oreburrow-tunnel"",""name"",""fr"",null,null]",text,1017,"""Tunnel de Fer""",1
+739433,translation,"[""location"",""oreburrow-tunnel"",""name"",""fr"",null,null]",text,1020,"""Tunnel de Fer""",1
+739434,translation,"[""location"",""oreburrow-tunnel"",""name"",""it"",""la"",null]",text,1020,"""Tunnel Minerario""",1
+739435,translation,"[""location"",""oreburrow-tunnel"",""name"",""it"",null,null]",text,1020,"""Tunnel Minerario""",1
+739436,translation,"[""location"",""oreburrow-tunnel"",""name"",""ja"",""la"",null]",text,1020,"""くろがねトンネル""",1
+739437,translation,"[""location"",""oreburrow-tunnel"",""name"",""ja"",null,null]",text,1020,"""くろがねトンネル""",1
+739438,translation,"[""location"",""oreburrow-tunnel"",""name"",""ko"",""la"",null]",text,1020,"""무쇠터널""",1
+739439,translation,"[""location"",""oreburrow-tunnel"",""name"",""ko"",null,null]",text,1020,"""무쇠터널""",1
+739440,translation,"[""location"",""oreburrow-tunnel"",""name"",""zh-Hans"",""la"",null]",text,1020,"""黑金隧道""",1
+739441,translation,"[""location"",""oreburrow-tunnel"",""name"",""zh-Hans"",null,null]",text,1020,"""黑金隧道""",1
+739442,translation,"[""location"",""oreburrow-tunnel"",""name"",""zh-Hant"",""la"",null]",text,1020,"""黑金隧道""",1
+739443,translation,"[""location"",""oreburrow-tunnel"",""name"",""zh-Hant"",null,null]",text,1020,"""黑金隧道""",1
+739444,translation,"[""location"",""primeval-grotto"",""name"",""de"",""la"",null]",text,1017,"""Urzeitliche Höhle""",1
+739445,translation,"[""location"",""primeval-grotto"",""name"",""de"",""la"",null]",text,1020,"""Urzeitliche Höhle""",1
+739446,translation,"[""location"",""primeval-grotto"",""name"",""de"",null,null]",text,1017,"""Urzeitliche Höhle""",1
+739447,translation,"[""location"",""primeval-grotto"",""name"",""de"",null,null]",text,1020,"""Urzeitliche Höhle""",1
+739448,translation,"[""location"",""primeval-grotto"",""name"",""en"",""la"",null]",text,1017,"""Primeval Grotto""",1
+739449,translation,"[""location"",""primeval-grotto"",""name"",""en"",""la"",null]",text,1020,"""Primeval Grotto""",1
+739450,translation,"[""location"",""primeval-grotto"",""name"",""en"",null,null]",text,1017,"""Primeval Grotto""",1
+739451,translation,"[""location"",""primeval-grotto"",""name"",""en"",null,null]",text,1020,"""Primeval Grotto""",1
+739452,translation,"[""location"",""primeval-grotto"",""name"",""es"",""la"",null]",text,1020,"""Caverna Inmemorial""",1
+739453,translation,"[""location"",""primeval-grotto"",""name"",""es"",null,null]",text,1020,"""Caverna Inmemorial""",1
+739454,translation,"[""location"",""primeval-grotto"",""name"",""fr"",""la"",null]",text,1017,"""Grotte Préhistorique""",1
+739455,translation,"[""location"",""primeval-grotto"",""name"",""fr"",""la"",null]",text,1020,"""Grotte Préhistorique""",1
+739456,translation,"[""location"",""primeval-grotto"",""name"",""fr"",null,null]",text,1017,"""Grotte Préhistorique""",1
+739457,translation,"[""location"",""primeval-grotto"",""name"",""fr"",null,null]",text,1020,"""Grotte Préhistorique""",1
+739458,translation,"[""location"",""primeval-grotto"",""name"",""it"",""la"",null]",text,1020,"""Caverna Primitiva""",1
+739459,translation,"[""location"",""primeval-grotto"",""name"",""it"",null,null]",text,1020,"""Caverna Primitiva""",1
+739460,translation,"[""location"",""primeval-grotto"",""name"",""ja"",""la"",null]",text,1020,"""たいこのほらあな""",1
+739461,translation,"[""location"",""primeval-grotto"",""name"",""ja"",null,null]",text,1020,"""たいこのほらあな""",1
+739462,translation,"[""location"",""primeval-grotto"",""name"",""ko"",""la"",null]",text,1020,"""태고의 동굴""",1
+739463,translation,"[""location"",""primeval-grotto"",""name"",""ko"",null,null]",text,1020,"""태고의 동굴""",1
+739464,translation,"[""location"",""primeval-grotto"",""name"",""zh-Hans"",""la"",null]",text,1020,"""太古洞穴""",1
+739465,translation,"[""location"",""primeval-grotto"",""name"",""zh-Hans"",null,null]",text,1020,"""太古洞穴""",1
+739466,translation,"[""location"",""primeval-grotto"",""name"",""zh-Hant"",""la"",null]",text,1020,"""太古洞穴""",1
+739467,translation,"[""location"",""primeval-grotto"",""name"",""zh-Hant"",null,null]",text,1020,"""太古洞穴""",1
+739468,translation,"[""location"",""sacred-plaza"",""name"",""de"",""la"",null]",text,1017,"""Platz der Huldigung""",1
+739469,translation,"[""location"",""sacred-plaza"",""name"",""de"",""la"",null]",text,1020,"""Platz der Huldigung""",1
+739470,translation,"[""location"",""sacred-plaza"",""name"",""de"",null,null]",text,1017,"""Platz der Huldigung""",1
+739471,translation,"[""location"",""sacred-plaza"",""name"",""de"",null,null]",text,1020,"""Platz der Huldigung""",1
+739472,translation,"[""location"",""sacred-plaza"",""name"",""en"",""la"",null]",text,1017,"""Sacred Plaza""",1
+739473,translation,"[""location"",""sacred-plaza"",""name"",""en"",""la"",null]",text,1020,"""Sacred Plaza""",1
+739474,translation,"[""location"",""sacred-plaza"",""name"",""en"",null,null]",text,1017,"""Sacred Plaza""",1
+739475,translation,"[""location"",""sacred-plaza"",""name"",""en"",null,null]",text,1020,"""Sacred Plaza""",1
+739476,translation,"[""location"",""sacred-plaza"",""name"",""es"",""la"",null]",text,1020,"""Ágora de la Plegaria""",1
+739477,translation,"[""location"",""sacred-plaza"",""name"",""es"",null,null]",text,1020,"""Ágora de la Plegaria""",1
+739478,translation,"[""location"",""sacred-plaza"",""name"",""fr"",""la"",null]",text,1017,"""Parvis des Prières""",1
+739479,translation,"[""location"",""sacred-plaza"",""name"",""fr"",""la"",null]",text,1020,"""Parvis des Prières""",1
+739480,translation,"[""location"",""sacred-plaza"",""name"",""fr"",null,null]",text,1017,"""Parvis des Prières""",1
+739481,translation,"[""location"",""sacred-plaza"",""name"",""fr"",null,null]",text,1020,"""Parvis des Prières""",1
+739482,translation,"[""location"",""sacred-plaza"",""name"",""it"",""la"",null]",text,1020,"""Piazza Preghiera""",1
+739483,translation,"[""location"",""sacred-plaza"",""name"",""it"",null,null]",text,1020,"""Piazza Preghiera""",1
+739484,translation,"[""location"",""sacred-plaza"",""name"",""ja"",""la"",null]",text,1020,"""いのりのひろば""",1
+739485,translation,"[""location"",""sacred-plaza"",""name"",""ja"",null,null]",text,1020,"""いのりのひろば""",1
+739486,translation,"[""location"",""sacred-plaza"",""name"",""ko"",""la"",null]",text,1020,"""기도의 광장""",1
+739487,translation,"[""location"",""sacred-plaza"",""name"",""ko"",null,null]",text,1020,"""기도의 광장""",1
+739488,translation,"[""location"",""sacred-plaza"",""name"",""zh-Hans"",""la"",null]",text,1020,"""祈祷广场""",1
+739489,translation,"[""location"",""sacred-plaza"",""name"",""zh-Hans"",null,null]",text,1020,"""祈祷广场""",1
+739490,translation,"[""location"",""sacred-plaza"",""name"",""zh-Hant"",""la"",null]",text,1020,"""祈禱廣場""",1
+739491,translation,"[""location"",""sacred-plaza"",""name"",""zh-Hant"",null,null]",text,1020,"""祈禱廣場""",1
+739492,translation,"[""location"",""sandgem-flats"",""name"",""de"",""la"",null]",text,1017,"""Sandgemmenheide""",1
+739493,translation,"[""location"",""sandgem-flats"",""name"",""de"",""la"",null]",text,1020,"""Sandgemmenheide""",1
+739494,translation,"[""location"",""sandgem-flats"",""name"",""de"",null,null]",text,1017,"""Sandgemmenheide""",1
+739495,translation,"[""location"",""sandgem-flats"",""name"",""de"",null,null]",text,1020,"""Sandgemmenheide""",1
+739496,translation,"[""location"",""sandgem-flats"",""name"",""en"",""la"",null]",text,1017,"""Sandgem Flats""",1
+739497,translation,"[""location"",""sandgem-flats"",""name"",""en"",""la"",null]",text,1020,"""Sandgem Flats""",1
+739498,translation,"[""location"",""sandgem-flats"",""name"",""en"",null,null]",text,1017,"""Sandgem Flats""",1
+739499,translation,"[""location"",""sandgem-flats"",""name"",""en"",null,null]",text,1020,"""Sandgem Flats""",1
+739500,translation,"[""location"",""sandgem-flats"",""name"",""es"",""la"",null]",text,1020,"""Planicie Arena""",1
+739501,translation,"[""location"",""sandgem-flats"",""name"",""es"",null,null]",text,1020,"""Planicie Arena""",1
+739502,translation,"[""location"",""sandgem-flats"",""name"",""fr"",""la"",null]",text,1017,"""Plaine Littorella""",1
+739503,translation,"[""location"",""sandgem-flats"",""name"",""fr"",""la"",null]",text,1020,"""Plaine Littorella""",1
+739504,translation,"[""location"",""sandgem-flats"",""name"",""fr"",null,null]",text,1017,"""Plaine Littorella""",1
+739505,translation,"[""location"",""sandgem-flats"",""name"",""fr"",null,null]",text,1020,"""Plaine Littorella""",1
+739506,translation,"[""location"",""sandgem-flats"",""name"",""it"",""la"",null]",text,1020,"""Pianura Sabbiafine""",1
+739507,translation,"[""location"",""sandgem-flats"",""name"",""it"",null,null]",text,1020,"""Pianura Sabbiafine""",1
+739508,translation,"[""location"",""sandgem-flats"",""name"",""ja"",""la"",null]",text,1020,"""マサゴへいげん""",1
+739509,translation,"[""location"",""sandgem-flats"",""name"",""ja"",null,null]",text,1020,"""マサゴへいげん""",1
+739510,translation,"[""location"",""sandgem-flats"",""name"",""ko"",""la"",null]",text,1020,"""잔모래 평원""",1
+739511,translation,"[""location"",""sandgem-flats"",""name"",""ko"",null,null]",text,1020,"""잔모래 평원""",1
+739512,translation,"[""location"",""sandgem-flats"",""name"",""zh-Hans"",""la"",null]",text,1020,"""真砂平原""",1
+739513,translation,"[""location"",""sandgem-flats"",""name"",""zh-Hans"",null,null]",text,1020,"""真砂平原""",1
+739514,translation,"[""location"",""sandgem-flats"",""name"",""zh-Hant"",""la"",null]",text,1020,"""真砂平原""",1
+739515,translation,"[""location"",""sandgem-flats"",""name"",""zh-Hant"",null,null]",text,1020,"""真砂平原""",1
+739516,translation,"[""location"",""seagrass-haven"",""name"",""de"",""la"",null]",text,1017,"""Seegrasidyll""",1
+739517,translation,"[""location"",""seagrass-haven"",""name"",""de"",""la"",null]",text,1020,"""Seegrasidyll""",1
+739518,translation,"[""location"",""seagrass-haven"",""name"",""de"",null,null]",text,1017,"""Seegrasidyll""",1
+739519,translation,"[""location"",""seagrass-haven"",""name"",""de"",null,null]",text,1020,"""Seegrasidyll""",1
+739520,translation,"[""location"",""seagrass-haven"",""name"",""en"",""la"",null]",text,1017,"""Seagrass Haven""",1
+739521,translation,"[""location"",""seagrass-haven"",""name"",""en"",""la"",null]",text,1020,"""Seagrass Haven""",1
+739522,translation,"[""location"",""seagrass-haven"",""name"",""en"",null,null]",text,1017,"""Seagrass Haven""",1
+739523,translation,"[""location"",""seagrass-haven"",""name"",""en"",null,null]",text,1020,"""Seagrass Haven""",1
+739524,translation,"[""location"",""seagrass-haven"",""name"",""es"",""la"",null]",text,1020,"""Vergel Marino""",1
+739525,translation,"[""location"",""seagrass-haven"",""name"",""es"",null,null]",text,1020,"""Vergel Marino""",1
+739526,translation,"[""location"",""seagrass-haven"",""name"",""fr"",""la"",null]",text,1017,"""Havre des Algues""",1
+739527,translation,"[""location"",""seagrass-haven"",""name"",""fr"",""la"",null]",text,1020,"""Havre des Algues""",1
+739528,translation,"[""location"",""seagrass-haven"",""name"",""fr"",null,null]",text,1017,"""Havre des Algues""",1
+739529,translation,"[""location"",""seagrass-haven"",""name"",""fr"",null,null]",text,1020,"""Havre des Algues""",1
+739530,translation,"[""location"",""seagrass-haven"",""name"",""it"",""la"",null]",text,1020,"""Paradiso Erbamarina""",1
+739531,translation,"[""location"",""seagrass-haven"",""name"",""it"",null,null]",text,1020,"""Paradiso Erbamarina""",1
+739532,translation,"[""location"",""seagrass-haven"",""name"",""ja"",""la"",null]",text,1020,"""うみくさのらくえん""",1
+739533,translation,"[""location"",""seagrass-haven"",""name"",""ja"",null,null]",text,1020,"""うみくさのらくえん""",1
+739534,translation,"[""location"",""seagrass-haven"",""name"",""ko"",""la"",null]",text,1020,"""해초의 낙원""",1
+739535,translation,"[""location"",""seagrass-haven"",""name"",""ko"",null,null]",text,1020,"""해초의 낙원""",1
+739536,translation,"[""location"",""seagrass-haven"",""name"",""zh-Hans"",""la"",null]",text,1020,"""海草乐园""",1
+739537,translation,"[""location"",""seagrass-haven"",""name"",""zh-Hans"",null,null]",text,1020,"""海草乐园""",1
+739538,translation,"[""location"",""seagrass-haven"",""name"",""zh-Hant"",""la"",null]",text,1020,"""海草樂園""",1
+739539,translation,"[""location"",""seagrass-haven"",""name"",""zh-Hant"",null,null]",text,1020,"""海草樂園""",1
+739540,translation,"[""location"",""sonorous-path"",""name"",""de"",""la"",null]",text,1017,"""Pilgerpfad""",1
+739541,translation,"[""location"",""sonorous-path"",""name"",""de"",""la"",null]",text,1020,"""Pilgerpfad""",1
+739542,translation,"[""location"",""sonorous-path"",""name"",""de"",null,null]",text,1017,"""Pilgerpfad""",1
+739543,translation,"[""location"",""sonorous-path"",""name"",""de"",null,null]",text,1020,"""Pilgerpfad""",1
+739544,translation,"[""location"",""sonorous-path"",""name"",""en"",""la"",null]",text,1017,"""Sonorous Path""",1
+739545,translation,"[""location"",""sonorous-path"",""name"",""en"",""la"",null]",text,1020,"""Sonorous Path""",1
+739546,translation,"[""location"",""sonorous-path"",""name"",""en"",null,null]",text,1017,"""Sonorous Path""",1
+739547,translation,"[""location"",""sonorous-path"",""name"",""en"",null,null]",text,1020,"""Sonorous Path""",1
+739548,translation,"[""location"",""sonorous-path"",""name"",""es"",""la"",null]",text,1020,"""Senda del Peregrino""",1
+739549,translation,"[""location"",""sonorous-path"",""name"",""es"",null,null]",text,1020,"""Senda del Peregrino""",1
+739550,translation,"[""location"",""sonorous-path"",""name"",""fr"",""la"",null]",text,1017,"""Sentier des Pèlerins""",1
+739551,translation,"[""location"",""sonorous-path"",""name"",""fr"",""la"",null]",text,1020,"""Sentier des Pèlerins""",1
+739552,translation,"[""location"",""sonorous-path"",""name"",""fr"",null,null]",text,1017,"""Sentier des Pèlerins""",1
+739553,translation,"[""location"",""sonorous-path"",""name"",""fr"",null,null]",text,1020,"""Sentier des Pèlerins""",1
+739554,translation,"[""location"",""sonorous-path"",""name"",""it"",""la"",null]",text,1020,"""Via dei Pellegrini""",1
+739555,translation,"[""location"",""sonorous-path"",""name"",""it"",null,null]",text,1020,"""Via dei Pellegrini""",1
+739556,translation,"[""location"",""sonorous-path"",""name"",""ja"",""la"",null]",text,1020,"""じゅんれいしゃのみち""",1
+739557,translation,"[""location"",""sonorous-path"",""name"",""ja"",null,null]",text,1020,"""じゅんれいしゃのみち""",1
+739558,translation,"[""location"",""sonorous-path"",""name"",""ko"",""la"",null]",text,1020,"""순례자의 길""",1
+739559,translation,"[""location"",""sonorous-path"",""name"",""ko"",null,null]",text,1020,"""순례자의 길""",1
+739560,translation,"[""location"",""sonorous-path"",""name"",""zh-Hans"",""la"",null]",text,1020,"""巡礼者之路""",1
+739561,translation,"[""location"",""sonorous-path"",""name"",""zh-Hans"",null,null]",text,1020,"""巡礼者之路""",1
+739562,translation,"[""location"",""sonorous-path"",""name"",""zh-Hant"",""la"",null]",text,1020,"""巡禮者之路""",1
+739563,translation,"[""location"",""sonorous-path"",""name"",""zh-Hant"",null,null]",text,1020,"""巡禮者之路""",1
+739564,translation,"[""location"",""stonetooth-rows"",""name"",""de"",""la"",null]",text,1017,"""Steinplattenpass""",1
+739565,translation,"[""location"",""stonetooth-rows"",""name"",""de"",""la"",null]",text,1020,"""Steinplattenpass""",1
+739566,translation,"[""location"",""stonetooth-rows"",""name"",""de"",null,null]",text,1017,"""Steinplattenpass""",1
+739567,translation,"[""location"",""stonetooth-rows"",""name"",""de"",null,null]",text,1020,"""Steinplattenpass""",1
+739568,translation,"[""location"",""stonetooth-rows"",""name"",""en"",""la"",null]",text,1017,"""Stonetooth Rows""",1
+739569,translation,"[""location"",""stonetooth-rows"",""name"",""en"",""la"",null]",text,1020,"""Stonetooth Rows""",1
+739570,translation,"[""location"",""stonetooth-rows"",""name"",""en"",null,null]",text,1017,"""Stonetooth Rows""",1
+739571,translation,"[""location"",""stonetooth-rows"",""name"",""en"",null,null]",text,1020,"""Stonetooth Rows""",1
+739572,translation,"[""location"",""stonetooth-rows"",""name"",""es"",""la"",null]",text,1020,"""Cañón Lítico""",1
+739573,translation,"[""location"",""stonetooth-rows"",""name"",""es"",null,null]",text,1020,"""Cañón Lítico""",1
+739574,translation,"[""location"",""stonetooth-rows"",""name"",""fr"",""la"",null]",text,1017,"""Col Pierlevé""",1
+739575,translation,"[""location"",""stonetooth-rows"",""name"",""fr"",""la"",null]",text,1020,"""Col Pierlevé""",1
+739576,translation,"[""location"",""stonetooth-rows"",""name"",""fr"",null,null]",text,1017,"""Col Pierlevé""",1
+739577,translation,"[""location"",""stonetooth-rows"",""name"",""fr"",null,null]",text,1020,"""Col Pierlevé""",1
+739578,translation,"[""location"",""stonetooth-rows"",""name"",""it"",""la"",null]",text,1020,"""Cresta Pietrinfila""",1
+739579,translation,"[""location"",""stonetooth-rows"",""name"",""it"",null,null]",text,1020,"""Cresta Pietrinfila""",1
+739580,translation,"[""location"",""stonetooth-rows"",""name"",""ja"",""la"",null]",text,1020,"""れっせきとうげ""",1
+739581,translation,"[""location"",""stonetooth-rows"",""name"",""ja"",null,null]",text,1020,"""れっせきとうげ""",1
+739582,translation,"[""location"",""stonetooth-rows"",""name"",""ko"",""la"",null]",text,1020,"""열석 고개""",1
+739583,translation,"[""location"",""stonetooth-rows"",""name"",""ko"",null,null]",text,1020,"""열석 고개""",1
+739584,translation,"[""location"",""stonetooth-rows"",""name"",""zh-Hans"",""la"",null]",text,1020,"""列石山道""",1
+739585,translation,"[""location"",""stonetooth-rows"",""name"",""zh-Hans"",null,null]",text,1020,"""列石山道""",1
+739586,translation,"[""location"",""stonetooth-rows"",""name"",""zh-Hant"",""la"",null]",text,1020,"""列石山道""",1
+739587,translation,"[""location"",""stonetooth-rows"",""name"",""zh-Hant"",null,null]",text,1020,"""列石山道""",1
+739588,translation,"[""location"",""the-heartwood"",""name"",""de"",""la"",null]",text,1017,"""Innerwald""",1
+739589,translation,"[""location"",""the-heartwood"",""name"",""de"",""la"",null]",text,1020,"""Innerwald""",1
+739590,translation,"[""location"",""the-heartwood"",""name"",""de"",null,null]",text,1017,"""Innerwald""",1
+739591,translation,"[""location"",""the-heartwood"",""name"",""de"",null,null]",text,1020,"""Innerwald""",1
+739592,translation,"[""location"",""the-heartwood"",""name"",""en"",""la"",null]",text,1017,"""The Heartwood""",1
+739593,translation,"[""location"",""the-heartwood"",""name"",""en"",""la"",null]",text,1020,"""The Heartwood""",1
+739594,translation,"[""location"",""the-heartwood"",""name"",""en"",null,null]",text,1017,"""The Heartwood""",1
+739595,translation,"[""location"",""the-heartwood"",""name"",""en"",null,null]",text,1020,"""The Heartwood""",1
+739596,translation,"[""location"",""the-heartwood"",""name"",""es"",""la"",null]",text,1020,"""Bosque Recóndito""",1
+739597,translation,"[""location"",""the-heartwood"",""name"",""es"",null,null]",text,1020,"""Bosque Recóndito""",1
+739598,translation,"[""location"",""the-heartwood"",""name"",""fr"",""la"",null]",text,1017,"""Forêt Lointaine""",1
+739599,translation,"[""location"",""the-heartwood"",""name"",""fr"",""la"",null]",text,1020,"""Forêt Lointaine""",1
+739600,translation,"[""location"",""the-heartwood"",""name"",""fr"",null,null]",text,1017,"""Forêt Lointaine""",1
+739601,translation,"[""location"",""the-heartwood"",""name"",""fr"",null,null]",text,1020,"""Forêt Lointaine""",1
+739602,translation,"[""location"",""the-heartwood"",""name"",""it"",""la"",null]",text,1020,"""Foresta Lontana""",1
+739603,translation,"[""location"",""the-heartwood"",""name"",""it"",null,null]",text,1020,"""Foresta Lontana""",1
+739604,translation,"[""location"",""the-heartwood"",""name"",""ja"",""la"",null]",text,1020,"""おくのもり""",1
+739605,translation,"[""location"",""the-heartwood"",""name"",""ja"",null,null]",text,1020,"""おくのもり""",1
+739606,translation,"[""location"",""the-heartwood"",""name"",""ko"",""la"",null]",text,1020,"""안쪽 숲""",1
+739607,translation,"[""location"",""the-heartwood"",""name"",""ko"",null,null]",text,1020,"""안쪽 숲""",1
+739608,translation,"[""location"",""the-heartwood"",""name"",""zh-Hans"",""la"",null]",text,1020,"""深幽森林""",1
+739609,translation,"[""location"",""the-heartwood"",""name"",""zh-Hans"",null,null]",text,1020,"""深幽森林""",1
+739610,translation,"[""location"",""the-heartwood"",""name"",""zh-Hant"",""la"",null]",text,1020,"""深幽森林""",1
+739611,translation,"[""location"",""the-heartwood"",""name"",""zh-Hant"",null,null]",text,1020,"""深幽森林""",1
+739612,translation,"[""location"",""tombolo-walk"",""name"",""de"",""la"",null]",text,1017,"""Tombolo-Weg""",1
+739613,translation,"[""location"",""tombolo-walk"",""name"",""de"",""la"",null]",text,1020,"""Tombolo-Weg""",1
+739614,translation,"[""location"",""tombolo-walk"",""name"",""de"",null,null]",text,1017,"""Tombolo-Weg""",1
+739615,translation,"[""location"",""tombolo-walk"",""name"",""de"",null,null]",text,1020,"""Tombolo-Weg""",1
+739616,translation,"[""location"",""tombolo-walk"",""name"",""en"",""la"",null]",text,1017,"""Tombolo Walk""",1
+739617,translation,"[""location"",""tombolo-walk"",""name"",""en"",""la"",null]",text,1020,"""Tombolo Walk""",1
+739618,translation,"[""location"",""tombolo-walk"",""name"",""en"",null,null]",text,1017,"""Tombolo Walk""",1
+739619,translation,"[""location"",""tombolo-walk"",""name"",""en"",null,null]",text,1020,"""Tombolo Walk""",1
+739620,translation,"[""location"",""tombolo-walk"",""name"",""es"",""la"",null]",text,1020,"""Camino del Tómbolo""",1
+739621,translation,"[""location"",""tombolo-walk"",""name"",""es"",null,null]",text,1020,"""Camino del Tómbolo""",1
+739622,translation,"[""location"",""tombolo-walk"",""name"",""fr"",""la"",null]",text,1017,"""Presqu'île Tombolo""",1
+739623,translation,"[""location"",""tombolo-walk"",""name"",""fr"",""la"",null]",text,1020,"""Presqu’île Tombolo""",1
+739624,translation,"[""location"",""tombolo-walk"",""name"",""fr"",null,null]",text,1017,"""Presqu'île Tombolo""",1
+739625,translation,"[""location"",""tombolo-walk"",""name"",""fr"",null,null]",text,1020,"""Presqu’île Tombolo""",1
+739626,translation,"[""location"",""tombolo-walk"",""name"",""it"",""la"",null]",text,1020,"""Via del Tombolo""",1
+739627,translation,"[""location"",""tombolo-walk"",""name"",""it"",null,null]",text,1020,"""Via del Tombolo""",1
+739628,translation,"[""location"",""tombolo-walk"",""name"",""ja"",""la"",null]",text,1020,"""トンボロみち""",1
+739629,translation,"[""location"",""tombolo-walk"",""name"",""ja"",null,null]",text,1020,"""トンボロみち""",1
+739630,translation,"[""location"",""tombolo-walk"",""name"",""ko"",""la"",null]",text,1020,"""톰볼로 길""",1
+739631,translation,"[""location"",""tombolo-walk"",""name"",""ko"",null,null]",text,1020,"""톰볼로 길""",1
+739632,translation,"[""location"",""tombolo-walk"",""name"",""zh-Hans"",""la"",null]",text,1020,"""沙洲道""",1
+739633,translation,"[""location"",""tombolo-walk"",""name"",""zh-Hans"",null,null]",text,1020,"""沙洲道""",1
+739634,translation,"[""location"",""tombolo-walk"",""name"",""zh-Hant"",""la"",null]",text,1020,"""沙洲道""",1
+739635,translation,"[""location"",""tombolo-walk"",""name"",""zh-Hant"",null,null]",text,1020,"""沙洲道""",1
+739636,translation,"[""location"",""tranquility-cove"",""name"",""de"",""la"",null]",text,1017,"""Stilles Binnenmeer""",1
+739637,translation,"[""location"",""tranquility-cove"",""name"",""de"",""la"",null]",text,1020,"""Stilles Binnenmeer""",1
+739638,translation,"[""location"",""tranquility-cove"",""name"",""de"",null,null]",text,1017,"""Stilles Binnenmeer""",1
+739639,translation,"[""location"",""tranquility-cove"",""name"",""de"",null,null]",text,1020,"""Stilles Binnenmeer""",1
+739640,translation,"[""location"",""tranquility-cove"",""name"",""en"",""la"",null]",text,1017,"""Tranquility Cove""",1
+739641,translation,"[""location"",""tranquility-cove"",""name"",""en"",""la"",null]",text,1020,"""Tranquility Cove""",1
+739642,translation,"[""location"",""tranquility-cove"",""name"",""en"",null,null]",text,1017,"""Tranquility Cove""",1
+739643,translation,"[""location"",""tranquility-cove"",""name"",""en"",null,null]",text,1020,"""Tranquility Cove""",1
+739644,translation,"[""location"",""tranquility-cove"",""name"",""es"",""la"",null]",text,1020,"""Bahía Silente""",1
+739645,translation,"[""location"",""tranquility-cove"",""name"",""es"",null,null]",text,1020,"""Bahía Silente""",1
+739646,translation,"[""location"",""tranquility-cove"",""name"",""fr"",""la"",null]",text,1017,"""Baie Sérénité""",1
+739647,translation,"[""location"",""tranquility-cove"",""name"",""fr"",""la"",null]",text,1020,"""Baie Sérénité""",1
+739648,translation,"[""location"",""tranquility-cove"",""name"",""fr"",null,null]",text,1017,"""Baie Sérénité""",1
+739649,translation,"[""location"",""tranquility-cove"",""name"",""fr"",null,null]",text,1020,"""Baie Sérénité""",1
+739650,translation,"[""location"",""tranquility-cove"",""name"",""it"",""la"",null]",text,1020,"""Mar Silente""",1
+739651,translation,"[""location"",""tranquility-cove"",""name"",""it"",null,null]",text,1020,"""Mar Silente""",1
+739652,translation,"[""location"",""tranquility-cove"",""name"",""ja"",""la"",null]",text,1020,"""しずかなうちうみ""",1
+739653,translation,"[""location"",""tranquility-cove"",""name"",""ja"",null,null]",text,1020,"""しずかなうちうみ""",1
+739654,translation,"[""location"",""tranquility-cove"",""name"",""ko"",""la"",null]",text,1020,"""고요한 내해""",1
+739655,translation,"[""location"",""tranquility-cove"",""name"",""ko"",null,null]",text,1020,"""고요한 내해""",1
+739656,translation,"[""location"",""tranquility-cove"",""name"",""zh-Hans"",""la"",null]",text,1020,"""宁静湾""",1
+739657,translation,"[""location"",""tranquility-cove"",""name"",""zh-Hans"",null,null]",text,1020,"""宁静湾""",1
+739658,translation,"[""location"",""tranquility-cove"",""name"",""zh-Hant"",""la"",null]",text,1020,"""寧靜灣""",1
+739659,translation,"[""location"",""tranquility-cove"",""name"",""zh-Hant"",null,null]",text,1020,"""寧靜灣""",1
+739660,translation,"[""location"",""ursas-ring"",""name"",""de"",""la"",null]",text,1017,"""Prankenplatz""",1
+739661,translation,"[""location"",""ursas-ring"",""name"",""de"",""la"",null]",text,1020,"""Prankenplatz""",1
+739662,translation,"[""location"",""ursas-ring"",""name"",""de"",null,null]",text,1017,"""Prankenplatz""",1
+739663,translation,"[""location"",""ursas-ring"",""name"",""de"",null,null]",text,1020,"""Prankenplatz""",1
+739664,translation,"[""location"",""ursas-ring"",""name"",""en"",""la"",null]",text,1017,"""Ursa's Ring""",1
+739665,translation,"[""location"",""ursas-ring"",""name"",""en"",""la"",null]",text,1020,"""Ursa’s Ring""",1
+739666,translation,"[""location"",""ursas-ring"",""name"",""en"",null,null]",text,1017,"""Ursa's Ring""",1
+739667,translation,"[""location"",""ursas-ring"",""name"",""en"",null,null]",text,1020,"""Ursa’s Ring""",1
+739668,translation,"[""location"",""ursas-ring"",""name"",""es"",""la"",null]",text,1020,"""Palestra Ursa""",1
+739669,translation,"[""location"",""ursas-ring"",""name"",""es"",null,null]",text,1020,"""Palestra Ursa""",1
+739670,translation,"[""location"",""ursas-ring"",""name"",""fr"",""la"",null]",text,1017,"""Arène Ursa""",1
+739671,translation,"[""location"",""ursas-ring"",""name"",""fr"",""la"",null]",text,1020,"""Arène Ursa""",1
+739672,translation,"[""location"",""ursas-ring"",""name"",""fr"",null,null]",text,1017,"""Arène Ursa""",1
+739673,translation,"[""location"",""ursas-ring"",""name"",""fr"",null,null]",text,1020,"""Arène Ursa""",1
+739674,translation,"[""location"",""ursas-ring"",""name"",""it"",""la"",null]",text,1020,"""Ring Ursino""",1
+739675,translation,"[""location"",""ursas-ring"",""name"",""it"",null,null]",text,1020,"""Ring Ursino""",1
+739676,translation,"[""location"",""ursas-ring"",""name"",""ja"",""la"",null]",text,1020,"""クマのけいこば""",1
+739677,translation,"[""location"",""ursas-ring"",""name"",""ja"",null,null]",text,1020,"""クマのけいこば""",1
+739678,translation,"[""location"",""ursas-ring"",""name"",""ko"",""la"",null]",text,1020,"""이탄 수련장""",1
+739679,translation,"[""location"",""ursas-ring"",""name"",""ko"",null,null]",text,1020,"""이탄 수련장""",1
+739680,translation,"[""location"",""ursas-ring"",""name"",""zh-Hans"",""la"",null]",text,1020,"""熊的比武场""",1
+739681,translation,"[""location"",""ursas-ring"",""name"",""zh-Hans"",null,null]",text,1020,"""熊的比武场""",1
+739682,translation,"[""location"",""ursas-ring"",""name"",""zh-Hant"",""la"",null]",text,1020,"""熊的比武場""",1
+739683,translation,"[""location"",""ursas-ring"",""name"",""zh-Hant"",null,null]",text,1020,"""熊的比武場""",1
+739684,translation,"[""location"",""veilstone-cape"",""name"",""de"",""la"",null]",text,1017,"""Schleierkap""",1
+739685,translation,"[""location"",""veilstone-cape"",""name"",""de"",""la"",null]",text,1020,"""Schleierkap""",1
+739686,translation,"[""location"",""veilstone-cape"",""name"",""de"",null,null]",text,1017,"""Schleierkap""",1
+739687,translation,"[""location"",""veilstone-cape"",""name"",""de"",null,null]",text,1020,"""Schleierkap""",1
+739688,translation,"[""location"",""veilstone-cape"",""name"",""en"",""la"",null]",text,1017,"""Veilstone Cape""",1
+739689,translation,"[""location"",""veilstone-cape"",""name"",""en"",""la"",null]",text,1020,"""Veilstone Cape""",1
+739690,translation,"[""location"",""veilstone-cape"",""name"",""en"",null,null]",text,1017,"""Veilstone Cape""",1
+739691,translation,"[""location"",""veilstone-cape"",""name"",""en"",null,null]",text,1020,"""Veilstone Cape""",1
+739692,translation,"[""location"",""veilstone-cape"",""name"",""es"",""la"",null]",text,1020,"""Cabo Rocavelo""",1
+739693,translation,"[""location"",""veilstone-cape"",""name"",""es"",null,null]",text,1020,"""Cabo Rocavelo""",1
+739694,translation,"[""location"",""veilstone-cape"",""name"",""fr"",""la"",null]",text,1017,"""Cap du Voile""",1
+739695,translation,"[""location"",""veilstone-cape"",""name"",""fr"",""la"",null]",text,1020,"""Cap du Voile""",1
+739696,translation,"[""location"",""veilstone-cape"",""name"",""fr"",null,null]",text,1017,"""Cap du Voile""",1
+739697,translation,"[""location"",""veilstone-cape"",""name"",""fr"",null,null]",text,1020,"""Cap du Voile""",1
+739698,translation,"[""location"",""veilstone-cape"",""name"",""it"",""la"",null]",text,1020,"""Capo Rupevelo""",1
+739699,translation,"[""location"",""veilstone-cape"",""name"",""it"",null,null]",text,1020,"""Capo Rupevelo""",1
+739700,translation,"[""location"",""veilstone-cape"",""name"",""ja"",""la"",null]",text,1020,"""とばりみさき""",1
+739701,translation,"[""location"",""veilstone-cape"",""name"",""ja"",null,null]",text,1020,"""とばりみさき""",1
+739702,translation,"[""location"",""veilstone-cape"",""name"",""ko"",""la"",null]",text,1020,"""장막해안가""",1
+739703,translation,"[""location"",""veilstone-cape"",""name"",""ko"",null,null]",text,1020,"""장막해안가""",1
+739704,translation,"[""location"",""veilstone-cape"",""name"",""zh-Hans"",""la"",null]",text,1020,"""帷幕海角""",1
+739705,translation,"[""location"",""veilstone-cape"",""name"",""zh-Hans"",null,null]",text,1020,"""帷幕海角""",1
+739706,translation,"[""location"",""veilstone-cape"",""name"",""zh-Hant"",""la"",null]",text,1020,"""帷幕海角""",1
+739707,translation,"[""location"",""veilstone-cape"",""name"",""zh-Hant"",null,null]",text,1020,"""帷幕海角""",1
+739708,translation,"[""location"",""wayward-wood"",""name"",""de"",""la"",null]",text,1017,"""Wirrwald""",1
+739709,translation,"[""location"",""wayward-wood"",""name"",""de"",""la"",null]",text,1020,"""Wirrwald""",1
+739710,translation,"[""location"",""wayward-wood"",""name"",""de"",null,null]",text,1017,"""Wirrwald""",1
+739711,translation,"[""location"",""wayward-wood"",""name"",""de"",null,null]",text,1020,"""Wirrwald""",1
+739712,translation,"[""location"",""wayward-wood"",""name"",""en"",""la"",null]",text,1017,"""Wayward Wood""",1
+739713,translation,"[""location"",""wayward-wood"",""name"",""en"",""la"",null]",text,1020,"""Wayward Wood""",1
+739714,translation,"[""location"",""wayward-wood"",""name"",""en"",null,null]",text,1017,"""Wayward Wood""",1
+739715,translation,"[""location"",""wayward-wood"",""name"",""en"",null,null]",text,1020,"""Wayward Wood""",1
+739716,translation,"[""location"",""wayward-wood"",""name"",""es"",""la"",null]",text,1020,"""Bosque Extravío""",1
+739717,translation,"[""location"",""wayward-wood"",""name"",""es"",null,null]",text,1020,"""Bosque Extravío""",1
+739718,translation,"[""location"",""wayward-wood"",""name"",""fr"",""la"",null]",text,1017,"""Forêt des Égarés""",1
+739719,translation,"[""location"",""wayward-wood"",""name"",""fr"",""la"",null]",text,1020,"""Forêt des Égarés""",1
+739720,translation,"[""location"",""wayward-wood"",""name"",""fr"",null,null]",text,1017,"""Forêt des Égarés""",1
+739721,translation,"[""location"",""wayward-wood"",""name"",""fr"",null,null]",text,1020,"""Forêt des Égarés""",1
+739722,translation,"[""location"",""wayward-wood"",""name"",""it"",""la"",null]",text,1020,"""Bosco Labirinto""",1
+739723,translation,"[""location"",""wayward-wood"",""name"",""it"",null,null]",text,1020,"""Bosco Labirinto""",1
+739724,translation,"[""location"",""wayward-wood"",""name"",""ja"",""la"",null]",text,1020,"""まよいのさんりん""",1
+739725,translation,"[""location"",""wayward-wood"",""name"",""ja"",null,null]",text,1020,"""まよいのさんりん""",1
+739726,translation,"[""location"",""wayward-wood"",""name"",""ko"",""la"",null]",text,1020,"""미혹의 산림""",1
+739727,translation,"[""location"",""wayward-wood"",""name"",""ko"",null,null]",text,1020,"""미혹의 산림""",1
+739728,translation,"[""location"",""wayward-wood"",""name"",""zh-Hans"",""la"",null]",text,1020,"""迷失山林""",1
+739729,translation,"[""location"",""wayward-wood"",""name"",""zh-Hans"",null,null]",text,1020,"""迷失山林""",1
+739730,translation,"[""location"",""wayward-wood"",""name"",""zh-Hant"",""la"",null]",text,1020,"""迷失山林""",1
+739731,translation,"[""location"",""wayward-wood"",""name"",""zh-Hant"",null,null]",text,1020,"""迷失山林""",1
+739732,translation,"[""location"",""windbreak-stand"",""name"",""de"",""la"",null]",text,1017,"""Windbruchwald""",1
+739733,translation,"[""location"",""windbreak-stand"",""name"",""de"",""la"",null]",text,1020,"""Windbruchwald""",1
+739734,translation,"[""location"",""windbreak-stand"",""name"",""de"",null,null]",text,1017,"""Windbruchwald""",1
+739735,translation,"[""location"",""windbreak-stand"",""name"",""de"",null,null]",text,1020,"""Windbruchwald""",1
+739736,translation,"[""location"",""windbreak-stand"",""name"",""en"",""la"",null]",text,1017,"""Windbreak Stand""",1
+739737,translation,"[""location"",""windbreak-stand"",""name"",""en"",""la"",null]",text,1020,"""Windbreak Stand""",1
+739738,translation,"[""location"",""windbreak-stand"",""name"",""en"",null,null]",text,1017,"""Windbreak Stand""",1
+739739,translation,"[""location"",""windbreak-stand"",""name"",""en"",null,null]",text,1020,"""Windbreak Stand""",1
+739740,translation,"[""location"",""windbreak-stand"",""name"",""es"",""la"",null]",text,1020,"""Bosque Rompeviento""",1
+739741,translation,"[""location"",""windbreak-stand"",""name"",""es"",null,null]",text,1020,"""Bosque Rompeviento""",1
+739742,translation,"[""location"",""windbreak-stand"",""name"",""fr"",""la"",null]",text,1017,"""Bois Brise-Vent""",1
+739743,translation,"[""location"",""windbreak-stand"",""name"",""fr"",""la"",null]",text,1020,"""Bois Brise-Vent""",1
+739744,translation,"[""location"",""windbreak-stand"",""name"",""fr"",null,null]",text,1017,"""Bois Brise-Vent""",1
+739745,translation,"[""location"",""windbreak-stand"",""name"",""fr"",null,null]",text,1020,"""Bois Brise-Vent""",1
+739746,translation,"[""location"",""windbreak-stand"",""name"",""it"",""la"",null]",text,1020,"""Foresta Controvento""",1
+739747,translation,"[""location"",""windbreak-stand"",""name"",""it"",null,null]",text,1020,"""Foresta Controvento""",1
+739748,translation,"[""location"",""windbreak-stand"",""name"",""ja"",""la"",null]",text,1020,"""かぜさらしのもり""",1
+739749,translation,"[""location"",""windbreak-stand"",""name"",""ja"",null,null]",text,1020,"""かぜさらしのもり""",1
+739750,translation,"[""location"",""windbreak-stand"",""name"",""ko"",""la"",null]",text,1020,"""바람막이 숲""",1
+739751,translation,"[""location"",""windbreak-stand"",""name"",""ko"",null,null]",text,1020,"""바람막이 숲""",1
+739752,translation,"[""location"",""windbreak-stand"",""name"",""zh-Hans"",""la"",null]",text,1020,"""迎风林""",1
+739753,translation,"[""location"",""windbreak-stand"",""name"",""zh-Hans"",null,null]",text,1020,"""迎风林""",1
+739754,translation,"[""location"",""windbreak-stand"",""name"",""zh-Hant"",""la"",null]",text,1020,"""迎風林""",1
+739755,translation,"[""location"",""windbreak-stand"",""name"",""zh-Hant"",null,null]",text,1020,"""迎風林""",1
+739756,translation,"[""location"",""windswept-run"",""name"",""de"",""la"",null]",text,1017,"""Windpassage""",1
+739757,translation,"[""location"",""windswept-run"",""name"",""de"",""la"",null]",text,1020,"""Windpassage""",1
+739758,translation,"[""location"",""windswept-run"",""name"",""de"",null,null]",text,1017,"""Windpassage""",1
+739759,translation,"[""location"",""windswept-run"",""name"",""de"",null,null]",text,1020,"""Windpassage""",1
+739760,translation,"[""location"",""windswept-run"",""name"",""en"",""la"",null]",text,1017,"""Windswept Run""",1
+739761,translation,"[""location"",""windswept-run"",""name"",""en"",""la"",null]",text,1020,"""Windswept Run""",1
+739762,translation,"[""location"",""windswept-run"",""name"",""en"",null,null]",text,1017,"""Windswept Run""",1
+739763,translation,"[""location"",""windswept-run"",""name"",""en"",null,null]",text,1020,"""Windswept Run""",1
+739764,translation,"[""location"",""windswept-run"",""name"",""es"",""la"",null]",text,1020,"""Vereda del Viento""",1
+739765,translation,"[""location"",""windswept-run"",""name"",""es"",null,null]",text,1020,"""Vereda del Viento""",1
+739766,translation,"[""location"",""windswept-run"",""name"",""fr"",""la"",null]",text,1017,"""Rive Filevent""",1
+739767,translation,"[""location"",""windswept-run"",""name"",""fr"",""la"",null]",text,1020,"""Rive Filevent""",1
+739768,translation,"[""location"",""windswept-run"",""name"",""fr"",null,null]",text,1017,"""Rive Filevent""",1
+739769,translation,"[""location"",""windswept-run"",""name"",""fr"",null,null]",text,1020,"""Rive Filevent""",1
+739770,translation,"[""location"",""windswept-run"",""name"",""it"",""la"",null]",text,1020,"""Spianata Filavento""",1
+739771,translation,"[""location"",""windswept-run"",""name"",""it"",null,null]",text,1020,"""Spianata Filavento""",1
+739772,translation,"[""location"",""windswept-run"",""name"",""ja"",""la"",null]",text,1020,"""かぜぬけみち""",1
+739773,translation,"[""location"",""windswept-run"",""name"",""ja"",null,null]",text,1020,"""かぜぬけみち""",1
+739774,translation,"[""location"",""windswept-run"",""name"",""ko"",""la"",null]",text,1020,"""바람 샛길""",1
+739775,translation,"[""location"",""windswept-run"",""name"",""ko"",null,null]",text,1020,"""바람 샛길""",1
+739776,translation,"[""location"",""windswept-run"",""name"",""zh-Hans"",""la"",null]",text,1020,"""驰风道""",1
+739777,translation,"[""location"",""windswept-run"",""name"",""zh-Hans"",null,null]",text,1020,"""驰风道""",1
+739778,translation,"[""location"",""windswept-run"",""name"",""zh-Hant"",""la"",null]",text,1020,"""馳風道""",1
+739779,translation,"[""location"",""windswept-run"",""name"",""zh-Hant"",null,null]",text,1020,"""馳風道""",1
+739780,translation,"[""location"",""worn-bridge"",""name"",""de"",""la"",null]",text,1017,"""Felsenbrücke""",1
+739781,translation,"[""location"",""worn-bridge"",""name"",""de"",""la"",null]",text,1020,"""Felsenbrücke""",1
+739782,translation,"[""location"",""worn-bridge"",""name"",""de"",null,null]",text,1017,"""Felsenbrücke""",1
+739783,translation,"[""location"",""worn-bridge"",""name"",""de"",null,null]",text,1020,"""Felsenbrücke""",1
+739784,translation,"[""location"",""worn-bridge"",""name"",""en"",""la"",null]",text,1017,"""Worn Bridge""",1
+739785,translation,"[""location"",""worn-bridge"",""name"",""en"",""la"",null]",text,1020,"""Worn Bridge""",1
+739786,translation,"[""location"",""worn-bridge"",""name"",""en"",null,null]",text,1017,"""Worn Bridge""",1
+739787,translation,"[""location"",""worn-bridge"",""name"",""en"",null,null]",text,1020,"""Worn Bridge""",1
+739788,translation,"[""location"",""worn-bridge"",""name"",""es"",""la"",null]",text,1020,"""Puente Erosionado""",1
+739789,translation,"[""location"",""worn-bridge"",""name"",""es"",null,null]",text,1020,"""Puente Erosionado""",1
+739790,translation,"[""location"",""worn-bridge"",""name"",""fr"",""la"",null]",text,1017,"""Pont Rocheux""",1
+739791,translation,"[""location"",""worn-bridge"",""name"",""fr"",""la"",null]",text,1020,"""Pont Rocheux""",1
+739792,translation,"[""location"",""worn-bridge"",""name"",""fr"",null,null]",text,1017,"""Pont Rocheux""",1
+739793,translation,"[""location"",""worn-bridge"",""name"",""fr"",null,null]",text,1020,"""Pont Rocheux""",1
+739794,translation,"[""location"",""worn-bridge"",""name"",""it"",""la"",null]",text,1020,"""Ponte Eroso""",1
+739795,translation,"[""location"",""worn-bridge"",""name"",""it"",null,null]",text,1020,"""Ponte Eroso""",1
+739796,translation,"[""location"",""worn-bridge"",""name"",""ja"",""la"",null]",text,1020,"""けずらればし""",1
+739797,translation,"[""location"",""worn-bridge"",""name"",""ja"",null,null]",text,1020,"""けずらればし""",1
+739798,translation,"[""location"",""worn-bridge"",""name"",""ko"",""la"",null]",text,1020,"""절삭다리""",1
+739799,translation,"[""location"",""worn-bridge"",""name"",""ko"",null,null]",text,1020,"""절삭다리""",1
+739800,translation,"[""location"",""worn-bridge"",""name"",""zh-Hans"",""la"",null]",text,1020,"""削石桥""",1
+739801,translation,"[""location"",""worn-bridge"",""name"",""zh-Hans"",null,null]",text,1020,"""削石桥""",1
+739802,translation,"[""location"",""worn-bridge"",""name"",""zh-Hant"",""la"",null]",text,1020,"""削石橋""",1
+739803,translation,"[""location"",""worn-bridge"",""name"",""zh-Hant"",null,null]",text,1020,"""削石橋""",1

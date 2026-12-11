@@ -9443,3 +9443,185 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 737698,location_link,[3498],*,6290,"{""confirms"":""Water Path"",""via"":""same name as the Pokéarth page of the location, same region""}",1
 737699,location_link,[3498],*,7653,"{""directory"":""/pokearth/kanto/3rd/"",""lists"":""Water Path""}",1
 737700,location_link,[3498],*,7866,"{""game"":""frlg"",""status"":200,""title"":""Water Path"",""url"":""https://www.serebii.net/pokearth/kanto/3rd/waterpath.shtml""}",1
+738510,location_link,[3499],*,7929,"{""status"":200,""title"":""Aipom Hill"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Aipom_Hill""}",1
+738511,location_link,[3499],*,7930,"{""confirms"":""Aipom Hill"",""via"":""same name and region""}",1
+738512,location_link,[3500],*,7929,"{""confirms"":""Aipom Hill"",""via"":""same name and region""}",1
+738513,location_link,[3500],*,7930,"{""status"":200,""title"":""Aipom Hill"",""url"":""https://www.serebii.net/pokearth/hisui/aipomhill.shtml""}",1
+738514,location_link,[3501],*,7931,"{""status"":200,""title"":""Aspiration Hill"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Aspiration_Hill""}",1
+738515,location_link,[3501],*,7932,"{""confirms"":""Aspiration Hill"",""via"":""same name and region""}",1
+738516,location_link,[3502],*,7931,"{""confirms"":""Aspiration Hill"",""via"":""same name and region""}",1
+738517,location_link,[3502],*,7932,"{""status"":200,""title"":""Aspiration Hill"",""url"":""https://www.serebii.net/pokearth/hisui/aspirationhill.shtml""}",1
+738518,location_link,[3503],*,7933,"{""status"":200,""title"":""Avalanche Slopes"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Avalanche_Slopes""}",1
+738519,location_link,[3503],*,7934,"{""confirms"":""Avalanche Slopes"",""via"":""same name and region""}",1
+738520,location_link,[3504],*,7933,"{""confirms"":""Avalanche Slopes"",""via"":""same name and region""}",1
+738521,location_link,[3504],*,7934,"{""status"":200,""title"":""Avalanche Slopes"",""url"":""https://www.serebii.net/pokearth/hisui/avalancheslopes.shtml""}",1
+738522,location_link,[3505],*,7935,"{""status"":200,""title"":""Bathers' Lagoon"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bathers'_Lagoon""}",1
+738523,location_link,[3505],*,7936,"{""confirms"":""Bathers' Lagoon"",""via"":""same name and region""}",1
+738524,location_link,[3506],*,7935,"{""confirms"":""Bathers' Lagoon"",""via"":""same name and region""}",1
+738525,location_link,[3506],*,7936,"{""status"":200,""title"":""Bathers' Lagoon"",""url"":""https://www.serebii.net/pokearth/hisui/bathers'lagoon.shtml""}",1
+738526,location_link,[3507],*,7937,"{""status"":200,""title"":""Bolderoll Ravine"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Bolderoll_Ravine""}",1
+738527,location_link,[3507],*,7938,"{""confirms"":""Bolderoll Ravine"",""via"":""same name and region""}",1
+738528,location_link,[3508],*,7937,"{""confirms"":""Bolderoll Ravine"",""via"":""same name and region""}",1
+738529,location_link,[3508],*,7938,"{""status"":200,""title"":""Bolderoll Ravine"",""url"":""https://www.serebii.net/pokearth/hisui/bolderollravine.shtml""}",1
+738530,location_link,[3509],*,7939,"{""status"":200,""title"":""Castaway Shore"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Castaway_Shore""}",1
+738531,location_link,[3509],*,7940,"{""confirms"":""Castaway Shore"",""via"":""same name and region""}",1
+738532,location_link,[3510],*,7939,"{""confirms"":""Castaway Shore"",""via"":""same name and region""}",1
+738533,location_link,[3510],*,7940,"{""status"":200,""title"":""Castaway Shore"",""url"":""https://www.serebii.net/pokearth/hisui/castawayshore.shtml""}",1
+738534,location_link,[3511],*,7941,"{""status"":200,""title"":""Celestica Trail"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Celestica_Trail""}",1
+738535,location_link,[3511],*,7942,"{""confirms"":""Celestica Trail"",""via"":""same name and region""}",1
+738536,location_link,[3512],*,7941,"{""confirms"":""Celestica Trail"",""via"":""same name and region""}",1
+738537,location_link,[3512],*,7942,"{""status"":200,""title"":""Celestica Trail"",""url"":""https://www.serebii.net/pokearth/hisui/celesticatrail.shtml""}",1
+738538,location_link,[3513],*,7943,"{""status"":200,""title"":""Clamberclaw Cliffs"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Clamberclaw_Cliffs""}",1
+738539,location_link,[3513],*,7944,"{""confirms"":""Clamberclaw Cliffs"",""via"":""same name and region""}",1
+738540,location_link,[3514],*,7943,"{""confirms"":""Clamberclaw Cliffs"",""via"":""same name and region""}",1
+738541,location_link,[3514],*,7944,"{""status"":200,""title"":""Clamberclaw Cliffs"",""url"":""https://www.serebii.net/pokearth/hisui/clamberclawcliffs.shtml""}",1
+738542,location_link,[3515],*,7945,"{""status"":200,""title"":""Cloudcap Pass"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Cloudcap_Pass""}",1
+738543,location_link,[3515],*,7946,"{""confirms"":""Cloudcap Pass"",""via"":""same name and region""}",1
+738544,location_link,[3516],*,7945,"{""confirms"":""Cloudcap Pass"",""via"":""same name and region""}",1
+738545,location_link,[3516],*,7946,"{""status"":200,""title"":""Cloudcap Pass"",""url"":""https://www.serebii.net/pokearth/hisui/cloudcappass.shtml""}",1
+738546,location_link,[3517],*,7947,"{""status"":200,""title"":""Cloudpool Ridge"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Cloudpool_Ridge""}",1
+738547,location_link,[3517],*,7948,"{""confirms"":""Cloudpool Ridge"",""via"":""same name and region""}",1
+738548,location_link,[3518],*,7947,"{""confirms"":""Cloudpool Ridge"",""via"":""same name and region""}",1
+738549,location_link,[3518],*,7948,"{""status"":200,""title"":""Cloudpool Ridge"",""url"":""https://www.serebii.net/pokearth/hisui/cloudpoolridge.shtml""}",1
+738550,location_link,[3519],*,7949,"{""status"":200,""title"":""Cottonsedge Prairie"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Cottonsedge_Prairie""}",1
+738551,location_link,[3519],*,7950,"{""confirms"":""Cottonsedge Prairie"",""via"":""same name and region""}",1
+738552,location_link,[3520],*,7949,"{""confirms"":""Cottonsedge Prairie"",""via"":""same name and region""}",1
+738553,location_link,[3520],*,7950,"{""status"":200,""title"":""Cottonsedge Prairie"",""url"":""https://www.serebii.net/pokearth/hisui/cottonsedgeprairie.shtml""}",1
+738554,location_link,[3521],*,7951,"{""status"":200,""title"":""Crevasse Passage"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Crevasse_Passage""}",1
+738555,location_link,[3521],*,7952,"{""confirms"":""Crevasse Passage"",""via"":""same name and region""}",1
+738556,location_link,[3522],*,7951,"{""confirms"":""Crevasse Passage"",""via"":""same name and region""}",1
+738557,location_link,[3522],*,7952,"{""status"":200,""title"":""Crevasse Passage"",""url"":""https://www.serebii.net/pokearth/hisui/crevassepassage.shtml""}",1
+738558,location_link,[3523],*,7953,"{""status"":200,""title"":""Crossing Slope"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Crossing_Slope""}",1
+738559,location_link,[3523],*,7954,"{""confirms"":""Crossing Slope"",""via"":""same name and region""}",1
+738560,location_link,[3524],*,7953,"{""confirms"":""Crossing Slope"",""via"":""same name and region""}",1
+738561,location_link,[3524],*,7954,"{""status"":200,""title"":""Crossing Slope"",""url"":""https://www.serebii.net/pokearth/hisui/crossingslope.shtml""}",1
+738562,location_link,[3525],*,7955,"{""status"":200,""title"":""Deertrack Heights"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Deertrack_Heights""}",1
+738563,location_link,[3525],*,7956,"{""confirms"":""Deertrack Heights"",""via"":""same name and region""}",1
+738564,location_link,[3526],*,7955,"{""confirms"":""Deertrack Heights"",""via"":""same name and region""}",1
+738565,location_link,[3526],*,7956,"{""status"":200,""title"":""Deertrack Heights"",""url"":""https://www.serebii.net/pokearth/hisui/deertrackheights.shtml""}",1
+738566,location_link,[3527],*,7957,"{""status"":200,""title"":""Deertrack Path"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Deertrack_Path""}",1
+738567,location_link,[3527],*,7958,"{""confirms"":""Deertrack Path"",""via"":""same name and region""}",1
+738568,location_link,[3528],*,7957,"{""confirms"":""Deertrack Path"",""via"":""same name and region""}",1
+738569,location_link,[3528],*,7958,"{""status"":200,""title"":""Deertrack Path"",""url"":""https://www.serebii.net/pokearth/hisui/deertrackpath.shtml""}",1
+738570,location_link,[3529],*,7959,"{""status"":200,""title"":""Diamond Heath"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Diamond_Heath""}",1
+738571,location_link,[3529],*,7960,"{""confirms"":""Diamond Heath"",""via"":""same name and region""}",1
+738572,location_link,[3530],*,7959,"{""confirms"":""Diamond Heath"",""via"":""same name and region""}",1
+738573,location_link,[3530],*,7960,"{""status"":200,""title"":""Diamond Heath"",""url"":""https://www.serebii.net/pokearth/hisui/diamondheath.shtml""}",1
+738574,location_link,[3531],*,7961,"{""status"":200,""title"":""Droning Meadow"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Droning_Meadow""}",1
+738575,location_link,[3531],*,7962,"{""confirms"":""Droning Meadow"",""via"":""same name and region""}",1
+738576,location_link,[3532],*,7961,"{""confirms"":""Droning Meadow"",""via"":""same name and region""}",1
+738577,location_link,[3532],*,7962,"{""status"":200,""title"":""Droning Meadow"",""url"":""https://www.serebii.net/pokearth/hisui/droningmeadow.shtml""}",1
+738578,location_link,[3533],*,7963,"{""status"":200,""title"":""Ginkgo Landing"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ginkgo_Landing""}",1
+738579,location_link,[3533],*,7964,"{""confirms"":""Ginkgo Landing"",""via"":""same name and region""}",1
+738580,location_link,[3534],*,7963,"{""confirms"":""Ginkgo Landing"",""via"":""same name and region""}",1
+738581,location_link,[3534],*,7964,"{""status"":200,""title"":""Ginkgo Landing"",""url"":""https://www.serebii.net/pokearth/hisui/ginkgolanding.shtml""}",1
+738582,location_link,[3535],*,7965,"{""status"":200,""title"":""Glacier Terrace"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Glacier_Terrace""}",1
+738583,location_link,[3535],*,7966,"{""confirms"":""Glacier Terrace"",""via"":""same name and region""}",1
+738584,location_link,[3536],*,7965,"{""confirms"":""Glacier Terrace"",""via"":""same name and region""}",1
+738585,location_link,[3536],*,7966,"{""status"":200,""title"":""Glacier Terrace"",""url"":""https://www.serebii.net/pokearth/hisui/glacierterrace.shtml""}",1
+738586,location_link,[3537],*,7967,"{""status"":200,""title"":""Golden Lowlands"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Golden_Lowlands""}",1
+738587,location_link,[3537],*,7968,"{""confirms"":""Golden Lowlands"",""via"":""same name and region""}",1
+738588,location_link,[3538],*,7967,"{""confirms"":""Golden Lowlands"",""via"":""same name and region""}",1
+738589,location_link,[3538],*,7968,"{""status"":200,""title"":""Golden Lowlands"",""url"":""https://www.serebii.net/pokearth/hisui/goldenlowlands.shtml""}",1
+738590,location_link,[3539],*,7969,"{""status"":200,""title"":""Heavenward Lookout"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Heavenward_Lookout""}",1
+738591,location_link,[3539],*,7970,"{""confirms"":""Heavenward Lookout"",""via"":""same name and region""}",1
+738592,location_link,[3540],*,7969,"{""confirms"":""Heavenward Lookout"",""via"":""same name and region""}",1
+738593,location_link,[3540],*,7970,"{""status"":200,""title"":""Heavenward Lookout"",""url"":""https://www.serebii.net/pokearth/hisui/heavenwardlookout.shtml""}",1
+738594,location_link,[3541],*,7971,"{""status"":200,""title"":""Hideaway Bay"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Hideaway_Bay""}",1
+738595,location_link,[3541],*,7972,"{""confirms"":""Hideaway Bay"",""via"":""same name and region""}",1
+738596,location_link,[3542],*,7971,"{""confirms"":""Hideaway Bay"",""via"":""same name and region""}",1
+738597,location_link,[3542],*,7972,"{""status"":200,""title"":""Hideaway Bay"",""url"":""https://www.serebii.net/pokearth/hisui/hideawaybay.shtml""}",1
+738598,location_link,[3543],*,7973,"{""status"":200,""title"":""Lake Acuity"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lake_Acuity""}",1
+738599,location_link,[3543],*,7974,"{""confirms"":""Lake Acuity"",""via"":""same name and region""}",1
+738600,location_link,[3543],*,7975,"{""confirms"":""Lake Acuity"",""via"":""langlink""}",1
+738601,location_link,[3544],*,7973,"{""confirms"":""Lake Acuity"",""via"":""same name and region""}",1
+738602,location_link,[3544],*,7974,"{""status"":200,""title"":""Lake Acuity"",""url"":""https://www.serebii.net/pokearth/hisui/lakeacuity.shtml""}",1
+738603,location_link,[3544],*,7975,"{""confirms"":""Lake Acuity"",""via"":""langlink""}",1
+738604,location_link,[3545],*,7973,"{""confirms"":""Lac Savoir"",""via"":""langlink""}",1
+738605,location_link,[3545],*,7974,"{""confirms"":""Lac Savoir"",""via"":""langlink""}",1
+738606,location_link,[3545],*,7975,"{""status"":200,""title"":""Lac Savoir"",""url"":""https://www.pokepedia.fr/Lac_Savoir""}",1
+738607,location_link,[3546],*,7976,"{""status"":200,""title"":""Lake Valor"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Lake_Valor""}",1
+738608,location_link,[3546],*,7977,"{""confirms"":""Lake Valor"",""via"":""same name and region""}",1
+738609,location_link,[3546],*,7978,"{""confirms"":""Lake Valor"",""via"":""langlink""}",1
+738610,location_link,[3547],*,7976,"{""confirms"":""Lake Valor"",""via"":""same name and region""}",1
+738611,location_link,[3547],*,7977,"{""status"":200,""title"":""Lake Valor"",""url"":""https://www.serebii.net/pokearth/hisui/lakevalor.shtml""}",1
+738612,location_link,[3547],*,7978,"{""confirms"":""Lake Valor"",""via"":""langlink""}",1
+738613,location_link,[3548],*,7976,"{""confirms"":""Lac Courage"",""via"":""langlink""}",1
+738614,location_link,[3548],*,7977,"{""confirms"":""Lac Courage"",""via"":""langlink""}",1
+738615,location_link,[3548],*,7978,"{""status"":200,""title"":""Lac Courage"",""url"":""https://www.pokepedia.fr/Lac_Courage""}",1
+738616,location_link,[3549],*,7979,"{""status"":200,""title"":""Solaceon Ruins"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Solaceon_Ruins""}",1
+738617,location_link,[3549],*,7980,"{""confirms"":""Solaceon Ruins"",""via"":""same name and region""}",1
+738618,location_link,[3550],*,7979,"{""confirms"":""Solaceon Ruins"",""via"":""same name and region""}",1
+738619,location_link,[3550],*,7980,"{""status"":200,""title"":""Solaceon Ruins"",""url"":""https://www.serebii.net/pokearth/hisui/solaceonruins.shtml""}",1
+738620,location_link,[3551],*,7981,"{""status"":200,""title"":""Holm of Trials"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Holm_of_Trials""}",1
+738621,location_link,[3551],*,7982,"{""confirms"":""Holm of Trials"",""via"":""same name and region""}",1
+738622,location_link,[3552],*,7981,"{""confirms"":""Holm of Trials"",""via"":""same name and region""}",1
+738623,location_link,[3552],*,7982,"{""status"":200,""title"":""Holm of Trials"",""url"":""https://www.serebii.net/pokearth/hisui/holmoftrials.shtml""}",1
+738624,location_link,[3553],*,7983,"{""status"":200,""title"":""Icepeak Cavern"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Icepeak_Cavern""}",1
+738625,location_link,[3553],*,7984,"{""confirms"":""Icepeak Cavern"",""via"":""same name and region""}",1
+738626,location_link,[3554],*,7983,"{""confirms"":""Icepeak Cavern"",""via"":""same name and region""}",1
+738627,location_link,[3554],*,7984,"{""status"":200,""title"":""Icepeak Cavern"",""url"":""https://www.serebii.net/pokearth/hisui/icepeakcavern.shtml""}",1
+738628,location_link,[3555],*,7985,"{""status"":200,""title"":""Oreburrow Tunnel"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Oreburrow_Tunnel""}",1
+738629,location_link,[3555],*,7986,"{""confirms"":""Oreburrow Tunnel"",""via"":""same name and region""}",1
+738630,location_link,[3556],*,7985,"{""confirms"":""Oreburrow Tunnel"",""via"":""same name and region""}",1
+738631,location_link,[3556],*,7986,"{""status"":200,""title"":""Oreburrow Tunnel"",""url"":""https://www.serebii.net/pokearth/hisui/oreburrowtunnel.shtml""}",1
+738632,location_link,[3557],*,7987,"{""status"":200,""title"":""Primeval Grotto"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Primeval_Grotto""}",1
+738633,location_link,[3557],*,7988,"{""confirms"":""Primeval Grotto"",""via"":""same name and region""}",1
+738634,location_link,[3558],*,7987,"{""confirms"":""Primeval Grotto"",""via"":""same name and region""}",1
+738635,location_link,[3558],*,7988,"{""status"":200,""title"":""Primeval Grotto"",""url"":""https://www.serebii.net/pokearth/hisui/primevalgrotto.shtml""}",1
+738636,location_link,[3559],*,7989,"{""status"":200,""title"":""Sacred Plaza"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Sacred_Plaza""}",1
+738637,location_link,[3559],*,7990,"{""confirms"":""Sacred Plaza"",""via"":""same name and region""}",1
+738638,location_link,[3560],*,7989,"{""confirms"":""Sacred Plaza"",""via"":""same name and region""}",1
+738639,location_link,[3560],*,7990,"{""status"":200,""title"":""Sacred Plaza"",""url"":""https://www.serebii.net/pokearth/hisui/sacredplaza.shtml""}",1
+738640,location_link,[3561],*,7991,"{""status"":200,""title"":""Sandgem Flats"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Sandgem_Flats""}",1
+738641,location_link,[3561],*,7992,"{""confirms"":""Sandgem Flats"",""via"":""same name and region""}",1
+738642,location_link,[3562],*,7991,"{""confirms"":""Sandgem Flats"",""via"":""same name and region""}",1
+738643,location_link,[3562],*,7992,"{""status"":200,""title"":""Sandgem Flats"",""url"":""https://www.serebii.net/pokearth/hisui/sandgemflats.shtml""}",1
+738644,location_link,[3563],*,7993,"{""status"":200,""title"":""Seagrass Haven"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Seagrass_Haven""}",1
+738645,location_link,[3563],*,7994,"{""confirms"":""Seagrass Haven"",""via"":""same name and region""}",1
+738646,location_link,[3564],*,7993,"{""confirms"":""Seagrass Haven"",""via"":""same name and region""}",1
+738647,location_link,[3564],*,7994,"{""status"":200,""title"":""Seagrass Haven"",""url"":""https://www.serebii.net/pokearth/hisui/seagrasshaven.shtml""}",1
+738648,location_link,[3565],*,7995,"{""status"":200,""title"":""Sonorous Path"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Sonorous_Path""}",1
+738649,location_link,[3565],*,7996,"{""confirms"":""Sonorous Path"",""via"":""same name and region""}",1
+738650,location_link,[3566],*,7995,"{""confirms"":""Sonorous Path"",""via"":""same name and region""}",1
+738651,location_link,[3566],*,7996,"{""status"":200,""title"":""Sonorous Path"",""url"":""https://www.serebii.net/pokearth/hisui/sonorouspath.shtml""}",1
+738652,location_link,[3567],*,7997,"{""status"":200,""title"":""Stonetooth Rows"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Stonetooth_Rows""}",1
+738653,location_link,[3567],*,7998,"{""confirms"":""Stonetooth Rows"",""via"":""same name and region""}",1
+738654,location_link,[3568],*,7997,"{""confirms"":""Stonetooth Rows"",""via"":""same name and region""}",1
+738655,location_link,[3568],*,7998,"{""status"":200,""title"":""Stonetooth Rows"",""url"":""https://www.serebii.net/pokearth/hisui/stonetoothrows.shtml""}",1
+738656,location_link,[3569],*,7999,"{""status"":200,""title"":""The Heartwood"",""url"":""https://bulbapedia.bulbagarden.net/wiki/The_Heartwood""}",1
+738657,location_link,[3569],*,8000,"{""confirms"":""The Heartwood"",""via"":""same name and region""}",1
+738658,location_link,[3570],*,7999,"{""confirms"":""Heartwood"",""via"":""same name and region""}",1
+738659,location_link,[3570],*,8000,"{""status"":200,""title"":""Heartwood"",""url"":""https://www.serebii.net/pokearth/hisui/heartwood.shtml""}",1
+738660,location_link,[3571],*,8001,"{""status"":200,""title"":""Tombolo Walk"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Tombolo_Walk""}",1
+738661,location_link,[3571],*,8002,"{""confirms"":""Tombolo Walk"",""via"":""same name and region""}",1
+738662,location_link,[3572],*,8001,"{""confirms"":""Tombolo Walk"",""via"":""same name and region""}",1
+738663,location_link,[3572],*,8002,"{""status"":200,""title"":""Tombolo Walk"",""url"":""https://www.serebii.net/pokearth/hisui/tombolowalk.shtml""}",1
+738664,location_link,[3573],*,8003,"{""status"":200,""title"":""Tranquility Cove"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Tranquility_Cove""}",1
+738665,location_link,[3573],*,8004,"{""confirms"":""Tranquility Cove"",""via"":""same name and region""}",1
+738666,location_link,[3574],*,8003,"{""confirms"":""Tranquility Cove"",""via"":""same name and region""}",1
+738667,location_link,[3574],*,8004,"{""status"":200,""title"":""Tranquility Cove"",""url"":""https://www.serebii.net/pokearth/hisui/tranquilitycove.shtml""}",1
+738668,location_link,[3575],*,8005,"{""status"":200,""title"":""Ursa's Ring"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Ursa's_Ring""}",1
+738669,location_link,[3575],*,8006,"{""confirms"":""Ursa's Ring"",""via"":""same name and region""}",1
+738670,location_link,[3576],*,8005,"{""confirms"":""Ursa's Ring"",""via"":""same name and region""}",1
+738671,location_link,[3576],*,8006,"{""status"":200,""title"":""Ursa's Ring"",""url"":""https://www.serebii.net/pokearth/hisui/ursa'sring.shtml""}",1
+738672,location_link,[3577],*,8007,"{""status"":200,""title"":""Veilstone Cape"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Veilstone_Cape""}",1
+738673,location_link,[3577],*,8008,"{""confirms"":""Veilstone Cape"",""via"":""same name and region""}",1
+738674,location_link,[3578],*,8007,"{""confirms"":""Veilstone Cape"",""via"":""same name and region""}",1
+738675,location_link,[3578],*,8008,"{""status"":200,""title"":""Veilstone Cape"",""url"":""https://www.serebii.net/pokearth/hisui/veilstonecape.shtml""}",1
+738676,location_link,[3579],*,8009,"{""status"":200,""title"":""Wayward Wood"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Wayward_Wood""}",1
+738677,location_link,[3579],*,8010,"{""confirms"":""Wayward Wood"",""via"":""same name and region""}",1
+738678,location_link,[3580],*,8009,"{""confirms"":""Wayward Wood"",""via"":""same name and region""}",1
+738679,location_link,[3580],*,8010,"{""status"":200,""title"":""Wayward Wood"",""url"":""https://www.serebii.net/pokearth/hisui/waywardwood.shtml""}",1
+738680,location_link,[3581],*,8011,"{""status"":200,""title"":""Windbreak Stand"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Windbreak_Stand""}",1
+738681,location_link,[3581],*,8012,"{""confirms"":""Windbreak Stand"",""via"":""same name and region""}",1
+738682,location_link,[3582],*,8011,"{""confirms"":""Windbreak Stand"",""via"":""same name and region""}",1
+738683,location_link,[3582],*,8012,"{""status"":200,""title"":""Windbreak Stand"",""url"":""https://www.serebii.net/pokearth/hisui/windbreakstand.shtml""}",1
+738684,location_link,[3583],*,8013,"{""status"":200,""title"":""Windswept Run"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Windswept_Run""}",1
+738685,location_link,[3583],*,8014,"{""confirms"":""Windswept Run"",""via"":""same name and region""}",1
+738686,location_link,[3584],*,8013,"{""confirms"":""Windswept Run"",""via"":""same name and region""}",1
+738687,location_link,[3584],*,8014,"{""status"":200,""title"":""Windswept Run"",""url"":""https://www.serebii.net/pokearth/hisui/windsweptrun.shtml""}",1
+738688,location_link,[3585],*,8015,"{""status"":200,""title"":""Worn Bridge"",""url"":""https://bulbapedia.bulbagarden.net/wiki/Worn_Bridge""}",1
+738689,location_link,[3585],*,8016,"{""confirms"":""Worn Bridge"",""via"":""same name and region""}",1
+738690,location_link,[3586],*,8015,"{""confirms"":""Worn Bridge"",""via"":""same name and region""}",1
+738691,location_link,[3586],*,8016,"{""status"":200,""title"":""Worn Bridge"",""url"":""https://www.serebii.net/pokearth/hisui/wornbridge.shtml""}",1

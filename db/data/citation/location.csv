@@ -1566,3 +1566,131 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 583914,location,"[""wild-zone-9""]",*,1020,"{""met"":[[""za"",201,""Wild Zone 9"",""created""]]}",1
 583915,location,"[""wistful-fields""]",*,1016,"{""identifier"":""wistful-fields"",""region"":""paldea""}",1
 583916,location,"[""wistful-fields""]",*,1020,"{""met"":[[""sv"",156,""Wistful Fields"",""pokeapi-index""]]}",1
+738296,location,"[""aipom-hill""]",*,1016,"{""identifier"":""aipom-hill"",""region"":""hisui""}",1
+738297,location,"[""aipom-hill""]",*,1020,"{""met"":[[""la"",149,""Aipom Hill"",""pokeapi-name""]]}",1
+738298,location,"[""aipom-hill""]",*,7883,"{""containing_locations_note"":""in the Aipom Hill"",""parent_area"":""cobalt-coastlands"",""spawner_points"":19}",1
+738299,location,"[""aspiration-hill""]",*,1016,"{""identifier"":""aspiration-hill"",""region"":""hisui""}",1
+738300,location,"[""aspiration-hill""]",*,1020,"{""met"":[[""la"",13,""Aspiration Hill"",""pokeapi-name""]]}",1
+738301,location,"[""aspiration-hill""]",*,7881,"{""containing_locations_note"":""in the Aspiration Hill"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":6}",1
+738302,location,"[""avalanche-slopes""]",*,1016,"{""identifier"":""avalanche-slopes"",""region"":""hisui""}",1
+738303,location,"[""avalanche-slopes""]",*,1020,"{""met"":[[""la"",98,""Avalanche Slopes"",""pokeapi-name""]]}",1
+738304,location,"[""avalanche-slopes""]",*,7885,"{""containing_locations_note"":""in the Avalanche Slopes"",""parent_area"":""alabaster-icelands"",""spawner_points"":35}",1
+738305,location,"[""bathers-lagoon""]",*,1016,"{""identifier"":""bathers-lagoon"",""region"":""hisui""}",1
+738306,location,"[""bathers-lagoon""]",*,1020,"{""met"":[[""la"",150,""Bathers’ Lagoon"",""pokeapi-name""]]}",1
+738307,location,"[""bathers-lagoon""]",*,7883,"{""containing_locations_note"":""in the Bathers’ Lagoon"",""parent_area"":""cobalt-coastlands"",""spawner_points"":17}",1
+738308,location,"[""bolderoll-ravine""]",*,1016,"{""identifier"":""bolderoll-ravine"",""region"":""hisui""}",1
+738309,location,"[""bolderoll-ravine""]",*,1020,"{""met"":[[""la"",76,""Bolderoll Ravine"",""pokeapi-name""]]}",1
+738310,location,"[""bolderoll-ravine""]",*,7884,"{""containing_locations_note"":""in the Bolderoll Ravine"",""parent_area"":""coronet-highlands"",""spawner_points"":18}",1
+738311,location,"[""castaway-shore""]",*,1016,"{""identifier"":""castaway-shore"",""region"":""hisui""}",1
+738312,location,"[""castaway-shore""]",*,1020,"{""met"":[[""la"",128,""Castaway Shore"",""pokeapi-name""]]}",1
+738313,location,"[""castaway-shore""]",*,7883,"{""containing_locations_note"":""in the Castaway Shore"",""parent_area"":""cobalt-coastlands"",""spawner_points"":17}",1
+738314,location,"[""celestica-trail""]",*,1016,"{""identifier"":""celestica-trail"",""region"":""hisui""}",1
+738315,location,"[""celestica-trail""]",*,1020,"{""met"":[[""la"",73,""Celestica Trail"",""pokeapi-name""]]}",1
+738316,location,"[""celestica-trail""]",*,7884,"{""containing_locations_note"":""in the Celestica Trail"",""parent_area"":""coronet-highlands"",""spawner_points"":14}",1
+738317,location,"[""clamberclaw-cliffs""]",*,1016,"{""identifier"":""clamberclaw-cliffs"",""region"":""hisui""}",1
+738318,location,"[""clamberclaw-cliffs""]",*,1020,"{""met"":[[""la"",80,""Clamberclaw Cliffs"",""pokeapi-name""]]}",1
+738319,location,"[""clamberclaw-cliffs""]",*,7884,"{""containing_locations_note"":""in the Clamberclaw Cliffs"",""parent_area"":""coronet-highlands"",""spawner_points"":9}",1
+738320,location,"[""cloudcap-pass""]",*,1016,"{""identifier"":""cloudcap-pass"",""region"":""hisui""}",1
+738321,location,"[""cloudcap-pass""]",*,1020,"{""met"":[[""la"",84,""Cloudcap Pass"",""pokeapi-name""]]}",1
+738322,location,"[""cloudcap-pass""]",*,7884,"{""containing_locations_note"":""in the Cloudcap Pass"",""parent_area"":""coronet-highlands"",""spawner_points"":7}",1
+738323,location,"[""cloudpool-ridge""]",*,1016,"{""identifier"":""cloudpool-ridge"",""region"":""hisui""}",1
+738324,location,"[""cloudpool-ridge""]",*,1020,"{""met"":[[""la"",42,""Cloudpool Ridge"",""pokeapi-name""]]}",1
+738325,location,"[""cloudpool-ridge""]",*,7882,"{""containing_locations_note"":""in the Cloudpool Ridge"",""parent_area"":""crimson-mirelands"",""spawner_points"":25}",1
+738326,location,"[""cottonsedge-prairie""]",*,1016,"{""identifier"":""cottonsedge-prairie"",""region"":""hisui""}",1
+738327,location,"[""cottonsedge-prairie""]",*,1020,"{""met"":[[""la"",106,""Cottonsedge Prairie"",""pokeapi-name""]]}",1
+738328,location,"[""cottonsedge-prairie""]",*,7882,"{""containing_locations_note"":""in the Cottonsedge Prairie"",""parent_area"":""crimson-mirelands"",""spawner_points"":12}",1
+738329,location,"[""crevasse-passage""]",*,1020,"{""met"":[[""la"",89,""Crevasse Passage"",""created""]]}",1
+738330,location,"[""crevasse-passage""]",*,7885,"{""containing_locations_note"":""in the Crevasse Passage"",""parent_area"":""alabaster-icelands"",""spawner_points"":2}",1
+738331,location,"[""crossing-slope""]",*,1016,"{""identifier"":""crossing-slope"",""region"":""hisui""}",1
+738332,location,"[""crossing-slope""]",*,1020,"{""met"":[[""la"",49,""Crossing Slope"",""pokeapi-name""]]}",1
+738333,location,"[""crossing-slope""]",*,7883,"{""containing_locations_note"":""in the Crossing Slope"",""parent_area"":""cobalt-coastlands"",""spawner_points"":6}",1
+738334,location,"[""deertrack-heights""]",*,1016,"{""identifier"":""deertrack-heights"",""region"":""hisui""}",1
+738335,location,"[""deertrack-heights""]",*,1020,"{""met"":[[""la"",16,""Deertrack Heights"",""pokeapi-name""]]}",1
+738336,location,"[""deertrack-heights""]",*,7881,"{""containing_locations_note"":""in the Deertrack Heights"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":14}",1
+738337,location,"[""deertrack-path""]",*,1016,"{""identifier"":""deertrack-path"",""region"":""hisui""}",1
+738338,location,"[""deertrack-path""]",*,1020,"{""met"":[[""la"",15,""Deertrack Path"",""pokeapi-name""]]}",1
+738339,location,"[""deertrack-path""]",*,7881,"{""containing_locations_note"":""in the Deertrack Path"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":8}",1
+738340,location,"[""diamond-heath""]",*,1016,"{""identifier"":""diamond-heath"",""region"":""hisui""}",1
+738341,location,"[""diamond-heath""]",*,1020,"{""met"":[[""la"",148,""Diamond Heath"",""pokeapi-name""]]}",1
+738342,location,"[""diamond-heath""]",*,7882,"{""containing_locations_note"":""in the Diamond Heath"",""parent_area"":""crimson-mirelands"",""spawner_points"":8}",1
+738343,location,"[""droning-meadow""]",*,1016,"{""identifier"":""droning-meadow"",""region"":""hisui""}",1
+738344,location,"[""droning-meadow""]",*,1020,"{""met"":[[""la"",46,""Droning Meadow"",""pokeapi-name""]]}",1
+738345,location,"[""droning-meadow""]",*,7882,"{""containing_locations_note"":""in the Droning Meadow"",""parent_area"":""crimson-mirelands"",""spawner_points"":18}",1
+738346,location,"[""ginkgo-landing""]",*,1016,"{""identifier"":""ginkgo-landing"",""region"":""hisui""}",1
+738347,location,"[""ginkgo-landing""]",*,1020,"{""met"":[[""la"",50,""Ginkgo Landing"",""pokeapi-name""]]}",1
+738348,location,"[""ginkgo-landing""]",*,7883,"{""containing_locations_note"":""in the Ginkgo Landing"",""parent_area"":""cobalt-coastlands"",""spawner_points"":10}",1
+738349,location,"[""glacier-terrace""]",*,1016,"{""identifier"":""glacier-terrace"",""region"":""hisui""}",1
+738350,location,"[""glacier-terrace""]",*,1020,"{""met"":[[""la"",93,""Glacier Terrace"",""pokeapi-name""]]}",1
+738351,location,"[""glacier-terrace""]",*,7885,"{""containing_locations_note"":""in the Glacier Terrace"",""parent_area"":""alabaster-icelands"",""spawner_points"":17}",1
+738352,location,"[""golden-lowlands""]",*,1016,"{""identifier"":""golden-lowlands"",""region"":""hisui""}",1
+738353,location,"[""golden-lowlands""]",*,1020,"{""met"":[[""la"",34,""Golden Lowlands"",""pokeapi-name""]]}",1
+738354,location,"[""golden-lowlands""]",*,7882,"{""containing_locations_note"":""in the Golden Lowlands"",""parent_area"":""crimson-mirelands"",""spawner_points"":22}",1
+738355,location,"[""heavenward-lookout""]",*,1016,"{""identifier"":""heavenward-lookout"",""region"":""hisui""}",1
+738356,location,"[""heavenward-lookout""]",*,1020,"{""met"":[[""la"",70,""Heavenward Lookout"",""pokeapi-name""]]}",1
+738357,location,"[""heavenward-lookout""]",*,7884,"{""containing_locations_note"":""in the Heavenward Lookout"",""parent_area"":""coronet-highlands"",""spawner_points"":23}",1
+738358,location,"[""hideaway-bay""]",*,1016,"{""identifier"":""hideaway-bay"",""region"":""hisui""}",1
+738359,location,"[""hideaway-bay""]",*,1020,"{""met"":[[""la"",52,""Hideaway Bay"",""pokeapi-name""]]}",1
+738360,location,"[""hideaway-bay""]",*,7883,"{""containing_locations_note"":""in the Hideaway Bay"",""parent_area"":""cobalt-coastlands"",""spawner_points"":9}",1
+738361,location,"[""hisui-lake-acuity""]",*,1016,"{""identifier"":""hisui-lake-acuity"",""region"":""hisui""}",1
+738362,location,"[""hisui-lake-acuity""]",*,1020,"{""met"":[[""la"",94,""Lake Acuity"",""pokeapi-name""]]}",1
+738363,location,"[""hisui-lake-acuity""]",*,7885,"{""containing_locations_note"":""in the Lake Acuity"",""parent_area"":""alabaster-icelands"",""spawner_points"":31}",1
+738364,location,"[""hisui-lake-valor""]",*,1016,"{""identifier"":""hisui-lake-valor"",""region"":""hisui""}",1
+738365,location,"[""hisui-lake-valor""]",*,1020,"{""met"":[[""la"",41,""Lake Valor"",""pokeapi-name""]]}",1
+738366,location,"[""hisui-lake-valor""]",*,7882,"{""containing_locations_note"":""in the Lake Valor"",""parent_area"":""crimson-mirelands"",""spawner_points"":5}",1
+738367,location,"[""hisui-solaceon-ruins""]",*,1016,"{""identifier"":""hisui-solaceon-ruins"",""region"":""hisui""}",1
+738368,location,"[""hisui-solaceon-ruins""]",*,1020,"{""met"":[[""la"",35,""Solaceon Ruins"",""pokeapi-name""]]}",1
+738369,location,"[""hisui-solaceon-ruins""]",*,7882,"{""containing_locations_note"":""in the Solaceon Ruins"",""parent_area"":""crimson-mirelands"",""spawner_points"":2}",1
+738370,location,"[""holm-of-trials""]",*,1016,"{""identifier"":""holm-of-trials"",""region"":""hisui""}",1
+738371,location,"[""holm-of-trials""]",*,1020,"{""met"":[[""la"",45,""Holm of Trials"",""pokeapi-name""]]}",1
+738372,location,"[""holm-of-trials""]",*,7882,"{""containing_locations_note"":""in the Holm of Trials"",""parent_area"":""crimson-mirelands"",""spawner_points"":46}",1
+738373,location,"[""icepeak-cavern""]",*,1016,"{""identifier"":""icepeak-cavern"",""region"":""hisui""}",1
+738374,location,"[""icepeak-cavern""]",*,1020,"{""met"":[[""la"",112,""Icepeak Cavern"",""pokeapi-name""]]}",1
+738375,location,"[""icepeak-cavern""]",*,7885,"{""containing_locations_note"":""in the Icepeak Cavern"",""parent_area"":""alabaster-icelands"",""spawner_points"":4}",1
+738376,location,"[""oreburrow-tunnel""]",*,1016,"{""identifier"":""oreburrow-tunnel"",""region"":""hisui""}",1
+738377,location,"[""oreburrow-tunnel""]",*,1020,"{""met"":[[""la"",18,""Oreburrow Tunnel"",""pokeapi-name""]]}",1
+738378,location,"[""oreburrow-tunnel""]",*,7881,"{""containing_locations_note"":""in the Oreburrow Tunnel"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":3}",1
+738379,location,"[""primeval-grotto""]",*,1016,"{""identifier"":""primeval-grotto"",""region"":""hisui""}",1
+738380,location,"[""primeval-grotto""]",*,1020,"{""met"":[[""la"",79,""Primeval Grotto"",""pokeapi-name""]]}",1
+738381,location,"[""primeval-grotto""]",*,7884,"{""containing_locations_note"":""in the Primeval Grotto"",""parent_area"":""coronet-highlands"",""spawner_points"":2}",1
+738382,location,"[""sacred-plaza""]",*,1016,"{""identifier"":""sacred-plaza"",""region"":""hisui""}",1
+738383,location,"[""sacred-plaza""]",*,1020,"{""met"":[[""la"",131,""Sacred Plaza"",""pokeapi-name""]]}",1
+738384,location,"[""sacred-plaza""]",*,7884,"{""containing_locations_note"":""in the Sacred Plaza"",""parent_area"":""coronet-highlands"",""spawner_points"":17}",1
+738385,location,"[""sandgem-flats""]",*,1016,"{""identifier"":""sandgem-flats"",""region"":""hisui""}",1
+738386,location,"[""sandgem-flats""]",*,1020,"{""met"":[[""la"",24,""Sandgem Flats"",""pokeapi-name""]]}",1
+738387,location,"[""sandgem-flats""]",*,7881,"{""containing_locations_note"":""in the Sandgem Flats"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":32}",1
+738388,location,"[""seagrass-haven""]",*,1016,"{""identifier"":""seagrass-haven"",""region"":""hisui""}",1
+738389,location,"[""seagrass-haven""]",*,1020,"{""met"":[[""la"",55,""Seagrass Haven"",""pokeapi-name""]]}",1
+738390,location,"[""seagrass-haven""]",*,7883,"{""containing_locations_note"":""in the Seagrass Haven"",""parent_area"":""cobalt-coastlands"",""spawner_points"":23}",1
+738391,location,"[""sonorous-path""]",*,1016,"{""identifier"":""sonorous-path"",""region"":""hisui""}",1
+738392,location,"[""sonorous-path""]",*,1020,"{""met"":[[""la"",130,""Sonorous Path"",""pokeapi-name""]]}",1
+738393,location,"[""sonorous-path""]",*,7884,"{""containing_locations_note"":""in the Sonorous Path"",""parent_area"":""coronet-highlands"",""spawner_points"":10}",1
+738394,location,"[""stonetooth-rows""]",*,1016,"{""identifier"":""stonetooth-rows"",""region"":""hisui""}",1
+738395,location,"[""stonetooth-rows""]",*,1020,"{""met"":[[""la"",77,""Stonetooth Rows"",""pokeapi-name""]]}",1
+738396,location,"[""stonetooth-rows""]",*,7884,"{""containing_locations_note"":""in the Stonetooth Rows"",""parent_area"":""coronet-highlands"",""spawner_points"":6}",1
+738397,location,"[""the-heartwood""]",*,1016,"{""identifier"":""the-heartwood"",""region"":""hisui""}",1
+738398,location,"[""the-heartwood""]",*,1020,"{""met"":[[""la"",20,""The Heartwood"",""pokeapi-name""]]}",1
+738399,location,"[""the-heartwood""]",*,7881,"{""containing_locations_note"":""in the Heartwood"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":22}",1
+738400,location,"[""tombolo-walk""]",*,1016,"{""identifier"":""tombolo-walk"",""region"":""hisui""}",1
+738401,location,"[""tombolo-walk""]",*,1020,"{""met"":[[""la"",53,""Tombolo Walk"",""pokeapi-name""]]}",1
+738402,location,"[""tombolo-walk""]",*,7883,"{""containing_locations_note"":""in the Tombolo Walk"",""parent_area"":""cobalt-coastlands"",""spawner_points"":3}",1
+738403,location,"[""tranquility-cove""]",*,1016,"{""identifier"":""tranquility-cove"",""region"":""hisui""}",1
+738404,location,"[""tranquility-cove""]",*,1020,"{""met"":[[""la"",151,""Tranquility Cove"",""pokeapi-name""]]}",1
+738405,location,"[""tranquility-cove""]",*,7883,"{""containing_locations_note"":""in the Tranquility Cove"",""parent_area"":""cobalt-coastlands"",""spawner_points"":59}",1
+738406,location,"[""ursas-ring""]",*,1016,"{""identifier"":""ursas-ring"",""region"":""hisui""}",1
+738407,location,"[""ursas-ring""]",*,1020,"{""met"":[[""la"",147,""Ursa’s Ring"",""pokeapi-name""]]}",1
+738408,location,"[""ursas-ring""]",*,7882,"{""containing_locations_note"":""in the Ursa’s Ring"",""parent_area"":""crimson-mirelands"",""spawner_points"":24}",1
+738409,location,"[""veilstone-cape""]",*,1016,"{""identifier"":""veilstone-cape"",""region"":""hisui""}",1
+738410,location,"[""veilstone-cape""]",*,1020,"{""met"":[[""la"",54,""Veilstone Cape"",""pokeapi-name""]]}",1
+738411,location,"[""veilstone-cape""]",*,7883,"{""containing_locations_note"":""in the Veilstone Cape"",""parent_area"":""cobalt-coastlands"",""spawner_points"":20}",1
+738412,location,"[""wayward-wood""]",*,1016,"{""identifier"":""wayward-wood"",""region"":""hisui""}",1
+738413,location,"[""wayward-wood""]",*,1020,"{""met"":[[""la"",71,""Wayward Wood"",""pokeapi-name""]]}",1
+738414,location,"[""wayward-wood""]",*,7884,"{""containing_locations_note"":""in the Wayward Wood"",""parent_area"":""coronet-highlands"",""spawner_points"":18}",1
+738415,location,"[""windbreak-stand""]",*,1016,"{""identifier"":""windbreak-stand"",""region"":""hisui""}",1
+738416,location,"[""windbreak-stand""]",*,1020,"{""met"":[[""la"",61,""Windbreak Stand"",""pokeapi-name""]]}",1
+738417,location,"[""windbreak-stand""]",*,7883,"{""containing_locations_note"":""in the Windbreak Stand"",""parent_area"":""cobalt-coastlands"",""spawner_points"":8}",1
+738418,location,"[""windswept-run""]",*,1016,"{""identifier"":""windswept-run"",""region"":""hisui""}",1
+738419,location,"[""windswept-run""]",*,1020,"{""met"":[[""la"",30,""Windswept Run"",""pokeapi-name""]]}",1
+738420,location,"[""windswept-run""]",*,7881,"{""containing_locations_note"":""in the Windswept Run"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":13}",1
+738421,location,"[""worn-bridge""]",*,1016,"{""identifier"":""worn-bridge"",""region"":""hisui""}",1
+738422,location,"[""worn-bridge""]",*,1020,"{""met"":[[""la"",32,""Worn Bridge"",""pokeapi-name""]]}",1
+738423,location,"[""worn-bridge""]",*,7881,"{""containing_locations_note"":""in the Worn Bridge"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":2}",1

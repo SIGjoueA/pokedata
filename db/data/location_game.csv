@@ -13,6 +13,7 @@ acuity-lakefront,dp
 acuity-lakefront,pt
 aether-paradise,sm
 aether-paradise,usum
+aipom-hill,la
 akala-outskirts,sm
 akala-outskirts,usum
 alabaster-icelands,la
@@ -74,7 +75,9 @@ artisan-cave,e
 asado-desert,sv
 asado-desert,svdisk
 aspertia-city,b2w2
+aspiration-hill,la
 autumnal-avenue,za
+avalanche-slopes,la
 avaluggs-legacy,la
 axews-eye,sw
 aymlis-park,za
@@ -83,6 +86,7 @@ azalea-town,gs
 azalea-town,hgss
 azure-bay,xy
 ballimere-lake,swcrown
+bathers-lagoon,la
 battle-resort,oras
 bell-tower,c
 bell-tower,gs
@@ -104,6 +108,7 @@ bleu-sector-9,za
 bleu-street,za
 blush-mountain,sm
 blush-mountain,usum
+bolderoll-ravine,la
 bolderoll-slope,la
 bond-bridge,frlg
 bonechill-wastes,la
@@ -125,6 +130,7 @@ canyon-entrance,frlg
 cape-brink,frlg
 casseroya-lake,sv
 casseroya-lake,svdisk
+castaway-shore,la
 castelia-city,b2w2
 castelia-city,bw
 castelia-sewers,b2w2
@@ -143,6 +149,7 @@ celestic-town,bdsp
 celestic-town,dp
 celestic-town,pt
 celestica-ruins,la
+celestica-trail,la
 central-plaza,svdisk
 centrico-plaza,za
 cerulean-cave,frlg
@@ -177,20 +184,26 @@ cinnabar-island,hgss
 cinnabar-island,lgpe
 cinnabar-island,rb
 cinnabar-island,y
+clamberclaw-cliffs,la
 clay-tunnel,b2w2
 cliff-cave,hgss
 cliff-edge-gate,hgss
+cloudcap-pass,la
+cloudpool-ridge,la
 coastal-biome,svdisk
 coastal-plaza,svdisk
 cobalt-coastlands,la
 cold-storage,bw
 connecting-cave,xy
 coronet-highlands,la
+cottonsedge-prairie,la
 coulant-waterway,za
 courageous-cavern,swisle
 couriway-town,xy
 crescent-isle,oras
+crevasse-passage,la
 crimson-mirelands,la
+crossing-slope,la
 crown-shrine,swcrown
 crystal-pool,svmask
 cyllage-city,xy
@@ -201,6 +214,8 @@ dark-cave,c
 dark-cave,gs
 dark-cave,hgss
 deadwood-haunt,la
+deertrack-heights,la
+deertrack-path,la
 desert-resort,b2w2
 desert-resort,bw
 desert-ruins,e
@@ -210,6 +225,7 @@ desert-underpass,e
 dewford-town,e
 dewford-town,oras
 dewford-town,rs
+diamond-heath,la
 diamond-settlement,la
 digletts-cave,c
 digletts-cave,frlg
@@ -235,6 +251,7 @@ driftveil-city,b2w2
 driftveil-city,bw
 driftveil-drawbridge,b2w2
 driftveil-drawbridge,bw
+droning-meadow,la
 dusty-bowl,sw
 dyna-tree-hill,swcrown
 east-lake-axewell,sw
@@ -322,11 +339,14 @@ giants-cap,sw
 giants-foot,swcrown
 giants-mirror,sw
 giants-seat,sw
+ginkgo-landing,la
+glacier-terrace,la
 glaseado-mountain,sv
 glaseado-mountain,svdisk
 glimwood-tangle,sw
 glittering-cave,xy
 gnarled-den,oras
+golden-lowlands,la
 goldenrod-city,c
 goldenrod-city,gs
 goldenrod-city,hgss
@@ -378,10 +398,15 @@ hearthome-city,bdsp
 hearthome-city,dp
 hearthome-city,pt
 hearts-crag,la
+heavenward-lookout,la
 hibernal-avenue,za
 hidden-grotto,b2w2
+hideaway-bay,la
+hisui-lake-acuity,la
+hisui-lake-valor,la
 hisui-lake-verity,la
 hisui-snowpoint-temple,la
+hisui-solaceon-ruins,la
 hisui-spring-path,la
 hisui-turnback-cave,la
 hisui-wayward-cave,la
@@ -495,6 +520,7 @@ hoenn-safari-zone,rs
 hoenn-victory-road,e
 hoenn-victory-road,oras
 hoenn-victory-road,rs
+holm-of-trials,la
 honeycalm-island,swisle
 honeycalm-sea,swisle
 horseshoe-plains,la
@@ -519,6 +545,7 @@ iceberg-ruins,pt
 icebound-falls,la
 icefall-cave,frlg
 icepeak-arena,la
+icepeak-cavern,la
 icirrus-city,b2w2
 icirrus-city,bw
 iki-town,sm
@@ -1012,6 +1039,7 @@ oreburgh-gate,pt
 oreburgh-mine,bdsp
 oreburgh-mine,dp
 oreburgh-mine,pt
+oreburrow-tunnel,la
 outcast-island,frlg
 p2-laboratory,b2w2
 p2-laboratory,bw
@@ -1101,6 +1129,7 @@ poni-wilds,sm
 poni-wilds,usum
 postwick,sw
 potbottom-desert,swisle
+primeval-grotto,la
 ramanas-island,la
 ramanas-park-pure-space,bdsp
 ramanas-park-strange-space,bdsp
@@ -1165,12 +1194,14 @@ rustboro-city,rs
 rusturf-tunnel,e
 rusturf-tunnel,oras
 rusturf-tunnel,rs
+sacred-plaza,la
 safari-zone-gate,hgss
 saffron-city,frlg
 saffron-city,hgss
 saffron-city,lgpe
 saison-canal,za
 saison-canalside,za
+sandgem-flats,la
 sands-reach,la
 sandy-cave,usum
 santalune-forest,xy
@@ -1191,6 +1222,7 @@ seafoam-islands,rb
 seafoam-islands,y
 seafolk-village,sm
 seafolk-village,usum
+seagrass-haven,la
 sealed-chamber,oras
 seaside-cave,b2w2
 seaside-hollow,la
@@ -1329,6 +1361,7 @@ socarrat-trail,svdisk
 solaceon-ruins,bdsp
 solaceon-ruins,dp
 solaceon-ruins,pt
+sonorous-path,la
 soothing-wetlands,swisle
 sootopolis-city,e
 sootopolis-city,oras
@@ -1351,6 +1384,7 @@ stark-mountain,bdsp
 stark-mountain,dp
 stark-mountain,pt
 stepping-stone-sea,swisle
+stonetooth-rows,la
 stony-wilderness,sw
 strange-house,b2w2
 striaton-city,b2w2
@@ -1378,6 +1412,7 @@ ten-carat-hill--farthest-hollow,sm
 ten-carat-hill--farthest-hollow,usum
 terminus-cave,xy
 terra-cave,e
+the-heartwood,la
 the-sewers,za
 three-isle-port,frlg
 three-point-pass,swcrown
@@ -1388,12 +1423,14 @@ timeless-woods,svmask
 tohjo-falls,c
 tohjo-falls,gs
 tohjo-falls,hgss
+tombolo-walk,la
 torchlit-labyrinth,svdisk
 tower-of-mastery,xy
 tower-summit,sw
 trackless-forest,oras
 trainer-tower-exterior,frlg
 training-lowlands,swisle
+tranquility-cove,la
 treasure-beach,frlg
 trial-chamber,bw
 trophy-garden,bdsp
@@ -1478,6 +1515,7 @@ unova-route-9,bw
 unova-victory-road,b2w2
 unova-victory-road,bw
 unova-victory-road-2,b2w2
+ursas-ring,la
 uva-academy,sv
 valley-windworks,bdsp
 valley-windworks,dp
@@ -1490,6 +1528,7 @@ valor-lakefront,dp
 valor-lakefront,pt
 vast-poni-canyon,sm
 vast-poni-canyon,usum
+veilstone-cape,la
 veilstone-city,pt
 verdant-cavern,sm
 verdant-cavern,usum
@@ -1540,6 +1579,7 @@ water-path,frlg
 wayward-cave,bdsp
 wayward-cave,dp
 wayward-cave,pt
+wayward-wood,la
 wedgehurst-station,sw
 weepth-chamber,frlg
 wela-volcano-park,sm
@@ -1574,5 +1614,8 @@ wild-zone-6,za
 wild-zone-7,za
 wild-zone-8,za
 wild-zone-9,za
+windbreak-stand,la
+windswept-run,la
 wistful-fields,svmask
 workout-sea,swisle
+worn-bridge,la
