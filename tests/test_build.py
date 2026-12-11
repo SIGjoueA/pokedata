@@ -1376,11 +1376,11 @@ class Phase6e2RegionMaps(unittest.TestCase):
             # every position is on a location of the game, with the sole area of that location, verified as game data
             self.assertEqual(self.q("""SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id
                 LEFT JOIN location_game lg ON lg.location_id=p.location_id AND lg.game_id=m.game_id WHERE m.game_id=? AND lg.location_id IS NULL""", g), [(0,)], g)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%' AND game_id NOT IN ('dp','hgss','bw','b2w2','xy','oras','sm','za')"), [(0,)])   # za: lot 7a
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE url NOT LIKE 'https://github.com/pret/%/blob/%' AND id NOT LIKE 'pokered-%' AND game_id NOT IN ('dp','hgss','bw','b2w2','xy','oras','sm','za','sv','svmask','svdisk')"), [(0,)])   # za: lot 7a ; sv, svmask, svdisk: lot 7b
         self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='game_map' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%' AND v.row_key NOT LIKE '%shinystash-%'"), [(0,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%' AND v.row_key NOT LIKE '%shinystash-%'"), [(0,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(24 + 4,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2) + lot 6e-5 (bw 1, b2w2 1) + lot 6e-6 (xy 1, oras 1) + lot 6e-7 (sm 4) + lot 7a (za 4)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47 + 19 + 89,)])   # + lot 7a (za 89)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(24 + 4 + 3,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2) + lot 6e-5 (bw 1, b2w2 1) + lot 6e-6 (xy 1, oras 1) + lot 6e-7 (sm 4) + lot 7a (za 4) + lot 7b (sv, svmask, svdisk 1 each)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47 + 19 + 89 + 35,)])   # + lot 7a (za 89) + lot 7b (sv 20, svmask 11, svdisk 4)
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id IN ('pokeyellow','pokegold','pokecrystal','pokeruby','pokeemerald','pokefirered')"), [(6,)])
 
     def test_values(self):
@@ -1397,7 +1397,7 @@ class Phase6e2RegionMaps(unittest.TestCase):
         # Serebii disagreements are discrepancies (game data wins)
         self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='map_position' AND rule='game-data'"), [(7 + 5 + 8 + 7 + 4 + 4 + 5 + 1,)])   # + 1: Platinum / Serebii (lot 6e-4)
         # unrelated games are untouched
-        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss','bw','b2w2','xy','oras','sm','za')"), [(0,)])   # za: lot 7a
+        self.assertEqual(self.q("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss','bw','b2w2','xy','oras','sm','za','sv','svmask','svdisk')"), [(0,)])   # za: lot 7a ; sv, svmask, svdisk: lot 7b
 
     def test_api(self):
         for g, (nm, npos, nl) in self.EXPECT.items():
@@ -1833,8 +1833,8 @@ class Phase7aZaMaps(unittest.TestCase):
         self.assertIn("z", [r[1] for r in self.q("PRAGMA table_info(map_position)")])
         self.assertTrue({"parent_map_id", "layer_kind", "layer_order", "origin_x", "origin_z", "units_per_px"} <= {r[1] for r in self.q("PRAGMA table_info(game_map)")})
         # older maps keep NULL in the new columns
-        self.assertEqual(self.one("SELECT COUNT(*) FROM game_map WHERE game_id<>'za' AND (layer_kind IS NOT NULL OR units_per_px IS NOT NULL OR parent_map_id IS NOT NULL)"), 0)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id<>'za' AND p.z IS NOT NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM game_map WHERE game_id NOT IN ('za','sv','svmask','svdisk') AND (layer_kind IS NOT NULL OR units_per_px IS NOT NULL OR parent_map_id IS NOT NULL)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id NOT IN ('za','sv','svmask','svdisk') AND p.z IS NOT NULL"), 0)
 
     def test_maps(self):
         rows = self.q("SELECT id, source_id, coord_system, parent_map_id, layer_kind, layer_order FROM game_map WHERE game_id='za' ORDER BY layer_order")
@@ -1884,3 +1884,49 @@ class Phase7aZaMaps(unittest.TestCase):
         self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.11.0")
         rb = json.loads((API / "map" / "rb.json").read_text("utf-8"))   # existing fields unchanged
         self.assertNotIn("layer_kind", rb["maps"][0])
+
+
+class Phase7bSvMaps(unittest.TestCase):
+    """Lot 7b: Scarlet/Violet, The Teal Mask and The Indigo Disk positions derived from the Tera raid dens of RaidCrawler, confirmed by Serebii and (Paldea) sv-live-map."""
+    MAPS = [("serebii-sv-paldea", "sv", "region", 0), ("serebii-svmask-kitakami", "svmask", "dlc", 1), ("serebii-svdisk-terarium", "svdisk", "dlc", 2)]
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def one(self, sql, *a): return self.db.execute(sql, a).fetchone()[0]
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+
+    def test_maps(self):
+        self.assertEqual(self.q("SELECT id, game_id, layer_kind, layer_order FROM game_map WHERE game_id IN ('sv','svmask','svdisk') ORDER BY layer_order"), [tuple(m) for m in self.MAPS])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM game_map WHERE game_id IN ('sv','svmask','svdisk') AND (parent_map_id IS NOT NULL OR coord_system<>'game-units' OR source_id<>'serebii')"), 0)
+        self.assertEqual(self.q("SELECT DISTINCT v.status FROM game_map m JOIN verification v ON v.table_name='game_map' AND v.row_key=json_array(m.id) WHERE m.game_id IN ('sv','svmask','svdisk')"), [("majority",)])
+        self.assertAlmostEqual(self.one("SELECT units_per_px FROM game_map WHERE id='serebii-sv-paldea'"), 5000 / 4096, places=3)
+        self.assertAlmostEqual(self.one("SELECT origin_z FROM game_map WHERE id='serebii-sv-paldea'"), -5500, places=0)
+
+    def test_positions(self):
+        self.assertEqual(self.q("SELECT m.game_id, COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id IN ('sv','svmask','svdisk') GROUP BY 1 ORDER BY 1"),
+                         [("sv", 20), ("svdisk", 4), ("svmask", 11)])
+        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM map_position p JOIN verification v ON v.table_name='map_position' AND v.row_key=json_array(p.map_id, p.location_id, p.area_id) "
+                                "WHERE p.map_id IN ('serebii-sv-paldea','serebii-svmask-kitakami','serebii-svdisk-terarium') GROUP BY 1"), [("majority", 35)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id IN ('sv','svmask','svdisk') AND (p.z IS NULL OR json_extract(p.shape, '$.derived')<>'convex-hull')"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id IN ('sv','svmask','svdisk') AND NOT EXISTS "
+                                  "(SELECT 1 FROM location_game g WHERE g.location_id=p.location_id AND g.game_id=m.game_id)"), 0)
+        self.assertEqual(self.q("SELECT location_id FROM map_position WHERE map_id='serebii-svdisk-terarium' ORDER BY 1"), [("canyon-biome",), ("coastal-biome",), ("polar-biome",), ("savanna-biome",)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id='serebii-sv-paldea' AND location_id IN ('mesagoza','area-zero','cabo-poco')"), 0)   # no den, no guess
+
+    def test_provenance(self):
+        self.assertEqual(self.q("SELECT id, tier FROM source WHERE id IN ('raidcrawler','svlivemap') ORDER BY 1"), [("raidcrawler", 2), ("svlivemap", 2)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name IN ('game_map','map_position') AND status='game-data' AND row_key LIKE '%serebii-sv%'"), 0)
+        self.assertEqual(self.q("SELECT d.source_id, COUNT(*) FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='map_position' AND c.row_key LIKE '%serebii-sv-paldea%' GROUP BY 1 ORDER BY 1"),
+                         [("raidcrawler", 40), ("serebii", 20), ("svlivemap", 20)])
+        self.assertEqual(self.q("SELECT rule, COUNT(*) FROM discrepancy WHERE table_name='map_position' AND row_key LIKE '%serebii-sv%' GROUP BY 1"), [("majority", 3)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM source_document WHERE source_id='raidcrawler' AND revision='6beb6601e95fcd220807eb2bb9b0698dc20d2226'"), 4)   # three den files and Areas.cs
+
+    def test_api(self):
+        m = json.loads((API / "map" / "sv.json").read_text("utf-8"))
+        self.assertEqual([x["id"] for x in m["maps"]], ["serebii-sv-paldea"])
+        self.assertEqual(m["maps"][0]["layer_kind"], "region")
+        loc = next(x for x in m["locations"] if x["location_id"] == "asado-desert")
+        self.assertIn("z", loc["positions"][0])
+        idx = json.loads((API / "map" / "index.json").read_text("utf-8"))
+        got = {g["game_id"]: (g["maps"], g["positions"]) for g in idx["games"] if g["game_id"] in ("sv", "svmask", "svdisk")}
+        self.assertEqual(got, {"sv": (1, 20), "svmask": (1, 11), "svdisk": (1, 4)})
