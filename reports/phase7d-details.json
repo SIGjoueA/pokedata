@@ -1,0 +1,271 @@
+{
+ "counts": {
+  "identical_rows_rf_pk": 190,
+  "positions": 42,
+  "single-source": 42,
+  "skipped": 2
+ },
+ "lot": "7d",
+ "maps": [
+  {
+   "dens": 100,
+   "game_id": "sw",
+   "id": "pkteraraid-sw-wild-area",
+   "image_px": [
+    458,
+    1064
+   ]
+  },
+  {
+   "dens": 90,
+   "game_id": "swisle",
+   "id": "pkteraraid-swisle-isle-of-armor",
+   "image_px": [
+    1183,
+    1183
+   ]
+  },
+  {
+   "dens": 86,
+   "game_id": "swcrown",
+   "id": "pkteraraid-swcrown-crown-tundra",
+   "image_px": [
+    1920,
+    2060
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "dens": 14,
+   "map": "pkteraraid-swcrown-crown-tundra",
+   "why": "14 antres hors de l'image (1920 × 2060) : x jusqu'à 2665",
+   "zone": "Frigid Sea"
+  },
+  {
+   "dens": 2,
+   "map": "pkteraraid-swcrown-crown-tundra",
+   "why": "2 antres hors de l'image (1920 × 2060) : x jusqu'à 2320",
+   "zone": "Three-Point Pass"
+  }
+ ],
+ "unpositioned": {
+  "sw": [
+   "galar-battle-tower",
+   "galar-mine",
+   "galar-mine-no-2",
+   "galar-route-1",
+   "galar-route-10",
+   "galar-route-2",
+   "galar-route-3",
+   "galar-route-4",
+   "galar-route-5",
+   "galar-route-6",
+   "galar-route-7",
+   "galar-route-8",
+   "galar-route-8-steamdrift-way",
+   "galar-route-9",
+   "galar-route-9-circhester-bay",
+   "galar-route-9-outer-spikemuth",
+   "glimwood-tangle",
+   "hulbury",
+   "motostoke",
+   "motostoke-outskirts",
+   "motostoke-stadium",
+   "postwick",
+   "slumbering-weald",
+   "tower-summit",
+   "turffield",
+   "wedgehurst-station",
+   "wild-area-station"
+  ],
+  "swcrown": [
+   "freezington",
+   "frigid-sea",
+   "galar-iceberg-ruins",
+   "galar-iron-ruins",
+   "galar-rock-peak-ruins",
+   "lakeside-cave",
+   "max-lair",
+   "roaring-sea-caves",
+   "rolling-fields",
+   "split-decision-ruins",
+   "three-point-pass",
+   "tunnel-to-the-top"
+  ],
+  "swisle": [
+   "master-dojo",
+   "warm-up-tunnel"
+  ]
+ },
+ "zones": {
+  "Couronneige (Crown Tundra): Ballimere Lake": {
+   "dens": 17,
+   "location_id": "ballimere-lake"
+  },
+  "Couronneige (Crown Tundra): Crown Shrine": {
+   "dens": 1,
+   "location_id": "crown-shrine"
+  },
+  "Couronneige (Crown Tundra): Dyna Tree Hill": {
+   "dens": 1,
+   "location_id": "dyna-tree-hill"
+  },
+  "Couronneige (Crown Tundra): Frostpoint Field": {
+   "dens": 5,
+   "location_id": "frostpoint-field"
+  },
+  "Couronneige (Crown Tundra): Giant’s Bed": {
+   "dens": 21,
+   "location_id": "giants-bed"
+  },
+  "Couronneige (Crown Tundra): Giant’s Foot": {
+   "dens": 5,
+   "location_id": "giants-foot"
+  },
+  "Couronneige (Crown Tundra): Old Cemetery": {
+   "dens": 2,
+   "location_id": "old-cemetery"
+  },
+  "Couronneige (Crown Tundra): Path to the Peak": {
+   "dens": 3,
+   "location_id": "path-to-the-peak"
+  },
+  "Couronneige (Crown Tundra): Slippery Slope": {
+   "dens": 6,
+   "location_id": "slippery-slope"
+  },
+  "Couronneige (Crown Tundra): Snowslide Slope": {
+   "dens": 9,
+   "location_id": "snowslide-slope"
+  },
+  "Zone Sauvage (Wild Area): Axew's Eye": {
+   "dens": 1,
+   "location_id": "axews-eye"
+  },
+  "Zone Sauvage (Wild Area): Bridge Field": {
+   "dens": 9,
+   "location_id": "bridge-field"
+  },
+  "Zone Sauvage (Wild Area): Dappled Grove": {
+   "dens": 5,
+   "location_id": "dappled-grove"
+  },
+  "Zone Sauvage (Wild Area): Dusty Bowl": {
+   "dens": 9,
+   "location_id": "dusty-bowl"
+  },
+  "Zone Sauvage (Wild Area): East Lake Axewell": {
+   "dens": 5,
+   "location_id": "east-lake-axewell"
+  },
+  "Zone Sauvage (Wild Area): Giant's Cap": {
+   "dens": 5,
+   "location_id": "giants-cap"
+  },
+  "Zone Sauvage (Wild Area): Giant's Mirror": {
+   "dens": 5,
+   "location_id": "giants-mirror"
+  },
+  "Zone Sauvage (Wild Area): Giant's Seat": {
+   "dens": 5,
+   "location_id": "giants-seat"
+  },
+  "Zone Sauvage (Wild Area): Hammerlocke Hills": {
+   "dens": 7,
+   "location_id": "hammerlocke-hills"
+  },
+  "Zone Sauvage (Wild Area): Lake of Outrage": {
+   "dens": 4,
+   "location_id": "lake-of-outrage"
+  },
+  "Zone Sauvage (Wild Area): Motostoke Riverbank": {
+   "dens": 4,
+   "location_id": "motostoke-riverbank"
+  },
+  "Zone Sauvage (Wild Area): North Lake Miloch": {
+   "dens": 6,
+   "location_id": "north-lake-miloch"
+  },
+  "Zone Sauvage (Wild Area): Rolling Fields": {
+   "dens": 9,
+   "location_id": "rolling-fields"
+  },
+  "Zone Sauvage (Wild Area): South Lake Miloch": {
+   "dens": 5,
+   "location_id": "south-lake-miloch"
+  },
+  "Zone Sauvage (Wild Area): Stony Wilderness": {
+   "dens": 12,
+   "location_id": "stony-wilderness"
+  },
+  "Zone Sauvage (Wild Area): Watchtower Ruins": {
+   "dens": 3,
+   "location_id": "watchtower-ruins"
+  },
+  "Zone Sauvage (Wild Area): West Lake Axewell": {
+   "dens": 6,
+   "location_id": "west-lake-axewell"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Brawlers’ Cave": {
+   "dens": 1,
+   "location_id": "brawlers-cave"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Challenge Beach": {
+   "dens": 8,
+   "location_id": "challenge-beach"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Challenge Road": {
+   "dens": 4,
+   "location_id": "challenge-road"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Courageous Cavern": {
+   "dens": 6,
+   "location_id": "courageous-cavern"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Fields of Honor": {
+   "dens": 10,
+   "location_id": "fields-of-honor"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Forest of Focus": {
+   "dens": 6,
+   "location_id": "forest-of-focus"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Honeycalm Island": {
+   "dens": 6,
+   "location_id": "honeycalm-island"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Honeycalm Sea": {
+   "dens": 5,
+   "location_id": "honeycalm-sea"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Insular Sea": {
+   "dens": 5,
+   "location_id": "insular-sea"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Loop Lagoon": {
+   "dens": 4,
+   "location_id": "loop-lagoon"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Potbottom Desert": {
+   "dens": 3,
+   "location_id": "potbottom-desert"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Soothing Wetlands": {
+   "dens": 9,
+   "location_id": "soothing-wetlands"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Stepping-Stone Sea": {
+   "dens": 9,
+   "location_id": "stepping-stone-sea"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Training Lowlands": {
+   "dens": 7,
+   "location_id": "training-lowlands"
+  },
+  "Île Solitaire de l'Armure (Isle of Armor): Workout Sea": {
+   "dens": 7,
+   "location_id": "workout-sea"
+  }
+ }
+}

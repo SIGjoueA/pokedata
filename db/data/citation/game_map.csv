@@ -45,3 +45,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 738023,game_map,"[""serebii-sv-paldea""]",*,7876,"{""fit_x"":[1.0,0.0],""fit_z"":[1.0,5500.0],""grid_px"":4096,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/paldea/""}",1
 738024,game_map,"[""serebii-svdisk-terarium""]",*,7880,"{""fit_x"":[1.0,-0.0],""fit_z"":[1.0,2000.0],""grid_px"":4096,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/terarium/""}",1
 738025,game_map,"[""serebii-svmask-kitakami""]",*,7878,"{""fit_x"":[1.0,0.1],""fit_z"":[1.0,2000.1],""grid_px"":4096,""independent"":false,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/kitakami/""}",1
+738217,game_map,"[""pkteraraid-sw-wild-area""]",*,7886,"{""dens"":100,""image_px"":[458,1064],""map"":""wild_area.png""}",1
+738218,game_map,"[""pkteraraid-sw-wild-area""]",*,7887,"{""dens"":100,""identical_values"":true,""independent"":false}",1
+738219,game_map,"[""pkteraraid-swcrown-crown-tundra""]",*,7886,"{""dens"":86,""image_px"":[1920,2060],""map"":""crown_tundra.png""}",1
+738220,game_map,"[""pkteraraid-swisle-isle-of-armor""]",*,7886,"{""dens"":90,""image_px"":[1183,1183],""map"":""isle_of_armor.png""}",1
+738221,game_map,"[""pkteraraid-swisle-isle-of-armor""]",*,7887,"{""dens"":90,""identical_values"":true,""independent"":false}",1

@@ -1,4 +1,7 @@
 table_name,row_key,column_name,status,value_sha256,sources_fingerprint,verified_at,update_id
+game_map,"[""pkteraraid-sw-wild-area""]",*,single-source,a9485fd276b2541df7887030a89506876b12b79514f51023f3e499fb4a3a6b0e,f813372e5879f6b4eae8edb66aef0ec342bec56e4213487a8eca51409cd44457,2026-12-11T19:10:21Z,47
+game_map,"[""pkteraraid-swcrown-crown-tundra""]",*,single-source,1f19bde2e3f3399336d9c47d8b57148404f1004ce5f86199bdfe05d010074ea8,22f509ae65ec55d9493ed7d75eb7e80c79b0d9c6b98835d55664a341b2d32f90,2026-12-11T19:10:21Z,47
+game_map,"[""pkteraraid-swisle-isle-of-armor""]",*,single-source,01fa60391e4977aee612cd43d61a97528a59c5a78177e2fe4c7801f0a30cd0aa,3be5b2b7faa399a41f5d61fea5ecd735f31796b26031e38dfdda4332a7151f92,2026-12-11T19:10:21Z,47
 game_map,"[""pokecrystal-c-johto-town-map""]",*,game-data,570b20df03d116f7dde32214f19a069ea0ff5138f975864bc3f444ed5ed3a8c4,89cbed86c21193dc55c7de3bad00665cb42f527226de238b917261ecc56fa935,2026-12-08T21:46:20Z,33
 game_map,"[""pokecrystal-c-kanto-town-map""]",*,game-data,80ea8400138db641403369a4b6408b37a65ce5eebcc8b87117a99ecb1a8d3092,89cbed86c21193dc55c7de3bad00665cb42f527226de238b917261ecc56fa935,2026-12-08T21:46:20Z,33
 game_map,"[""pokeemerald-e-hoenn-region-map""]",*,game-data,4051cacabc64c067f7d6d8245bd0f88265865c1f4f92b1b8648f323515095ff0,accda6e587025bca63c513597d86e7aca82feb1eedf44e5342094f666f619927,2026-12-08T21:46:20Z,33
