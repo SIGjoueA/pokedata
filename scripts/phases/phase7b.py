@@ -12,6 +12,13 @@
 # Seuls les lieux ayant des antres de raid sont placés ; les autres sont notés sans position (aucune supposition).
 import json, re, math, collections, unicodedata
 
+# Règle d'indépendance (lot 7c, §56) : deux sources ne font une majorité que si ce sont deux extractions distinctes. Les marqueurs d'antres de Serebii
+# sont ceux de RaidCrawler décalés d'une constante (résidus ≤ 0,001 u) : une transcription. sv-live-map est une autre extraction (écarts d'environ
+# 1,5 u par antre) : seule Paldea a deux extractions. Septentria et Terarium restent `single-source` (sans écart : rien ne diverge).
+INDEP7B = {"paldea": True, "kitakami": False, "terarium": False}
+INDEP_NOTE7B = ("règle d'indépendance (§56) : Serebii recopie l'extraction de RaidCrawler (mêmes antres), son accord ne fait pas une majorité ; "
+                "seule une seconde extraction (sv-live-map, à Paldea) le peut")
+
 P7B = {"lot": "7b", "games": ["sv", "svmask", "svdisk"], "maps": [], "fit": {}, "zones": {}, "skipped": [], "unpositioned": {}, "counts": collections.Counter()}
 TOL_POINT, MIN_SHARE, TOL_CENTRE = 0.5, 0.8, 5.0
 TOL_LM = 3.0   # sv-live-map anchors each den about 1.5 u away from RaidCrawler (median 1.49 u, 297 of 300 dens within 2 u): a separate extraction, not a copy
@@ -103,12 +110,15 @@ for key, mid, gid, kind, order, rcf, aname, mmname, sbf, scale, label in _MAPS7:
             f"(x = X, y = Z, z = Y = altitude) : centres et enveloppes dérivés des antres de raid Téra de RaidCrawler (commit {_RCC[:8]}), noms des zones de raid de RaidCrawler, "
             f"confirmés par les marqueurs d'antres de Serebii après ajustement affine (résidu médian {fit['residual_game_units']['median']} u)"
             + (f" et par les antres de sv-live-map (commit {_LMC[:8]}, même numéro de zone)" if key == "paldea" else "")
-            + ". Extractions tierces non indépendantes (mêmes données du jeu), pas des données de jeu. Aucune image copiée.")
+            + ". Extractions tierces, pas des données de jeu. Aucune image copiée. " + INDEP_NOTE7B[0].upper() + INDEP_NOTE7B[1:]
+            + (" : deux extractions, majority." if INDEP7B[key] else " : une seule extraction ici, single-source."))
     row = [mid, gid, "serebii", SB["url"], 4096, 4096, "game-units", SB["retrieved_at"], note, None, kind, order, round(ox, 3), round(oz, 3), round(upp, 6)]
     out["game_map"][1].append(row)
     obs = [("raidcrawler", rcdoc, {"map": label, "dens": len(dens), "file": rcf.split("-", 1)[1]}, True),
            ("serebii", sbdoc, {"url": SB["url"], "leaflet": "CRS.Simple", "grid_px": 4096, "fit_x": fit["x"], "fit_z": fit["z"]}, True)]
-    p4_record("game_map", row_key(mid), row, "majority", obs)
+    obs[1][2]["independent"] = False
+    if key == "paldea": obs.append(("svlivemap", _lmdoc, {"dens": len(_LM), "independent": True, "fit": fit["svlivemap"]["distance_game_units"]}, True))
+    p4_record("game_map", row_key(mid), row, "majority" if INDEP7B[key] else "single-source", obs)
     P7B["maps"].append({"id": mid, "game_id": gid, "layer_kind": kind, "layer_order": order, "origin": [round(ox, 3), round(oz, 3)], "units_per_px": round(upp, 6)})
     zones = collections.defaultdict(list)
     for d in dens:
@@ -135,7 +145,7 @@ for key, mid, gid, kind, order, rcf, aname, mmname, sbf, scale, label in _MAPS7:
         dc = math.hypot(sum((m[0] - bx) / ax for m in mt) / len(mt) - cx, sum((m[2] - bz) / az for m in mt) / len(mt) - cz) if mt else None
         ok_sb = share >= MIN_SHARE and dc is not None and dc <= TOL_CENTRE
         obs.append(("serebii", sbdoc, {"markers_matched": len(mt), "dens": len(pts), "share": round(share, 3), "centre_diff": None if dc is None else round(dc, 3),
-                                       "tolerance": {"point": TOL_POINT, "min_share": MIN_SHARE, "centre": TOL_CENTRE}, "confirms": "positions only (no area name on Serebii)"}, ok_sb))
+                                       "tolerance": {"point": TOL_POINT, "min_share": MIN_SHARE, "centre": TOL_CENTRE}, "confirms": "positions only (no area name on Serebii)", "independent": False}, ok_sb))
         why = [] if ok_sb else [f"Serebii : {len(mt)} marqueurs sur {len(pts)} antres à moins de {TOL_POINT} u, écart du centre {None if dc is None else round(dc, 2)} u"]
         zinfo = {"map": mid, "location_id": lid, "areas": areas, "dens": len(pts), "serebii_matched": len(mt), "share": round(share, 3), "centre_diff": None if dc is None else round(dc, 3)}
         if key == "paldea":
@@ -144,15 +154,16 @@ for key, mid, gid, kind, order, rcf, aname, mmname, sbf, scale, label in _MAPS7:
             obs.append(("svlivemap", _lmdoc, {"dens_same_position_and_area": lm_ok, "dens": len(pts), "share": round(lshare, 3), "tolerance": TOL_LM}, ok_lm))
             zinfo["svlivemap_same_area"] = lm_ok
             if not ok_lm: why.append(f"sv-live-map : {lm_ok} antres sur {len(pts)} à moins de {TOL_LM} u avec le même numéro de zone")
-        status = "majority" if not why else "single-source"
+        status = "majority" if not why and INDEP7B[key] else "single-source"
+        zinfo["confirmed"] = not why
         zinfo["status"] = status; P7B["zones"][f"{label}: {zn}"] = zinfo
         _odd = [f"{p[0]} (sv-live-map {lmm[p[0]][2]} à {round(lmm[p[0]][3], 1)} u" + ("" if lmm[p[0]][1] else ", autre zone") + ")" for p in pts if key == "paldea" and not (lmm[p[0]][0] and lmm[p[0]][1])]
         if _odd: zinfo["svlivemap_unmatched"] = _odd
         if status == "majority" and _odd:   # den-level disagreements are logged; the zone stands by majority
             p4_record("map_position", row_key(mid, lid, _ar7[lid][0]), prow, "majority", obs, rule="majority",
                       note=f"antres RaidCrawler sans équivalent sv-live-map à moins de {TOL_LM} u dans la même zone : " + ", ".join(_odd) + " ; zone retenue (Serebii et la majorité des antres concordent)")
-        elif status == "majority":
-            p4_record("map_position", row_key(mid, lid, _ar7[lid][0]), prow, "majority", obs)
+        elif not why:   # confirmed: majority with two extractions, single-source when Serebii only copies RaidCrawler
+            p4_record("map_position", row_key(mid, lid, _ar7[lid][0]), prow, status, obs)
         else:
             p4_record("map_position", row_key(mid, lid, _ar7[lid][0]), prow, "single-source", obs, note=" ; ".join(why) + " : une seule source", rule="open")
         P7B["counts"][status] += 1; P7B["counts"]["positions"] += 1
@@ -161,6 +172,7 @@ for key, mid, gid, *_ in _MAPS7:
     P7B["unpositioned"][gid] = sorted(_lg7[gid] - placed)
     P7B["counts"][f"placed_{gid}"] = len(placed); P7B["counts"][f"locations_{gid}"] = len(_lg7[gid])
 P7B["counts"]["skipped"] = len(P7B["skipped"]); P7B["counts"] = dict(P7B["counts"])
+P7B["independence_rule"] = INDEP_NOTE7B
 P7B["sensitivity_centre_tolerance"] = {str(t_): sum(1 for v in P7B["zones"].values() if v["share"] >= MIN_SHARE and v["centre_diff"] is not None and v["centre_diff"] <= t_
                                                      and v.get("svlivemap_same_area", v["dens"]) >= MIN_SHARE * v["dens"]) for t_ in (1.0, 2.0, 5.0, 10.0)}
 _pgm7 = {r["id"] for r in read_csv("game_map")}; _pmp7 = {(r["map_id"], r["location_id"], r["area_id"]) for r in read_csv("map_position")}

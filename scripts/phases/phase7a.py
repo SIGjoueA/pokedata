@@ -5,12 +5,20 @@
 #     (source/main.cpp, MapTransform) ;
 #   - Serebii Pokéarth Lumiose City (Leaflet) : marqueurs « Pokéball » en coordonnées de la carte de 4 096 px de Serebii.
 # Méthode : ajustement affine par axe Serebii = a · Shiny-Stash + b (moindres carrés itérés sur les plus proches voisins, départ = transformation de main.cpp).
+# (Depuis le lot 7c, règle d'indépendance ci-dessous : « majority » se lit « confirmée par Serebii », publiée `single-source`.)
 # Un point est confirmé si un marqueur Serebii est à moins de TOL_POINT unités du jeu après ajustement ; une zone est `majority` si au moins MIN_SHARE de
 # ses points sont confirmés et si le centre des marqueurs confirmés (ramenés en unités du jeu) est à moins de TOL_CENTRE du centre Shiny-Stash ;
 # sinon `single-source` avec un écart `open`. Les Labos et les Égouts n'ont pas de carte Serebii : `single-source` et écart `open`.
 # Publié : des valeurs dérivées seulement (centre moyen arrondi à 0,1, altitude moyenne, enveloppe convexe arrondie marquée {"derived": "convex-hull"}) ;
 # aucun fichier source n'est copié. Une zone sans lieu de la base au même nom (anglais ou français, normalisé) est ignorée et notée ; le DLC est hors champ.
 import json, re, math, collections, unicodedata
+
+# Règle d'indépendance (lot 7c, §56) : deux sources ne font une majorité que si ce sont deux extractions distinctes. Les marqueurs de Serebii sont les
+# points de Shiny-Stash transformés (mêmes valeurs, résidu médian 0,003 u) : une transcription de la même extraction. Leur accord confirme la recopie,
+# pas l'extraction : la ligne reste `single-source` (sans écart, puisque rien ne diverge) ; un désaccord reste un écart `open`.
+SEREBII_INDEPENDENT = False
+INDEP_NOTE = ("règle d'indépendance (§56) : Serebii recopie l'extraction de Shiny-Stash-Live-Map (mêmes points), son accord ne fait pas une majorité : "
+              "une seule extraction (single-source)")
 
 P7A = {"lot": "7a", "game": "za", "maps": [], "fit": {}, "zones": {}, "skipped": [], "unpositioned": [], "counts": collections.Counter()}
 TOL_POINT, MIN_SHARE, TOL_CENTRE = 0.5, 0.8, 5.0   # centre: 5 u = 0.5 % of the width of Lumiose (~980 u), 2.5 px on Serebii's 512 px picture
@@ -85,7 +93,7 @@ for ti, mid, kind, order, parent, url, src, label in _MAPS:
         w = h = 4096; ox, oz, upp = -bx / ax, -bz / az, 1 / ax
         note = (f"Lumiose City de Légendes Z-A, repère de la carte Leaflet de Serebii (grille de 4 096 px, affichée au 1/8). Positions en unités du jeu (x = X, y = Z, z = Y = altitude) : "
                 f"centres et enveloppes dérivés des points de spawn de Shiny-Stash-Live-Map (commit {_SSC[:8]}, jeu 1.0.0 à 2.0.2), confirmés par les marqueurs de Serebii après "
-                f"ajustement affine (px = {ax:.4f}·x + {bx:.2f} ; résidu médian {P7A['fit']['residual_game_units']['median']} u). Extractions tierces, pas des données de jeu. Aucune image copiée.")
+                f"ajustement affine (px = {ax:.4f}·x + {bx:.2f} ; résidu médian {P7A['fit']['residual_game_units']['median']} u). Extractions tierces, pas des données de jeu. Aucune image copiée. " + INDEP_NOTE[0].upper() + INDEP_NOTE[1:] + ".")
     else:
         t = _TR[ti - 1]; kx = t[6] * t[2] / t[4]; kz = t[7] * t[3] / t[5]
         w, h = int(t[0]), int(t[1]); ox = -t[8] - (t[0] / 2) / kx; oz = -t[9] - (t[1] / 2) / kz; upp = 1 / kx
@@ -98,7 +106,7 @@ for ti, mid, kind, order, parent, url, src, label in _MAPS:
     gm_rows.append(row)
     obs = [("shinystash", _ssmain, {"map": label, "transform": t if ti > 1 else _TR[0], "file": f"t{ti}_point_spawners.txt"}, True)]
     if ti == 1: obs.append(("serebii", _sbdoc, {"url": _SB["url"], "leaflet": "CRS.Simple", "grid_px": 4096, "fit_x": P7A["fit"]["x"], "fit_z": P7A["fit"]["z"]}, True))
-    p4_record("game_map", row_key(mid), row, "majority" if ti == 1 else "single-source", obs)
+    p4_record("game_map", row_key(mid), row, "majority" if ti == 1 and SEREBII_INDEPENDENT else "single-source", obs)
     P7A["maps"].append({"id": mid, "layer_kind": kind, "layer_order": order, "parent": parent, "origin": [round(ox, 3), round(oz, 3)], "units_per_px": round(upp, 6)})
 
 # --- zones -> positions
@@ -133,7 +141,7 @@ for ti, mid, kind, order, parent, url, src, label in _MAPS:
         row = [mid, lid, _ar[lid][0], _r1(cx), _r1(cz), json.dumps(shape, separators=(",", ":")) if shape else None, _r1(cy)]
         mp_rows.append(row)
         obs = [("shinystash", _ssdoc[ti], {"zone": zn, "points": len(pts), "centre": [_r1(cx), _r1(cz)], "altitude": _r1(cy), "derived": "mean of spawner points; convex hull"}, True)]
-        status, note_d = "single-source", "carte sans équivalent chez Serebii : une seule source (Shiny-Stash-Live-Map)"
+        status, note_d, confirmed = "single-source", "carte sans équivalent chez Serebii : une seule source (Shiny-Stash-Live-Map)", False
         if ti == 1:
             mt = [_match[id(p)] for p in pts if _match[id(p)] is not None]
             share = len(mt) / len(pts)
@@ -144,14 +152,14 @@ for ti, mid, kind, order, parent, url, src, label in _MAPS:
                 dc = None
             ok = share >= MIN_SHARE and dc is not None and dc <= TOL_CENTRE
             obs.append(("serebii", _sbdoc, {"markers_matched": len(mt), "points": len(pts), "share": round(share, 3), "centre_diff": None if dc is None else round(dc, 3),
-                                            "tolerance": {"point": TOL_POINT, "min_share": MIN_SHARE, "centre": TOL_CENTRE}}, ok))
-            if ok: status = "majority"
+                                            "tolerance": {"point": TOL_POINT, "min_share": MIN_SHARE, "centre": TOL_CENTRE}, "independent": SEREBII_INDEPENDENT}, ok))
+            if ok: confirmed = True; status = "majority" if SEREBII_INDEPENDENT else "single-source"
             else: note_d = f"Serebii ne confirme pas la zone ({len(mt)} marqueurs sur {len(pts)} points à moins de {TOL_POINT} u, écart du centre {None if dc is None else round(dc, 2)} u) : une seule source"
-            P7A["zones"][zn] = {"location_id": lid, "points": len(pts), "matched": len(mt), "share": round(share, 3), "centre_diff": None if dc is None else round(dc, 3), "status": status}
+            P7A["zones"][zn] = {"location_id": lid, "points": len(pts), "matched": len(mt), "share": round(share, 3), "centre_diff": None if dc is None else round(dc, 3), "status": status, "serebii_confirms": ok}
         else:
             P7A["zones"][f"{label}: {zn}"] = {"location_id": lid, "points": len(pts), "status": status}
-        if status == "majority":
-            p4_record("map_position", row_key(mid, lid, _ar[lid][0]), row, "majority", obs)
+        if confirmed:   # Serebii agrees: majority only if it were an independent extraction
+            p4_record("map_position", row_key(mid, lid, _ar[lid][0]), row, status, obs)
         else:
             p4_record("map_position", row_key(mid, lid, _ar[lid][0]), row, "single-source", obs, note=note_d, rule="open")
         P7A["counts"][status] += 1; P7A["counts"]["positions"] += 1
@@ -159,6 +167,7 @@ _placed = {r[1] for r in mp_rows if r[0].startswith(("serebii-za-", "shinystash-
 P7A["unpositioned"] = sorted(_za - _placed)
 P7A["counts"]["locations_placed"] = len(_placed); P7A["counts"]["za_locations"] = len(_za); P7A["counts"]["skipped"] = len(P7A["skipped"])
 P7A["counts"] = dict(P7A["counts"])
+P7A["independence_rule"] = INDEP_NOTE; P7A["counts"]["serebii_confirms"] = sum(1 for v in P7A["zones"].values() if v.get("serebii_confirms"))
 P7A["sensitivity_centre_tolerance"] = {str(t_): sum(1 for v in P7A["zones"].values() if "share" in v and v["share"] >= MIN_SHARE and v["centre_diff"] is not None and v["centre_diff"] <= t_) for t_ in (1.0, 2.0, 5.0, 10.0)}
 # per-row update_log items for new rows only (a rebuild does not log again)
 _pgm = {r["id"] for r in read_csv("game_map")}; _pmp = {(r["map_id"], r["location_id"], r["area_id"]) for r in read_csv("map_position")}
