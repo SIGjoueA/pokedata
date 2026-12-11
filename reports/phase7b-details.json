@@ -1,0 +1,686 @@
+{
+ "counts": {
+  "locations_sv": 36,
+  "locations_svdisk": 30,
+  "locations_svmask": 18,
+  "majority": 35,
+  "placed_sv": 20,
+  "placed_svdisk": 4,
+  "placed_svmask": 11,
+  "positions": 35,
+  "skipped": 0
+ },
+ "fit": {
+  "serebii-sv-paldea": {
+   "dens_within_tol": 300,
+   "raidcrawler_dens": 300,
+   "residual_game_units": {
+    "max": 0.001,
+    "median": 0.0001,
+    "p90": 0.0005
+   },
+   "serebii_altitude": "constante (127) : non comparée",
+   "serebii_raid_markers": 300,
+   "start_from_tool_transform": [
+    1.0,
+    0.0,
+    1.0,
+    5500.0
+   ],
+   "svlivemap": {
+    "dens": 300,
+    "distance_game_units": {
+     "max": 251.3,
+     "median": 1.485,
+     "p90": 1.551
+    },
+    "same_position": 297,
+    "same_position_and_area": 296,
+    "tolerance": 3.0,
+    "unmatched_dens": [
+     "15-1-2",
+     "22-1-6",
+     "9-1-1",
+     "9-1-11"
+    ]
+   },
+   "tolerances": {
+    "centre": 5.0,
+    "min_share": 0.8,
+    "point": 0.5
+   },
+   "x": [
+    1.0,
+    0.0
+   ],
+   "z": [
+    1.0,
+    5500.0
+   ]
+  },
+  "serebii-svdisk-terarium": {
+   "dens_within_tol": 240,
+   "raidcrawler_dens": 240,
+   "residual_game_units": {
+    "max": 0.001,
+    "median": 0.0001,
+    "p90": 0.0004
+   },
+   "serebii_altitude": {
+    "max": 0.0,
+    "median": 0.0
+   },
+   "serebii_raid_markers": 240,
+   "start_from_tool_transform": [
+    1.0,
+    0.0,
+    1.0,
+    2000.0
+   ],
+   "tolerances": {
+    "centre": 5.0,
+    "min_share": 0.8,
+    "point": 0.5
+   },
+   "x": [
+    1.0,
+    -0.0
+   ],
+   "z": [
+    1.0,
+    2000.0
+   ]
+  },
+  "serebii-svmask-kitakami": {
+   "dens_within_tol": 401,
+   "raidcrawler_dens": 401,
+   "residual_game_units": {
+    "max": 0.001,
+    "median": 0.0001,
+    "p90": 0.0004
+   },
+   "serebii_altitude": "constante (127) : non comparée",
+   "serebii_raid_markers": 401,
+   "start_from_tool_transform": [
+    1.0,
+    0.0,
+    1.0,
+    2000.0
+   ],
+   "tolerances": {
+    "centre": 5.0,
+    "min_share": 0.8,
+    "point": 0.5
+   },
+   "x": [
+    1.0,
+    0.1
+   ],
+   "z": [
+    1.0,
+    2000.1
+   ]
+  }
+ },
+ "games": [
+  "sv",
+  "svmask",
+  "svdisk"
+ ],
+ "lot": "7b",
+ "maps": [
+  {
+   "game_id": "sv",
+   "id": "serebii-sv-paldea",
+   "layer_kind": "region",
+   "layer_order": 0,
+   "origin": [
+    -0.0,
+    -5500.0
+   ],
+   "units_per_px": 1.220703
+  },
+  {
+   "game_id": "svmask",
+   "id": "serebii-svmask-kitakami",
+   "layer_kind": "dlc",
+   "layer_order": 1,
+   "origin": [
+    -0.1,
+    -2000.1
+   ],
+   "units_per_px": 0.488281
+  },
+  {
+   "game_id": "svdisk",
+   "id": "serebii-svdisk-terarium",
+   "layer_kind": "dlc",
+   "layer_order": 2,
+   "origin": [
+    0.0,
+    -2000.0
+   ],
+   "units_per_px": 0.488281
+  }
+ ],
+ "sensitivity_centre_tolerance": {
+  "1.0": 35,
+  "10.0": 35,
+  "2.0": 35,
+  "5.0": 35
+ },
+ "skipped": [],
+ "unpositioned": {
+  "sv": [
+   "alfornada-cavern",
+   "area-zero",
+   "cabo-poco",
+   "east-paldean-sea",
+   "inlet-grotto",
+   "mesagoza",
+   "montenevera",
+   "naranja-academy",
+   "north-paldean-sea",
+   "paldea-great-crater-of-paldea",
+   "poco-path",
+   "pokemon-league",
+   "socarrat-trail",
+   "south-paldean-sea",
+   "uva-academy",
+   "west-paldean-sea"
+  ],
+  "svdisk": [
+   "alfornada-cavern",
+   "area-zero",
+   "area-zero-underdepths",
+   "asado-desert",
+   "casseroya-lake",
+   "central-plaza",
+   "chargestone-cavern",
+   "coastal-plaza",
+   "dalizapa-passage",
+   "glaseado-mountain",
+   "great-crater-of-paldea",
+   "loyalty-plaza",
+   "north-paldean-sea",
+   "paldea-east-province-area-one",
+   "paldea-east-province-area-three",
+   "paldea-north-province-area-two",
+   "paldea-south-province-area-five",
+   "paldea-south-province-area-four",
+   "paldea-south-province-area-one",
+   "paldea-west-province-area-one",
+   "pokemon-league",
+   "polar-plaza",
+   "savanna-plaza",
+   "socarrat-trail",
+   "tagtree-thicket",
+   "torchlit-labyrinth"
+  ],
+  "svmask": [
+   "chilling-waterhead",
+   "dreaded-den",
+   "kitakami-hall",
+   "kitakami-wilds",
+   "loyalty-plaza",
+   "mossui-town",
+   "onis-maw"
+  ]
+ },
+ "zones": {
+  "Paldea: Asado Desert": {
+   "areas": [
+    10
+   ],
+   "centre_diff": 0.0,
+   "dens": 10,
+   "location_id": "asado-desert",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 10,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 10
+  },
+  "Paldea: Casseroya Lake": {
+   "areas": [
+    18
+   ],
+   "centre_diff": 0.0,
+   "dens": 15,
+   "location_id": "casseroya-lake",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 15,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 15
+  },
+  "Paldea: Dalizapa Passage": {
+   "areas": [
+    17
+   ],
+   "centre_diff": 0.0,
+   "dens": 12,
+   "location_id": "dalizapa-passage",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 12,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 12
+  },
+  "Paldea: East Province (Area 1)": {
+   "areas": [
+    15
+   ],
+   "centre_diff": 0.0,
+   "dens": 21,
+   "location_id": "paldea-east-province-area-one",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 21,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 20,
+   "svlivemap_unmatched": [
+    "15-1-2 (sv-live-map 15-1 à 151.0 u)"
+   ]
+  },
+  "Paldea: East Province (Area 2)": {
+   "areas": [
+    16
+   ],
+   "centre_diff": 0.0,
+   "dens": 10,
+   "location_id": "paldea-east-province-area-two",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 10,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 10
+  },
+  "Paldea: East Province (Area 3)": {
+   "areas": [
+    14
+   ],
+   "centre_diff": 0.0,
+   "dens": 15,
+   "location_id": "paldea-east-province-area-three",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 15,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 15
+  },
+  "Paldea: Glaseado Mountain": {
+   "areas": [
+    19
+   ],
+   "centre_diff": 0.0,
+   "dens": 22,
+   "location_id": "glaseado-mountain",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 22,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 22
+  },
+  "Paldea: North Province (Area 1)": {
+   "areas": [
+    21
+   ],
+   "centre_diff": 0.0,
+   "dens": 13,
+   "location_id": "paldea-north-province-area-one",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 13,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 13
+  },
+  "Paldea: North Province (Area 2)": {
+   "areas": [
+    22
+   ],
+   "centre_diff": 0.0,
+   "dens": 22,
+   "location_id": "paldea-north-province-area-two",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 22,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 21,
+   "svlivemap_unmatched": [
+    "22-1-6 (sv-live-map 22-5 à 62.9 u)"
+   ]
+  },
+  "Paldea: North Province (Area 3)": {
+   "areas": [
+    20
+   ],
+   "centre_diff": 0.0,
+   "dens": 7,
+   "location_id": "paldea-north-province-area-three",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 7,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 7
+  },
+  "Paldea: South Province (Area 1)": {
+   "areas": [
+    1
+   ],
+   "centre_diff": 0.0,
+   "dens": 11,
+   "location_id": "paldea-south-province-area-one",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 11,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 11
+  },
+  "Paldea: South Province (Area 2)": {
+   "areas": [
+    4
+   ],
+   "centre_diff": 0.0,
+   "dens": 12,
+   "location_id": "paldea-south-province-area-two",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 12,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 12
+  },
+  "Paldea: South Province (Area 3)": {
+   "areas": [
+    8
+   ],
+   "centre_diff": 0.0,
+   "dens": 20,
+   "location_id": "paldea-south-province-area-three",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 20,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 20
+  },
+  "Paldea: South Province (Area 4)": {
+   "areas": [
+    5
+   ],
+   "centre_diff": 0.0,
+   "dens": 21,
+   "location_id": "paldea-south-province-area-four",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 21,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 21
+  },
+  "Paldea: South Province (Area 5)": {
+   "areas": [
+    7
+   ],
+   "centre_diff": 0.0,
+   "dens": 13,
+   "location_id": "paldea-south-province-area-five",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 13,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 13
+  },
+  "Paldea: South Province (Area 6)": {
+   "areas": [
+    6
+   ],
+   "centre_diff": 0.0,
+   "dens": 11,
+   "location_id": "paldea-south-province-area-six",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 11,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 11
+  },
+  "Paldea: Tagtree Thicket": {
+   "areas": [
+    13
+   ],
+   "centre_diff": 0.0,
+   "dens": 5,
+   "location_id": "tagtree-thicket",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 5,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 5
+  },
+  "Paldea: West Province (Area 1)": {
+   "areas": [
+    9
+   ],
+   "centre_diff": 0.0,
+   "dens": 32,
+   "location_id": "paldea-west-province-area-one",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 32,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 30,
+   "svlivemap_unmatched": [
+    "9-1-1 (sv-live-map 15-2_ à 1.5 u, autre zone)",
+    "9-1-11 (sv-live-map 9-6 à 251.3 u)"
+   ]
+  },
+  "Paldea: West Province (Area 2)": {
+   "areas": [
+    11
+   ],
+   "centre_diff": 0.0,
+   "dens": 11,
+   "location_id": "paldea-west-province-area-two",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 11,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 11
+  },
+  "Paldea: West Province (Area 3)": {
+   "areas": [
+    12
+   ],
+   "centre_diff": 0.0,
+   "dens": 17,
+   "location_id": "paldea-west-province-area-three",
+   "map": "serebii-sv-paldea",
+   "serebii_matched": 17,
+   "share": 1.0,
+   "status": "majority",
+   "svlivemap_same_area": 17
+  },
+  "Septentria (Kitakami): Apple Hills": {
+   "areas": [
+    2
+   ],
+   "centre_diff": 0.0,
+   "dens": 20,
+   "location_id": "apple-hills",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 20,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Crystal Pool": {
+   "areas": [
+    6
+   ],
+   "centre_diff": 0.0,
+   "dens": 11,
+   "location_id": "crystal-pool",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 11,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Fellhorn Gorge": {
+   "areas": [
+    9
+   ],
+   "centre_diff": 0.0,
+   "dens": 25,
+   "location_id": "fellhorn-gorge",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 25,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Infernal Pass": {
+   "areas": [
+    5
+   ],
+   "centre_diff": 0.0,
+   "dens": 60,
+   "location_id": "infernal-pass",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 60,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Kitakami Road": {
+   "areas": [
+    1
+   ],
+   "centre_diff": 0.0,
+   "dens": 20,
+   "location_id": "kitakami-road",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 20,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Mossfell Confluence": {
+   "areas": [
+    8
+   ],
+   "centre_diff": 0.0,
+   "dens": 33,
+   "location_id": "mossfell-confluence",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 33,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Oni Mountain": {
+   "areas": [
+    4
+   ],
+   "centre_diff": 0.0,
+   "dens": 14,
+   "location_id": "oni-mountain",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 14,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Paradise Barrens": {
+   "areas": [
+    10
+   ],
+   "centre_diff": 0.0,
+   "dens": 32,
+   "location_id": "paradise-barrens",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 32,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Reveler's Road": {
+   "areas": [
+    3
+   ],
+   "centre_diff": 0.0,
+   "dens": 58,
+   "location_id": "revelers-road",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 58,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Timeless Woods": {
+   "areas": [
+    11
+   ],
+   "centre_diff": 0.0,
+   "dens": 70,
+   "location_id": "timeless-woods",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 70,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Septentria (Kitakami): Wistful Fields": {
+   "areas": [
+    7
+   ],
+   "centre_diff": 0.0,
+   "dens": 58,
+   "location_id": "wistful-fields",
+   "map": "serebii-svmask-kitakami",
+   "serebii_matched": 58,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Terarium (Myrtille): Canyon Biome": {
+   "areas": [
+    3,
+    7
+   ],
+   "centre_diff": 0.0,
+   "dens": 60,
+   "location_id": "canyon-biome",
+   "map": "serebii-svdisk-terarium",
+   "serebii_matched": 60,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Terarium (Myrtille): Coastal Biome": {
+   "areas": [
+    2,
+    6
+   ],
+   "centre_diff": 0.0,
+   "dens": 60,
+   "location_id": "coastal-biome",
+   "map": "serebii-svdisk-terarium",
+   "serebii_matched": 60,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Terarium (Myrtille): Polar Biome": {
+   "areas": [
+    4,
+    8
+   ],
+   "centre_diff": 0.0,
+   "dens": 60,
+   "location_id": "polar-biome",
+   "map": "serebii-svdisk-terarium",
+   "serebii_matched": 60,
+   "share": 1.0,
+   "status": "majority"
+  },
+  "Terarium (Myrtille): Savanna Biome": {
+   "areas": [
+    1,
+    5
+   ],
+   "centre_diff": 0.0,
+   "dens": 60,
+   "location_id": "savanna-biome",
+   "map": "serebii-svdisk-terarium",
+   "serebii_matched": 60,
+   "share": 1.0,
+   "status": "majority"
+  }
+ }
+}

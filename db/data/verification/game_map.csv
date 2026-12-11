@@ -22,6 +22,9 @@ game_map,"[""serebii-dp-sinnoh-pokearth""]",*,single-source,0397a554e9f806865ae1
 game_map,"[""serebii-hgss-johto-pokearth""]",*,single-source,269f8f58a01229ff9e393239fc871384e834e1cf8dcbbf036f51aa5e436a3ab3,a054ed08ba8b4c60ba0e1c441909a7a6e0d92b0045100651892a23a2ca3965aa,2026-12-08T23:33:50Z,35
 game_map,"[""serebii-hgss-kanto-pokearth""]",*,single-source,30ce7fa9b86819def35d729b79e29f9d54feda14a788c4512974d00dd78b0f1b,3bc8944d8766137b70306d809b6238867ce153d06cbd9c846b444d2365684e7c,2026-12-08T23:33:50Z,35
 game_map,"[""serebii-oras-hoenn-pokearth""]",*,single-source,e962168662fbef360c0f7f09c5c3df2234155814b5eaf33cb76ffaea963fe5a7,e92053f4dec3df5a844291b70cd56a273fafabbec850d659693afd9ea622f81d,2026-12-09T18:36:33Z,37
+game_map,"[""serebii-sv-paldea""]",*,majority,876dc52a85d1e8f23913d2b5bce30ae708f72d3ddbcf352c6d3e9959f82f9cf1,2ae91f4622a72c3a45138803c831699e4fd9b00b02e007b3c9345b3e00b722bd,2026-12-11T06:15:15Z,45
+game_map,"[""serebii-svdisk-terarium""]",*,majority,48d6770e2ad1cf725f559d51f66d9d9ec3e871bb1374e4482e55e2f8be7b0115,8acf991c22afd3b0ba9b8e739184ecbe3da10dae03c20074ff2582bdcfc65470,2026-12-11T06:15:15Z,45
+game_map,"[""serebii-svmask-kitakami""]",*,majority,07528c79d6784ec51f69f10dd032fa0ab243713a380a9421e1d0338b34d78c91,9c9739ba817844194791781624fa90b9cdc417cd3f3f4670e1a129dcfa3f7eff,2026-12-11T06:15:15Z,45
 game_map,"[""serebii-xy-kalos-pokearth""]",*,single-source,a68391b788acdabea7c9bf2c4d2d00c4d7b5b894f3ef1ab8ffda92ef4542e537,d974884fc5f04f9f0dd857919b2a1bc840a43aa84c8ee9018e1d7fce49737785,2026-12-09T18:36:33Z,37
 game_map,"[""serebii-za-lumiose-city""]",*,majority,1943cd6b8c6312715eb1a7e9781502fa9e930eca2ff6aada5e178327a8fff914,f1370916516d2739edbce4d6f18dcd84d2ad35ab5132c9d8f5b217c0e9009990,2026-12-10T23:11:53Z,44
 game_map,"[""shinystash-za-lysandre-labs""]",*,single-source,1c31157c7883322934cd1352ae48531108c03aacf601ebc614112f129c6d6bf5,02ad1fe92bf0639fc0009758f3f40a4d746f5df2141f7ea3324b3470c64474fb,2026-12-10T23:11:53Z,44

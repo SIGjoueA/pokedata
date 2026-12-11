@@ -28,3 +28,9 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 737703,game_map,"[""shinystash-za-lysandre-labs""]",*,7871,"{""file"":""t2_point_spawners.txt"",""map"":""Lysandre Labs"",""transform"":[2160.0,2160.0,1662.0,2041.0,161.50001054317156,198.32823196065772,-1.0,-1.0,-3.0,-80.0]}",1
 737704,game_map,"[""shinystash-za-sewers""]",*,7871,"{""file"":""t3_point_spawners.txt"",""map"":""The Sewers"",""transform"":[2160.0,2160.0,1364.0,1975.0,220.0,318.5483870967742,1.0,1.0,1.0,146.0]}",1
 737705,game_map,"[""shinystash-za-sewers-b""]",*,7871,"{""file"":""t4_point_spawners.txt"",""map"":""The Sewers B"",""transform"":[2160.0,2160.0,1521.0,1966.0,91.00000388888905,117.62393665059558,1.0,1.0,39.0,45.0]}",1
+737881,game_map,"[""serebii-sv-paldea""]",*,7875,"{""dens"":300,""file"":""den_locations_base.json"",""map"":""Paldea""}",1
+737882,game_map,"[""serebii-sv-paldea""]",*,7876,"{""fit_x"":[1.0,0.0],""fit_z"":[1.0,5500.0],""grid_px"":4096,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/paldea/""}",1
+737883,game_map,"[""serebii-svdisk-terarium""]",*,7879,"{""dens"":240,""file"":""den_locations_blueberry.json"",""map"":""Terarium (Myrtille)""}",1
+737884,game_map,"[""serebii-svdisk-terarium""]",*,7880,"{""fit_x"":[1.0,-0.0],""fit_z"":[1.0,2000.0],""grid_px"":4096,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/terarium/""}",1
+737885,game_map,"[""serebii-svmask-kitakami""]",*,7877,"{""dens"":401,""file"":""den_locations_kitakami.json"",""map"":""Septentria (Kitakami)""}",1
+737886,game_map,"[""serebii-svmask-kitakami""]",*,7878,"{""fit_x"":[1.0,0.1],""fit_z"":[1.0,2000.1],""grid_px"":4096,""leaflet"":""CRS.Simple"",""url"":""https://www.serebii.net/pokearth/kitakami/""}",1
