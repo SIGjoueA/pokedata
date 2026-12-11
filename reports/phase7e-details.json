@@ -1,0 +1,2059 @@
+{
+ "added": [
+  {
+   "id": "aipom-hill",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 19,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 149,
+   "missing_languages": [],
+   "name_en": "Aipom Hill",
+   "names": {
+    "de": "Griffel-Hügel",
+    "en": "Aipom Hill",
+    "es": "Cerro Aipom",
+    "fr": "Mont des Capumain",
+    "it": "Monte degli Aipom",
+    "ja": "エイパムやま",
+    "ko": "에이팜산",
+    "zh-Hans": "长尾怪手山",
+    "zh-Hant": "長尾怪手山"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 952,
+   "zone": "Aipom Hill"
+  },
+  {
+   "id": "aspiration-hill",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 6,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 13,
+   "missing_languages": [],
+   "name_en": "Aspiration Hill",
+   "names": {
+    "de": "Ambitionshügel",
+    "en": "Aspiration Hill",
+    "es": "Colina del Anhelo",
+    "fr": "Colline Ambition",
+    "it": "Colle Ambizione",
+    "ja": "たいしざか",
+    "ko": "포부의 언덕",
+    "zh-Hans": "大志坡",
+    "zh-Hant": "大志坡"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 955,
+   "zone": "Aspiration Hill"
+  },
+  {
+   "id": "avalanche-slopes",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 35,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 98,
+   "missing_languages": [],
+   "name_en": "Avalanche Slopes",
+   "names": {
+    "de": "Lawinenhügel",
+    "en": "Avalanche Slopes",
+    "es": "Desfiladero Alud",
+    "fr": "Pente de l’Avalanche",
+    "it": "Pendio Valanga",
+    "ja": "なだれざか",
+    "ko": "눈사태 언덕",
+    "zh-Hans": "雪崩坡",
+    "zh-Hant": "雪崩坡"
+   },
+   "parent_area": "alabaster-icelands",
+   "pokeapi_id": 956,
+   "zone": "Avalanche Slopes"
+  },
+  {
+   "id": "bathers-lagoon",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 17,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 150,
+   "missing_languages": [],
+   "name_en": "Bathers’ Lagoon",
+   "names": {
+    "de": "Badelagune",
+    "en": "Bathers’ Lagoon",
+    "es": "Albuferas Chapuzón",
+    "fr": "Lagune des Bains",
+    "it": "Laguna Bagnetto",
+    "ja": "みずあびがた",
+    "ko": "미역감기 석호",
+    "zh-Hans": "戏水潟湖",
+    "zh-Hant": "戲水潟湖"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 958,
+   "zone": "Bathers’ Lagoon"
+  },
+  {
+   "id": "bolderoll-ravine",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 18,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 76,
+   "missing_languages": [],
+   "name_en": "Bolderoll Ravine",
+   "names": {
+    "de": "Geröllberge",
+    "en": "Bolderoll Ravine",
+    "es": "Cordillera Derrumbe",
+    "fr": "Mont des Gringoles",
+    "it": "Massiccio Rotolio",
+    "ja": "ゴロゴロさんち",
+    "ko": "데굴데굴 산지",
+    "zh-Hans": "隆隆山地",
+    "zh-Hant": "隆隆山地"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 959,
+   "zone": "Bolderoll Ravine"
+  },
+  {
+   "id": "castaway-shore",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 17,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 128,
+   "missing_languages": [],
+   "name_en": "Castaway Shore",
+   "names": {
+    "de": "Küste der Verirrten",
+    "en": "Castaway Shore",
+    "es": "Playa del Errante",
+    "fr": "Plage de l’Errance",
+    "it": "Lido degli Sperduti",
+    "ja": "まいごのいそべ",
+    "ko": "미아의 바위해변",
+    "zh-Hans": "离散石滩",
+    "zh-Hant": "離散石灘"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 963,
+   "zone": "Castaway Shore"
+  },
+  {
+   "id": "celestica-trail",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 14,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 73,
+   "missing_languages": [],
+   "name_en": "Celestica Trail",
+   "names": {
+    "de": "Elysien-Bergpfad",
+    "en": "Celestica Trail",
+    "es": "Senda Celestial",
+    "fr": "Sentier Céleste",
+    "it": "Sentiero Memordei",
+    "ja": "カミナギさんどう",
+    "ko": "공신 산길",
+    "zh-Hans": "神阖山道",
+    "zh-Hant": "神闔山道"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 965,
+   "zone": "Celestica Trail"
+  },
+  {
+   "id": "clamberclaw-cliffs",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 9,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 80,
+   "missing_languages": [],
+   "name_en": "Clamberclaw Cliffs",
+   "names": {
+    "de": "Kletterklippe",
+    "en": "Clamberclaw Cliffs",
+    "es": "Risco Riscoso",
+    "fr": "Falaise Calade",
+    "it": "Scarpate Scalande",
+    "ja": "がけのぼりがけ",
+    "ko": "등반 절벽",
+    "zh-Hans": "攀崖崖",
+    "zh-Hant": "攀崖崖"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 966,
+   "zone": "Clamberclaw Cliffs"
+  },
+  {
+   "id": "cloudcap-pass",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 7,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 84,
+   "missing_languages": [],
+   "name_en": "Cloudcap Pass",
+   "names": {
+    "de": "Gipfelschwadentunnel",
+    "en": "Cloudcap Pass",
+    "es": "Paso Píleo",
+    "fr": "Passage des Nuages",
+    "it": "Passo Nubiloso",
+    "ja": "かさぐものきりとおし",
+    "ko": "삿갓구름 산길",
+    "zh-Hans": "笠云锥道",
+    "zh-Hant": "笠雲錐道"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 967,
+   "zone": "Cloudcap Pass"
+  },
+  {
+   "id": "cloudpool-ridge",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 25,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 42,
+   "missing_languages": [],
+   "name_en": "Cloudpool Ridge",
+   "names": {
+    "de": "Wolkenmeerkamm",
+    "en": "Cloudpool Ridge",
+    "es": "Rellano Nebuloso",
+    "fr": "Col Mer-de-Nuages",
+    "it": "Cresta Mardinubi",
+    "ja": "うんかいとうげ",
+    "ko": "구름바다 고개",
+    "zh-Hans": "云海山道",
+    "zh-Hant": "雲海山道"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 968,
+   "zone": "Cloudpool Ridge"
+  },
+  {
+   "id": "cottonsedge-prairie",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 12,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 106,
+   "missing_languages": [],
+   "name_en": "Cottonsedge Prairie",
+   "names": {
+    "de": "Wollgraswiese",
+    "en": "Cottonsedge Prairie",
+    "es": "Prado Erióforo",
+    "fr": "Lande Herbacoton",
+    "it": "Prato dei Pennacchi",
+    "ja": "けやりのそうげん",
+    "ko": "황새풀 초원",
+    "zh-Hans": "羊胡草原",
+    "zh-Hant": "羊鬍草原"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 970,
+   "zone": "Cottonsedge Prairie"
+  },
+  {
+   "id": "crevasse-passage",
+   "id_from": "created",
+   "jsfinder_points": 2,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 89,
+   "missing_languages": [],
+   "name_en": "Crevasse Passage",
+   "names": {
+    "de": "Gletscherpassage",
+    "en": "Crevasse Passage",
+    "es": "Pasaje de la Grieta",
+    "fr": "Voie de Glace",
+    "it": "Via del Crepaccio",
+    "ja": "クレバスのぬけみち",
+    "ko": "크레바스 샛길",
+    "zh-Hans": "冰隙小径",
+    "zh-Hant": "冰隙小徑"
+   },
+   "parent_area": "alabaster-icelands",
+   "pokeapi_id": null,
+   "zone": "Crevasse Passage"
+  },
+  {
+   "id": "crossing-slope",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 6,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 49,
+   "missing_languages": [],
+   "name_en": "Crossing Slope",
+   "names": {
+    "de": "Übergangshang",
+    "en": "Crossing Slope",
+    "es": "Paso Costanero",
+    "fr": "Coteau du Passage",
+    "it": "Clivo del Passaggio",
+    "ja": "わたりのなぞえ",
+    "ko": "건넘의 비탈",
+    "zh-Hans": "通海坡",
+    "zh-Hant": "通海坡"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 971,
+   "zone": "Crossing Slope"
+  },
+  {
+   "id": "deertrack-heights",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 14,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 16,
+   "missing_languages": [],
+   "name_en": "Deertrack Heights",
+   "names": {
+    "de": "Geweihanhöhe",
+    "en": "Deertrack Heights",
+    "es": "Loma del Venado",
+    "fr": "Plateau Cer-Mont",
+    "it": "Altura Grancorno",
+    "ja": "シシのたかだい",
+    "ko": "큰뿔 고지",
+    "zh-Hans": "角鹿高岗",
+    "zh-Hant": "角鹿高崗"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 973,
+   "zone": "Deertrack Heights"
+  },
+  {
+   "id": "deertrack-path",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 8,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 15,
+   "missing_languages": [],
+   "name_en": "Deertrack Path",
+   "names": {
+    "de": "Geweihbergweg",
+    "en": "Deertrack Path",
+    "es": "Senda del Venado",
+    "fr": "Sentier Cer-Mont",
+    "it": "Sentiero Grancorno",
+    "ja": "シシのやまみち",
+    "ko": "큰뿔 산길",
+    "zh-Hans": "角鹿山道",
+    "zh-Hant": "角鹿山道"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 974,
+   "zone": "Deertrack Path"
+  },
+  {
+   "id": "diamond-heath",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 8,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 148,
+   "missing_languages": [],
+   "name_en": "Diamond Heath",
+   "names": {
+    "de": "Diamant-Ebene",
+    "en": "Diamond Heath",
+    "es": "Llanura Diamante",
+    "fr": "Lisière du Hameau",
+    "it": "Radura Diamante",
+    "ja": "コンゴウのさとやま",
+    "ko": "금강부락 뒷산",
+    "zh-Hans": "金刚后山",
+    "zh-Hant": "金剛後山"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 975,
+   "zone": "Diamond Heath"
+  },
+  {
+   "id": "droning-meadow",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 18,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 46,
+   "missing_languages": [],
+   "name_en": "Droning Meadow",
+   "names": {
+    "de": "Surrende Felder",
+    "en": "Droning Meadow",
+    "es": "Pradera Aleteo",
+    "fr": "Champ Bourdonne",
+    "it": "Piana del Frullo",
+    "ja": "はおとのはら",
+    "ko": "날갯소리 들판",
+    "zh-Hans": "羽音原野",
+    "zh-Hant": "羽音原野"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 977,
+   "zone": "Droning Meadow"
+  },
+  {
+   "id": "ginkgo-landing",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 10,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 50,
+   "missing_languages": [],
+   "name_en": "Ginkgo Landing",
+   "names": {
+    "de": "Ginkgo-Strand",
+    "en": "Ginkgo Landing",
+    "es": "Playa Ginkgo",
+    "fr": "Plage Ginkgo",
+    "it": "Spiaggia Ginkgo",
+    "ja": "イチョウのはまべ",
+    "ko": "은행 해변",
+    "zh-Hans": "银杏沙滩",
+    "zh-Hant": "銀杏沙灘"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 982,
+   "zone": "Ginkgo Landing"
+  },
+  {
+   "id": "glacier-terrace",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 17,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 93,
+   "missing_languages": [],
+   "name_en": "Glacier Terrace",
+   "names": {
+    "de": "Gletscherstufen",
+    "en": "Glacier Terrace",
+    "es": "Terraza Glaciar",
+    "fr": "Terrasse du Glacier",
+    "it": "Scala del Ghiacciaio",
+    "ja": "ひょうがのだんきゅう",
+    "ko": "빙하 단구",
+    "zh-Hans": "冰河阶坡",
+    "zh-Hant": "冰河階坡"
+   },
+   "parent_area": "alabaster-icelands",
+   "pokeapi_id": 983,
+   "zone": "Glacier Terrace"
+  },
+  {
+   "id": "golden-lowlands",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 22,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 34,
+   "missing_languages": [],
+   "name_en": "Golden Lowlands",
+   "names": {
+    "de": "Güldene Felder",
+    "en": "Golden Lowlands",
+    "es": "Pradera Áurea",
+    "fr": "Plaine d’Or",
+    "it": "Bassopiano Dorato",
+    "ja": "こんじきのへいや",
+    "ko": "금색 평야",
+    "zh-Hans": "金色平野",
+    "zh-Hant": "金色平野"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 984,
+   "zone": "Golden Lowlands"
+  },
+  {
+   "id": "the-heartwood",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 22,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 20,
+   "missing_languages": [],
+   "name_en": "The Heartwood",
+   "names": {
+    "de": "Innerwald",
+    "en": "The Heartwood",
+    "es": "Bosque Recóndito",
+    "fr": "Forêt Lointaine",
+    "it": "Foresta Lontana",
+    "ja": "おくのもり",
+    "ko": "안쪽 숲",
+    "zh-Hans": "深幽森林",
+    "zh-Hant": "深幽森林"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 1028,
+   "zone": "Heartwood"
+  },
+  {
+   "id": "heavenward-lookout",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 23,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 70,
+   "missing_languages": [],
+   "name_en": "Heavenward Lookout",
+   "names": {
+    "de": "Sakralplateau",
+    "en": "Heavenward Lookout",
+    "es": "Loma Sagrada",
+    "fr": "Hauts de l’Humilité",
+    "it": "Altura del Divino",
+    "ja": "しんぜんのたかだい",
+    "ko": "신전 고지",
+    "zh-Hans": "神前高岗",
+    "zh-Hant": "神前高崗"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 988,
+   "zone": "Heavenward Lookout"
+  },
+  {
+   "id": "hideaway-bay",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 9,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 52,
+   "missing_languages": [],
+   "name_en": "Hideaway Bay",
+   "names": {
+    "de": "Versteckte Bucht",
+    "en": "Hideaway Bay",
+    "es": "Cala Oculta",
+    "fr": "Crique Paisible",
+    "it": "Cala Celata",
+    "ja": "うらのはま",
+    "ko": "숨겨진 해변",
+    "zh-Hans": "后浦",
+    "zh-Hant": "後浦"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 990,
+   "zone": "Hideaway Bay"
+  },
+  {
+   "id": "holm-of-trials",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 46,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 45,
+   "missing_languages": [],
+   "name_en": "Holm of Trials",
+   "names": {
+    "de": "Prüfungsbarre",
+    "en": "Holm of Trials",
+    "es": "Banco del Juicio",
+    "fr": "Île de l’Épreuve",
+    "it": "Isolotto della Prova",
+    "ja": "しれんのなかす",
+    "ko": "시련의 모래톱",
+    "zh-Hans": "试炼沙洲",
+    "zh-Hant": "試煉沙洲"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 991,
+   "zone": "Holm of Trials"
+  },
+  {
+   "id": "icepeak-cavern",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 4,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 112,
+   "missing_languages": [],
+   "name_en": "Icepeak Cavern",
+   "names": {
+    "de": "Eisgipfelhöhle",
+    "en": "Icepeak Cavern",
+    "es": "Gruta Glacial",
+    "fr": "Souterrain de Givre",
+    "it": "Cunicolo dei Ghiacci",
+    "ja": "ひょうざんのちかどう",
+    "ko": "빙산 지하도",
+    "zh-Hans": "冰山地道",
+    "zh-Hant": "冰山地道"
+   },
+   "parent_area": "alabaster-icelands",
+   "pokeapi_id": 996,
+   "zone": "Icepeak Cavern"
+  },
+  {
+   "id": "hisui-lake-acuity",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 31,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 94,
+   "missing_languages": [],
+   "name_en": "Lake Acuity",
+   "names": {
+    "de": "See der Stärke",
+    "en": "Lake Acuity",
+    "es": "Lago Agudeza",
+    "fr": "Lac Savoir",
+    "it": "Lago Arguzia",
+    "ja": "エイチこ",
+    "ko": "예지호수",
+    "zh-Hans": "睿智湖",
+    "zh-Hant": "睿智湖"
+   },
+   "parent_area": "alabaster-icelands",
+   "pokeapi_id": 999,
+   "zone": "Lake Acuity"
+  },
+  {
+   "id": "hisui-lake-valor",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 5,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 41,
+   "missing_languages": [],
+   "name_en": "Lake Valor",
+   "names": {
+    "de": "See der Kühnheit",
+    "en": "Lake Valor",
+    "es": "Lago Valor",
+    "fr": "Lac Courage",
+    "it": "Lago Valore",
+    "ja": "リッシこ",
+    "ko": "입지호수",
+    "zh-Hans": "立志湖",
+    "zh-Hant": "立志湖"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 1000,
+   "zone": "Lake Valor"
+  },
+  {
+   "id": "oreburrow-tunnel",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 3,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 18,
+   "missing_languages": [],
+   "name_en": "Oreburrow Tunnel",
+   "names": {
+    "de": "Erztunnel",
+    "en": "Oreburrow Tunnel",
+    "es": "Gruta Pirita",
+    "fr": "Tunnel de Fer",
+    "it": "Tunnel Minerario",
+    "ja": "くろがねトンネル",
+    "ko": "무쇠터널",
+    "zh-Hans": "黑金隧道",
+    "zh-Hant": "黑金隧道"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 1008,
+   "zone": "Oreburrow Tunnel"
+  },
+  {
+   "id": "primeval-grotto",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 2,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 79,
+   "missing_languages": [],
+   "name_en": "Primeval Grotto",
+   "names": {
+    "de": "Urzeitliche Höhle",
+    "en": "Primeval Grotto",
+    "es": "Caverna Inmemorial",
+    "fr": "Grotte Préhistorique",
+    "it": "Caverna Primitiva",
+    "ja": "たいこのほらあな",
+    "ko": "태고의 동굴",
+    "zh-Hans": "太古洞穴",
+    "zh-Hant": "太古洞穴"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 1010,
+   "zone": "Primeval Grotto"
+  },
+  {
+   "id": "sacred-plaza",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 17,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 131,
+   "missing_languages": [],
+   "name_en": "Sacred Plaza",
+   "names": {
+    "de": "Platz der Huldigung",
+    "en": "Sacred Plaza",
+    "es": "Ágora de la Plegaria",
+    "fr": "Parvis des Prières",
+    "it": "Piazza Preghiera",
+    "ja": "いのりのひろば",
+    "ko": "기도의 광장",
+    "zh-Hans": "祈祷广场",
+    "zh-Hant": "祈禱廣場"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 1012,
+   "zone": "Sacred Plaza"
+  },
+  {
+   "id": "sandgem-flats",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 32,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 24,
+   "missing_languages": [],
+   "name_en": "Sandgem Flats",
+   "names": {
+    "de": "Sandgemmenheide",
+    "en": "Sandgem Flats",
+    "es": "Planicie Arena",
+    "fr": "Plaine Littorella",
+    "it": "Pianura Sabbiafine",
+    "ja": "マサゴへいげん",
+    "ko": "잔모래 평원",
+    "zh-Hans": "真砂平原",
+    "zh-Hant": "真砂平原"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 1014,
+   "zone": "Sandgem Flats"
+  },
+  {
+   "id": "seagrass-haven",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 23,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 55,
+   "missing_languages": [],
+   "name_en": "Seagrass Haven",
+   "names": {
+    "de": "Seegrasidyll",
+    "en": "Seagrass Haven",
+    "es": "Vergel Marino",
+    "fr": "Havre des Algues",
+    "it": "Paradiso Erbamarina",
+    "ja": "うみくさのらくえん",
+    "ko": "해초의 낙원",
+    "zh-Hans": "海草乐园",
+    "zh-Hant": "海草樂園"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 1016,
+   "zone": "Seagrass Haven"
+  },
+  {
+   "id": "hisui-solaceon-ruins",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 2,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 35,
+   "missing_languages": [],
+   "name_en": "Solaceon Ruins",
+   "names": {
+    "de": "Ruinen des Trostes",
+    "en": "Solaceon Ruins",
+    "es": "Ruinas Sosiego",
+    "fr": "Ruines Bonvivre",
+    "it": "Rovine Flemma",
+    "ja": "ズイのいせき",
+    "ko": "신수유적",
+    "zh-Hans": "随意遗迹",
+    "zh-Hant": "隨意遺跡"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 1022,
+   "zone": "Solaceon Ruins"
+  },
+  {
+   "id": "sonorous-path",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 10,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 130,
+   "missing_languages": [],
+   "name_en": "Sonorous Path",
+   "names": {
+    "de": "Pilgerpfad",
+    "en": "Sonorous Path",
+    "es": "Senda del Peregrino",
+    "fr": "Sentier des Pèlerins",
+    "it": "Via dei Pellegrini",
+    "ja": "じゅんれいしゃのみち",
+    "ko": "순례자의 길",
+    "zh-Hans": "巡礼者之路",
+    "zh-Hant": "巡禮者之路"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 1023,
+   "zone": "Sonorous Path"
+  },
+  {
+   "id": "stonetooth-rows",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 6,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 77,
+   "missing_languages": [],
+   "name_en": "Stonetooth Rows",
+   "names": {
+    "de": "Steinplattenpass",
+    "en": "Stonetooth Rows",
+    "es": "Cañón Lítico",
+    "fr": "Col Pierlevé",
+    "it": "Cresta Pietrinfila",
+    "ja": "れっせきとうげ",
+    "ko": "열석 고개",
+    "zh-Hans": "列石山道",
+    "zh-Hant": "列石山道"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 1026,
+   "zone": "Stonetooth Rows"
+  },
+  {
+   "id": "tombolo-walk",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 3,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 53,
+   "missing_languages": [],
+   "name_en": "Tombolo Walk",
+   "names": {
+    "de": "Tombolo-Weg",
+    "en": "Tombolo Walk",
+    "es": "Camino del Tómbolo",
+    "fr": "Presqu’île Tombolo",
+    "it": "Via del Tombolo",
+    "ja": "トンボロみち",
+    "ko": "톰볼로 길",
+    "zh-Hans": "沙洲道",
+    "zh-Hant": "沙洲道"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 1030,
+   "zone": "Tombolo Walk"
+  },
+  {
+   "id": "tranquility-cove",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 59,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 151,
+   "missing_languages": [],
+   "name_en": "Tranquility Cove",
+   "names": {
+    "de": "Stilles Binnenmeer",
+    "en": "Tranquility Cove",
+    "es": "Bahía Silente",
+    "fr": "Baie Sérénité",
+    "it": "Mar Silente",
+    "ja": "しずかなうちうみ",
+    "ko": "고요한 내해",
+    "zh-Hans": "宁静湾",
+    "zh-Hant": "寧靜灣"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 1031,
+   "zone": "Tranquility Cove"
+  },
+  {
+   "id": "ursas-ring",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 24,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 147,
+   "missing_languages": [],
+   "name_en": "Ursa’s Ring",
+   "names": {
+    "de": "Prankenplatz",
+    "en": "Ursa’s Ring",
+    "es": "Palestra Ursa",
+    "fr": "Arène Ursa",
+    "it": "Ring Ursino",
+    "ja": "クマのけいこば",
+    "ko": "이탄 수련장",
+    "zh-Hans": "熊的比武场",
+    "zh-Hant": "熊的比武場"
+   },
+   "parent_area": "crimson-mirelands",
+   "pokeapi_id": 1033,
+   "zone": "Ursa’s Ring"
+  },
+  {
+   "id": "veilstone-cape",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 20,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 54,
+   "missing_languages": [],
+   "name_en": "Veilstone Cape",
+   "names": {
+    "de": "Schleierkap",
+    "en": "Veilstone Cape",
+    "es": "Cabo Rocavelo",
+    "fr": "Cap du Voile",
+    "it": "Capo Rupevelo",
+    "ja": "とばりみさき",
+    "ko": "장막해안가",
+    "zh-Hans": "帷幕海角",
+    "zh-Hant": "帷幕海角"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 1034,
+   "zone": "Veilstone Cape"
+  },
+  {
+   "id": "wayward-wood",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 18,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 71,
+   "missing_languages": [],
+   "name_en": "Wayward Wood",
+   "names": {
+    "de": "Wirrwald",
+    "en": "Wayward Wood",
+    "es": "Bosque Extravío",
+    "fr": "Forêt des Égarés",
+    "it": "Bosco Labirinto",
+    "ja": "まよいのさんりん",
+    "ko": "미혹의 산림",
+    "zh-Hans": "迷失山林",
+    "zh-Hant": "迷失山林"
+   },
+   "parent_area": "coronet-highlands",
+   "pokeapi_id": 1036,
+   "zone": "Wayward Wood"
+  },
+  {
+   "id": "windbreak-stand",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 8,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 61,
+   "missing_languages": [],
+   "name_en": "Windbreak Stand",
+   "names": {
+    "de": "Windbruchwald",
+    "en": "Windbreak Stand",
+    "es": "Bosque Rompeviento",
+    "fr": "Bois Brise-Vent",
+    "it": "Foresta Controvento",
+    "ja": "かぜさらしのもり",
+    "ko": "바람막이 숲",
+    "zh-Hans": "迎风林",
+    "zh-Hant": "迎風林"
+   },
+   "parent_area": "cobalt-coastlands",
+   "pokeapi_id": 1038,
+   "zone": "Windbreak Stand"
+  },
+  {
+   "id": "windswept-run",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 13,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 30,
+   "missing_languages": [],
+   "name_en": "Windswept Run",
+   "names": {
+    "de": "Windpassage",
+    "en": "Windswept Run",
+    "es": "Vereda del Viento",
+    "fr": "Rive Filevent",
+    "it": "Spianata Filavento",
+    "ja": "かぜぬけみち",
+    "ko": "바람 샛길",
+    "zh-Hans": "驰风道",
+    "zh-Hant": "馳風道"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 1039,
+   "zone": "Windswept Run"
+  },
+  {
+   "id": "worn-bridge",
+   "id_from": "pokeapi-name",
+   "jsfinder_points": 2,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "met_id": 32,
+   "missing_languages": [],
+   "name_en": "Worn Bridge",
+   "names": {
+    "de": "Felsenbrücke",
+    "en": "Worn Bridge",
+    "es": "Puente Erosionado",
+    "fr": "Pont Rocheux",
+    "it": "Ponte Eroso",
+    "ja": "けずらればし",
+    "ko": "절삭다리",
+    "zh-Hans": "削石桥",
+    "zh-Hant": "削石橋"
+   },
+   "parent_area": "obsidian-fieldlands",
+   "pokeapi_id": 1040,
+   "zone": "Worn Bridge"
+  }
+ ],
+ "counts": {
+  "links_majority": 41,
+  "links_rows": 88,
+  "links_unanimous": 2,
+  "locations_added": 43,
+  "names": {
+   "game-data": 774
+  }
+ },
+ "game": "la",
+ "links": {
+  "aipom-hill": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "aspiration-hill": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "avalanche-slopes": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "bathers-lagoon": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "bolderoll-ravine": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "castaway-shore": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "celestica-trail": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "clamberclaw-cliffs": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "cloudcap-pass": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "cloudpool-ridge": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "cottonsedge-prairie": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "crevasse-passage": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "crossing-slope": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "deertrack-heights": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "deertrack-path": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "diamond-heath": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "droning-meadow": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "ginkgo-landing": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "glacier-terrace": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "golden-lowlands": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "heavenward-lookout": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "hideaway-bay": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "hisui-lake-acuity": {
+   "published": [
+    "bulbapedia",
+    "serebii",
+    "pokepedia"
+   ],
+   "status": "unanimous"
+  },
+  "hisui-lake-valor": {
+   "published": [
+    "bulbapedia",
+    "serebii",
+    "pokepedia"
+   ],
+   "status": "unanimous"
+  },
+  "hisui-solaceon-ruins": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "holm-of-trials": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "icepeak-cavern": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "oreburrow-tunnel": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "primeval-grotto": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "sacred-plaza": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "sandgem-flats": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "seagrass-haven": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "sonorous-path": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "stonetooth-rows": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "the-heartwood": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "tombolo-walk": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "tranquility-cove": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "ursas-ring": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "veilstone-cape": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "wayward-wood": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "windbreak-stand": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "windswept-run": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  },
+  "worn-bridge": {
+   "published": [
+    "bulbapedia",
+    "serebii"
+   ],
+   "status": "majority"
+  }
+ },
+ "lot": "7e",
+ "names": {
+  "game-data": 774
+ },
+ "not_published": [
+  {
+   "id": "aipom-hill",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "aspiration-hill",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "avalanche-slopes",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Terres Immaculées » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "bathers-lagoon",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "bolderoll-ravine",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "castaway-shore",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "celestica-trail",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "clamberclaw-cliffs",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "cloudcap-pass",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "cloudpool-ridge",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "cottonsedge-prairie",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "crevasse-passage",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Terres Immaculées » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "crossing-slope",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "deertrack-heights",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "deertrack-path",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "diamond-heath",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "droning-meadow",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "ginkgo-landing",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "glacier-terrace",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Terres Immaculées » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "golden-lowlands",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "heavenward-lookout",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "hideaway-bay",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "hisui-solaceon-ruins",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "holm-of-trials",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "icepeak-cavern",
+   "site": "pokepedia",
+   "why": "HTTP 404"
+  },
+  {
+   "id": "oreburrow-tunnel",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "primeval-grotto",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "sacred-plaza",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "sandgem-flats",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "seagrass-haven",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "sonorous-path",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "stonetooth-rows",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "the-heartwood",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "tombolo-walk",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "tranquility-cove",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "ursas-ring",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Marais Carmin » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "veilstone-cape",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "wayward-wood",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Contrefort Couronné » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "windbreak-stand",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Côte Lazuli » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "windswept-run",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  },
+  {
+   "id": "worn-bridge",
+   "site": "pokepedia",
+   "why": "redirection vers la page de la zone « Plaines Obsidiennes » (le lieu n'a pas de page propre)"
+  }
+ ],
+ "unplaced_check": {
+  "acuity-cavern": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Acuity Cavern",
+   "region": "sinnoh",
+   "related_new_places": [
+    "hisui-lake-acuity"
+   ],
+   "same_name_as_new_place": []
+  },
+  "diamond-settlement": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Diamond Settlement",
+   "region": "hisui",
+   "related_new_places": [
+    "diamond-heath"
+   ],
+   "same_name_as_new_place": []
+  },
+  "grandtree-arena": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Grandtree Arena",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "hisui-snowpoint-temple": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Snowpoint Temple",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "hisui-turnback-cave": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Turnback Cave",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "hisui-wayward-cave": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Wayward Cave",
+   "region": "hisui",
+   "related_new_places": [
+    "wayward-wood"
+   ],
+   "same_name_as_new_place": []
+  },
+  "icepeak-arena": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Icepeak Arena",
+   "region": "hisui",
+   "related_new_places": [
+    "icepeak-cavern"
+   ],
+   "same_name_as_new_place": []
+  },
+  "jubilife-village": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Jubilife Village",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "lava-dome-sanctum": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Lava Dome Sanctum",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "seaside-hollow": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Seaside Hollow",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "sludge-mound": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Sludge Mound",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "temple-of-sinnoh": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Temple of Sinnoh",
+   "region": "hisui",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  },
+  "valor-cavern": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Valor Cavern",
+   "region": "sinnoh",
+   "related_new_places": [
+    "hisui-lake-valor"
+   ],
+   "same_name_as_new_place": []
+  },
+  "verity-cavern": {
+   "decision": "distinct place in the game text (own met-location id): kept apart, not linked, not merged",
+   "name_en": "Verity Cavern",
+   "region": "sinnoh",
+   "related_new_places": [],
+   "same_name_as_new_place": []
+  }
+ }
+}

@@ -30,7 +30,7 @@ _nm7c = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", (s or "
 _la = {r[0] for r in out["location_game"][1] if r[1] == "la"}
 _idx7c = collections.defaultdict(set)
 for r in out["translation"][1]:
-    if r[0] == "location" and r[1] in _la and r[3] in ("en", "fr"): _idx7c[_nm7c(r[6])].add(r[1])
+    if r[0] == "location" and r[1] in _la and r[3] in ("en", "fr"): (_idx7c[_nm7c(r[6])].add(r[1]), _idx7c[_nm7c(re.sub(r"^the\s+", "", r[6], flags=re.I))].add(r[1]))
 for l in _la:
     _idx7c[_nm7c(l)].add(l)
     if l.startswith("hisui-"): _idx7c[_nm7c(l[6:])].add(l)

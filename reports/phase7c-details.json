@@ -1,11 +1,11 @@
 {
  "counts": {
-  "la_locations": 49,
-  "locations_placed": 35,
-  "positions": 35,
-  "serebii_confirms": 35,
-  "single-source": 35,
-  "skipped": 43
+  "la_locations": 92,
+  "locations_placed": 78,
+  "positions": 78,
+  "serebii_confirms": 78,
+  "single-source": 78,
+  "skipped": 0
  },
  "fit": {
   "alabastericelands": {
@@ -180,271 +180,12 @@
   }
  ],
  "sensitivity_centre_tolerance": {
-  "1.0": 35,
-  "10.0": 35,
-  "2.0": 35,
-  "5.0": 35
+  "1.0": 78,
+  "10.0": 78,
+  "2.0": 78,
+  "5.0": 78
  },
- "skipped": [
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 6,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Aspiration Hill"
-  },
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 14,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Deertrack Heights"
-  },
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 8,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Deertrack Path"
-  },
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 22,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Heartwood"
-  },
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 3,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Oreburrow Tunnel"
-  },
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 32,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Sandgem Flats"
-  },
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 13,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Windswept Run"
-  },
-  {
-   "map": "serebii-la-obsidian-fieldlands",
-   "points": 2,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Worn Bridge"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 25,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Cloudpool Ridge"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 12,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Cottonsedge Prairie"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 8,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Diamond Heath"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 18,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Droning Meadow"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 22,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Golden Lowlands"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 46,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Holm of Trials"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 5,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Lake Valor"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 2,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Solaceon Ruins"
-  },
-  {
-   "map": "serebii-la-crimson-mirelands",
-   "points": 24,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Ursa’s Ring"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 19,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Aipom Hill"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 17,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Bathers’ Lagoon"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 17,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Castaway Shore"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 6,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Crossing Slope"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 10,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Ginkgo Landing"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 9,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Hideaway Bay"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 23,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Seagrass Haven"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 3,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Tombolo Walk"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 59,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Tranquility Cove"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 20,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Veilstone Cape"
-  },
-  {
-   "map": "serebii-la-cobalt-coastlands",
-   "points": 8,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Windbreak Stand"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 18,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Bolderoll Ravine"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 14,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Celestica Trail"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 9,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Clamberclaw Cliffs"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 7,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Cloudcap Pass"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 23,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Heavenward Lookout"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 2,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Primeval Grotto"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 17,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Sacred Plaza"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 10,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Sonorous Path"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 6,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Stonetooth Rows"
-  },
-  {
-   "map": "serebii-la-coronet-highlands",
-   "points": 18,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Wayward Wood"
-  },
-  {
-   "map": "serebii-la-alabaster-icelands",
-   "points": 35,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Avalanche Slopes"
-  },
-  {
-   "map": "serebii-la-alabaster-icelands",
-   "points": 2,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Crevasse Passage"
-  },
-  {
-   "map": "serebii-la-alabaster-icelands",
-   "points": 17,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Glacier Terrace"
-  },
-  {
-   "map": "serebii-la-alabaster-icelands",
-   "points": 4,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Icepeak Cavern"
-  },
-  {
-   "map": "serebii-la-alabaster-icelands",
-   "points": 31,
-   "why": "aucun lieu de la base à ce nom",
-   "zone": "Lake Acuity"
-  }
- ],
+ "skipped": [],
  "unpositioned": [
   "acuity-cavern",
   "diamond-settlement",
@@ -480,6 +221,15 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Alabaster Icelands: Avalanche Slopes": {
+   "centre_diff": 0.005,
+   "location_id": "avalanche-slopes",
+   "matched": 35,
+   "points": 35,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Alabaster Icelands: Avalugg’s Legacy": {
    "centre_diff": 0.002,
    "location_id": "avaluggs-legacy",
@@ -494,6 +244,24 @@
    "location_id": "bonechill-wastes",
    "matched": 44,
    "points": 44,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Alabaster Icelands: Crevasse Passage": {
+   "centre_diff": 0.015,
+   "location_id": "crevasse-passage",
+   "matched": 2,
+   "points": 2,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Alabaster Icelands: Glacier Terrace": {
+   "centre_diff": 0.003,
+   "location_id": "glacier-terrace",
+   "matched": 17,
+   "points": 17,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"
@@ -525,6 +293,24 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Alabaster Icelands: Icepeak Cavern": {
+   "centre_diff": 0.016,
+   "location_id": "icepeak-cavern",
+   "matched": 4,
+   "points": 4,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Alabaster Icelands: Lake Acuity": {
+   "centre_diff": 0.011,
+   "location_id": "hisui-lake-acuity",
+   "matched": 31,
+   "points": 31,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Alabaster Icelands: Snowfall Hot Spring": {
    "centre_diff": 0.015,
    "location_id": "snowfall-hot-spring",
@@ -543,11 +329,47 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Cobalt Coastlands: Aipom Hill": {
+   "centre_diff": 0.011,
+   "location_id": "aipom-hill",
+   "matched": 19,
+   "points": 19,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Bathers’ Lagoon": {
+   "centre_diff": 0.007,
+   "location_id": "bathers-lagoon",
+   "matched": 17,
+   "points": 17,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Castaway Shore": {
+   "centre_diff": 0.011,
+   "location_id": "castaway-shore",
+   "matched": 17,
+   "points": 17,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Cobalt Coastlands: Cobalt Coastlands": {
    "centre_diff": 0.0,
    "location_id": "cobalt-coastlands",
    "matched": 454,
    "points": 454,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Crossing Slope": {
+   "centre_diff": 0.013,
+   "location_id": "crossing-slope",
+   "matched": 6,
+   "points": 6,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"
@@ -564,6 +386,24 @@
   "Cobalt Coastlands: Firespit Island": {
    "centre_diff": 0.014,
    "location_id": "firespit-island",
+   "matched": 9,
+   "points": 9,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Ginkgo Landing": {
+   "centre_diff": 0.011,
+   "location_id": "ginkgo-landing",
+   "matched": 10,
+   "points": 10,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Hideaway Bay": {
+   "centre_diff": 0.016,
+   "location_id": "hideaway-bay",
    "matched": 9,
    "points": 9,
    "serebii_confirms": true,
@@ -588,11 +428,56 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Cobalt Coastlands: Seagrass Haven": {
+   "centre_diff": 0.008,
+   "location_id": "seagrass-haven",
+   "matched": 23,
+   "points": 23,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Cobalt Coastlands: Spring Path": {
    "centre_diff": 0.03,
    "location_id": "hisui-spring-path",
    "matched": 11,
    "points": 11,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Tombolo Walk": {
+   "centre_diff": 0.015,
+   "location_id": "tombolo-walk",
+   "matched": 3,
+   "points": 3,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Tranquility Cove": {
+   "centre_diff": 0.001,
+   "location_id": "tranquility-cove",
+   "matched": 59,
+   "points": 59,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Veilstone Cape": {
+   "centre_diff": 0.008,
+   "location_id": "veilstone-cape",
+   "matched": 20,
+   "points": 20,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Cobalt Coastlands: Windbreak Stand": {
+   "centre_diff": 0.027,
+   "location_id": "windbreak-stand",
+   "matched": 8,
+   "points": 8,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"
@@ -606,11 +491,47 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Coronet Highlands: Bolderoll Ravine": {
+   "centre_diff": 0.01,
+   "location_id": "bolderoll-ravine",
+   "matched": 18,
+   "points": 18,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Coronet Highlands: Celestica Ruins": {
    "centre_diff": 0.011,
    "location_id": "celestica-ruins",
    "matched": 11,
    "points": 11,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Coronet Highlands: Celestica Trail": {
+   "centre_diff": 0.013,
+   "location_id": "celestica-trail",
+   "matched": 14,
+   "points": 14,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Coronet Highlands: Clamberclaw Cliffs": {
+   "centre_diff": 0.01,
+   "location_id": "clamberclaw-cliffs",
+   "matched": 9,
+   "points": 9,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Coronet Highlands: Cloudcap Pass": {
+   "centre_diff": 0.011,
+   "location_id": "cloudcap-pass",
+   "matched": 7,
+   "points": 7,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"
@@ -633,6 +554,15 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Coronet Highlands: Heavenward Lookout": {
+   "centre_diff": 0.003,
+   "location_id": "heavenward-lookout",
+   "matched": 23,
+   "points": 23,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Coronet Highlands: Lonely Spring": {
    "centre_diff": 0.013,
    "location_id": "lonely-spring",
@@ -651,11 +581,74 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Coronet Highlands: Primeval Grotto": {
+   "centre_diff": 0.014,
+   "location_id": "primeval-grotto",
+   "matched": 2,
+   "points": 2,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Coronet Highlands: Sacred Plaza": {
+   "centre_diff": 0.005,
+   "location_id": "sacred-plaza",
+   "matched": 17,
+   "points": 17,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Coronet Highlands: Sonorous Path": {
+   "centre_diff": 0.01,
+   "location_id": "sonorous-path",
+   "matched": 10,
+   "points": 10,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Coronet Highlands: Stonetooth Rows": {
+   "centre_diff": 0.024,
+   "location_id": "stonetooth-rows",
+   "matched": 6,
+   "points": 6,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Coronet Highlands: Wayward Wood": {
+   "centre_diff": 0.007,
+   "location_id": "wayward-wood",
+   "matched": 18,
+   "points": 18,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Crimson Mirelands: Bolderoll Slope": {
    "centre_diff": 0.021,
    "location_id": "bolderoll-slope",
    "matched": 11,
    "points": 11,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Crimson Mirelands: Cloudpool Ridge": {
+   "centre_diff": 0.022,
+   "location_id": "cloudpool-ridge",
+   "matched": 25,
+   "points": 25,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Crimson Mirelands: Cottonsedge Prairie": {
+   "centre_diff": 0.009,
+   "location_id": "cottonsedge-prairie",
+   "matched": 12,
+   "points": 12,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"
@@ -669,11 +662,56 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Crimson Mirelands: Diamond Heath": {
+   "centre_diff": 0.009,
+   "location_id": "diamond-heath",
+   "matched": 8,
+   "points": 8,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Crimson Mirelands: Droning Meadow": {
+   "centre_diff": 0.015,
+   "location_id": "droning-meadow",
+   "matched": 18,
+   "points": 18,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Crimson Mirelands: Gapejaw Bog": {
    "centre_diff": 0.004,
    "location_id": "gapejaw-bog",
    "matched": 49,
    "points": 49,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Crimson Mirelands: Golden Lowlands": {
+   "centre_diff": 0.001,
+   "location_id": "golden-lowlands",
+   "matched": 22,
+   "points": 22,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Crimson Mirelands: Holm of Trials": {
+   "centre_diff": 0.004,
+   "location_id": "holm-of-trials",
+   "matched": 46,
+   "points": 46,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Crimson Mirelands: Lake Valor": {
+   "centre_diff": 0.013,
+   "location_id": "hisui-lake-valor",
+   "matched": 5,
+   "points": 5,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"
@@ -696,6 +734,51 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Crimson Mirelands: Solaceon Ruins": {
+   "centre_diff": 0.014,
+   "location_id": "hisui-solaceon-ruins",
+   "matched": 2,
+   "points": 2,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Crimson Mirelands: Ursa’s Ring": {
+   "centre_diff": 0.003,
+   "location_id": "ursas-ring",
+   "matched": 24,
+   "points": 24,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Obsidian Fieldlands: Aspiration Hill": {
+   "centre_diff": 0.024,
+   "location_id": "aspiration-hill",
+   "matched": 6,
+   "points": 6,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Obsidian Fieldlands: Deertrack Heights": {
+   "centre_diff": 0.011,
+   "location_id": "deertrack-heights",
+   "matched": 14,
+   "points": 14,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Obsidian Fieldlands: Deertrack Path": {
+   "centre_diff": 0.015,
+   "location_id": "deertrack-path",
+   "matched": 8,
+   "points": 8,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Obsidian Fieldlands: Floaro Gardens": {
    "centre_diff": 0.016,
    "location_id": "floaro-gardens",
@@ -710,6 +793,15 @@
    "location_id": "grueling-grove",
    "matched": 6,
    "points": 6,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Obsidian Fieldlands: Heartwood": {
+   "centre_diff": 0.012,
+   "location_id": "the-heartwood",
+   "matched": 22,
+   "points": 22,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"
@@ -759,6 +851,15 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Obsidian Fieldlands: Oreburrow Tunnel": {
+   "centre_diff": 0.024,
+   "location_id": "oreburrow-tunnel",
+   "matched": 3,
+   "points": 3,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Obsidian Fieldlands: Ramanas Island": {
    "centre_diff": 0.007,
    "location_id": "ramanas-island",
@@ -768,11 +869,38 @@
    "share": 1.0,
    "status": "single-source"
   },
+  "Obsidian Fieldlands: Sandgem Flats": {
+   "centre_diff": 0.002,
+   "location_id": "sandgem-flats",
+   "matched": 32,
+   "points": 32,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
   "Obsidian Fieldlands: Tidewater Dam": {
    "centre_diff": 0.016,
    "location_id": "tidewater-dam",
    "matched": 10,
    "points": 10,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Obsidian Fieldlands: Windswept Run": {
+   "centre_diff": 0.014,
+   "location_id": "windswept-run",
+   "matched": 13,
+   "points": 13,
+   "serebii_confirms": true,
+   "share": 1.0,
+   "status": "single-source"
+  },
+  "Obsidian Fieldlands: Worn Bridge": {
+   "centre_diff": 0.014,
+   "location_id": "worn-bridge",
+   "matched": 2,
+   "points": 2,
    "serebii_confirms": true,
    "share": 1.0,
    "status": "single-source"

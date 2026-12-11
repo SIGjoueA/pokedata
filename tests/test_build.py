@@ -1380,7 +1380,7 @@ class Phase6e2RegionMaps(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='game_map' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%' AND v.row_key NOT LIKE '%shinystash-%' AND v.row_key NOT LIKE '%pkteraraid-%'"), [(0,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM verification v WHERE v.table_name='map_position' AND v.status<>'game-data' AND v.row_key NOT LIKE '%serebii-%' AND v.row_key NOT LIKE '%projectpokemon-%' AND v.row_key NOT LIKE '%shinystash-%' AND v.row_key NOT LIKE '%pkteraraid-%'"), [(0,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM game_map"), [(24 + 4 + 3 + 5 + 3,)])   # 12 + lot 6e-4 (pt 1, dp 1, hgss 2) + lot 6e-5 (bw 1, b2w2 1) + lot 6e-6 (xy 1, oras 1) + lot 6e-7 (sm 4) + lot 7a (za 4) + lot 7b (sv, svmask, svdisk 1 each) + lot 7c (la 5) + lot 7d (sw, swisle, swcrown 1 each)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47 + 19 + 89 + 35 + 35 + 42,)])   # + lot 7a (za 89) + lot 7b (sv 20, svmask 11, svdisk 4) + lot 7c (la 35) + lot 7d (sw 27+, swisle, swcrown: 44)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM map_position"), [(460 + 69 + 53 + 82 + 51 + 63 + 39 + 47 + 19 + 89 + 35 + 35 + 42 + 43,)])   # + lot 7a (za 89) + lot 7b (sv 20, svmask 11, svdisk 4) + lot 7c (la 35) + lot 7e (la 43 sub-places) + lot 7d (sw 27+, swisle, swcrown: 44)
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id IN ('pokeyellow','pokegold','pokecrystal','pokeruby','pokeemerald','pokefirered')"), [(6,)])
 
     def test_values(self):
@@ -1659,7 +1659,7 @@ class LocationLinkUnique180(unittest.TestCase):
 
     def test_rows_preserved(self):
         db = sqlite3.connect(BUILD / "pokedata.sqlite")
-        self.assertEqual(db.execute("SELECT COUNT(*) FROM location_link WHERE kind='page' AND game_id IS NULL").fetchone()[0], 2445)
+        self.assertEqual(db.execute("SELECT COUNT(*) FROM location_link WHERE kind='page' AND game_id IS NULL").fetchone()[0], 2445 + 88)   # + lot 7e: 43 Hisui sub-places (41 on two sources, 2 on three)
         self.assertEqual(db.execute("SELECT COUNT(*) FROM (SELECT 1 FROM location_link GROUP BY location_id, source_id, kind, language_id, url, ifnull(game_id,'') HAVING COUNT(*) > 1)").fetchone()[0], 0)
         db.close()
 
@@ -1937,7 +1937,7 @@ class Phase7bSvMaps(unittest.TestCase):
 
 
 class Phase7cLaMaps(unittest.TestCase):
-    """Lot 7c: Legends: Arceus positions derived from JS-Finder spawners and the places that contain them; Serebii copies the same extraction (single-source)."""
+    """Lot 7c (35 positions) + lot 7e (43 sub-places, 78 in all): Legends: Arceus positions derived from JS-Finder spawners and the places that contain them; Serebii copies the same extraction (single-source)."""
     @classmethod
     def setUpClass(cls):
         cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
@@ -1951,9 +1951,9 @@ class Phase7cLaMaps(unittest.TestCase):
         self.assertEqual(self.q("SELECT DISTINCT v.status FROM game_map m JOIN verification v ON v.table_name='game_map' AND v.row_key=json_array(m.id) WHERE m.game_id='la'"), [("single-source",)])
 
     def test_positions(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE 'serebii-la-%'"), 35)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE 'serebii-la-%'"), 78)
         self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM map_position p JOIN verification v ON v.table_name='map_position' AND v.row_key=json_array(p.map_id, p.location_id, p.area_id) "
-                                "WHERE p.map_id LIKE 'serebii-la-%' GROUP BY 1"), [("single-source", 35)])
+                                "WHERE p.map_id LIKE 'serebii-la-%' GROUP BY 1"), [("single-source", 78)])
         self.assertEqual(self.one("SELECT COUNT(*) FROM map_position WHERE map_id LIKE 'serebii-la-%' AND (z IS NULL OR (shape IS NOT NULL AND json_extract(shape, '$.derived')<>'convex-hull'))"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p WHERE p.map_id LIKE 'serebii-la-%' AND NOT EXISTS (SELECT 1 FROM location_game g WHERE g.location_id=p.location_id AND g.game_id='la')"), 0)
         self.assertEqual(self.q("SELECT map_id FROM map_position WHERE location_id IN ('horseshoe-plains','obsidian-fieldlands','hisui-lake-verity') ORDER BY location_id"),
@@ -1963,7 +1963,7 @@ class Phase7cLaMaps(unittest.TestCase):
     def test_provenance(self):
         self.assertEqual(self.q("SELECT tier FROM source WHERE id='jsfinder'"), [(2,)])
         self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name IN ('game_map','map_position') AND status IN ('game-data','majority') AND row_key LIKE '%serebii-la-%'"), 0)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='map_position' AND c.row_key LIKE '%serebii-la-%' AND d.source_id='serebii' AND c.agrees=1"), 35)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='map_position' AND c.row_key LIKE '%serebii-la-%' AND d.source_id='serebii' AND c.agrees=1"), 78)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name IN ('game_map','map_position') AND row_key LIKE '%serebii-la-%'"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM source_document WHERE source_id='jsfinder' AND revision='cc805e43aad370fb15993ed4ec385db4d86f1d27'"), 5)
 
@@ -1974,7 +1974,7 @@ class Phase7cLaMaps(unittest.TestCase):
         self.assertIn("z", loc["positions"][0])
         idx = json.loads((API / "map" / "index.json").read_text("utf-8"))
         la = next(g for g in idx["games"] if g["game_id"] == "la")
-        self.assertEqual((la["maps"], la["positions"]), (5, 35))
+        self.assertEqual((la["maps"], la["positions"]), (5, 78))
 
 
 class Phase7dSwshMaps(unittest.TestCase):
@@ -2014,3 +2014,58 @@ class Phase7dSwshMaps(unittest.TestCase):
         idx = json.loads((API / "map" / "index.json").read_text("utf-8"))
         got = {g["game_id"]: g["maps"] for g in idx["games"] if g["game_id"] in ("sw", "swisle", "swcrown")}
         self.assertEqual(got, {"sw": 1, "swisle": 1, "swcrown": 1})
+
+
+class Phase7eLaSubPlaces(unittest.TestCase):
+    """Lot 7e: the 43 Legends: Arceus sub-places skipped in lot 7c: game-text names, links, positions from the places JS-Finder names."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        cls.rep = json.loads((ROOT / "reports" / "phase7e-details.json").read_text("utf-8"))
+        cls.ids = [a["id"] for a in cls.rep["added"]]
+    def one(self, sql, *a): return self.db.execute(sql, a).fetchone()[0]
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+    def inl(self): return ",".join("?" * len(self.ids))
+
+    def test_locations(self):
+        self.assertEqual(len(self.ids), 43)
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM location WHERE id IN ({self.inl()}) AND region_id='hisui'", *self.ids), 43)
+        self.assertEqual(self.q("SELECT id FROM location WHERE region_id='hisui' AND pokeapi_id IS NULL AND id IN (%s)" % self.inl(), *self.ids), [("crevasse-passage",)])   # the only one PokeAPI does not have
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM location_game WHERE game_id='la' AND location_id IN ({self.inl()})", *self.ids), 43)
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM location_area WHERE location_id IN ({self.inl()}) AND id=location_id", *self.ids), 43)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_game WHERE game_id='la'"), 92)
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM location_game WHERE game_id<>'la' AND location_id IN ({self.inl()})", *self.ids), 0)
+        # ids: PokeAPI's identifiers (all 43 places exist there as Hisui locations without encounters)
+        self.assertEqual(sorted(i for i in self.ids if i.startswith("hisui-")), ["hisui-lake-acuity", "hisui-lake-valor", "hisui-solaceon-ruins"])   # PokeAPI identifiers
+        self.assertIn("the-heartwood", self.ids); self.assertIn("sandgem-flats", self.ids)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location WHERE id IN ('lake-valor','lake-acuity','solaceon-ruins')"), 3)   # the Sinnoh places stay
+
+    def test_names(self):
+        self.assertEqual(self.q(f"SELECT game_id IS NULL, COUNT(*) FROM translation WHERE entity_type='location' AND field='name' AND entity_id IN ({self.inl()}) GROUP BY 1 ORDER BY 1", *self.ids),
+                         [(0, 387), (1, 387)])   # 43 places x 9 languages of `la`
+        self.assertEqual(self.q(f"SELECT v.status, COUNT(*) FROM translation t JOIN verification v ON v.table_name='translation' AND v.row_key=json_array(t.entity_type,t.entity_id,t.field,t.language_id,t.game_id,t.version_id) "
+                                f"WHERE t.entity_id IN ({self.inl()}) GROUP BY 1", *self.ids), [("game-data", 774)])
+        self.assertEqual(self.q("SELECT language_id, text FROM translation WHERE entity_id='hisui-lake-valor' AND game_id='la' AND language_id IN ('en','fr') ORDER BY 1"), [("en", "Lake Valor"), ("fr", "Lac Courage")])
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_id='the-heartwood' AND game_id='la' AND language_id='en'"), "The Heartwood")
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM verification WHERE table_name IN ('location','location_area','location_game') AND status<>'game-data' AND row_key IN (SELECT json_array(id) FROM location WHERE id IN ({self.inl()}))", *self.ids), 0)
+
+    def test_links(self):
+        self.assertEqual(self.q(f"SELECT source_id, COUNT(*) FROM location_link WHERE location_id IN ({self.inl()}) GROUP BY 1 ORDER BY 1", *self.ids), [("bulbapedia", 43), ("pokepedia", 2), ("serebii", 43)])
+        self.assertEqual(self.q(f"SELECT v.status, COUNT(DISTINCT l.location_id) FROM location_link l JOIN verification v ON v.table_name='location_link' AND v.row_key=json_array(l.id) WHERE l.location_id IN ({self.inl()}) GROUP BY 1 ORDER BY 1", *self.ids),
+                         [("majority", 41), ("unanimous", 2)])
+        self.assertEqual(self.one("SELECT url FROM location_link WHERE location_id='hisui-lake-acuity' AND source_id='pokepedia'"), "https://www.pokepedia.fr/Lac_Savoir")
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM location_link WHERE location_id IN ({self.inl()}) AND (kind<>'page' OR game_id IS NOT NULL)", *self.ids), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND rule='open' AND row_key LIKE '%\"pokepedia\"%' AND note LIKE '%page de la zone%'"), 40)
+
+    def test_positions(self):
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM map_position WHERE map_id LIKE 'serebii-la-%' AND location_id IN ({self.inl()})", *self.ids), 43)
+        self.assertEqual(self.q(f"SELECT v.status, COUNT(*) FROM map_position p JOIN verification v ON v.table_name='map_position' AND v.row_key=json_array(p.map_id,p.location_id,p.area_id) WHERE p.location_id IN ({self.inl()}) GROUP BY 1", *self.ids),
+                         [("single-source", 43)])
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM map_position WHERE location_id IN ({self.inl()}) AND (z IS NULL OR shape IS NULL)", *self.ids) <= 43, True)
+        # parent area: the sub-place's centre is on the same Hisui map as its area
+        for a in self.rep["added"]:
+            self.assertEqual(self.q("SELECT map_id FROM map_position WHERE location_id=?", a["id"]), [("serebii-la-" + a["parent_area"],)], a["id"])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM map_position p JOIN game_map m ON m.id=p.map_id WHERE m.game_id='la'"), 78)
+        self.assertEqual(self.rep["counts"]["locations_added"], 43)
+        self.assertEqual(sorted(self.rep["unplaced_check"]), sorted(["acuity-cavern", "diamond-settlement", "grandtree-arena", "hisui-snowpoint-temple", "hisui-turnback-cave", "hisui-wayward-cave", "icepeak-arena",
+                                                                     "jubilife-village", "lava-dome-sanctum", "seaside-hollow", "sludge-mound", "temple-of-sinnoh", "valor-cavern", "verity-cavern"]))
