@@ -12045,3 +12045,15 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 637242,go_release,"[""94-costume2020"",""shiny""]",*,3141,"{""release_status"":""released"",""released_on"":""2020-10-24""}",0
 637243,go_release,"[""94-costume2020"",""shiny""]",*,3154,"{""release_status"":""released"",""released_on"":""2020-10-23""}",1
 637244,go_release,"[""94-costume2020"",""shiny""]",*,3155,"{""release_status"":""released"",""released_on"":""2020-10-23""}",1
+739804,go_release,"[""774-blue"",""normal""]",*,8017,"{""region"":""Southern Hemisphere"",""release_status"":""released"",""released_on"":""2026-12-11""}",1
+739805,go_release,"[""774-blue"",""normal""]",*,8018,"{""region"":""Southern Hemisphere"",""release_status"":""released"",""released_on"":""2026-12-11""}",1
+739806,go_release,"[""774-blue"",""normal""]",*,8021,"{""region"":""Southern Hemisphere"",""release_status"":""released"",""released_on"":""2026-12-11""}",1
+739807,go_release,"[""774-green"",""normal""]",*,8017,"{""release_status"":""released"",""released_on"":""2026-10-19""}",1
+739808,go_release,"[""774-green"",""normal""]",*,8018,"{""release_status"":""released"",""released_on"":""2026-10-19""}",1
+739809,go_release,"[""774-green"",""normal""]",*,8019,"{""release_status"":""released"",""released_on"":""2026-10-19""}",1
+739810,go_release,"[""774-red"",""normal""]",*,8017,"{""region"":""Northern Hemisphere"",""release_status"":""released"",""released_on"":""2026-12-11""}",1
+739811,go_release,"[""774-red"",""normal""]",*,8018,"{""region"":""Northern Hemisphere"",""release_status"":""released"",""released_on"":""2026-12-11""}",1
+739812,go_release,"[""774-red"",""normal""]",*,8021,"{""region"":""Northern Hemisphere"",""release_status"":""released"",""released_on"":""2026-12-11""}",1
+739813,go_release,"[""774-yellow"",""normal""]",*,8017,"{""release_status"":""released"",""released_on"":""2026-11-14""}",1
+739814,go_release,"[""774-yellow"",""normal""]",*,8018,"{""release_status"":""released"",""released_on"":""2026-11-14""}",1
+739815,go_release,"[""774-yellow"",""normal""]",*,8020,"{""release_status"":""released"",""released_on"":""2026-11-14""}",1

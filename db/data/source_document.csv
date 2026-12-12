@@ -8008,3 +8008,8 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8014,serebii,https://www.serebii.net/pokearth/hisui/windsweptrun.shtml,2026-12-11,2026-12-11T19:50:11Z,88919bdf2d2e3f341221a11d1ac7549ee8f2943e87d308ac1eabe49aaf684f64
 8015,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Worn_Bridge,2026-12-11,2026-12-11T19:50:11Z,2b4afa59d495921f2a2b3bf9f72a54192fb3ce748d3c0aa41402b2a0cef4ba97
 8016,serebii,https://www.serebii.net/pokearth/hisui/wornbridge.shtml,2026-12-11,2026-12-11T19:50:11Z,102a995a58e4694abd6f148e2d5db500cbcd4c2ad80c3e44d79bca6d50d6f611
+8017,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Minior_(GO) (oldid 4686209),4686209,2026-12-12T05:31:41Z,69cd1e8e0f4824456ae93f2d552fcd075b834b6ee92d8c79c5162d09b3369a94
+8018,pogowiki,https://pokemongo.fandom.com/wiki/Minior (oldid 192821),192821,2026-12-12T05:31:41Z,68e22060118536e5e481a5c9cc313599e4b7bdc360257b5f42fad63085f33782
+8019,serebii,https://www.serebii.net/pokemongo/events/miniorshowers-orionids.shtml,2026-12-12,2026-12-12T05:31:41Z,890cb9daf66f98cf37965092ba24b17fe85167c28c877b3faa7227966c128430
+8020,serebii,https://www.serebii.net/pokemongo/events/miniorshowers-leonids.shtml,2026-12-12,2026-12-12T05:31:41Z,d7eeec74084bf6f50ef6e64846bce7380c1f1c0212648373a91d7ae74d82794b
+8021,serebii,https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml,2026-12-12,2026-12-12T05:31:41Z,75de2da2462a1ad6c87de788ee52db08fca0a1d9103a885b648a709224cd6038

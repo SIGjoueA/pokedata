@@ -3575,6 +3575,10 @@ form_id,variant,released_on,methods,is_regional,region_note,release_status
 760-cape,shiny,2025-11-07,,0,,released
 77-galar,normal,2020-10-23,,0,,released
 77-galar,shiny,2021-05-11,,0,,released
+774-blue,normal,2026-12-11,,1,Southern Hemisphere,released
+774-green,normal,2026-10-19,,0,,released
+774-red,normal,2026-12-11,,1,Northern Hemisphere,released
+774-yellow,normal,2026-11-14,,0,,released
 778-busted,normal,2026-04-01,,0,,released
 78-galar,normal,2020-10-23,,0,,released
 78-galar,shiny,2021-05-11,,0,,released
