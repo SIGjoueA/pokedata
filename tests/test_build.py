@@ -2069,3 +2069,27 @@ class Phase7eLaSubPlaces(unittest.TestCase):
         self.assertEqual(self.rep["counts"]["locations_added"], 43)
         self.assertEqual(sorted(self.rep["unplaced_check"]), sorted(["acuity-cavern", "diamond-settlement", "grandtree-arena", "hisui-snowpoint-temple", "hisui-turnback-cave", "hisui-wayward-cave", "icepeak-arena",
                                                                      "jubilife-village", "lava-dome-sanctum", "seaside-hollow", "sludge-mound", "temple-of-sinnoh", "valor-cavern", "verity-cavern"]))
+
+
+class Phase7fMinior(unittest.TestCase):
+    """Lot 7f: GO release of the Minior core forms (Green, Yellow, Red, Blue); the GAME_MASTER forms were already published."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+
+    def test_rows(self):
+        self.assertEqual(self.q("SELECT form_id, variant, released_on, is_regional, region_note, release_status FROM go_release WHERE form_id LIKE '774-%' ORDER BY form_id"),
+                         [("774-blue", "normal", "2026-12-11", 1, "Southern Hemisphere", "released"), ("774-green", "normal", "2026-10-19", 0, None, "released"),
+                          ("774-red", "normal", "2026-12-11", 1, "Northern Hemisphere", "released"), ("774-yellow", "normal", "2026-11-14", 0, None, "released")])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE form_id IN ('774-orange','774-indigo','774-violet') OR form_id LIKE '774-%-meteor'"), [(0,)])   # not released: no row
+
+    def test_provenance(self):
+        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM go_release r JOIN verification v ON v.table_name='go_release' AND v.row_key=json_array(r.form_id, r.variant) WHERE r.form_id LIKE '774-%' GROUP BY 1"), [("unanimous", 4)])
+        self.assertEqual(self.q("SELECT d.source_id, COUNT(*) FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='go_release' AND c.row_key IN ('[\"774-red\",\"normal\"]','[\"774-blue\",\"normal\"]','[\"774-green\",\"normal\"]','[\"774-yellow\",\"normal\"]') AND c.agrees=1 GROUP BY 1 ORDER BY 1"),
+                         [("bulbapedia", 4), ("pogowiki", 4), ("serebii", 4)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='go_release' AND row_key LIKE '[\"774-%' AND row_key NOT LIKE '[\"774\",%'"), [(0,)])
+
+    def test_game_master_forms_unchanged(self):
+        # the 14 forms of lot 4 carry the same stats and types: cores 218/131/155, meteors 116/194/155, Rock/Flying
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_pokemon WHERE form_id LIKE '774%' AND type1_id='rock' AND type2_id='flying' AND base_sta=155 AND ((base_atk=218 AND base_def=131) OR (base_atk=116 AND base_def=194))"), [(14,)])

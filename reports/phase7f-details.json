@@ -1,0 +1,140 @@
+{
+ "counts": {
+  "rows": 4
+ },
+ "lot": "7f",
+ "rows": [
+  {
+   "form_id": "774-green",
+   "region": null,
+   "released_on": "2026-10-19",
+   "votes": {
+    "bulbapedia": [
+     "2026-10-19",
+     null
+    ],
+    "pogowiki": [
+     "2026-10-19",
+     null
+    ],
+    "serebii": [
+     "2026-10-19",
+     null
+    ]
+   }
+  },
+  {
+   "form_id": "774-yellow",
+   "region": null,
+   "released_on": "2026-11-14",
+   "votes": {
+    "bulbapedia": [
+     "2026-11-14",
+     null
+    ],
+    "pogowiki": [
+     "2026-11-14",
+     null
+    ],
+    "serebii": [
+     "2026-11-14",
+     null
+    ]
+   }
+  },
+  {
+   "form_id": "774-red",
+   "region": "Northern Hemisphere",
+   "released_on": "2026-12-11",
+   "votes": {
+    "bulbapedia": [
+     "2026-12-11",
+     "Northern Hemisphere"
+    ],
+    "pogowiki": [
+     "2026-12-11",
+     "Northern Hemisphere"
+    ],
+    "serebii": [
+     "2026-12-11",
+     "Northern Hemisphere"
+    ]
+   }
+  },
+  {
+   "form_id": "774-blue",
+   "region": "Southern Hemisphere",
+   "released_on": "2026-12-11",
+   "votes": {
+    "bulbapedia": [
+     "2026-12-11",
+     "Southern Hemisphere"
+    ],
+    "pogowiki": [
+     "2026-12-11",
+     "Southern Hemisphere"
+    ],
+    "serebii": [
+     "2026-12-11",
+     "Southern Hemisphere"
+    ]
+   }
+  }
+ ],
+ "sources": {
+  "bulbapedia": {
+   "Blue": [
+    "2026-12-11",
+    "Southern Hemisphere"
+   ],
+   "Green": [
+    "2026-10-19",
+    null
+   ],
+   "Red": [
+    "2026-12-11",
+    "Northern Hemisphere"
+   ],
+   "Yellow": [
+    "2026-11-14",
+    null
+   ]
+  },
+  "pogowiki": {
+   "Blue": [
+    "2026-12-11",
+    "Southern Hemisphere"
+   ],
+   "Green": [
+    "2026-10-19",
+    null
+   ],
+   "Red": [
+    "2026-12-11",
+    "Northern Hemisphere"
+   ],
+   "Yellow": [
+    "2026-11-14",
+    null
+   ]
+  },
+  "serebii": {
+   "Blue": [
+    "2026-12-11",
+    "Southern Hemisphere"
+   ],
+   "Green": [
+    "2026-10-19",
+    null
+   ],
+   "Red": [
+    "2026-12-11",
+    "Northern Hemisphere"
+   ],
+   "Yellow": [
+    "2026-11-14",
+    null
+   ]
+  }
+ }
+}
