@@ -48670,8 +48670,6 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 579834,availability,"[""745"",""violet"",""wild""]",*,1035,"{""detail"":null,""status"":""wild""}",1
 579835,availability,"[""745-dusk"",""scarlet"",""evolve""]",*,1035,"{""detail"":null,""status"":""evolve""}",1
 579836,availability,"[""745-dusk"",""scarlet"",""wild""]",*,1035,"{""detail"":null,""status"":""wild""}",1
-579837,availability,"[""745-dusk"",""shield"",""transfer""]",*,1032,"{""detail"":""home:swisle,swcrown,sv,svmask,svdisk"",""status"":""transfer""}",1
-579838,availability,"[""745-dusk"",""sword"",""transfer""]",*,1032,"{""detail"":""home:swisle,swcrown,sv,svmask,svdisk"",""status"":""transfer""}",1
 579839,availability,"[""745-dusk"",""the-indigo-disk-scarlet"",""evolve""]",*,1035,"{""detail"":null,""status"":""evolve""}",1
 579840,availability,"[""745-dusk"",""the-indigo-disk-scarlet"",""wild""]",*,1035,"{""detail"":null,""status"":""wild""}",1
 579841,availability,"[""745-dusk"",""the-indigo-disk-violet"",""evolve""]",*,1035,"{""detail"":null,""status"":""evolve""}",1
@@ -58700,3 +58698,15 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 594803,availability,"[""479-wash"",""the-isle-of-armor-shield"",""breed""]",*,1062,"{""hatched_form"":""standard""}",1
 594804,availability,"[""479-wash"",""the-isle-of-armor-sword"",""breed""]",*,13,"{""changesFrom"":""Rotom""}",1
 594805,availability,"[""479-wash"",""the-isle-of-armor-sword"",""breed""]",*,1062,"{""hatched_form"":""standard""}",1
+739816,availability,"[""745-dusk"",""shield"",""transfer""]",*,1032,"{""detail"":""home:usum,swisle,swcrown,sv,svmask,svdisk"",""status"":""transfer""}",1
+739817,availability,"[""745-dusk"",""sword"",""transfer""]",*,1032,"{""detail"":""home:usum,swisle,swcrown,sv,svmask,svdisk"",""status"":""transfer""}",1
+739818,availability,"[""745-dusk"",""ultra-moon"",""evolve""]",*,17,"{""form_in_game_data"":true}",1
+739819,availability,"[""745-dusk"",""ultra-moon"",""evolve""]",*,1027,"{""event"":true,""pre_evolution"":""744-own-tempo""}",1
+739820,availability,"[""745-dusk"",""ultra-moon"",""evolve""]",*,8022,"{""usum"":""Evolve Own Tempo Rockruff (Dusk Form)""}",1
+739821,availability,"[""745-dusk"",""ultra-moon"",""evolve""]",*,8023,"{""usul"":""Rocabot Tempo Perso -> Forme Crépusculaire""}",1
+739822,availability,"[""745-dusk"",""ultra-moon"",""evolve""]",*,8024,"{""usum"":""Dusk Form only by evolving Own Tempo Rockruff""}",1
+739823,availability,"[""745-dusk"",""ultra-sun"",""evolve""]",*,17,"{""form_in_game_data"":true}",1
+739824,availability,"[""745-dusk"",""ultra-sun"",""evolve""]",*,1027,"{""event"":true,""pre_evolution"":""744-own-tempo""}",1
+739825,availability,"[""745-dusk"",""ultra-sun"",""evolve""]",*,8022,"{""usum"":""Evolve Own Tempo Rockruff (Dusk Form)""}",1
+739826,availability,"[""745-dusk"",""ultra-sun"",""evolve""]",*,8023,"{""usul"":""Rocabot Tempo Perso -> Forme Crépusculaire""}",1
+739827,availability,"[""745-dusk"",""ultra-sun"",""evolve""]",*,8024,"{""usum"":""Dusk Form only by evolving Own Tempo Rockruff""}",1

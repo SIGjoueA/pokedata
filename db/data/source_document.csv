@@ -8013,3 +8013,6 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8019,serebii,https://www.serebii.net/pokemongo/events/miniorshowers-orionids.shtml,2026-12-12,2026-12-12T05:31:41Z,890cb9daf66f98cf37965092ba24b17fe85167c28c877b3faa7227966c128430
 8020,serebii,https://www.serebii.net/pokemongo/events/miniorshowers-leonids.shtml,2026-12-12,2026-12-12T05:31:41Z,d7eeec74084bf6f50ef6e64846bce7380c1f1c0212648373a91d7ae74d82794b
 8021,serebii,https://www.serebii.net/pokemongo/events/miniorshowers-geminids.shtml,2026-12-12,2026-12-12T05:31:41Z,75de2da2462a1ad6c87de788ee52db08fca0a1d9103a885b648a709224cd6038
+8022,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lycanroc_%28Pok%C3%A9mon%29 (oldid 4680103),4680103,2026-12-15T22:22:07Z,80a7ceb02268d85ccb6ed885da95eaa6eaef1f16f96dcd1a6a416ca9c0d5c0a3
+8023,pokepedia,https://www.pokepedia.fr/Lougaroc (oldid 3639409),3639409,2026-12-15T22:22:07Z,edfae9e26e6b6ae150130be620e54ceac3daec419ac19423d02aed7d8ed6c9f9
+8024,serebii,https://www.serebii.net/pokedex-sm/745.shtml,2026-12-15,2026-12-15T22:22:07Z,ad6bdf0ecc321d033c1709b2826071e1a8f7927fb3f21cf10b25787a17f97303

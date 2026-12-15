@@ -31,7 +31,7 @@
 "locations": 843,
 "encounters": 68105,
 "encounter_sets": 8292,
-"availability": 54519,
+"availability": 54521,
 "shiny_rules": 23,
 "shiny_locks": 162,
 "gen1_tables_placed": 42,
@@ -2178,7 +2178,7 @@
 "swisle:wild": 928,
 "usum:breed": 546,
 "usum:event": 132,
-"usum:evolve": 618,
+"usum:evolve": 620,
 "usum:form-change": 184,
 "usum:gift": 62,
 "usum:npc-trade": 14,
@@ -2955,7 +2955,7 @@
 "swcrown:no-gigantamax-encounter": 12,
 "swisle:fixed-at-capture": 2,
 "swisle:no-gigantamax-encounter": 12,
-"usum:fixed-at-capture": 14,
+"usum:fixed-at-capture": 12,
 "usum:totem": 2,
 "xy:fixed-at-capture": 6,
 "za:fixed-at-capture": 1,
@@ -3144,9 +3144,6 @@ true
 ],
 "713-lord|totem": [
 "la"
-],
-"745-dusk|fixed-at-capture": [
-"usum"
 ],
 "778-totem-busted|totem": [
 "sm",

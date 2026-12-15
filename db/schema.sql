@@ -1,5 +1,5 @@
 -- =============================================================================
--- pokedata : schéma SQLite v1 (1.11.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026, 1.8.0 le 08/12/2026, 1.9.0, 1.10.0 et 1.11.0 le 10/12/2026)
+-- pokedata : schéma SQLite v1 (1.12.0 ; 1.0.0 validé le 25/11/2026, 1.1.0 le 26/11/2026, 1.5.0 et 1.6.0 le 02/12/2026, 1.7.0 le 03/12/2026, 1.8.0 le 08/12/2026, 1.9.0, 1.10.0 et 1.11.0 le 10/12/2026, 1.12.0 le 15/12/2026)
 -- =============================================================================
 -- Projet de fans non officiel. Pokémon et tous les noms, textes et données de
 -- jeu associés © Nintendo, Creatures Inc., GAME FREAK inc. et The Pokémon
@@ -1248,3 +1248,15 @@ CREATE VIEW v_verification_summary AS
 SELECT table_name, status, COUNT(*) AS n
 FROM verification
 GROUP BY table_name, status;
+
+-- « Obtenable » par jeu (1.12.0, migration 0013) : form_game dit seulement que la forme est présente dans les données du jeu ;
+-- l'obtention se lit dans availability. obtainable = 1 si la forme a au moins un statut autre que 'unobtainable' dans une version
+-- du jeu (une version DLC compte le jeu de base et les DLC précédents, comme availability), 0 sinon ; NULL quand availability ne
+-- couvre pas du tout le jeu (frlgsw : aucune ligne de disponibilité).
+CREATE VIEW v_form_game_obtainable AS
+SELECT fg.form_id, fg.game_id,
+  CASE WHEN c.game_id IS NULL THEN NULL
+       ELSE EXISTS (SELECT 1 FROM availability a JOIN version v ON v.id = a.version_id
+                    WHERE a.form_id = fg.form_id AND v.game_id = fg.game_id AND a.status <> 'unobtainable') END AS obtainable
+FROM form_game fg
+LEFT JOIN (SELECT DISTINCT v.game_id FROM availability a JOIN version v ON v.id = a.version_id) c ON c.game_id = fg.game_id;

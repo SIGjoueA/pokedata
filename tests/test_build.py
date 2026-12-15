@@ -106,7 +106,7 @@ class Build(unittest.TestCase):
         strip = lambda rows: [(t, n, " ".join(l.split("--")[0] for l in (q or "").splitlines()).replace(f'"{n}"', n).split()) for t, n, q in rows]
         self.assertEqual(strip(struct([mig[0].read_text("utf-8")] + [p.read_text("utf-8") for p in mig[1:]])),
                          strip(struct([(ROOT / "db" / "schema.sql").read_text("utf-8")])))
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.12.0")   # 1.12.0: migration 0013 (lot 8a)
         d = sqlite3.connect(":memory:")   # 0004 only widens the CHECK: a form-change row is accepted after the migrations
         for p in mig: d.executescript(p.read_text("utf-8"))
         d.execute("PRAGMA foreign_keys = OFF")
@@ -409,7 +409,7 @@ class Battle(unittest.TestCase):
         return json.loads(r[0][0]) if r else None
 
     def test_schema_1_5_tables(self):
-        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
+        self.assertEqual(self.one("SELECT value FROM meta WHERE key='schema_version'"), "1.12.0")   # 1.12.0: migration 0013 (lot 8a)
         for t in ("status_condition", "status_condition_effect", "move_variant_link", "ability_effect", "item_effect"):
             self.assertTrue(self.q("SELECT 1 FROM sqlite_master WHERE name=?", t), t)
         # abilities and items are filled by lot 5e (see Phase5eEffects)
@@ -908,7 +908,7 @@ class Phase5cRaids(unittest.TestCase):
         ep = json.loads((API / "index.json").read_text("utf-8"))["endpoints"]
         for k in ("raid_index", "raid_tiers", "raid_bosses", "raid_tera7", "raid_dens"):
             self.assertIn(k, ep)
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.12.0")   # 1.12.0: migration 0013 (lot 8a)
 
 class Phase5c2Dens(unittest.TestCase):
     """Phase 5, lot 5c-2: Sword/Shield Dynamax dens, Max Lair and crystals (schema 1.6.0)."""
@@ -970,7 +970,7 @@ class Phase5c2Dens(unittest.TestCase):
         self.assertEqual(len(bosses["bosses"]), 930)
         self.assertTrue(all(b["kind"] == "tera-raid" for b in bosses["bosses"]))
         ep = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(ep["schema_version"], "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
+        self.assertEqual(ep["schema_version"], "1.12.0")   # 1.12.0: migration 0013 (lot 8a)
         self.assertGreaterEqual(ep["data_version"], "2026.12.02.8")
         self.assertTrue(ep["endpoints"]["raid_dens"].endswith("raid/dens.json"))
 
@@ -1020,7 +1020,7 @@ class Phase6aLinks(unittest.TestCase):
 
     def test_api(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["schema_version"], "1.11.0")   # 1.11.0: migration 0012 (lot 7a)
+        self.assertEqual(idx["schema_version"], "1.12.0")   # 1.12.0: migration 0013 (lot 8a)
         self.assertGreaterEqual(idx["data_version"], "2026.12.03.1")
         self.assertTrue(idx["endpoints"]["map_index"].endswith("map/index.json"))
         self.assertTrue(idx["endpoints"]["map"].endswith("map/{game_id}.json"))
@@ -1882,7 +1882,7 @@ class Phase7aZaMaps(unittest.TestCase):
         idx = json.loads((API / "map" / "index.json").read_text("utf-8"))
         za = next(g for g in idx["games"] if g["game_id"] == "za")
         self.assertEqual((za["maps"], za["positions"]), (4, 89))
-        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.11.0")
+        self.assertEqual(json.loads((API / "index.json").read_text("utf-8"))["schema_version"], "1.12.0")
         rb = json.loads((API / "map" / "rb.json").read_text("utf-8"))   # existing fields unchanged
         self.assertNotIn("layer_kind", rb["maps"][0])
 
@@ -2093,3 +2093,75 @@ class Phase7fMinior(unittest.TestCase):
     def test_game_master_forms_unchanged(self):
         # the 14 forms of lot 4 carry the same stats and types: cores 218/131/155, meteors 116/194/155, Rock/Flying
         self.assertEqual(self.q("SELECT COUNT(*) FROM go_pokemon WHERE form_id LIKE '774%' AND type1_id='rock' AND type2_id='flying' AND base_sta=155 AND ((base_atk=218 AND base_def=131) OR (base_atk=116 AND base_def=194))"), [(14,)])
+
+
+
+class Phase8aObtainable(unittest.TestCase):
+    """Lot 8a: an event Pokémon passes 'evolve' on to its evolution (Dusk Form Lycanroc, Ultra Sun / Ultra Moon) and the API says, per game,
+    whether a form can be obtained (schema 1.12.0, migration 0013, view v_form_game_obtainable)."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+    def form(self, fid): return json.loads((API / "form" / f"{fid}.json").read_text("utf-8"))
+
+    def test_rule_rows(self):
+        self.assertEqual(self.q("SELECT version_id, status, detail, in_regional_dex FROM availability WHERE form_id='745-dusk' AND version_id LIKE 'ultra-%' ORDER BY 1"),
+                         [("ultra-moon", "evolve", None, 1), ("ultra-sun", "evolve", None, 1)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(54521,)])        # 54519 + the 2 rows of the lot
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='745-dusk' AND version_id IN ('sun', 'moon')"), [(0,)])   # not obtainable in Sun / Moon
+        # the Own Tempo Rockruff of the event is still event-only (no wild / gift / breed) in Ultra Sun / Ultra Moon
+        self.assertEqual(self.q("SELECT DISTINCT status FROM availability WHERE form_id='744-own-tempo' AND version_id LIKE 'ultra-%'"), [("event",)])
+        # breeding rule unchanged by the lot: same number of 'breed' rows as before
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8064,)])
+        # forms already obtainable keep their rows: Ivysaur has no 'evolve' in Black from the Bulbasaur event (transfer rows stay)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='2' AND version_id='black' AND status='transfer'"), [(1,)])
+        # HOME: Dusk Form Lycanroc can now also come from Ultra Sun / Ultra Moon
+        self.assertEqual(self.q("SELECT detail FROM availability WHERE form_id='745-dusk' AND version_id='sword' AND status='transfer'"),
+                         [("home:usum,swisle,swcrown,sv,svmask,svdisk",)])
+
+    def test_provenance(self):
+        rk = '["745-dusk","ultra-sun","evolve"]'
+        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM verification v WHERE v.table_name='availability' AND v.row_key IN (?, ?) GROUP BY 1", rk, rk.replace("sun", "moon")),
+                         [("manual", 2)])
+        self.assertEqual(self.q("SELECT d.source_id, c.agrees FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='availability' AND c.row_key=? ORDER BY 1", rk),
+                         [("bulbapedia", 1), ("pkhex", 1), ("pkhex", 1), ("pokepedia", 1), ("serebii", 1)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='availability' AND row_key LIKE '[\"745-dusk\",\"ultra-%'"), [(0,)])
+
+    def test_view(self):
+        v = lambda f, g: self.q("SELECT obtainable FROM v_form_game_obtainable WHERE form_id=? AND game_id=?", f, g)
+        self.assertEqual(v("745-dusk", "usum"), [(1,)])
+        self.assertEqual(v("745-dusk", "sm"), [])                  # no form_game row for Dusk Form in Sun / Moon
+        self.assertEqual([v("801-original", "sm"), v("801-original", "usum")], [[(0,)], [(0,)]])
+        self.assertEqual([v("670-eternal", g) for g in ("xy", "oras", "sm", "usum")], [[(0,)]] * 4)
+        self.assertEqual(v("1", "frlgsw"), [(None,)])               # availability does not cover Fire Red / Leaf Green + Sword/Shield
+        self.assertEqual(v("1", "rb"), [(1,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM v_form_game_obtainable"), self.q("SELECT COUNT(*) FROM form_game"))
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
+        # the 92 present-but-not-obtainable lines include no form of a game without availability
+        self.assertEqual(self.q("SELECT COUNT(*) FROM v_form_game_obtainable WHERE obtainable IS NULL AND game_id<>'frlgsw'"), [(0,)])
+
+    def test_api(self):
+        f = self.form("745-dusk")
+        self.assertIs(f["games"]["usum"]["obtainable"], True)
+        self.assertNotIn("sm", f["games"])
+        for g in ("sm", "usum"): self.assertIs(self.form("801-original")["games"][g]["obtainable"], False)
+        e = self.form("670-eternal")["games"]
+        self.assertEqual([e[g]["obtainable"] for g in ("xy", "oras", "sm", "usum")], [False] * 4)
+        self.assertNotIn("obtainable", self.form("1")["games"]["frlgsw"])
+        self.assertTrue(self.form("1")["games"]["rb"]["obtainable"])
+        # existing fields unchanged
+        for k in ("types", "stats", "height_dm", "weight_hg", "catch_rate"): self.assertIn(k, f["games"]["usum"])
+        sp = json.loads((API / "pokemon" / "745.json").read_text("utf-8"))
+        self.assertEqual(next(x for x in sp["forms"] if x["id"] == "745-dusk")["games"]["usum"]["obtainable"], True)
+
+    def test_api_matches_view(self):
+        view = {(f, g): o for f, g, o in self.q("SELECT form_id, game_id, obtainable FROM v_form_game_obtainable")}
+        seen = 0
+        for p in (API / "form").glob("*.json"):
+            o = json.loads(p.read_text("utf-8"))
+            for g, e in o["games"].items():
+                exp = view[(o["id"], g)]
+                self.assertEqual(e.get("obtainable"), None if exp is None else bool(exp), (o["id"], g))
+                seen += 1
+        self.assertEqual(seen, 17497)

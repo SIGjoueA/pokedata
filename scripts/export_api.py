@@ -68,6 +68,15 @@ def main():
     for r in q("SELECT * FROM form_ability"):
         if okv("form_ability", rk(r["form_id"], r["game_id"])):
             abil[(r["form_id"], r["game_id"])][r["slot"]] = r["ability_id"]
+    # « obtainable » (schema 1.12.0, lot 8a): form_game = present in the game's data; obtaining is read in availability.
+    # True when the form has a verified status other than 'unobtainable' in a version of the game, False otherwise; absent
+    # when availability does not cover the game at all (frlgsw). Same rule as the SQLite view v_form_game_obtainable.
+    _vgame = {r["id"]: r["game_id"] for r in q("SELECT id, game_id FROM version")}
+    obt_cov, obt_yes = set(), set()
+    for r in q("SELECT form_id, version_id, status FROM availability"):
+        if okv("availability", rk(r["form_id"], r["version_id"], r["status"])):
+            obt_cov.add(_vgame[r["version_id"]])
+            if r["status"] != "unobtainable": obt_yes.add((r["form_id"], _vgame[r["version_id"]]))
     fgame = collections.defaultdict(dict)
     for r in q("SELECT * FROM form_game"):
         key = rk(r["form_id"], r["game_id"])
@@ -83,6 +92,8 @@ def main():
             e["abilities"] = abil[(r["form_id"], r["game_id"])]
         if r["extra"]:
             e["note"] = json.loads(r["extra"])
+        if r["game_id"] in obt_cov:
+            e["obtainable"] = (r["form_id"], r["game_id"]) in obt_yes
         fgame[r["form_id"]][r["game_id"]] = {k: v for k, v in e.items() if v is not None}
 
     disc = collections.defaultdict(list)

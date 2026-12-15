@@ -40,8 +40,8 @@ Adresses = identifiants du Pokédex (numéro national, `{numéro}-{forme}` pour 
 |---|---|
 | `api/v1/index.json` | versions, compteurs, liste des points d'accès |
 | `api/v1/pokemon/index.json` | toutes les espèces (noms, formes, types actuels) |
-| `api/v1/pokemon/{id}.json` | une espèce, ses formes et leurs données par jeu |
-| `api/v1/form/{form_id}.json` | une forme (ex. `6-mega-x`, `37-alola`) |
+| `api/v1/pokemon/{id}.json` | une espèce, ses formes et leurs données par jeu (`games.{jeu}` : une entrée par jeu où la forme est **présente dans les données du jeu**, avec `obtainable`, voir ci-dessous) |
+| `api/v1/form/{form_id}.json` | une forme (ex. `6-mega-x`, `37-alola`) ; `games.{jeu}.obtainable` (schéma 1.12.0) : `true` si la forme est obtenable dans au moins une version du jeu (statut de `availability` autre que `unobtainable`, DLC cumulés), `false` si elle est présente dans les données du jeu sans y être obtenable (ex. `801-original` en SM/USUM), absent quand la disponibilité ne couvre pas le jeu (`frlgsw`) |
 | `api/v1/ability/{id}.json` | un talent, ses noms et ses porteurs par jeu |
 | `api/v1/evolution/{chain_id}.json` | une famille d'évolution : paires de formes et méthodes par jeu (id de chaîne PokeAPI, donné par `pokemon/{id}.json`) |
 | `api/v1/pokedex/index.json`, `pokedex/{pokedex_id}.json` | Pokédex régionaux par jeu (ex. `sv-paldea`, `xy-kalos-coastal`) et leurs numéros |

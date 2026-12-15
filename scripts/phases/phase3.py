@@ -652,6 +652,8 @@ for _g in P3_GAMES:
         if not _k or _r["form"] == 0: continue
         if list(_r["egg"]) == [15, 15]: NO_HATCH[(_k, _g)] = "egg-group-undiscovered"
         elif _r["species"] == 479: NO_HATCH[(_k, _g)] = "hatches-standard-form"
+EV_CAND = {}      # (game, version) -> forms whose pre-evolution is an event Pokémon of that version (lot 8a)
+EV_EVOLVE = []    # (game, version, form): 'evolve' rows given only because the pre-evolution is an event Pokémon (lot 8a)
 NO_HATCH_HIT = []   # (game, version, form, reason): breeding rows no longer given
 for g in P3_GAMES:
     forms_g = sorted({f for (f, gg) in present if gg == g})
@@ -694,6 +696,19 @@ for g in P3_GAMES:
                             if _ == 1: NO_HATCH_HIT.append((g, v, f, NO_HATCH[(f, g)]))
                             continue
                         s[f].add("breed")
+        # Evolution from a form that only an event gives (lot 8a, 15/12/2026): candidates are the forms whose pre-evolution has an
+        # event in the same version (a chain of such evolutions included; Pikachu of Yellow stays excluded). They get an 'evolve'
+        # row in the final loop below ONLY when nothing else makes them obtainable there (no wild / gift / trade / evolve /
+        # breed / transfer row): the forms already obtainable keep their rows. The breeding rule is unchanged (plan §60).
+        _ev_added = set()
+        _ch = True
+        while _ch:
+            _ch = False
+            for f in forms_g:
+                if "evolve" in s[f] or f in _ev_added: continue
+                if any((g, p_) not in NO_EVOLVE and ("event" in src_of(g, v, p_) or p_ in _ev_added) for p_ in pre[f]):
+                    _ev_added.add(f); _ch = True
+        EV_CAND[(g, v)] = _ev_added
         s["_wild_detail"] = det_wild
         st[v] = s
     ST_ALL[g] = st
@@ -730,6 +745,8 @@ for g in order:
                     ok = [o for o in srcs if o in P3_GAMES and o != g and (native_any(o, f) or any(FINAL.get((o, ov, f), set()) - {"unobtainable"} for ov in VERSIONS_OF[o]))]
                     if ok: tr.append(meth + ":" + ",".join(ok))
                 if tr: stats.add("transfer"); details["transfer"] = ";".join(tr)
+            if not stats and f in EV_CAND.get((g, v), ()):   # lot 8a: nothing else gives the form, an event pre-evolution evolves into it
+                stats.add("evolve"); EV_EVOLVE.append((g, v, f))
             if "event" in src_of(g, v, f): stats.add("event")
             if not stats: stats.add("unobtainable")
             FINAL[(g, v, f)] = stats
@@ -966,6 +983,30 @@ for _i, _row in enumerate(avail_rows):
                      + (" or held by the Japanese 7-Eleven / Pokémon Center Latios events (Aug.-Sept. 2015)" if f == "381-mega" else ", no X/Y event")
                      + " (Bulbapedia, Poképédia, Serebii); usable in X/Y (PKHeX: held item, not unreleased). Showdown gen6xy = X/Y period before ORAS."))
     FC_MANUAL_DONE = globals().setdefault("FC_MANUAL_DONE", []); FC_MANUAL_DONE.append((f, v, b_ok, p_ok, s_ok, k_ok))
+# 1b. Lot 8a (15/12/2026): 'evolve' rows given because the pre-evolution is an event Pokémon (EV_EVOLVE: only Dusk Form Lycanroc,
+# from the Own Tempo Rockruff of the Ultra Sun / Ultra Moon event). Source: PKHeX (event + evolution tree), confirmed by Bulbapedia,
+# Poképédia and Serebii (3 of 3) → status 'manual' (the row is not read from one game file but derived from two, then checked).
+if EV_EVOLVE:
+    assert {f for _, _, f in EV_EVOLVE} == {"745-dusk"} and {g for g, _, _ in EV_EVOLVE} == {"usum"}, sorted(EV_EVOLVE)
+    _b_txt, d_b8 = _wiki_doc("bulbapedia", "Lycanroc (Pokémon)")
+    _p_txt, d_p8 = _wiki_doc("pokepedia", "Lougaroc")
+    _s_raw, d_s8 = _file_doc("serebii:pokedex-sm-745")
+    _s_txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _s_raw))
+    b8 = "Ultra Sun|v2=Ultra Moon" in _b_txt and "[[Evolution|Evolve]] {{a|Own Tempo}} {{p|Rockruff}} <small>('''Dusk Form''')</small>" in _b_txt
+    p8 = "Depuis {{Jeu|USUL}}, certains [[Rocabot]] peuvent être obtenus avec le talent [[Tempo Perso]] et peuvent uniquement évoluer en forme Crépusculaire" in _p_txt
+    s8 = "Its Dusk Form can only be obtained by evolving Rockruff with the ability Own Tempo between 5pm and 6pm (Ultra Sun) or 5am and 6am (Ultra Moon)" in _s_txt
+    assert b8 and p8 and s8, (b8, p8, s8)
+    for g, v, f in EV_EVOLVE:
+        rk = row_key(f, v, "evolve")
+        citations[:] = [c for c in citations if not (c[0] == "availability" and c[1] == rk)]
+        verifs[:] = [x for x in verifs if not (x[0] == "availability" and x[1] == rk)]
+        for d_, o_, ok_ in [(d_b8, {"usum": "Evolve Own Tempo Rockruff (Dusk Form)"}, b8), (d_p8, {"usul": "Rocabot Tempo Perso -> Forme Crépusculaire"}, p8),
+                            (d_s8, {"usum": "Dusk Form only by evolving Own Tempo Rockruff"}, s8),
+                            (d_pkxev, {"pre_evolution": "744-own-tempo", "event": True}, True),
+                            (_FG_DOC.get(row_key(f, g)) or d_pkxenc[DKEY[g]], {"form_in_game_data": True}, True)]:
+            citations.append(("availability", rk, "*", d_, canon(o_), 1 if ok_ else 0))
+        val = canon(["evolve", None, 1])
+        verifs.append(("availability", rk, "*", "manual", sha256_text(val), sha256_text(f"bulbapedia:{b8}|pokepedia:{p8}|serebii:{s8}|pkhex:event+evolution")))
 # 2. Breeding: forms an Egg never hatches as (NO_HATCH) — the 'breed' rows given before 2026.11.26.10 are not given
 _cp_txt, d_bcp = _wiki_doc("bulbapedia", "Cosplay Pikachu")
 _cap_txt, d_bcap = _wiki_doc("bulbapedia", "Pikachu in a cap")

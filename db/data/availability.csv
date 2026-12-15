@@ -52570,8 +52570,8 @@ form_id,version_id,status,detail,in_regional_dex
 744-own-tempo,violet,wild,,1
 745-dusk,scarlet,evolve,,1
 745-dusk,scarlet,wild,,1
-745-dusk,shield,transfer,"home:swisle,swcrown,sv,svmask,svdisk",0
-745-dusk,sword,transfer,"home:swisle,swcrown,sv,svmask,svdisk",0
+745-dusk,shield,transfer,"home:usum,swisle,swcrown,sv,svmask,svdisk",0
+745-dusk,sword,transfer,"home:usum,swisle,swcrown,sv,svmask,svdisk",0
 745-dusk,the-crown-tundra-shield,evolve,,1
 745-dusk,the-crown-tundra-shield,wild,max-raid,1
 745-dusk,the-crown-tundra-sword,evolve,,1
@@ -52588,6 +52588,8 @@ form_id,version_id,status,detail,in_regional_dex
 745-dusk,the-teal-mask-scarlet,wild,,1
 745-dusk,the-teal-mask-violet,evolve,,1
 745-dusk,the-teal-mask-violet,wild,,1
+745-dusk,ultra-moon,evolve,,1
+745-dusk,ultra-sun,evolve,,1
 745-dusk,violet,evolve,,1
 745-dusk,violet,wild,,1
 745-midnight,moon,event,,1
