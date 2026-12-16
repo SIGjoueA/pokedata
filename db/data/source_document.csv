@@ -8016,3 +8016,8 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8022,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Lycanroc_%28Pok%C3%A9mon%29 (oldid 4680103),4680103,2026-12-15T22:22:07Z,80a7ceb02268d85ccb6ed885da95eaa6eaef1f16f96dcd1a6a416ca9c0d5c0a3
 8023,pokepedia,https://www.pokepedia.fr/Lougaroc (oldid 3639409),3639409,2026-12-15T22:22:07Z,edfae9e26e6b6ae150130be620e54ceac3daec419ac19423d02aed7d8ed6c9f9
 8024,serebii,https://www.serebii.net/pokedex-sm/745.shtml,2026-12-15,2026-12-15T22:22:07Z,ad6bdf0ecc321d033c1709b2826071e1a8f7927fb3f21cf10b25787a17f97303
+8025,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Rockruff_%28Pok%C3%A9mon%29 (oldid 4672556) [lot 8b snapshot],4672556,2026-12-16T18:24:52Z,ca4aaa18ca8aa93cc9b8a5493e81a6a6dad087756b00b76d2a7443b3f7e8c73c
+8026,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Phione_%28Pok%C3%A9mon%29 (oldid 2026-12-16),2026-12-16,2026-12-16T18:24:52Z,b949e4d726b15f9b921bf40cc9dd64b468f09017f7856dccee515feb07994ec1
+8027,pokepedia,https://www.pokepedia.fr/Phione (oldid 3639418),3639418,2026-12-16T18:24:52Z,2b0e6bf0daca58c5c816edc6e26c3876548436fea01433b64a92aa0ac5255e31
+8028,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Vivillon_%28Pok%C3%A9mon%29 (oldid 2026-12-16),2026-12-16,2026-12-16T18:24:52Z,937759119aaebaaee3fc4e576bf01717ff20221d961d19101774c6ff3077bcf4
+8029,pokepedia,https://www.pokepedia.fr/Prismillon (oldid 3636580),3636580,2026-12-16T18:24:52Z,c9ad8b761648d0b0c053bc28b0f3e06d8e23fbee8bf5b1f102dcb923ea26d505

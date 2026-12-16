@@ -1069,6 +1069,107 @@ for g in P3_GAMES:
         st_ = "manual" if (b_ok and p_ok) else "disputed"
         verifs.append(("shiny_rule", rk, "*", st_, sha256_text(canon([odds, cond])), sha256_text(f"bulbapedia:{b_ok}|pokepedia:{p_ok}")))
         if st_ in PUBLISHED: shiny_rows.append([g, method, odds, cond])
+# 3. Lot 8b (16/12/2026): breeding from an event parent (option A, without cascade; plan §61). A member of a family that has an
+# 'event' status in a version counts as a source for 'breed' on the first stage of its family, in the SAME version, in addition to the
+# native statuses of the current rule. Conditions: the parent's species is not in the Undiscovered group and the parent form can breed
+# (not NO_HATCH: Pikachu in a cap / Cosplay, Rotom appliances; not Ash-Greninja); the target hatches as that form (not NO_HATCH, not the
+# Fancy / Poké Ball patterns of Vivillon, whose pattern depends on the console region) and is not Manaphy (breeding Manaphy gives Phione:
+# an event Manaphy gives 'breed' to Phione). Hisui's regional evolutions (Typhlosion, Samurott, Decidueye) have no pre-evolution in
+# Scarlet / Violet, but an Egg gives the Johto / Unova first stage, which evolves into the regional form only in Legends: Arceus: no
+# 'breed'. Added AFTER every other availability step (evolution, transfer, form change, lot 8a): no cascade, no existing row removed.
+EV_BREED = {}        # (form, version) -> event parents that give the 'breed' row
+EV_BREED_REMOVED_UNOBT = []   # 'unobtainable' rows replaced by the new 'breed' row (a form that can be bred is not unobtainable)
+HISUI_EVO_SV = {"157-hisui", "503-hisui", "724-hisui"}
+VIVILLON_CONSOLE = {"666-fancy", "666-poke-ball"}
+_ev_pre = collections.defaultdict(set)      # (game, form) -> pre-evolutions in that game
+for _g in P3_GAMES:
+    for _a, _b in evo_game[_g] | evo_game[DLC_BASE.get(_g, _g)]: _ev_pre[(_g, _b)].add(_a)
+def _ev_roots(f, g):
+    seen, todo = set(), [f]
+    while todo:
+        x = todo.pop()
+        if x in seen: continue
+        seen.add(x); todo += list(_ev_pre[(g, x)])
+    return {r for r in seen if not _ev_pre[(g, r)]}
+_av_now = collections.defaultdict(set)
+for _r in avail_rows: _av_now[(_r[0], _r[1])].add(_r[2])
+_dex_now = {(r[0], r[1]): r[4] for r in avail_rows}
+for g in P3_GAMES:
+    if P3_GEN[g] < 2 or g in NO_BREED: continue
+    forms_g = sorted({f for (f, gg) in present if gg == g})
+    for v in VERSIONS_OF[g]:
+        for x in forms_g:
+            if "event" not in _av_now.get((x, v), ()): continue
+            if "undiscovered" in egg_of[sp_of[x]] or (x, g) in NO_HATCH or x in ("658-battle-bond", "658-ash"): continue
+            targets = {"489"} if x == "490" else _ev_roots(x, g)
+            for t in sorted(targets):
+                if (t, g) not in present or "breed" in _av_now.get((t, v), ()): continue
+                if (t, g) in NO_HATCH or t in VIVILLON_CONSOLE or t == "490" or (t in HISUI_EVO_SV and g in ("sv", "svmask", "svdisk")): continue
+                EV_BREED.setdefault((t, v), set()).add(x)
+for (t, v), parents in sorted(EV_BREED.items()):
+    g = GAME_OF_VERSION[v]
+    if _av_now.get((t, v)) == {"unobtainable"}:
+        idx = [i for i, r in enumerate(avail_rows) if r[0] == t and r[1] == v and r[2] == "unobtainable"]
+        for _i in reversed(idx):
+            EV_BREED_REMOVED_UNOBT.append(avail_rows[_i]); del avail_rows[_i]
+        rk_u = row_key(t, v, "unobtainable")
+        citations[:] = [c for c in citations if not (c[0] == "availability" and c[1] == rk_u)]
+        verifs[:] = [x_ for x_ in verifs if not (x_[0] == "availability" and x_[1] == rk_u)]
+        dex = EV_BREED_REMOVED_UNOBT[-1][4]
+    else:
+        dex = _dex_now[(t, v)]
+    avail_rows.append([t, v, "breed", None, dex])
+    p3_avail[(g, "breed")] += 1
+
+# Provenance of the lot 8b 'breed' rows: derived rule "breed from an event parent", status 'manual' (PKHeX: the event and the egg
+# groups / evolution tree; the breeding mechanics confirmed by Bulbapedia « Pokémon breeding » is not re-cited per row), except
+# 744-own-tempo in Ultra Sun / Ultra Moon ('single-source': Bulbapedia « Rockruff (Pokémon) », revision 4672556, the only wiki that
+# states it; PKHeX confirms the event and the Field egg group) and Phione (489), whose rows cite Bulbapedia and Poképédia « Phione ».
+if EV_BREED:
+    _m_rk = MAN["lot8b:bulbapedia:Rockruff (Pokémon)"]   # distinct cache key: the GO document of the same revision keeps its own content
+    _b_rk = (ROOT / _m_rk["path"]).read_text("utf-8")
+    d_b_rk = doc("bulbapedia", _m_rk["url"] + f" (oldid {_m_rk['revision']}) [lot 8b snapshot]", _m_rk["revision"], _m_rk["sha256"])
+    _b_ph, d_b_ph = _wiki_doc("bulbapedia", "Phione (Pokémon)")
+    _p_ph, d_p_ph = _wiki_doc("pokepedia", "Phione")
+    _b_vi, d_b_vi = _wiki_doc("bulbapedia", "Vivillon (Pokémon)")
+    _p_vi, d_p_vi = _wiki_doc("pokepedia", "Prismillon")
+    rk_ok = "[[#In events|Events]] or [[breed]] event Rockruff <small>('''Own Tempo Form''')</small>" in _b_rk and \
+            "Rockruff with Own Tempo and Dusk Form Lycanroc can {{pkmn|breeding|breed}} to produce more Rockruff with Own Tempo" in _b_rk
+    ph_b = "{{pkmn|breeding|Breed}} {{p|Manaphy}}" in _b_ph
+    ph_p = "il ne lui est affilié que par [[reproduction]]" in _p_ph
+    vi_p = "les Œufs créés donnent toujours un [[Lépidonille]] de la région configurée dans la console" in _p_vi
+    assert rk_ok and ph_b and ph_p and vi_p, (rk_ok, ph_b, ph_p, vi_p)
+    for (t, v), parents in sorted(EV_BREED.items()):
+        g = GAME_OF_VERSION[v]
+        rk = row_key(t, v, "breed")
+        dex = next(r[4] for r in avail_rows if r[0] == t and r[1] == v and r[2] == "breed")
+        val = canon(["breed", None, dex])
+        par = sorted(parents)
+        citations.append(("availability", rk, "*", d_pkxev or d_pkxenc[DKEY[g]],
+                          canon({"rule": "breed from event parent", "event_parents": par}), 1))
+        if t == "744-own-tempo" and g == "usum":
+            citations.append(("availability", rk, "*", d_b_rk, canon({"usum_own_tempo": "Events or breed event Rockruff"}), 1))
+            verifs.append(("availability", rk, "*", "single-source", sha256_text(val),
+                           sha256_text(f"rule:breed-from-event-parent|bulbapedia:4672556:{rk_ok}|pkhex:event+egg-group-field")))
+        elif t == "489":
+            citations.append(("availability", rk, "*", d_b_ph, canon({"breeding": "Breed Manaphy"}), 1 if ph_b else 0))
+            citations.append(("availability", rk, "*", d_p_ph, canon({"reproduction": "affilié à Manaphy par reproduction"}), 1 if ph_p else 0))
+            verifs.append(("availability", rk, "*", "manual", sha256_text(val),
+                           sha256_text(f"rule:breed-from-event-parent|bulbapedia:{ph_b}|pokepedia:{ph_p}|pkhex:event")))
+        else:
+            verifs.append(("availability", rk, "*", "manual", sha256_text(val), sha256_text(f"rule:breed-from-event-parent|pkhex:event|parents:{','.join(par)}")))
+    # Existing discrepancy, NOT corrected by this lot (open point): 'breed' rows of the Fancy / Poké Ball patterns of Vivillon in X / Y,
+    # given by the family rule, while an Egg always hatches as the pattern of the console region (Poképédia « Prismillon »).
+    for t in sorted(VIVILLON_CONSOLE):
+        for v in ("x", "y"):
+            if not any(r[0] == t and r[1] == v and r[2] == "breed" for r in avail_rows): continue
+            rk = row_key(t, v, "breed")
+            dex = next(r[4] for r in avail_rows if r[0] == t and r[1] == v and r[2] == "breed")
+            discreps.append(("availability", rk, "*", canon(["breed", None, dex]), "open",
+                             canon([{"source": "pokepedia", "document_id": d_p_vi, "value": "breed: pattern of the console region"}]),
+                             "existing breed row kept (family rule): the Fancy / Poké Ball patterns depend on the console region, an Egg hatches as the "
+                             "region's pattern (Poképédia « Prismillon »); not corrected by lot 8b, to decide"))
+
 # locks: every template of the form in the game is Shiny "Never" (its wild / static rows included) and no breeding / evolution path exists
 for (f, g), vals in sorted(PKX_SHINY.items()):
     if P3_GEN[g] < 2 or not vals or any(x != "Never" for x in vals): continue

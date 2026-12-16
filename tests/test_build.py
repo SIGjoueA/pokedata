@@ -2108,12 +2108,12 @@ class Phase8aObtainable(unittest.TestCase):
     def test_rule_rows(self):
         self.assertEqual(self.q("SELECT version_id, status, detail, in_regional_dex FROM availability WHERE form_id='745-dusk' AND version_id LIKE 'ultra-%' ORDER BY 1"),
                          [("ultra-moon", "evolve", None, 1), ("ultra-sun", "evolve", None, 1)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(54521,)])        # 54519 + the 2 rows of the lot
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55308,)])        # 54519 + 2 (lot 8a) + 788 - 1 (lot 8b)
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='745-dusk' AND version_id IN ('sun', 'moon')"), [(0,)])   # not obtainable in Sun / Moon
-        # the Own Tempo Rockruff of the event is still event-only (no wild / gift / breed) in Ultra Sun / Ultra Moon
-        self.assertEqual(self.q("SELECT DISTINCT status FROM availability WHERE form_id='744-own-tempo' AND version_id LIKE 'ultra-%'"), [("event",)])
-        # breeding rule unchanged by the lot: same number of 'breed' rows as before
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8064,)])
+        # the Own Tempo Rockruff of the event: event-only after lot 8a; lot 8b adds 'breed' (breeding from the event parent)
+        self.assertEqual(self.q("SELECT DISTINCT status FROM availability WHERE form_id='744-own-tempo' AND version_id LIKE 'ultra-%' ORDER BY 1"), [("breed",), ("event",)])
+        # breeding rule unchanged by lot 8a; lot 8b adds 788 'breed' rows (8064 -> 8852)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8852,)])
         # forms already obtainable keep their rows: Ivysaur has no 'evolve' in Black from the Bulbasaur event (transfer rows stay)
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='2' AND version_id='black' AND status='transfer'"), [(1,)])
         # HOME: Dusk Form Lycanroc can now also come from Ultra Sun / Ultra Moon
@@ -2165,3 +2165,50 @@ class Phase8aObtainable(unittest.TestCase):
                 self.assertEqual(e.get("obtainable"), None if exp is None else bool(exp), (o["id"], g))
                 seen += 1
         self.assertEqual(seen, 17497)
+
+
+class Phase8bBreedEvent(unittest.TestCase):
+    """Lot 8b: breeding from an event parent (option A, without cascade). An event member of a family gives 'breed' to the first
+    stage of the family in the same version; +788 'breed' rows (8064 -> 8852)."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+    def st(self, f, v): return [r[0] for r in self.q("SELECT status FROM availability WHERE form_id=? AND version_id=? ORDER BY 1", f, v)]
+
+    def test_key_cases(self):
+        for v in ("ultra-sun", "ultra-moon"):
+            self.assertEqual(self.st("744-own-tempo", v), ["breed", "event"])
+        self.assertEqual(self.st("489", "diamond"), ["breed", "event"])
+        self.assertEqual(self.st("489", "pearl"), ["breed"])          # was 'unobtainable' (accepted: option A)
+        for v in ("omega-ruby", "alpha-sapphire"): self.assertIn("breed", self.st("710-super", v))
+        for v in ("black", "white"): self.assertIn("breed", self.st("422-east", v))
+        for v in ("scarlet", "violet"): self.assertIn("breed", self.st("570-hisui", v))
+        self.assertIn("breed", self.st("172", "black"))              # babies keep the convention
+
+    def test_exclusions(self):
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed' AND form_id LIKE '25-%cap%'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed' AND form_id IN ('658-battle-bond', '658-ash')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed' AND form_id='490'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed' AND form_id IN ('157-hisui', '503-hisui', '724-hisui')"), [(0,)])
+        self.assertEqual(self.q("SELECT form_id, version_id FROM availability WHERE status='breed' AND form_id IN ('666-fancy', '666-poke-ball') ORDER BY 1, 2"),
+                         [("666-fancy", "x"), ("666-fancy", "y"), ("666-poke-ball", "x"), ("666-poke-ball", "y")])   # existing rows kept
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='availability' AND rule='open' AND row_key LIKE '[\"666-%' AND row_key LIKE '%\"breed\"]'"), [(4,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability a JOIN version v ON v.id=a.version_id WHERE a.status='breed' AND v.game_id IN ('rb', 'y', 'lgpe', 'la', 'za', 'zadlc')"), [(0,)])
+
+    def test_totals_and_provenance(self):
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8852,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55308,)])
+        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM verification v WHERE v.table_name='availability' AND v.row_key LIKE '[\"744-own-tempo\",\"ultra-%\",\"breed\"]' GROUP BY 1"),
+                         [("single-source", 2)])
+        self.assertEqual(self.q("SELECT d.source_id, d.revision FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='availability' AND c.row_key=? AND d.source_id='bulbapedia'", '["744-own-tempo","ultra-sun","breed"]'),
+                         [("bulbapedia", "4672556")])
+        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM verification v WHERE v.table_name='availability' AND v.update_id=(SELECT MAX(id) FROM update_log) GROUP BY 1 ORDER BY 1"),
+                         [("manual", 786), ("single-source", 2)])
+        # the GO document of Rockruff (same revision, other content) is unchanged
+        self.assertEqual(self.q("SELECT content_sha256 FROM source_document WHERE id=2554"), [("d6c460365476bc69866c8bc54b014e0f963e8ce63ecba8a14e24b030182d32cc",)])
+
+    def test_obtainable_unchanged(self):
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
+        self.assertEqual(self.q("SELECT version_id, status FROM availability WHERE form_id='745-dusk' AND version_id LIKE 'ultra-%' ORDER BY 1"),
+                         [("ultra-moon", "evolve"), ("ultra-sun", "evolve")])
