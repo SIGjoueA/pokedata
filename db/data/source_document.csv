@@ -8021,3 +8021,5 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8027,pokepedia,https://www.pokepedia.fr/Phione (oldid 3639418),3639418,2026-12-16T18:24:52Z,2b0e6bf0daca58c5c816edc6e26c3876548436fea01433b64a92aa0ac5255e31
 8028,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Vivillon_%28Pok%C3%A9mon%29 (oldid 2026-12-16),2026-12-16,2026-12-16T18:24:52Z,937759119aaebaaee3fc4e576bf01717ff20221d961d19101774c6ff3077bcf4
 8029,pokepedia,https://www.pokepedia.fr/Prismillon (oldid 3636580),3636580,2026-12-16T18:24:52Z,c9ad8b761648d0b0c053bc28b0f3e06d8e23fbee8bf5b1f102dcb923ea26d505
+8030,pokecrystal,https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/pokemon/evos_attacks.asm (commit 96e5274b54),96e5274b540c3b7f82be6622c18b6c419ea81f72,2026-12-16T23:55:56Z,ace4251417a9260c5b898e3fadcdb785cd994f0ac6966767cd8f09f1fecfbfe6
+8031,pokegold,https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/pokemon/evos_attacks.asm (commit 5141f8d234),5141f8d2348550609e7a9d181fb4c82007254805,2026-12-16T23:55:56Z,4f8120f6b263c69e0dbf1790915bd21424960cf0a5721130e8153c839b5601cd

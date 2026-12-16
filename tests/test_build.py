@@ -2212,3 +2212,73 @@ class Phase8bBreedEvent(unittest.TestCase):
         self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
         self.assertEqual(self.q("SELECT version_id, status FROM availability WHERE form_id='745-dusk' AND version_id LIKE 'ultra-%' ORDER BY 1"),
                          [("ultra-moon", "evolve"), ("ultra-sun", "evolve")])
+
+
+class Phase8cGen2Evolutions(unittest.TestCase):
+    """Lot 8c: Gen 2 (gs, c) evolution conditions simplified by PKHeX evos_g2 are restored from pret/pokecrystal and
+    pret/pokegold evos_attacks.asm: 34 rows changed (17 evolutions x 2 games), none added or removed."""
+    IDS = [18, 21, 25, 34, 35, 39, 59, 60, 61, 62, 102, 103, 104, 216, 329, 478, 572]
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+    def m(self, eid, g):
+        return self.q("SELECT trigger, min_level, held_item_id, time_of_day, conditions FROM evolution_method WHERE evolution_id=? AND game_id=? AND variant=1", eid, g)
+
+    def test_friendship(self):
+        for eid in (59, 60, 61, 62, 216, 18):
+            for g in ("gs", "c"):
+                self.assertEqual(self.m(eid, g), [("level-up", None, None, None, '{"high_friendship":true}')], (eid, g))
+
+    def test_friendship_time_of_day(self):
+        for g in ("gs", "c"):
+            self.assertEqual(self.m(34, g), [("level-up", None, None, "day", '{"high_friendship":true}')], g)
+            self.assertEqual(self.m(35, g), [("level-up", None, None, "night", '{"high_friendship":true}')], g)
+
+    def test_trade_held_item(self):
+        for eid, item in ((329, 198), (478, 198), (572, 210), (25, 210), (21, 212), (39, 229)):
+            for g in ("gs", "c"):
+                self.assertEqual(self.m(eid, g), [("trade", None, item, None, None)], (eid, g))
+        # plain trades (no held item) are unchanged
+        for eid in (r[0] for r in self.q("SELECT id FROM evolution WHERE from_form_id IN ('64','67','75','93') AND to_form_id IN ('65','68','76','94')")):
+            for g in ("gs", "c"):
+                self.assertEqual(self.m(eid, g), [("trade", None, None, None, None)], (eid, g))
+
+    def test_tyrogue_stats(self):
+        for g in ("gs", "c"):
+            self.assertEqual(self.m(102, g), [("level-up", 20, None, None, '{"relative_stats":"atk>def"}')], g)
+            self.assertEqual(self.m(103, g), [("level-up", 20, None, None, '{"relative_stats":"atk<def"}')], g)
+            self.assertEqual(self.m(104, g), [("level-up", 20, None, None, '{"relative_stats":"atk=def"}')], g)
+
+    def test_same_as_later_games_and_totals(self):
+        cols = "trigger, min_level, item_id, held_item_id, known_move_id, known_move_type_id, location_id, time_of_day, gender, min_friendship, min_affection, conditions"
+        for eid in self.IDS:
+            ref = self.q(f"SELECT {cols} FROM evolution_method WHERE evolution_id=? AND game_id='hgss'", eid)
+            for g in ("gs", "c"):
+                self.assertEqual(self.q(f"SELECT {cols} FROM evolution_method WHERE evolution_id=? AND game_id=?", eid, g), ref, (eid, g))
+        self.assertEqual(self.q("SELECT COUNT(*) FROM evolution_method"), [(8108,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM evolution"), [(597,)])
+
+    def test_provenance(self):
+        keys = [f'[{e},"{g}",1]' for e in self.IDS for g in ("gs", "c")]
+        ph = ",".join("?" * len(keys))
+        self.assertEqual(self.q(f"SELECT d.source_id, c.agrees, COUNT(*) FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='evolution_method' AND c.row_key IN ({ph}) GROUP BY 1, 2 ORDER BY 1, 2", *keys),
+                         [("pkhex", 0, 34), ("pokecrystal", 1, 34), ("pokegold", 1, 34)])
+        self.assertEqual(self.q(f"SELECT status, COUNT(*) FROM verification WHERE table_name='evolution_method' AND row_key IN ({ph}) GROUP BY 1", *keys), [("game-data", 34)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='evolution_method' AND rule='game-data' AND closed_update_id IS NOT NULL AND note LIKE 'lot 8c:%'"), [(34,)])
+        self.assertEqual(self.q("SELECT source_id, revision FROM source_document WHERE id IN (8030, 8031) ORDER BY id"),
+                         [("pokecrystal", "96e5274b540c3b7f82be6622c18b6c419ea81f72"), ("pokegold", "5141f8d2348550609e7a9d181fb4c82007254805")])
+
+    def test_api(self):
+        chain = json.loads((API / "pokemon" / "172.json").read_text("utf-8"))["evolution_chain"]
+        c = json.loads((API / "evolution" / f"{chain}.json").read_text("utf-8"))
+        e = next(x for x in c["evolutions"] if x["id"] == 59)
+        for g in ("gs", "c"):
+            self.assertEqual(e["methods"][g][0].get("conditions"), {"high_friendship": True}, g)
+        chain = json.loads((API / "pokemon" / "133.json").read_text("utf-8"))["evolution_chain"]
+        c = json.loads((API / "evolution" / f"{chain}.json").read_text("utf-8"))
+        for eid, tod in ((34, "day"), (35, "night")):
+            e = next(x for x in c["evolutions"] if x["id"] == eid)
+            for g in ("gs", "c"):
+                m = e["methods"][g][0]
+                self.assertEqual((m.get("time_of_day"), m.get("conditions")), (tod, {"high_friendship": True}), (eid, g))

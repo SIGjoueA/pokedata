@@ -143,6 +143,62 @@ def method_cols(ctx, r):
     cond.pop("also_creates", None)
     return c
 
+# ----------------------------------------------------------------------------- lot 8c: Gen 2 evolution conditions
+# PKHeX.Core evos_g2 simplifies Gen 2: EVOLVE_HAPPINESS and EVOLVE_STAT become LevelUp, EVOLVE_TRADE with a held item becomes
+# Trade without item. The conditions are restored from the pret disassemblies (pokecrystal, pokegold: data/pokemon/evos_attacks.asm),
+# rank 1 game data, cached under cache/maps/dis like the other disassembly files.
+import copy
+G2_DIS = {  # game -> (source_id, cache file, repo, pinned commit)
+    "c": ("pokecrystal", "c_evos_attacks.asm", "pokecrystal", "96e5274b540c3b7f82be6622c18b6c419ea81f72"),
+    "gs": ("pokegold", "g_evos_attacks.asm", "pokegold", "5141f8d2348550609e7a9d181fb4c82007254805"),
+}
+G2_HELD = {"KINGS_ROCK": 198, "METAL_COAT": 210, "DRAGON_SCALE": 212, "UP_GRADE": 229}
+G2_STATS = {"ATK_GT_DEF": "atk>def", "ATK_LT_DEF": "atk<def", "ATK_EQ_DEF": "atk=def"}
+def g2_parse(path):
+    out, cur, order = {}, None, []
+    for line in open(path, encoding="utf-8"):
+        t = line.split(";")[0].strip()
+        m = re.match(r"(\w+)EvosAttacks:$", t)
+        if m:
+            cur = m.group(1).upper(); out[cur] = []; order.append(cur); continue
+        if cur and t.startswith("db EVOLVE_"):
+            out[cur].append([x.strip() for x in t[3:].split(",")])
+    assert len(order) == 251, (path, len(order))
+    res = {}
+    for i, name in enumerate(order, 1):
+        for e in out[name]:
+            res[(i, e[-1])] = e
+    return res, order
+G2_EVO, G2_DOC, G2_FIXED, G2_PENDING = {}, {}, {}, {}
+_g2_orders = []
+for _g, (_src, _fn, _repo, _rev) in G2_DIS.items():
+    _p = CACHE / "maps/dis" / _fn
+    G2_EVO[_g], _order = g2_parse(_p)
+    _g2_orders.append(_order)
+    G2_DOC[_g] = doc(_src, f"https://github.com/pret/{_repo}/blob/{_rev}/data/pokemon/evos_attacks.asm (commit {_rev[:10]})", _rev, file_sha(_p))
+assert _g2_orders[0] == _g2_orders[1]
+G2_ID = {n: i for i, n in enumerate(_g2_orders[0], 1)}
+G2_GAMES = list(G2_DIS)
+
+def g2_fix(g, r, cols):
+    """cols completed from the disassembly when PKHeX simplified the Gen 2 condition (otherwise cols unchanged)."""
+    to_name = next((n for n, i in G2_ID.items() if i == r["to_species"]), None)
+    e = G2_EVO[g].get((r["species"], to_name))
+    if not e: return cols
+    new = None
+    if e[0] == "EVOLVE_HAPPINESS" and cols["trigger"] == "level-up" and not cols["conditions"].get("high_friendship"):
+        new = copy.deepcopy(cols); new["conditions"]["high_friendship"] = True
+        if e[1] == "TR_MORNDAY": new["time_of_day"] = "day"
+        elif e[1] == "TR_NITE": new["time_of_day"] = "night"
+        elif e[1] != "TR_ANYTIME": raise AssertionError(e)
+    elif e[0] == "EVOLVE_TRADE" and e[1] != "-1" and cols["trigger"] == "trade" and not cols["held_item_id"]:
+        new = copy.deepcopy(cols); new["held_item_id"] = G2_HELD[e[1]]
+    elif e[0] == "EVOLVE_STAT" and cols["trigger"] == "level-up" and "relative_stats" not in cols["conditions"]:
+        new = copy.deepcopy(cols); new["min_level"] = int(e[1]); new["conditions"]["relative_stats"] = G2_STATS[e[2]]
+    if new is None: return cols
+    G2_PENDING[(r["species"], r["form"], r["to_species"], r["to_form"], g)] = (e, copy.deepcopy(cols))
+    return new
+
 prev_evo = {(r["from_form_id"], r["to_form_id"]): int(r["id"]) for r in read_csv("evolution")}
 next_evo = max(prev_evo.values(), default=0) + 1
 evo_pairs = {}          # (from, to) -> id
@@ -153,13 +209,17 @@ for ctx, rows in EVO.items():
     for r in rows:
         cols = method_cols(ctx, r)
         for g in games:
+            cols_g = g2_fix(g, r, cols) if (ctx == "gen2" and g in G2_EVO) else cols
             fk = KEYMAP[g].get((r["species"], r["form"])); tk = KEYMAP[g].get((r["to_species"], r["to_form"]))
             if not fk or not tk or (fk, g) not in present or (tk, g) not in present:
                 skipped_evo.append((ctx, g, r["species"], r["form"], r["to_species"], r["to_form"], r["method"])); continue
             if (fk, tk) not in evo_pairs:
                 evo_pairs[(fk, tk)] = prev_evo.get((fk, tk)) or 0
             lst = evo_methods[((fk, tk), g)]
-            if cols not in lst: lst.append(cols)
+            if cols_g not in lst: lst.append(cols_g)
+            _pk = (r["species"], r["form"], r["to_species"], r["to_form"], g)
+            if cols_g is not cols and _pk in G2_PENDING:
+                G2_FIXED[((fk, tk), g)] = G2_PENDING[_pk]
 for k in sorted(evo_pairs):
     if not evo_pairs[k]:
         evo_pairs[k] = next_evo; next_evo += 1
@@ -213,11 +273,28 @@ for (fk, tk), eid in sorted(evo_pairs.items(), key=lambda x: x[1]):
                    c["location_id"], c["time_of_day"], c["gender"], c["min_friendship"], c["min_affection"], cond]
             em_rows.append(row)
             obs = [("pkhex", d_evo, row[3:])]
+            if ((fk, tk), g) in G2_FIXED:
+                _e, _old = G2_FIXED[((fk, tk), g)]
+                _oldrow = [_old["trigger"], _old["min_level"], _old["item_id"], _old["held_item_id"], _old["known_move_id"],
+                           _old["known_move_type_id"], _old["location_id"], _old["time_of_day"], _old["gender"], _old["min_friendship"],
+                           _old["min_affection"], canon(_old["conditions"]) if _old["conditions"] else None]
+                # the game of the row first (pokecrystal for c, pokegold for gs), then the other Gen 2 disassembly, then PKHeX
+                obs = [(G2_DIS[x][0], G2_DOC[x], row[3:]) for x in [g] + [y for y in G2_GAMES if y != g]] + [("pkhex", d_evo, _oldrow)]
             if g == "sv":
                 mine = simple(c)
                 for src, dd, sigs in (("pokeapi", d_pkevo, pokeapi_sigs(tk)), ("showdown", d_sdevo, showdown_sigs(tk))):
                     if sigs: obs.append((src, dd, row[3:] if mine in sigs else sorted(sigs)))
             resolve("evolution_method", row_key(eid, g, v), "*", obs)
+# lot 8c: the PKHeX disagreement is recorded as a discrepancy resolved in favour of the disassemblies
+_g2_keys = {row_key(eid, g, 1) for ((fk, tk), g), (e, o) in G2_FIXED.items() for eid in [evo_pairs[(fk, tk)]]}
+_g2_n = 0
+for _i, _d in enumerate(discreps):
+    if _d[0] == "evolution_method" and _d[1] in _g2_keys and _d[6] is None:
+        discreps[_i] = (*_d[:6], "lot 8c: PKHeX.Core evos_g2 simplifies the Gen 2 condition (happiness, happiness + time of day, "
+                                "trade with held item, Tyrogue stats); resolved in favour of the pret disassemblies "
+                                "(pokecrystal / pokegold evos_attacks.asm), game data")
+        _g2_n += 1
+assert len(G2_FIXED) == 34 and _g2_n == 34, (len(G2_FIXED), _g2_n)
 out["evolution"] = (["id", "from_form_id", "to_form_id"], evo_rows)
 out["evolution_method"] = (["evolution_id", "game_id", "variant", "trigger", "min_level", "item_id", "held_item_id", "known_move_id",
                             "known_move_type_id", "location_id", "time_of_day", "gender", "min_friendship", "min_affection", "conditions"], em_rows)
