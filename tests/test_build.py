@@ -2203,7 +2203,7 @@ class Phase8bBreedEvent(unittest.TestCase):
                          [("single-source", 2)])
         self.assertEqual(self.q("SELECT d.source_id, d.revision FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='availability' AND c.row_key=? AND d.source_id='bulbapedia'", '["744-own-tempo","ultra-sun","breed"]'),
                          [("bulbapedia", "4672556")])
-        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM verification v WHERE v.table_name='availability' AND v.update_id=(SELECT MAX(id) FROM update_log) GROUP BY 1 ORDER BY 1"),
+        self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM verification v WHERE v.table_name='availability' AND v.update_id=(SELECT id FROM update_log WHERE data_version='2026.12.16.1') GROUP BY 1 ORDER BY 1"),
                          [("manual", 786), ("single-source", 2)])
         # the GO document of Rockruff (same revision, other content) is unchanged
         self.assertEqual(self.q("SELECT content_sha256 FROM source_document WHERE id=2554"), [("d6c460365476bc69866c8bc54b014e0f963e8ce63ecba8a14e24b030182d32cc",)])
