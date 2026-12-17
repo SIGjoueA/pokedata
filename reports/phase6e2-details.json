@@ -38,7 +38,7 @@
     }
    },
    "links": 76,
-   "locations": 83,
+   "locations": 84,
    "maps": 2,
    "per_map": {
     "pokecrystal-c-johto-town-map": 42,
@@ -51,7 +51,8 @@
     "no_area": 6
    },
    "unpositioned": [
-    "bell-tower"
+    "bell-tower",
+    "team-rocket-hq"
    ]
   },
   "e": {
@@ -217,7 +218,7 @@
     }
    },
    "links": 75,
-   "locations": 83,
+   "locations": 84,
    "maps": 2,
    "per_map": {
     "pokegold-gs-johto-town-map": 43,
@@ -230,7 +231,8 @@
     "no_area": 7
    },
    "unpositioned": [
-    "bell-tower"
+    "bell-tower",
+    "team-rocket-hq"
    ]
   },
   "rs": {

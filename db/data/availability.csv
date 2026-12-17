@@ -16864,8 +16864,7 @@ form_id,version_id,status,detail,in_regional_dex
 223,black-2,wild,,1
 223,brilliant-diamond,breed,,1
 223,brilliant-diamond,wild,,1
-223,crystal,breed,,1
-223,crystal,wild,,1
+223,crystal,trade-version-exclusive,from:gs,1
 223,diamond,breed,,1
 223,diamond,wild,,1
 223,emerald,breed,,0
@@ -16940,7 +16939,7 @@ form_id,version_id,status,detail,in_regional_dex
 224,black-2,wild,,1
 224,brilliant-diamond,evolve,,1
 224,brilliant-diamond,wild,,1
-224,crystal,evolve,,1
+224,crystal,trade-version-exclusive,from:gs,1
 224,diamond,event,,1
 224,diamond,evolve,,1
 224,diamond,wild,,1

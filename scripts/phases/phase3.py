@@ -252,6 +252,7 @@ def pk_place(form, v, methods, level=None):
     return {e["location"] for e in PK_ENC if e["form"] == form and e["version"] == v and e["method"] in methods
             and (level is None or e["min"] <= level <= e["max"])}
 p3_trade_unplaced, p3_static_unplaced, p3_unconfirmed = [], [], []
+LOT8D_REMORAID, LOT8D_STATIC = [], []   # lot 8d
 SPECIAL_PK = {"gift": "gift", "gift-egg": "gift-egg", "static": "static", "only-one": "static", "pokeflute": "static", "squirt-bottle": "static"}
 exec(open(ROOT / "scripts" / "phases" / "phase3_modern.py", encoding="utf-8").read())
 for gen, rows in PKX_ENC.items():
@@ -279,6 +280,11 @@ for gen, rows in PKX_ENC.items():
             for f in fs:
                 PKX_SHINY[(f, g)].append(x.get("Shiny"))
             if a:   # wild slot
+                # lot 8d: PKHeX SlotsC gives Crystal the Gold/Silver fishing slots of Remoraid at Route 44 (location 39), but
+                # pret/pokecrystal data/maps/maps.asm gives Route44 FISHGROUP_POND (Magikarp / Poliwag) and no map uses
+                # FISHGROUP_REMORAID; the Remoraid swarm group is never enabled by a script. Skipped (provenance below).
+                if v == "crystal" and x["Species"] == 223 and a["Location"] == 39 and a["Type"] in ("Old_Rod", "Good_Rod", "Super_Rod"):
+                    LOT8D_REMORAID.append((v, a["Type"], x["LevelMin"], x["LevelMax"])); continue
                 method = SLOT_METHOD[a["Type"]]
                 for f in fs: AVAIL_SRC[(f, v)].add("wild")
                 if gen == 1:
@@ -336,22 +342,56 @@ for gen, rows in PKX_ENC.items():
                     if not recs: p3_unconfirmed.append((f, v, tbl)); continue
                     labels = {SPECIAL_PK[e["method"]] for e in recs}
                     loc = GEN2_LOC.get(x.get("Location")) if gen == 2 else None
+                    loc_pk = loc
                     placed_by = None
                     if loc:
                         at = {SPECIAL_PK[e["method"]] for e in recs if e["location"] == loc}
-                        if not at: p3_static_unplaced.append((f, v, "location-differs")); loc = None
+                        if not at:
+                            p3_static_unplaced.append((f, v, "location-differs")); loc = None
+                            LOT8D_STATIC.append((f, v, gen, "location-differs", loc_pk, recs, lvl, x.get("Shiny"), egg))
                         else: labels = at
                     else:
                         # no location in the game data: PokeAPI and Bulbapedia (gift table) must name the same place
                         pl = {e["location"] for e in recs} & BUL_GIFT.get((gen, x["Species"]), set())
                         if len(pl) == 1:
                             loc = pl.pop(); labels = {SPECIAL_PK[e["method"]] for e in recs if e["location"] == loc}; placed_by = "pokeapi+bulbapedia"
-                        else: p3_static_unplaced.append((f, v, "no-common-place"))
+                        else:
+                            p3_static_unplaced.append((f, v, "no-common-place"))
+                            LOT8D_STATIC.append((f, v, gen, "no-common-place", None, recs, lvl, x.get("Shiny"), egg))
                     method = "gift-egg" if egg else ("gift" if labels == {"gift"} else "static")
                     AVAIL_SRC[(f, v)].add("gift-egg" if egg else "gift" if method == "gift" else "wild")
                     if loc:
                         add_enc(f, v, loc, method, lvl, lvl, shiny=x.get("Shiny"))
                         if placed_by: ENC[(f, v, loc, method)]["placement"] = placed_by
+
+# ----------------------------------------------------------------------------- lot 8d (17/12/2026): fixed encounters of generations 1-2 left unplaced
+# Gen 1: PKHeX has no location for fixed encounters, and the rule placed one only when PokeAPI and the Bulbapedia "Gift Pokémon"
+#   page named the same place; that page does not list fixed battles, so none was placed. When PokeAPI gives the fixed encounter
+#   (method static or pokeflute) and the form has no other encounter row in that version, PokeAPI's place(s) are used alone
+#   (Snorlax: Routes 12 and 16; Articuno, Zapdos, Moltres, Mewtwo; Electrode in Yellow). Voltorb / Electrode disguised as items in
+#   the Power Plant of Red / Blue already have wild rows there or elsewhere and stay as they were.
+# Gen 2: the item-disguised Pokémon of the Team Rocket HQ (Voltorb, Electrode, Koffing, Geodude) have PKHeX location 36 =
+#   Mahogany Town (the town of the HQ) while PokeAPI gives team-rocket-hq: placed at team-rocket-hq.
+LOT8D_PLACED = []
+_lot8d_has_enc = {(f, v) for (f, v, loc, m) in ENC}
+for f, v, gen, why, loc_pk, recs, lvl, shiny, egg in LOT8D_STATIC:
+    if egg: continue
+    if gen == 1 and why == "no-common-place":
+        if (f, v) in _lot8d_has_enc: continue
+        if not {e["method"] for e in recs} <= {"static", "pokeflute"}: continue
+        places = sorted({e["location"] for e in recs})
+        by = "pokeapi"
+    elif gen == 2 and why == "location-differs" and loc_pk == "mahogany-town":
+        places = sorted({e["location"] for e in recs if e["method"] in ("static", "pokeflute")})
+        if places != ["team-rocket-hq"]: continue
+        by = "pokeapi"
+    else:
+        continue
+    for l in places:
+        add_enc(f, v, l, "static", lvl, lvl, shiny=shiny); ENC[(f, v, l, "static")]["placement"] = by
+        LOT8D_PLACED.append((f, v, l))
+    if (f, v, "no-common-place") in p3_static_unplaced: p3_static_unplaced.remove((f, v, "no-common-place"))
+    if (f, v, "location-differs") in p3_static_unplaced: p3_static_unplaced.remove((f, v, "location-differs"))
 
 def project(times):
     """time -> [min, max] → list of [min, max, condition] (one row without condition when every time agrees)."""
@@ -372,6 +412,27 @@ for (f, v, loc, m), e in ENC.items():
         extra = canon(ex) if ex else None
         enc_sets[(loc, v, m)].append([f, lo, hi, cond, locked, extra])
 for k_, rows_ in mod_rows().items(): enc_sets[k_].extend(rows_)
+# lot 8d: Tentacool (Surf, base slots, levels 23-25) and Surskit (Surf, bonus slot, level 25) in the Johto Safari Zone of HGSS
+# (published under kanto-safari-zone) are in pret/pokeheartgold files/arc/safari_enc.json but not in PKHeX encounters_4.json.
+LOT8D_SAFARI = []
+if "hgss" in P3_GAMES:
+    import json as _json
+    _saf = _json.load(open(CACHE / "maps/dis" / "hg_safari_enc.json", encoding="utf-8"))["encounters"]
+    _lv = {"SPECIES_TENTACOOL": set(), "SPECIES_SURSKIT": set()}
+    for _a in _saf:
+        for _t, _l in _a["surf"]["mons"].items():
+            for _m in _l:
+                if _m["species"] in _lv: _lv[_m["species"]].add(_m["level"])
+        for _b in _a["surf"].get("bonus_mons", []):
+            for _t in ("morn", "day", "nite"):
+                if _b[_t]["species"] in _lv: _lv[_b[_t]["species"]].add(_b[_t]["level"])
+    assert _lv["SPECIES_TENTACOOL"] and _lv["SPECIES_SURSKIT"], _lv
+    for _v in VERSIONS_OF["hgss"]:
+        for _sp, _f in (("SPECIES_TENTACOOL", "72"), ("SPECIES_SURSKIT", "283")):
+            _rows = enc_sets[("kanto-safari-zone", _v, "surf")]
+            assert not any(r[0] == _f for r in _rows), (_v, _f)
+            _rows.append([_f, min(_lv[_sp]), max(_lv[_sp]), None, 0, None])
+            LOT8D_SAFARI.append((_f, _v, min(_lv[_sp]), max(_lv[_sp])))
 MODERN = {g for g in P3_GAMES if P3_GEN[g] >= 3}
 GAME_ORDER = {r[0]: int(r[6]) for r in out["game"][1]}
 def mfam(g, m):
@@ -1178,6 +1239,47 @@ for (f, g), vals in sorted(PKX_SHINY.items()):
     rk = row_key(f, g)
     citations.append(("shiny_lock", rk, "*", d_pkxenc[DKEY[g]], canon({"shiny": sorted(set(vals))}), 1))
     verifs.append(("shiny_lock", rk, "*", "game-data", sha256_text(canon([f, g])), sha256_text(f"pkhex:{f}:{g}")))
+
+# ----------------------------------------------------------------------------- lot 8d provenance (disassemblies, rank 1 game data)
+_C_REV, _HG_REV = "96e5274b540c3b7f82be6622c18b6c419ea81f72", "cc6319b4efcdd98a80d9e13f38849f9e1150dacb"
+def _l8d_set(loc, v, m):
+    return sorted(enc_sets.get((loc, v, m), []), key=lambda r: [str(x) for x in r])
+if LOT8D_REMORAID:
+    _fm = CACHE / "maps/dis" / "c_maps.asm"; _ff = CACHE / "maps/dis" / "c_fish.asm"
+    assert "FISHGROUP_POND" in next(l for l in open(_fm, encoding="utf-8") if "map Route44," in l)
+    d_cmaps = doc("pokecrystal", f"https://github.com/pret/pokecrystal/blob/{_C_REV}/data/maps/maps.asm (commit {_C_REV[:10]})", _C_REV, file_sha(_fm))
+    d_cfish = doc("pokecrystal", f"https://github.com/pret/pokecrystal/blob/{_C_REV}/data/wild/fish.asm (commit {_C_REV[:10]})", _C_REV, file_sha(_ff))
+    for m in ("old-rod", "good-rod", "super-rod"):
+        rk = row_key("johto-route-44", "crystal", m)
+        rows = _l8d_set("johto-route-44", "crystal", m)
+        assert not any(r[0] == "223" for r in rows), m
+        vh = sha256_text(canon(rows))
+        for d_ in (d_cmaps, d_cfish):
+            citations.append(("encounter", rk, "*", d_, canon({"n": len(rows), "sha256": vh}), 1))
+        discreps.append(("encounter", rk, "*", canon({"n": len(rows), "sha256": vh}), "game-data",
+                         canon([{"source": "pkhex", "document_id": d_pkxenc[2], "missing": [], "extra": [["223", {"old-rod": 10, "good-rod": 20, "super-rod": 40}[m], {"old-rod": 10, "good-rod": 20, "super-rod": 40}[m], None]]}]),
+                         "lot 8d: PKHeX SlotsC copies the Gold/Silver fishing slots of Remoraid at Route 44 into Crystal; pret/pokecrystal "
+                         "maps.asm gives Route44 FISHGROUP_POND (Magikarp / Poliwag), no Crystal map uses FISHGROUP_REMORAID and the Remoraid "
+                         "fishing swarm is never enabled: Remoraid removed; resolved in favour of the disassembly (game data)"))
+    for f_, st_ in ((r[0], r[2]) for r in avail_rows if r[1] == "crystal" and r[0] in ("223", "224")):
+        rk = row_key(f_, "crystal", st_)
+        citations.append(("availability", rk, "*", d_cmaps, canon({"route44": "FISHGROUP_POND", "remoraid_wild_in_crystal": False}), 1))
+        if f_ == "223":
+            discreps.append(("availability", rk, "*", canon([st_, None, 1]), "game-data",
+                             canon([{"source": "pkhex", "document_id": d_pkxenc[2], "value": "wild (Remoraid fishing slots of Route 44 in SlotsC)"}]),
+                             "lot 8d: Remoraid is not wild in Crystal (pret/pokecrystal); availability recomputed by the normal rule"))
+if LOT8D_SAFARI:
+    _fs = CACHE / "maps/dis" / "hg_safari_enc.json"
+    d_hgsaf = doc("pokeheartgold", f"https://github.com/pret/pokeheartgold/blob/{_HG_REV}/files/arc/safari_enc.json (commit {_HG_REV[:10]})", _HG_REV, file_sha(_fs))
+    for v_ in VERSIONS_OF["hgss"]:
+        rk = row_key("kanto-safari-zone", v_, "surf")
+        rows = _l8d_set("kanto-safari-zone", v_, "surf")
+        vh = sha256_text(canon(rows))
+        citations.append(("encounter", rk, "*", d_hgsaf, canon({"n": len(rows), "sha256": vh}), 1))
+        discreps.append(("encounter", rk, "*", canon({"n": len(rows), "sha256": vh}), "game-data",
+                         canon([{"source": "pkhex", "document_id": d_pkxenc[DKEY["hgss"]], "missing": [[f_, lo_, hi_, None] for f_, v__, lo_, hi_ in LOT8D_SAFARI if v__ == v_], "extra": []}]),
+                         "lot 8d: pret/pokeheartgold safari_enc.json has Tentacool (Surf, base slots, levels 23-25) and Surskit (Surf, bonus slot, "
+                         "level 25) in the Johto Safari Zone, missing from PKHeX encounters_4.json; resolved in favour of the decompilation (game data)"))
 
 # ----------------------------------------------------------------------------- old Pokédex names (external_id pokedex-legacy)
 PDX = ROOT.parent / "pokedex" / "docs" / "data"

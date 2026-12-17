@@ -29,9 +29,9 @@
 "zadlc"
 ],
 "locations": 843,
-"encounters": 68105,
-"encounter_sets": 8292,
-"availability": 55308,
+"encounters": 68149,
+"encounter_sets": 8325,
+"availability": 55307,
 "shiny_rules": 23,
 "shiny_locks": 162,
 "gen1_tables_placed": 42,
@@ -141,16 +141,6 @@
 ],
 [
 "100",
-"crystal",
-"location-differs"
-],
-[
-"100",
-"gold",
-"location-differs"
-],
-[
-"100",
 "green-japan",
 "no-common-place"
 ],
@@ -163,11 +153,6 @@
 "100",
 "red-japan",
 "no-common-place"
-],
-[
-"100",
-"silver",
-"location-differs"
 ],
 [
 "100",
@@ -181,16 +166,6 @@
 ],
 [
 "101",
-"crystal",
-"location-differs"
-],
-[
-"101",
-"gold",
-"location-differs"
-],
-[
-"101",
 "green-japan",
 "no-common-place"
 ],
@@ -202,16 +177,6 @@
 [
 "101",
 "red-japan",
-"no-common-place"
-],
-[
-"101",
-"silver",
-"location-differs"
-],
-[
-"101",
-"yellow",
 "no-common-place"
 ],
 [
@@ -263,21 +228,6 @@
 "107",
 "yellow",
 "no-common-place"
-],
-[
-"109",
-"crystal",
-"location-differs"
-],
-[
-"109",
-"gold",
-"location-differs"
-],
-[
-"109",
-"silver",
-"location-differs"
 ],
 [
 "123",
@@ -405,106 +355,6 @@
 "no-common-place"
 ],
 [
-"143",
-"blue",
-"no-common-place"
-],
-[
-"143",
-"green-japan",
-"no-common-place"
-],
-[
-"143",
-"red",
-"no-common-place"
-],
-[
-"143",
-"red-japan",
-"no-common-place"
-],
-[
-"143",
-"yellow",
-"no-common-place"
-],
-[
-"144",
-"blue",
-"no-common-place"
-],
-[
-"144",
-"green-japan",
-"no-common-place"
-],
-[
-"144",
-"red",
-"no-common-place"
-],
-[
-"144",
-"red-japan",
-"no-common-place"
-],
-[
-"144",
-"yellow",
-"no-common-place"
-],
-[
-"145",
-"blue",
-"no-common-place"
-],
-[
-"145",
-"green-japan",
-"no-common-place"
-],
-[
-"145",
-"red",
-"no-common-place"
-],
-[
-"145",
-"red-japan",
-"no-common-place"
-],
-[
-"145",
-"yellow",
-"no-common-place"
-],
-[
-"146",
-"blue",
-"no-common-place"
-],
-[
-"146",
-"green-japan",
-"no-common-place"
-],
-[
-"146",
-"red",
-"no-common-place"
-],
-[
-"146",
-"red-japan",
-"no-common-place"
-],
-[
-"146",
-"yellow",
-"no-common-place"
-],
-[
 "147",
 "blue",
 "no-common-place"
@@ -522,31 +372,6 @@
 [
 "147",
 "red-japan",
-"no-common-place"
-],
-[
-"150",
-"blue",
-"no-common-place"
-],
-[
-"150",
-"green-japan",
-"no-common-place"
-],
-[
-"150",
-"red",
-"no-common-place"
-],
-[
-"150",
-"red-japan",
-"no-common-place"
-],
-[
-"150",
-"yellow",
 "no-common-place"
 ],
 [
@@ -663,21 +488,6 @@
 "7",
 "red-japan",
 "no-common-place"
-],
-[
-"74",
-"crystal",
-"location-differs"
-],
-[
-"74",
-"gold",
-"location-differs"
-],
-[
-"74",
-"silver",
-"location-differs"
 ]
 ],
 "unconfirmed_templates": [
@@ -1145,7 +955,7 @@
 2
 ],
 "c:good-rod": [
-43,
+44,
 48,
 49
 ],
@@ -1160,7 +970,7 @@
 4
 ],
 "c:old-rod": [
-44,
+45,
 48,
 49
 ],
@@ -1170,12 +980,12 @@
 4
 ],
 "c:static": [
-6,
-6,
-6
+7,
+7,
+7
 ],
 "c:super-rod": [
-43,
+44,
 48,
 49
 ],
@@ -1370,9 +1180,9 @@
 8
 ],
 "gs:static": [
-12,
-12,
-12
+14,
+14,
+14
 ],
 "gs:super-rod": [
 82,
@@ -1608,6 +1418,11 @@
 96,
 96,
 96
+],
+"rb:static": [
+20,
+24,
+24
 ],
 "rb:super-rod": [
 96,
@@ -1949,6 +1764,11 @@
 24,
 24
 ],
+"y:static": [
+5,
+6,
+6
+],
 "y:super-rod": [
 24,
 24,
@@ -2018,14 +1838,14 @@
 "bw:trade-version-exclusive": 386,
 "bw:transfer": 544,
 "bw:wild": 531,
-"c:breed": 111,
+"c:breed": 110,
 "c:event": 19,
-"c:evolve": 110,
+"c:evolve": 109,
 "c:gift": 19,
 "c:npc-trade": 7,
-"c:trade-version-exclusive": 13,
+"c:trade-version-exclusive": 15,
 "c:transfer": 22,
-"c:wild": 181,
+"c:wild": 180,
 "dp:breed": 396,
 "dp:event": 111,
 "dp:evolve": 438,
@@ -2216,7 +2036,7 @@
 "zadlc:transfer": 58,
 "zadlc:wild": 401
 },
-"legacy_mapped": 544,
+"legacy_mapped": 545,
 "legacy_unmatched": {
 "Poké Loisir": 134,
 "Ekaeka": 53,
@@ -2485,7 +2305,6 @@
 "Mer Isol'Îlots (C)": 12,
 "Plaine Salutation (Antre D)": 12,
 "Plaine des Efforts (E)": 12,
-"Repaire Rocket d'Acajou": 12,
 "Caverne Pugnacité (Antre F)": 11,
 "Empreinte du Géant (A)": 11,
 "Grottes aléatoires d'Isolarmure": 11,

@@ -904,3 +904,7 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 50,availability,*,*,verify,,4,
 51,availability,*,*,verify,,788,
 52,evolution_method,*,*,verify,,34,
+53,availability,*,*,verify,,2,
+53,encounter,*,*,verify,,38,
+53,location_game,*,*,verify,,2,
+53,source,*,*,verify,,1,

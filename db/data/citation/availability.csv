@@ -1340,15 +1340,12 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 488983,availability,"[""222"",""gold"",""wild""]",*,1019,"{""detail"":null,""status"":""wild""}",1
 488984,availability,"[""222"",""silver"",""breed""]",*,1019,"{""detail"":null,""status"":""breed""}",1
 488985,availability,"[""222"",""silver"",""wild""]",*,1019,"{""detail"":null,""status"":""wild""}",1
-488986,availability,"[""223"",""crystal"",""breed""]",*,1019,"{""detail"":null,""status"":""breed""}",1
-488987,availability,"[""223"",""crystal"",""wild""]",*,1019,"{""detail"":null,""status"":""wild""}",1
 488988,availability,"[""223"",""gold"",""breed""]",*,1019,"{""detail"":null,""status"":""breed""}",1
 488989,availability,"[""223"",""gold"",""event""]",*,1019,"{""detail"":null,""status"":""event""}",1
 488990,availability,"[""223"",""gold"",""wild""]",*,1019,"{""detail"":null,""status"":""wild""}",1
 488991,availability,"[""223"",""silver"",""breed""]",*,1019,"{""detail"":null,""status"":""breed""}",1
 488992,availability,"[""223"",""silver"",""event""]",*,1019,"{""detail"":null,""status"":""event""}",1
 488993,availability,"[""223"",""silver"",""wild""]",*,1019,"{""detail"":null,""status"":""wild""}",1
-488994,availability,"[""224"",""crystal"",""evolve""]",*,1019,"{""detail"":null,""status"":""evolve""}",1
 488995,availability,"[""224"",""gold"",""evolve""]",*,1019,"{""detail"":null,""status"":""evolve""}",1
 488996,availability,"[""224"",""silver"",""evolve""]",*,1019,"{""detail"":null,""status"":""evolve""}",1
 488997,availability,"[""225"",""crystal"",""breed""]",*,1019,"{""detail"":null,""status"":""breed""}",1
@@ -59529,3 +59526,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 740645,availability,"[""92"",""white-2"",""breed""]",*,1027,"{""event_parents"":[""92""],""rule"":""breed from event parent""}",1
 740646,availability,"[""96"",""black"",""breed""]",*,1027,"{""event_parents"":[""96""],""rule"":""breed from event parent""}",1
 740647,availability,"[""96"",""white"",""breed""]",*,1027,"{""event_parents"":[""96""],""rule"":""breed from event parent""}",1
+740750,availability,"[""223"",""crystal"",""trade-version-exclusive""]",*,1019,"{""detail"":""from:gs"",""status"":""trade-version-exclusive""}",1
+740751,availability,"[""223"",""crystal"",""trade-version-exclusive""]",*,8032,"{""remoraid_wild_in_crystal"":false,""route44"":""FISHGROUP_POND""}",1
+740752,availability,"[""224"",""crystal"",""trade-version-exclusive""]",*,1019,"{""detail"":""from:gs"",""status"":""trade-version-exclusive""}",1
+740753,availability,"[""224"",""crystal"",""trade-version-exclusive""]",*,8032,"{""remoraid_wild_in_crystal"":false,""route44"":""FISHGROUP_POND""}",1

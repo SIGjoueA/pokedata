@@ -2108,12 +2108,12 @@ class Phase8aObtainable(unittest.TestCase):
     def test_rule_rows(self):
         self.assertEqual(self.q("SELECT version_id, status, detail, in_regional_dex FROM availability WHERE form_id='745-dusk' AND version_id LIKE 'ultra-%' ORDER BY 1"),
                          [("ultra-moon", "evolve", None, 1), ("ultra-sun", "evolve", None, 1)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55308,)])        # 54519 + 2 (lot 8a) + 788 - 1 (lot 8b)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55307,)])        # 54519 + 2 (lot 8a) + 788 - 1 (lot 8b) - 1 (lot 8d: Remoraid, Crystal)
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='745-dusk' AND version_id IN ('sun', 'moon')"), [(0,)])   # not obtainable in Sun / Moon
         # the Own Tempo Rockruff of the event: event-only after lot 8a; lot 8b adds 'breed' (breeding from the event parent)
         self.assertEqual(self.q("SELECT DISTINCT status FROM availability WHERE form_id='744-own-tempo' AND version_id LIKE 'ultra-%' ORDER BY 1"), [("breed",), ("event",)])
         # breeding rule unchanged by lot 8a; lot 8b adds 788 'breed' rows (8064 -> 8852)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8852,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8851,)])
         # forms already obtainable keep their rows: Ivysaur has no 'evolve' in Black from the Bulbasaur event (transfer rows stay)
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='2' AND version_id='black' AND status='transfer'"), [(1,)])
         # HOME: Dusk Form Lycanroc can now also come from Ultra Sun / Ultra Moon
@@ -2197,8 +2197,8 @@ class Phase8bBreedEvent(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability a JOIN version v ON v.id=a.version_id WHERE a.status='breed' AND v.game_id IN ('rb', 'y', 'lgpe', 'la', 'za', 'zadlc')"), [(0,)])
 
     def test_totals_and_provenance(self):
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8852,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55308,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8851,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55307,)])
         self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM verification v WHERE v.table_name='availability' AND v.row_key LIKE '[\"744-own-tempo\",\"ultra-%\",\"breed\"]' GROUP BY 1"),
                          [("single-source", 2)])
         self.assertEqual(self.q("SELECT d.source_id, d.revision FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='availability' AND c.row_key=? AND d.source_id='bulbapedia'", '["744-own-tempo","ultra-sun","breed"]'),
@@ -2282,3 +2282,75 @@ class Phase8cGen2Evolutions(unittest.TestCase):
             for g in ("gs", "c"):
                 m = e["methods"][g][0]
                 self.assertEqual((m.get("time_of_day"), m.get("conditions")), (tod, {"high_friendship": True}), (eid, g))
+
+
+class Phase8dEncountersFix(unittest.TestCase):
+    """Lot 8d: Remoraid is not wild in Crystal (pret/pokecrystal: Route 44 is FISHGROUP_POND), fixed encounters of generations 1-2
+    left unplaced are placed (PokeAPI place), Tentacool and Surskit surf in the Johto Safari Zone of HGSS (pret/pokeheartgold)."""
+    G1 = ("red", "blue", "green-japan", "red-japan", "yellow")
+    G2 = ("gold", "silver", "crystal")
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+    def enc(self, f, v):
+        return self.q("SELECT area_id, method_id, min_level, max_level FROM encounter WHERE form_id=? AND version_id=? ORDER BY 1, 2", f, v)
+    def st(self, f, v):
+        return self.q("SELECT status, detail FROM availability WHERE form_id=? AND version_id=? ORDER BY 1", f, v)
+
+    def test_remoraid_crystal(self):
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter WHERE form_id='223' AND version_id='crystal'"), [(0,)])
+        self.assertEqual(self.st("223", "crystal"), [("trade-version-exclusive", "from:gs")])
+        self.assertEqual(self.st("224", "crystal"), [("trade-version-exclusive", "from:gs")])
+        for v in ("gold", "silver"):   # Gold / Silver unchanged
+            self.assertEqual(sorted(self.enc("223", v)), [("johto-route-44", "good-rod", 20, 20), ("johto-route-44", "old-rod", 10, 10), ("johto-route-44", "super-rod", 40, 40)])
+            self.assertIn(("wild", None), self.st("223", v))
+        # Route 44 in Crystal keeps Magikarp and Poliwag
+        self.assertEqual(self.q("SELECT DISTINCT form_id FROM encounter WHERE area_id='johto-route-44' AND version_id='crystal' AND method_id LIKE '%rod' ORDER BY 1"), [("129",), ("60",)])
+        for m in ("old-rod", "good-rod", "super-rod"):
+            self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='encounter' AND row_key=? AND note LIKE 'lot 8d:%'", f'["johto-route-44","crystal","{m}"]'), [(1,)])
+        self.assertEqual(self.q("SELECT d.source_id FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='encounter' AND c.row_key='[\"johto-route-44\",\"crystal\",\"old-rod\"]' ORDER BY 1"),
+                         [("pkhex",), ("pokeapi",), ("pokecrystal",), ("pokecrystal",)])
+        loc = json.loads((API / "pokemon" / "223" / "locations.json").read_text("utf-8"))["forms"]["223"]["crystal"]
+        self.assertEqual(loc["encounters"], [])
+        self.assertEqual([a["status"] for a in loc["availability"]], ["trade-version-exclusive"])
+
+    def test_gen1_fixed(self):
+        want = {"143": [("kanto-route-12", "static", 30, 30), ("kanto-route-16", "static", 30, 30)], "144": [("seafoam-islands", "static", 50, 50)],
+                "145": [("kanto-power-plant", "static", 50, 50)], "146": [("kanto-victory-road-2", "static", 50, 50)], "150": [("cerulean-cave", "static", 70, 70)]}
+        for f, rows in want.items():
+            for v in self.G1:
+                self.assertEqual(sorted(self.enc(f, v)), rows, (f, v))
+                self.assertIn(("wild", None), self.st(f, v))
+        for v in self.G1:
+            self.assertEqual(sorted(r for r in self.enc("101", v) if r[1] == "static"), [("kanto-power-plant", "static", 43, 43)] if v == "yellow" else [], v)
+            # Voltorb disguised as an item in the Power Plant is not added (it has wild rows)
+            self.assertEqual([r for r in self.enc("100", v) if r[1] == "static"], [], v)
+        locs = {l["id"]: l for l in json.loads((API / "location" / "rb.json").read_text("utf-8"))["locations"]}
+        self.assertIn("143", [e["form_id"] for e in locs["kanto-route-12"]["encounters"]["red"] if e["method"] == "static"])
+
+    def test_gen2_rocket_hq(self):
+        for f, lvl in (("100", 23), ("101", 23), ("109", 21), ("74", 21)):
+            for v in self.G2:
+                self.assertIn(("team-rocket-hq", "static", lvl, lvl), self.enc(f, v), (f, v))
+                self.assertNotIn("mahogany-town", [r[0] for r in self.enc(f, v)])
+        self.assertEqual(self.q("SELECT game_id FROM location_game WHERE location_id='team-rocket-hq' ORDER BY 1"), [("c",), ("gs",), ("hgss",)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter WHERE area_id='team-rocket-hq' AND version_id IN ('gold','silver','crystal')"), [(12,)])
+
+    def test_hgss_safari_surf(self):
+        for v in ("heartgold", "soulsilver"):
+            rows = self.q("SELECT form_id, min_level, max_level FROM encounter WHERE area_id='kanto-safari-zone' AND version_id=? AND method_id='surf' AND form_id IN ('72','283') ORDER BY 1", v)
+            self.assertEqual(rows, [("283", 25, 25), ("72", 23, 25)], v)
+            self.assertEqual(self.q("SELECT d.source_id, c.agrees FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='encounter' AND c.row_key=? AND d.source_id='pokeheartgold'", f'["kanto-safari-zone","{v}","surf"]'),
+                             [("pokeheartgold", 1)])
+            self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='encounter' AND row_key=? AND note LIKE 'lot 8d:%'", f'["kanto-safari-zone","{v}","surf"]'), [(1,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id='pokeheartgold'"), [(1,)])
+
+    def test_totals_and_untouched(self):
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(68149,)])          # 68105 - 3 + 31 + 12 + 4
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55307,)])
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
+        # documented choice untouched: in Gold / Silver / Crystal the encounters of Unown stay on form 201
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter WHERE form_id LIKE '201-%' AND version_id IN ('gold','silver','crystal')"), [(0,)])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.17.3", "1.12.0")])

@@ -1619,3 +1619,5 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 738507,location_game,"[""windbreak-stand"",""la""]",*,1020,"{""game"":""la"",""location"":""windbreak-stand""}",1
 738508,location_game,"[""windswept-run"",""la""]",*,1020,"{""game"":""la"",""location"":""windswept-run""}",1
 738509,location_game,"[""worn-bridge"",""la""]",*,1020,"{""game"":""la"",""location"":""worn-bridge""}",1
+740836,location_game,"[""team-rocket-hq"",""c""]",*,1019,"{""game"":""c"",""location"":""team-rocket-hq""}",1
+740837,location_game,"[""team-rocket-hq"",""gs""]",*,1019,"{""game"":""gs"",""location"":""team-rocket-hq""}",1
