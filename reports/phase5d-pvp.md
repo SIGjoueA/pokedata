@@ -44,8 +44,8 @@ Règle : plafonds et règles de ligue = GAME_MASTER (données du jeu) ; bouclier
 
 ## Énergie et tours des capacités PvP (`go_move_stats`, exposés par `go/moves.json` et `go/move/{id}.json`)
 
-- Capacités avec stats PvP : 344 (rapides 81, chargées 263).
-- Comparaison avec `pvp-moves.json` du Pokédex (puissance, énergie, tours) : 295 identiques, 13 différentes, 15 absentes de la base, 36 absentes du Pokédex.
+- Capacités avec stats PvP : 346 (rapides 81, chargées 265).
+- Comparaison avec `pvp-moves.json` du Pokédex (puissance, énergie, tours) : 295 identiques, 13 différentes, 15 absentes de la base, 38 absentes du Pokédex.
   - `HEAT_WAVE` : base (85, 45, 0), Pokédex (75, 45, 0)
   - `DIG` : base (70, 45, 0), Pokédex (70, 50, 0)
   - `ROCK_SLIDE` : base (70, 40, 0), Pokédex (75, 45, 0)

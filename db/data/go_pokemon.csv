@@ -1239,6 +1239,7 @@ form_id,valid_from,valid_to,template_id,base_atk,base_def,base_sta,type1_id,type
 460-mega,2026-11-30,,V0460_POKEMON_ABOMASNOW_NORMAL,240,191,207,grass,ice,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 465-winter202601,2026-12-08,,V0465_POKEMON_TANGROWTH_WINTER_2026_01,207,184,225,grass,,3.0,25,50000,50,3000,3,,,,1,1
 475-mega,2026-11-30,,V0475_POKEMON_GALLADE_NORMAL,326,230,169,psychic,fighting,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
+478-mega,2026-12-19,,V0478_POKEMON_FROSLASS_NORMAL,289,194,172,ice,ghost,,,,,,,,,"{""mega_energy_cost"":300,""mega_energy_cost_subsequent"":60,""mega_move"":""TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"",""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 479-fan,2026-11-30,,V0479_POKEMON_ROTOM_FAN,204,219,137,electric,flying,5.0,25,75000,75,,,,,,1,1
 479-frost,2026-11-30,,V0479_POKEMON_ROTOM_FROST,204,219,137,electric,ice,5.0,25,75000,75,,,,,,1,1
 479-heat,2026-11-30,,V0479_POKEMON_ROTOM_HEAT,204,219,137,electric,fire,5.0,25,75000,75,,,,,,1,1

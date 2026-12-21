@@ -1,0 +1,36 @@
+{
+ "discrepancies": {
+  "go_mega_level:game-data": 1,
+  "go_move_stats:game-data": 1,
+  "go_setting:game-data": 2
+ },
+ "go_mega_level": {
+  "closed": 1,
+  "froslass": 5,
+  "opened": 1
+ },
+ "go_move": {
+  "charcadet_cd": 2,
+  "mega_froslass": 1
+ },
+ "go_move_stats": {
+  "charcadet_cd": 2,
+  "closed": 1,
+  "mega_froslass": 1,
+  "opened": 1
+ },
+ "go_pokemon": {
+  "mega_froslass": 1
+ },
+ "go_setting": {
+  "closed": 2,
+  "opened": 2
+ },
+ "observed": {
+  "froslass_pvp": {
+   "buffs": null,
+   "energy": -35,
+   "power": 50.0
+  }
+ }
+}
