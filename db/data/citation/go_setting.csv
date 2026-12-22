@@ -47,3 +47,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 740855,go_setting,"[""gm.delta_date"",""2026-12-19""]",*,8035,"{""key"":""gm.delta_date"",""value"":""2026-12-19""}",1
 740856,go_setting,"[""gm.delta_upload_ms"",""2026-12-19""]",*,7641,"{""key"":""gm.delta_upload_ms"",""value"":1796727329611}",0
 740857,go_setting,"[""gm.delta_upload_ms"",""2026-12-19""]",*,8035,"{""key"":""gm.delta_upload_ms"",""value"":1797673003063}",1
+740863,go_setting,"[""gm.delta_date"",""2026-12-22""]",*,8035,"{""key"":""gm.delta_date"",""value"":""2026-12-19""}",0
+740864,go_setting,"[""gm.delta_date"",""2026-12-22""]",*,8036,"{""key"":""gm.delta_date"",""value"":""2026-12-22""}",1
+740865,go_setting,"[""gm.delta_upload_ms"",""2026-12-22""]",*,8035,"{""key"":""gm.delta_upload_ms"",""value"":1797673003063}",0
+740866,go_setting,"[""gm.delta_upload_ms"",""2026-12-22""]",*,8036,"{""key"":""gm.delta_upload_ms"",""value"":1797938546673}",1

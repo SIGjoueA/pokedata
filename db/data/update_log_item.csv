@@ -913,3 +913,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 54,go_move_stats,*,*,verify,,5,
 54,go_pokemon,*,*,verify,,1,
 54,go_setting,*,*,verify,,4,
+55,go_mega_level,*,*,verify,,1,
+55,go_move,*,*,verify,,1,
+55,go_move_stats,*,*,verify,,1,
+55,go_pokemon,*,*,verify,,2,
+55,go_setting,*,*,verify,,4,

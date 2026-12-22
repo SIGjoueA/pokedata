@@ -4120,3 +4120,5 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 721937,go_pokemon,"[""80-mega"",""2026-12-08""]",*,7641,"{""mega_move"":""TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"",""template"":""V0080_POKEMON_SLOWBRO_NORMAL""}",1
 721938,go_pokemon,"[""980-winter202601"",""2026-12-08""]",*,7641,"{""atk"":127,""def"":151,""sta"":277,""template"":""V0980_POKEMON_CLODSIRE_WINTER_2026_01"",""types"":[""poison"",""ground""]}",1
 740853,go_pokemon,"[""478-mega"",""2026-12-19""]",*,8035,"{""atk"":289,""def"":194,""mega_move"":""TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"",""sta"":172,""template"":""V0478_POKEMON_FROSLASS_NORMAL"",""types"":[""ice"",""ghost""]}",1
+740861,go_pokemon,"[""362-mega"",""2026-12-22""]",*,1064,"{""mega_move"":null,""template"":""V0362_POKEMON_GLALIE_NORMAL""}",0
+740862,go_pokemon,"[""362-mega"",""2026-12-22""]",*,8036,"{""mega_move"":""TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE"",""template"":""V0362_POKEMON_GLALIE_NORMAL""}",1

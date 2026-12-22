@@ -1,0 +1,30 @@
+{
+ "discrepancies": {
+  "go_pokemon:game-data": 1,
+  "go_setting:game-data": 2
+ },
+ "go_mega_level": {
+  "glalie": 1
+ },
+ "go_move": {
+  "mega_glalie": 1
+ },
+ "go_move_stats": {
+  "mega_glalie": 1
+ },
+ "go_pokemon": {
+  "closed": 1,
+  "opened": 1
+ },
+ "go_setting": {
+  "closed": 2,
+  "opened": 2
+ },
+ "observed": {
+  "glalie_pvp": {
+   "buffs": null,
+   "energy": -50,
+   "power": 80.0
+  }
+ }
+}

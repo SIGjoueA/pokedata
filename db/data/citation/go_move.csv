@@ -433,3 +433,4 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 740845,go_move,"[""ARMOR_CANNON""]",*,8035,"{""id"":""ARMOR_CANNON"",""kind"":""charged"",""main_series_move"":""armor-cannon"",""number"":617}",1
 740846,go_move,"[""BITTER_BLADE""]",*,8035,"{""id"":""BITTER_BLADE"",""kind"":""charged"",""main_series_move"":""bitter-blade"",""number"":618}",1
 740847,go_move,"[""TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS""]",*,8035,"{""kind"":""charged"",""template"":""VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"",""vfx"":""weather_ball_ice""}",1
+740859,go_move,"[""TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE""]",*,8036,"{""kind"":""charged"",""template"":""VM_MOVE_TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE"",""vfx"":""ice_beam""}",1

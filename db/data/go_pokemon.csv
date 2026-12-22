@@ -1208,7 +1208,8 @@ form_id,valid_from,valid_to,template_id,base_atk,base_def,base_sta,type1_id,type
 354-mega,2026-11-30,,V0354_POKEMON_BANETTE_NORMAL,312,160,162,ghost,,,,,,,,,,"{""mega_energy_cost"":100,""mega_energy_cost_subsequent"":20,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 359-mega,2026-11-30,,V0359_POKEMON_ABSOL_NORMAL,314,130,163,dark,,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 36-mega,2026-11-30,,V0036_POKEMON_CLEFABLE_NORMAL,253,205,216,fairy,flying,,,,,,,,,"{""mega_energy_cost"":300,""mega_energy_cost_subsequent"":60,""mega_move"":""TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE"",""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
-362-mega,2026-11-30,,V0362_POKEMON_GLALIE_NORMAL,252,168,190,ice,,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
+362-mega,2026-11-30,2026-12-21,V0362_POKEMON_GLALIE_NORMAL,252,168,190,ice,,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
+362-mega,2026-12-22,,V0362_POKEMON_GLALIE_NORMAL,252,168,190,ice,,,,,,,,,,"{""mega_energy_cost"":200,""mega_energy_cost_subsequent"":40,""mega_move"":""TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE"",""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 37-alola,2026-11-30,,V0037_POKEMON_VULPIX_ALOLA,96,109,116,ice,,3.0,50,50000,50,3000,3,,,,1,1
 373-mega,2026-11-30,,V0373_POKEMON_SALAMENCE_NORMAL,310,251,216,dragon,flying,,,,,,,,,"{""mega_energy_cost"":300,""mega_energy_cost_subsequent"":60,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
 376-mega,2026-11-30,,V0376_POKEMON_METAGROSS_NORMAL,300,289,190,steel,psychic,,,,,,,,,"{""mega_energy_cost"":300,""mega_energy_cost_subsequent"":60,""temp_evolution"":""TEMP_EVOLUTION_MEGA""}",,
