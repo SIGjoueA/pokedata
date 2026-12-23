@@ -999,3 +999,17 @@ Origine : constats Pokémon GO du contrôle croisé (lot 6), validés par le pro
   - 2 attaques exclusives d'événements absentes du GAME_MASTER, confirmées par Bulbapedia et Pokémon GO Wiki (`majority`, règle 2/3) : `ROAR_OF_TIME` (`483-origin`) et `SPACIAL_REND` (`484-origin`).
 - **Exclusions inchangées.** Mimiqui Démasquée (`778-busted`, forme de combat listée par les wikis), les 182 chromatiques obscurs (règle 2/3) et les movesets de Silvallié ne sont pas modifiés.
 - **Bilan et tests.** `go_release` 3 641 → 3 606 (−35), `go_learnset` 9 778 → 9 788 (+10), écarts 7 717 → 7 683 (−34). Classe `Phase8gGoFixes` ajoutée dans `tests/test_build.py` ; assertions de version courante de `Phase8fGoDelta` adaptées.
+
+## 67. Lot 8h : tuteurs fantômes en ROSA et convention des capacités Œuf (données 2026.12.23.2, schéma 1.12.0 inchangé)
+
+Origine : constats « capacités et apprentissages » du contrôle croisé (lot 5), validés par le propriétaire (Option A sur les capacités Œuf + Option C sur les tuteurs ROSA) ; **aucun changement de schéma**.
+
+- **Retrait des 3 capacités Maître fantômes en ROSA (`oras`, `scripts/phases/phase2b.py`).**
+  - Dans la table personnelle `PersonalInfo6AO` lue par PKHeX, les indicateurs `TutorMoves2/3/4` conservent par héritage de générations précédentes **Vibrobscur** (`399`, 141 formes), **Atterrissage** (`355`, 124 formes) et **Blabla Dodo** (`214`, 843 formes), alors qu'aucun Maître des Capacités ne les enseigne en jeu (ce sont uniquement des CT en ROSA).
+  - Confirmation 3/3 par trois wikis indépendants (en plus de PokeAPI) : Bulbapedia (`Move_Tutor`, oldid `4515549`), Poképédia (`Donneur_de_capacités`, oldid `3239140`) et Serebii (`omegarubyalphasapphire/movetutor.shtml`, consulté le `2026-12-23`). Aucun des trois ne liste ces capacités parmi les Maîtres des Capacités de ROSA, tandis que **Ronflement** (`173`, 843 formes) est bien confirmé comme vrai tuteur.
+  - Effet exact : **−1 108 lignes `tutor` en `oras`** (`learnset` : 645 613 → 644 505), sur 843 ensembles `(forme, oras, tutor)` qui passent en statut `majority` avec citation des 3 wikis + PokeAPI en accord et écart `majority` consignant PKHeX comme dissident. Les lignes `machine` (CT) de `214` (844), `355` (124) et `399` (174), Ronflement (`173`, 843 lignes `tutor`) et tous les autres jeux restent intacts.
+- **Convention des capacités Œuf (Option A, inchangée et documentée).**
+  - Dans les 17 jeux à reproduction (`gs` → `sv`), les lignes `egg` de `learnset` ne sont portées que par la forme qui éclot de l'Œuf (fidèle aux données brutes du jeu, PKHeX, Showdown et PokéAPI), jamais recopiées sur les évolutions — à l'exception des parents de bébés à Encens en Gen 2–8 (Leveinard, M. Mime, Ronflex, Marill, Simularbre, Démanta, Rosélia, Éoko) qui éclosent sans Encens, et de Paragruel (`902` / `902-female`) qui dispose d'une liste propre en SV.
+  - Les capacités exclusives au Rappel en SV (80 formes, 316 lignes) restent en `reminder`.
+  - Les consommateurs qui souhaitent afficher les capacités Œuf sur une évolution peuvent remonter à la forme de base de sa lignée régionale via `evolution`.
+- **Provenance et tests.** 3 documents ajoutés dans `source_document` (Bulbapedia, Poképédia, Serebii) ; `README.md` complété sur la convention `egg` ; classe `Phase8hOrasTutors` ajoutée dans `tests/test_build.py` (assertions de version courante de `Phase8gGoFixes` adaptées).

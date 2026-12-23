@@ -11,6 +11,20 @@ LS_GAMES = {"rb": ["rb"], "y": ["y"], "gs": ["gs"], "c": ["c"], "rs": ["rs"], "e
             "sw": ["sw"], "bdsp": ["bdsp"], "la": ["la"], "sv": ["sv"], "za": ["za"]}
 LS_VERSION = {"fr": "firered", "lg": "leafgreen"}
 MOVE_IDS = {r[0] for r in move_rows}
+# Lot 8h: PersonalInfo6AO (ORAS) retains residual TutorMoves2/3/4 flags for Sleep Talk (214), Roost (355)
+# and Dark Pulse (399), which are TMs with no in-game Move Tutor in ORAS. Confirmed 3/3 by Bulbapedia,
+# Poképédia and Serebii (plus PokeAPI).
+ORAS_GHOST_TUTORS = {214, 355, 399}
+_L8H_CACHE = ROOT / "cache" / "lot8h"
+ORAS_TUTOR_WIKI_DOCS = [
+    ("bulbapedia", doc("bulbapedia", "https://bulbapedia.bulbagarden.net/wiki/Move_Tutor (oldid 4515549)", "4515549",
+                       file_sha(_L8H_CACHE / "bulbapedia_move_tutor_4515549.json"))),
+    ("pokepedia", doc("pokepedia", "https://www.pokepedia.fr/Donneur_de_capacit%C3%A9s (oldid 3239140)", "3239140",
+                      file_sha(_L8H_CACHE / "pokepedia_donneur_de_capacites_3239140.json"))),
+    ("serebii", doc("serebii", "https://www.serebii.net/omegarubyalphasapphire/movetutor.shtml", "2026-12-23",
+                    file_sha(_L8H_CACHE / "serebii_oras_movetutor.html"))),
+]
+oras_pkhex_ghost = collections.defaultdict(set)
 
 # ---------------------------------------------------------------- game data (tier 1)
 ls_rows = {}                                  # (form, game, move, method, level) -> [version set, sort_order]
@@ -30,6 +44,10 @@ for g, files in LS_GAMES.items():
             if mv not in MOVE_IDS: ls_drop["move-unknown"] += 1; continue
             method = "level-up" if meth == "level-up-1" else meth
             level = 1 if meth == "level-up-1" else (lvl if method in LEVELED else 0)
+            if g == "oras" and method == "tutor" and mv in ORAS_GHOST_TUTORS:
+                oras_pkhex_ghost[k].add((mv, 0))
+                ls_drop["oras-ghost-tutor"] += 1
+                continue
             key = (k, g, mv, method, level)
             if key not in ls_rows:
                 so = order[(k, method, level)] if method in LEVELED else 0
@@ -113,14 +131,23 @@ def sd_learnset(key, game):
 # ---------------------------------------------------------------- set-level verification
 def set_obs(s):
     return canon(sorted(s))
-def resolve_set(rk, game, chosen, obs):
+def resolve_set(rk, game, chosen, obs, ghost=None):
     """chosen: list of [move, level, version] (game data); obs: list of (source, doc, set of (move, level)) to compare."""
     mine = {(m, l) for m, l, v in chosen}
     chosen_c = sorted(chosen, key=lambda x: (x[0], x[1], x[2] or ""))
     vh = sha256_text(canon(chosen_c))
-    allobs = [("pkhex", d, None) for d in sorted(ls_docs[game])] + obs
     parts = []
     dissent = []
+    if ghost:
+        pkhex_raw = mine | ghost
+        pkhex_sh = sha256_text(set_obs(pkhex_raw))
+        for d in sorted(ls_docs[game]):
+            citations.append(("learnset", rk, "*", d, canon({"n": len(pkhex_raw), "sha256": pkhex_sh}), 0))
+            parts.append(f"pkhex:{pkhex_sh}")
+            dissent.append({"source": "pkhex", "document_id": d, "missing": [], "extra": sorted(ghost)})
+        allobs = obs
+    else:
+        allobs = [("pkhex", d, None) for d in sorted(ls_docs[game])] + obs
     for s, d, val in allobs:
         if val is None:
             citations.append(("learnset", rk, "*", d, canon({"n": len(chosen_c), "sha256": vh}), 1)); parts.append(f"{s}:{vh}"); continue
@@ -129,9 +156,19 @@ def resolve_set(rk, game, chosen, obs):
         citations.append(("learnset", rk, "*", d, canon({"n": len(val), "sha256": sh}), 1 if ok else 0)); parts.append(f"{s}:{sh}")
         if not ok:
             dissent.append({"source": s, "document_id": d, "missing": sorted(mine - val), "extra": sorted(val - mine)})
-    if dissent:
-        discreps.append(("learnset", rk, "*", canon({"n": len(chosen_c), "sha256": vh}), "game-data", canon(dissent), None))
-    verifs.append(("learnset", rk, "*", "game-data", vh, sha256_text("|".join(sorted(parts)))))
+    if ghost:
+        wobs = canon({"excluded_moves": sorted(m for m, _ in ghost)})
+        wsh = sha256_text(wobs)
+        for ws, wd in ORAS_TUTOR_WIKI_DOCS:
+            citations.append(("learnset", rk, "*", wd, wobs, 1))
+            parts.append(f"{ws}:{wsh}")
+        note = "indicateurs TutorMoves résiduels dans PersonalInfo6AO sans Maître des Capacités en jeu (Bulbapedia + Poképédia + Serebii + PokeAPI)"
+        discreps.append(("learnset", rk, "*", canon({"n": len(chosen_c), "sha256": vh}), "majority", canon(dissent), note))
+        verifs.append(("learnset", rk, "*", "majority", vh, sha256_text("|".join(sorted(parts)))))
+    else:
+        if dissent:
+            discreps.append(("learnset", rk, "*", canon({"n": len(chosen_c), "sha256": vh}), "game-data", canon(dissent), None))
+        verifs.append(("learnset", rk, "*", "game-data", vh, sha256_text("|".join(sorted(parts)))))
     return dissent
 
 ls_stats = collections.Counter()
@@ -147,7 +184,8 @@ for (k, g, method), chosen in sorted(SETS.items()):
         res, src_mod = sd_cache[(k, g)]
         if res:   # Showdown has this form for this generation
             obs.append(("showdown", sdmdoc("learnsets", src_mod), res.get(method, set())))
-    dis = resolve_set(rk, g, chosen, obs)
+    ghost = oras_pkhex_ghost.get(k) if (g == "oras" and method == "tutor") else None
+    dis = resolve_set(rk, g, chosen, obs, ghost=ghost)
     ls_stats[(g, method, "sets")] += 1
     for s, d, val in obs:
         ls_agree[(g, method, s, "cited")] += 1

@@ -920,3 +920,4 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 55,go_setting,*,*,verify,,4,
 56,go_learnset,*,*,verify,,10,
 56,go_release,*,*,verify,,2,
+57,learnset,*,*,verify,,843,

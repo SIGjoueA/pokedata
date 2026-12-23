@@ -2531,9 +2531,9 @@ class Phase8gGoFixes(unittest.TestCase):
             self.assertEqual(self.q("SELECT COUNT(*) FROM citation WHERE table_name='go_learnset' AND row_key=? AND agrees=1", rk), [(2,)])
 
     def test_update_log_and_api(self):
-        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.1", "1.12.0")])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.23.1'"), [("2026.12.23.1", "1.12.0")])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.1", "1.12.0"))
+        self.assertEqual(idx["schema_version"], "1.12.0")
         h = json.loads((API / "pokemon" / "720" / "go.json").read_text("utf-8"))["forms"]["720"]
         self.assertEqual([r["variant"] for r in h["releases"]], ["normal"])
         g = json.loads((API / "pokemon" / "999" / "go.json").read_text("utf-8"))["forms"]
@@ -2544,3 +2544,60 @@ class Phase8gGoFixes(unittest.TestCase):
         self.assertIn({"id": "DRAGON_ASCENT", "status": "elite"}, r384["moves"]["charged"])
         d483 = json.loads((API / "pokemon" / "483" / "go.json").read_text("utf-8"))["forms"]["483-origin"]
         self.assertIn({"id": "ROAR_OF_TIME", "status": "elite", "verification": "majority"}, d483["moves"]["charged"])
+
+
+class Phase8hOrasTutors(unittest.TestCase):
+    """Phase 8, lot 8h: removal of 3 ghost ORAS tutor moves (214, 355, 399) confirmed 3/3 by wikis + PokeAPI."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        cls.q = lambda self, s, *a: cls.db.execute(s, a).fetchall()
+        cls.one = lambda self, s, *a: cls.db.execute(s, a).fetchone()[0]
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.db.close()
+
+    def test_ghost_tutors_removed_and_machines_preserved(self):
+        # None of the 3 ghost tutor moves remain as ORAS tutor
+        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset WHERE game_id='oras' AND method_id='tutor' AND move_id IN (214, 355, 399)"), 0)
+        # Their TM (machine) rows in ORAS remain intact
+        self.assertEqual(self.q("SELECT move_id, COUNT(*) FROM learnset WHERE game_id='oras' AND method_id='machine' AND move_id IN (214, 355, 399) GROUP BY move_id ORDER BY move_id"),
+                         [(214, 844), (355, 124), (399, 174)])
+        # Snore (173) remains a real ORAS tutor on 843 forms
+        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset WHERE game_id='oras' AND method_id='tutor' AND move_id=173"), 843)
+        # Total learnset count: 645 613 - 1 108 = 644 505
+        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset"), 644505)
+
+    def test_provenance_and_discrepancies(self):
+        # All 843 affected ORAS tutor sets are verified by majority with PKHeX dissenting and PokeAPI + 3 wikis agreeing
+        self.assertEqual(self.one("""SELECT COUNT(*) FROM verification WHERE table_name='learnset' AND status='majority' AND row_key LIKE '%,"oras","tutor"]'"""), 843)
+        self.assertEqual(self.one("""SELECT COUNT(*) FROM discrepancy WHERE table_name='learnset' AND rule='majority' AND row_key LIKE '%,"oras","tutor"]'"""), 843)
+        # No PokeAPI dissent left on ORAS tutor for the 3 ghost moves
+        pk_diffs = self.q("""SELECT alternatives FROM discrepancy WHERE table_name='learnset' AND row_key LIKE '%,"oras","tutor"]' AND alternatives LIKE '%"pokeapi"%'""")
+        self.assertEqual(len(pk_diffs), 4)
+        for (alt,) in pk_diffs:
+            for item in json.loads(alt):
+                if item.get("source") == "pokeapi":
+                    for mv in (214, 355, 399):
+                        self.assertNotIn([mv, 0], item.get("missing", []))
+                        self.assertNotIn([mv, 0], item.get("extra", []))
+        # Witness set 149 (Dragonite): PKHeX agrees=0, PokeAPI + Bulbapedia + Poképédia + Serebii agrees=1
+        rk = '["149","oras","tutor"]'
+        cits = self.q("""SELECT sd.source_id, c.agrees FROM citation c JOIN source_document sd ON sd.id=c.document_id
+                         WHERE c.table_name='learnset' AND c.row_key=? ORDER BY sd.source_id""", rk)
+        self.assertEqual(cits, [("bulbapedia", 1), ("pkhex", 0), ("pokeapi", 1), ("pokepedia", 1), ("serebii", 1)])
+
+    def test_update_log_and_api(self):
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.2", "1.12.0")])
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.2", "1.12.0"))
+        for fid, expected_tm in (("149", [214, 355]), ("197", [214, 399])):
+            ls = json.loads((API / "learnset" / f"{fid}.json").read_text("utf-8"))
+            oras = ls["games"]["oras"]
+            for m in (214, 355, 399):
+                self.assertNotIn([m, 0], oras.get("tutor", []))
+            self.assertIn([173, 0], oras["tutor"])
+            for m in expected_tm:
+                self.assertIn([m, 0], oras["machine"])

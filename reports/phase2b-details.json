@@ -1,8 +1,9 @@
 {
-"rows": 645613,
+"rows": 644505,
 "sets": 34777,
 "dropped": {
 "form-not-in-game": 19086,
+"oras-ghost-tutor": 1108,
 "form-unmapped": 54
 },
 "by_game": {
@@ -19,7 +20,7 @@
 "bw": 34396,
 "b2w2": 42312,
 "xy": 45689,
-"oras": 58892,
+"oras": 57784,
 "sm": 52051,
 "usum": 65241,
 "lgpe": 5765,
@@ -223,7 +224,7 @@
 897
 ],
 "oras:tutor:pokeapi": [
-52,
+891,
 895
 ],
 "pt:egg:pokeapi": [
