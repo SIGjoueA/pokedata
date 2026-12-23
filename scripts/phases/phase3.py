@@ -413,7 +413,7 @@ for (f, v, loc, m), e in ENC.items():
         enc_sets[(loc, v, m)].append([f, lo, hi, cond, locked, extra])
 for k_, rows_ in mod_rows().items(): enc_sets[k_].extend(rows_)
 # lot 8d: Tentacool (Surf, base slots, levels 23-25) and Surskit (Surf, bonus slot, level 25) in the Johto Safari Zone of HGSS
-# (published under kanto-safari-zone) are in pret/pokeheartgold files/arc/safari_enc.json but not in PKHeX encounters_4.json.
+# (published under johto-safari-zone since lot 8i) are in pret/pokeheartgold files/arc/safari_enc.json but not in PKHeX encounters_4.json.
 LOT8D_SAFARI = []
 if "hgss" in P3_GAMES:
     import json as _json
@@ -429,7 +429,7 @@ if "hgss" in P3_GAMES:
     assert _lv["SPECIES_TENTACOOL"] and _lv["SPECIES_SURSKIT"], _lv
     for _v in VERSIONS_OF["hgss"]:
         for _sp, _f in (("SPECIES_TENTACOOL", "72"), ("SPECIES_SURSKIT", "283")):
-            _rows = enc_sets[("kanto-safari-zone", _v, "surf")]
+            _rows = enc_sets[("johto-safari-zone", _v, "surf")]
             assert not any(r[0] == _f for r in _rows), (_v, _f)
             _rows.append([_f, min(_lv[_sp]), max(_lv[_sp]), None, 0, None])
             LOT8D_SAFARI.append((_f, _v, min(_lv[_sp]), max(_lv[_sp])))
@@ -1272,8 +1272,8 @@ if LOT8D_SAFARI:
     _fs = CACHE / "maps/dis" / "hg_safari_enc.json"
     d_hgsaf = doc("pokeheartgold", f"https://github.com/pret/pokeheartgold/blob/{_HG_REV}/files/arc/safari_enc.json (commit {_HG_REV[:10]})", _HG_REV, file_sha(_fs))
     for v_ in VERSIONS_OF["hgss"]:
-        rk = row_key("kanto-safari-zone", v_, "surf")
-        rows = _l8d_set("kanto-safari-zone", v_, "surf")
+        rk = row_key("johto-safari-zone", v_, "surf")
+        rows = _l8d_set("johto-safari-zone", v_, "surf")
         vh = sha256_text(canon(rows))
         citations.append(("encounter", rk, "*", d_hgsaf, canon({"n": len(rows), "sha256": vh}), 1))
         discreps.append(("encounter", rk, "*", canon({"n": len(rows), "sha256": vh}), "game-data",

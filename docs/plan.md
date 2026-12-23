@@ -1013,3 +1013,16 @@ Origine : constats « capacités et apprentissages » du contrôle croisé (lot 
   - Les capacités exclusives au Rappel en SV (80 formes, 316 lignes) restent en `reminder`.
   - Les consommateurs qui souhaitent afficher les capacités Œuf sur une évolution peuvent remonter à la forme de base de sa lignée régionale via `evolution`.
 - **Provenance et tests.** 3 documents ajoutés dans `source_document` (Bulbapedia, Poképédia, Serebii) ; `README.md` complété sur la convention `egg` ; classe `Phase8hOrasTutors` ajoutée dans `tests/test_build.py` (assertions de version courante de `Phase8gGoFixes` adaptées).
+
+## 68. Lot 8i : attaques de Silvallié (GAME_MASTER 2026-12-22) et séparation du Parc Safari Johto en HGSS (données 2026.12.23.3, schéma 1.12.0 inchangé)
+
+Deux derniers nettoyages sans changement de schéma (`1.12.0` inchangé) :
+
+- **Attaques de Silvallié (`773*`) dans le GAME_MASTER du 2026-12-22 (`scripts/phases/phase8i.py`).**
+  - Photo déjà en cache (`go-gm:alexelgt:2026-12-22`, commit `dee4cb6c27fe`, `uploadTime 1797938546673`). Vérification d'identité entre `V0773_POKEMON_SILVALLY` et `V0773_POKEMON_SILVALLY_NORMAL`.
+  - Sur les **18 formes** de Silvallié (`773` et les 17 formes types `773-<type>`) : fermeture de `TACKLE_FAST` au `2026-12-21` (18 lignes fermées) et ajout de **18 attaques `normal`** au `2026-12-22` (+324 lignes dans `go_learnset`, total `9 788` → `10 112` ; 24 attaques ouvertes par forme : 9 immédiates + 15 chargées, incluant `MULTI_ATTACK_<TYPE>`, toutes déjà présentes dans `go_move`). Provenance `game-data` citant `d_gm8f`.
+- **Séparation du Parc Safari Johto en HGSS (`kanto-safari-zone` → `johto-safari-zone`, `scripts/phases/phase3_modern.py` + `phase3.py`).**
+  - Surcharge explicite `LOC_OVERRIDE = {("hgss", 202): ("johto-safari-zone", "johto")}` pour séparer le Parc Safari de Johto (`pokeapi_id = 814`, `region_id = 'johto'`) de celui de Kanto (`pokeapi_id = 162`, `region_id = 'kanto'`).
+  - `johto-safari-zone` reçoit `location_game` `hgss`, les traductions officielles HGSS dans les 7 langues du jeu (`de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, génériques et `hgss`), les **374 rencontres HGSS** (187 Or HeartGold + 187 Argent SoulSilver, y compris les 4 lignes Surf Tentacool/Arakdo du lot 8d issues de `pret/pokeheartgold`), et les 12 alias `pokedex-legacy` des biomes Johto (plus `Zone inconnue ; que des Rattata`).
+  - `kanto-safari-zone` ne conserve que `rb`, `y`, `frlg` (160 rencontres) et ses 4 alias `pokedex-legacy` de Kanto. Les totaux `encounter` (`68 149`) et `availability` (`55 307`) restent strictement inchangés.
+- **Tests et publication.** Classe `Phase8iSilvallyAndJohtoSafari` ajoutée dans `tests/test_build.py` (assertions de `Phase4eGoCatchup`, `Phase8dEncountersFix`, `Phase8fGoDelta` et `Phase8hOrasTutors` adaptées) ; `update_log` 58, version `2026.12.23.3`.

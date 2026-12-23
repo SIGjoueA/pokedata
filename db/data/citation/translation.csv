@@ -95083,17 +95083,6 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 516043,translation,"[""location"",""kanto-route-9"",""name"",""ja"",""hgss"",null]",text,1020,"""９ばんどうろ""",1
 516044,translation,"[""location"",""kanto-route-9"",""name"",""ko"",""hgss"",null]",text,1020,"""9번도로""",1
 516045,translation,"[""location"",""kanto-route-9"",""name"",""ko"",null,null]",text,1020,"""9번도로""",1
-516046,translation,"[""location"",""kanto-safari-zone"",""name"",""de"",""hgss"",null]",text,1017,"""Safari-Zone""",1
-516047,translation,"[""location"",""kanto-safari-zone"",""name"",""de"",""hgss"",null]",text,1020,"""Safari-Zone""",1
-516048,translation,"[""location"",""kanto-safari-zone"",""name"",""en"",""hgss"",null]",text,1017,"""Safari Zone""",1
-516049,translation,"[""location"",""kanto-safari-zone"",""name"",""en"",""hgss"",null]",text,1020,"""Safari Zone""",1
-516050,translation,"[""location"",""kanto-safari-zone"",""name"",""es"",""hgss"",null]",text,1020,"""Zona Safari""",1
-516051,translation,"[""location"",""kanto-safari-zone"",""name"",""fr"",""hgss"",null]",text,1017,"""Parc Safari""",1
-516052,translation,"[""location"",""kanto-safari-zone"",""name"",""fr"",""hgss"",null]",text,1020,"""Parc Safari""",1
-516053,translation,"[""location"",""kanto-safari-zone"",""name"",""it"",""hgss"",null]",text,1020,"""Zona Safari""",1
-516054,translation,"[""location"",""kanto-safari-zone"",""name"",""ja"",""hgss"",null]",text,1020,"""サファリゾーン""",1
-516055,translation,"[""location"",""kanto-safari-zone"",""name"",""ko"",""hgss"",null]",text,1020,"""사파리존""",1
-516056,translation,"[""location"",""kanto-safari-zone"",""name"",""ko"",null,null]",text,1020,"""사파리존""",1
 516057,translation,"[""location"",""kanto-sea-route-19"",""name"",""de"",""hgss"",null]",text,1017,"""Route 19""",1
 516058,translation,"[""location"",""kanto-sea-route-19"",""name"",""de"",""hgss"",null]",text,1020,"""Route 19""",1
 516059,translation,"[""location"",""kanto-sea-route-19"",""name"",""en"",""hgss"",null]",text,1017,"""Sea Route 19""",0
@@ -126259,3 +126248,23 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 739801,translation,"[""location"",""worn-bridge"",""name"",""zh-Hans"",null,null]",text,1020,"""削石桥""",1
 739802,translation,"[""location"",""worn-bridge"",""name"",""zh-Hant"",""la"",null]",text,1020,"""削石橋""",1
 739803,translation,"[""location"",""worn-bridge"",""name"",""zh-Hant"",null,null]",text,1020,"""削石橋""",1
+745477,translation,"[""location"",""johto-safari-zone"",""name"",""de"",""hgss"",null]",text,1017,"""Safari-Zone (Johto)""",0
+745478,translation,"[""location"",""johto-safari-zone"",""name"",""de"",""hgss"",null]",text,1020,"""Safari-Zone""",1
+745479,translation,"[""location"",""johto-safari-zone"",""name"",""de"",null,null]",text,1017,"""Safari-Zone (Johto)""",0
+745480,translation,"[""location"",""johto-safari-zone"",""name"",""de"",null,null]",text,1020,"""Safari-Zone""",1
+745481,translation,"[""location"",""johto-safari-zone"",""name"",""en"",""hgss"",null]",text,1017,"""Johto Safari Zone""",0
+745482,translation,"[""location"",""johto-safari-zone"",""name"",""en"",""hgss"",null]",text,1020,"""Safari Zone""",1
+745483,translation,"[""location"",""johto-safari-zone"",""name"",""en"",null,null]",text,1017,"""Johto Safari Zone""",0
+745484,translation,"[""location"",""johto-safari-zone"",""name"",""en"",null,null]",text,1020,"""Safari Zone""",1
+745485,translation,"[""location"",""johto-safari-zone"",""name"",""es"",""hgss"",null]",text,1020,"""Zona Safari""",1
+745486,translation,"[""location"",""johto-safari-zone"",""name"",""es"",null,null]",text,1020,"""Zona Safari""",1
+745487,translation,"[""location"",""johto-safari-zone"",""name"",""fr"",""hgss"",null]",text,1017,"""Parc Safari""",1
+745488,translation,"[""location"",""johto-safari-zone"",""name"",""fr"",""hgss"",null]",text,1020,"""Parc Safari""",1
+745489,translation,"[""location"",""johto-safari-zone"",""name"",""fr"",null,null]",text,1017,"""Parc Safari""",1
+745490,translation,"[""location"",""johto-safari-zone"",""name"",""fr"",null,null]",text,1020,"""Parc Safari""",1
+745491,translation,"[""location"",""johto-safari-zone"",""name"",""it"",""hgss"",null]",text,1020,"""Zona Safari""",1
+745492,translation,"[""location"",""johto-safari-zone"",""name"",""it"",null,null]",text,1020,"""Zona Safari""",1
+745493,translation,"[""location"",""johto-safari-zone"",""name"",""ja"",""hgss"",null]",text,1020,"""サファリゾーン""",1
+745494,translation,"[""location"",""johto-safari-zone"",""name"",""ja"",null,null]",text,1020,"""サファリゾーン""",1
+745495,translation,"[""location"",""johto-safari-zone"",""name"",""ko"",""hgss"",null]",text,1020,"""사파리존""",1
+745496,translation,"[""location"",""johto-safari-zone"",""name"",""ko"",null,null]",text,1020,"""사파리존""",1

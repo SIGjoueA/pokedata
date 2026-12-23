@@ -88,6 +88,8 @@ PK_LOC_V = collections.defaultdict(set)   # PokeAPI location -> versions with en
 for _e in PK_ENC: PK_LOC_V[_e["location"]].add(_e["version"])
 # one met location id whose text depends on the version (Ruby: Team Magma Hideout, Sapphire: Team Aqua Hideout)
 LOC_BY_VERSION = {("rsefrlg", 66): {"ruby": "team-magma-hideout", "sapphire": "team-aqua-hideout"}}
+# lot 8i: Johto Safari Zone (HGSS met location 202) is distinct from Kanto Safari Zone (RB/Y/FRLG); PokeAPI merges both under kanto-safari-zone
+LOC_OVERRIDE = {("hgss", 202): ("johto-safari-zone", "johto")}
 def mloc(game, metid, version=None):
     """Location identifier for a met location id of this game (DLC games use the base game's list)."""
     base = MOD_BASE.get(game, game)
@@ -95,6 +97,10 @@ def mloc(game, metid, version=None):
     if version and (lst, metid) in LOC_BY_VERSION and version in LOC_BY_VERSION[(lst, metid)]:
         res = LOC_BY_VERSION[(lst, metid)][version]
         MLOC_SRC[res].add((lst, metid, "pokeapi-index-version")); return res
+    if (lst, metid) in LOC_OVERRIDE and game == "hgss":
+        res, region = LOC_OVERRIDE[(lst, metid)]
+        MLOC_NEW[res] = region
+        MLOC_SRC[res].add((lst, metid, "created")); return res
     key = (lst, metid, game)
     if key in MLOC: return MLOC[key]
     raw = PKX_LOCN[lst]["en"].get(str(metid))

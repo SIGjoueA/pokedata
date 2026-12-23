@@ -1201,7 +1201,7 @@ class Phase4eGoCatchup(unittest.TestCase):
         self.assertEqual(self.q("SELECT type_id FROM go_move_stats WHERE go_move_id='MULTI_ATTACK_FAIRY'"), [("fairy",)])
         # ten language names come from the main-series move (718), none are duplicated for GO
         self.assertEqual(self.q("SELECT COUNT(DISTINCT language_id) FROM translation WHERE entity_type='move' AND entity_id='718' AND field='name'"), [(10,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM go_learnset WHERE go_move_id LIKE 'MULTI_ATTACK_%'"), [(0,)])      # no Pokémon of the GAME_MASTER lists them
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_learnset WHERE go_move_id LIKE 'MULTI_ATTACK_%'"), [(18,)])     # 18 Silvally forms linked in lot 8i from the 2026-12-22 GAME_MASTER
         self.assertEqual(self.q("SELECT COUNT(*) FROM verification WHERE table_name IN ('go_move','go_move_stats') AND status='game-data' AND row_key LIKE '%MULTI_ATTACK_%'"), [(36,)])
 
     def test_rebalancings(self):
@@ -2345,11 +2345,11 @@ class Phase8dEncountersFix(unittest.TestCase):
 
     def test_hgss_safari_surf(self):
         for v in ("heartgold", "soulsilver"):
-            rows = self.q("SELECT form_id, min_level, max_level FROM encounter WHERE area_id='kanto-safari-zone' AND version_id=? AND method_id='surf' AND form_id IN ('72','283') ORDER BY 1", v)
+            rows = self.q("SELECT form_id, min_level, max_level FROM encounter WHERE area_id='johto-safari-zone' AND version_id=? AND method_id='surf' AND form_id IN ('72','283') ORDER BY 1", v)
             self.assertEqual(rows, [("283", 25, 25), ("72", 23, 25)], v)
-            self.assertEqual(self.q("SELECT d.source_id, c.agrees FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='encounter' AND c.row_key=? AND d.source_id='pokeheartgold'", f'["kanto-safari-zone","{v}","surf"]'),
+            self.assertEqual(self.q("SELECT d.source_id, c.agrees FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='encounter' AND c.row_key=? AND d.source_id='pokeheartgold'", f'["johto-safari-zone","{v}","surf"]'),
                              [("pokeheartgold", 1)])
-            self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='encounter' AND row_key=? AND note LIKE 'lot 8d:%'", f'["kanto-safari-zone","{v}","surf"]'), [(1,)])
+            self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='encounter' AND row_key=? AND note LIKE 'lot 8d:%'", f'["johto-safari-zone","{v}","surf"]'), [(1,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id='pokeheartgold'"), [(1,)])
 
     def test_totals_and_untouched(self):
@@ -2457,7 +2457,7 @@ class Phase8fGoDelta(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE table_name='go_pokemon' AND rule='game-data' AND row_key='[\"362-mega\",\"2026-12-22\"]'"), [(1,)])
 
     def test_exclusions_and_settings(self):
-        self.assertEqual(self.q("SELECT COUNT(*) FROM go_learnset WHERE valid_from='2026-12-22'"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_learnset WHERE valid_from='2026-12-22' AND form_id NOT LIKE '773%'"), [(0,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM go_pokemon WHERE valid_from='2026-12-22' AND form_id<>'362-mega'"), [(0,)])
         self.assertEqual(self.q("SELECT value FROM go_setting WHERE key='gm.delta_date' AND valid_to IS NULL"), [('"2026-12-22"',)])
         self.assertEqual(self.q("SELECT value FROM go_setting WHERE key='gm.delta_upload_ms' AND valid_to IS NULL"), [('1797938546673',)])
@@ -2590,9 +2590,9 @@ class Phase8hOrasTutors(unittest.TestCase):
         self.assertEqual(cits, [("bulbapedia", 1), ("pkhex", 0), ("pokeapi", 1), ("pokepedia", 1), ("serebii", 1)])
 
     def test_update_log_and_api(self):
-        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.2", "1.12.0")])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.23.2'"), [("2026.12.23.2", "1.12.0")])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.2", "1.12.0"))
+        self.assertEqual(idx["schema_version"], "1.12.0")
         for fid, expected_tm in (("149", [214, 355]), ("197", [214, 399])):
             ls = json.loads((API / "learnset" / f"{fid}.json").read_text("utf-8"))
             oras = ls["games"]["oras"]
@@ -2601,3 +2601,84 @@ class Phase8hOrasTutors(unittest.TestCase):
             self.assertIn([173, 0], oras["tutor"])
             for m in expected_tm:
                 self.assertIn([m, 0], oras["machine"])
+
+class Phase8iSilvallyAndJohtoSafari(unittest.TestCase):
+    """Phase 8, lot 8i: Silvally (773*) GO movepools from 2026-12-22 GAME_MASTER + Johto Safari Zone split from Kanto Safari Zone (HGSS)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        cls.q = lambda self, s, *a: cls.db.execute(s, a).fetchall()
+        cls.one = lambda self, s, *a: cls.db.execute(s, a).fetchone()[0]
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.db.close()
+
+    def test_silvally_go_learnset_and_api(self):
+        # All 18 Silvally forms: 18 TACKLE_FAST closed at 2026-12-21, 324 normal moves added at 2026-12-22 (24 open moves per form)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_learnset"), 10112)
+        self.assertEqual(self.q("SELECT COUNT(*), MIN(go_move_id), MAX(go_move_id), MIN(valid_to), MAX(valid_to) FROM go_learnset WHERE form_id LIKE '773%' AND valid_to IS NOT NULL"),
+                         [(18, "TACKLE_FAST", "TACKLE_FAST", "2026-12-21", "2026-12-21")])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_learnset WHERE form_id LIKE '773%' AND valid_from='2026-12-22' AND status='normal' AND valid_to IS NULL"), 324)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_learnset WHERE form_id LIKE '773%' AND valid_to IS NULL"), 432)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_learnset WHERE go_move_id LIKE 'MULTI_ATTACK_%' AND valid_to IS NULL"), 18)
+        self.assertEqual(self.q("SELECT form_id, go_move_id FROM go_learnset WHERE form_id IN ('773', '773-fairy', '773-fire') AND go_move_id LIKE 'MULTI_ATTACK_%' ORDER BY 1"),
+                         [("773", "MULTI_ATTACK_NORMAL"), ("773-fairy", "MULTI_ATTACK_FAIRY"), ("773-fire", "MULTI_ATTACK_FIRE")])
+        # Provenance: all 324 added rows verified game-data
+        self.assertEqual(self.one("""SELECT COUNT(*) FROM go_learnset l WHERE l.form_id LIKE '773%' AND l.valid_from='2026-12-22'
+                                     AND NOT EXISTS (SELECT 1 FROM verification v WHERE v.table_name='go_learnset' AND v.status='game-data' AND v.row_key=json_array(l.form_id, l.go_move_id, '2026-12-22'))"""), 0)
+        # API pokemon/773/go.json
+        g773 = json.loads((API / "pokemon" / "773" / "go.json").read_text("utf-8"))["forms"]
+        self.assertEqual(len(g773), 18)
+        for fid, expected_ma in (("773", "MULTI_ATTACK_NORMAL"), ("773-fairy", "MULTI_ATTACK_FAIRY"), ("773-dragon", "MULTI_ATTACK_DRAGON")):
+            fast = [m["id"] for m in g773[fid]["moves"]["fast"]]
+            charged = [m["id"] for m in g773[fid]["moves"]["charged"]]
+            self.assertEqual((len(fast), len(charged)), (9, 15), fid)
+            self.assertNotIn("TACKLE_FAST", fast)
+            self.assertIn("SHADOW_CLAW_FAST", fast)
+            self.assertIn(expected_ma, charged)
+
+    def test_johto_safari_zone_split(self):
+        # johto-safari-zone present in location (johto, pokeapi_id 814), location_area, location_game (hgss)
+        self.assertEqual(self.q("SELECT id, region_id, pokeapi_id FROM location WHERE id='johto-safari-zone'"), [("johto-safari-zone", "johto", 814)])
+        self.assertEqual(self.q("SELECT id, location_id FROM location_area WHERE id='johto-safari-zone'"), [("johto-safari-zone", "johto-safari-zone")])
+        self.assertEqual(self.q("SELECT game_id FROM location_game WHERE location_id='johto-safari-zone' ORDER BY 1"), [("hgss",)])
+        # Official HGSS translations (all 7 HGSS languages: de, en, es, fr, it, ja, ko; both game-specific and generic)
+        langs = [r[0] for r in self.q("SELECT language_id FROM translation WHERE entity_type='location' AND entity_id='johto-safari-zone' AND field='name' AND game_id IS NULL ORDER BY 1")]
+        self.assertEqual(langs, ["de", "en", "es", "fr", "it", "ja", "ko"])
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='location' AND entity_id='johto-safari-zone' AND field='name' AND language_id='fr' AND game_id='hgss'"), "Parc Safari")
+        # Encounters: 374 HGSS rows (187 HeartGold + 187 SoulSilver), including lot 8d Surf Tentacool & Surskit
+        self.assertEqual(self.q("SELECT version_id, COUNT(*) FROM encounter WHERE area_id='johto-safari-zone' GROUP BY 1 ORDER BY 1"),
+                         [("heartgold", 187), ("soulsilver", 187)])
+        for v in ("heartgold", "soulsilver"):
+            self.assertEqual(self.q("SELECT form_id, min_level, max_level FROM encounter WHERE area_id='johto-safari-zone' AND version_id=? AND method_id='surf' AND form_id IN ('72','283') ORDER BY 1", v),
+                             [("283", 25, 25), ("72", 23, 25)], v)
+        # 12 Johto biome aliases on johto-safari-zone
+        j_ext = json.loads(self.one("SELECT value FROM external_id WHERE entity_type='location' AND entity_id='johto-safari-zone' AND system='pokedex-legacy'"))
+        for biome in ("Parc Safari - Bois", "Parc Safari - Bois et lacs", "Parc Safari - Champ de fleurs", "Parc Safari - Désert",
+                      "Parc Safari - Marais", "Parc Safari - Montagne", "Parc Safari - Prairie", "Parc Safari - Rochers",
+                      "Parc Safari - Rocs et lacs", "Parc Safari - Savane", "Parc Safari - Terre aride", "Parc Safari - Terre humide"):
+            self.assertIn(biome, j_ext)
+        # kanto-safari-zone: absent from hgss, intact on rb, y, frlg
+        self.assertEqual(self.q("SELECT game_id FROM location_game WHERE location_id='kanto-safari-zone' ORDER BY 1"), [("frlg",), ("rb",), ("y",)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter WHERE area_id='kanto-safari-zone' AND version_id IN ('heartgold','soulsilver')"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter WHERE area_id='kanto-safari-zone'"), 160)
+        k_ext = json.loads(self.one("SELECT value FROM external_id WHERE entity_type='location' AND entity_id='kanto-safari-zone' AND system='pokedex-legacy'"))
+        self.assertEqual(k_ext, ["Parc Safari (Zone 1, est)", "Parc Safari (Zone 2, nord)", "Parc Safari (Zone 3, ouest)", "Parc Safari (centre)"])
+        # Total encounters & availability unchanged
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 68149)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55307)
+
+    def test_update_log_and_api(self):
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.3", "1.12.0")])
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.3", "1.12.0"))
+        hgss_locs = {l["id"]: l for l in json.loads((API / "location" / "hgss.json").read_text("utf-8"))["locations"]}
+        self.assertIn("johto-safari-zone", hgss_locs)
+        self.assertNotIn("kanto-safari-zone", hgss_locs)
+        self.assertEqual(hgss_locs["johto-safari-zone"]["region"], "johto")
+        self.assertEqual(hgss_locs["johto-safari-zone"]["names"]["fr"], "Parc Safari")
+        frlg_locs = {l["id"]: l for l in json.loads((API / "location" / "frlg.json").read_text("utf-8"))["locations"]}
+        self.assertIn("kanto-safari-zone", frlg_locs)
+

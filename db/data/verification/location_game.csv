@@ -629,6 +629,7 @@ location_game,"[""johto-route-46"",""gs""]",*,game-data,e10d32cf6e8e41f6061451b0
 location_game,"[""johto-route-46"",""hgss""]",*,game-data,ea34d2be2cae85728dc929f1219b07b65b18f0d5a1f1bc61183cb1287057e74c,e5fca58db75acaea53da70de0a4ff994a952f3df1c4c6618adba01fba398918b,2026-11-26T06:49:44Z,7
 location_game,"[""johto-route-47"",""hgss""]",*,game-data,ce0552ac4a137076b3060f61c9486663d917a6c817547685184743c04b1f5657,4f313bf3a25ccb1b70c056094ec50eaba2ce3cec912f9f39bcbfd6b7770a02c7,2026-11-26T06:49:44Z,7
 location_game,"[""johto-route-48"",""hgss""]",*,game-data,e11cc96f93d0b2674913699b7855ebcf0f1d3cab524d082a4fcf998565998706,0a06730311d4c2ff007473d86bb5bfc7b9df0e09bf698a0baced8bd17139fa9f,2026-11-26T06:49:44Z,7
+location_game,"[""johto-safari-zone"",""hgss""]",*,game-data,e691063df2c6c36decab5b45744ac3a1e6c77087b1b1ae2ed72e2eca96d2f314,3b71467ffaac8476bcd0c507ae0ce42aa0176b05f696dee8c471634e68261fb2,2026-12-23T12:05:52Z,58
 location_game,"[""johto-sea-route-40"",""c""]",*,game-data,3782ef870dc077d88650bc2653f5d9cc766e53d0860e415b73dd7e127a5b358c,2f8fff11b20e0d346dbaf72352c4cb67a2ce8c1097ba6901a98d9fbe626b242d,2026-11-26T05:44:27Z,5
 location_game,"[""johto-sea-route-40"",""gs""]",*,game-data,810e253ff173ca81495e46965300e39c54526d27eb86c3920dd284dfc2564b24,2bf02ab0a21a556beaa38f2335fe24baceaae665b964c70d16a6ed254cc6927e,2026-11-26T05:44:27Z,5
 location_game,"[""johto-sea-route-40"",""hgss""]",*,game-data,6c69cfec763574ccb24132d847b0063a9e00b16725281389ae45fa91da03f033,aecc0c8af3c0338d6c964e511f38a333e66515fa63bf6550e737022e550449f8,2026-11-26T06:49:44Z,7
@@ -826,7 +827,6 @@ location_game,"[""kanto-route-9"",""lgpe""]",*,game-data,92512862c8c49682ebed14a
 location_game,"[""kanto-route-9"",""rb""]",*,game-data,b2fde8c070bc38aeb89303774569f14d1e7c5d4c5fbb32e5f0cf28716c5d0a3e,ba1c5bda315a0b3f963ce0c465e822f98a70b76b2d21b11595049ccb480bfb6e,2026-11-26T05:44:27Z,5
 location_game,"[""kanto-route-9"",""y""]",*,game-data,812acfee018799d37612fc550b39f9b04af9b964c89b8478c7a9778bc261a5bb,2594363e33d8a555a627ca96b7e516200d8ab63fcbf959b82788872113a6bb78,2026-11-26T05:44:27Z,5
 location_game,"[""kanto-safari-zone"",""frlg""]",*,game-data,568b4a546de3df53cca2903e8bd6235accdc6a20018313f7df27989c1e06d69e,67efe8c438253f9a944bfefb14e386c0b405f7f8cadf6bcdc391b55b1b8d595c,2026-11-26T06:35:38Z,6
-location_game,"[""kanto-safari-zone"",""hgss""]",*,game-data,5f6668a295372d0ddefe114804e898d0373ff30418964a5139cd85a6d5963f42,efd4c79c28a50c71f297fbc8db7753d579cbc635f5707b27a1cd27bbc61ce881,2026-11-26T06:49:44Z,7
 location_game,"[""kanto-safari-zone"",""rb""]",*,game-data,f51da0ddadc2bc967a7b5e6c94721eab6d096ea338b1aac85560e6e320f2ef3f,93561836ed69d63fec1b365635ccc9b366bf708be194099db2e1f6ff13eb86ab,2026-11-26T05:44:27Z,5
 location_game,"[""kanto-safari-zone"",""y""]",*,game-data,dac2320a6b6b8353070f0165f48e0d7aca80f55f948b2a58a37c6ea9576b73c2,084959a1a767363346ead2917b03e133187a8e7da8156d735f60682fef8d2dd3,2026-11-26T05:44:27Z,5
 location_game,"[""kanto-sea-route-19"",""c""]",*,game-data,ae20d89063ef85aa7fe2e7afea224e710eb077fdf402ed2e2a73e45ae3b2eb48,685631691f7723e1bca29d07b4955020ed4bd218678dd0af0138c09ea881ef80,2026-11-26T05:44:27Z,5

@@ -567,7 +567,6 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 514738,location_game,"[""kanto-route-7"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""kanto-route-7""}",1
 514739,location_game,"[""kanto-route-8"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""kanto-route-8""}",1
 514740,location_game,"[""kanto-route-9"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""kanto-route-9""}",1
-514741,location_game,"[""kanto-safari-zone"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""kanto-safari-zone""}",1
 514742,location_game,"[""kanto-sea-route-19"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""kanto-sea-route-19""}",1
 514743,location_game,"[""kanto-sea-route-20"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""kanto-sea-route-20""}",1
 514744,location_game,"[""kanto-sea-route-21"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""kanto-sea-route-21""}",1
@@ -1621,3 +1620,4 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 738509,location_game,"[""worn-bridge"",""la""]",*,1020,"{""game"":""la"",""location"":""worn-bridge""}",1
 740836,location_game,"[""team-rocket-hq"",""c""]",*,1019,"{""game"":""c"",""location"":""team-rocket-hq""}",1
 740837,location_game,"[""team-rocket-hq"",""gs""]",*,1019,"{""game"":""gs"",""location"":""team-rocket-hq""}",1
+745476,location_game,"[""johto-safari-zone"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""johto-safari-zone""}",1

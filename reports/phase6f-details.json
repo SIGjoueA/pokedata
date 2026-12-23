@@ -80,8 +80,8 @@
   },
   "hgss": {
    "interactive": 82,
-   "locations": 94,
-   "open": 12,
+   "locations": 93,
+   "open": 11,
    "uncovered": 0,
    "uncovered_ids": []
   },
@@ -196,19 +196,12 @@
   "y": 42
  },
  "pergame_missing": {
-  "frlg": 1,
-  "hgss": 1
+  "frlg": 1
  },
  "pergame_missing_titles": {
   "frlg": {
    "sevault-canyon": [
     "Sevault Canyon",
-    []
-   ]
-  },
-  "hgss": {
-   "kanto-safari-zone": [
-    "Safari Zone",
     []
    ]
   }

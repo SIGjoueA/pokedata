@@ -358,7 +358,6 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 514393,location,"[""kanto-route-26""]",*,1020,"{""en"":""Route 26"",""gen2_index"":91,""met"":[[""hgss"",174,""Route 26"",""pokeapi-index""]]}",1
 514394,location,"[""kanto-route-27""]",*,1020,"{""en"":""Route 27"",""gen2_index"":92,""met"":[[""hgss"",175,""Route 27"",""pokeapi-index""]]}",1
 514395,location,"[""kanto-route-28""]",*,1020,"{""en"":""Route 28"",""gen2_index"":94,""met"":[[""hgss"",176,""Route 28"",""pokeapi-index""]]}",1
-514403,location,"[""kanto-safari-zone""]",*,1020,"{""met"":[[""hgss"",202,""Safari Zone"",""pokeapi-index""],[""rsefrlg"",136,""Safari Zone (Kanto)"",""pokeapi-index""]]}",1
 514408,location,"[""lake-acuity""]",*,1016,"{""identifier"":""lake-acuity"",""region"":""sinnoh""}",1
 514410,location,"[""lake-of-rage""]",*,1020,"{""en"":""Lake of Rage"",""gen2_index"":38,""met"":[[""hgss"",135,""Lake of Rage"",""pokeapi-index""]]}",1
 514411,location,"[""lake-valor""]",*,1016,"{""identifier"":""lake-valor"",""region"":""sinnoh""}",1
@@ -1694,3 +1693,6 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 738421,location,"[""worn-bridge""]",*,1016,"{""identifier"":""worn-bridge"",""region"":""hisui""}",1
 738422,location,"[""worn-bridge""]",*,1020,"{""met"":[[""la"",32,""Worn Bridge"",""pokeapi-name""]]}",1
 738423,location,"[""worn-bridge""]",*,7881,"{""containing_locations_note"":""in the Worn Bridge"",""parent_area"":""obsidian-fieldlands"",""spawner_points"":2}",1
+745472,location,"[""johto-safari-zone""]",*,1016,"{""identifier"":""johto-safari-zone"",""region"":""johto""}",1
+745473,location,"[""johto-safari-zone""]",*,1020,"{""met"":[[""hgss"",202,""Safari Zone"",""created""]]}",1
+745474,location,"[""kanto-safari-zone""]",*,1020,"{""met"":[[""rsefrlg"",136,""Safari Zone (Kanto)"",""pokeapi-index""]]}",1

@@ -28,7 +28,7 @@
 "za",
 "zadlc"
 ],
-"locations": 843,
+"locations": 844,
 "encounters": 68149,
 "encounter_sets": 8325,
 "availability": 55307,
@@ -801,7 +801,7 @@
 "blue-japan"
 ],
 "names": {
-"-:game-data": 6953,
+"-:game-data": 6959,
 "b2w2:game-data": 476,
 "bdsp:game-data": 837,
 "bw:game-data": 371,
@@ -1211,7 +1211,7 @@
 ],
 "hgss:good-rod": [
 104,
-108,
+110,
 114
 ],
 "hgss:headbutt": [
@@ -1226,7 +1226,7 @@
 ],
 "hgss:old-rod": [
 104,
-108,
+110,
 114
 ],
 "hgss:rock-smash": [
@@ -1241,17 +1241,17 @@
 ],
 "hgss:super-rod": [
 100,
-108,
+110,
 114
 ],
 "hgss:surf": [
 102,
-108,
+110,
 114
 ],
 "hgss:walk": [
 120,
-126,
+128,
 132
 ],
 "la:distortion": [
@@ -2036,7 +2036,7 @@
 "zadlc:transfer": 58,
 "zadlc:wild": 401
 },
-"legacy_mapped": 545,
+"legacy_mapped": 546,
 "legacy_unmatched": {
 "Poké Loisir": 134,
 "Ekaeka": 53,
@@ -2426,7 +2426,7 @@
 "pokeapi-index": 626,
 "pokeapi-name": 156,
 "pokeapi-slug": 13,
-"created": 156
+"created": 157
 },
 "shiny_lock_list": [
 "1001:sv",
@@ -2664,6 +2664,7 @@
 "jaune-sector-8",
 "jaune-sector-9",
 "jaune-street",
+"johto-safari-zone",
 "lake-acuity-acuity-cavern",
 "lake-valor-valor-cavern",
 "lava-dome-sanctum",

@@ -13886,6 +13886,20 @@ location,johto-route-48,name,ja,,,４８ばんどうろ,1
 location,johto-route-48,name,ja,hgss,,４８ばんどうろ,1
 location,johto-route-48,name,ko,,,48번도로,1
 location,johto-route-48,name,ko,hgss,,48번도로,1
+location,johto-safari-zone,name,de,,,Safari-Zone,1
+location,johto-safari-zone,name,de,hgss,,Safari-Zone,1
+location,johto-safari-zone,name,en,,,Safari Zone,1
+location,johto-safari-zone,name,en,hgss,,Safari Zone,1
+location,johto-safari-zone,name,es,,,Zona Safari,1
+location,johto-safari-zone,name,es,hgss,,Zona Safari,1
+location,johto-safari-zone,name,fr,,,Parc Safari,1
+location,johto-safari-zone,name,fr,hgss,,Parc Safari,1
+location,johto-safari-zone,name,it,,,Zona Safari,1
+location,johto-safari-zone,name,it,hgss,,Zona Safari,1
+location,johto-safari-zone,name,ja,,,サファリゾーン,1
+location,johto-safari-zone,name,ja,hgss,,サファリゾーン,1
+location,johto-safari-zone,name,ko,,,사파리존,1
+location,johto-safari-zone,name,ko,hgss,,사파리존,1
 location,johto-sea-route-40,name,de,,,Route 40,1
 location,johto-sea-route-40,name,de,c,,Route 40,1
 location,johto-sea-route-40,name,de,gs,,Route 40,1
@@ -15360,24 +15374,16 @@ location,kanto-route-9,name,zh-Hant,,,９號道路,1
 location,kanto-route-9,name,zh-Hant,lgpe,,９號道路,1
 location,kanto-safari-zone,name,de,,,Safari-Zone,1
 location,kanto-safari-zone,name,de,frlg,,Safari-Zone,1
-location,kanto-safari-zone,name,de,hgss,,Safari-Zone,1
 location,kanto-safari-zone,name,en,,,Safari Zone,1
 location,kanto-safari-zone,name,en,frlg,,Safari Zone,1
-location,kanto-safari-zone,name,en,hgss,,Safari Zone,1
 location,kanto-safari-zone,name,es,,,Zona Safari,1
 location,kanto-safari-zone,name,es,frlg,,Zona Safari,1
-location,kanto-safari-zone,name,es,hgss,,Zona Safari,1
 location,kanto-safari-zone,name,fr,,,Parc Safari,1
 location,kanto-safari-zone,name,fr,frlg,,Parc Safari,1
-location,kanto-safari-zone,name,fr,hgss,,Parc Safari,1
 location,kanto-safari-zone,name,it,,,Zona Safari,1
 location,kanto-safari-zone,name,it,frlg,,Zona Safari,1
-location,kanto-safari-zone,name,it,hgss,,Zona Safari,1
 location,kanto-safari-zone,name,ja,,,サファリゾーン,1
 location,kanto-safari-zone,name,ja,frlg,,サファリゾーン,1
-location,kanto-safari-zone,name,ja,hgss,,サファリゾーン,1
-location,kanto-safari-zone,name,ko,,,사파리존,1
-location,kanto-safari-zone,name,ko,hgss,,사파리존,1
 location,kanto-sea-route-19,name,de,,,Route 19 (Wasserweg),1
 location,kanto-sea-route-19,name,de,c,,Route 19,1
 location,kanto-sea-route-19,name,de,frlg,,Route 19,1
