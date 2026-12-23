@@ -1026,3 +1026,21 @@ Deux derniers nettoyages sans changement de schéma (`1.12.0` inchangé) :
   - `johto-safari-zone` reçoit `location_game` `hgss`, les traductions officielles HGSS dans les 7 langues du jeu (`de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, génériques et `hgss`), les **374 rencontres HGSS** (187 Or HeartGold + 187 Argent SoulSilver, y compris les 4 lignes Surf Tentacool/Arakdo du lot 8d issues de `pret/pokeheartgold`), et les 12 alias `pokedex-legacy` des biomes Johto (plus `Zone inconnue ; que des Rattata`).
   - `kanto-safari-zone` ne conserve que `rb`, `y`, `frlg` (160 rencontres) et ses 4 alias `pokedex-legacy` de Kanto. Les totaux `encounter` (`68 149`) et `availability` (`55 307`) restent strictement inchangés.
 - **Tests et publication.** Classe `Phase8iSilvallyAndJohtoSafari` ajoutée dans `tests/test_build.py` (assertions de `Phase4eGoCatchup`, `Phase8dEncountersFix`, `Phase8fGoDelta` et `Phase8hOrasTutors` adaptées) ; `update_log` 58, version `2026.12.23.3`.
+
+## 69. Lot 8j : correctifs `evolution_method` et `move_game` (données 2026.12.23.4, schéma 1.12.0 inchangé)
+
+Origine : 4 bugs relevés lors de la bascule Étape 1 (Référentiels & Évolutions) du Pokédex PWA, validés par le propriétaire ; **aucun changement de schéma**.
+
+- **Évolutions à capacité répétée (`scripts/phases/phase1b.py`, 9 lignes).**
+  - Pour `UseMoveAgileStyle` (`234→899` en `la`), `UseMoveStrongStyle` / `UseMoveBarbBarrage` (`211-hisui→904` en `la`, `za`, `zadlc`) et `LevelUpUseMoveSpecial` (`57→979` en `sv`, `svmask`, `svdisk`, `za`, `zadlc`), l'argument PKHeX est le compteur (0 ou 20) et non un identifiant de capacité.
+  - Confirmation 2/2 Bulbapedia + Poképédia : `known_move_id` est renseigné avec la capacité implicite (`828` Sprint Bouclier, `839` Multitoxik, `889` Poing de Colère), `conditions` conserve `{"times":20}` et la clé trompeuse `use_move` est supprimée (0 ligne restante).
+- **Méthodes `TowerOfDarkness` / `TowerOfWaters` en Légendes : Arceus (`scripts/phases/phase1b.py`, 4 lignes).**
+  - En contexte `gen8a` (`la`), les méthodes PKHeX 48 et 49 correspondent à l'utilisation directe d'un objet de jour (48) ou de nuit (49) : `207→472` (`item_id = 304` Croc Rasoir, `night`), `215→461` (`303` Griffe Rasoir, `night`), `215-hisui→903` (`303` Griffe Rasoir, `day`) et `440→113` (`110` Pierre Ovale, `day`), tous mappés en `trigger = 'use-item'`.
+  - `la` passe à 0 ligne `tower` ; les 12 lignes `tower` légitimes (Wushours→Shifours en `sw*`/`sv*`) restent intactes.
+- **`min_level` en `la`, `za`, `zadlc` (`scripts/phases/phase1b.py`, 417 lignes).**
+  - En `gen8a` et `gen9a`, `level_up` vaut 0 dans PKHeX même lorsque `level > 0`. Le filtre accepte désormais `ctx in ("gen8a", "gen9a")` quand `level > 0`, restaurant `min_level` sur **75** lignes en `la`, **171** en `za` et **171** en `zadlc` (les lignes conditionnelles sans niveau minimum restent `NULL`, et `UseItem*` garde `min_level = NULL`).
+- **Collecte `move_game` Serebii & Poképédia (`scripts/fetch/fetch_more.py`).**
+  - Regex Serebii étendue à `[a-z0-9'\-]+` (capturant les slugs à tirets ou apostrophes : `mud-slap`, `king'sshield`, `multi-attack`, `soft-boiled`, etc.) et normalisation `’ → '` pour l'API Poképédia (36 capacités FR récupérées).
+  - Effet exact : `move_game` passe de **8 565 → 8 743** (**+178** lignes sur 23 capacités distinctes ; **912 → 916** capacités distinctes, dont `189` Coud'Boue 16 lignes, `588` Bouclier Royal 6 lignes, `718` Coup Varia-Type 4 lignes, `726` Patati-Patattrape, et `135` E-Coque en `sv` avec `pp = 5`). Seule `920` (Lumière du Néant, Méga-Darkrai en Z-A) reste sans ligne `move_game` (hors périmètre tant que `za` n'a pas de `move_game`).
+- **Tests et publication.** Classe `Phase8jEvoAndMoveGame` ajoutée dans `tests/test_build.py` (assertion de version courante de `Phase8iSilvallyAndJohtoSafari` adaptée) ; `update_log` 59, version `2026.12.23.4`.
+

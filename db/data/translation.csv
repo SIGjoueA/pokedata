@@ -25122,6 +25122,10 @@ move,1,flavor,en,sm,,"The target is physically pounded with a long tail, a forel
 move,1,flavor,en,sv,,"The target is physically pounded with a long tail, a foreleg, or the like.",1
 move,1,flavor,en,sw,,"The target is physically pounded with a long tail, a foreleg, or the like.",1
 move,1,flavor,en,usum,,"The target is physically pounded with a long tail, a foreleg, or the like.",1
+move,1,flavor,fr,bdsp,,"Écrase l’ennemi avec les pattes avant ou la queue, par exemple.",1
+move,1,flavor,fr,la,,"Écrase l’ennemi avec les pattes avant ou la queue, par exemple.",1
+move,1,flavor,fr,sv,,"Le lanceur écrase la cible avec l’un de ses membres, tels qu’une de ses pattes avant ou sa longue queue.",1
+move,1,flavor,fr,sw,,"Écrase l’ennemi avec les pattes avant ou la queue, par exemple.",1
 move,1,name,de,,,Klaps,1
 move,1,name,en,,,Pound,1
 move,1,name,es,,,Destructor,1
@@ -25785,6 +25789,13 @@ move,27,name,ja,,,まわしげり,1
 move,27,name,ko,,,돌려차기,1
 move,27,name,zh-Hans,,,回旋踢,1
 move,27,name,zh-Hant,,,迴旋踢,1
+move,28,flavor,en,b2w2,,"Sand is hurled in the target’s face, reducing its accuracy.",1
+move,28,flavor,en,bw,,"Sand is hurled in the target’s face, reducing its accuracy.",1
+move,28,flavor,en,dp,,"Sand is hurled in the foe’s face, reducing its accuracy.",1
+move,28,flavor,en,e,,Reduces the foe’s accuracy by hurling sand in its face.,1
+move,28,flavor,en,hgss,,"Sand is hurled in the foe’s face, reducing its accuracy.",1
+move,28,flavor,en,pt,,"Sand is hurled in the foe’s face, reducing its accuracy.",1
+move,28,flavor,en,rs,,Reduces the foe’s accuracy by hurling sand in its face.,1
 move,28,flavor,en,sm,,"Sand is hurled in the target’s face, reducing the target’s accuracy.",1
 move,28,flavor,en,sv,,"Sand is hurled in the target’s face, lowering the target’s accuracy.",1
 move,28,flavor,en,sw,,"Sand is hurled in the target’s face, reducing the target’s accuracy.",1
@@ -25812,6 +25823,11 @@ move,29,flavor,en,sm,,The user sticks out its head and attacks by charging strai
 move,29,flavor,en,sv,,The user sticks out its head and attacks by charging straight into the target. This may also make the target flinch.,1
 move,29,flavor,en,sw,,The user sticks out its head and attacks by charging straight into the target. This may also make the target flinch.,1
 move,29,flavor,en,usum,,The user sticks out its head and attacks by charging straight into the target. This may also make the target flinch.,1
+move,29,flavor,fr,bdsp,,Le lanceur donne un coup de tête. Peut apeurer l’ennemi.,1
+move,29,flavor,fr,la,,Le lanceur donne un coup de tête. Peut apeurer l’ennemi.,1
+move,29,flavor,fr,sv,,Le lanceur donne un coup de tête à la cible qui peut aussi l’apeurer.,1
+move,29,flavor,fr,sw,,Le lanceur donne un coup de tête. Peut apeurer l’ennemi.,1
+move,29,flavor,fr,za,,Le lanceur donne un coup de tête à la cible. Peut aussi l’apeurer.,1
 move,29,name,de,,,Kopfnuss,1
 move,29,name,en,,,Headbutt,1
 move,29,name,es,,,Golpe Cabeza,1
@@ -25835,6 +25851,10 @@ move,30,flavor,en,sv,,The target is jabbed with a sharply pointed horn to inflic
 move,30,flavor,en,sw,,The target is jabbed with a sharply pointed horn to inflict damage.,1
 move,30,flavor,en,usum,,The target is jabbed with a sharply pointed horn to inflict damage.,1
 move,30,flavor,en,xy,,The target is jabbed with a sharply pointed horn to inflict damage.,1
+move,30,flavor,fr,bdsp,,Frappe l’ennemi d’un coup de corne pointue pour infliger des dégâts.,1
+move,30,flavor,fr,la,,Frappe l’ennemi d’un coup de corne pointue pour infliger des dégâts.,1
+move,30,flavor,fr,sv,,Frappe la cible d’un coup de corne pointue pour infliger des dégâts.,1
+move,30,flavor,fr,sw,,Frappe l’ennemi d’un coup de corne pointue pour infliger des dégâts.,1
 move,30,name,de,,,Hornattacke,1
 move,30,name,en,,,Horn Attack,1
 move,30,name,es,,,Cornada,1
@@ -25883,6 +25903,10 @@ move,32,flavor,en,sm,,The user stabs the target with a horn that rotates like a 
 move,32,flavor,en,sv,,The user stabs the target with a horn that rotates like a drill. The target faints instantly if this attack hits.,1
 move,32,flavor,en,sw,,The user stabs the target with a horn that rotates like a drill. The target faints instantly if this attack hits.,1
 move,32,flavor,en,usum,,The user stabs the target with a horn that rotates like a drill. The target faints instantly if this attack hits.,1
+move,32,flavor,fr,bdsp,,"Un coup de corne en vrille qui empale l’ennemi, le mettant K.O. sur le coup s’il est touché.",1
+move,32,flavor,fr,la,,"Un coup de corne en vrille qui empale l’ennemi, le mettant K.O. sur le coup s’il est touché.",1
+move,32,flavor,fr,sv,,"Un coup de corne en vrille qui empale la cible, la mettant K.O. sur le coup si elle est touchée.",1
+move,32,flavor,fr,sw,,"Un coup de corne en vrille qui empale l’ennemi, le mettant K.O. sur le coup s’il est touché.",1
 move,32,name,de,,,Hornbohrer,1
 move,32,name,en,,,Horn Drill,1
 move,32,name,es,,,Perforador,1
@@ -26023,6 +26047,14 @@ move,37,name,ja,,,あばれる,1
 move,37,name,ko,,,난동부리기,1
 move,37,name,zh-Hans,,,大闹一番,1
 move,37,name,zh-Hant,,,大鬧一番,1
+move,38,flavor,en,b2w2,,"A reckless, life-risking tackle. It also damages the user by a fairly large amount, however.",1
+move,38,flavor,en,bw,,"A reckless, life-risking tackle. It also damages the user by a fairly large amount, however.",1
+move,38,flavor,en,e,,A life-risking tackle that also hurts the user.,1
+move,38,flavor,en,rs,,A life-risking tackle that also hurts the user.,1
+move,38,flavor,en,sm,,"A reckless, life-risking tackle. This also damages the user quite a lot.",1
+move,38,flavor,en,sv,,A reckless life-risking tackle in which the user rushes the target. This also damages the user quite a lot.,1
+move,38,flavor,en,sw,,"A reckless, life-risking tackle in which the user rushes the target. This also damages the user quite a lot.",1
+move,38,flavor,en,usum,,"A reckless, life-risking tackle. This also damages the user quite a lot.",1
 move,38,flavor,fr,bdsp,,Une charge dangereuse et imprudente. Blesse aussi gravement le lanceur.,1
 move,38,flavor,fr,la,,Une charge dangereuse et imprudente. Blesse également le lanceur.,1
 move,38,flavor,fr,sv,,Une charge dangereuse et imprudente. Blesse aussi gravement le lanceur.,1
@@ -26152,6 +26184,10 @@ move,43,flavor,en,sm,,The user gives opposing Pokémon an intimidating leer that
 move,43,flavor,en,sv,,The user gives opposing Pokémon an intimidating leer that lowers their Defense stats.,1
 move,43,flavor,en,sw,,The user gives opposing Pokémon an intimidating leer that lowers the Defense stat.,1
 move,43,flavor,en,usum,,The user gives opposing Pokémon an intimidating leer that lowers the Defense stat.,1
+move,43,flavor,fr,bdsp,,Le lanceur fait les gros yeux à l’ennemi pour l’intimider et baisser sa Défense.,1
+move,43,flavor,fr,sv,,Le lanceur fait les gros yeux à la cible pour l’intimider et baisser sa Défense.,1
+move,43,flavor,fr,sw,,Le lanceur fait les gros yeux à l’ennemi pour l’intimider et baisser sa Défense.,1
+move,43,flavor,fr,za,,Le lanceur fait les gros yeux à la cible pour l’effrayer et baisser sa Défense pendant un court instant.,1
 move,43,name,de,,,Silberblick,1
 move,43,name,en,,,Leer,1
 move,43,name,es,,,Malicioso,1
@@ -26615,6 +26651,11 @@ move,61,flavor,en,sm,,A spray of bubbles is forcefully ejected at the target. Th
 move,61,flavor,en,sv,,A spray of bubbles is forcefully ejected at the target. This may also lower the target’s Speed stat.,1
 move,61,flavor,en,sw,,A spray of bubbles is forcefully ejected at the target. This may also lower the target’s Speed stat.,1
 move,61,flavor,en,usum,,A spray of bubbles is forcefully ejected at the target. This may also lower its Speed stat.,1
+move,61,flavor,fr,bdsp,,Des bulles sont envoyées avec puissance sur l’ennemi. Peut aussi baisser sa Vitesse.,1
+move,61,flavor,fr,la,,Des bulles sont envoyées avec puissance sur l’ennemi. Peut aussi baisser sa Vitesse.,1
+move,61,flavor,fr,sv,,"Des bulles sont envoyées avec puissance sur la cible, ce qui peut aussi baisser sa Vitesse.",1
+move,61,flavor,fr,sw,,Des bulles sont envoyées avec puissance sur l’ennemi. Peut aussi baisser sa Vitesse.,1
+move,61,flavor,fr,za,,Le lanceur envoie une rafale de bulles sur la cible. Peut aussi baisser sa vitesse de déplacement.,1
 move,61,name,de,,,Blubbstrahl,1
 move,61,name,en,,,Bubble Beam,1
 move,61,name,es,,,Rayo Burbuja,1
@@ -26978,6 +27019,11 @@ move,75,flavor,en,sm,,Sharp-edged leaves are launched to slash at the opposing P
 move,75,flavor,en,sv,,Sharp-edged leaves are launched to slash at opposing Pokémon. This move has a heightened chance of landing a critical hit.,1
 move,75,flavor,en,sw,,Sharp-edged leaves are launched to slash at opposing Pokémon. Critical hits land more easily.,1
 move,75,flavor,en,usum,,Sharp-edged leaves are launched to slash at the opposing Pokémon. Critical hits land more easily.,1
+move,75,flavor,fr,bdsp,,Des feuilles aiguisées comme des rasoirs entaillent l’ennemi. Taux de critiques élevé.,1
+move,75,flavor,fr,la,,Des feuilles aiguisées comme des rasoirs entaillent l’ennemi. Taux de critiques élevé.,1
+move,75,flavor,fr,sv,,Des feuilles aiguisées comme des rasoirs entaillent la cible. Taux de critiques élevé.,1
+move,75,flavor,fr,sw,,Des feuilles aiguisées comme des rasoirs entaillent l’ennemi. Taux de critiques élevé.,1
+move,75,flavor,fr,za,,Des feuilles aiguisées comme des rasoirs entaillent la cible. Taux de critiques élevé.,1
 move,75,name,de,,,Rasierblatt,1
 move,75,name,en,,,Razor Leaf,1
 move,75,name,es,,,Hoja Afilada,1
@@ -27912,6 +27958,10 @@ move,111,flavor,en,sv,,The user curls up and boosts its Defense stat.,1
 move,111,flavor,en,sw,,The user curls up to conceal weak spots and raise its Defense stat.,1
 move,111,flavor,en,usum,,The user curls up to conceal weak spots and raise its Defense stat.,1
 move,111,flavor,en,xy,,The user curls up to conceal weak spots and raise its Defense stat.,1
+move,111,flavor,fr,bdsp,,"Le lanceur s’enroule pour cacher ses points faibles, ce qui augmente sa Défense.",1
+move,111,flavor,fr,la,,"Le lanceur s’enroule pour cacher ses points faibles, ce qui augmente sa Défense.",1
+move,111,flavor,fr,sv,,"Le lanceur s’enroule pour cacher ses points faibles, ce qui augmente sa Défense.",1
+move,111,flavor,fr,sw,,"Le lanceur s’enroule pour cacher ses points faibles, ce qui augmente sa Défense.",1
 move,111,name,de,,,Einigler,1
 move,111,name,en,,,Defense Curl,1
 move,111,name,es,,,Rizo Defensa,1
@@ -28125,8 +28175,14 @@ move,120,flavor,en,bw,,The user attacks everything around it by causing an explo
 move,120,flavor,en,dp,,The user blows up to inflict damage on all Pokémon in battle. The user faints upon using this move.,1
 move,120,flavor,en,e,,Inflicts severe damage but makes the user faint.,1
 move,120,flavor,en,hgss,,The user blows up to inflict damage on all Pokémon in battle. The user faints upon using this move.,1
+move,120,flavor,en,oras,,The user attacks everything around it by causing an explosion. The user faints upon using this move.,1
 move,120,flavor,en,pt,,The user blows up to inflict damage on all Pokémon in battle. The user faints upon using this move.,1
 move,120,flavor,en,rs,,Inflicts severe damage but makes the user faint.,1
+move,120,flavor,en,sm,,The user attacks everything around it by causing an explosion. The user faints upon using this move.,1
+move,120,flavor,en,sv,,The user attacks everything around it by causing an explosion. The user faints upon using this move.,1
+move,120,flavor,en,sw,,The user attacks everything around it by causing an explosion. The user faints upon using this move.,1
+move,120,flavor,en,usum,,The user attacks everything around it by causing an explosion. The user faints upon using this move.,1
+move,120,flavor,en,xy,,The user attacks everything around it by causing an explosion. The user faints upon using this move.,1
 move,120,flavor,fr,bdsp,,Le lanceur explose en blessant tous les Pokémon autour de lui. Le lanceur tombe K.O.,1
 move,120,flavor,fr,la,,Le lanceur provoque une explosion qui blesse l’ennemi. Blesse également le lanceur.,1
 move,120,flavor,fr,sv,,Le lanceur explose en blessant tous les Pokémon autour de lui. Le lanceur tombe K.O.,1
@@ -28368,6 +28424,9 @@ move,130,flavor,en,sm,,"The user tucks in its head to raise its Defense stat on 
 move,130,flavor,en,sw,,"The user tucks in its head to raise its Defense stat on the first turn, then rams the target on the next turn.",1
 move,130,flavor,en,usum,,"The user tucks in its head to raise its Defense stat on the first turn, then rams the target on the next turn.",1
 move,130,flavor,en,xy,,"The user tucks in its head to raise its Defense in the first turn, then rams the target on the next turn.",1
+move,130,flavor,fr,bdsp,,Le lanceur baisse la tête pour augmenter sa Défense au premier tour et percuter l’ennemi au second.,1
+move,130,flavor,fr,sw,,Le lanceur baisse la tête pour augmenter sa Défense au premier tour et percuter l’ennemi au second.,1
+move,130,flavor,fr,za,,"Le lanceur baisse la tête pendant un court instant pour augmenter sa Défense, puis percute sa cible. L’attaque prend un certain temps à se déclencher.",1
 move,130,name,de,,,Schädelwumme,1
 move,130,name,en,,,Skull Bash,1
 move,130,name,es,,,Cabezazo,1
@@ -28474,6 +28533,10 @@ move,135,flavor,en,e,,Recovers up to half the user’s maximum HP.,1
 move,135,flavor,en,hgss,,The user restores its own HP by up to half of its maximum HP. It may also be used to heal an ally’s HP.,1
 move,135,flavor,en,pt,,The user restores its own HP by up to half of its maximum HP. It may also be used to heal an ally’s HP.,1
 move,135,flavor,en,rs,,Recovers up to half the user’s maximum HP.,1
+move,135,flavor,en,sm,,The user restores its own HP by up to half of its max HP.,1
+move,135,flavor,en,sv,,The user restores its own HP by up to half its max HP.,1
+move,135,flavor,en,sw,,The user restores its own HP by up to half of its max HP.,1
+move,135,flavor,en,usum,,The user restores its own HP by up to half of its max HP.,1
 move,135,flavor,fr,bdsp,,"Le lanceur récupère jusqu’à la moitié de ses PV max. En dehors des combats, permet de transférer des PV du lanceur à un allié.",1
 move,135,flavor,fr,la,,Le lanceur récupère des PV.,1
 move,135,flavor,fr,sv,,Le lanceur récupère jusqu’à la moitié de ses PV max.,1
@@ -29807,6 +29870,23 @@ move,188,name,ja,,,ヘドロばくだん,1
 move,188,name,ko,,,오물폭탄,1
 move,188,name,zh-Hans,,,污泥炸弹,1
 move,188,name,zh-Hant,,,污泥炸彈,1
+move,189,flavor,en,b2w2,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,bw,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,dp,,The user hurls mud in the foe’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,e,,Hurls mud in the foe’s face to reduce its accuracy.,1
+move,189,flavor,en,hgss,,The user hurls mud in the foe’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,oras,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,pt,,The user hurls mud in the foe’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,rs,,Hurls mud in the foe’s face to reduce its accuracy.,1
+move,189,flavor,en,sm,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,sv,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,sw,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,usum,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,en,xy,,The user hurls mud in the target’s face to inflict damage and lower its accuracy.,1
+move,189,flavor,fr,bdsp,,Le lanceur envoie de la boue au visage de l’ennemi pour infliger des dégâts et baisser sa Précision.,1
+move,189,flavor,fr,la,,Le lanceur envoie de la boue au visage de l’ennemi. Les capacités de la cible deviennent plus faciles à esquiver.,1
+move,189,flavor,fr,sv,,Le lanceur envoie de la boue au visage de la cible pour infliger des dégâts et baisser sa Précision.,1
+move,189,flavor,fr,sw,,Le lanceur envoie de la boue au visage de l’ennemi pour infliger des dégâts et baisser sa Précision.,1
 move,189,name,de,,,Lehmschelle,1
 move,189,name,en,,,Mud-Slap,1
 move,189,name,es,,,Bofetón Lodo,1
@@ -30044,6 +30124,17 @@ move,198,name,ja,,,ボーンラッシュ,1
 move,198,name,ko,,,본러시,1
 move,198,name,zh-Hans,,,骨棒乱打,1
 move,198,name,zh-Hant,,,骨棒亂打,1
+move,199,flavor,en,b2w2,,The user takes sure aim at the target. It ensures the next attack does not fail to hit the target.,1
+move,199,flavor,en,bw,,The user takes sure aim at the target. It ensures the next attack does not fail to hit the target.,1
+move,199,flavor,en,dp,,The user takes sure aim at the foe. It ensures the next attack does not fail to hit the target.,1
+move,199,flavor,en,e,,Locks on to the foe to ensure the next move hits.,1
+move,199,flavor,en,hgss,,The user takes sure aim at the foe. It ensures the next attack does not fail to hit the target.,1
+move,199,flavor,en,pt,,The user takes sure aim at the foe. It ensures the next attack does not fail to hit the target.,1
+move,199,flavor,en,rs,,Locks on to the foe to ensure the next move hits.,1
+move,199,flavor,en,sm,,The user takes sure aim at the target. This ensures the next attack does not miss the target.,1
+move,199,flavor,en,sv,,The user takes sure aim at the target. This ensures the user’s next move does not miss that target.,1
+move,199,flavor,en,sw,,The user takes sure aim at the target. This ensures the next attack does not miss the target.,1
+move,199,flavor,en,usum,,The user takes sure aim at the target. This ensures the next attack does not miss the target.,1
 move,199,flavor,fr,bdsp,,Verrouille l’ennemi pour ne pas le rater au tour suivant.,1
 move,199,flavor,fr,la,,Verrouille l’ennemi pour ne pas le rater au tour suivant.,1
 move,199,flavor,fr,sv,,Le lanceur verrouille la cible pour ne pas la rater au tour suivant.,1
@@ -30352,6 +30443,11 @@ move,211,flavor,en,sm,,The target is hit with wings of steel. This may also rais
 move,211,flavor,en,sv,,The target is hit with wings of steel. This may also boost the user’s Defense stat.,1
 move,211,flavor,en,sw,,The target is hit with wings of steel. This may also raise the user’s Defense stat.,1
 move,211,flavor,en,usum,,The target is hit with wings of steel. This may also raise the user’s Defense stat.,1
+move,211,flavor,fr,bdsp,,Le lanceur frappe l’ennemi avec des ailes d’acier. Peut aussi augmenter la Défense du lanceur.,1
+move,211,flavor,fr,la,,Le lanceur frappe l’ennemi avec des ailes d’acier. Peut aussi augmenter la Défense du lanceur.,1
+move,211,flavor,fr,sv,,"Le lanceur frappe la cible avec des ailes d’acier, ce qui peut aussi augmenter la Défense du lanceur.",1
+move,211,flavor,fr,sw,,Le lanceur frappe l’ennemi avec des ailes d’acier. Peut aussi augmenter la Défense du lanceur.,1
+move,211,flavor,fr,za,,Le lanceur frappe la cible avec des ailes d’acier. Peut aussi augmenter la Défense du lanceur.,1
 move,211,name,de,,,Stahlflügel,1
 move,211,name,en,,,Steel Wing,1
 move,211,name,es,,,Ala de Acero,1
@@ -31253,6 +31349,11 @@ move,247,flavor,en,sm,,The user hurls a shadowy blob at the target. This may als
 move,247,flavor,en,sv,,The user attacks by hurling a shadowy blob at the target. This may also lower the target’s Sp. Def stat.,1
 move,247,flavor,en,sw,,The user hurls a shadowy blob at the target. This may also lower the target’s Sp. Def stat.,1
 move,247,flavor,en,usum,,The user hurls a shadowy blob at the target. This may also lower the target’s Sp. Def stat.,1
+move,247,flavor,fr,bdsp,,Projette une grande ombre sur l’ennemi. Peut aussi faire baisser sa Défense Spéciale.,1
+move,247,flavor,fr,la,,Projette une grande ombre sur l’ennemi. Peut aussi baisser la puissance défensive de la cible.,1
+move,247,flavor,fr,sv,,Le lanceur projette une grande ombre sur la cible qui peut aussi faire baisser la Défense Spéciale de celle-ci.,1
+move,247,flavor,fr,sw,,Projette une grande ombre sur l’ennemi. Peut aussi faire baisser sa Défense Spéciale.,1
+move,247,flavor,fr,za,,Le lanceur projette une grande ombre sur la cible. Peut aussi baisser la Défense Spéciale de la cible.,1
 move,247,name,de,,,Spukball,1
 move,247,name,en,,,Shadow Ball,1
 move,247,name,es,,,Bola Sombra,1
@@ -31596,6 +31697,19 @@ move,260,name,ja,,,おだてる,1
 move,260,name,ko,,,부추기기,1
 move,260,name,zh-Hans,,,吹捧,1
 move,260,name,zh-Hant,,,吹捧,1
+move,261,flavor,en,b2w2,,"The user shoots a sinister, bluish-white flame at the target to inflict a burn.",1
+move,261,flavor,en,bw,,"The user shoots a sinister, bluish-white flame at the target to inflict a burn.",1
+move,261,flavor,en,dp,,"The user shoots a sinister, bluish white flame at the foe to inflict a burn.",1
+move,261,flavor,en,e,,Inflicts a burn on the foe with intense fire.,1
+move,261,flavor,en,hgss,,"The user shoots a sinister, bluish white flame at the foe to inflict a burn.",1
+move,261,flavor,en,oras,,"The user shoots a sinister, bluish-white flame at the target to inflict a burn.",1
+move,261,flavor,en,pt,,"The user shoots a sinister, bluish white flame at the foe to inflict a burn.",1
+move,261,flavor,en,rs,,Inflicts a burn on the foe with intense fire.,1
+move,261,flavor,en,sm,,"The user shoots a sinister, bluish-white flame at the target to inflict a burn.",1
+move,261,flavor,en,sv,,The user shoots a sinister flame at the target to inflict a burn.,1
+move,261,flavor,en,sw,,The user shoots a sinister flame at the target to inflict a burn.,1
+move,261,flavor,en,usum,,"The user shoots a sinister, bluish-white flame at the target to inflict a burn.",1
+move,261,flavor,en,xy,,"The user shoots a sinister, bluish-white flame at the target to inflict a burn.",1
 move,261,flavor,fr,bdsp,,Lance un bouquet de flammes maléfiques à l’ennemi pour lui infliger une brûlure.,1
 move,261,flavor,fr,sv,,Le lanceur projette des flammes maléfiques à la cible pour lui infliger une brûlure.,1
 move,261,flavor,fr,sw,,Lance un bouquet de flammes maléfiques à l’ennemi pour lui infliger une brûlure.,1
@@ -31822,6 +31936,10 @@ move,270,flavor,en,sm,,The user assists an ally by boosting the power of that al
 move,270,flavor,en,sv,,The user assists an ally by boosting the power of that ally’s attack.,1
 move,270,flavor,en,sw,,The user assists an ally by boosting the power of that ally’s attack.,1
 move,270,flavor,en,usum,,The user assists an ally by boosting the power of that ally’s attack.,1
+move,270,flavor,fr,bdsp,,Une capacité qui augmente la puissance d’attaque d’un allié.,1
+move,270,flavor,fr,la,,Une capacité qui augmente la puissance d’attaque d’un allié.,1
+move,270,flavor,fr,sv,,"Le lanceur donne un coup de main à son allié, qui voit la puissance de ses capacités augmenter.",1
+move,270,flavor,fr,sw,,Une capacité qui augmente la puissance d’attaque d’un allié.,1
 move,270,name,de,,,Rechte Hand,1
 move,270,name,en,,,Helping Hand,1
 move,270,name,es,,,Refuerzo,1
@@ -32448,6 +32566,10 @@ move,296,flavor,en,sm,,A mist-like flurry of down envelops and damages the targe
 move,296,flavor,en,sv,,A mist-like flurry of down envelops and damages the target. This may also lower the target’s Sp. Atk stat.,1
 move,296,flavor,en,sw,,A mist-like flurry of down envelops and damages the target. This may also lower the target’s Sp. Atk stat.,1
 move,296,flavor,en,usum,,A mist-like flurry of down envelops and damages the target. This may also lower the target’s Sp. Atk stat.,1
+move,296,flavor,fr,bdsp,,Une bulle de brume inflige des dégâts à l’ennemi. Peut aussi réduire son Attaque Spéciale.,1
+move,296,flavor,fr,sv,,Une bulle de brume inflige des dégâts à la cible et peut aussi réduire son Attaque Spéciale.,1
+move,296,flavor,fr,sw,,Une bulle de brume inflige des dégâts à l’ennemi. Peut aussi réduire son Attaque Spéciale.,1
+move,296,flavor,fr,za,,Le lanceur envoie une bulle de brume qui inflige des dégâts à la cible et peut aussi réduire son Attaque Spéciale.,1
 move,296,name,de,,,Nebelball,1
 move,296,name,en,,,Mist Ball,1
 move,296,name,es,,,Bola Neblina,1
@@ -32813,6 +32935,10 @@ move,311,flavor,en,sv,,This move’s type and power change depending on the weat
 move,311,flavor,en,sw,,This attack move varies in power and type depending on the weather.,1
 move,311,flavor,en,usum,,This attack move varies in power and type depending on the weather.,1
 move,311,flavor,en,xy,,An attack move that varies in power and type depending on the weather.,1
+move,311,flavor,fr,bdsp,,Une attaque dont la puissance et le type varient en fonction du temps qu’il fait.,1
+move,311,flavor,fr,la,,Une attaque dont la puissance et le type varient en fonction du temps qu’il fait.,1
+move,311,flavor,fr,sv,,Une capacité dont la puissance et le type varient en fonction du temps qu’il fait.,1
+move,311,flavor,fr,sw,,Une attaque dont la puissance et le type varient en fonction du temps qu’il fait.,1
 move,311,name,de,,,Meteorologe,1
 move,311,name,en,,,Weather Ball,1
 move,311,name,es,,,Meteorobola,1
@@ -32886,6 +33012,10 @@ move,314,flavor,en,sm,,The user launches razor-like wind to slash the opposing P
 move,314,flavor,en,sv,,The user launches razor-like wind to slash opposing Pokémon. This move has a heightened chance of landing a critical hit.,1
 move,314,flavor,en,sw,,The user launches razor-like wind to slash opposing Pokémon. Critical hits land more easily.,1
 move,314,flavor,en,usum,,The user launches razor-like wind to slash the opposing Pokémon. Critical hits land more easily.,1
+move,314,flavor,fr,bdsp,,Le lanceur appelle des vents tranchants qui lacèrent l’ennemi. Taux de critiques élevé.,1
+move,314,flavor,fr,la,,Le lanceur appelle des vents tranchants qui lacèrent l’ennemi. Taux de critiques élevé.,1
+move,314,flavor,fr,sv,,Le lanceur appelle des vents tranchants qui lacèrent la cible. Taux de critiques élevé.,1
+move,314,flavor,fr,sw,,Le lanceur appelle des vents tranchants qui lacèrent l’ennemi. Taux de critiques élevé.,1
 move,314,name,de,,,Windschnitt,1
 move,314,name,en,,,Air Cutter,1
 move,314,name,es,,,Aire Afilado,1
@@ -33968,6 +34098,14 @@ move,357,name,ja,,,ミラクルアイ,1
 move,357,name,ko,,,미라클아이,1
 move,357,name,zh-Hans,,,奇迹之眼,1
 move,357,name,zh-Hant,,,奇跡之眼,1
+move,358,flavor,en,b2w2,,"This attack inflicts big damage on a sleeping target. It also wakes the target up, however.",1
+move,358,flavor,en,bw,,"This attack inflicts big damage on a sleeping target. It also wakes the target up, however.",1
+move,358,flavor,en,dp,,"This attack inflicts high damage on a sleeping foe. It also wakes the foe up, however.",1
+move,358,flavor,en,hgss,,"This attack inflicts high damage on a sleeping foe. It also wakes the foe up, however.",1
+move,358,flavor,en,pt,,"This attack inflicts high damage on a sleeping foe. It also wakes the foe up, however.",1
+move,358,flavor,en,sm,,"This attack inflicts big damage on a sleeping target. This also wakes the target up, however.",1
+move,358,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,358,flavor,en,usum,,"This attack inflicts big damage on a sleeping target. This also wakes the target up, however.",1
 move,358,name,de,,,Weckruf,1
 move,358,name,en,,,Wake-Up Slap,1
 move,358,name,es,,,Espabila,1
@@ -34208,6 +34346,17 @@ move,368,name,ja,,,メタルバースト,1
 move,368,name,ko,,,메탈버스트,1
 move,368,name,zh-Hans,,,金属爆炸,1
 move,368,name,zh-Hant,,,金屬爆炸,1
+move,369,flavor,en,b2w2,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,bw,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,dp,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,hgss,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,oras,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,pt,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,sm,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,sv,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,sw,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,usum,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
+move,369,flavor,en,xy,,"After making its attack, the user rushes back to switch places with a party Pokémon in waiting.",1
 move,369,flavor,fr,bdsp,,"Après son attaque, le lanceur revient à toute vitesse et change de place avec un Pokémon de l’équipe prêt au combat.",1
 move,369,flavor,fr,la,,"Après son attaque, le lanceur revient à toute vitesse et change de place avec un Pokémon de l’équipe prêt au combat.",1
 move,369,flavor,fr,sv,,"Après son attaque, le lanceur revient à toute vitesse et change de place avec un Pokémon de l’équipe prêt à combattre.",1
@@ -34978,6 +35127,11 @@ move,403,flavor,en,sm,,The user attacks with a blade of air that slices even the
 move,403,flavor,en,sv,,The user attacks with a blade of air that slices even the sky. This may also make the target flinch.,1
 move,403,flavor,en,sw,,The user attacks with a blade of air that slices even the sky. This may also make the target flinch.,1
 move,403,flavor,en,usum,,The user attacks with a blade of air that slices even the sky. This may also make the target flinch.,1
+move,403,flavor,fr,bdsp,,Le lanceur attaque avec une lame d’air qui fend tout. Peut aussi apeurer l’ennemi.,1
+move,403,flavor,fr,la,,"Le lanceur attaque avec une lame d’air qui fend tout sur son passage, même le vent.",1
+move,403,flavor,fr,sv,,"Le lanceur attaque avec une lame d’air capable de fendre le ciel, ce qui peut aussi apeurer la cible.",1
+move,403,flavor,fr,sw,,Le lanceur attaque avec une lame d’air qui fend tout. Peut aussi apeurer l’ennemi.,1
+move,403,flavor,fr,za,,"Le lanceur attaque la cible avec une lame d’air qui fend tout sur son passage, même le vent. Peut aussi l’apeurer.",1
 move,403,name,de,,,Luftschnitt,1
 move,403,name,en,,,Air Slash,1
 move,403,name,es,,,Tajo Aéreo,1
@@ -34988,6 +35142,17 @@ move,403,name,ja,,,エアスラッシュ,1
 move,403,name,ko,,,에어슬래시,1
 move,403,name,zh-Hans,,,空气之刃,1
 move,403,name,zh-Hant,,,空氣斬,1
+move,404,flavor,en,b2w2,,The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,bw,,The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,dp,,The user slashes at the foe by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,hgss,,The user slashes at the foe by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,oras,,The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,pt,,The user slashes at the foe by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,sm,,The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,sv,,"The user slashes at the target by crossing its scythes, claws, or the like as if they were a pair of scissors.",1
+move,404,flavor,en,sw,,The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,usum,,The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.,1
+move,404,flavor,en,xy,,The user slashes at the target by crossing its scythes or claws as if they were a pair of scissors.,1
 move,404,flavor,fr,bdsp,,Le lanceur taillade l’ennemi en utilisant ses faux ou ses griffes comme une paire de ciseaux.,1
 move,404,flavor,fr,la,,Le lanceur taillade l’ennemi en utilisant ses faux ou ses griffes comme une paire de ciseaux. Taux de critiques élevé.,1
 move,404,flavor,fr,sv,,Le lanceur taillade la cible en utilisant ses faux ou ses griffes comme une paire de ciseaux.,1
@@ -35575,6 +35740,11 @@ move,428,flavor,en,sm,,The user focuses its willpower to its head and attacks th
 move,428,flavor,en,sv,,The user focuses its willpower to its head and attacks the target. This may also make the target flinch.,1
 move,428,flavor,en,sw,,The user focuses its willpower to its head and attacks the target. This may also make the target flinch.,1
 move,428,flavor,en,usum,,The user focuses its willpower to its head and attacks the target. This may also make the target flinch.,1
+move,428,flavor,fr,bdsp,,Le lanceur concentre sa volonté et donne un coup de tête. Peut aussi apeurer l’ennemi.,1
+move,428,flavor,fr,la,,Le lanceur concentre son énergie psychique dans son front et donne un coup de tête.,1
+move,428,flavor,fr,sv,,"Le lanceur concentre sa volonté et donne un coup de tête à la cible, ce qui peut aussi apeurer celle-ci.",1
+move,428,flavor,fr,sw,,Le lanceur concentre sa volonté et donne un coup de tête. Peut aussi apeurer l’ennemi.,1
+move,428,flavor,fr,za,,Le lanceur concentre son énergie psychique dans son front et donne un coup de tête à la cible. Peut aussi l’apeurer.,1
 move,428,name,de,,,Zen-Kopfstoß,1
 move,428,name,en,,,Zen Headbutt,1
 move,428,name,es,,,Cabezazo Zen,1
@@ -35724,6 +35894,11 @@ move,435,flavor,en,sm,,The user strikes everything around it by letting loose a 
 move,435,flavor,en,sv,,The user strikes everything around it by letting loose a flare of electricity. This may also leave those hit by the attack with paralysis.,1
 move,435,flavor,en,sw,,The user strikes everything around it by letting loose a flare of electricity. This may also cause paralysis.,1
 move,435,flavor,en,usum,,The user strikes everything around it by letting loose a flare of electricity. This may also cause paralysis.,1
+move,435,flavor,fr,bdsp,,Un flamboiement d’électricité frappe tous les Pokémon autour du lanceur. Peut aussi les paralyser.,1
+move,435,flavor,fr,la,,Un flamboiement d’électricité frappe tous les Pokémon autour du lanceur. Peut aussi les paralyser.,1
+move,435,flavor,fr,sv,,Un flamboiement d’électricité frappe tous les Pokémon autour du lanceur. Peut aussi les paralyser.,1
+move,435,flavor,fr,sw,,Un flamboiement d’électricité frappe tous les Pokémon autour du lanceur. Peut aussi les paralyser.,1
+move,435,flavor,fr,za,,Une violente décharge d’électricité explose autour du lanceur. Peut aussi paralyser la cible.,1
 move,435,name,de,,,Ladungsstoß,1
 move,435,name,en,,,Discharge,1
 move,435,name,es,,,Chispazo,1
@@ -36227,6 +36402,11 @@ move,457,flavor,en,sm,,"The user attacks the target with a hazardous, full-power
 move,457,flavor,en,sv,,The user attacks the target with a hazardous full-power headbutt. This also damages the user terribly.,1
 move,457,flavor,en,sw,,"The user attacks the target with a hazardous, full-power headbutt. This also damages the user terribly.",1
 move,457,flavor,en,usum,,"The user attacks the target with a hazardous, full-power headbutt. This also damages the user terribly.",1
+move,457,flavor,fr,bdsp,,Le lanceur assène un coup de tête désespéré. Blesse aussi gravement le lanceur.,1
+move,457,flavor,fr,la,,Le lanceur assène un coup de tête désespéré. Blesse également le lanceur.,1
+move,457,flavor,fr,sv,,"Le lanceur assène un coup de tête désespéré, ce qui le blesse aussi très gravement.",1
+move,457,flavor,fr,sw,,Le lanceur assène un coup de tête désespéré. Blesse aussi gravement le lanceur.,1
+move,457,flavor,fr,za,,Le lanceur assène un coup de tête désespéré à la cible. Blesse aussi le lanceur.,1
 move,457,name,de,,,Kopfstoß,1
 move,457,name,en,,,Head Smash,1
 move,457,name,es,,,Testarazo,1
@@ -37468,6 +37648,10 @@ move,517,flavor,en,sm,,The user attacks by engulfing the target in an intense fi
 move,517,flavor,en,sv,,The user attacks by engulfing the target in an intense fire. This leaves the target with a burn.,1
 move,517,flavor,en,sw,,The user attacks by engulfing the target in an intense fire. This leaves the target with a burn.,1
 move,517,flavor,en,usum,,The user attacks by engulfing the target in an intense fire. This leaves the target with a burn.,1
+move,517,flavor,fr,bdsp,,L’ennemi est entouré d’un torrent de flammes ardentes qui le brûlent.,1
+move,517,flavor,fr,la,,L’ennemi est entouré d’un torrent de flammes ardentes qui le brûlent.,1
+move,517,flavor,fr,sv,,La cible est entourée d’un torrent de flammes ardentes qui la brûlent.,1
+move,517,flavor,fr,sw,,L’ennemi est entouré d’un torrent de flammes ardentes qui le brûlent.,1
 move,517,name,de,,,Inferno,1
 move,517,name,en,,,Inferno,1
 move,517,name,es,,,Infierno,1
@@ -37486,6 +37670,8 @@ move,518,flavor,en,sv,,"A column of water hits the target. When used with its fi
 move,518,flavor,en,sw,,"A column of water hits the target. When used with its fire equivalent, its power increases and a rainbow appears.",1
 move,518,flavor,en,usum,,"A column of water strikes the target. When combined with its fire equivalent, its power increases and a rainbow appears.",1
 move,518,flavor,en,xy,,"A column of water strikes the target. When combined with its fire equivalent, the damage increases and a rainbow appears.",1
+move,518,flavor,fr,sv,,"Une masse d’eau s’abat sur la cible. Si cette capacité est utilisée en même temps qu’Aire de Feu, la puissance augmente et un arc-en-ciel apparaît.",1
+move,518,flavor,fr,sw,,"Une masse d’eau s’abat sur l’ennemi. En l’utilisant avec Aire de Feu, l’effet augmente et un arc-en-ciel apparaît.",1
 move,518,name,de,,,Wassersäulen,1
 move,518,name,en,,,Water Pledge,1
 move,518,name,es,,,Voto Agua,1
@@ -37521,6 +37707,9 @@ move,520,flavor,en,sm,,"A column of grass hits the target. When used with its wa
 move,520,flavor,en,sv,,"A column of grass hits the target. When used with its water counterpart, this move’s power is boosted and a vast swamp appears.",1
 move,520,flavor,en,sw,,"A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.",1
 move,520,flavor,en,usum,,"A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.",1
+move,520,flavor,fr,la,,"Une masse végétale s’abat sur l’ennemi. En l’utilisant avec Aire d’Eau, l’effet augmente et un marécage apparaît.",1
+move,520,flavor,fr,sv,,"Une masse végétale s’abat sur la cible. Si cette capacité est utilisée en même temps qu’Aire d’Eau, la puissance augmente et un marécage apparaît.",1
+move,520,flavor,fr,sw,,"Une masse végétale s’abat sur l’ennemi. En l’utilisant avec Aire d’Eau, l’effet augmente et un marécage apparaît.",1
 move,520,name,de,,,Pflanzensäulen,1
 move,520,name,en,,,Grass Pledge,1
 move,520,name,es,,,Voto Planta,1
@@ -38233,6 +38422,11 @@ move,556,name,ja,,,つららおとし,1
 move,556,name,ko,,,고드름떨구기,1
 move,556,name,zh-Hans,,,冰柱坠击,1
 move,556,name,zh-Hant,,,冰柱墜擊,1
+move,557,flavor,en,b2w2,,"With a hot flame on its forehead, the user hurls itself at its target. It lowers the user’s Defense, Sp. Def, and Speed stats.",1
+move,557,flavor,en,bw,,"With a hot flame on its forehead, the user hurls itself at its target. It lowers the user’s Defense, Sp. Def, and Speed stats.",1
+move,557,flavor,en,sm,,"With a hot flame on its forehead, the user hurls itself at its target. This lowers the user’s Defense, Sp. Def, and Speed stats.",1
+move,557,flavor,en,sw,,"With a hot flame on its forehead, the user hurls itself at its target. This lowers the user’s Defense, Sp. Def, and Speed stats.",1
+move,557,flavor,en,usum,,"With a hot flame on its forehead, the user hurls itself at its target. This lowers the user’s Defense, Sp. Def, and Speed stats.",1
 move,557,flavor,fr,sw,,"Le lanceur projette une flamme ardente de son front et se jette sur l’ennemi. Baisse la Défense, la Défense Spéciale et la Vitesse.",1
 move,557,name,de,,,V-Generator,1
 move,557,name,en,,,V-create,1
@@ -38412,6 +38606,11 @@ move,566,name,ja,,,ゴーストダイブ,1
 move,566,name,ko,,,고스트다이브,1
 move,566,name,zh-Hans,,,潜灵奇袭,1
 move,566,name,zh-Hant,,,潛靈奇襲,1
+move,567,flavor,en,oras,,The user takes the target trick-or-treating. This adds Ghost type to the target’s type.,1
+move,567,flavor,en,sm,,The user takes the target trick-or-treating. This adds Ghost type to the target’s type.,1
+move,567,flavor,en,sw,,The user takes the target trick-or-treating. This adds Ghost type to the target’s type.,1
+move,567,flavor,en,usum,,The user takes the target trick-or-treating. This adds Ghost type to the target’s type.,1
+move,567,flavor,en,xy,,The user takes the target trick-or-treating. This adds Ghost type to the target’s type.,1
 move,567,flavor,fr,sw,,"Insuffle à la cible l’esprit d’Halloween, et ajoute le type Spectre à ses types actuels.",1
 move,567,flavor,fr,za,,"Insuffle à la cible l’esprit d’Halloween, et lui ajoute le type Spectre.",1
 move,567,name,de,,,Halloween,1
@@ -38479,6 +38678,12 @@ move,570,name,ja,,,パラボラチャージ,1
 move,570,name,ko,,,파라볼라차지,1
 move,570,name,zh-Hans,,,抛物面充电,1
 move,570,name,zh-Hant,,,拋物面充電,1
+move,571,flavor,en,oras,,The user puts a forest curse on the target. Afflicted targets are now Grass type as well.,1
+move,571,flavor,en,sm,,The user puts a forest curse on the target. The target is now Grass type as well.,1
+move,571,flavor,en,sv,,The user puts a forest curse on the target. This adds Grass type to the target’s type.,1
+move,571,flavor,en,sw,,The user puts a forest curse on the target. The target is now Grass type as well.,1
+move,571,flavor,en,usum,,The user puts a forest curse on the target. The target is now Grass type as well.,1
+move,571,flavor,en,xy,,The user puts a forest curse on the target. Afflicted targets are now Grass type as well.,1
 move,571,flavor,fr,sv,,La cible est charmée par l’esprit de la forêt. Le type Plante est ajouté à ses types actuels.,1
 move,571,flavor,fr,sw,,La cible est charmée par l’esprit de la forêt. Le type Plante est ajouté à ses types actuels.,1
 move,571,flavor,fr,za,,L’esprit de la forêt charme la cible et lui ajoute le type Plante.,1
@@ -38512,6 +38717,12 @@ move,572,name,ja,,,はなふぶき,1
 move,572,name,ko,,,꽃보라,1
 move,572,name,zh-Hans,,,落英缤纷,1
 move,572,name,zh-Hant,,,落英繽紛,1
+move,573,flavor,en,oras,,The user rapidly cools the target. This may also leave the target frozen. This move is super effective on Water types.,1
+move,573,flavor,en,sm,,The user rapidly cools the target. This may also leave the target frozen. This move is super effective on Water types.,1
+move,573,flavor,en,sv,,The user rapidly cools the target. This may also leave the target frozen. This move is super effective on Water types.,1
+move,573,flavor,en,sw,,The user rapidly cools the target. This may also leave the target frozen. This move is super effective on Water types.,1
+move,573,flavor,en,usum,,The user rapidly cools the target. This may also leave the target frozen. This move is super effective on Water types.,1
+move,573,flavor,en,xy,,The user rapidly cools the target. This may also leave the target frozen. This move is super effective on Water types.,1
 move,573,flavor,fr,bdsp,,Refroidit violemment l’ennemi et peut le geler. Super efficace sur les Pokémon de type Eau.,1
 move,573,flavor,fr,la,,Refroidit violemment l’ennemi et peut le geler. Super efficace sur les Pokémon de type Eau.,1
 move,573,flavor,fr,sv,,Le lanceur refroidit violemment la cible et peut la geler. Super efficace sur les Pokémon de type Eau.,1
@@ -38569,6 +38780,12 @@ move,575,name,ja,,,すてゼリフ,1
 move,575,name,ko,,,막말내뱉기,1
 move,575,name,zh-Hans,,,抛下狠话,1
 move,575,name,zh-Hant,,,拋下狠話,1
+move,576,flavor,en,oras,,All stat changes affecting the target turn topsy-turvy and become the opposite of what they were.,1
+move,576,flavor,en,sm,,All stat changes affecting the target turn topsy-turvy and become the opposite of what they were.,1
+move,576,flavor,en,sv,,All stat changes affecting the target turn topsy-turvy and become the opposite of what they were.,1
+move,576,flavor,en,sw,,All stat changes affecting the target turn topsy-turvy and become the opposite of what they were.,1
+move,576,flavor,en,usum,,All stat changes affecting the target turn topsy-turvy and become the opposite of what they were.,1
+move,576,flavor,en,xy,,All stat changes affecting the target turn topsy-turvy and become the opposite of what they were.,1
 move,576,flavor,fr,sv,,Inverse tous les changements de stats de la cible.,1
 move,576,flavor,fr,sw,,Inverse tous les changements de stats de la cible.,1
 move,576,flavor,fr,za,,Inverse tous les changements de stats de la cible.,1
@@ -38794,6 +39011,11 @@ move,587,name,ja,,,フェアリーロック,1
 move,587,name,ko,,,페어리록,1
 move,587,name,zh-Hans,,,妖精之锁,1
 move,587,name,zh-Hant,,,妖精之鎖,1
+move,588,flavor,en,oras,,The user takes a defensive stance while it protects itself from damage. It also harshly lowers the Attack stat of any attacker who makes direct contact.,1
+move,588,flavor,en,sm,,The user takes a defensive stance while it protects itself from damage. It also harshly lowers the Attack stat of any attacker who makes direct contact.,1
+move,588,flavor,en,sw,,The user takes a defensive stance while it protects itself from damage. It also lowers the Attack stat of any attacker that makes direct contact.,1
+move,588,flavor,en,usum,,The user takes a defensive stance while it protects itself from damage. It also harshly lowers the Attack stat of any attacker who makes direct contact.,1
+move,588,flavor,en,xy,,The user takes a defensive stance while it protects itself from damage. It also harshly lowers the Attack stat of any attacker who makes direct contact.,1
 move,588,flavor,fr,za,,Le lanceur prend une posture défensive pour bloquer les dégâts. Diminue l’Attaque de tout assaillant qui entre en contact avec le lanceur.,1
 move,588,name,de,,,Königsschild,1
 move,588,name,en,,,King’s Shield,1
@@ -39157,6 +39379,12 @@ move,607,name,ja,,,てをつなぐ,1
 move,607,name,ko,,,손에손잡기,1
 move,607,name,zh-Hans,,,牵手,1
 move,607,name,zh-Hant,,,牽手,1
+move,608,flavor,en,oras,,"The user stares at the target with its baby-doll eyes, which lowers its Attack stat. This move always goes first.",1
+move,608,flavor,en,sm,,"The user stares at the target with its baby-doll eyes, which lowers its Attack stat. This move always goes first.",1
+move,608,flavor,en,sv,,"The user stares at the target with its baby-doll eyes, which lowers the target’s Attack stat. This move always goes first.",1
+move,608,flavor,en,sw,,"The user stares at the target with its baby-doll eyes, which lowers the target’s Attack stat. This move always goes first.",1
+move,608,flavor,en,usum,,"The user stares at the target with its baby-doll eyes, which lowers its Attack stat. This move always goes first.",1
+move,608,flavor,en,xy,,"The user stares at the target with its baby-doll eyes, which lowers its Attack stat. This move always goes first.",1
 move,608,flavor,fr,bdsp,,Fixe l’ennemi d’un air très attendrissant qui le touche et diminue son Attaque. Agit en priorité.,1
 move,608,flavor,fr,la,,Le lanceur fixe l’ennemi d’un air très attendrissant qui touche celui-ci et baisse sa puissance offensive.,1
 move,608,flavor,fr,sv,,Le lanceur fixe la cible d’un air très attendrissant qui la touche et diminue son Attaque. Agit en priorité.,1
@@ -39229,6 +39457,11 @@ move,611,name,ja,,,まとわりつく,1
 move,611,name,ko,,,엉겨붙기,1
 move,611,name,zh-Hans,,,纠缠不休,1
 move,611,name,zh-Hant,,,死纏爛打,1
+move,612,flavor,en,oras,,Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat.,1
+move,612,flavor,en,sm,,Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat.,1
+move,612,flavor,en,sw,,Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat.,1
+move,612,flavor,en,usum,,Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat.,1
+move,612,flavor,en,xy,,Striking opponents over and over makes the user’s fists harder. Hitting a target raises the Attack stat.,1
 move,612,flavor,fr,bdsp,,"À force de frapper, les poings deviennent plus durs. Augmente l’Attaque du lanceur si l’ennemi est touché.",1
 move,612,flavor,fr,sw,,"À force de frapper, les poings deviennent plus durs. Augmente l’Attaque du lanceur si l’ennemi est touché.",1
 move,612,flavor,fr,za,,"Le lanceur frappe, ce qui fait durcir ses poings. Augmente son Attaque pendant un court instant.",1
@@ -39247,6 +39480,8 @@ move,613,flavor,en,sm,,The user absorbs its target’s HP. The user’s HP is re
 move,613,flavor,en,sw,,The user absorbs its target’s HP. The user’s HP is restored by over half of the damage taken by the target.,1
 move,613,flavor,en,usum,,The user absorbs its target’s HP. The user’s HP is restored by over half of the damage taken by the target.,1
 move,613,flavor,en,xy,,The user absorbs its target’s HP. The user’s HP is restored by over half of the damage taken by the target.,1
+move,613,flavor,fr,sw,,Vole l’énergie de la cible. Rend au lanceur un nombre de PV supérieur ou égal à la moitié des dégâts infligés.,1
+move,613,flavor,fr,za,,Le lanceur libère une vague d’énergie destructrice et aspire les PV de la cible pour se soigner.,1
 move,613,name,de,,,Unheilsschwingen,1
 move,613,name,en,,,Oblivion Wing,1
 move,613,name,es,,,Ala Mortífera,1
@@ -39291,6 +39526,11 @@ move,615,name,ja,,,サウザンウェーブ,1
 move,615,name,ko,,,사우전드웨이브,1
 move,615,name,zh-Hans,,,千波激荡,1
 move,615,name,zh-Hant,,,千波激盪,1
+move,616,flavor,en,oras,,The user gathers the energy of the land and focuses that power on opposing Pokémon to damage them.,1
+move,616,flavor,en,sm,,The user gathers the energy of the land and focuses that power on opposing Pokémon to damage them.,1
+move,616,flavor,en,sw,,The user gathers the energy of the land and focuses that power on opposing Pokémon to damage them.,1
+move,616,flavor,en,usum,,The user gathers the energy of the land and focuses that power on opposing Pokémon to damage them.,1
+move,616,flavor,en,xy,,The user gathers the energy of the land and focuses that power on opposing Pokémon to damage them.,1
 move,616,flavor,fr,sw,,Utilise la puissance du sol et la concentre sur l’ennemi pour infliger des dégâts.,1
 move,616,flavor,fr,za,,Le lanceur puise de l’énergie dans le sol et la concentre sur la cible pour infliger des dégâts.,1
 move,616,name,de,,,Bodengewalt,1
@@ -39771,6 +40011,9 @@ move,659,flavor,en,sm,,The user regains up to half of its max HP. It restores mo
 move,659,flavor,en,sv,,The user restores its own HP by up to half its max HP. It regains more HP in a sandstorm.,1
 move,659,flavor,en,sw,,The user regains up to half of its max HP. It restores more HP in a sandstorm.,1
 move,659,flavor,en,usum,,The user regains up to half of its max HP. It restores more HP in a sandstorm.,1
+move,659,flavor,fr,sv,,"Le lanceur récupère jusqu’à la moitié de ses PV max. Durant une tempête de sable, il en récupère encore plus.",1
+move,659,flavor,fr,sw,,"Le lanceur récupère jusqu’à la moitié de ses PV max. Durant une tempête de sable, il en récupère encore plus.",1
+move,659,flavor,fr,za,,Le lanceur rassemble le sable autour de lui et l’aspire afin de récupérer des PV.,1
 move,659,name,de,,,Sandsammler,1
 move,659,name,en,,,Shore Up,1
 move,659,name,es,,,Recogearena,1
@@ -39849,6 +40092,8 @@ move,664,flavor,en,sm,,"The user bursts into song, emitting many bubbles. Any Po
 move,664,flavor,en,sv,,"The user bursts into song, emitting many bubbles. Any Pokémon suffering from a burn will be cured by the touch of these bubbles.",1
 move,664,flavor,en,sw,,"The user bursts into song, emitting many bubbles. Any Pokémon suffering from a burn will be healed by the touch of these bubbles.",1
 move,664,flavor,en,usum,,"The user bursts into song, emitting many bubbles. Any Pokémon suffering from a burn will be healed by the touch of these bubbles.",1
+move,664,flavor,fr,sv,,Le lanceur émet plusieurs bulles en chantant. Soigne les brûlures des Pokémon touchés par ces bulles.,1
+move,664,flavor,fr,sw,,Le lanceur émet plusieurs bulles en chantant. Soigne les brûlures des Pokémon touchés par ces bulles.,1
 move,664,name,de,,,Schaumserenade,1
 move,664,name,en,,,Sparkling Aria,1
 move,664,name,es,,,Aria Burbuja,1
@@ -40375,6 +40620,9 @@ move,698,name,ja,,,ガーディアン・デ・アローラ,1
 move,698,name,ko,,,알로라의수호자,1
 move,698,name,zh-Hans,,,巨人卫士・阿罗拉,1
 move,698,name,zh-Hant,,,巨人衛士・阿羅拉,1
+move,699,flavor,en,sm,,"After obtaining Z-Power, the user, Marshadow, punches and kicks the target consecutively with full force.",1
+move,699,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,699,flavor,en,usum,,"After obtaining Z-Power, the user, Marshadow, punches and kicks the target consecutively with full force.",1
 move,699,name,de,,,Sternbild des Seelenraubes,1
 move,699,name,en,,,Soul-Stealing 7-Star Strike,1
 move,699,name,es,,,Constelación Robaalmas,1
@@ -40613,6 +40861,9 @@ move,715,flavor,en,sm,,The user gets teary eyed to make the target lose its comb
 move,715,flavor,en,sv,,The user gets teary-eyed to make the target lose its combative spirit. This lowers the target’s Attack and Sp. Atk stats.,1
 move,715,flavor,en,sw,,The user gets teary eyed to make the target lose its combative spirit. This lowers the target’s Attack and Sp. Atk stats.,1
 move,715,flavor,en,usum,,The user gets teary eyed to make the target lose its combative spirit. This lowers the target’s Attack and Sp. Atk stats.,1
+move,715,flavor,fr,bdsp,,Le lanceur jette un regard plein de larmes à la cible. Celle-ci perd toute velléité de combat et voit son Attaque et son Attaque Spéciale baisser.,1
+move,715,flavor,fr,sv,,Le lanceur regarde la cible avec des yeux remplis de larmes. Celle-ci perd toute combativité et voit son Attaque et son Attaque Spéciale baisser.,1
+move,715,flavor,fr,sw,,Le lanceur jette un regard plein de larmes à la cible. Celle-ci perd toute velléité de combat et voit son Attaque et son Attaque Spéciale baisser.,1
 move,715,name,de,,,Tränendrüse,1
 move,715,name,en,,,Tearful Look,1
 move,715,name,es,,,Ojos Llorosos,1
@@ -40639,6 +40890,9 @@ move,716,name,ja,,,びりびりちくちく,1
 move,716,name,ko,,,찌리리따끔따끔,1
 move,716,name,zh-Hans,,,麻麻刺刺,1
 move,716,name,zh-Hant,,,麻麻刺刺,1
+move,717,flavor,en,sm,,The user hits the target with the force of nature. It halves the target’s HP.,1
+move,717,flavor,en,sw,,The user hits the target with the force of nature. It halves the target’s HP.,1
+move,717,flavor,en,usum,,The user hits the target with the force of nature. It halves the target’s HP.,1
 move,717,flavor,fr,sw,,Le lanceur déchaîne toute la colère de la nature pour baisser les PV de la cible de moitié.,1
 move,717,name,de,,,Naturzorn,1
 move,717,name,en,,,Nature’s Madness,1
@@ -40650,6 +40904,9 @@ move,717,name,ja,,,しぜんのいかり,1
 move,717,name,ko,,,자연의분노,1
 move,717,name,zh-Hans,,,自然之怒,1
 move,717,name,zh-Hant,,,自然之怒,1
+move,718,flavor,en,sm,,"Cloaking itself in high energy, the user slams into the target. The memory held determines the move’s type.",1
+move,718,flavor,en,sw,,"Cloaking itself in high energy, the user slams into the target. The memory held determines the move’s type.",1
+move,718,flavor,en,usum,,"Cloaking itself in high energy, the user slams into the target. The memory held determines the move’s type.",1
 move,718,flavor,fr,sw,,Le Pokémon s’entoure d’une puissante énergie avant de foncer sur sa cible. Le type de la capacité dépend de la ROM installée.,1
 move,718,name,de,,,Multi-Angriff,1
 move,718,name,en,,,Multi-Attack,1
@@ -40746,6 +41003,8 @@ move,725,name,ja,,,ムーンライトブラスター,1
 move,725,name,ko,,,문라이트블래스터,1
 move,725,name,zh-Hans,,,月华飞溅落灵霄,1
 move,725,name,zh-Hant,,,月華飛濺落靈霄,1
+move,726,flavor,en,sw,,"This move can’t be used. It’s recommended that this move is forgotten. Once forgotten, this move can’t be remembered.",1
+move,726,flavor,en,usum,,"After obtaining Z-Power, the user, Mimikyu, punches the target with full force.",1
 move,726,name,de,,,Herzliche Knuddelkloppe,1
 move,726,name,en,,,Let’s Snuggle Forever,1
 move,726,name,es,,,Somanta Amistosa,1
@@ -40924,6 +41183,8 @@ move,741,name,ko,,,브이브이브레이크,1
 move,741,name,zh-Hans,,,砰砰击破,1
 move,741,name,zh-Hant,,,砰砰擊破,1
 move,742,flavor,en,sw,,"The user rotates, centering the hex nut in its chest, and then strikes with its arms twice in a row. This may also make the target flinch.",1
+move,742,flavor,fr,sw,,Le lanceur fait pivoter l’écrou de sa poitrine deux fois d’affilée pour frapper l’adversaire avec ses bras. Peut apeurer l’ennemi.,1
+move,742,flavor,fr,za,,"Le lanceur fait pivoter l’écrou de sa poitrine pour frapper la cible avec ses bras deux fois d’affilée, ce qui peut aussi apeurer celle-ci.",1
 move,742,name,de,,,Panzerfäuste,1
 move,742,name,en,,,Double Iron Bash,1
 move,742,name,es,,,Ferropuño Doble,1
@@ -41717,6 +41978,8 @@ move,802,name,zh-Hans,,,薄雾炸裂,1
 move,802,name,zh-Hant,,,薄霧炸裂,1
 move,803,flavor,en,sv,,"Gliding on the ground, the user attacks the target. This move always goes first on Grassy Terrain.",1
 move,803,flavor,en,sw,,"Gliding on the ground, the user attacks the target. This move always goes first on Grassy Terrain.",1
+move,803,flavor,fr,sv,,Le lanceur attaque la cible en glissant sur le terrain. Frappe toujours en priorité si un champ herbu est actif.,1
+move,803,flavor,fr,sw,,Le lanceur attaque l’ennemi en glissant sur le terrain. Frappe toujours en priorité si un Champ Herbu est actif.,1
 move,803,name,de,,,Grasrutsche,1
 move,803,name,en,,,Grassy Glide,1
 move,803,name,es,,,Fitoimpulso,1
@@ -42621,6 +42884,8 @@ move,873,name,ko,,,레이징불,1
 move,873,name,zh-Hans,,,怒牛,1
 move,873,name,zh-Hant,,,怒牛,1
 move,874,flavor,en,sv,,The user attacks by throwing out a mass of coins. This also lowers the user’s Sp. Atk stat. Money is earned after the battle.,1
+move,874,flavor,fr,sv,,"Le lanceur attaque en lançant de nombreuses pièces, ce qui baisse son Attaque Spéciale. Permet d’obtenir plus d’argent à la fin du combat.",1
+move,874,flavor,fr,za,,Le lanceur attaque en projetant de nombreuses pièces. Baisse son Attaque Spéciale pendant un court instant. Permet d’obtenir de l’argent si l’attaque touche la cible.,1
 move,874,name,de,,,Goldrausch,1
 move,874,name,en,,,Make It Rain,1
 move,874,name,es,,,Fiebre Dorada,1
@@ -42864,6 +43129,7 @@ move,894,name,ko,,,앙갚음,1
 move,894,name,zh-Hans,,,复仇,1
 move,894,name,zh-Hant,,,復仇,1
 move,895,flavor,en,sv,,The user expels pressurized water to cut at the target like a blade. This move has a heightened chance of landing a critical hit.,1
+move,895,flavor,fr,sv,,Le lanceur projette de l’eau pressurisée qui entaille la cible comme une lame. Taux de critiques élevé.,1
 move,895,name,de,,,Aquaschnitt,1
 move,895,name,en,,,Aqua Cutter,1
 move,895,name,es,,,Tajo Acuático,1

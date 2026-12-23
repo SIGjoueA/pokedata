@@ -2671,9 +2671,9 @@ class Phase8iSilvallyAndJohtoSafari(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55307)
 
     def test_update_log_and_api(self):
-        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.3", "1.12.0")])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.23.3'"), [("2026.12.23.3", "1.12.0")])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.3", "1.12.0"))
+        self.assertEqual(idx["schema_version"], "1.12.0")
         hgss_locs = {l["id"]: l for l in json.loads((API / "location" / "hgss.json").read_text("utf-8"))["locations"]}
         self.assertIn("johto-safari-zone", hgss_locs)
         self.assertNotIn("kanto-safari-zone", hgss_locs)
@@ -2681,4 +2681,104 @@ class Phase8iSilvallyAndJohtoSafari(unittest.TestCase):
         self.assertEqual(hgss_locs["johto-safari-zone"]["names"]["fr"], "Parc Safari")
         frlg_locs = {l["id"]: l for l in json.loads((API / "location" / "frlg.json").read_text("utf-8"))["locations"]}
         self.assertIn("kanto-safari-zone", frlg_locs)
+
+class Phase8jEvoAndMoveGame(unittest.TestCase):
+    """Phase 8, lot 8j: evolution_method fixes (use_move, tower in LA, min_level in LA/ZA/ZADLC) + move_game (Serebii regex & Poképédia apostrophes)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        cls.q = lambda self, s, *a: cls.db.execute(s, a).fetchall()
+        cls.one = lambda self, s, *a: cls.db.execute(s, a).fetchone()[0]
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.db.close()
+
+    def test_evolution_use_move(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM evolution_method WHERE conditions LIKE '%use_move%'"), 0)
+        rows = self.q("""
+            SELECT e.from_form_id, e.to_form_id, em.game_id, em.trigger, em.known_move_id, em.conditions
+            FROM evolution_method em JOIN evolution e ON e.id = em.evolution_id
+            WHERE (e.from_form_id='234' AND e.to_form_id='899' AND em.game_id='la')
+               OR (e.from_form_id='211-hisui' AND e.to_form_id='904' AND em.game_id IN ('la','za','zadlc'))
+               OR (e.from_form_id='57' AND e.to_form_id='979' AND em.game_id IN ('sv','svmask','svdisk','za','zadlc'))
+            ORDER BY e.from_form_id, em.game_id
+        """)
+        self.assertEqual(len(rows), 9)
+        expected = [
+            ("211-hisui", "904", "la", "strong-style", 839, '{"times":20}'),
+            ("211-hisui", "904", "za", "strong-style", 839, '{"times":20}'),
+            ("211-hisui", "904", "zadlc", "strong-style", 839, '{"times":20}'),
+            ("234", "899", "la", "agile-style", 828, '{"times":20}'),
+            ("57", "979", "sv", "other", 889, '{"times":20}'),
+            ("57", "979", "svdisk", "other", 889, '{"times":20}'),
+            ("57", "979", "svmask", "other", 889, '{"times":20}'),
+            ("57", "979", "za", "other", 889, '{"times":20}'),
+            ("57", "979", "zadlc", "other", 889, '{"times":20}'),
+        ]
+        self.assertEqual(rows, expected)
+
+    def test_evolution_tower_in_la(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM evolution_method WHERE trigger='tower' AND game_id='la'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM evolution_method WHERE trigger='tower'"), 12)
+        rows = self.q("""
+            SELECT e.from_form_id, e.to_form_id, em.trigger, em.item_id, em.time_of_day, em.min_level, em.conditions
+            FROM evolution_method em JOIN evolution e ON e.id = em.evolution_id
+            WHERE em.game_id='la' AND e.from_form_id IN ('207','215','215-hisui','440')
+            ORDER BY e.from_form_id
+        """)
+        self.assertEqual(rows, [
+            ("207", "472", "use-item", 304, "night", None, None),
+            ("215", "461", "use-item", 303, "night", None, None),
+            ("215-hisui", "903", "use-item", 303, "day", None, None),
+            ("440", "113", "use-item", 110, "day", None, None),
+        ])
+
+    def test_evolution_min_level_la_za(self):
+        for g, exp_lvl, exp_null in (("la", 75, 25), ("za", 171, 18), ("zadlc", 171, 18)):
+            self.assertEqual(self.one("SELECT COUNT(*) FROM evolution_method WHERE game_id=? AND trigger='level-up' AND min_level IS NOT NULL", g), exp_lvl, g)
+            self.assertEqual(self.one("SELECT COUNT(*) FROM evolution_method WHERE game_id=? AND trigger='level-up' AND min_level IS NULL", g), exp_null, g)
+        samples = [
+            ("155", "156", "la", 17),
+            ("412", "413", "la", 20),
+            ("677", "678", "za", 25),
+            ("674", "675", "za", 32),
+            ("686", "687", "za", 30),
+            ("677", "678", "zadlc", 25),
+        ]
+        for frm, to, g, lvl in samples:
+            self.assertEqual(self.one("""
+                SELECT em.min_level FROM evolution_method em JOIN evolution e ON e.id = em.evolution_id
+                WHERE e.from_form_id=? AND e.to_form_id=? AND em.game_id=?
+            """, frm, to, g), lvl, (frm, to, g))
+
+    def test_move_game_serebii_and_pokepedia(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game"), 8743)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT move_id) FROM move_game"), 916)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE move_id=189"), 16)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE move_id=588"), 6)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE move_id=718"), 4)
+        self.assertEqual(self.one("SELECT pp FROM move_game WHERE move_id=135 AND game_id='sv'"), 5)
+        self.assertEqual(self.one("SELECT pp FROM move_game WHERE move_id=135 AND game_id='sw'"), 10)
+        self.assertEqual(self.q("SELECT m.id FROM move m WHERE m.kind='normal' AND NOT EXISTS (SELECT 1 FROM move_game mg WHERE mg.move_id=m.id)"), [(920,)])
+
+    def test_update_log_and_api(self):
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.4", "1.12.0")])
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.4", "1.12.0"))
+        # API evolution checks
+        e57 = next(e for e in json.loads((API / "evolution" / "24.json").read_text("utf-8"))["evolutions"] if e["from"] == "57" and e["to"] == "979")
+        self.assertEqual(e57["methods"]["sv"][0]["known_move_id"], 889)
+        self.assertEqual(e57["methods"]["sv"][0]["conditions"], {"times": 20})
+        e207 = next(e for e in json.loads((API / "evolution" / "104.json").read_text("utf-8"))["evolutions"] if e["from"] == "207" and e["to"] == "472")
+        self.assertEqual(e207["methods"]["la"][0], {"item_id": 304, "time_of_day": "night", "trigger": "use-item", "variant": 1})
+        e155 = next(e for e in json.loads((API / "evolution" / "80.json").read_text("utf-8"))["evolutions"] if e["from"] == "155" and e["to"] == "156")
+        self.assertEqual(e155["methods"]["la"][0]["min_level"], 17)
+        # API move checks
+        m189 = json.loads((API / "move" / "189.json").read_text("utf-8"))
+        self.assertEqual(len(m189["games"]), 16)
+        self.assertIn("sv", m189["games"])
+        m135 = json.loads((API / "move" / "135.json").read_text("utf-8"))
+        self.assertEqual(m135["games"]["sv"]["pp"], 5)
 

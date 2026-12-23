@@ -927,3 +927,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 58,location_area,*,*,verify,,2,
 58,location_game,*,*,verify,,1,
 58,translation,*,*,verify,,14,
+59,evolution_method,*,*,verify,,430,
+59,move_effect_stat,*,*,verify,,49,
+59,move_game,*,*,verify,,1412,
+59,move_variant_link,*,*,verify,,124,
+59,translation,*,*,verify,,266,

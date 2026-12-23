@@ -62,7 +62,7 @@ def method_cols(ctx, r):
     c = dict(trigger="level-up", min_level=None, item_id=None, held_item_id=None, known_move_id=None, known_move_type_id=None,
              location_id=None, time_of_day=None, gender=None, min_friendship=None, min_affection=None, conditions={})
     cond = c["conditions"]
-    if r["level_up"] and lvl and m not in ("LevelUpFriendship",): c["min_level"] = lvl
+    if (r["level_up"] or ctx in ("gen8a", "gen9a")) and lvl and m not in ("LevelUpFriendship",): c["min_level"] = lvl
     for k, v in TIME.items():
         if m.endswith(k): c["time_of_day"] = v
     if "Male" in m: c["gender"] = "male"
@@ -113,7 +113,12 @@ def method_cols(ctx, r):
     elif m == "LevelUpWalkStepsWith":
         c["trigger"] = "walk"; cond["steps"] = a or 1000
     elif m in ("TowerOfDarkness", "TowerOfWaters"):
-        c["trigger"] = "tower"; cond["tower"] = "darkness" if m.endswith("Darkness") else "waters"
+        if ctx == "gen8a":   # PKHeX 48/49 in Legends: Arceus are use-item day (48) / night (49), not Urshifu towers
+            c["trigger"] = "use-item"; c["item_id"] = item_of(ctx, a); c["min_level"] = None
+            c["time_of_day"] = "day" if m.endswith("Darkness") else "night"
+            if c["item_id"] is None: cond["item_index"] = a
+        else:
+            c["trigger"] = "tower"; cond["tower"] = "darkness" if m.endswith("Darkness") else "waters"
     elif m == "CriticalHitsInBattle":
         c["trigger"] = "three-critical-hits"
     elif m == "HitPointsLostInBattle":
@@ -121,11 +126,14 @@ def method_cols(ctx, r):
     elif m.startswith("LevelUpRecoilDamage"):
         c["trigger"] = "recoil-damage"; cond["recoil_hp"] = a or 294
     elif m == "UseMoveAgileStyle":
-        c["trigger"] = "agile-style"; cond["use_move"] = a; cond["times"] = 20
+        c["trigger"] = "agile-style"; cond["times"] = 20
+        if "2" in PHASES: c["known_move_id"] = 828   # Psyshield Bash (Stantler -> Wyrdeer)
     elif m in ("UseMoveStrongStyle", "UseMoveBarbBarrage"):
-        c["trigger"] = "strong-style"; cond["use_move"] = a; cond["times"] = 20
+        c["trigger"] = "strong-style"; cond["times"] = 20
+        if "2" in PHASES: c["known_move_id"] = 839   # Barb Barrage (Hisuian Qwilfish -> Overqwil)
     elif m == "LevelUpUseMoveSpecial":
-        c["trigger"] = "other"; cond["use_move"] = a; cond["times"] = 20
+        c["trigger"] = "other"; cond["times"] = 20
+        if "2" in PHASES: c["known_move_id"] = 889   # Rage Fist (Primeape -> Annihilape)
     elif m == "LevelUpDefeatEquals":
         c["trigger"] = "other"; cond["defeat_same_species_holding_leaders_crest"] = 3
     elif m.startswith("LevelUpInBattle"):

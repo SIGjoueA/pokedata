@@ -85,7 +85,7 @@ def serebii(m):
             page = http_get("https://www.serebii.net" + path).decode("latin-1")
             for tr in re.findall(r"<tr>(.*?)</tr>", page, re.S):
                 tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
-                a = re.search(r'<a href="/attackdex[^"]*/([a-z0-9]+)\.shtml">([^<]+)</a>', tds[0]) if tds else None
+                a = re.search(r'<a href="/attackdex[^"]*/([a-z0-9\'\-]+)\.shtml">([^<]+)</a>', tds[0]) if tds else None
                 if not a or len(tds) < 6:
                     continue
                 imgs = [re.search(r'type/([a-z]+)\.(?:gif|png)', x) for x in tds[1:3]]
@@ -120,12 +120,15 @@ def main(steps):
     if "pokepedia" in steps:
         names = json.load(open(CACHE / "pkhex-dump/names_moves_items.json", encoding="utf-8"))["fr"]["moves"]
         titles = sorted({n for n in names[1:] if n and n != "—"})
-        got = mw_batch("https://www.pokepedia.fr/api.php", titles)
+        norm = {t: t.replace("\u2019", "'") for t in titles}
+        raw = mw_batch("https://www.pokepedia.fr/api.php", sorted(set(norm.values())))
+        got = {t: raw[norm[t]] for t in titles if norm[t] in raw}
         retry = [t for t in titles if t not in got or "Infobox Capacité" not in got[t][2]]
-        got2 = mw_batch("https://www.pokepedia.fr/api.php", [t + " (capacité)" for t in retry])
+        raw2 = mw_batch("https://www.pokepedia.fr/api.php", sorted({norm[t] + " (capacité)" for t in retry}))
         for t in retry:
-            if t + " (capacité)" in got2 and "Infobox Capacité" in got2[t + " (capacité)"][2]:
-                got[t] = got2[t + " (capacité)"]
+            k = norm[t] + " (capacité)"
+            if k in raw2 and "Infobox Capacité" in raw2[k][2]:
+                got[t] = raw2[k]
         moves = {t: {"title": v[0], "revid": v[1], "text": v[2]} for t, v in got.items() if "Infobox Capacité" in v[2]}
         body = json.dumps(moves, ensure_ascii=False, sort_keys=True)
         fn = CACHE / "pokepedia" / "moves.json"; fn.parent.mkdir(exist_ok=True)

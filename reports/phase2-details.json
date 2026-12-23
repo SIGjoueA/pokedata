@@ -1,7 +1,7 @@
 {
 "stats": {
 "moves": 920,
-"move_game": 8466,
+"move_game": 8644,
 "machines": 2061,
 "move_game_unpublished": {
 "rb": 1,
@@ -16,42 +16,36 @@
 "hgss": 2,
 "bw": 1,
 "b2w2": 1,
-"xy": 1,
-"oras": 1,
+"xy": 2,
+"oras": 2,
 "sw": 18,
-"sv": 5
+"sv": 1
 },
 "move_game_no_tier2": {
-"rb": 4,
-"y": 4,
-"gs": 5,
-"c": 5,
-"rs": 6,
-"e": 6,
-"frlg": 6,
-"dp": 9,
-"pt": 9,
-"hgss": 9,
-"bw": 9,
-"b2w2": 9,
-"xy": 18,
-"oras": 18,
-"sm": 59,
-"usum": 59,
+"gs": 1,
+"c": 1,
+"rs": 1,
+"e": 1,
+"frlg": 1,
+"dp": 1,
+"pt": 1,
+"hgss": 1,
+"sm": 37,
+"usum": 37,
 "lgpe": 742,
-"sw": 59,
+"sw": 37,
 "bdsp": 826,
 "la": 850,
-"sv": 37,
+"sv": 36,
 "za": 920
 },
 "flavor": {
-"en:differ": 1580,
-"en:ok": 6398,
-"en:one-source": 2504,
-"fr:differ": 124,
-"fr:ok": 2443,
-"fr:one-source": 4391
+"en:differ": 1606,
+"en:ok": 6550,
+"en:one-source": 2326,
+"fr:differ": 128,
+"fr:ok": 2557,
+"fr:one-source": 4273
 }
 },
 "move_game_unpublished": [
@@ -995,8 +989,68 @@ null,
 ]
 ],
 [
+576,
+"xy",
+[
+[
+"serebii",
+[
+"status",
+null,
+100
+]
+],
+[
+"pokeapi",
+[
+"status",
+null,
+null
+]
+],
+[
+"showdown",
+[
+"status",
+null,
+null
+]
+]
+]
+],
+[
 597,
 "xy",
+[
+[
+"serebii",
+[
+"status",
+null,
+100
+]
+],
+[
+"pokeapi",
+[
+"status",
+null,
+null
+]
+],
+[
+"showdown",
+[
+"status",
+null,
+null
+]
+]
+]
+],
+[
+576,
+"oras",
 [
 [
 "serebii",
@@ -1589,126 +1643,6 @@ null
 [
 "physical",
 10,
-null
-]
-]
-]
-],
-[
-135,
-"sv",
-[
-[
-"pokepedia",
-[
-"status",
-null,
-100
-]
-],
-[
-"pokeapi",
-[
-"status",
-null,
-null
-]
-],
-[
-"showdown",
-[
-"status",
-null,
-null
-]
-]
-]
-],
-[
-588,
-"sv",
-[
-[
-"pokepedia",
-[
-"status",
-null,
-100
-]
-],
-[
-"pokeapi",
-[
-"status",
-null,
-null
-]
-],
-[
-"showdown",
-[
-"status",
-null,
-null
-]
-]
-]
-],
-[
-718,
-"sv",
-[
-[
-"pokepedia",
-[
-"physical",
-null,
-100
-]
-],
-[
-"pokeapi",
-[
-"physical",
-120,
-100
-]
-],
-[
-"showdown",
-[
-"physical",
-120,
-100
-]
-]
-]
-],
-[
-726,
-"sv",
-[
-[
-"pokepedia",
-[
-"physical",
-null,
-null
-]
-],
-[
-"pokeapi",
-[
-"physical",
-190,
-null
-]
-],
-[
-"showdown",
-[
-"physical",
-190,
 null
 ]
 ]

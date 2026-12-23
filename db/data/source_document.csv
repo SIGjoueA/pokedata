@@ -103,8 +103,6 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 102,pokeapi,data/v2/csv/pokemon_form_names.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,5457a891b86d476c94f625418878e3b09fe847dbf26ee1e13f199ac815e3789f
 103,pkhex,"PKHeX.Core 26.10.18 · MoveInfo (types, PP, dummied moves: moveinfo.json)",PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,2e6f5d57c49f2b2fcf14beaecf0b039dc1a3334530e05574c0a24cfa0ddeea89
 104,pkhex,PKHeX.Core 26.10.18 · machine move lists (machines.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,5e7a1ac1cb5c557512dca3a59ce074b94b1ec453e18f05602383b8ec21573e67
-110,serebii,https://www.serebii.net/attackdex-rby/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,558d44064e4add4aeac44e15696b59eed5b6ecd97fb3d2cb78568c41058999a2
-112,serebii,https://www.serebii.net/attackdex-gs/ (2026-11-25),2026-11-25,2026-11-25T21:36:24Z,e6b3073adc726aa4be66efec11239a08f7cc66f7720d31d1baf5bbc8c1e93700
 114,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Priority (oldid 4613344),4613344,2026-11-25T21:36:24Z,9a39e0f3d62c08a3bd2b735b954ce09206e48753bb5e64f8bf34b2cabfd3fb9d
 115,pokeapi,data/v2/csv/moves.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,bda125c910e66d1117e7c9547f981aa137d9fb70fe1cba417d8c85590618d7eb
 116,pokeapi,data/v2/csv/move_names.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,4c7956f12f3fdbaa6897ac61f8235d2d9ecb78d8428247692b4d56eb486e6ad4
@@ -4223,13 +4221,6 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 4229,pokepedia,https://www.pokepedia.fr/Capacit%C3%A9_Z (oldid 3230499),3230499,2026-12-02T11:51:47Z,d2599f4739a2597380521bb4900ff57e4e67fb150e9f9c6cf09436434ff2159b
 4230,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Max_Move (oldid 4636233),4636233,2026-12-02T11:51:47Z,123926dac337a7fd9c857df7329a22994c7d36d3b41749c34fcfc90e5c180615
 4231,pokepedia,https://www.pokepedia.fr/Dynamax (oldid 3219142),3219142,2026-12-02T11:51:47Z,5b7ebb5f7dafaa10cd122e479c0a7bbc9da960f9afadc6d441c077aa14a84c28
-4232,serebii,https://www.serebii.net/attackdex-bw/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,708007beade8d6a67506281dec8d1af91d2c99b945683513702980439a1f1280
-4233,serebii,https://www.serebii.net/attackdex-dp/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,01217e3a16dcb1496b647c93a4df0b77c04be8dd7fea0c4d36eb17fe7899e92a
-4234,serebii,https://www.serebii.net/attackdex/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,65a05fb5d1c6cd368de7477ec2e438af82112c789971a5dca05ceaf4933bc598
-4235,serebii,https://www.serebii.net/attackdex-sm/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,59594d45518e20da24c79d003b37b5c5a9eb8f7ea9f7f99c82b9bae1452d1729
-4236,serebii,https://www.serebii.net/attackdex-sv/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,3d1dd29286564f59d96c35d3066ba89ae627876f3cc80159d7eb3957749d1d97
-4237,serebii,https://www.serebii.net/attackdex-swsh/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,ce2098dc609bb259d9387c0ff3d63f92a9e7fa2a283a09d4365e34a5b22bfc1b
-4238,serebii,https://www.serebii.net/attackdex-xy/ (2026-12-02),2026-12-02,2026-12-02T12:07:37Z,18611468c1f1814b88ebd1186ca94505839171c3006f13cdaccbd34b59cdc3bc
 4239,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Tera_Raid_Battle (oldid 4663345),4663345,2026-12-02T12:48:05Z,cd8845a3526f48d84e6f34249ab09a0d0b34a18c5fbf18bb4fe655c44ed02fef
 4240,pokepedia,https://www.pokepedia.fr/Raid_T%C3%A9racristal (oldid 3626009),3626009,2026-12-02T12:48:05Z,96bded0d4e4266aad3c1f859a2d7b299006796be192488dc1ca5a25a50039aff
 4241,serebii,https://www.serebii.net/scarletviolet/teraraidbattles.shtml (oldid 2026-12-02),2026-12-02,2026-12-02T12:48:05Z,34acc9ae943e2199c80454590507da4cce6fd4333608d5e7a91e6fcf231cc504
@@ -8031,3 +8022,35 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8037,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Move_Tutor (oldid 4515549),4515549,2026-12-23T06:21:20Z,6b8cf40a17222218876cb0fcac36c8a3d1c8646b11aefa051abf880e32e20aa8
 8038,pokepedia,https://www.pokepedia.fr/Donneur_de_capacit%C3%A9s (oldid 3239140),3239140,2026-12-23T06:21:20Z,7979d11dc9a3e25af1b9a2d272d18b77fd337f48e61214efbdeec267bb6e1442
 8039,serebii,https://www.serebii.net/omegarubyalphasapphire/movetutor.shtml,2026-12-23,2026-12-23T06:21:20Z,5ef5c6979ed22a6b6f18f4a616773da6e0a863b754ea597cd5df63d30c6caacc
+8040,serebii,https://www.serebii.net/attackdex-bw/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,3e989737b4dc2e1c2b0536a074f79310b75fcabb9df06763a00f2fbbdc0d19e5
+8041,serebii,https://www.serebii.net/attackdex-dp/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,edade7227d4c3a15bbacbf8fb1750e12e67605a5007adba78781dd98d79ef4cd
+8042,serebii,https://www.serebii.net/attackdex/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,ea133b2c21b7593bfa1cc638c19683a4a2199881b6a949fd23e951644513daa5
+8043,serebii,https://www.serebii.net/attackdex-gs/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,908f5add769f419aae64e2686ce1a1d1d5d0b2acd449a223c447a2d0b7ae0f9e
+8044,serebii,https://www.serebii.net/attackdex-rby/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,d39cbad53f43055ca95a816af31e60662b4066da6414d753d89eaac21ba86d40
+8045,serebii,https://www.serebii.net/attackdex-sm/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,7c5fa3c7b508c7eadb7df36f6919ce01d26561cb915d0769485f3acded58b085
+8046,serebii,https://www.serebii.net/attackdex-sv/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,4a6d333964f5b80e7aabd4aec95f8efc4951b9eb5ed4843cd127d4679be18652
+8047,serebii,https://www.serebii.net/attackdex-swsh/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,ad235d7c97ca842aaf72d1d8dac5644c463408a230b08a4a75f37bd5898eccfb
+8048,serebii,https://www.serebii.net/attackdex-xy/ (2026-12-23),2026-12-23,2026-12-23T18:41:10Z,eb18b6bedb7df9272ceb412d6fb27b1cdc16f76df1103dc1f53e33270a324c24
+8049,pokepedia,https://www.pokepedia.fr/%C3%89cras%27Face (oldid 3644551),3644551,2026-12-23T18:41:10Z,51ee4a165c8ebac9e0065cd6f650f6a582ef5517bb0279bac6771bf681f16ac5
+8050,pokepedia,https://www.pokepedia.fr/Coup_d%27Boule (oldid 3643888),3643888,2026-12-23T18:41:10Z,486e402ba9e2153247610f8529ed94269bb71e730392fd9d66eee63206ce8055
+8051,pokepedia,https://www.pokepedia.fr/Empal%27Korne (oldid 3643991),3643991,2026-12-23T18:41:10Z,16c5872857d241788a81031e726e75a43660d866d71cb7ab3d33a9a96a7faa31
+8052,pokepedia,https://www.pokepedia.fr/Groz%27Yeux (oldid 3644074),3644074,2026-12-23T18:41:10Z,3e95eed73e7bb91cfa2acdac829d1df742f2711a7635875c14b68dfe88e441ab
+8053,pokepedia,https://www.pokepedia.fr/Bulles_d%27O (oldid 3643805),3643805,2026-12-23T18:41:10Z,73290848d023d85587d1ba1515838c313fa9f40843854f8d131999081d840c63
+8054,pokepedia,https://www.pokepedia.fr/Tranch%27Herbe (oldid 3644443),3644443,2026-12-23T18:41:10Z,e79034ad8fa1b88261da1ca4e24b3f9315b016c3bec92c20c076dd88d7cf905b
+8055,pokepedia,https://www.pokepedia.fr/Boul%27Armure (oldid 3643785),3643785,2026-12-23T18:41:10Z,b284b15880174209fa756051a79dc88fe3d58f71404dabe00c00a4e474e894ad
+8056,pokepedia,https://www.pokepedia.fr/Coud%27Kr%C3%A2ne (oldid 3643881),3643881,2026-12-23T18:41:10Z,6b33ca29c7c9ffa4588a0c326b1b6754423b53a1f8bab0a6191ed97385cf03c5
+8057,pokepedia,https://www.pokepedia.fr/Coud%27Boue (oldid 3643877),3643877,2026-12-23T18:41:10Z,f2b6fb503bcd058800cb2e2ad08630a201e4257949189059979b54981b335fd8
+8058,pokepedia,https://www.pokepedia.fr/Ailes_d%27Acier (oldid 3628860),3628860,2026-12-23T18:41:10Z,8f3176dbe9017e4203838cedc814f2389536447993ddf2bf6b6d6541df099a2f
+8059,pokepedia,https://www.pokepedia.fr/Ball%27Ombre (oldid 3644581),3644581,2026-12-23T18:41:10Z,e9d96e9a9592daeb026c5a02a76888de5991f3632fe95c191aa9526efcee8d58
+8060,pokepedia,https://www.pokepedia.fr/Coup_d%27Main (oldid 3643895),3643895,2026-12-23T18:41:10Z,c64e56c0015c40e399279ff3a4dead8dd8a36a22c71282eb8c4360e27abbbba2
+8061,pokepedia,https://www.pokepedia.fr/Ball%27Glace (oldid 3628712),3628712,2026-12-23T18:41:10Z,2ce96114b2e8feb4b917ddfaea6f1be7f7d247e40eed07b8cfa9e19760747ba3
+8062,pokepedia,https://www.pokepedia.fr/Ball%27M%C3%A9t%C3%A9o (oldid 3643762),3643762,2026-12-23T18:41:10Z,c9ce907142e3974b58ba61de997be58d26eba4ccf65a560bbdfda1795b68b16f
+8063,pokepedia,https://www.pokepedia.fr/Tranch%27Air (oldid 3644440),3644440,2026-12-23T18:41:10Z,d668366de47c52260cdf886f1fb6ea2e172c377b355ccc6739b26e30a37146eb
+8064,pokepedia,https://www.pokepedia.fr/Lame_d%27Air (oldid 3644726),3644726,2026-12-23T18:41:10Z,4035c807b69bd6f095edf8e1c1359a2445a4315070a7949692b1e150dd8eb2a0
+8065,pokepedia,https://www.pokepedia.fr/Psykoud%27Boul (oldid 3644274),3644274,2026-12-23T18:41:10Z,307f5ea289789981bc1914e2efd1164d96b26fcda25d1e9d2c85811781fcb06e
+8066,pokepedia,https://www.pokepedia.fr/Coup_d%27Jus (oldid 3643893),3643893,2026-12-23T18:41:10Z,836540ae3642a31d18727e0e5456ab86ed1d55eb1193e1fe2551166594819861
+8067,pokepedia,https://www.pokepedia.fr/Fracass%27T%C3%AAte (oldid 3644031),3644031,2026-12-23T18:41:10Z,5269a532ada88c029534624006ef757a71badcfcce65cc402a9907c5dfe32b7a
+8068,pokepedia,https://www.pokepedia.fr/Feu_d%27Enfer (oldid 3644008),3644008,2026-12-23T18:41:10Z,271cfecc6fbe190b2123da440e4988d9f64aa35c55c26464b99ffae07076ad1f
+8069,pokepedia,https://www.pokepedia.fr/Aire_d%27Eau (oldid 3644698),3644698,2026-12-23T18:41:10Z,d33a32236c71b8c4984c312f6bef08268fb78bd07f75a6251870ce96ae50c18a
+8070,pokepedia,https://www.pokepedia.fr/Gliss%27Herbe (oldid 3629354),3629354,2026-12-23T18:41:10Z,010d7de4b0b514888a55224d2bfb679ec4ede6ba654d92662e529939f003e781
+8071,pokepedia,https://www.pokepedia.fr/Tranch%27Aqua (oldid 3629940),3629940,2026-12-23T18:41:10Z,6aa5eb7db300588f1469babf02878e3b2107f68dad3e64cab450e802bb64505f

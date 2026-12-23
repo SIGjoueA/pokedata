@@ -2,9 +2,9 @@
  "counts": {
   "gmax_moves": 33,
   "move": 953,
-  "move_effect_stat": 1074,
-  "move_game": 8565,
-  "move_variant_link": 4944
+  "move_effect_stat": 1123,
+  "move_game": 8743,
+  "move_variant_link": 5068
  },
  "discrepancies": {
   "move_effect_stat:open": 282,
@@ -14,9 +14,9 @@
  },
  "exclusive_z_parsed": 17,
  "links_by_kind": {
-  "gmax": 3362,
-  "max": 734,
-  "z": 848
+  "gmax": 3442,
+  "max": 754,
+  "z": 872
  },
  "missing_pages": [],
  "notes": [
@@ -36,12 +36,12 @@
  "published": {
   "move": 33,
   "move.kind_fix": 18,
-  "move_effect_stat": 1074,
-  "move_game.effect_chance": 306,
-  "move_game.flags": 6467,
+  "move_effect_stat": 1123,
+  "move_game.effect_chance": 311,
+  "move_game.flags": 6602,
   "move_game.gmax": 99,
-  "move_game.makes_contact": 6374,
-  "move_game.target": 6717,
-  "move_variant_link": 4944
+  "move_game.makes_contact": 6486,
+  "move_game.target": 6865,
+  "move_variant_link": 5068
  }
 }
