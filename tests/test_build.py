@@ -2461,13 +2461,86 @@ class Phase8fGoDelta(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM go_pokemon WHERE valid_from='2026-12-22' AND form_id<>'362-mega'"), [(0,)])
         self.assertEqual(self.q("SELECT value FROM go_setting WHERE key='gm.delta_date' AND valid_to IS NULL"), [('"2026-12-22"',)])
         self.assertEqual(self.q("SELECT value FROM go_setting WHERE key='gm.delta_upload_ms' AND valid_to IS NULL"), [('1797938546673',)])
-        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.22.1", "1.12.0")])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.22.1'"), [("2026.12.22.1", "1.12.0")])
 
     def test_api(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.22.1", "1.12.0"))
+        self.assertEqual(idx["schema_version"], "1.12.0")
         f = json.loads((API / "pokemon" / "362" / "go.json").read_text("utf-8"))["forms"]["362-mega"]
         self.assertEqual(f["mega"]["mega_move"], "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE")
         self.assertEqual([l["level"] for l in f["mega_levels"]], [4])
         mv = json.loads((API / "go" / "move" / "TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE.json").read_text("utf-8"))
         self.assertEqual((mv["pve"]["power"], mv["pve"]["energy"]), (170, -100))
+
+
+class Phase8gGoFixes(unittest.TestCase):
+    """Phase 8, lot 8g: GO shiny parser fixes (35 false shinies removed incl. Hoopa 720), Gimmighoul 999->999-roaming, 10 signature moves in go_learnset (elite); schema 1.12.0 unchanged."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_shiny_parsers_fixed(self):
+        removed = [
+            "718", "720", "721", "764", "774", "778", "789", "790", "802", "803", "807",
+            "824", "829", "835", "837", "843", "845", "846", "852", "874", "885", "890",
+            "891", "893", "905", "917", "931", "932", "940", "942", "946", "950", "969",
+            "978", "1012",
+        ]
+        ph = ",".join("?" * len(removed))
+        self.assertEqual(self.q(f"SELECT form_id FROM go_release WHERE variant='shiny' AND form_id IN ({ph})", *removed), [])
+        # Hoopa normal release untouched, shiny absent
+        self.assertEqual(self.q("SELECT variant, release_status FROM go_release WHERE form_id='720' ORDER BY variant"), [("normal", "released")])
+        # Galarian birds (uses {{#if:Data/Shiny}} on Fandom) still shiny via yearly pages + other wikis
+        self.assertEqual(self.q("SELECT release_status FROM go_release WHERE form_id='144-galar' AND variant='shiny'"), [("released",)])
+        # Exclusions untouched: Mimikyu Busted and 182 shadow-shiny
+        self.assertEqual(self.q("SELECT release_status FROM go_release WHERE form_id='778-busted' AND variant='normal'"), [("released",)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE variant='shadow-shiny'"), [(182,)])
+
+    def test_gimmighoul_roaming(self):
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE form_id='999'"), [(0,)])
+        self.assertEqual(self.q("SELECT variant, released_on, release_status FROM go_release WHERE form_id='999-roaming' ORDER BY variant"),
+                         [("normal", "2023-02-27", "released"), ("shiny", "2025-07-01", "released")])
+
+    def test_signature_moves_elite(self):
+        gm_pairs = [
+            ("384", "DRAGON_ASCENT"),
+            ("646-black", "FREEZE_SHOCK"),
+            ("646-white", "ICE_BURN"),
+            ("647-resolute", "SECRET_SWORD"),
+            ("800-dusk", "SUNSTEEL_STRIKE"),
+            ("800-dawn", "MOONGEIST_BEAM"),
+            ("888-crowned", "BEHEMOTH_BLADE"),
+            ("889-crowned", "BEHEMOTH_BASH"),
+        ]
+        wiki_pairs = [
+            ("483-origin", "ROAR_OF_TIME"),
+            ("484-origin", "SPACIAL_REND"),
+        ]
+        for fid, mid in gm_pairs:
+            self.assertEqual(self.q("SELECT status, valid_to FROM go_learnset WHERE form_id=? AND go_move_id=?", fid, mid), [("elite", None)])
+            rk = json.dumps([fid, mid, "2026-11-30"], separators=(",", ":"))
+            self.assertEqual(self.q("SELECT status FROM verification WHERE table_name='go_learnset' AND row_key=?", rk), [("game-data",)])
+        for fid, mid in wiki_pairs:
+            self.assertEqual(self.q("SELECT status, valid_to FROM go_learnset WHERE form_id=? AND go_move_id=?", fid, mid), [("elite", None)])
+            rk = json.dumps([fid, mid, "2026-11-30"], separators=(",", ":"))
+            self.assertEqual(self.q("SELECT status FROM verification WHERE table_name='go_learnset' AND row_key=?", rk), [("majority",)])
+            self.assertEqual(self.q("SELECT COUNT(*) FROM citation WHERE table_name='go_learnset' AND row_key=? AND agrees=1", rk), [(2,)])
+
+    def test_update_log_and_api(self):
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.1", "1.12.0")])
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.1", "1.12.0"))
+        h = json.loads((API / "pokemon" / "720" / "go.json").read_text("utf-8"))["forms"]["720"]
+        self.assertEqual([r["variant"] for r in h["releases"]], ["normal"])
+        g = json.loads((API / "pokemon" / "999" / "go.json").read_text("utf-8"))["forms"]
+        self.assertNotIn("999", g)
+        self.assertEqual([(r["variant"], r["released_on"]) for r in g["999-roaming"]["releases"]],
+                         [("normal", "2023-02-27"), ("shiny", "2025-07-01")])
+        r384 = json.loads((API / "pokemon" / "384" / "go.json").read_text("utf-8"))["forms"]["384"]
+        self.assertIn({"id": "DRAGON_ASCENT", "status": "elite"}, r384["moves"]["charged"])
+        d483 = json.loads((API / "pokemon" / "483" / "go.json").read_text("utf-8"))["forms"]["483-origin"]
+        self.assertIn({"id": "ROAR_OF_TIME", "status": "elite", "verification": "majority"}, d483["moves"]["charged"])

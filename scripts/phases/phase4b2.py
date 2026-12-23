@@ -29,9 +29,12 @@ S_SHADOW, d_sshadow = _page("serebii-go:shadowpokemon")
 # one observation per (form, variant, source): earliest date, available flag, document
 Obs = collections.defaultdict(dict)  # (fid, variant) -> source -> {date, available, doc}
 
+RELEASE_ALIAS = {str(dex): target for (dex, suf), target in GM_ALIAS.items() if suf == "" and target and target != str(dex)}
+
 def add(fid, variant, source, doc, date=None, available=True):
     if not fid or doc is None:
         return
+    fid = RELEASE_ALIAS.get(fid, fid)
     cur = Obs[(fid, variant)].get(source)
     if cur is None:
         Obs[(fid, variant)][source] = {"date": date, "available": available, "doc": doc}

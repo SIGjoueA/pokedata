@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.23.1 — Lot 8g : corrections Pokémon GO (parseurs de chromatiques, Mordudor 999-roaming, 10 attaques signatures en elite)
+
+- Type : release · schéma 1.12.0 · 2026-12-23T05:22:23Z → 2026-12-23T05:22:23Z (UTC)
+- Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 8565 lignes capacité×jeu, 2061 CT/CS/DT, 645613 lignes de movesets, 886 lieux, 68149 rencontres, 55307 lignes de disponibilité, 1515 formes GO, 435 attaques GO, 9788 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3606 sorties GO, 64113 traductions ; 7683 écarts notés ; 12 données (re)vérifiées.
+- Statuts de vérification : disputed 87, game-data 279483, majority 4633, manual 1360, single-source 1010, unanimous 89671
+- Lignes : species 1025, form 1706, form_game 17497, form_ability 31012, ability 307, evolution 597, evolution_method 8108, pokedex_entry 7460, item 176, move 953, move_game 8565, machine 2061, learnset 645613, location 886, encounter 68149, availability 55307, shiny_rule 23, translation 64113, discrepancy 7683, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1074, move_variant_link 4944, raid_tier 56, raid_boss 7142
+
 ## 2026.12.22.1 — Lot 8f : delta GAME_MASTER du 2026-12-22 (attaque exclusive de Méga-Oniglali et son niveau de Méga 4)
 
 - Type : release · schéma 1.12.0 · 2026-12-22T13:25:59Z → 2026-12-22T13:25:59Z (UTC)

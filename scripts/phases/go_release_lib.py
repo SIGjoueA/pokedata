@@ -594,7 +594,10 @@ def parse_fandom_shiny_list(text, cat):
         p = parse_p_template(tmpl)
         if not p.get("name"):
             continue
-        available = (p.get("extras") or {}).get("a") != "n"
+        a_val = (p.get("extras") or {}).get("a")
+        if a_val and "{{#if:" in a_val:
+            continue
+        available = a_val != "n"
         fid = map_fandom(cat, p["name"], p.get("dex"), p.get("extras") or {})
         recs.append({"form_id": fid, "name": p["name"], "dex": p.get("dex"), "available": available,
                      "unmapped": fid is None, "extras": p.get("extras")})
@@ -685,6 +688,7 @@ def parse_pokepedia_chrono(text, cat, section_start, section_end=None, variant="
 
 def _poke_table(chunk, cat, year, variant):
     recs = []
+    chunk = chunk.split("\n|}", 1)[0]
     rows = re.split(r"\n\|-\s*\n", chunk)
     for row in rows:
         cells = [c.strip() for c in re.split(r"\n\|", "\n" + row)[1:]]
