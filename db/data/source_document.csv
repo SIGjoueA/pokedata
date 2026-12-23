@@ -8054,3 +8054,5 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8069,pokepedia,https://www.pokepedia.fr/Aire_d%27Eau (oldid 3644698),3644698,2026-12-23T18:41:10Z,d33a32236c71b8c4984c312f6bef08268fb78bd07f75a6251870ce96ae50c18a
 8070,pokepedia,https://www.pokepedia.fr/Gliss%27Herbe (oldid 3629354),3629354,2026-12-23T18:41:10Z,010d7de4b0b514888a55224d2bfb679ec4ede6ba654d92662e529939f003e781
 8071,pokepedia,https://www.pokepedia.fr/Tranch%27Aqua (oldid 3629940),3629940,2026-12-23T18:41:10Z,6aa5eb7db300588f1469babf02878e3b2107f68dad3e64cab450e802bb64505f
+8072,pokeapi,data/v2/csv/ability_flavor_text.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,f5bebb0ea00d89f99e6473928669234ec50cf885f5a03492864e1be8fa07b427
+8073,pokeapi,data/v2/csv/pokemon_items.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,c58e513aeaa6c6938c701ad8038936663bd4b7b28dc9dda5e2aa8a05ebc8b379

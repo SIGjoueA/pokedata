@@ -797,7 +797,7 @@ class Phase5eEffects(unittest.TestCase):
         self.db.rollback()
 
     def test_held_items_added(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 176)
+        self.assertGreaterEqual(self.one("SELECT COUNT(*) FROM item"), 176)  # 176 at lot 5e, 222 since lot 8k
         self.assertEqual(self.one("SELECT COUNT(*) FROM item i LEFT JOIN translation t ON t.entity_type='item' AND t.entity_id=CAST(i.id AS TEXT) AND t.field='name' AND t.language_id='en' WHERE t.text IS NULL"), 0)
         self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='item' AND field='name' AND language_id='en' AND entity_id=(SELECT CAST(id AS TEXT) FROM item WHERE slug='choice-band')"), "Choice Band")
 
@@ -2764,9 +2764,9 @@ class Phase8jEvoAndMoveGame(unittest.TestCase):
         self.assertEqual(self.q("SELECT m.id FROM move m WHERE m.kind='normal' AND NOT EXISTS (SELECT 1 FROM move_game mg WHERE mg.move_id=m.id)"), [(920,)])
 
     def test_update_log_and_api(self):
-        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.4", "1.12.0")])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.23.4'"), [("2026.12.23.4", "1.12.0")])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.4", "1.12.0"))
+        self.assertEqual(idx["schema_version"], "1.12.0")
         # API evolution checks
         e57 = next(e for e in json.loads((API / "evolution" / "24.json").read_text("utf-8"))["evolutions"] if e["from"] == "57" and e["to"] == "979")
         self.assertEqual(e57["methods"]["sv"][0]["known_move_id"], 889)
@@ -2782,3 +2782,62 @@ class Phase8jEvoAndMoveGame(unittest.TestCase):
         m135 = json.loads((API / "move" / "135.json").read_text("utf-8"))
         self.assertEqual(m135["games"]["sv"]["pp"], 5)
 
+
+
+class Phase8kAbilityDescAndHeldItems(unittest.TestCase):
+    """Phase 8, lot 8k: official ability descriptions (10 langs, excl. Champions) + 46 missing wild held items + form_held_item."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        cls.q = lambda self, s, *a: cls.db.execute(s, a).fetchall()
+        cls.one = lambda self, s, *a: cls.db.execute(s, a).fetchone()[0]
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.db.close()
+
+    def test_ability_flavor_translations(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability"), 307)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability WHERE id > 307"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor'"), 3070)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT entity_id) FROM translation WHERE entity_type='ability' AND field='flavor'"), 307)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT language_id) FROM translation WHERE entity_type='ability' AND field='flavor'"), 10)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor' AND (game_id IS NOT NULL OR version_id IS NOT NULL)"), 0)
+        # No raw control characters or literal backslash-n escapes
+        self.assertEqual(self.one(r"SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor' AND (text LIKE '%\n%' OR text LIKE '%\f%' OR text LIKE '%\r%' OR instr(text, char(10))>0 OR instr(text, char(12))>0 OR instr(text, char(13))>0)"), 0)
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='ability' AND entity_id='1' AND field='flavor' AND language_id='fr'"),
+                         "Le Pokémon émet une odeur si nauséabonde qu’il peut effrayer sa cible en l’attaquant.")
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='ability' AND entity_id='307' AND field='flavor' AND language_id='fr'"),
+                         "Lorsque Pêchaminus empoisonne un Pokémon grâce à l’une de ses capacités, ce dernier devient également confus.")
+        self.assertEqual(self.one('''SELECT COUNT(*) FROM verification WHERE table_name='translation' AND row_key LIKE '["ability",%,"flavor",%' AND status='single-source' '''), 3070)
+
+    def test_items_and_form_held_item(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 222)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='item' AND field='name'"), 2220)
+        for iid, slug, fr in ((17, "potion", "Potion"), (208, "lucky-egg", "Œuf Chance"), (901, "grassy-seed", "Graine Herbe")):
+            self.assertEqual(self.q("SELECT slug FROM item WHERE id=?", iid), [(slug,)])
+            self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='item' AND entity_id=? AND field='name' AND language_id='fr'", str(iid)), fr)
+            self.assertEqual(self.one("SELECT status FROM verification WHERE table_name='item' AND row_key=?", json.dumps([iid])), "game-data")
+        self.assertEqual(self.one("SELECT COUNT(*) FROM form_held_item"), 5413)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT item_id) FROM form_held_item"), 119)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='form_held_item' AND column_name='rarity_pct' AND status='single-source'"), 5413)
+        self.assertEqual(self.one("SELECT rarity_pct FROM form_held_item WHERE form_id='25' AND version_id='black' AND item_id=132"), 50)
+        self.assertEqual(self.one("SELECT rarity_pct FROM form_held_item WHERE form_id='25' AND version_id='black' AND item_id=213"), 1)
+
+    def test_update_log_and_api(self):
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.5", "1.12.0")])
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.5", "1.12.0"))
+        self.assertEqual(idx["counts"]["abilities"], 307)
+        self.assertEqual(idx["counts"]["items"], 222)
+        self.assertEqual(idx["counts"]["form_held_items"], 5413)
+        ab1 = json.loads((API / "ability" / "1.json").read_text("utf-8"))
+        self.assertEqual(len(ab1["flavor"]), 10)
+        self.assertIn("odeur si nauséabonde", ab1["flavor"]["fr"])
+        it208 = json.loads((API / "item" / "208.json").read_text("utf-8"))
+        self.assertEqual(it208["slug"], "lucky-egg")
+        self.assertEqual(it208["names"]["fr"], "Œuf Chance")
+        f25 = json.loads((API / "form" / "25.json").read_text("utf-8"))
+        self.assertIn("black", f25["held_items"])
+        self.assertEqual(f25["held_items"]["black"], [{"item_id": 132, "rarity_pct": 50}, {"item_id": 213, "rarity_pct": 1}])

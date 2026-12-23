@@ -1044,3 +1044,17 @@ Origine : 4 bugs relevés lors de la bascule Étape 1 (Référentiels & Évoluti
   - Effet exact : `move_game` passe de **8 565 → 8 743** (**+178** lignes sur 23 capacités distinctes ; **912 → 916** capacités distinctes, dont `189` Coud'Boue 16 lignes, `588` Bouclier Royal 6 lignes, `718` Coup Varia-Type 4 lignes, `726` Patati-Patattrape, et `135` E-Coque en `sv` avec `pp = 5`). Seule `920` (Lumière du Néant, Méga-Darkrai en Z-A) reste sans ligne `move_game` (hors périmètre tant que `za` n'a pas de `move_game`).
 - **Tests et publication.** Classe `Phase8jEvoAndMoveGame` ajoutée dans `tests/test_build.py` (assertion de version courante de `Phase8iSilvallyAndJohtoSafari` adaptée) ; `update_log` 59, version `2026.12.23.4`.
 
+
+## 70. Lot 8k : descriptions officielles des talents et objets tenus sauvages (données 2026.12.23.5, schéma 1.12.0 inchangé)
+
+Origine : points 6b et 6c relevés lors de la bascule Étape 1 du Pokédex PWA (périmètre validé : sans les 7 talents `308–314` de Pokémon Champions) ; **aucun changement de schéma**.
+
+- **Descriptions officielles des talents (`scripts/phases/phase8k.py`, `translation` +3 070 lignes).**
+  - Peuplement de `translation` (`entity_type = 'ability'`, `field = 'flavor'`, `game_id = NULL`, `version_id = NULL`, `is_official = 1`) pour les **307** talents (`1–307`) dans les **10 langues** de la base (`ja`, `en`, `fr`, `de`, `it`, `es`, `es-419`, `ko`, `zh-Hans`, `zh-Hant`) depuis PokeAPI `ability_flavor_text.csv`.
+  - Pour chaque couple `(ability_id, language_id)`, sélection du texte officiel du groupe de versions le plus récent hors `champions` (jusqu'à `the-indigo-disk` en `en`/`fr`/`ja` et `scarlet-violet` dans les autres langues), avec nettoyage des sauts de ligne et séquences échappées (`\f`, `\n`, `\r`, espaces multiples → espace simple) sans aucune prose de wiki.
+  - Provenance : `single-source` cité sur PokeAPI (`ability_flavor_text.csv`). Exposé dans l'API statique sur `ability/{id}.json` (clé `flavor`).
+- **Objets tenus sauvages manquants dans `item` et table `form_held_item` (`scripts/phases/phase8k.py`).**
+  - Ajout des **46** objets tenus sauvages absents de `item` (`176 → 222`), avec leurs identifiants externes (`slug` et `game-index` Gen 9, +92 lignes) et leurs **460** noms officiels en 10 langues dans `translation` (`1 760 → 2 220`), tous vérifiés `game-data` par croisement PKHeX (`items_en.json` + `names_moves_items.json`) et PokeAPI (`items.csv` + `item_names.csv`).
+  - Peuplement de `form_held_item` (**0 → 5 413** lignes, 119 objets distincts, 22 versions principales ; les 35 lignes Colosseum/XD hors périmètre `version` sont ignorées) depuis PokeAPI `pokemon_items.csv`, marqué `single-source` et cité sur `pokemon_items.csv` (les dumps `personal_*` et `encounters_*` de PKHeX ne portent pas les objets tenus sauvages).
+  - Exposé dans l'API statique sur `item/{id}.json` / `item/index.json`, sur `form/{id}.json` et `pokemon/{id}.json` (clé `held_items` groupée par `version_id`), et dans `api/v1/index.json` (`counts.form_held_items = 5413`).
+- **Tests et publication.** Classe `Phase8kAbilityDescAndHeldItems` ajoutée dans `tests/test_build.py` (assertion de version courante de `Phase8jEvoAndMoveGame` adaptée) ; `update_log` 60, version `2026.12.23.5`.

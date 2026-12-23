@@ -58,8 +58,16 @@ def main():
     games = [dict(r) for r in q("SELECT * FROM game ORDER BY sort_order")]
     game_order = [g["id"] for g in games]
     versions = collections.defaultdict(list)
+    version_order = []
     for r in q("SELECT * FROM version ORDER BY sort_order"):
         versions[r["game_id"]].append({"id": r["id"], "pokeapi_id": r["pokeapi_id"]})
+        version_order.append(r["id"])
+    held_items = collections.defaultdict(lambda: collections.defaultdict(list))
+    n_held = 0
+    for r in q("SELECT form_id, version_id, item_id, rarity_pct FROM form_held_item ORDER BY form_id, version_id, item_id"):
+        if okv("form_held_item", rk(r["form_id"], r["version_id"], r["item_id"]), "rarity_pct"):
+            held_items[r["form_id"]][r["version_id"]].append({"item_id": r["item_id"], "rarity_pct": r["rarity_pct"]})
+            n_held += 1
     glang = collections.defaultdict(list)
     for r in q("SELECT * FROM game_language"):
         glang[r["game_id"]].append({"language": r["language_id"], "since": r["since_date"], "since_version": r["since_game_version"]})
@@ -129,6 +137,8 @@ def main():
         fn = texts[("form", r["id"])].get("form_name")
         if fn:
             o["form_names"] = fn
+        if held_items.get(r["id"]):
+            o["held_items"] = dict(sorted(held_items[r["id"]].items(), key=lambda kv: version_order.index(kv[0])))
         if fdisc:
             o["discrepancies"] = fdisc
         form_objs[r["id"]] = o
@@ -189,7 +199,9 @@ def main():
             continue
         nm = names[("ability", str(a["id"]))]
         h = {g: sorted(v) for g, v in sorted(holders[a["id"]].items(), key=lambda kv: game_order.index(kv[0]))}
+        af = texts[("ability", str(a["id"]))].get("flavor", {})
         write(f"ability/{a['id']}.json", {"id": a["id"], "slug": a["slug"], "generation": a["generation_id"], "names": nm,
+                                          **({"flavor": af} if af else {}),
                                           "aliases": aliases[("ability", str(a["id"]))], "holders": h})
         alist.append({"id": a["id"], "slug": a["slug"], "names": nm})
     write("ability/index.json", alist)
@@ -1093,7 +1105,7 @@ def main():
         write("map/index.json", {"note": "phase 6, liens seulement ; un fichier par jeu traité", "games": map_index})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
               "translations": db.execute("SELECT COUNT(*) FROM translation").fetchone()[0],
-              "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist),
+              "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist), "form_held_items": n_held,
               "pokedexes": len(dlist), "pokedex_entries": sum(d["count"] for d in dlist),
               "moves": len(mlist), "move_game": db.execute("SELECT COUNT(*) FROM move_game").fetchone()[0],
               "machines": db.execute("SELECT COUNT(*) FROM machine").fetchone()[0],

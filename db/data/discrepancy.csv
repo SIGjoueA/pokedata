@@ -7714,3 +7714,38 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 9500,move_game,"[698,""sv""]",type_pp,"[""fairy"",1]",game-data,"[{""document_id"":4166,""source"":""pokepedia"",""value"":[""fairy"",10]}]",,59,59
 9501,move_game,"[718,""sv""]",power,"[""physical"",120,100]",majority,"[{""document_id"":784,""source"":""pokepedia"",""value"":[""physical"",null,100]}]",,59,59
 9502,move_game,"[726,""sv""]",power,"[""physical"",190,null]",majority,"[{""document_id"":792,""source"":""pokepedia"",""value"":[""physical"",null,null]}]",,59,59
+9503,translation,"[""item"",""106"",""name"",""it"",null,null]",text,"""Osso raro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Osso Raro""}]",,60,60
+9504,translation,"[""item"",""194"",""name"",""it"",null,null]",text,"""Rapidartiglio""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Rapidartigli""}]",,60,60
+9505,translation,"[""item"",""205"",""name"",""it"",null,null]",text,"""Palla fumo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Palla Fumo""}]",,60,60
+9506,translation,"[""item"",""218"",""name"",""it"",null,null]",text,"""Cintura nera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cinturanera""}]",,60,60
+9507,translation,"[""item"",""246"",""name"",""it"",null,null]",text,"""Creta luce""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Creta Luce""}]",,60,60
+9508,translation,"[""item"",""263"",""name"",""it"",null,null]",text,"""Presartiglio""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Presartigli""}]",,60,60
+9509,translation,"[""item"",""29"",""name"",""it"",null,null]",text,"""Revitalizzante max""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Revitalizz. Max""}]",,60,60
+9510,translation,"[""item"",""43"",""name"",""es-419"",null,null]",text,"""Jugo de Baya""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Zumo de Baya""}]",,60,60
+9511,translation,"[""item"",""43"",""name"",""it"",null,null]",text,"""Succo di bacca""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Succodibacca""}]",,60,60
+9512,translation,"[""item"",""44"",""name"",""it"",null,null]",text,"""Cenere magica""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ceneremagica""}]",,60,60
+9513,translation,"[""item"",""621"",""name"",""es-419"",null,null]",text,"""Hongo Aroma""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Seta Aroma""}]",,60,60
+9514,translation,"[""item"",""622"",""name"",""es"",null,null]",text,"""Maxipepita de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Maxipepita""}]",,60,60
+9515,translation,"[""item"",""622"",""name"",""es-419"",null,null]",text,"""Maxipepita de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Maxipepita""}]",,60,60
+9516,translation,"[""item"",""624"",""name"",""es"",null,null]",text,"""Fragmento de Cometa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fragmento Cometa""}]",,60,60
+9517,translation,"[""item"",""624"",""name"",""it"",null,null]",text,"""Pezzo cometa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pezzo Cometa""}]",,60,60
+9518,translation,"[""item"",""72"",""name"",""es-419"",null,null]",text,"""Fragmento Rojo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Parte Roja""}]",,60,60
+9519,translation,"[""item"",""72"",""name"",""it"",null,null]",text,"""Coccio rosso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Coccio Rosso""}]",,60,60
+9520,translation,"[""item"",""73"",""name"",""es-419"",null,null]",text,"""Fragmento Azul""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Parte Azul""}]",,60,60
+9521,translation,"[""item"",""73"",""name"",""it"",null,null]",text,"""Coccio blu""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Coccio Blu""}]",,60,60
+9522,translation,"[""item"",""74"",""name"",""es-419"",null,null]",text,"""Fragmento Amarillo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Parte Amarilla""}]",,60,60
+9523,translation,"[""item"",""74"",""name"",""it"",null,null]",text,"""Coccio giallo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Coccio Giallo""}]",,60,60
+9524,translation,"[""item"",""75"",""name"",""es-419"",null,null]",text,"""Fragmento Verde""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Parte Verde""}]",,60,60
+9525,translation,"[""item"",""75"",""name"",""it"",null,null]",text,"""Coccio verde""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Coccio Verde""}]",,60,60
+9526,translation,"[""item"",""86"",""name"",""es-419"",null,null]",text,"""Minihongo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Miniseta""}]",,60,60
+9527,translation,"[""item"",""87"",""name"",""es-419"",null,null]",text,"""Hongo Grande""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Seta Grande""}]",,60,60
+9528,translation,"[""item"",""87"",""name"",""it"",null,null]",text,"""Grande fungo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Grande Fungo""}]",,60,60
+9529,translation,"[""item"",""89"",""name"",""es-419"",null,null]",text,"""Gran Perla""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Perla Grande""}]",,60,60
+9530,translation,"[""item"",""89"",""name"",""it"",null,null]",text,"""Grande perla""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Grande Perla""}]",,60,60
+9531,translation,"[""item"",""90"",""name"",""es-419"",null,null]",text,"""Polvo Estrella""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Polvo Estelar""}]",,60,60
+9532,translation,"[""item"",""91"",""name"",""es"",null,null]",text,"""Trozo de Estrella""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Trozo Estrella""}]",,60,60
+9533,translation,"[""item"",""91"",""name"",""es-419"",null,null]",text,"""Fragmento Estrella""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Trozo Estrella""}]",,60,60
+9534,translation,"[""item"",""91"",""name"",""it"",null,null]",text,"""Pezzo stella""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pezzo Stella""}]",,60,60
+9535,translation,"[""item"",""92"",""name"",""es"",null,null]",text,"""Pepita de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pepita""}]",,60,60
+9536,translation,"[""item"",""92"",""name"",""es-419"",null,null]",text,"""Pepita de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pepita""}]",,60,60
+9537,translation,"[""item"",""93"",""name"",""it"",null,null]",text,"""Squama cuore""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Squama Cuore""}]",,60,60

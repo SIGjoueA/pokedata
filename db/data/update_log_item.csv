@@ -932,3 +932,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 59,move_game,*,*,verify,,1412,
 59,move_variant_link,*,*,verify,,124,
 59,translation,*,*,verify,,266,
+60,form_held_item,*,*,verify,,5413,
+60,item,*,*,verify,,46,
+60,translation,*,*,verify,,3530,
