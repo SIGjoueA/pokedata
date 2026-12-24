@@ -7902,3 +7902,41 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 9690,availability,"[""666-poke-ball"",""the-teal-mask-violet"",""wild""]",*,"[""wild"",null,1]",manual,"[{""document_id"":8029,""source"":""pokepedia"",""value"":""no wild""}]","wild row (given until 2026.12.24.3) removed (lot 8o): the Poke Ball pattern is not found in Scarlet / Violet, it comes only from HOME transfer (Pokepedia, Bulbapedia, PKHeX legality)",64,64
 9691,availability,"[""666-poke-ball"",""violet"",""evolve""]",*,"[""evolve"",null,1]",manual,"[{""document_id"":8029,""source"":""pokepedia"",""value"":""no evolve""}]","evolve row (given until 2026.12.24.3) removed (lot 8o): the Poke Ball pattern is not found in Scarlet / Violet, it comes only from HOME transfer (Pokepedia, Bulbapedia, PKHeX legality)",64,64
 9692,availability,"[""666-poke-ball"",""violet"",""wild""]",*,"[""wild"",null,1]",manual,"[{""document_id"":8029,""source"":""pokepedia"",""value"":""no wild""}]","wild row (given until 2026.12.24.3) removed (lot 8o): the Poke Ball pattern is not found in Scarlet / Violet, it comes only from HOME transfer (Pokepedia, Bulbapedia, PKHeX legality)",64,64
+9693,move_game,"[100,""lgpe""]",priority,-6,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":-1}]",Table Bulbapedia « Priority » (section Let's Go) : −1 ; modèle Bulbapedia et Poképédia : −6.,65,65
+9694,move_game,"[105,""bdsp""]",power,"[""status"",null,null]",majority,"[{""document_id"":232,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9695,move_game,"[105,""bdsp""]",type_pp,"[""normal"",10]",game-data,"[{""document_id"":232,""source"":""pokepedia"",""value"":[""normal"",5]}]",,65,65
+9696,move_game,"[105,""lgpe""]",power,"[""status"",null,null]",majority,"[{""document_id"":232,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9697,move_game,"[105,""lgpe""]",type_pp,"[""normal"",10]",game-data,"[{""document_id"":232,""source"":""pokepedia"",""value"":[""normal"",5]}]",,65,65
+9698,move_game,"[12,""bdsp""]",power,"[""physical"",null,30]",majority,"[{""document_id"":145,""source"":""pokepedia"",""value"":[""physical"",null,null]}]",,65,65
+9699,move_game,"[12,""lgpe""]",power,"[""physical"",null,30]",majority,"[{""document_id"":145,""source"":""pokepedia"",""value"":[""physical"",null,null]}]",,65,65
+9700,move_game,"[135,""bdsp""]",power,"[""status"",null,null]",majority,"[{""document_id"":259,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9701,move_game,"[135,""lgpe""]",power,"[""status"",null,null]",majority,"[{""document_id"":259,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9702,move_game,"[156,""bdsp""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":280,""source"":""pokepedia"",""value"":[""psychic"",5]}]",,65,65
+9703,move_game,"[156,""lgpe""]",type_pp,"[""psychic"",10]",game-data,"[{""document_id"":280,""source"":""pokepedia"",""value"":[""psychic"",5]}]",,65,65
+9704,move_game,"[18,""lgpe""]",priority,-6,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":-1}]",Table Bulbapedia « Priority » (section Let's Go) : −1 ; modèle Bulbapedia et Poképédia : −6.,65,65
+9705,move_game,"[194,""bdsp""]",power,"[""status"",null,null]",majority,"[{""document_id"":317,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9706,move_game,"[208,""bdsp""]",power,"[""status"",null,null]",majority,"[{""document_id"":331,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9707,move_game,"[208,""bdsp""]",type_pp,"[""normal"",10]",game-data,"[{""document_id"":331,""source"":""pokepedia"",""value"":[""normal"",5]}]",,65,65
+9708,move_game,"[273,""bdsp""]",power,"[""status"",null,null]",majority,"[{""document_id"":393,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9709,move_game,"[284,""bdsp""]",power,"[""special"",150,100]",majority,"[{""document_id"":404,""source"":""pokepedia"",""value"":[""special"",null,100]}]",,65,65
+9710,move_game,"[295,""bdsp""]",power,"[""special"",70,100]",majority,"[{""document_id"":415,""source"":""pokepedia"",""value"":[""special"",95,100]}]",,65,65
+9711,move_game,"[296,""bdsp""]",power,"[""special"",70,100]",majority,"[{""document_id"":4128,""source"":""pokepedia"",""value"":[""special"",95,100]}]",,65,65
+9712,move_game,"[303,""bdsp""]",type_pp,"[""normal"",10]",game-data,"[{""document_id"":421,""source"":""pokepedia"",""value"":[""normal"",5]}]",,65,65
+9713,move_game,"[32,""bdsp""]",power,"[""physical"",null,30]",majority,"[{""document_id"":4102,""source"":""pokepedia"",""value"":[""physical"",null,null]}]",,65,65
+9714,move_game,"[32,""lgpe""]",power,"[""physical"",null,30]",majority,"[{""document_id"":4102,""source"":""pokepedia"",""value"":[""physical"",null,null]}]",,65,65
+9715,move_game,"[323,""bdsp""]",power,"[""special"",150,100]",majority,"[{""document_id"":438,""source"":""pokepedia"",""value"":[""special"",null,100]}]",,65,65
+9716,move_game,"[329,""bdsp""]",power,"[""special"",null,30]",majority,"[{""document_id"":444,""source"":""pokepedia"",""value"":[""special"",null,null]}]",,65,65
+9717,move_game,"[355,""bdsp""]",type_pp,"[""flying"",10]",game-data,"[{""document_id"":470,""source"":""pokepedia"",""value"":[""flying"",5]}]",,65,65
+9718,move_game,"[355,""lgpe""]",type_pp,"[""flying"",10]",game-data,"[{""document_id"":470,""source"":""pokepedia"",""value"":[""flying"",5]}]",,65,65
+9719,move_game,"[397,""bdsp""]",power,"[""status"",null,null]",majority,"[{""document_id"":511,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9720,move_game,"[417,""bdsp""]",power,"[""status"",null,null]",majority,"[{""document_id"":530,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9721,move_game,"[417,""lgpe""]",power,"[""status"",null,null]",majority,"[{""document_id"":530,""source"":""pokepedia"",""value"":[""status"",null,100]}]",,65,65
+9722,move_game,"[46,""lgpe""]",priority,-6,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":-1}]",Table Bulbapedia « Priority » (section Let's Go) : −1 ; modèle Bulbapedia et Poképédia : −6.,65,65
+9723,move_game,"[525,""lgpe""]",priority,-6,majority,"[{""document_id"":114,""source"":""bulbapedia"",""value"":-1}]",Table Bulbapedia « Priority » (section Let's Go) : −1 ; modèle Bulbapedia et Poképédia : −6.,65,65
+9724,move_game,"[584,""bdsp""]",power,"[""special"",40,100]",majority,"[{""document_id"":691,""source"":""pokepedia"",""value"":[""special"",null,100]}]",,65,65
+9725,move_game,"[586,""bdsp""]",power,"[""special"",140,100]",majority,"[{""document_id"":693,""source"":""pokepedia"",""value"":[""special"",null,100]}]",,65,65
+9726,move_game,"[670,""bdsp""]",power,"[""physical"",40,100]",majority,"[{""document_id"":738,""source"":""pokepedia"",""value"":[""physical"",null,100]}]",,65,65
+9727,move_game,"[692,""bdsp""]",power,"[""physical"",90,100]",majority,"[{""document_id"":760,""source"":""pokepedia"",""value"":[""physical"",null,100]}]",,65,65
+9728,move_game,"[74,""bdsp""]",type_pp,"[""normal"",20]",game-data,"[{""document_id"":202,""source"":""pokepedia"",""value"":[""grass"",20]}]",,65,65
+9729,move_game,"[74,""lgpe""]",type_pp,"[""normal"",20]",game-data,"[{""document_id"":202,""source"":""pokepedia"",""value"":[""grass"",20]}]",,65,65
+9730,move_game,"[741,""lgpe""]",power,"[""physical"",null,null]",majority,"[{""document_id"":8617,""source"":""serebii"",""value"":[""physical"",null,100]}]",,65,65

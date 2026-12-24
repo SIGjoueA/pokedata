@@ -1119,3 +1119,15 @@ Origine : diagnostic du 24/12/2026 sur Lépidonille / Pérégrain / Prismillon d
 - **Écarts.** 144 écarts résolus (règle `manual`, ids 9549–9692, ouverts et fermés à l'update 64) consignent les lignes retirées : 114 `breed`, 18 `wild`, 12 `evolve`. Total des écarts 7 759 → 7 903 ; écarts ouverts inchangés (2 117).
 - **Hors périmètre.** Grotte Côtière (`inlet-grotto`) comme lieu de Lépidonille en Écarlate/Violet ; aucun changement de schéma.
 - **Tests et publication.** Classe `Phase8oVivillonSV` ajoutée ; assertions devenues obsolètes adaptées (`Phase8aObtainable`, `Phase8bBreedEvent`, `Phase8dEncountersFix`, `Phase8iSilvallyAndJohtoSafari`, `Phase8mVivillonXY`, `Phase8nMoveGameLegends`) ; `update_log` 64, version `2026.12.24.4`.
+
+## 75. Lot 8p : `move_game` pour Pokémon : Let's Go, Pikachu / Évoli et Diamant Étincelant / Perle Scintillante (données 2026.12.24.5, schéma 1.12.0 inchangé)
+
+Origine : examen des sujets restants du 24/12/2026 (demande « Fait A ») ; **aucun changement de schéma**. Dernier trou connu de `move_game`.
+
+- **`move_game` (`scripts/phases/phase8p.py`, +739 lignes, 9 260 → 9 999 ; 917 capacités distinctes).**
+  - **`lgpe` (+227 lignes)** : reprend Ultra-Soleil / Ultra-Lune, sauf les capacités modifiées dans Let's Go. `71` Vole-Vie (puissance 40, 15 PP), `72` Méga-Sangsue (75, 10 PP), `76` Lance-Soleil (200), `143` Piqué (200) ; priorité −6 pour `18`, `46`, `100`, `525`. Capacités de partenaire `729`–`742` : `729` Pika-Sprint priorité +2, `730`–`742` priorité 0. Type et PP depuis PKHeX `MoveInfo` (rang 1, `gen7b`) ; catégorie, puissance et précision par majorité 2 sur 3 (liste Bulbapedia génération VII, modèle Bulbapedia pour `729`–`741`, Serebii, Poképédia champs « dans LGPÉ ») ; `is_usable = 1`.
+  - **`bdsp` (+512 lignes)** : reprend Épée / Bouclier (`sw`). Type et PP depuis PKHeX `MoveInfo` (`gen8b`) ; catégorie, puissance et précision par majorité 2 sur 3 (liste Bulbapedia génération VIII, Serebii `attackdex-swsh`, Poképédia) ; priorité reprise de `sw`. `is_usable` comme `sw`, sauf 12 capacités inutilisables dans `sw` mais utilisables dans BDSP : `148`, `166`, `237`, `294`, `354`, `391`, `431`, `448`, `449`, `464`, `465`, `672`. Toutes les 512 lignes BDSP ont `is_usable = 1`.
+- **Écarts consignés (+38, 7 903 → 7 941 ; écarts ouverts inchangés, 2 117).** 24 sur `power` (catégorie / puissance / précision), 10 sur `type_pp`, 4 sur `priority` (`18`, `46`, `100`, `525` en `lgpe` : table Bulbapedia « Priority », section Let's Go, −1 ; modèle Bulbapedia et Poképédia −6, valeur retenue). Ids 9693–9730, update 65.
+- **Conservé.** Lot 8o inchangé (`availability` 55 165, `encounter` 68 081).
+- **Hors périmètre.** Capacités et objets propres à Champions ; nouveautés GO en attente ; Caverne de la Crique.
+- **Tests et publication.** Classe `Phase8pMoveGameLgpeBdsp` ajoutée ; assertions de `Phase8jEvoAndMoveGame`, `Phase8nMoveGameLegends` et `Phase8oVivillonSV` adaptées ; `update_log` 65, version `2026.12.24.5`.

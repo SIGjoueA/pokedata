@@ -8596,3 +8596,7 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8611,serebii,https://www.serebii.net/attackdex-sv/bitterblade.shtml,2026-12-24,2026-12-24T16:29:47Z,6655928267070122228da68d5fbdf5218c4a8f9bcdce8ca06d75a7756d8554ed
 8612,serebii,https://www.serebii.net/attackdex-sv/gigatonhammer.shtml,2026-12-24,2026-12-24T16:29:47Z,246e9dc4419b335039cc643a8323685649b3b599e88604e96c10fe1497baad6f
 8613,serebii,https://www.serebii.net/attackdex-sv/nihillight.shtml,2026-12-24,2026-12-24T16:29:47Z,184de84cdb8c039dc5a827fe479b87c41aefdd7f3de93820ffd6294b037c7258
+8614,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/List_of_moves_by_availability_in_Generation_VII,2026-12-24,2026-12-24T19:36:03Z,9678ccd3cd8e96c0c541603783cc2c575ebbcfb8ad52aa95c3afd1b9ad0dada6
+8615,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/List_of_moves_by_availability_in_Generation_VIII,2026-12-24,2026-12-24T19:36:03Z,0d21cf8018241e1e0e27bd2fdcc7c3767baf862665490208fb2b72c89961b669
+8616,serebii,https://www.serebii.net/letsgopikachueevee/updatedattacks.shtml,2026-12-24,2026-12-24T19:36:03Z,83f44727e939c17f640d4d8489a099a0a8babc5cf22182dcd16c92fe4343e274
+8617,serebii,https://www.serebii.net/letsgopikachueevee/attacks.shtml,2026-12-24,2026-12-24T19:36:03Z,38764e4893e990b6bb582791fb4dcb28063b834fef6b54e38a097082f16b261f

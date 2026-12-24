@@ -943,3 +943,4 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 63,move_game,*,*,verify,,2562,
 64,availability,*,*,verify,,6,
 64,encounter,*,*,verify,,26,
+65,move_game,*,*,verify,,2956,

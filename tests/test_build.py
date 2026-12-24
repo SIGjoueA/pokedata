@@ -2754,9 +2754,9 @@ class Phase8jEvoAndMoveGame(unittest.TestCase):
             """, frm, to, g), lvl, (frm, to, g))
 
     def test_move_game_serebii_and_pokepedia(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game"), 9260)  # 8743 at lot 8j, 9260 since lot 8n (+177 la, +340 za)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game"), 9999)  # 8743 at lot 8j, 9260 since lot 8n (+177 la, +340 za), 9999 since lot 8p (+227 lgpe, +512 bdsp)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT move_id) FROM move_game"), 917)  # 916 at lot 8j, 917 since lot 8n (+920)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE move_id=189"), 17)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE move_id=189"), 18)  # 17 since lot 8n, 18 since lot 8p (+bdsp)
         self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE move_id=588"), 7)
         self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE move_id=718"), 4)
         self.assertEqual(self.one("SELECT pp FROM move_game WHERE move_id=135 AND game_id='sv'"), 5)
@@ -2777,7 +2777,7 @@ class Phase8jEvoAndMoveGame(unittest.TestCase):
         self.assertEqual(e155["methods"]["la"][0]["min_level"], 17)
         # API move checks
         m189 = json.loads((API / "move" / "189.json").read_text("utf-8"))
-        self.assertEqual(len(m189["games"]), 17)  # +la in lot 8n
+        self.assertEqual(len(m189["games"]), 18)  # +la in lot 8n, +bdsp in lot 8p
         self.assertIn("sv", m189["games"])
         m135 = json.loads((API / "move" / "135.json").read_text("utf-8"))
         self.assertEqual(m135["games"]["sv"]["pp"], 5)
@@ -2972,9 +2972,9 @@ class Phase8nMoveGameLegends(unittest.TestCase):
     def one(self, sql, *a): return self.db.execute(sql, a).fetchone()[0]
 
     def test_counts_and_scope(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game"), 9260)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game"), 9999)  # 9260 at lot 8n, 9999 since lot 8p (+227 lgpe, +512 bdsp)
         self.assertEqual(self.q("SELECT game_id, COUNT(*) FROM move_game WHERE game_id IN ('la','za','zadlc','lgpe','bdsp') GROUP BY game_id ORDER BY game_id"),
-                         [("la", 177), ("za", 340)])
+                         [("bdsp", 512), ("la", 177), ("lgpe", 227), ("za", 340)])
         self.assertEqual(self.one("SELECT COUNT(DISTINCT move_id) FROM move_game"), 917)
         self.assertEqual(self.q("SELECT m.id FROM move m WHERE m.kind='normal' AND NOT EXISTS (SELECT 1 FROM move_game mg WHERE mg.move_id=m.id)"), [])
         self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE game_id='za' AND pp IS NOT NULL"), 0)
@@ -3016,7 +3016,7 @@ class Phase8nMoveGameLegends(unittest.TestCase):
     def test_api_moves(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
         self.assertIn("2026.12.24.3", [u["data_version"] for u in json.loads((API / "meta" / "changelog.json").read_text("utf-8"))])
-        self.assertEqual(idx["counts"]["move_game"], 9260)
+        self.assertEqual(idx["counts"]["move_game"], 9999)
         m920 = json.loads((API / "move" / "920.json").read_text("utf-8"))["games"]["za"]
         self.assertEqual((m920["type"], m920["damage_class"], m920["power"], m920["pp"], m920["priority"], m920["extra"]["cooldown"]),
                          ("dragon", "special", 200, None, 0, 15))
@@ -3069,11 +3069,11 @@ class Phase8oVivillonSV(unittest.TestCase):
                          [(f, g, 0) for f in ("664-poke-ball", "665-poke-ball") for g in ("sv", "svdisk", "svmask", "za", "zadlc")])
         self.assertEqual(self.q("SELECT game_id, obtainable FROM v_form_game_obtainable WHERE form_id='666-poke-ball' AND game_id IN ('sv','svmask','svdisk') ORDER BY 1"),
                          [("sv", 1), ("svdisk", 1), ("svmask", 1)])
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.24.4", "1.12.0", 64)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.24.5", "1.12.0", 65)])
 
     def test_api_locations(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.24.4")
+        self.assertEqual(idx["data_version"], "2026.12.24.5")
         loc = {sp: json.loads((API / "pokemon" / sp / "locations.json").read_text("utf-8"))["forms"] for sp in ("664", "665", "666")}
         for sp in ("664", "665", "666"):
             # 664-poke-ball / 665-poke-ball have no availability row left: absent from locations.json
@@ -3086,3 +3086,83 @@ class Phase8oVivillonSV(unittest.TestCase):
             self.assertEqual([a["status"] for a in loc["666"]["666-poke-ball"][v]["availability"]], ["transfer"])
             self.assertIn("breed", [a["status"] for a in loc["664"]["664-fancy"][v]["availability"]])
             self.assertGreater(len(loc["666"]["666-garden"][v]["encounters"]), 0)
+
+
+class Phase8pMoveGameLgpeBdsp(unittest.TestCase):
+    """Lot 8p: move_game for Pokemon Let's Go Pikachu/Eevee (lgpe, 227 rows) and Brilliant Diamond/Shining Pearl (bdsp, 512 rows)."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+    def one(self, sql, *a): return self.db.execute(sql, a).fetchone()[0]
+
+    def test_counts_and_scope(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game"), 9999)
+        self.assertEqual(self.q("SELECT game_id, COUNT(*) FROM move_game WHERE game_id IN ('lgpe','bdsp') GROUP BY game_id ORDER BY game_id"),
+                         [("bdsp", 512), ("lgpe", 227)])
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT move_id) FROM move_game"), 917)
+        # lot 8o preserved
+        self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55165)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 68081)
+        # every lgpe move usable
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE game_id='lgpe' AND is_usable<>1"), 0)
+        # no extra JSON for lgpe / bdsp
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE game_id IN ('lgpe','bdsp') AND extra IS NOT NULL"), 0)
+
+    def test_lgpe_modified_moves(self):
+        # 71 Absorb, 72 Mega Drain, 76 Solar Beam, 143 Sky Attack: Let's Go values differ from Ultra Sun/Ultra Moon
+        self.assertEqual(self.q("SELECT move_id, type_id, damage_class, power, accuracy, pp, priority FROM move_game WHERE game_id='lgpe' AND move_id IN (71,72,76,143) ORDER BY move_id"),
+                         [(71, "grass", "special", 40, 100, 15, 0),
+                          (72, "grass", "special", 75, 100, 10, 0),
+                          (76, "grass", "special", 200, 100, 10, 0),
+                          (143, "flying", "physical", 200, 90, 5, 0)])
+        self.assertEqual(self.q("SELECT move_id, power, pp FROM move_game WHERE game_id='usum' AND move_id IN (71,72,76,143) ORDER BY move_id"),
+                         [(71, 20, 25), (72, 40, 15), (76, 120, 10), (143, 140, 5)])
+        # Let's Go priority -6 for 18, 46, 100, 525 (Bulbapedia Priority table says -1: discrepancy recorded)
+        self.assertEqual(self.q("SELECT move_id, priority FROM move_game WHERE game_id='lgpe' AND move_id IN (18,46,100,525) ORDER BY move_id"),
+                         [(18, -6), (46, -6), (100, -6), (525, -6)])
+        self.assertEqual(self.one("SELECT priority FROM move_game WHERE game_id='usum' AND move_id=100"), 0)
+        # partner moves 729-742; 729 Zippy Zap priority +2
+        self.assertEqual(self.q("SELECT move_id, type_id, damage_class, power, accuracy, pp, priority FROM move_game WHERE game_id='lgpe' AND move_id IN (729,732,741,742) ORDER BY move_id"),
+                         [(729, "electric", "physical", 50, 100, 15, 2),
+                          (732, "electric", "special", None, None, 20, 0),
+                          (741, "normal", "physical", None, None, 20, 0),
+                          (742, "steel", "physical", 60, 100, 5, 0)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE game_id='lgpe' AND move_id BETWEEN 729 AND 742"), 14)
+        # otherwise lgpe matches usum
+        self.assertEqual(self.q("""SELECT a.move_id FROM move_game a JOIN move_game b ON b.move_id=a.move_id AND b.game_id='usum'
+            WHERE a.game_id='lgpe' AND (a.type_id IS NOT b.type_id OR a.damage_class IS NOT b.damage_class OR a.power IS NOT b.power
+              OR a.accuracy IS NOT b.accuracy OR a.pp IS NOT b.pp OR a.priority IS NOT b.priority) ORDER BY a.move_id"""),
+                         [(71,), (72,), (76,), (100,), (143,)])
+
+    def test_bdsp_usability(self):
+        # bdsp copies sw, except 12 moves unusable in sw that are usable in bdsp
+        self.assertEqual(self.q("""SELECT a.move_id FROM move_game a JOIN move_game b ON b.move_id=a.move_id AND b.game_id='sw'
+            WHERE a.game_id='bdsp' AND b.is_usable=0 ORDER BY a.move_id"""),
+                         [(148,), (166,), (237,), (294,), (354,), (391,), (431,), (448,), (449,), (464,), (465,), (672,)])
+        self.assertEqual(self.one("""SELECT COUNT(*) FROM move_game a JOIN move_game b ON b.move_id=a.move_id AND b.game_id='sw'
+            WHERE a.game_id='bdsp' AND a.is_usable IS NOT b.is_usable"""), 12)
+        self.assertEqual(self.q("""SELECT a.move_id FROM move_game a JOIN move_game b ON b.move_id=a.move_id AND b.game_id='sw'
+            WHERE a.game_id='bdsp' AND (a.type_id IS NOT b.type_id OR a.damage_class IS NOT b.damage_class OR a.power IS NOT b.power
+              OR a.accuracy IS NOT b.accuracy OR a.pp IS NOT b.pp OR a.priority IS NOT b.priority)"""), [])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE game_id='bdsp' AND is_usable<>1"), 0)
+
+    def test_verifications_and_discrepancies(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 38)
+        self.assertEqual(self.q("SELECT column_name, COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 GROUP BY column_name ORDER BY column_name"),
+                         [("power", 24), ("priority", 4), ("type_pp", 10)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7941)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 2117)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='move_game' AND update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 2956)
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.24.5", "1.12.0", 65)])
+
+    def test_api_moves(self):
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["data_version"], "2026.12.24.5")
+        self.assertEqual(idx["counts"]["move_game"], 9999)
+        m71 = json.loads((API / "move" / "71.json").read_text("utf-8"))["games"]
+        self.assertEqual((m71["lgpe"]["power"], m71["lgpe"]["pp"], m71["usum"]["power"]), (40, 15, 20))
+        m100 = json.loads((API / "move" / "100.json").read_text("utf-8"))["games"]["lgpe"]
+        self.assertEqual(m100["priority"], -6)
+        m148 = json.loads((API / "move" / "148.json").read_text("utf-8"))["games"]
+        self.assertEqual((m148["bdsp"]["usable"], m148["sw"]["usable"]), (True, False))
