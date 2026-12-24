@@ -918,3 +918,31 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 917,ability,[9],*,59,"""Static""",1
 918,ability,[9],*,60,"""Static""",1
 919,ability,[9],*,61,"""Static""",1
+782029,ability,[308],*,60,"""Piercing Drill""",1
+782030,ability,[308],*,8074,"""Piercing Drill""",1
+782031,ability,[308],*,8075,"""Piercing Drill""",1
+782032,ability,[308],*,8076,"""Piercing Drill""",1
+782033,ability,[309],*,60,"""Dragonize""",1
+782034,ability,[309],*,8077,"""Dragonize""",1
+782035,ability,[309],*,8078,"""Dragonize""",1
+782036,ability,[309],*,8079,"""Dragonize""",1
+782037,ability,[310],*,60,"""Mega Sol""",1
+782038,ability,[310],*,8080,"""Mega Sol""",1
+782039,ability,[310],*,8081,"""Mega Sol""",1
+782040,ability,[310],*,8082,"""Mega Sol""",1
+782041,ability,[311],*,60,"""Spicy Spray""",1
+782042,ability,[311],*,8083,"""Spicy Spray""",1
+782043,ability,[311],*,8084,"""Spicy Spray""",1
+782044,ability,[311],*,8085,"""Spicy Spray""",1
+782045,ability,[312],*,60,"""Eelevate""",1
+782046,ability,[312],*,8086,"""Eelevate""",1
+782047,ability,[312],*,8087,"""Eelevate""",1
+782048,ability,[312],*,8088,"""Eelevate""",1
+782049,ability,[313],*,60,"""Fire Mane""",1
+782050,ability,[313],*,8089,"""Fire Mane""",1
+782051,ability,[313],*,8090,"""Fire Mane""",1
+782052,ability,[313],*,8091,"""Fire Mane""",1
+782053,ability,[314],*,60,"""Aura Guard""",1
+782054,ability,[314],*,8092,"""Aura Guard""",1
+782055,ability,[314],*,8093,"""Aura Guard""",1
+782056,ability,[314],*,8094,"""Aura Guard""",1

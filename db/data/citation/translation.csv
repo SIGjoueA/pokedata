@@ -130790,3 +130790,252 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 782026,translation,"[""item"",""94"",""name"",""zh-Hans"",null,null]",text,76,"""甜甜蜜""",1
 782027,translation,"[""item"",""94"",""name"",""zh-Hant"",null,null]",text,73,"""甜甜蜜""",1
 782028,translation,"[""item"",""94"",""name"",""zh-Hant"",null,null]",text,76,"""甜甜蜜""",1
+782078,translation,"[""ability"",""308"",""flavor"",""en"",null,null]",text,8072,"""When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered.""",1
+782079,translation,"[""ability"",""308"",""flavor"",""en"",null,null]",text,8074,"""When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered.""",1
+782080,translation,"[""ability"",""308"",""flavor"",""en"",null,null]",text,8076,"""When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered.""",1
+782081,translation,"[""ability"",""308"",""flavor"",""fr"",null,null]",text,8075,"""Quand le Pokémon utilise une capacité à contact, il ignore les effets de protection des adversaires et inflige 1/4 des dégâts que la capacité aurait normalement infligés. Les autres effets des adversaires se déclenchent toujours.""",1
+782082,translation,"[""ability"",""308"",""flavor"",""ja"",null,null]",text,8072,"""接触技を使う時 相手の守りの効果を無視して 本来の1/4のダメージを与える。 相手の守りの効果以外は発動される。""",1
+782083,translation,"[""ability"",""308"",""name"",""de"",null,null]",text,60,"""Stichbohrer""",1
+782084,translation,"[""ability"",""308"",""name"",""de"",null,null]",text,8074,"""Stichbohrer""",1
+782085,translation,"[""ability"",""308"",""name"",""de"",null,null]",text,8075,"""Stichbohrer""",1
+782086,translation,"[""ability"",""308"",""name"",""en"",null,null]",text,60,"""Piercing Drill""",1
+782087,translation,"[""ability"",""308"",""name"",""en"",null,null]",text,8074,"""Piercing Drill""",1
+782088,translation,"[""ability"",""308"",""name"",""en"",null,null]",text,8075,"""Piercing Drill""",1
+782089,translation,"[""ability"",""308"",""name"",""en"",null,null]",text,8076,"""Piercing Drill""",1
+782090,translation,"[""ability"",""308"",""name"",""es"",null,null]",text,60,"""Turbotaladro""",1
+782091,translation,"[""ability"",""308"",""name"",""es"",null,null]",text,8074,"""Turbotaladro""",1
+782092,translation,"[""ability"",""308"",""name"",""es"",null,null]",text,8075,"""Turbotaladro""",1
+782093,translation,"[""ability"",""308"",""name"",""es-419"",null,null]",text,60,"""Turbotaladro""",1
+782094,translation,"[""ability"",""308"",""name"",""es-419"",null,null]",text,8074,"""Turbotaladro""",1
+782095,translation,"[""ability"",""308"",""name"",""es-419"",null,null]",text,8075,"""Turbotaladro""",1
+782096,translation,"[""ability"",""308"",""name"",""fr"",null,null]",text,60,"""Transperceuse""",1
+782097,translation,"[""ability"",""308"",""name"",""fr"",null,null]",text,8074,"""Transperceuse""",1
+782098,translation,"[""ability"",""308"",""name"",""fr"",null,null]",text,8075,"""Transperceuse""",1
+782099,translation,"[""ability"",""308"",""name"",""it"",null,null]",text,60,"""Punta Perforante""",1
+782100,translation,"[""ability"",""308"",""name"",""it"",null,null]",text,8074,"""Punta Perforante""",1
+782101,translation,"[""ability"",""308"",""name"",""it"",null,null]",text,8075,"""Punta Perforante""",1
+782102,translation,"[""ability"",""308"",""name"",""ja"",null,null]",text,60,"""かんつうドリル""",1
+782103,translation,"[""ability"",""308"",""name"",""ja"",null,null]",text,8074,"""かんつうドリル""",1
+782104,translation,"[""ability"",""308"",""name"",""ja"",null,null]",text,8075,"""かんつうドリル""",1
+782105,translation,"[""ability"",""308"",""name"",""ko"",null,null]",text,60,"""관통드릴""",1
+782106,translation,"[""ability"",""308"",""name"",""ko"",null,null]",text,8074,"""관통드릴""",1
+782107,translation,"[""ability"",""308"",""name"",""ko"",null,null]",text,8075,"""관통드릴""",1
+782108,translation,"[""ability"",""308"",""name"",""zh-Hans"",null,null]",text,60,"""贯穿钻""",1
+782109,translation,"[""ability"",""308"",""name"",""zh-Hans"",null,null]",text,8074,"""贯穿钻""",1
+782110,translation,"[""ability"",""308"",""name"",""zh-Hans"",null,null]",text,8075,"""贯穿钻""",1
+782111,translation,"[""ability"",""308"",""name"",""zh-Hant"",null,null]",text,60,"""貫穿鑽""",1
+782112,translation,"[""ability"",""308"",""name"",""zh-Hant"",null,null]",text,8074,"""貫穿鑽""",1
+782113,translation,"[""ability"",""308"",""name"",""zh-Hant"",null,null]",text,8075,"""貫穿鑽""",1
+782114,translation,"[""ability"",""309"",""flavor"",""en"",null,null]",text,8072,"""The Pokémon's Normal-type moves become Dragon-type moves and their power is boosted by 20%.""",1
+782115,translation,"[""ability"",""309"",""flavor"",""en"",null,null]",text,8077,"""The Pokémon's Normal-type moves become Dragon-type moves and their power is boosted by 20%.""",1
+782116,translation,"[""ability"",""309"",""flavor"",""en"",null,null]",text,8079,"""The Pokémon's Normal-type moves become Dragon-type moves and their power is boosted by 20%.""",1
+782117,translation,"[""ability"",""309"",""flavor"",""fr"",null,null]",text,8078,"""Les capacités de type Normal du Pokémon prennent le type Dragon et leur puissance est multipliée par 1,2.""",1
+782118,translation,"[""ability"",""309"",""flavor"",""ja"",null,null]",text,8072,"""ノーマルタイプの技がドラゴンタイプになり 威力が1.2倍になる。""",1
+782119,translation,"[""ability"",""309"",""name"",""de"",null,null]",text,60,"""Drachenschicht""",1
+782120,translation,"[""ability"",""309"",""name"",""de"",null,null]",text,8077,"""Drachenschicht""",1
+782121,translation,"[""ability"",""309"",""name"",""de"",null,null]",text,8078,"""Drachenschicht""",1
+782122,translation,"[""ability"",""309"",""name"",""en"",null,null]",text,60,"""Dragonize""",1
+782123,translation,"[""ability"",""309"",""name"",""en"",null,null]",text,8077,"""Dragonize""",1
+782124,translation,"[""ability"",""309"",""name"",""en"",null,null]",text,8078,"""Dragonize""",1
+782125,translation,"[""ability"",""309"",""name"",""en"",null,null]",text,8079,"""Dragonize""",1
+782126,translation,"[""ability"",""309"",""name"",""es"",null,null]",text,60,"""Piel Dragontina""",1
+782127,translation,"[""ability"",""309"",""name"",""es"",null,null]",text,8077,"""Piel Dragontina""",1
+782128,translation,"[""ability"",""309"",""name"",""es"",null,null]",text,8078,"""Piel Dragontina""",1
+782129,translation,"[""ability"",""309"",""name"",""es-419"",null,null]",text,60,"""Piel Dracónica""",1
+782130,translation,"[""ability"",""309"",""name"",""es-419"",null,null]",text,8077,"""Piel Dracónica""",1
+782131,translation,"[""ability"",""309"",""name"",""es-419"",null,null]",text,8078,"""Piel Dracónica""",1
+782132,translation,"[""ability"",""309"",""name"",""fr"",null,null]",text,60,"""Peau Draconique""",1
+782133,translation,"[""ability"",""309"",""name"",""fr"",null,null]",text,8077,"""Peau Draconique""",1
+782134,translation,"[""ability"",""309"",""name"",""fr"",null,null]",text,8078,"""Peau Draconique""",1
+782135,translation,"[""ability"",""309"",""name"",""it"",null,null]",text,60,"""Pelledrago""",1
+782136,translation,"[""ability"",""309"",""name"",""it"",null,null]",text,8077,"""Pelledrago""",1
+782137,translation,"[""ability"",""309"",""name"",""it"",null,null]",text,8078,"""Pelledrago""",1
+782138,translation,"[""ability"",""309"",""name"",""ja"",null,null]",text,60,"""ドラゴンスキン""",1
+782139,translation,"[""ability"",""309"",""name"",""ja"",null,null]",text,8077,"""ドラゴンスキン""",1
+782140,translation,"[""ability"",""309"",""name"",""ja"",null,null]",text,8078,"""ドラゴンスキン""",1
+782141,translation,"[""ability"",""309"",""name"",""ko"",null,null]",text,60,"""드래곤스킨""",1
+782142,translation,"[""ability"",""309"",""name"",""ko"",null,null]",text,8077,"""드래곤스킨""",1
+782143,translation,"[""ability"",""309"",""name"",""ko"",null,null]",text,8078,"""드래곤스킨""",1
+782144,translation,"[""ability"",""309"",""name"",""zh-Hans"",null,null]",text,60,"""龙皮肤""",1
+782145,translation,"[""ability"",""309"",""name"",""zh-Hans"",null,null]",text,8077,"""龙皮肤""",1
+782146,translation,"[""ability"",""309"",""name"",""zh-Hans"",null,null]",text,8078,"""龙皮肤""",1
+782147,translation,"[""ability"",""309"",""name"",""zh-Hant"",null,null]",text,60,"""龍皮膚""",1
+782148,translation,"[""ability"",""309"",""name"",""zh-Hant"",null,null]",text,8077,"""龍皮膚""",1
+782149,translation,"[""ability"",""309"",""name"",""zh-Hant"",null,null]",text,8078,"""龍皮膚""",1
+782150,translation,"[""ability"",""310"",""flavor"",""en"",null,null]",text,8072,"""Even when the sunlight has not turned harsh, the Pokémon can use its moves as if the weather were harsh sunlight.""",1
+782151,translation,"[""ability"",""310"",""flavor"",""en"",null,null]",text,8080,"""Even when the sunlight has not turned harsh, the Pokémon can use its moves as if the weather were harsh sunlight.""",1
+782152,translation,"[""ability"",""310"",""flavor"",""en"",null,null]",text,8082,"""Even when the sunlight has not turned harsh, the Pokémon can use its moves as if the weather were harsh sunlight.""",1
+782153,translation,"[""ability"",""310"",""flavor"",""fr"",null,null]",text,8081,"""Le Pokémon peut utiliser ses capacités comme si le soleil brillait, même si ce n'est pas le cas.""",1
+782154,translation,"[""ability"",""310"",""flavor"",""ja"",null,null]",text,8072,"""天気が にほんばれ状態でなくても にほんばれ状態として 技を使うことができる。""",1
+782155,translation,"[""ability"",""310"",""name"",""de"",null,null]",text,60,"""Mega-Solarladung""",1
+782156,translation,"[""ability"",""310"",""name"",""de"",null,null]",text,8080,"""Mega-Solarladung""",1
+782157,translation,"[""ability"",""310"",""name"",""de"",null,null]",text,8081,"""Mega-Solarladung""",1
+782158,translation,"[""ability"",""310"",""name"",""en"",null,null]",text,60,"""Mega Sol""",1
+782159,translation,"[""ability"",""310"",""name"",""en"",null,null]",text,8080,"""Mega Sol""",1
+782160,translation,"[""ability"",""310"",""name"",""en"",null,null]",text,8081,"""Mega Sol""",1
+782161,translation,"[""ability"",""310"",""name"",""en"",null,null]",text,8082,"""Mega Sol""",1
+782162,translation,"[""ability"",""310"",""name"",""es"",null,null]",text,60,"""Megasolar""",1
+782163,translation,"[""ability"",""310"",""name"",""es"",null,null]",text,8080,"""Megasolar""",1
+782164,translation,"[""ability"",""310"",""name"",""es"",null,null]",text,8081,"""Megasolar""",1
+782165,translation,"[""ability"",""310"",""name"",""es-419"",null,null]",text,60,"""Megasolar""",1
+782166,translation,"[""ability"",""310"",""name"",""es-419"",null,null]",text,8080,"""Megasolar""",1
+782167,translation,"[""ability"",""310"",""name"",""es-419"",null,null]",text,8081,"""Megasolar""",1
+782168,translation,"[""ability"",""310"",""name"",""fr"",null,null]",text,60,"""Méga-Soleil""",1
+782169,translation,"[""ability"",""310"",""name"",""fr"",null,null]",text,8080,"""Méga-Soleil""",1
+782170,translation,"[""ability"",""310"",""name"",""fr"",null,null]",text,8081,"""Méga-Soleil""",1
+782171,translation,"[""ability"",""310"",""name"",""it"",null,null]",text,60,"""Megasolar""",1
+782172,translation,"[""ability"",""310"",""name"",""it"",null,null]",text,8080,"""Megasolar""",1
+782173,translation,"[""ability"",""310"",""name"",""it"",null,null]",text,8081,"""Megasolar""",1
+782174,translation,"[""ability"",""310"",""name"",""ja"",null,null]",text,60,"""メガソーラー""",1
+782175,translation,"[""ability"",""310"",""name"",""ja"",null,null]",text,8080,"""メガソーラー""",1
+782176,translation,"[""ability"",""310"",""name"",""ja"",null,null]",text,8081,"""メガソーラー""",1
+782177,translation,"[""ability"",""310"",""name"",""ko"",null,null]",text,60,"""메가솔라""",1
+782178,translation,"[""ability"",""310"",""name"",""ko"",null,null]",text,8080,"""메가솔라""",1
+782179,translation,"[""ability"",""310"",""name"",""ko"",null,null]",text,8081,"""메가솔라""",1
+782180,translation,"[""ability"",""310"",""name"",""zh-Hans"",null,null]",text,60,"""超级日光""",1
+782181,translation,"[""ability"",""310"",""name"",""zh-Hans"",null,null]",text,8080,"""超级日光""",1
+782182,translation,"[""ability"",""310"",""name"",""zh-Hans"",null,null]",text,8081,"""超级日光""",1
+782183,translation,"[""ability"",""310"",""name"",""zh-Hant"",null,null]",text,60,"""超級日光""",1
+782184,translation,"[""ability"",""310"",""name"",""zh-Hant"",null,null]",text,8080,"""超級日光""",1
+782185,translation,"[""ability"",""310"",""name"",""zh-Hant"",null,null]",text,8081,"""超級日光""",1
+782186,translation,"[""ability"",""311"",""flavor"",""en"",null,null]",text,8072,"""When the Pokémon takes damage from a move, it burns the attacker.""",1
+782187,translation,"[""ability"",""311"",""flavor"",""en"",null,null]",text,8083,"""When the Pokémon takes damage from a move, it burns the attacker.""",1
+782188,translation,"[""ability"",""311"",""flavor"",""en"",null,null]",text,8085,"""When the Pokémon takes damage from a move, it burns the attacker.""",1
+782189,translation,"[""ability"",""311"",""flavor"",""fr"",null,null]",text,8084,"""Quand le Pokémon subit des dégâts d’une capacité, il brûle l'adversaire.""",1
+782190,translation,"[""ability"",""311"",""flavor"",""ja"",null,null]",text,8072,"""技のダメージを受けると 相手をやけど状態にする。""",1
+782191,translation,"[""ability"",""311"",""name"",""de"",null,null]",text,60,"""Chilispritzer""",1
+782192,translation,"[""ability"",""311"",""name"",""de"",null,null]",text,8083,"""Chilispritzer""",1
+782193,translation,"[""ability"",""311"",""name"",""de"",null,null]",text,8084,"""Chilispritzer""",1
+782194,translation,"[""ability"",""311"",""name"",""en"",null,null]",text,60,"""Spicy Spray""",1
+782195,translation,"[""ability"",""311"",""name"",""en"",null,null]",text,8083,"""Spicy Spray""",1
+782196,translation,"[""ability"",""311"",""name"",""en"",null,null]",text,8084,"""Spicy Spray""",1
+782197,translation,"[""ability"",""311"",""name"",""en"",null,null]",text,8085,"""Spicy Spray""",1
+782198,translation,"[""ability"",""311"",""name"",""es"",null,null]",text,60,"""Salpicante""",1
+782199,translation,"[""ability"",""311"",""name"",""es"",null,null]",text,8083,"""Salpicante""",1
+782200,translation,"[""ability"",""311"",""name"",""es"",null,null]",text,8084,"""Salpicante""",1
+782201,translation,"[""ability"",""311"",""name"",""es-419"",null,null]",text,60,"""Salpicante""",1
+782202,translation,"[""ability"",""311"",""name"",""es-419"",null,null]",text,8083,"""Salpicante""",1
+782203,translation,"[""ability"",""311"",""name"",""es-419"",null,null]",text,8084,"""Salpicante""",1
+782204,translation,"[""ability"",""311"",""name"",""fr"",null,null]",text,60,"""Habanéruption""",1
+782205,translation,"[""ability"",""311"",""name"",""fr"",null,null]",text,8083,"""Habanéruption""",1
+782206,translation,"[""ability"",""311"",""name"",""fr"",null,null]",text,8084,"""Habanéruption""",1
+782207,translation,"[""ability"",""311"",""name"",""it"",null,null]",text,60,"""Spargipiccante""",1
+782208,translation,"[""ability"",""311"",""name"",""it"",null,null]",text,8083,"""Spargipiccante""",1
+782209,translation,"[""ability"",""311"",""name"",""it"",null,null]",text,8084,"""Spargipiccante""",1
+782210,translation,"[""ability"",""311"",""name"",""ja"",null,null]",text,60,"""とびだすハバネロ""",1
+782211,translation,"[""ability"",""311"",""name"",""ja"",null,null]",text,8083,"""とびだすハバネロ""",1
+782212,translation,"[""ability"",""311"",""name"",""ja"",null,null]",text,8084,"""とびだすハバネロ""",1
+782213,translation,"[""ability"",""311"",""name"",""ko"",null,null]",text,60,"""하바네로분출""",1
+782214,translation,"[""ability"",""311"",""name"",""ko"",null,null]",text,8083,"""하바네로분출""",1
+782215,translation,"[""ability"",""311"",""name"",""ko"",null,null]",text,8084,"""하바네로분출""",1
+782216,translation,"[""ability"",""311"",""name"",""zh-Hans"",null,null]",text,60,"""辣椒喷发""",1
+782217,translation,"[""ability"",""311"",""name"",""zh-Hans"",null,null]",text,8083,"""辣椒喷发""",1
+782218,translation,"[""ability"",""311"",""name"",""zh-Hans"",null,null]",text,8084,"""辣椒喷发""",1
+782219,translation,"[""ability"",""311"",""name"",""zh-Hant"",null,null]",text,60,"""辣椒噴發""",1
+782220,translation,"[""ability"",""311"",""name"",""zh-Hant"",null,null]",text,8083,"""辣椒噴發""",1
+782221,translation,"[""ability"",""311"",""name"",""zh-Hant"",null,null]",text,8084,"""辣椒噴發""",1
+782222,translation,"[""ability"",""312"",""flavor"",""en"",null,null]",text,8072,"""The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.""",1
+782223,translation,"[""ability"",""312"",""flavor"",""en"",null,null]",text,8086,"""The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.""",1
+782224,translation,"[""ability"",""312"",""flavor"",""en"",null,null]",text,8088,"""The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.""",1
+782225,translation,"[""ability"",""312"",""flavor"",""fr"",null,null]",text,8087,"""Le Pokémon flotte au-dessus du sol, ce qui l'immunise contre les capacités de type Sol, ainsi que les effets de Picots, Pics Toxik et Toile Gluante. Quand il met un adversaire K.O. avec une attaque, sa stat la plus élevée augmente de 1 cran.""",1
+782226,translation,"[""ability"",""312"",""name"",""de"",null,null]",text,60,"""Emporwindung""",1
+782227,translation,"[""ability"",""312"",""name"",""de"",null,null]",text,8086,"""Emporwindung""",1
+782228,translation,"[""ability"",""312"",""name"",""de"",null,null]",text,8087,"""Emporwindung""",1
+782229,translation,"[""ability"",""312"",""name"",""en"",null,null]",text,60,"""Eelevate""",1
+782230,translation,"[""ability"",""312"",""name"",""en"",null,null]",text,8086,"""Eelevate""",1
+782231,translation,"[""ability"",""312"",""name"",""en"",null,null]",text,8087,"""Eelevate""",1
+782232,translation,"[""ability"",""312"",""name"",""en"",null,null]",text,8088,"""Eelevate""",1
+782233,translation,"[""ability"",""312"",""name"",""es"",null,null]",text,60,"""Impulso Anguila""",1
+782234,translation,"[""ability"",""312"",""name"",""es"",null,null]",text,8086,"""Impulso Anguila""",1
+782235,translation,"[""ability"",""312"",""name"",""es"",null,null]",text,8087,"""Impulso Anguila""",1
+782236,translation,"[""ability"",""312"",""name"",""es-419"",null,null]",text,60,"""Impulso Anguila""",1
+782237,translation,"[""ability"",""312"",""name"",""es-419"",null,null]",text,8086,"""Impulso Anguila""",1
+782238,translation,"[""ability"",""312"",""name"",""es-419"",null,null]",text,8087,"""Impulso Anguila""",1
+782239,translation,"[""ability"",""312"",""name"",""fr"",null,null]",text,60,"""Lévitaboost""",1
+782240,translation,"[""ability"",""312"",""name"",""fr"",null,null]",text,8086,"""Lévitaboost""",1
+782241,translation,"[""ability"",""312"",""name"",""fr"",null,null]",text,8087,"""Lévitaboost""",1
+782242,translation,"[""ability"",""312"",""name"",""it"",null,null]",text,60,"""Rapidascesa""",1
+782243,translation,"[""ability"",""312"",""name"",""it"",null,null]",text,8086,"""Rapidascesa""",1
+782244,translation,"[""ability"",""312"",""name"",""it"",null,null]",text,8087,"""Rapidascesa""",1
+782245,translation,"[""ability"",""312"",""name"",""ja"",null,null]",text,60,"""うなぎのぼり""",1
+782246,translation,"[""ability"",""312"",""name"",""ja"",null,null]",text,8086,"""うなぎのぼり""",1
+782247,translation,"[""ability"",""312"",""name"",""ja"",null,null]",text,8087,"""うなぎのぼり""",1
+782248,translation,"[""ability"",""312"",""name"",""ko"",null,null]",text,60,"""천정부지""",1
+782249,translation,"[""ability"",""312"",""name"",""ko"",null,null]",text,8086,"""천정부지""",1
+782250,translation,"[""ability"",""312"",""name"",""ko"",null,null]",text,8087,"""천정부지""",1
+782251,translation,"[""ability"",""312"",""name"",""zh-Hans"",null,null]",text,60,"""鳗鳗高升""",1
+782252,translation,"[""ability"",""312"",""name"",""zh-Hans"",null,null]",text,8086,"""鳗鳗高升""",1
+782253,translation,"[""ability"",""312"",""name"",""zh-Hans"",null,null]",text,8087,"""鳗鳗高升""",1
+782254,translation,"[""ability"",""312"",""name"",""zh-Hant"",null,null]",text,60,"""鰻鰻高升""",1
+782255,translation,"[""ability"",""312"",""name"",""zh-Hant"",null,null]",text,8086,"""鰻鰻高升""",1
+782256,translation,"[""ability"",""312"",""name"",""zh-Hant"",null,null]",text,8087,"""鰻鰻高升""",1
+782257,translation,"[""ability"",""313"",""flavor"",""en"",null,null]",text,8072,"""Boosts the power of the Pokémon's Fire-type moves by 50%.""",1
+782258,translation,"[""ability"",""313"",""flavor"",""en"",null,null]",text,8089,"""Boosts the power of the Pokémon’s Fire-type moves by 50%.""",1
+782259,translation,"[""ability"",""313"",""flavor"",""en"",null,null]",text,8091,"""Boosts the power of the Pokémon's Fire-type moves by 50%.""",1
+782260,translation,"[""ability"",""313"",""flavor"",""fr"",null,null]",text,8090,"""La puissance des capacités de type Feu du Pokémon est multipliée par 1,5.""",1
+782261,translation,"[""ability"",""313"",""name"",""de"",null,null]",text,60,"""Flammenmähne""",1
+782262,translation,"[""ability"",""313"",""name"",""de"",null,null]",text,8089,"""Flammenmähne""",1
+782263,translation,"[""ability"",""313"",""name"",""de"",null,null]",text,8090,"""Flammenmähne""",1
+782264,translation,"[""ability"",""313"",""name"",""en"",null,null]",text,60,"""Fire Mane""",1
+782265,translation,"[""ability"",""313"",""name"",""en"",null,null]",text,8089,"""Fire Mane""",1
+782266,translation,"[""ability"",""313"",""name"",""en"",null,null]",text,8090,"""Fire Mane""",1
+782267,translation,"[""ability"",""313"",""name"",""en"",null,null]",text,8091,"""Fire Mane""",1
+782268,translation,"[""ability"",""313"",""name"",""es"",null,null]",text,60,"""Crin de Fuego""",1
+782269,translation,"[""ability"",""313"",""name"",""es"",null,null]",text,8089,"""Crin de Fuego""",1
+782270,translation,"[""ability"",""313"",""name"",""es"",null,null]",text,8090,"""Crin de Fuego""",1
+782271,translation,"[""ability"",""313"",""name"",""es-419"",null,null]",text,60,"""Melena de Fuego""",1
+782272,translation,"[""ability"",""313"",""name"",""es-419"",null,null]",text,8089,"""Melena de Fuego""",1
+782273,translation,"[""ability"",""313"",""name"",""es-419"",null,null]",text,8090,"""Melena de Fuego""",1
+782274,translation,"[""ability"",""313"",""name"",""fr"",null,null]",text,60,"""Crinière de Feu""",1
+782275,translation,"[""ability"",""313"",""name"",""fr"",null,null]",text,8089,"""Crinière de Feu""",1
+782276,translation,"[""ability"",""313"",""name"",""fr"",null,null]",text,8090,"""Crinière de Feu""",1
+782277,translation,"[""ability"",""313"",""name"",""it"",null,null]",text,60,"""Pirocriniera""",1
+782278,translation,"[""ability"",""313"",""name"",""it"",null,null]",text,8089,"""Pirocriniera""",1
+782279,translation,"[""ability"",""313"",""name"",""it"",null,null]",text,8090,"""Pirocriniera""",1
+782280,translation,"[""ability"",""313"",""name"",""ja"",null,null]",text,60,"""ほのおのたてがみ""",1
+782281,translation,"[""ability"",""313"",""name"",""ja"",null,null]",text,8089,"""ほのおのたてがみ""",1
+782282,translation,"[""ability"",""313"",""name"",""ja"",null,null]",text,8090,"""ほのおのたてがみ""",1
+782283,translation,"[""ability"",""313"",""name"",""ko"",null,null]",text,60,"""불꽃의갈기""",1
+782284,translation,"[""ability"",""313"",""name"",""ko"",null,null]",text,8089,"""불꽃의갈기""",1
+782285,translation,"[""ability"",""313"",""name"",""ko"",null,null]",text,8090,"""메가솔라""",0
+782286,translation,"[""ability"",""313"",""name"",""zh-Hans"",null,null]",text,60,"""火焰鬃毛""",1
+782287,translation,"[""ability"",""313"",""name"",""zh-Hans"",null,null]",text,8089,"""火焰鬃毛""",1
+782288,translation,"[""ability"",""313"",""name"",""zh-Hans"",null,null]",text,8090,"""火焰鬃毛""",1
+782289,translation,"[""ability"",""313"",""name"",""zh-Hant"",null,null]",text,60,"""火焰鬃毛""",1
+782290,translation,"[""ability"",""313"",""name"",""zh-Hant"",null,null]",text,8089,"""火焰鬃毛""",1
+782291,translation,"[""ability"",""313"",""name"",""zh-Hant"",null,null]",text,8090,"""火焰鬃毛""",1
+782292,translation,"[""ability"",""314"",""flavor"",""en"",null,null]",text,8072,"""A Pokémon with Aura Guard takes half damage from moves that make contact. Moves affected by Long Reach which make contact will deal regular damage.""",1
+782293,translation,"[""ability"",""314"",""flavor"",""en"",null,null]",text,8092,"""A Pokémon with Aura Guard takes half damage from moves that make contact. Moves affected by Long Reach which make contact will deal regular damage.""",1
+782294,translation,"[""ability"",""314"",""flavor"",""en"",null,null]",text,8094,"""Reduces the amount of damage received by moves that make physical contact by 50%""",0
+782295,translation,"[""ability"",""314"",""flavor"",""fr"",null,null]",text,8093,"""Les dégâts des capacités à contact subis par le Pokémon sont réduits de moitié.""",1
+782296,translation,"[""ability"",""314"",""name"",""de"",null,null]",text,60,"""Aura-Abwehr""",1
+782297,translation,"[""ability"",""314"",""name"",""de"",null,null]",text,8092,"""Aura-Abwehr""",1
+782298,translation,"[""ability"",""314"",""name"",""de"",null,null]",text,8093,"""Aura-Abwehr""",1
+782299,translation,"[""ability"",""314"",""name"",""en"",null,null]",text,60,"""Aura Guard""",1
+782300,translation,"[""ability"",""314"",""name"",""en"",null,null]",text,8092,"""Aura Guard""",1
+782301,translation,"[""ability"",""314"",""name"",""en"",null,null]",text,8093,"""Aura Guard""",1
+782302,translation,"[""ability"",""314"",""name"",""en"",null,null]",text,8094,"""Aura Guard""",1
+782303,translation,"[""ability"",""314"",""name"",""es"",null,null]",text,60,"""Aura Protectora""",1
+782304,translation,"[""ability"",""314"",""name"",""es"",null,null]",text,8092,"""Aura Protectora""",1
+782305,translation,"[""ability"",""314"",""name"",""es"",null,null]",text,8093,"""Aura Protectora""",1
+782306,translation,"[""ability"",""314"",""name"",""es-419"",null,null]",text,60,"""Aura Protectora""",1
+782307,translation,"[""ability"",""314"",""name"",""es-419"",null,null]",text,8092,"""Aura Protectora""",1
+782308,translation,"[""ability"",""314"",""name"",""es-419"",null,null]",text,8093,"""Aura Protectora""",1
+782309,translation,"[""ability"",""314"",""name"",""fr"",null,null]",text,60,"""Aura Protectrice""",1
+782310,translation,"[""ability"",""314"",""name"",""fr"",null,null]",text,8092,"""Aura Protectrice""",1
+782311,translation,"[""ability"",""314"",""name"",""fr"",null,null]",text,8093,"""Aura Protectrice""",1
+782312,translation,"[""ability"",""314"",""name"",""it"",null,null]",text,60,"""Ondascudo""",1
+782313,translation,"[""ability"",""314"",""name"",""it"",null,null]",text,8092,"""Ondascudo""",1
+782314,translation,"[""ability"",""314"",""name"",""it"",null,null]",text,8093,"""Ondascudo""",1
+782315,translation,"[""ability"",""314"",""name"",""ja"",null,null]",text,60,"""はどうのぼうご""",1
+782316,translation,"[""ability"",""314"",""name"",""ja"",null,null]",text,8092,"""はどうのぼうご""",1
+782317,translation,"[""ability"",""314"",""name"",""ja"",null,null]",text,8093,"""はどうのぼうご""",1
+782318,translation,"[""ability"",""314"",""name"",""ko"",null,null]",text,60,"""파동의방호""",1
+782319,translation,"[""ability"",""314"",""name"",""ko"",null,null]",text,8092,"""파동의방호""",1
+782320,translation,"[""ability"",""314"",""name"",""ko"",null,null]",text,8093,"""파동의방호""",1
+782321,translation,"[""ability"",""314"",""name"",""zh-Hans"",null,null]",text,60,"""波导防护""",1
+782322,translation,"[""ability"",""314"",""name"",""zh-Hans"",null,null]",text,8092,"""波导防护""",1
+782323,translation,"[""ability"",""314"",""name"",""zh-Hans"",null,null]",text,8093,"""波导防护""",1
+782324,translation,"[""ability"",""314"",""name"",""zh-Hant"",null,null]",text,60,"""波導防護""",1
+782325,translation,"[""ability"",""314"",""name"",""zh-Hant"",null,null]",text,8092,"""波導防護""",1
+782326,translation,"[""ability"",""314"",""name"",""zh-Hant"",null,null]",text,8093,"""波導防護""",1

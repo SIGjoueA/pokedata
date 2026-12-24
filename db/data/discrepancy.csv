@@ -7749,3 +7749,5 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 9535,translation,"[""item"",""92"",""name"",""es"",null,null]",text,"""Pepita de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pepita""}]",,60,60
 9536,translation,"[""item"",""92"",""name"",""es-419"",null,null]",text,"""Pepita de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pepita""}]",,60,60
 9537,translation,"[""item"",""93"",""name"",""it"",null,null]",text,"""Squama cuore""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Squama Cuore""}]",,60,60
+9538,translation,"[""ability"",""313"",""name"",""ko"",null,null]",text,"""불꽃의갈기""",majority,"[{""document_id"":8090,""source"":""pokepedia"",""value"":""메가솔라""}]",,61,61
+9539,translation,"[""ability"",""314"",""flavor"",""en"",null,null]",text,"""A Pokémon with Aura Guard takes half damage from moves that make contact. Moves affected by Long Reach which make contact will deal regular damage.""",majority,"[{""document_id"":8094,""source"":""serebii"",""value"":""Reduces the amount of damage received by moves that make physical contact by 50%""}]",,61,61

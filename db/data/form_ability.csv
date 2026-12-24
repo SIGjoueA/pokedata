@@ -26143,12 +26143,14 @@ form_id,game_id,slot,ability_id
 150-mega-y,sm,1,15
 150-mega-y,usum,1,15
 150-mega-y,xy,1,15
+154-mega,champions,1,310
 157-hisui,sv,1,66
 157-hisui,sv,hidden,119
 157-hisui,svdisk,1,66
 157-hisui,svdisk,hidden,119
 157-hisui,svmask,1,66
 157-hisui,svmask,hidden,119
+160-mega,champions,1,309
 172-spiky-eared,hgss,1,9
 18-mega,oras,1,99
 18-mega,sm,1,99
@@ -27193,6 +27195,7 @@ form_id,game_id,slot,ability_id
 448-mega,sm,1,91
 448-mega,usum,1,91
 448-mega,xy,1,91
+448-mega-z,champions,1,314
 460-mega,oras,1,117
 460-mega,sm,1,117
 460-mega,usum,1,117
@@ -27511,6 +27514,7 @@ form_id,game_id,slot,ability_id
 53-alola,usum,1,169
 53-alola,usum,2,101
 53-alola,usum,hidden,155
+530-mega,champions,1,308
 531-mega,oras,1,131
 531-mega,sm,1,131
 531-mega,usum,1,131
@@ -27870,6 +27874,7 @@ form_id,game_id,slot,ability_id
 6-mega-y,sm,1,70
 6-mega-y,usum,1,70
 6-mega-y,xy,1,70
+604-mega,champions,1,312
 618-galar,sw,1,250
 618-galar,swcrown,1,250
 618-galar,swisle,1,250
@@ -29049,6 +29054,7 @@ form_id,game_id,slot,ability_id
 668-female,xy,1,79
 668-female,xy,2,127
 668-female,xy,hidden,153
+668-mega,champions,1,313
 669-blue,oras,1,166
 669-blue,oras,hidden,180
 669-blue,sm,1,166
@@ -30975,6 +30981,7 @@ form_id,game_id,slot,ability_id
 94-mega,sm,1,23
 94-mega,usum,1,23
 94-mega,xy,1,23
+952-mega,champions,1,311
 964-hero,sv,1,278
 964-hero,svdisk,1,278
 964-hero,svmask,1,278

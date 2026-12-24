@@ -935,3 +935,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 60,form_held_item,*,*,verify,,5413,
 60,item,*,*,verify,,46,
 60,translation,*,*,verify,,3530,
+61,ability,*,*,verify,,7,
+61,form_ability,*,*,verify,,7,
+61,translation,*,*,verify,,88,

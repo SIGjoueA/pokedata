@@ -6139,6 +6139,94 @@ ability,307,name,ja,,,どくくぐつ,1
 ability,307,name,ko,,,독조종,1
 ability,307,name,zh-Hans,,,毒傀儡,1
 ability,307,name,zh-Hant,,,毒傀儡,1
+ability,308,flavor,en,,,"When the Pokémon uses contact moves, it can hit even targets that are protecting themselves, dealing 1/4 of the damage that the move would otherwise deal. Everything aside from the target's protective effects is still triggered.",1
+ability,308,flavor,fr,,,"Quand le Pokémon utilise une capacité à contact, il ignore les effets de protection des adversaires et inflige 1/4 des dégâts que la capacité aurait normalement infligés. Les autres effets des adversaires se déclenchent toujours.",1
+ability,308,flavor,ja,,,接触技を使う時 相手の守りの効果を無視して 本来の1/4のダメージを与える。 相手の守りの効果以外は発動される。,1
+ability,308,name,de,,,Stichbohrer,1
+ability,308,name,en,,,Piercing Drill,1
+ability,308,name,es,,,Turbotaladro,1
+ability,308,name,es-419,,,Turbotaladro,1
+ability,308,name,fr,,,Transperceuse,1
+ability,308,name,it,,,Punta Perforante,1
+ability,308,name,ja,,,かんつうドリル,1
+ability,308,name,ko,,,관통드릴,1
+ability,308,name,zh-Hans,,,贯穿钻,1
+ability,308,name,zh-Hant,,,貫穿鑽,1
+ability,309,flavor,en,,,The Pokémon's Normal-type moves become Dragon-type moves and their power is boosted by 20%.,1
+ability,309,flavor,fr,,,"Les capacités de type Normal du Pokémon prennent le type Dragon et leur puissance est multipliée par 1,2.",1
+ability,309,flavor,ja,,,ノーマルタイプの技がドラゴンタイプになり 威力が1.2倍になる。,1
+ability,309,name,de,,,Drachenschicht,1
+ability,309,name,en,,,Dragonize,1
+ability,309,name,es,,,Piel Dragontina,1
+ability,309,name,es-419,,,Piel Dracónica,1
+ability,309,name,fr,,,Peau Draconique,1
+ability,309,name,it,,,Pelledrago,1
+ability,309,name,ja,,,ドラゴンスキン,1
+ability,309,name,ko,,,드래곤스킨,1
+ability,309,name,zh-Hans,,,龙皮肤,1
+ability,309,name,zh-Hant,,,龍皮膚,1
+ability,310,flavor,en,,,"Even when the sunlight has not turned harsh, the Pokémon can use its moves as if the weather were harsh sunlight.",1
+ability,310,flavor,fr,,,"Le Pokémon peut utiliser ses capacités comme si le soleil brillait, même si ce n'est pas le cas.",1
+ability,310,flavor,ja,,,天気が にほんばれ状態でなくても にほんばれ状態として 技を使うことができる。,1
+ability,310,name,de,,,Mega-Solarladung,1
+ability,310,name,en,,,Mega Sol,1
+ability,310,name,es,,,Megasolar,1
+ability,310,name,es-419,,,Megasolar,1
+ability,310,name,fr,,,Méga-Soleil,1
+ability,310,name,it,,,Megasolar,1
+ability,310,name,ja,,,メガソーラー,1
+ability,310,name,ko,,,메가솔라,1
+ability,310,name,zh-Hans,,,超级日光,1
+ability,310,name,zh-Hant,,,超級日光,1
+ability,311,flavor,en,,,"When the Pokémon takes damage from a move, it burns the attacker.",1
+ability,311,flavor,fr,,,"Quand le Pokémon subit des dégâts d’une capacité, il brûle l'adversaire.",1
+ability,311,flavor,ja,,,技のダメージを受けると 相手をやけど状態にする。,1
+ability,311,name,de,,,Chilispritzer,1
+ability,311,name,en,,,Spicy Spray,1
+ability,311,name,es,,,Salpicante,1
+ability,311,name,es-419,,,Salpicante,1
+ability,311,name,fr,,,Habanéruption,1
+ability,311,name,it,,,Spargipiccante,1
+ability,311,name,ja,,,とびだすハバネロ,1
+ability,311,name,ko,,,하바네로분출,1
+ability,311,name,zh-Hans,,,辣椒喷发,1
+ability,311,name,zh-Hant,,,辣椒噴發,1
+ability,312,flavor,en,,,"The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pokémon knocks out a target with an attack, its highest stat is boosted by 1 stage.",1
+ability,312,flavor,fr,,,"Le Pokémon flotte au-dessus du sol, ce qui l'immunise contre les capacités de type Sol, ainsi que les effets de Picots, Pics Toxik et Toile Gluante. Quand il met un adversaire K.O. avec une attaque, sa stat la plus élevée augmente de 1 cran.",1
+ability,312,name,de,,,Emporwindung,1
+ability,312,name,en,,,Eelevate,1
+ability,312,name,es,,,Impulso Anguila,1
+ability,312,name,es-419,,,Impulso Anguila,1
+ability,312,name,fr,,,Lévitaboost,1
+ability,312,name,it,,,Rapidascesa,1
+ability,312,name,ja,,,うなぎのぼり,1
+ability,312,name,ko,,,천정부지,1
+ability,312,name,zh-Hans,,,鳗鳗高升,1
+ability,312,name,zh-Hant,,,鰻鰻高升,1
+ability,313,flavor,en,,,Boosts the power of the Pokémon's Fire-type moves by 50%.,1
+ability,313,flavor,fr,,,"La puissance des capacités de type Feu du Pokémon est multipliée par 1,5.",1
+ability,313,name,de,,,Flammenmähne,1
+ability,313,name,en,,,Fire Mane,1
+ability,313,name,es,,,Crin de Fuego,1
+ability,313,name,es-419,,,Melena de Fuego,1
+ability,313,name,fr,,,Crinière de Feu,1
+ability,313,name,it,,,Pirocriniera,1
+ability,313,name,ja,,,ほのおのたてがみ,1
+ability,313,name,ko,,,불꽃의갈기,1
+ability,313,name,zh-Hans,,,火焰鬃毛,1
+ability,313,name,zh-Hant,,,火焰鬃毛,1
+ability,314,flavor,en,,,A Pokémon with Aura Guard takes half damage from moves that make contact. Moves affected by Long Reach which make contact will deal regular damage.,1
+ability,314,flavor,fr,,,Les dégâts des capacités à contact subis par le Pokémon sont réduits de moitié.,1
+ability,314,name,de,,,Aura-Abwehr,1
+ability,314,name,en,,,Aura Guard,1
+ability,314,name,es,,,Aura Protectora,1
+ability,314,name,es-419,,,Aura Protectora,1
+ability,314,name,fr,,,Aura Protectrice,1
+ability,314,name,it,,,Ondascudo,1
+ability,314,name,ja,,,はどうのぼうご,1
+ability,314,name,ko,,,파동의방호,1
+ability,314,name,zh-Hans,,,波导防护,1
+ability,314,name,zh-Hant,,,波導防護,1
 form,201,form_name,de,,,A,1
 form,201,form_name,en,,,A,1
 form,201,form_name,es,,,A,1

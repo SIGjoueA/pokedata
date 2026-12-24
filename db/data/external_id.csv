@@ -613,6 +613,13 @@ ability,306,game-index,309
 ability,306,slug,teraform-zero
 ability,307,game-index,310
 ability,307,slug,poison-puppeteer
+ability,308,slug,piercing-drill
+ability,309,slug,dragonize
+ability,310,slug,mega-sol
+ability,311,slug,spicy-spray
+ability,312,slug,eelevate
+ability,313,slug,fire-mane
+ability,314,slug,aura-guard
 form,1,pokeapi-form,1
 form,1,pokeapi-pokemon,1
 form,1,slug,bulbasaur

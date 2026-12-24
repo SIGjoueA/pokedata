@@ -8056,3 +8056,24 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8071,pokepedia,https://www.pokepedia.fr/Tranch%27Aqua (oldid 3629940),3629940,2026-12-23T18:41:10Z,6aa5eb7db300588f1469babf02878e3b2107f68dad3e64cab450e802bb64505f
 8072,pokeapi,data/v2/csv/ability_flavor_text.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,f5bebb0ea00d89f99e6473928669234ec50cf885f5a03492864e1be8fa07b427
 8073,pokeapi,data/v2/csv/pokemon_items.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,c58e513aeaa6c6938c701ad8038936663bd4b7b28dc9dda5e2aa8a05ebc8b379
+8074,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Piercing_Drill_%28Ability%29 (oldid 4692250),4692250,2026-12-24T05:34:27Z,2594db6fed50c6a643c6cca0f7913fae1b62a889f26dabe12387089d06b24448
+8075,pokepedia,https://www.pokepedia.fr/Transperceuse (oldid 3249808),3249808,2026-12-24T05:34:27Z,9bcb734a1b3ea32bb2bfc677d410c31f659f44e2e7320141c1669860d21ed35f
+8076,serebii,https://www.serebii.net/abilitydex/piercingdrill.shtml (oldid 2026-12-24),2026-12-24,2026-12-24T05:34:27Z,1c4dbd5db6953ad572b3a4831c81eff6182626df0331937e565e2cd29d712ec9
+8077,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Dragonize_%28Ability%29 (oldid 4692251),4692251,2026-12-24T05:34:27Z,45f5636cf461b2a76cb1c562d59aa7b8a237f02360827683a17cfaf23fbe63f1
+8078,pokepedia,https://www.pokepedia.fr/Peau_Draconique (oldid 3249802),3249802,2026-12-24T05:34:27Z,a78f5fd41556b31916e5e639892e2943a5e663f88a58848350af299e0b79217e
+8079,serebii,https://www.serebii.net/abilitydex/dragonize.shtml (oldid 2026-12-24),2026-12-24,2026-12-24T05:34:27Z,ae601dba39aae39f9693067110ed4eff4e271361c51c9a6d7a86a487e316c6d6
+8080,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mega_Sol_%28Ability%29 (oldid 4692254),4692254,2026-12-24T05:34:27Z,f22150b5d160bcfb410efa1e6d567567c1cda95713339892a8e79d78d2fd780b
+8081,pokepedia,https://www.pokepedia.fr/M%C3%A9ga-Soleil (oldid 3568645),3568645,2026-12-24T05:34:27Z,11b1998994195407f4c797a9b09271dcff8a1a493cc08e4c5623bc056907ca5e
+8082,serebii,https://www.serebii.net/abilitydex/megasol.shtml (oldid 2026-12-24),2026-12-24,2026-12-24T05:34:27Z,94c20f5f20da2f38641d01cf66bda748f9bab54360ab5f3eac4eb457d8ef0de0
+8083,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Spicy_Spray_%28Ability%29 (oldid 4692249),4692249,2026-12-24T05:34:27Z,141d63a96a415fdf93af8014bfa1370f3f4ef5b208917cbe5838d4cc3b2312ba
+8084,pokepedia,https://www.pokepedia.fr/Haban%C3%A9ruption (oldid 3249804),3249804,2026-12-24T05:34:27Z,5b28cce9caf1ca334ef2888548016b70026603efa8147dc3d0d417577686716b
+8085,serebii,https://www.serebii.net/abilitydex/spicyspray.shtml (oldid 2026-12-24),2026-12-24,2026-12-24T05:34:27Z,8da78b945b11a522ef787e259f8d2d49c2b1ecd41722d1ffddd917a1e060faf3
+8086,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Eelevate_%28Ability%29 (oldid 4692252),4692252,2026-12-24T05:34:27Z,fd48af78c01255b0e0bcff567cfd27e19f43ae1595ab31bbcab5d16530f599ea
+8087,pokepedia,https://www.pokepedia.fr/L%C3%A9vitaboost (oldid 3565806),3565806,2026-12-24T05:34:27Z,f94694cc2d140f4d3d7f52d78618d423a162e8fb868f957856c187dc8642c7c6
+8088,serebii,https://www.serebii.net/abilitydex/eelevate.shtml (oldid 2026-12-24),2026-12-24,2026-12-24T05:34:27Z,a1b68e9c44bf7b4b5c9a4ee442b2b8b3bef191efdf847007f082afc2be95baf5
+8089,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Fire_Mane_%28Ability%29 (oldid 4692255),4692255,2026-12-24T05:34:27Z,7f52db2ee83a48306ee597ddd124547958faef5f03aa528b28e7b0ea54c62c0b
+8090,pokepedia,https://www.pokepedia.fr/Crini%C3%A8re_de_Feu (oldid 3249805),3249805,2026-12-24T05:34:27Z,d10cece8f94e90f7c7cd55c7b358f735e33a3b5ac9c530a3975d2e991af7f526
+8091,serebii,https://www.serebii.net/abilitydex/firemane.shtml (oldid 2026-12-24),2026-12-24,2026-12-24T05:34:27Z,7e55e10beffdd635ae898bd8cf38ab67de2dcf75fe9a4c531ccf3031d2826016
+8092,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Aura_Guard_%28Ability%29 (oldid 4681511),4681511,2026-12-24T05:34:27Z,2db838e9160d4f9c92540f50da76aa5c8ed18d85b212f803bb5708cbdd2b2c18
+8093,pokepedia,https://www.pokepedia.fr/Aura_Protectrice (oldid 3645421),3645421,2026-12-24T05:34:27Z,e731a5dadb3696d7f85bc3d11c281267898f9f57d859a009c2436053d3301a72
+8094,serebii,https://www.serebii.net/abilitydex/auraguard.shtml (oldid 2026-12-24),2026-12-24,2026-12-24T05:34:27Z,95b9baa7b533d73268db4fdf81efc520bb634ce034de0e430341e34ecce37c73

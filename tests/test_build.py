@@ -804,7 +804,7 @@ class Phase5eEffects(unittest.TestCase):
     def test_endpoints(self):
         ab = json.loads((API / "battle" / "abilities.json").read_text("utf-8"))
         it = json.loads((API / "battle" / "items.json").read_text("utf-8"))
-        self.assertEqual(ab["counts"], {"abilities_total": 307, "abilities_with_effects": 115, "effects": 144, "conditional_effects": 42})
+        self.assertEqual(ab["counts"], {"abilities_total": 314, "abilities_with_effects": 115, "effects": 144, "conditional_effects": 42})
         self.assertEqual(it["counts"], {"items_with_effects": 138, "effects": 151, "conditional_effects": 27})
         self.assertEqual(len(ab["open_questions"]), 7)
         self.assertEqual(len(it["open_questions"]), 12)
@@ -2798,10 +2798,10 @@ class Phase8kAbilityDescAndHeldItems(unittest.TestCase):
         cls.db.close()
 
     def test_ability_flavor_translations(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM ability"), 307)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM ability WHERE id > 307"), 0)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor'"), 3070)
-        self.assertEqual(self.one("SELECT COUNT(DISTINCT entity_id) FROM translation WHERE entity_type='ability' AND field='flavor'"), 307)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability"), 314)  # 307 at lot 8k, 314 since lot 8l (Champions 308-314)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability WHERE id > 314"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor' AND CAST(entity_id AS INTEGER) <= 307"), 3070)
+        self.assertEqual(self.one("SELECT COUNT(DISTINCT entity_id) FROM translation WHERE entity_type='ability' AND field='flavor' AND CAST(entity_id AS INTEGER) <= 307"), 307)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT language_id) FROM translation WHERE entity_type='ability' AND field='flavor'"), 10)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor' AND (game_id IS NOT NULL OR version_id IS NOT NULL)"), 0)
         # No raw control characters or literal backslash-n escapes
@@ -2810,7 +2810,7 @@ class Phase8kAbilityDescAndHeldItems(unittest.TestCase):
                          "Le Pokémon émet une odeur si nauséabonde qu’il peut effrayer sa cible en l’attaquant.")
         self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='ability' AND entity_id='307' AND field='flavor' AND language_id='fr'"),
                          "Lorsque Pêchaminus empoisonne un Pokémon grâce à l’une de ses capacités, ce dernier devient également confus.")
-        self.assertEqual(self.one('''SELECT COUNT(*) FROM verification WHERE table_name='translation' AND row_key LIKE '["ability",%,"flavor",%' AND status='single-source' '''), 3070)
+        self.assertEqual(self.one('''SELECT COUNT(*) FROM verification WHERE table_name='translation' AND row_key LIKE '["ability",%,"flavor",%' AND status='single-source' AND CAST(json_extract(row_key, '$[1]') AS INTEGER) <= 307 '''), 3070)
 
     def test_items_and_form_held_item(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 222)
@@ -2826,10 +2826,10 @@ class Phase8kAbilityDescAndHeldItems(unittest.TestCase):
         self.assertEqual(self.one("SELECT rarity_pct FROM form_held_item WHERE form_id='25' AND version_id='black' AND item_id=213"), 1)
 
     def test_update_log_and_api(self):
-        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.23.5", "1.12.0")])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.23.5'"), [("2026.12.23.5", "1.12.0")])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.23.5", "1.12.0"))
-        self.assertEqual(idx["counts"]["abilities"], 307)
+        self.assertEqual(idx["schema_version"], "1.12.0")
+        self.assertGreaterEqual(idx["counts"]["abilities"], 307)  # 307 at lot 8k, 314 since lot 8l
         self.assertEqual(idx["counts"]["items"], 222)
         self.assertEqual(idx["counts"]["form_held_items"], 5413)
         ab1 = json.loads((API / "ability" / "1.json").read_text("utf-8"))
@@ -2841,3 +2841,79 @@ class Phase8kAbilityDescAndHeldItems(unittest.TestCase):
         f25 = json.loads((API / "form" / "25.json").read_text("utf-8"))
         self.assertIn("black", f25["held_items"])
         self.assertEqual(f25["held_items"]["black"], [{"item_id": 132, "rarity_pct": 50}, {"item_id": 213, "rarity_pct": 1}])
+
+
+class Phase8lChampionsAbilities(unittest.TestCase):
+    """Phase 8, lot 8l: Pokemon Champions abilities 308-314 (names in 10 langs, official Champions flavor en/ja/fr, form_ability in champions only)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        cls.q = lambda self, s, *a: cls.db.execute(s, a).fetchall()
+        cls.one = lambda self, s, *a: cls.db.execute(s, a).fetchone()[0]
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.db.close()
+
+    EXPECTED = {
+        308: ("piercing-drill", "Transperceuse", "530-mega"),
+        309: ("dragonize", "Peau Draconique", "160-mega"),
+        310: ("mega-sol", "Méga-Soleil", "154-mega"),
+        311: ("spicy-spray", "Habanéruption", "952-mega"),
+        312: ("eelevate", "Lévitaboost", "604-mega"),
+        313: ("fire-mane", "Crinière de Feu", "668-mega"),
+        314: ("aura-guard", "Aura Protectrice", "448-mega-z"),
+    }
+
+    def test_abilities_and_names(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability"), 314)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability WHERE id BETWEEN 308 AND 314"), 7)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM ability WHERE id > 314"), 0)
+        for aid, (slug, fr, _) in self.EXPECTED.items():
+            self.assertEqual(self.q("SELECT slug, generation_id FROM ability WHERE id=?", aid), [(slug, 9)])
+            self.assertEqual(self.one("SELECT status FROM verification WHERE table_name='ability' AND row_key=?", json.dumps([aid])), "unanimous")
+            self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND entity_id=? AND field='name'", str(aid)), 10)
+            self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='ability' AND entity_id=? AND field='name' AND language_id='fr'", str(aid)), fr)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='name' AND CAST(entity_id AS INTEGER) BETWEEN 308 AND 314"), 70)
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='ability' AND entity_id='313' AND field='name' AND language_id='ko'"), "불꽃의갈기")
+
+    def test_flavor(self):
+        rows = self.q("SELECT CAST(entity_id AS INTEGER), language_id FROM translation WHERE entity_type='ability' AND field='flavor' AND CAST(entity_id AS INTEGER) >= 308")
+        by_lang = collections.Counter(l for _, l in rows)
+        self.assertEqual(dict(by_lang), {"en": 7, "fr": 7, "ja": 4})
+        self.assertEqual(sorted(a for a, l in rows if l == "ja"), [308, 309, 310, 311])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor'"), 3088)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor' AND CAST(entity_id AS INTEGER) >= 308 AND is_official<>1"), 0)
+        self.assertEqual(self.one(r"SELECT COUNT(*) FROM translation WHERE entity_type='ability' AND field='flavor' AND CAST(entity_id AS INTEGER) >= 308 AND (instr(text, char(10))>0 OR instr(text, char(12))>0)"), 0)
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='ability' AND entity_id='314' AND field='flavor' AND language_id='fr'"),
+                         "Les dégâts des capacités à contact subis par le Pokémon sont réduits de moitié.")
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='ability' AND entity_id='309' AND field='flavor' AND language_id='fr'"),
+                         "Les capacités de type Normal du Pokémon prennent le type Dragon et leur puissance est multipliée par 1,2.")
+        # French flavor: single source (Pokepedia, rubric Descriptions / Champions), cited
+        for aid in self.EXPECTED:
+            key = json.dumps(["ability", str(aid), "flavor", "fr", None, None], separators=(",", ":"))
+            self.assertEqual(self.q("SELECT status FROM verification WHERE table_name='translation' AND row_key=?", key), [("single-source",)], aid)
+            srcs = self.q("SELECT DISTINCT s.source_id FROM citation c JOIN source_document s ON s.id=c.document_id WHERE c.table_name='translation' AND c.row_key=?", key)
+            self.assertEqual(srcs, [("pokepedia",)], aid)
+
+    def test_form_ability_champions_only(self):
+        got = self.q("SELECT ability_id, form_id, game_id, slot FROM form_ability WHERE ability_id >= 308 ORDER BY ability_id")
+        self.assertEqual(got, [(aid, v[2], "champions", "1") for aid, v in sorted(self.EXPECTED.items())])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM form_ability"), 31019)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='form_ability' AND status='unanimous' AND update_id=(SELECT MAX(id) FROM update_log)"), 7)
+
+    def test_update_log_and_api(self):
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.24.1", "1.12.0", 61)])
+        self.assertTrue(self.one("SELECT trigger FROM update_log ORDER BY id DESC LIMIT 1").startswith("Lot 8l"))
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual((idx["data_version"], idx["schema_version"]), ("2026.12.24.1", "1.12.0"))
+        self.assertEqual(idx["counts"]["abilities"], 314)
+        for aid, (slug, fr, fid) in self.EXPECTED.items():
+            ab = json.loads((API / "ability" / f"{aid}.json").read_text("utf-8"))
+            self.assertEqual((ab["id"], ab["slug"], ab["names"]["fr"]), (aid, slug, fr))
+            self.assertEqual(len(ab["names"]), 10)
+            self.assertIn("en", ab["flavor"]); self.assertIn("fr", ab["flavor"])
+            self.assertEqual(ab["holders"], {"champions": [[fid, "1"]]})
+        ab314 = json.loads((API / "ability" / "314.json").read_text("utf-8"))
+        self.assertEqual(sorted(ab314["flavor"]), ["en", "fr"])
