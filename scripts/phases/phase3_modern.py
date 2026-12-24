@@ -325,6 +325,10 @@ def mod_record(x, dk):
             # player's own region, never the Fancy / Poke Ball patterns, which are event-only in X / Y (Bulbapedia, Pokepedia, Serebii)
             if g == "xy" and sp == 666 and m == "friend-safari" and x.get("IsRandomUnspecificForm", False):
                 fs = [f for f in fs if f not in VIVILLON_XY_EVENT_ONLY]
+            # lot 8o: Scarlet / Violet Scatterbug, Spewpa and Vivillon (PKHeX: random unspecified form, extended to every pattern)
+            # never have the Poke Ball pattern, which comes only from HOME transfer in these games (Bulbapedia, Pokepedia, PKHeX legality)
+            if MOD_BASE.get(g, g) == "sv" and sp in (664, 665, 666) and x.get("IsRandomUnspecificForm", False):
+                fs = [f for f in fs if not f.endswith("-poke-ball")]
             if not fs: p3_mod_skip[f"{dk}:form"] += 1; P3_FORMSKIP[(dk, sp, fi, g)] += 1; continue
             loc = mloc(g, metid, v)
             for f in fs:

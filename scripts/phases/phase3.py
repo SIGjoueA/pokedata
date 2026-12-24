@@ -758,6 +758,8 @@ for g in P3_GAMES:
                             if _ == 1: NO_HATCH_HIT.append((g, v, f, NO_HATCH[(f, g)]))
                             continue
                         if g == "xy" and f in VIVILLON_XY_EVENT_ONLY: continue   # lot 8m: event-only patterns in X / Y
+                        # lot 8o: in Scarlet / Violet an Egg always hatches as a Fancy Pattern Scatterbug (PKHeX, Bulbapedia, Pokepedia)
+                        if g in ("sv", "svmask", "svdisk") and f.startswith("664") and f != "664-fancy" and (f == "664" or f.startswith("664-")): continue
                         s[f].add("breed")
         # Evolution from a form that only an event gives (lot 8a, 15/12/2026): candidates are the forms whose pre-evolution has an
         # event in the same version (a chain of such evolutions included; Pikachu of Yellow stays excluded). They get an 'evolve'
@@ -1251,6 +1253,33 @@ for t in sorted(VIVILLON_CONSOLE):
                          canon([{"source": "pokepedia", "document_id": d_p_vi, "value": "breed: pattern of the console region"}]),
                          "breed row (given until 2026.12.24.1 by the family rule) removed (lot 8m): the Fancy / Poke Ball patterns are event-only in X / Y, "
                          "an Egg hatches as the pattern of the console region (Pokepedia, Bulbapedia, Serebii)"))
+
+# 5. Lot 8o (24/12/2026): Scatterbug / Spewpa / Vivillon in Scarlet / Violet (and DLC). An Egg always hatches as a Fancy Pattern
+# Scatterbug: the 'breed' rows of the 19 other Scatterbug patterns (family rule) are no longer given. The Poke Ball pattern is never
+# found in these games (it comes only from HOME transfer): its 'wild' rows and encounters (random unspecified form of PKHeX extended
+# to every pattern) and the 'evolve' rows derived from them are no longer given (Bulbapedia, Pokepedia, PKHeX legality). Each removed
+# row is recorded as a resolved ('manual') discrepancy.
+VIVILLON_SV_GAMES = {"sv", "svmask", "svdisk"}
+VIVILLON_SV_VERSIONS = [v for v in GAME_OF_VERSION if GAME_OF_VERSION[v] in VIVILLON_SV_GAMES]
+if not EV_BREED:
+    _p_vi, d_p_vi = _wiki_doc("pokepedia", "Prismillon")
+VIVILLON_SV_REMOVED = []
+_sv_forms = sorted({f for (f, gg) in present if gg == "sv" and (f == "664" or f.startswith(("664-", "665", "666")))})
+for t in _sv_forms:
+    for v in sorted(VIVILLON_SV_VERSIONS):
+        sts = []
+        if (t == "664" or t.startswith("664-")) and t != "664-fancy": sts.append(("breed", "an Egg always hatches as a Fancy Pattern Scatterbug in Scarlet / Violet"))
+        if t.endswith("-poke-ball"):
+            sts.append(("wild", "the Poke Ball pattern is not found in Scarlet / Violet, it comes only from HOME transfer"))
+            if t.startswith(("665", "666")): sts.append(("evolve", "the Poke Ball pattern is not found in Scarlet / Violet, it comes only from HOME transfer"))
+        for st, why in sts:
+            if any(r[0] == t and r[1] == v and r[2] == st for r in avail_rows):
+                VIVILLON_SV_REMOVED.append((t, v, st, "still-present")); continue
+            VIVILLON_SV_REMOVED.append((t, v, st))
+            dex = _dex_now.get((t, v), 1)
+            discreps.append(("availability", row_key(t, v, st), "*", canon([st, None, dex]), "manual",
+                             canon([{"source": "pokepedia", "document_id": d_p_vi, "value": "no " + st}]),
+                             f"{st} row (given until 2026.12.24.3) removed (lot 8o): {why} (Pokepedia, Bulbapedia, PKHeX legality)"))
 
 # locks: every template of the form in the game is Shiny "Never" (its wild / static rows included) and no breeding / evolution path exists
 for (f, g), vals in sorted(PKX_SHINY.items()):

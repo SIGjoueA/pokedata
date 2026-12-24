@@ -2113,12 +2113,12 @@ class Phase8aObtainable(unittest.TestCase):
     def test_rule_rows(self):
         self.assertEqual(self.q("SELECT version_id, status, detail, in_regional_dex FROM availability WHERE form_id='745-dusk' AND version_id LIKE 'ultra-%' ORDER BY 1"),
                          [("ultra-moon", "evolve", None, 1), ("ultra-sun", "evolve", None, 1)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55307,)])        # 54519 + 2 (lot 8a) + 788 - 1 (lot 8b) - 1 (lot 8d: Remoraid, Crystal)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])        # 54519 + 2 (lot 8a) + 788 - 1 (lot 8b) - 1 (lot 8d: Remoraid, Crystal) ; lot 8o: -142
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='745-dusk' AND version_id IN ('sun', 'moon')"), [(0,)])   # not obtainable in Sun / Moon
         # the Own Tempo Rockruff of the event: event-only after lot 8a; lot 8b adds 'breed' (breeding from the event parent)
         self.assertEqual(self.q("SELECT DISTINCT status FROM availability WHERE form_id='744-own-tempo' AND version_id LIKE 'ultra-%' ORDER BY 1"), [("breed",), ("event",)])
         # breeding rule unchanged by lot 8a; lot 8b adds 788 'breed' rows (8064 -> 8852)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8847,)])   # lot 8m: -4 (666-fancy / 666-poke-ball in X / Y)
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8733,)])   # lot 8m: -4 (666-fancy / 666-poke-ball in X / Y) ; lot 8o: -114
         # forms already obtainable keep their rows: Ivysaur has no 'evolve' in Black from the Bulbasaur event (transfer rows stay)
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id='2' AND version_id='black' AND status='transfer'"), [(1,)])
         # HOME: Dusk Form Lycanroc can now also come from Ultra Sun / Ultra Moon
@@ -2142,7 +2142,7 @@ class Phase8aObtainable(unittest.TestCase):
         self.assertEqual(v("1", "frlgsw"), [(None,)])               # availability does not cover Fire Red / Leaf Green + Sword/Shield
         self.assertEqual(v("1", "rb"), [(1,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM v_form_game_obtainable"), self.q("SELECT COUNT(*) FROM form_game"))
-        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])   # lot 8o: 664-poke-ball / 665-poke-ball unobtainable in sv, svmask, svdisk, za, zadlc
         # the 92 present-but-not-obtainable lines include no form of a game without availability
         self.assertEqual(self.q("SELECT COUNT(*) FROM v_form_game_obtainable WHERE obtainable IS NULL AND game_id<>'frlgsw'"), [(0,)])
 
@@ -2202,8 +2202,8 @@ class Phase8bBreedEvent(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability a JOIN version v ON v.id=a.version_id WHERE a.status='breed' AND v.game_id IN ('rb', 'y', 'lgpe', 'la', 'za', 'zadlc')"), [(0,)])
 
     def test_totals_and_provenance(self):
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8847,)])   # lot 8m: -4 (666-fancy / 666-poke-ball in X / Y)
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55307,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8733,)])   # lot 8m: -4 (666-fancy / 666-poke-ball in X / Y) ; lot 8o: -114
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])   # lot 8o: -142
         self.assertEqual(self.q("SELECT v.status, COUNT(*) FROM verification v WHERE v.table_name='availability' AND v.row_key LIKE '[\"744-own-tempo\",\"ultra-%\",\"breed\"]' GROUP BY 1"),
                          [("single-source", 2)])
         self.assertEqual(self.q("SELECT d.source_id, d.revision FROM citation c JOIN source_document d ON d.id=c.document_id WHERE c.table_name='availability' AND c.row_key=? AND d.source_id='bulbapedia'", '["744-own-tempo","ultra-sun","breed"]'),
@@ -2214,7 +2214,7 @@ class Phase8bBreedEvent(unittest.TestCase):
         self.assertEqual(self.q("SELECT content_sha256 FROM source_document WHERE id=2554"), [("d6c460365476bc69866c8bc54b014e0f963e8ce63ecba8a14e24b030182d32cc",)])
 
     def test_obtainable_unchanged(self):
-        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])   # lot 8o: 664-poke-ball / 665-poke-ball unobtainable in sv, svmask, svdisk, za, zadlc
         self.assertEqual(self.q("SELECT version_id, status FROM availability WHERE form_id='745-dusk' AND version_id LIKE 'ultra-%' ORDER BY 1"),
                          [("ultra-moon", "evolve"), ("ultra-sun", "evolve")])
 
@@ -2353,9 +2353,9 @@ class Phase8dEncountersFix(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id='pokeheartgold'"), [(1,)])
 
     def test_totals_and_untouched(self):
-        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(68145,)])          # 68105 - 3 + 31 + 12 + 4 ; lot 8m: -4
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55307,)])
-        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(68081,)])          # 68105 - 3 + 31 + 12 + 4 ; lot 8m: -4 ; lot 8o: -64
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])   # lot 8o: -142
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])   # lot 8o: 664-poke-ball / 665-poke-ball unobtainable in sv, svmask, svdisk, za, zadlc
         # documented choice untouched: in Gold / Silver / Crystal the encounters of Unown stay on form 201
         self.assertEqual(self.q("SELECT COUNT(*) FROM encounter WHERE form_id LIKE '201-%' AND version_id IN ('gold','silver','crystal')"), [(0,)])
         self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.17.3'"), [("2026.12.17.3", "1.12.0")])
@@ -2667,8 +2667,8 @@ class Phase8iSilvallyAndJohtoSafari(unittest.TestCase):
         k_ext = json.loads(self.one("SELECT value FROM external_id WHERE entity_type='location' AND entity_id='kanto-safari-zone' AND system='pokedex-legacy'"))
         self.assertEqual(k_ext, ["Parc Safari (Zone 1, est)", "Parc Safari (Zone 2, nord)", "Parc Safari (Zone 3, ouest)", "Parc Safari (centre)"])
         # Total encounters & availability unchanged
-        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 68145)   # lot 8m: -4
-        self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55307)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 68081)   # lot 8m: -4 ; lot 8o: -64
+        self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55165)   # lot 8o: -142
 
     def test_update_log_and_api(self):
         self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE data_version='2026.12.23.3'"), [("2026.12.23.3", "1.12.0")])
@@ -2941,17 +2941,17 @@ class Phase8mVivillonXY(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE (form_id='666' OR form_id LIKE '666-%') AND form_id NOT IN ('666-fancy','666-poke-ball') AND version_id IN ('x','y') AND status='wild'"), [(36,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM encounter WHERE (form_id='666' OR form_id LIKE '666-%') AND version_id IN ('x','y') AND method_id='friend-safari'"), [(36,)])
                 # Scarlet / Violet left untouched (out of scope): 'breed' still on Scatterbug Fancy / Poke Ball there
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed' AND form_id IN ('664-fancy','664-poke-ball') AND version_id IN ('scarlet','violet')"), [(4,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed' AND form_id IN ('664-fancy','664-poke-ball') AND version_id IN ('scarlet','violet')"), [(2,)])   # lot 8o: 664-poke-ball breed removed
 
     def test_discrepancies_closed(self):
         self.assertEqual(self.q("SELECT id, rule, opened_update_id, closed_update_id FROM discrepancy WHERE id BETWEEN 8561 AND 8564 ORDER BY id"),
                          [(8561, "manual", 51, 62), (8562, "manual", 51, 62), (8563, "manual", 51, 62), (8564, "manual", 51, 62)])
 
     def test_totals_obtainable_version(self):
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55307,)])   # -8 removed + 8 derived kept
-        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8847,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(68145,)])
-        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 92), (1, 16991)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])   # -8 removed + 8 derived kept ; lot 8o: -142
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8733,)])   # lot 8o: -114
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(68081,)])   # lot 8o: -64
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])   # lot 8o: 664-poke-ball / 665-poke-ball unobtainable in sv, svmask, svdisk, za, zadlc
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.2'"), [("2026.12.24.2", "1.12.0", 62)])
 
     def test_api_locations(self):
@@ -3011,11 +3011,11 @@ class Phase8nMoveGameLegends(unittest.TestCase):
         self.assertEqual(self.one('''SELECT COUNT(*) FROM verification WHERE table_name='move_game' AND column_name='power' AND status='single-source' AND row_key LIKE '%"za"]' '''), 30)
         self.assertEqual(self.one('''SELECT COUNT(*) FROM verification WHERE table_name='move_game' AND column_name='type_pp' AND status='game-data' AND (row_key LIKE '%"la"]' OR row_key LIKE '%"za"]')'''), 517)
         self.assertEqual(self.one('''SELECT COUNT(*) FROM discrepancy WHERE table_name='move_game' AND (row_key LIKE '%"la"]' OR row_key LIKE '%"za"]')'''), 7)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.24.3", "1.12.0", 63)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.3'"), [("2026.12.24.3", "1.12.0", 63)])
 
     def test_api_moves(self):
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.24.3")
+        self.assertIn("2026.12.24.3", [u["data_version"] for u in json.loads((API / "meta" / "changelog.json").read_text("utf-8"))])
         self.assertEqual(idx["counts"]["move_game"], 9260)
         m920 = json.loads((API / "move" / "920.json").read_text("utf-8"))["games"]["za"]
         self.assertEqual((m920["type"], m920["damage_class"], m920["power"], m920["pp"], m920["priority"], m920["extra"]["cooldown"]),
@@ -3025,3 +3025,64 @@ class Phase8nMoveGameLegends(unittest.TestCase):
                          (120, 90, 5, 100, 150))
         m130 = json.loads((API / "move" / "130.json").read_text("utf-8"))["games"]["za"]
         self.assertEqual((m130["damage_class"], m130["power"], m130["pp"]), ("physical", 150, None))
+
+
+
+class Phase8oVivillonSV(unittest.TestCase):
+    """Lot 8o: Scatterbug / Spewpa / Vivillon in Scarlet / Violet (and DLC). An Egg always hatches as a Fancy Pattern Scatterbug:
+    only 664-fancy keeps 'breed'. The Poke Ball pattern is never found there (HOME transfer only): no 'wild', no 'evolve', no encounter."""
+    SV = "('scarlet','violet','the-teal-mask-scarlet','the-teal-mask-violet','the-indigo-disk-scarlet','the-indigo-disk-violet')"
+    SVV = ("scarlet", "violet", "the-teal-mask-scarlet", "the-teal-mask-violet", "the-indigo-disk-scarlet", "the-indigo-disk-violet")
+    @classmethod
+    def setUpClass(cls):
+        cls.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+    def q(self, sql, *a): return self.db.execute(sql, a).fetchall()
+
+    def test_breed_only_fancy(self):
+        self.assertEqual(self.q(f"SELECT form_id, COUNT(*) FROM availability WHERE status='breed' AND (form_id='664' OR form_id LIKE '664-%') AND version_id IN {self.SV} GROUP BY 1"),
+                         [("664-fancy", 6)])
+
+    def test_poke_ball_pattern(self):
+        self.assertEqual(self.q(f"SELECT COUNT(*) FROM availability WHERE form_id IN ('664-poke-ball','665-poke-ball','666-poke-ball') AND version_id IN {self.SV} AND status IN ('breed','wild','evolve')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter WHERE form_id IN ('664-poke-ball','665-poke-ball','666-poke-ball')"), [(0,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE form_id IN ('664-poke-ball','665-poke-ball') AND version_id IN ('legends-za','mega-dimension')"), [(0,)])
+        rows = self.q(f"SELECT version_id, status, detail FROM availability WHERE form_id='666-poke-ball' AND version_id IN {self.SV} ORDER BY 1")
+        self.assertEqual(rows, [("scarlet", "transfer", "home:sm,usum"), ("the-indigo-disk-scarlet", "transfer", "home:sm,usum,sv,svmask"),
+                                ("the-indigo-disk-violet", "transfer", "home:sm,usum,sv,svmask"), ("the-teal-mask-scarlet", "transfer", "home:sm,usum,sv"),
+                                ("the-teal-mask-violet", "transfer", "home:sm,usum,sv"), ("violet", "transfer", "home:sm,usum")])
+
+    def test_kept_rows(self):
+        self.assertEqual(self.q(f"SELECT COUNT(*) FROM availability WHERE form_id='664-fancy' AND version_id IN {self.SV} AND status IN ('breed','wild')"), [(12,)])
+        # the 18 regional patterns (plus Fancy) keep 'wild' in the 6 versions, for the three stages
+        self.assertEqual(self.q(f"SELECT substr(form_id,1,3), COUNT(*), COUNT(DISTINCT form_id) FROM availability WHERE status='wild' AND (form_id='664' OR form_id LIKE '664-%' OR form_id='665' OR form_id LIKE '665-%' OR form_id='666' OR form_id LIKE '666-%') AND version_id IN {self.SV} GROUP BY 1"),
+                         [("664", 114, 19), ("665", 114, 19), ("666", 114, 19)])
+        self.assertEqual(self.q("SELECT COUNT(DISTINCT form_id) FROM encounter WHERE form_id='664' OR form_id LIKE '664-%' OR form_id='665' OR form_id LIKE '665-%' OR form_id='666' OR form_id LIKE '666-%'"), [(57,)])
+
+    def test_discrepancies_totals_version(self):
+        self.assertEqual(self.q("SELECT COUNT(*), COUNT(DISTINCT rule), MIN(opened_update_id), MAX(closed_update_id) FROM discrepancy WHERE note LIKE '%removed (lot 8o)%'"), [(144, 1, 64, 64)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), [(2117,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8733,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(68081,)])
+        self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])
+        self.assertEqual(self.q("SELECT form_id, game_id, obtainable FROM v_form_game_obtainable WHERE form_id IN ('664-poke-ball','665-poke-ball') AND game_id IN ('sv','svmask','svdisk','za','zadlc') ORDER BY 1, 2"),
+                         [(f, g, 0) for f in ("664-poke-ball", "665-poke-ball") for g in ("sv", "svdisk", "svmask", "za", "zadlc")])
+        self.assertEqual(self.q("SELECT game_id, obtainable FROM v_form_game_obtainable WHERE form_id='666-poke-ball' AND game_id IN ('sv','svmask','svdisk') ORDER BY 1"),
+                         [("sv", 1), ("svdisk", 1), ("svmask", 1)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.24.4", "1.12.0", 64)])
+
+    def test_api_locations(self):
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["data_version"], "2026.12.24.4")
+        loc = {sp: json.loads((API / "pokemon" / sp / "locations.json").read_text("utf-8"))["forms"] for sp in ("664", "665", "666")}
+        for sp in ("664", "665", "666"):
+            # 664-poke-ball / 665-poke-ball have no availability row left: absent from locations.json
+            pb = loc[sp].get(f"{sp}-poke-ball", {})
+            if sp != "666": self.assertEqual(pb, {})
+            for v in self.SVV:
+                self.assertEqual(pb.get(v, {}).get("encounters", []), [])
+                self.assertFalse({a["status"] for a in pb.get(v, {}).get("availability", [])} & {"breed", "wild", "evolve"})
+        for v in ("scarlet", "violet"):
+            self.assertEqual([a["status"] for a in loc["666"]["666-poke-ball"][v]["availability"]], ["transfer"])
+            self.assertIn("breed", [a["status"] for a in loc["664"]["664-fancy"][v]["availability"]])
+            self.assertGreater(len(loc["666"]["666-garden"][v]["encounters"]), 0)
