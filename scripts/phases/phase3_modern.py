@@ -321,6 +321,10 @@ def mod_record(x, dk):
             m = mod_slot_method(dk, x, a)
             if not m: p3_mod_skip[f"{dk}:slot-type:{a.get('Type') or x.get('Type')}"] += 1; continue
             fs = mforms(sp, fi, g, x.get("IsRandomUnspecificForm", False))
+            # lot 8m: the X / Y Friend Safari Vivillon (PKHeX: random unspecified form, extended to every pattern) has the pattern of the
+            # player's own region, never the Fancy / Poke Ball patterns, which are event-only in X / Y (Bulbapedia, Pokepedia, Serebii)
+            if g == "xy" and sp == 666 and m == "friend-safari" and x.get("IsRandomUnspecificForm", False):
+                fs = [f for f in fs if f not in VIVILLON_XY_EVENT_ONLY]
             if not fs: p3_mod_skip[f"{dk}:form"] += 1; P3_FORMSKIP[(dk, sp, fi, g)] += 1; continue
             loc = mloc(g, metid, v)
             for f in fs:

@@ -21215,12 +21215,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 532792,availability,"[""666-fancy"",""omega-ruby"",""event""]",*,1027,"{""detail"":null,""status"":""event""}",1
 532793,availability,"[""666-fancy"",""omega-ruby"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:xy"",""status"":""trade-version-exclusive""}",1
 532794,availability,"[""666-fancy"",""omega-ruby"",""transfer""]",*,1029,"{""detail"":""poke-bank:xy"",""status"":""transfer""}",1
-532795,availability,"[""666-fancy"",""x"",""breed""]",*,1029,"{""detail"":null,""status"":""breed""}",1
 532796,availability,"[""666-fancy"",""x"",""event""]",*,1027,"{""detail"":null,""status"":""event""}",1
-532797,availability,"[""666-fancy"",""x"",""wild""]",*,1029,"{""detail"":null,""status"":""wild""}",1
-532798,availability,"[""666-fancy"",""y"",""breed""]",*,1029,"{""detail"":null,""status"":""breed""}",1
 532799,availability,"[""666-fancy"",""y"",""event""]",*,1027,"{""detail"":null,""status"":""event""}",1
-532800,availability,"[""666-fancy"",""y"",""wild""]",*,1029,"{""detail"":null,""status"":""wild""}",1
 532801,availability,"[""666-garden"",""alpha-sapphire"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:xy"",""status"":""trade-version-exclusive""}",1
 532802,availability,"[""666-garden"",""alpha-sapphire"",""transfer""]",*,1029,"{""detail"":""poke-bank:xy"",""status"":""transfer""}",1
 532803,availability,"[""666-garden"",""omega-ruby"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:xy"",""status"":""trade-version-exclusive""}",1
@@ -21291,12 +21287,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 532868,availability,"[""666-poke-ball"",""omega-ruby"",""event""]",*,1027,"{""detail"":null,""status"":""event""}",1
 532869,availability,"[""666-poke-ball"",""omega-ruby"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:xy"",""status"":""trade-version-exclusive""}",1
 532870,availability,"[""666-poke-ball"",""omega-ruby"",""transfer""]",*,1029,"{""detail"":""poke-bank:xy"",""status"":""transfer""}",1
-532871,availability,"[""666-poke-ball"",""x"",""breed""]",*,1029,"{""detail"":null,""status"":""breed""}",1
 532872,availability,"[""666-poke-ball"",""x"",""event""]",*,1027,"{""detail"":null,""status"":""event""}",1
-532873,availability,"[""666-poke-ball"",""x"",""wild""]",*,1029,"{""detail"":null,""status"":""wild""}",1
-532874,availability,"[""666-poke-ball"",""y"",""breed""]",*,1029,"{""detail"":null,""status"":""breed""}",1
 532875,availability,"[""666-poke-ball"",""y"",""event""]",*,1027,"{""detail"":null,""status"":""event""}",1
-532876,availability,"[""666-poke-ball"",""y"",""wild""]",*,1029,"{""detail"":null,""status"":""wild""}",1
 532877,availability,"[""666-polar"",""alpha-sapphire"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:xy"",""status"":""trade-version-exclusive""}",1
 532878,availability,"[""666-polar"",""alpha-sapphire"",""transfer""]",*,1029,"{""detail"":""poke-bank:xy"",""status"":""transfer""}",1
 532879,availability,"[""666-polar"",""omega-ruby"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:xy"",""status"":""trade-version-exclusive""}",1
@@ -59530,3 +59522,11 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 740751,availability,"[""223"",""crystal"",""trade-version-exclusive""]",*,8032,"{""remoraid_wild_in_crystal"":false,""route44"":""FISHGROUP_POND""}",1
 740752,availability,"[""224"",""crystal"",""trade-version-exclusive""]",*,1019,"{""detail"":""from:gs"",""status"":""trade-version-exclusive""}",1
 740753,availability,"[""224"",""crystal"",""trade-version-exclusive""]",*,8032,"{""remoraid_wild_in_crystal"":false,""route44"":""FISHGROUP_POND""}",1
+782327,availability,"[""666-fancy"",""x"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:oras"",""status"":""trade-version-exclusive""}",1
+782328,availability,"[""666-fancy"",""x"",""transfer""]",*,1029,"{""detail"":""poke-bank:oras"",""status"":""transfer""}",1
+782329,availability,"[""666-fancy"",""y"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:oras"",""status"":""trade-version-exclusive""}",1
+782330,availability,"[""666-fancy"",""y"",""transfer""]",*,1029,"{""detail"":""poke-bank:oras"",""status"":""transfer""}",1
+782331,availability,"[""666-poke-ball"",""x"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:oras"",""status"":""trade-version-exclusive""}",1
+782332,availability,"[""666-poke-ball"",""x"",""transfer""]",*,1029,"{""detail"":""poke-bank:oras"",""status"":""transfer""}",1
+782333,availability,"[""666-poke-ball"",""y"",""trade-version-exclusive""]",*,1029,"{""detail"":""from:oras"",""status"":""trade-version-exclusive""}",1
+782334,availability,"[""666-poke-ball"",""y"",""transfer""]",*,1029,"{""detail"":""poke-bank:oras"",""status"":""transfer""}",1

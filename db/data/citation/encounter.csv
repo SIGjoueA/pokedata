@@ -9732,9 +9732,7 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 533935,encounter,"[""fiery-path"",""omega-ruby"",""walk""]",*,1015,"{""n"":0,""sha256"":""4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945""}",0
 533936,encounter,"[""fiery-path"",""omega-ruby"",""walk""]",*,1029,"{""n"":6,""sha256"":""b6792c2037b0e27518f304546141f9e8e30481f7da802b278480ddd280be1c98""}",1
 533937,encounter,"[""friend-safari"",""x"",""friend-safari""]",*,1015,"{""n"":0,""sha256"":""4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945""}",0
-533938,encounter,"[""friend-safari"",""x"",""friend-safari""]",*,1029,"{""n"":210,""sha256"":""d711584564f05a42dfd1988af9e445eb0f72fb636a9f1094bb14d5957f01aac9""}",1
 533939,encounter,"[""friend-safari"",""y"",""friend-safari""]",*,1015,"{""n"":0,""sha256"":""4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945""}",0
-533940,encounter,"[""friend-safari"",""y"",""friend-safari""]",*,1029,"{""n"":210,""sha256"":""d711584564f05a42dfd1988af9e445eb0f72fb636a9f1094bb14d5957f01aac9""}",1
 533941,encounter,"[""frost-cavern"",""x"",""good-rod""]",*,1015,"{""n"":2,""sha256"":""8b461f05097c5c9ffb36bc175ac8be3509df4387dd938142ddfb0c9b0683cf3b""}",1
 533942,encounter,"[""frost-cavern"",""x"",""good-rod""]",*,1029,"{""n"":2,""sha256"":""2ccab13d968a13eb49dc57919392680c518b856ba82c850ce1d70ec630f44dd4""}",1
 533943,encounter,"[""frost-cavern"",""x"",""horde""]",*,1015,"{""n"":3,""sha256"":""5bbbad191a63a8901a4caf55e492fa733e1089f329314920ad7c184ca10bee75""}",1
@@ -15184,3 +15182,5 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 745127,encounter,"[""johto-safari-zone"",""soulsilver"",""surf""]",*,8034,"{""n"":20,""sha256"":""e19e2896824967f849a18fb521d64fb6bedce6d484da21b734dc9b5072621fe6""}",1
 745128,encounter,"[""johto-safari-zone"",""soulsilver"",""walk""]",*,1015,"{""n"":140,""sha256"":""2bb19deb297dac1b1187b7e41cc006408d07ea543ce090c9faf5c703c527a1bd""}",0
 745129,encounter,"[""johto-safari-zone"",""soulsilver"",""walk""]",*,1026,"{""n"":141,""sha256"":""96c859c958b15d7d042d0c06fa6178312bad0fa0a49e061c8ddfc9077dda1bc8""}",1
+782335,encounter,"[""friend-safari"",""x"",""friend-safari""]",*,1029,"{""n"":208,""sha256"":""cf6bc37f2ba63224e04a8cc14fa0e179657b84ec77555b5ec387ab335c35851d""}",1
+782336,encounter,"[""friend-safari"",""y"",""friend-safari""]",*,1029,"{""n"":208,""sha256"":""cf6bc37f2ba63224e04a8cc14fa0e179657b84ec77555b5ec387ab335c35851d""}",1

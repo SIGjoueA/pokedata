@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.24.2 — Lot 8m : Prismillon Motif Fantaisie et Motif Poké Ball en X/Y (événement seulement)
+
+- Type : release · schéma 1.12.0 · 2026-12-24T11:43:55Z → 2026-12-24T11:43:55Z (UTC)
+- Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 597 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 8743 lignes capacité×jeu, 2061 CT/CS/DT, 644505 lignes de movesets, 887 lieux, 68145 rencontres, 55307 lignes de disponibilité, 1515 formes GO, 435 attaques GO, 10112 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 3606 sorties GO, 68003 traductions ; 7752 écarts notés ; 10 données (re)vérifiées.
+- Statuts de vérification : disputed 86, game-data 279834, majority 5489, manual 1360, single-source 9504, unanimous 91108
+- Lignes : species 1025, form 1706, form_game 17497, form_ability 31019, ability 314, evolution 597, evolution_method 8108, pokedex_entry 7460, item 222, move 953, move_game 8743, machine 2061, learnset 644505, location 887, encounter 68145, availability 55307, shiny_rule 23, translation 68003, discrepancy 7752, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1123, move_variant_link 5068, raid_tier 56, raid_boss 7142
+
 ## 2026.12.24.1 — Lot 8l : talents propres à Pokémon Champions (308–314)
 
 - Type : release · schéma 1.12.0 · 2026-12-24T05:34:27Z → 2026-12-24T05:34:27Z (UTC)

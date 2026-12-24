@@ -92,6 +92,7 @@ def fam(m): return FAMILY.get(m, m)
 def pkx_versions(v):
     if v not in PKXV: return None
     return [x for x in PKXV[v] if x in P3_VERSIONS]
+VIVILLON_XY_EVENT_ONLY = {"666-fancy", "666-poke-ball"}   # lot 8m: event-only patterns in X / Y
 def forms_of(sp, fi, game, random_form=False):
     if random_form:
         return sorted(k for (s, f), k in KEYMAP[game].items() if s == sp and (k, game) in present)
@@ -756,6 +757,7 @@ for g in P3_GAMES:
                         if (f, g) in NO_HATCH:
                             if _ == 1: NO_HATCH_HIT.append((g, v, f, NO_HATCH[(f, g)]))
                             continue
+                        if g == "xy" and f in VIVILLON_XY_EVENT_ONLY: continue   # lot 8m: event-only patterns in X / Y
                         s[f].add("breed")
         # Evolution from a form that only an event gives (lot 8a, 15/12/2026): candidates are the forms whose pre-evolution has an
         # event in the same version (a chain of such evolutions included; Pikachu of Yellow stays excluded). They get an 'evolve'
@@ -1230,6 +1232,25 @@ if EV_BREED:
                              canon([{"source": "pokepedia", "document_id": d_p_vi, "value": "breed: pattern of the console region"}]),
                              "existing breed row kept (family rule): the Fancy / Poké Ball patterns depend on the console region, an Egg hatches as the "
                              "region's pattern (Poképédia « Prismillon »); not corrected by lot 8b, to decide"))
+
+# 4. Lot 8m (24/12/2026): the Fancy / Poke Ball patterns of Vivillon in X / Y are event-only. Their 'breed' rows (family rule: an Egg
+# always hatches as the pattern of the console region) and their 'wild' rows and Friend Safari encounters (random unspecified form of
+# PKHeX extended to every pattern, while the Friend Safari gives the player's own regional pattern) are no longer given
+# (Bulbapedia, Pokepedia, Serebii). The 4 open discrepancies 8561-8564 are re-emitted as resolved ('manual') with the same identity.
+if not EV_BREED:
+    _p_vi, d_p_vi = _wiki_doc("pokepedia", "Prismillon")
+VIVILLON_XY_CLOSED = []
+for t in sorted(VIVILLON_CONSOLE):
+    for v in ("x", "y"):
+        dex = _dex_now.get((t, v), 1)
+        if any(r[0] == t and r[1] == v and r[2] == "breed" for r in avail_rows):
+            VIVILLON_XY_CLOSED.append((t, v, "breed-still-present")); continue
+        VIVILLON_XY_CLOSED.append((t, v))
+        rk = row_key(t, v, "breed")
+        discreps.append(("availability", rk, "*", canon(["breed", None, dex]), "manual",
+                         canon([{"source": "pokepedia", "document_id": d_p_vi, "value": "breed: pattern of the console region"}]),
+                         "breed row (given until 2026.12.24.1 by the family rule) removed (lot 8m): the Fancy / Poke Ball patterns are event-only in X / Y, "
+                         "an Egg hatches as the pattern of the console region (Pokepedia, Bulbapedia, Serebii)"))
 
 # locks: every template of the form in the game is Shiny "Never" (its wild / static rows included) and no breeding / evolution path exists
 for (f, g), vals in sorted(PKX_SHINY.items()):

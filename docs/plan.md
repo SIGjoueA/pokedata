@@ -1075,3 +1075,15 @@ Origine : point 6a relevé lors de la bascule Étape 1 du Pokédex PWA, ajout de
 - **API.** `ability/308.json` à `ability/314.json` (noms, descriptions disponibles, `holders.champions`) ; `index.json` `counts.abilities` = 314 ; `battle/abilities.json` `counts.abilities_total` = 314.
 - **Écarts.** 2 nouveaux (total 7 752), tous deux résolus par majorité.
 - **Tests et publication.** Classe `Phase8lChampionsAbilities` ajoutée dans `tests/test_build.py` ; assertions du lot 8k adaptées (314 talents, aucun au-delà de 314, 3 070 descriptions pour les talents 1–307, version 2026.12.23.5 vérifiée par sa propre entrée) et `abilities_total` de `Phase5eEffects` porté à 314 ; `update_log` 61, version `2026.12.24.1`.
+
+## 72. Lot 8m : Prismillon Motif Fantaisie et Motif Poké Ball en X/Y, événement seulement (données 2026.12.24.2, schéma 1.12.0 inchangé)
+
+Origine : écart ouvert par le lot 8b (§61), diagnostiqué le 24/12/2026 (option B retenue) ; **aucun changement de schéma**.
+
+- **Lignes retirées (`scripts/phases/phase3.py`, `scripts/phases/phase3_modern.py`).** En X et Y, un Œuf donne toujours le motif de la région de la console, et le Safari des Amis donne le motif de la région du joueur (Bulbapedia « Vivillon (Pokémon) » et « Friend Safari », Poképédia « Prismillon », Serebii). Les Motifs Fantaisie et Poké Ball n'y sont obtenables que par distribution.
+  - `availability` : retrait des 4 lignes `breed` et des 4 lignes `wild` de `666-fancy` et `666-poke-ball` en `x` et `y` (exclusion ciblée dans la règle de famille `breed` pour `xy`, et dans l'extension de la forme aléatoire non précisée de PKHeX pour le Safari des Amis de X/Y).
+  - `encounter` : retrait des 4 rencontres `friend-safari` correspondantes (id 21065, 21066, 21083, 21084) ; `encounter` 68 149 → 68 145. Les 18 motifs régionaux gardent leur `wild` et leur rencontre au Safari des Amis (36 lignes).
+- **Lignes dérivées conservées (option A).** Sans statut natif, la règle générale de disponibilité ajoute à ces deux motifs en `x` et `y` `trade-version-exclusive` (`from:oras`) et `transfer` (`poke-bank:oras`), comme pour les autres formes disponibles seulement par événement en X/Y (Diancie `719`). Ces 8 lignes sont conservées : `availability` reste à 55 307 (−8 + 8), `breed` 8 851 → 8 847. Le statut `event` est gardé ; `obtainable` inchangé (16 991 vrai, 92 faux, 414 sans valeur).
+- **Écarts.** 8561–8564 fermés comme corrigés (règle `manual`, ouverts à l'update 51, fermés à l'update 62) ; écarts ouverts 2 121 → 2 117.
+- **Hors périmètre.** Écarlate/Violet (lignes `breed` suspectes des motifs de Lépidonille) et `move_game` de Légendes : Arceus / Z-A inchangés.
+- **Tests et publication.** Classe `Phase8mVivillonXY` ajoutée ; assertions devenues obsolètes adaptées (`DiscrepancyStableIds`, `Phase8aObtainable`, `Phase8bBreedEvent`, `Phase8dEncountersFix`, `Phase8iSilvallyAndJohtoSafari`, `Phase8lChampionsAbilities`) ; `update_log` 62, version `2026.12.24.2`.
