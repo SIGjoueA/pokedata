@@ -1087,3 +1087,22 @@ Origine : écart ouvert par le lot 8b (§61), diagnostiqué le 24/12/2026 (optio
 - **Écarts.** 8561–8564 fermés comme corrigés (règle `manual`, ouverts à l'update 51, fermés à l'update 62) ; écarts ouverts 2 121 → 2 117.
 - **Hors périmètre.** Écarlate/Violet (lignes `breed` suspectes des motifs de Lépidonille) et `move_game` de Légendes : Arceus / Z-A inchangés.
 - **Tests et publication.** Classe `Phase8mVivillonXY` ajoutée ; assertions devenues obsolètes adaptées (`DiscrepancyStableIds`, `Phase8aObtainable`, `Phase8bBreedEvent`, `Phase8dEncountersFix`, `Phase8iSilvallyAndJohtoSafari`, `Phase8lChampionsAbilities`) ; `update_log` 62, version `2026.12.24.2`.
+
+
+## 73. Lot 8n : `move_game` pour Légendes Pokémon : Arceus et Z-A (données 2026.12.24.3, schéma 1.12.0 inchangé)
+
+Origine : diagnostic `move_game` Arceus / Z-A validé ; **aucun changement de schéma**. `zadlc` est couvert sous `za` (aucune capacité propre au DLC dans `learnset`). `lgpe` et `bdsp` restent hors périmètre.
+
+- **`move_game` (`scripts/phases/phase8n.py`, +517 lignes, 8 743 → 9 260 ; 917 capacités distinctes, aucune capacité normale sans ligne).**
+  - **`la` (+177 lignes)** : 176 capacités présentes dans `learnset` `la` + `165` Lutte. Type et PP depuis PKHeX `MoveInfo` (rang 1, `game-data`), croisés avec Bulbapedia (`{{LegendsMove}}` + liste) et Serebii (blocs reparsés `Legends: Arceus Data` sur `attackdex-swsh`). Styles Agile / Puissant (`agile_power`, `strong_power`, `strong_accuracy`) stockés en JSON dans `extra` sans prose de wiki.
+  - **`za` (+340 lignes)** : 339 capacités présentes dans `learnset` `za` + `920` Lux Nihilum (`dragon`, `special`, puissance 200, recharge 15 s, priorité 0). Type depuis PKHeX `MoveInfo` (rang 1) + Bulbapedia ; `pp = NULL` (Z-A utilise un temps de recharge et les PP PKHeX recopient Écarlate/Violet) ; `accuracy = NULL`. Temps de recharge et données de frames (`cooldown`, `charge_frames`, `attack_loop_frames`) dans `extra`, recoupés Bulbapedia + Serebii (`Legends: Z-A Data` sur `attackdex-sv`).
+- **Priorité.** Reprise des jeux principaux (`sw` sinon `sv` pour `la` ; `sv` sinon `sw` pour `za` ; `0` `manual` pour `920` Lux Nihilum, exclusif à Z-A).
+- **Décisions et écarts consignés (+7 écarts, 7 752 → 7 759, tous résolus par majorité).**
+  - `307` Rafale Feu (`za`) : catégorie `special` (liste Bulbapedia + Poképédia) ; écart du modèle Bulbapedia (`Physical`) consigné (9544).
+  - `459` Hurlement du Temps (`la`) : précision `90` (Bulbapedia + Serebii) ; écart Poképédia (`95`) consigné (9545).
+  - `263` Façade (`za`) : puissance `70` (liste Bulbapedia + Serebii + Poképédia) ; écart du modèle Bulbapedia (`75`) consigné (9543).
+  - `858` Piment Poison (`za`) : recharge `12` s (liste Bulbapedia + Serebii) ; écart du modèle Bulbapedia (`15` s) consigné (9548).
+  - `162` Croc Fatal, `484` Tacle Lourd, `535` Tacle Feu (`za`) : puissance variable ramenée à `NULL` comme en `sv`/`sw` ; valeur interne `1` sur Serebii / modèle Bulbapedia consignée (9542, 9546, 9547).
+  - `464` Trou Noir (`za`) : `special`, puissance `60`, recharge `12` s (unanimous Bulbapedia + Serebii).
+  - 30 capacités `za` sans modèle `{{LegendsZAMove}}` : puissance recoupée Bulbapedia + Serebii, catégorie marquée `single-source` (liste Bulbapedia) et citée.
+- **Tests et publication.** Classe `Phase8nMoveGameLegends` ajoutée dans `tests/test_build.py` ; assertions de `Phase8jEvoAndMoveGame` et `Phase8mVivillonXY` adaptées ; `update_log` 63, version `2026.12.24.3`.

@@ -940,3 +940,4 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 61,translation,*,*,verify,,88,
 62,availability,*,*,verify,,8,
 62,encounter,*,*,verify,,2,
+63,move_game,*,*,verify,,2562,
