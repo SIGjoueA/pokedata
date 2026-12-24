@@ -8096,6 +8096,16 @@ item,190,name,ja,,,ひかりのこな,1
 item,190,name,ko,,,반짝가루,1
 item,190,name,zh-Hans,,,光粉,1
 item,190,name,zh-Hant,,,光粉,1
+item,191,name,de,,,Schlohkraut,1
+item,191,name,en,,,White Herb,1
+item,191,name,es,,,Hierba Blanca,1
+item,191,name,es-419,,,Hierba Blanca,1
+item,191,name,fr,,,Herbe Blanche,1
+item,191,name,it,,,Erbachiara,1
+item,191,name,ja,,,しろいハーブ,1
+item,191,name,ko,,,하양허브,1
+item,191,name,zh-Hans,,,白色香草,1
+item,191,name,zh-Hant,,,白色香草,1
 item,192,name,de,,,Machoschiene,1
 item,192,name,en,,,Macho Brace,1
 item,192,name,es,,,Brazal Firme,1
@@ -8446,6 +8456,16 @@ item,229,name,ja,,,アップグレード,1
 item,229,name,ko,,,업그레이드,1
 item,229,name,zh-Hans,,,升级数据,1
 item,229,name,zh-Hant,,,升級資料,1
+item,230,name,de,,,Muschelglocke,1
+item,230,name,en,,,Shell Bell,1
+item,230,name,es,,,Cascabel Concha,1
+item,230,name,es-419,,,Cascabel Nácar,1
+item,230,name,fr,,,Grelot Coque,1
+item,230,name,it,,,Conchinella,1
+item,230,name,ja,,,かいがらのすず,1
+item,230,name,ko,,,조개껍질방울,1
+item,230,name,zh-Hans,,,贝壳之铃,1
+item,230,name,zh-Hant,,,貝殼之鈴,1
 item,231,name,de,,,Seerauch,1
 item,231,name,en,,,Sea Incense,1
 item,231,name,es,,,Incienso Marino,1
@@ -8606,6 +8626,16 @@ item,252,name,ja,,,きあいのタスキ,1
 item,252,name,ko,,,기합의띠,1
 item,252,name,zh-Hans,,,气势披带,1
 item,252,name,zh-Hant,,,氣勢披帶,1
+item,253,name,de,,,Zoomlinse,1
+item,253,name,en,,,Zoom Lens,1
+item,253,name,es,,,Telescopio,1
+item,253,name,es-419,,,Telescopio,1
+item,253,name,fr,,,Lentille Zoom,1
+item,253,name,it,,,Zoomlente,1
+item,253,name,ja,,,フォーカスレンズ,1
+item,253,name,ko,,,포커스렌즈,1
+item,253,name,zh-Hans,,,对焦镜,1
+item,253,name,zh-Hant,,,對焦鏡,1
 item,254,name,de,,,Metronom,1
 item,254,name,en,,,Metronome,1
 item,254,name,es,,,Metrónomo,1
@@ -9116,6 +9146,26 @@ item,584,name,ja,,,ふうせん,1
 item,584,name,ko,,,풍선,1
 item,584,name,zh-Hans,,,气球,1
 item,584,name,zh-Hant,,,氣球,1
+item,585,name,de,,,Rote Karte,1
+item,585,name,en,,,Red Card,1
+item,585,name,es,,,Tarjeta Roja,1
+item,585,name,es-419,,,Tarjeta Roja,1
+item,585,name,fr,,,Carton Rouge,1
+item,585,name,it,,,Cartelrosso,1
+item,585,name,ja,,,レッドカード,1
+item,585,name,ko,,,레드카드,1
+item,585,name,zh-Hans,,,红牌,1
+item,585,name,zh-Hant,,,紅牌,1
+item,587,name,de,,,Klammerband,1
+item,587,name,en,,,Binding Band,1
+item,587,name,es,,,Banda Atadura,1
+item,587,name,es-419,,,Banda Atadura,1
+item,587,name,fr,,,Bande Étreinte,1
+item,587,name,it,,,Legafascia,1
+item,587,name,ja,,,しめつけバンド,1
+item,587,name,ko,,,조임밴드,1
+item,587,name,zh-Hans,,,紧绑束带,1
+item,587,name,zh-Hant,,,緊綁束帶,1
 item,588,name,de,,,Knolle,1
 item,588,name,en,,,Absorb Bulb,1
 item,588,name,es,,,Tubérculo,1
@@ -9136,6 +9186,16 @@ item,589,name,ja,,,じゅうでんち,1
 item,589,name,ko,,,충전지,1
 item,589,name,zh-Hans,,,充电电池,1
 item,589,name,zh-Hant,,,充電電池,1
+item,590,name,de,,,Fluchtknopf,1
+item,590,name,en,,,Eject Button,1
+item,590,name,es,,,Botón Escape,1
+item,590,name,es-419,,,Botón de Escape,1
+item,590,name,fr,,,Bouton Fuite,1
+item,590,name,it,,,Pulsantefuga,1
+item,590,name,ja,,,だっしゅつボタン,1
+item,590,name,ko,,,탈출버튼,1
+item,590,name,zh-Hans,,,逃脱按键,1
+item,590,name,zh-Hant,,,逃脫按鍵,1
 item,591,name,de,,,Feuerjuwel,1
 item,591,name,en,,,Fire Gem,1
 item,591,name,es,,,Gema Fuego,1
@@ -9416,6 +9476,266 @@ item,689,name,ja,,,ゆきだま,1
 item,689,name,ko,,,눈덩이,1
 item,689,name,zh-Hans,,,雪球,1
 item,689,name,zh-Hant,,,雪球,1
+item,695,name,de,,,Gengarnit,1
+item,695,name,en,,,Gengarite,1
+item,695,name,es,,,Gengarita,1
+item,695,name,es-419,,,Gengarita,1
+item,695,name,fr,,,Ectoplasmite,1
+item,695,name,it,,,Gengarite,1
+item,695,name,ja,,,ゲンガナイト,1
+item,695,name,ko,,,팬텀나이트,1
+item,695,name,zh-Hans,,,耿鬼进化石,1
+item,695,name,zh-Hant,,,耿鬼進化石,1
+item,696,name,de,,,Guardevoirnit,1
+item,696,name,en,,,Gardevoirite,1
+item,696,name,es,,,Gardevoirita,1
+item,696,name,es-419,,,Gardevoirita,1
+item,696,name,fr,,,Gardevoirite,1
+item,696,name,it,,,Gardevoirite,1
+item,696,name,ja,,,サーナイトナイト,1
+item,696,name,ko,,,가디안나이트,1
+item,696,name,zh-Hans,,,沙奈朵进化石,1
+item,696,name,zh-Hant,,,沙奈朵進化石,1
+item,697,name,de,,,Ampharosnit,1
+item,697,name,en,,,Ampharosite,1
+item,697,name,es,,,Ampharosita,1
+item,697,name,es-419,,,Ampharosita,1
+item,697,name,fr,,,Pharampite,1
+item,697,name,it,,,Ampharosite,1
+item,697,name,ja,,,デンリュウナイト,1
+item,697,name,ko,,,전룡나이트,1
+item,697,name,zh-Hans,,,电龙进化石,1
+item,697,name,zh-Hant,,,電龍進化石,1
+item,698,name,de,,,Bisaflornit,1
+item,698,name,en,,,Venusaurite,1
+item,698,name,es,,,Venusaurita,1
+item,698,name,es-419,,,Venusaurita,1
+item,698,name,fr,,,Florizarrite,1
+item,698,name,it,,,Venusaurite,1
+item,698,name,ja,,,フシギバナイト,1
+item,698,name,ko,,,이상해꽃나이트,1
+item,698,name,zh-Hans,,,妙蛙花进化石,1
+item,698,name,zh-Hant,,,妙蛙花進化石,1
+item,699,name,de,,,Gluraknit X,1
+item,699,name,en,,,Charizardite X,1
+item,699,name,es,,,Charizardita X,1
+item,699,name,es-419,,,Charizardita X,1
+item,699,name,fr,,,Dracaufite X,1
+item,699,name,it,,,Charizardite X,1
+item,699,name,ja,,,リザードナイトＸ,1
+item,699,name,ko,,,리자몽나이트X,1
+item,699,name,zh-Hans,,,喷火龙进化石Ｘ,1
+item,699,name,zh-Hant,,,噴火龍進化石Ｘ,1
+item,700,name,de,,,Turtoknit,1
+item,700,name,en,,,Blastoisinite,1
+item,700,name,es,,,Blastoisita,1
+item,700,name,es-419,,,Blastoisita,1
+item,700,name,fr,,,Tortankite,1
+item,700,name,it,,,Blastoisite,1
+item,700,name,ja,,,カメックスナイト,1
+item,700,name,ko,,,거북왕나이트,1
+item,700,name,zh-Hans,,,水箭龟进化石,1
+item,700,name,zh-Hant,,,水箭龜進化石,1
+item,703,name,de,,,Lohgocknit,1
+item,703,name,en,,,Blazikenite,1
+item,703,name,es,,,Blazikenita,1
+item,703,name,es-419,,,Blazikenita,1
+item,703,name,fr,,,Braségalite,1
+item,703,name,it,,,Blazikenite,1
+item,703,name,ja,,,バシャーモナイト,1
+item,703,name,ko,,,번치코나이트,1
+item,703,name,zh-Hans,,,火焰鸡进化石,1
+item,703,name,zh-Hant,,,火焰雞進化石,1
+item,704,name,de,,,Meditalisnit,1
+item,704,name,en,,,Medichamite,1
+item,704,name,es,,,Medichamita,1
+item,704,name,es-419,,,Medichamita,1
+item,704,name,fr,,,Charminite,1
+item,704,name,it,,,Medichamite,1
+item,704,name,ja,,,チャーレムナイト,1
+item,704,name,ko,,,요가램나이트,1
+item,704,name,zh-Hans,,,恰雷姆进化石,1
+item,704,name,zh-Hant,,,恰雷姆進化石,1
+item,705,name,de,,,Hundemonit,1
+item,705,name,en,,,Houndoominite,1
+item,705,name,es,,,Houndoomita,1
+item,705,name,es-419,,,Houndoomita,1
+item,705,name,fr,,,Démolossite,1
+item,705,name,it,,,Houndoomite,1
+item,705,name,ja,,,ヘルガナイト,1
+item,705,name,ko,,,헬가나이트,1
+item,705,name,zh-Hans,,,黑鲁加进化石,1
+item,705,name,zh-Hant,,,黑魯加進化石,1
+item,706,name,de,,,Stollossnit,1
+item,706,name,en,,,Aggronite,1
+item,706,name,es,,,Aggronita,1
+item,706,name,es-419,,,Aggronita,1
+item,706,name,fr,,,Galekingite,1
+item,706,name,it,,,Aggronite,1
+item,706,name,ja,,,ボスゴドラナイト,1
+item,706,name,ko,,,보스로라나이트,1
+item,706,name,zh-Hans,,,波士可多拉进化石,1
+item,706,name,zh-Hant,,,波士可多拉進化石,1
+item,707,name,de,,,Banetteonit,1
+item,707,name,en,,,Banettite,1
+item,707,name,es,,,Banettita,1
+item,707,name,es-419,,,Banettita,1
+item,707,name,fr,,,Branettite,1
+item,707,name,it,,,Banettite,1
+item,707,name,ja,,,ジュペッタナイト,1
+item,707,name,ko,,,다크펫나이트,1
+item,707,name,zh-Hans,,,诅咒娃娃进化石,1
+item,707,name,zh-Hant,,,詛咒娃娃進化石,1
+item,708,name,de,,,Despotarnit,1
+item,708,name,en,,,Tyranitarite,1
+item,708,name,es,,,Tyranitarita,1
+item,708,name,es-419,,,Tyranitarita,1
+item,708,name,fr,,,Tyranocivite,1
+item,708,name,it,,,Tyranitarite,1
+item,708,name,ja,,,バンギラスナイト,1
+item,708,name,ko,,,마기라스나이트,1
+item,708,name,zh-Hans,,,班基拉斯进化石,1
+item,708,name,zh-Hant,,,班基拉斯進化石,1
+item,709,name,de,,,Scheroxnit,1
+item,709,name,en,,,Scizorite,1
+item,709,name,es,,,Scizorita,1
+item,709,name,es-419,,,Scizorita,1
+item,709,name,fr,,,Cizayoxite,1
+item,709,name,it,,,Scizorite,1
+item,709,name,ja,,,ハッサムナイト,1
+item,709,name,ko,,,핫삼나이트,1
+item,709,name,zh-Hans,,,巨钳螳螂进化石,1
+item,709,name,zh-Hant,,,巨鉗螳螂進化石,1
+item,710,name,de,,,Pinsirnit,1
+item,710,name,en,,,Pinsirite,1
+item,710,name,es,,,Pinsirita,1
+item,710,name,es-419,,,Pinsirita,1
+item,710,name,fr,,,Scarabruite,1
+item,710,name,it,,,Pinsirite,1
+item,710,name,ja,,,カイロスナイト,1
+item,710,name,ko,,,쁘사이저나이트,1
+item,710,name,zh-Hans,,,凯罗斯进化石,1
+item,710,name,zh-Hant,,,凱羅斯進化石,1
+item,711,name,de,,,Aerodactylonit,1
+item,711,name,en,,,Aerodactylite,1
+item,711,name,es,,,Aerodactylita,1
+item,711,name,es-419,,,Aerodactylita,1
+item,711,name,fr,,,Ptéraïte,1
+item,711,name,it,,,Aerodactylite,1
+item,711,name,ja,,,プテラナイト,1
+item,711,name,ko,,,프테라나이트,1
+item,711,name,zh-Hans,,,化石翼龙进化石,1
+item,711,name,zh-Hant,,,化石翼龍進化石,1
+item,712,name,de,,,Lucarionit,1
+item,712,name,en,,,Lucarionite,1
+item,712,name,es,,,Lucarita,1
+item,712,name,es-419,,,Lucarita,1
+item,712,name,fr,,,Lucarite,1
+item,712,name,it,,,Lucarite,1
+item,712,name,ja,,,ルカリオナイト,1
+item,712,name,ko,,,루카리오나이트,1
+item,712,name,zh-Hans,,,路卡利欧进化石,1
+item,712,name,zh-Hant,,,路卡利歐進化石,1
+item,713,name,de,,,Rexblisarnit,1
+item,713,name,en,,,Abomasite,1
+item,713,name,es,,,Abomasnowita,1
+item,713,name,es-419,,,Abomasnowita,1
+item,713,name,fr,,,Blizzarite,1
+item,713,name,it,,,Abomasnowite,1
+item,713,name,ja,,,ユキノオナイト,1
+item,713,name,ko,,,눈설왕나이트,1
+item,713,name,zh-Hans,,,暴雪王进化石,1
+item,713,name,zh-Hant,,,暴雪王進化石,1
+item,714,name,de,,,Kangamanit,1
+item,714,name,en,,,Kangaskhanite,1
+item,714,name,es,,,Kangaskhanita,1
+item,714,name,es-419,,,Kangaskhanita,1
+item,714,name,fr,,,Kangourexite,1
+item,714,name,it,,,Kangaskhanite,1
+item,714,name,ja,,,ガルーラナイト,1
+item,714,name,ko,,,캥카나이트,1
+item,714,name,zh-Hans,,,袋兽进化石,1
+item,714,name,zh-Hant,,,袋獸進化石,1
+item,715,name,de,,,Garadosnit,1
+item,715,name,en,,,Gyaradosite,1
+item,715,name,es,,,Gyaradosita,1
+item,715,name,es-419,,,Gyaradosita,1
+item,715,name,fr,,,Léviatorite,1
+item,715,name,it,,,Gyaradosite,1
+item,715,name,ja,,,ギャラドスナイト,1
+item,715,name,ko,,,갸라도스나이트,1
+item,715,name,zh-Hans,,,暴鲤龙进化石,1
+item,715,name,zh-Hant,,,暴鯉龍進化石,1
+item,716,name,de,,,Absolnit,1
+item,716,name,en,,,Absolite,1
+item,716,name,es,,,Absolita,1
+item,716,name,es-419,,,Absolita,1
+item,716,name,fr,,,Absolite,1
+item,716,name,it,,,Absolite,1
+item,716,name,ja,,,アブソルナイト,1
+item,716,name,ko,,,앱솔나이트,1
+item,716,name,zh-Hans,,,阿勃梭鲁进化石,1
+item,716,name,zh-Hant,,,阿勃梭魯進化石,1
+item,717,name,de,,,Gluraknit Y,1
+item,717,name,en,,,Charizardite Y,1
+item,717,name,es,,,Charizardita Y,1
+item,717,name,es-419,,,Charizardita Y,1
+item,717,name,fr,,,Dracaufite Y,1
+item,717,name,it,,,Charizardite Y,1
+item,717,name,ja,,,リザードナイトＹ,1
+item,717,name,ko,,,리자몽나이트Y,1
+item,717,name,zh-Hans,,,喷火龙进化石Ｙ,1
+item,717,name,zh-Hant,,,噴火龍進化石Ｙ,1
+item,718,name,de,,,Simsalanit,1
+item,718,name,en,,,Alakazite,1
+item,718,name,es,,,Alakazamita,1
+item,718,name,es-419,,,Alakazamita,1
+item,718,name,fr,,,Alakazamite,1
+item,718,name,it,,,Alakazamite,1
+item,718,name,ja,,,フーディナイト,1
+item,718,name,ko,,,후디나이트,1
+item,718,name,zh-Hans,,,胡地进化石,1
+item,718,name,zh-Hant,,,胡地進化石,1
+item,719,name,de,,,Skarabornit,1
+item,719,name,en,,,Heracronite,1
+item,719,name,es,,,Heracrossita,1
+item,719,name,es-419,,,Heracrossita,1
+item,719,name,fr,,,Scarhinoïte,1
+item,719,name,it,,,Heracrossite,1
+item,719,name,ja,,,ヘラクロスナイト,1
+item,719,name,ko,,,헤라크로스나이트,1
+item,719,name,zh-Hans,,,赫拉克罗斯进化石,1
+item,719,name,zh-Hant,,,赫拉克羅斯進化石,1
+item,720,name,de,,,Flunkifernit,1
+item,720,name,en,,,Mawilite,1
+item,720,name,es,,,Mawilita,1
+item,720,name,es-419,,,Mawilita,1
+item,720,name,fr,,,Mysdibulite,1
+item,720,name,it,,,Mawilite,1
+item,720,name,ja,,,クチートナイト,1
+item,720,name,ko,,,입치트나이트,1
+item,720,name,zh-Hans,,,大嘴娃进化石,1
+item,720,name,zh-Hant,,,大嘴娃進化石,1
+item,721,name,de,,,Voltensonit,1
+item,721,name,en,,,Manectite,1
+item,721,name,es,,,Manectricita,1
+item,721,name,es-419,,,Manectricita,1
+item,721,name,fr,,,Élecsprintite,1
+item,721,name,it,,,Manectricite,1
+item,721,name,ja,,,ライボルトナイト,1
+item,721,name,ko,,,썬더볼트나이트,1
+item,721,name,zh-Hans,,,雷电兽进化石,1
+item,721,name,zh-Hant,,,雷電獸進化石,1
+item,722,name,de,,,Knakracknit,1
+item,722,name,en,,,Garchompite,1
+item,722,name,es,,,Garchompita,1
+item,722,name,es-419,,,Garchompita,1
+item,722,name,fr,,,Carchacrokite,1
+item,722,name,it,,,Garchompite,1
+item,722,name,ja,,,ガブリアスナイト,1
+item,722,name,ko,,,한카리아스나이트,1
+item,722,name,zh-Hans,,,烈咬陆鲨进化石,1
+item,722,name,zh-Hant,,,烈咬陸鯊進化石,1
 item,731,name,de,,,Feenjuwel,1
 item,731,name,en,,,Fairy Gem,1
 item,731,name,es,,,Gema Hada,1
@@ -9426,6 +9746,166 @@ item,731,name,ja,,,ようせいジュエル,1
 item,731,name,ko,,,페어리주얼,1
 item,731,name,zh-Hans,,,妖精宝石,1
 item,731,name,zh-Hant,,,妖精寶石,1
+item,793,name,de,,,Sumpexnit,1
+item,793,name,en,,,Swampertite,1
+item,793,name,es,,,Swampertita,1
+item,793,name,es-419,,,Swampertita,1
+item,793,name,fr,,,Laggronite,1
+item,793,name,it,,,Swampertite,1
+item,793,name,ja,,,ラグラージナイト,1
+item,793,name,ko,,,대짱이나이트,1
+item,793,name,zh-Hans,,,巨沼怪进化石,1
+item,793,name,zh-Hant,,,巨沼怪進化石,1
+item,794,name,de,,,Gewaldronit,1
+item,794,name,en,,,Sceptilite,1
+item,794,name,es,,,Sceptilita,1
+item,794,name,es-419,,,Sceptilita,1
+item,794,name,fr,,,Jungkite,1
+item,794,name,it,,,Sceptilite,1
+item,794,name,ja,,,ジュカインナイト,1
+item,794,name,ko,,,나무킹나이트,1
+item,794,name,zh-Hans,,,蜥蜴王进化石,1
+item,794,name,zh-Hant,,,蜥蜴王進化石,1
+item,795,name,de,,,Zobirisnit,1
+item,795,name,en,,,Sablenite,1
+item,795,name,es,,,Sableynita,1
+item,795,name,es-419,,,Sableynita,1
+item,795,name,fr,,,Ténéfixite,1
+item,795,name,it,,,Sableyite,1
+item,795,name,ja,,,ヤミラミナイト,1
+item,795,name,ko,,,깜까미나이트,1
+item,795,name,zh-Hans,,,勾魂眼进化石,1
+item,795,name,zh-Hant,,,勾魂眼進化石,1
+item,796,name,de,,,Altarianit,1
+item,796,name,en,,,Altarianite,1
+item,796,name,es,,,Altarianita,1
+item,796,name,es-419,,,Altarianita,1
+item,796,name,fr,,,Altarite,1
+item,796,name,it,,,Altarite,1
+item,796,name,ja,,,チルタリスナイト,1
+item,796,name,ko,,,파비코리나이트,1
+item,796,name,zh-Hans,,,七夕青鸟进化石,1
+item,796,name,zh-Hant,,,七夕青鳥進化石,1
+item,797,name,de,,,Galagladinit,1
+item,797,name,en,,,Galladite,1
+item,797,name,es,,,Galladita,1
+item,797,name,es-419,,,Galladita,1
+item,797,name,fr,,,Gallamite,1
+item,797,name,it,,,Galladite,1
+item,797,name,ja,,,エルレイドナイト,1
+item,797,name,ko,,,엘레이드나이트,1
+item,797,name,zh-Hans,,,艾路雷朵进化石,1
+item,797,name,zh-Hant,,,艾路雷朵進化石,1
+item,798,name,de,,,Ohrdochnit,1
+item,798,name,en,,,Audinite,1
+item,798,name,es,,,Audinita,1
+item,798,name,es-419,,,Audinita,1
+item,798,name,fr,,,Nanméouïte,1
+item,798,name,it,,,Audinite,1
+item,798,name,ja,,,タブンネナイト,1
+item,798,name,ko,,,다부니나이트,1
+item,798,name,zh-Hans,,,差不多娃娃进化石,1
+item,798,name,zh-Hant,,,差不多娃娃進化石,1
+item,799,name,de,,,Metagrossnit,1
+item,799,name,en,,,Metagrossite,1
+item,799,name,es,,,Metagrossita,1
+item,799,name,es-419,,,Metagrossita,1
+item,799,name,fr,,,Métalossite,1
+item,799,name,it,,,Metagrossite,1
+item,799,name,ja,,,メタグロスナイト,1
+item,799,name,ko,,,메타그로스나이트,1
+item,799,name,zh-Hans,,,巨金怪进化石,1
+item,799,name,zh-Hant,,,巨金怪進化石,1
+item,800,name,de,,,Tohaidonit,1
+item,800,name,en,,,Sharpedonite,1
+item,800,name,es,,,Sharpedonita,1
+item,800,name,es-419,,,Sharpedonita,1
+item,800,name,fr,,,Sharpedite,1
+item,800,name,it,,,Sharpedite,1
+item,800,name,ja,,,サメハダナイト,1
+item,800,name,ko,,,샤크니아나이트,1
+item,800,name,zh-Hans,,,巨牙鲨进化石,1
+item,800,name,zh-Hant,,,巨牙鯊進化石,1
+item,801,name,de,,,Lahmusnit,1
+item,801,name,en,,,Slowbronite,1
+item,801,name,es,,,Slowbronita,1
+item,801,name,es-419,,,Slowbronita,1
+item,801,name,fr,,,Flagadossite,1
+item,801,name,it,,,Slowbroite,1
+item,801,name,ja,,,ヤドランナイト,1
+item,801,name,ko,,,야도란나이트,1
+item,801,name,zh-Hans,,,呆壳兽进化石,1
+item,801,name,zh-Hant,,,呆殼獸進化石,1
+item,802,name,de,,,Stahlosnit,1
+item,802,name,en,,,Steelixite,1
+item,802,name,es,,,Steelixita,1
+item,802,name,es-419,,,Steelixita,1
+item,802,name,fr,,,Steelixite,1
+item,802,name,it,,,Steelixite,1
+item,802,name,ja,,,ハガネールナイト,1
+item,802,name,ko,,,강철톤나이트,1
+item,802,name,zh-Hans,,,大钢蛇进化石,1
+item,802,name,zh-Hant,,,大鋼蛇進化石,1
+item,803,name,de,,,Taubossnit,1
+item,803,name,en,,,Pidgeotite,1
+item,803,name,es,,,Pidgeotita,1
+item,803,name,es-419,,,Pidgeotita,1
+item,803,name,fr,,,Roucarnagite,1
+item,803,name,it,,,Pidgeotite,1
+item,803,name,ja,,,ピジョットナイト,1
+item,803,name,ko,,,피죤투나이트,1
+item,803,name,zh-Hans,,,大比鸟进化石,1
+item,803,name,zh-Hant,,,大比鳥進化石,1
+item,804,name,de,,,Firnontornit,1
+item,804,name,en,,,Glalitite,1
+item,804,name,es,,,Glalita,1
+item,804,name,es-419,,,Glalita,1
+item,804,name,fr,,,Oniglalite,1
+item,804,name,it,,,Glalite,1
+item,804,name,ja,,,オニゴーリナイト,1
+item,804,name,ko,,,얼음귀신나이트,1
+item,804,name,zh-Hans,,,冰鬼护进化石,1
+item,804,name,zh-Hant,,,冰鬼護進化石,1
+item,808,name,de,,,Cameruptnit,1
+item,808,name,en,,,Cameruptite,1
+item,808,name,es,,,Cameruptita,1
+item,808,name,es-419,,,Cameruptita,1
+item,808,name,fr,,,Caméruptite,1
+item,808,name,it,,,Cameruptite,1
+item,808,name,ja,,,バクーダナイト,1
+item,808,name,ko,,,폭타나이트,1
+item,808,name,zh-Hans,,,喷火驼进化石,1
+item,808,name,zh-Hant,,,噴火駝進化石,1
+item,809,name,de,,,Schlapornit,1
+item,809,name,en,,,Lopunnite,1
+item,809,name,es,,,Lopunnita,1
+item,809,name,es-419,,,Lopunnita,1
+item,809,name,fr,,,Lockpinite,1
+item,809,name,it,,,Lopunnite,1
+item,809,name,ja,,,ミミロップナイト,1
+item,809,name,ko,,,이어롭나이트,1
+item,809,name,zh-Hans,,,长耳兔进化石,1
+item,809,name,zh-Hant,,,長耳兔進化石,1
+item,810,name,de,,,Brutalandanit,1
+item,810,name,en,,,Salamencite,1
+item,810,name,es,,,Salamencita,1
+item,810,name,es-419,,,Salamencita,1
+item,810,name,fr,,,Drattakite,1
+item,810,name,it,,,Salamencite,1
+item,810,name,ja,,,ボーマンダナイト,1
+item,810,name,ko,,,보만다나이트,1
+item,810,name,zh-Hans,,,暴飞龙进化石,1
+item,810,name,zh-Hant,,,暴飛龍進化石,1
+item,811,name,de,,,Bibornit,1
+item,811,name,en,,,Beedrillite,1
+item,811,name,es,,,Beedrillita,1
+item,811,name,es-419,,,Beedrillita,1
+item,811,name,fr,,,Dardargnite,1
+item,811,name,it,,,Beedrillite,1
+item,811,name,ja,,,スピアナイト,1
+item,811,name,ko,,,독침붕나이트,1
+item,811,name,zh-Hans,,,大针蜂进化石,1
+item,811,name,zh-Hant,,,大針蜂進化石,1
 item,885,name,de,,,Eisstein,1
 item,885,name,en,,,Ice Stone,1
 item,885,name,es,,,Piedra Hielo,1
@@ -9436,6 +9916,16 @@ item,885,name,ja,,,こおりのいし,1
 item,885,name,ko,,,얼음의돌,1
 item,885,name,zh-Hans,,,冰之石,1
 item,885,name,zh-Hant,,,冰之石,1
+item,896,name,de,,,Feldbeschichtung,1
+item,896,name,en,,,Terrain Extender,1
+item,896,name,es,,,Cubresuelos,1
+item,896,name,es-419,,,Cubresuelos,1
+item,896,name,fr,,,Champ’Duit,1
+item,896,name,it,,,Fissacampo,1
+item,896,name,ja,,,グランドコート,1
+item,896,name,ko,,,그라운드코트,1
+item,896,name,zh-Hans,,,大地膜,1
+item,896,name,zh-Hant,,,大地膜,1
 item,898,name,de,,,Elektro-Samen,1
 item,898,name,en,,,Electric Seed,1
 item,898,name,es,,,Semilla Electro,1
@@ -9566,6 +10056,16 @@ item,1677,name,ja,,,ノロイノヨロイ,1
 item,1677,name,ko,,,저주받은갑옷,1
 item,1677,name,zh-Hans,,,咒术之铠,1
 item,1677,name,zh-Hant,,,詛咒之鎧,1
+item,1699,name,de,,,Kopierkraut,1
+item,1699,name,en,,,Mirror Herb,1
+item,1699,name,es,,,Hierba Copia,1
+item,1699,name,es-419,,,Hierba Copia,1
+item,1699,name,fr,,,Feuille Copieuse,1
+item,1699,name,it,,,Foglia carbone,1
+item,1699,name,ja,,,ものまねハーブ,1
+item,1699,name,ko,,,흉내허브,1
+item,1699,name,zh-Hans,,,模仿香草,1
+item,1699,name,zh-Hant,,,模仿香草,1
 item,2045,name,de,,,Glorienrüstung,1
 item,2045,name,en,,,Auspicious Armor,1
 item,2045,name,es,,,Armadura Auspiciosa,1
@@ -9656,6 +10156,396 @@ item,2232,name,ja,,,ふくごうきんぞく,1
 item,2232,name,ko,,,복합금속,1
 item,2232,name,zh-Hans,,,复合金属,1
 item,2232,name,zh-Hant,,,複合金屬,1
+item,2233,name,de,,,Pixinit,1
+item,2233,name,en,,,Clefablite,1
+item,2233,name,es,,,Clefablita,1
+item,2233,name,es-419,,,Clefablita,1
+item,2233,name,fr,,,Mélodelfite,1
+item,2233,name,it,,,Clefablite,1
+item,2233,name,ja,,,ピクシナイト,1
+item,2233,name,ko,,,픽시나이트,1
+item,2233,name,zh-Hans,,,皮可西进化石,1
+item,2233,name,zh-Hant,,,皮可西進化石,1
+item,2234,name,de,,,Sarzenianit,1
+item,2234,name,en,,,Victreebelite,1
+item,2234,name,es,,,Victreebelita,1
+item,2234,name,es-419,,,Victreebelita,1
+item,2234,name,fr,,,Empiflorite,1
+item,2234,name,it,,,Victreebelite,1
+item,2234,name,ja,,,ウツボットナイト,1
+item,2234,name,ko,,,우츠보트나이트,1
+item,2234,name,zh-Hans,,,大食花进化石,1
+item,2234,name,zh-Hant,,,大食花進化石,1
+item,2235,name,de,,,Starmienit,1
+item,2235,name,en,,,Starminite,1
+item,2235,name,es,,,Starmita,1
+item,2235,name,es-419,,,Starmita,1
+item,2235,name,fr,,,Starossite,1
+item,2235,name,it,,,Starmite,1
+item,2235,name,ja,,,スターミナイト,1
+item,2235,name,ko,,,아쿠스타나이트,1
+item,2235,name,zh-Hans,,,宝石海星进化石,1
+item,2235,name,zh-Hant,,,寶石海星進化石,1
+item,2236,name,de,,,Dragoranit,1
+item,2236,name,en,,,Dragoninite,1
+item,2236,name,es,,,Dragonitita,1
+item,2236,name,es-419,,,Dragonitita,1
+item,2236,name,fr,,,Dracolossite,1
+item,2236,name,it,,,Dragonitite,1
+item,2236,name,ja,,,カイリュナイト,1
+item,2236,name,ko,,,망나뇽나이트,1
+item,2236,name,zh-Hans,,,快龙进化石,1
+item,2236,name,zh-Hant,,,快龍進化石,1
+item,2237,name,de,,,Meganienit,1
+item,2237,name,en,,,Meganiumite,1
+item,2237,name,es,,,Meganiumita,1
+item,2237,name,es-419,,,Meganiumita,1
+item,2237,name,fr,,,Méganiumite,1
+item,2237,name,it,,,Meganiumite,1
+item,2237,name,ja,,,メガニウムナイト,1
+item,2237,name,ko,,,메가니움나이트,1
+item,2237,name,zh-Hans,,,大竺葵进化石,1
+item,2237,name,zh-Hant,,,大竺葵進化石,1
+item,2238,name,de,,,Impergatornit,1
+item,2238,name,en,,,Feraligite,1
+item,2238,name,es,,,Feraligatrita,1
+item,2238,name,es-419,,,Feraligatrita,1
+item,2238,name,fr,,,Aligatueurite,1
+item,2238,name,it,,,Feraligatrite,1
+item,2238,name,ja,,,オーダイルナイト,1
+item,2238,name,ko,,,장크로다일나이트,1
+item,2238,name,zh-Hans,,,大力鳄进化石,1
+item,2238,name,zh-Hant,,,大力鱷進化石,1
+item,2239,name,de,,,Panzaeronit,1
+item,2239,name,en,,,Skarmorite,1
+item,2239,name,es,,,Skarmorita,1
+item,2239,name,es-419,,,Skarmorita,1
+item,2239,name,fr,,,Airmurite,1
+item,2239,name,it,,,Skarmorite,1
+item,2239,name,ja,,,エアームドナイト,1
+item,2239,name,ko,,,무장조나이트,1
+item,2239,name,zh-Hans,,,盔甲鸟进化石,1
+item,2239,name,zh-Hant,,,盔甲鳥進化石,1
+item,2240,name,de,,,Frosdedjenit,1
+item,2240,name,en,,,Froslassite,1
+item,2240,name,es,,,Froslassita,1
+item,2240,name,es-419,,,Froslassita,1
+item,2240,name,fr,,,Momartikite,1
+item,2240,name,it,,,Froslassite,1
+item,2240,name,ja,,,ユキメノコナイト,1
+item,2240,name,ko,,,눈여아나이트,1
+item,2240,name,zh-Hans,,,雪妖女进化石,1
+item,2240,name,zh-Hant,,,雪妖女進化石,1
+item,2243,name,de,,,Flambirexonit,1
+item,2243,name,en,,,Emboarite,1
+item,2243,name,es,,,Emboarita,1
+item,2243,name,es-419,,,Emboarita,1
+item,2243,name,fr,,,Roitiflamite,1
+item,2243,name,it,,,Emboarite,1
+item,2243,name,ja,,,エンブオナイト,1
+item,2243,name,ko,,,염무왕나이트,1
+item,2243,name,zh-Hans,,,炎武王进化石,1
+item,2243,name,zh-Hant,,,炎武王進化石,1
+item,2244,name,de,,,Stalobornit,1
+item,2244,name,en,,,Excadrite,1
+item,2244,name,es,,,Excadrillita,1
+item,2244,name,es-419,,,Excadrillita,1
+item,2244,name,fr,,,Minotaupite,1
+item,2244,name,it,,,Excadrillite,1
+item,2244,name,ja,,,ドリュウズナイト,1
+item,2244,name,ko,,,몰드류나이트,1
+item,2244,name,zh-Hans,,,龙头地鼠进化石,1
+item,2244,name,zh-Hant,,,龍頭地鼠進化石,1
+item,2245,name,de,,,Cerapendranit,1
+item,2245,name,en,,,Scolipite,1
+item,2245,name,es,,,Scolipedita,1
+item,2245,name,es-419,,,Scolipedita,1
+item,2245,name,fr,,,Brutapodite,1
+item,2245,name,it,,,Scolipedite,1
+item,2245,name,ja,,,ペンドラナイト,1
+item,2245,name,ko,,,펜드라나이트,1
+item,2245,name,zh-Hans,,,蜈蚣王进化石,1
+item,2245,name,zh-Hant,,,蜈蚣王進化石,1
+item,2246,name,de,,,Irokexonit,1
+item,2246,name,en,,,Scraftinite,1
+item,2246,name,es,,,Scraftita,1
+item,2246,name,es-419,,,Scraftita,1
+item,2246,name,fr,,,Baggaïdite,1
+item,2246,name,it,,,Scraftite,1
+item,2246,name,ja,,,ズルズキナイト,1
+item,2246,name,ko,,,곤율거니나이트,1
+item,2246,name,zh-Hans,,,头巾混混进化石,1
+item,2246,name,zh-Hant,,,頭巾混混進化石,1
+item,2247,name,de,,,Zapplarangonit,1
+item,2247,name,en,,,Eelektrossite,1
+item,2247,name,es,,,Eelektrossita,1
+item,2247,name,es-419,,,Eelektrossita,1
+item,2247,name,fr,,,Ohmassacrite,1
+item,2247,name,it,,,Eelektrossite,1
+item,2247,name,ja,,,シビルドナイト,1
+item,2247,name,ko,,,저리더프나이트,1
+item,2247,name,zh-Hans,,,麻麻鳗鱼王进化石,1
+item,2247,name,zh-Hant,,,麻麻鰻魚王進化石,1
+item,2248,name,de,,,Skelabranit,1
+item,2248,name,en,,,Chandelurite,1
+item,2248,name,es,,,Chandelurita,1
+item,2248,name,es-419,,,Chandelurita,1
+item,2248,name,fr,,,Lugulabrite,1
+item,2248,name,it,,,Chandelurite,1
+item,2248,name,ja,,,シャンデラナイト,1
+item,2248,name,ko,,,샹델라나이트,1
+item,2248,name,zh-Hans,,,水晶灯火灵进化石,1
+item,2248,name,zh-Hant,,,水晶燈火靈進化石,1
+item,2249,name,de,,,Brigaronit,1
+item,2249,name,en,,,Chesnaughtite,1
+item,2249,name,es,,,Chesnaughtita,1
+item,2249,name,es-419,,,Chesnaughtita,1
+item,2249,name,fr,,,Blindépiquite,1
+item,2249,name,it,,,Chesnaughtite,1
+item,2249,name,ja,,,ブリガロナイト,1
+item,2249,name,ko,,,브리가론나이트,1
+item,2249,name,zh-Hans,,,布里卡隆进化石,1
+item,2249,name,zh-Hant,,,布里卡隆進化石,1
+item,2250,name,de,,,Fennexisnit,1
+item,2250,name,en,,,Delphoxite,1
+item,2250,name,es,,,Delphoxita,1
+item,2250,name,es-419,,,Delphoxita,1
+item,2250,name,fr,,,Goupelinite,1
+item,2250,name,it,,,Delphoxite,1
+item,2250,name,ja,,,マフォクシナイト,1
+item,2250,name,ko,,,마폭시나이트,1
+item,2250,name,zh-Hans,,,妖火红狐进化石,1
+item,2250,name,zh-Hant,,,妖火紅狐進化石,1
+item,2251,name,de,,,Quajutsunit,1
+item,2251,name,en,,,Greninjite,1
+item,2251,name,es,,,Greninjanita,1
+item,2251,name,es-419,,,Greninjanita,1
+item,2251,name,fr,,,Amphinolite,1
+item,2251,name,it,,,Greninjite,1
+item,2251,name,ja,,,ゲッコウガナイト,1
+item,2251,name,ko,,,개굴닌자나이트,1
+item,2251,name,zh-Hans,,,甲贺忍蛙进化石,1
+item,2251,name,zh-Hant,,,甲賀忍蛙進化石,1
+item,2252,name,de,,,Pyroleonit,1
+item,2252,name,en,,,Pyroarite,1
+item,2252,name,es,,,Pyroarita,1
+item,2252,name,es-419,,,Pyroarita,1
+item,2252,name,fr,,,Néméliosite,1
+item,2252,name,it,,,Pyroarite,1
+item,2252,name,ja,,,カエンジシナイト,1
+item,2252,name,ko,,,화염레오나이트,1
+item,2252,name,zh-Hans,,,火炎狮进化石,1
+item,2252,name,zh-Hant,,,火炎獅進化石,1
+item,2253,name,de,,,Floetteonit,1
+item,2253,name,en,,,Floettite,1
+item,2253,name,es,,,Floettita,1
+item,2253,name,es-419,,,Floettita,1
+item,2253,name,fr,,,Floettite,1
+item,2253,name,it,,,Floettite,1
+item,2253,name,ja,,,フラエッテナイト,1
+item,2253,name,ko,,,플라엣테나이트,1
+item,2253,name,zh-Hans,,,花叶蒂进化石,1
+item,2253,name,zh-Hant,,,花葉蒂進化石,1
+item,2254,name,de,,,Calamaneronit,1
+item,2254,name,en,,,Malamarite,1
+item,2254,name,es,,,Malamarita,1
+item,2254,name,es-419,,,Malamarita,1
+item,2254,name,fr,,,Sepiatrocite,1
+item,2254,name,it,,,Malamarite,1
+item,2254,name,ja,,,カラマネナイト,1
+item,2254,name,ko,,,칼라마네로나이트,1
+item,2254,name,zh-Hans,,,乌贼王进化石,1
+item,2254,name,zh-Hant,,,烏賊王進化石,1
+item,2255,name,de,,,Thanathoranit,1
+item,2255,name,en,,,Barbaracite,1
+item,2255,name,es,,,Barbaraclita,1
+item,2255,name,es-419,,,Barbaraclita,1
+item,2255,name,fr,,,Golgopathite,1
+item,2255,name,it,,,Barbaraclite,1
+item,2255,name,ja,,,ガメノデスナイト,1
+item,2255,name,ko,,,거북손데스나이트,1
+item,2255,name,zh-Hans,,,龟足巨铠进化石,1
+item,2255,name,zh-Hant,,,龜足巨鎧進化石,1
+item,2256,name,de,,,Tandraknit,1
+item,2256,name,en,,,Dragalgite,1
+item,2256,name,es,,,Dragalgita,1
+item,2256,name,es-419,,,Dragalgita,1
+item,2256,name,fr,,,Kravarekite,1
+item,2256,name,it,,,Dragalgite,1
+item,2256,name,ja,,,ドラミドナイト,1
+item,2256,name,ko,,,드래캄나이트,1
+item,2256,name,zh-Hans,,,毒藻龙进化石,1
+item,2256,name,zh-Hant,,,毒藻龍進化石,1
+item,2257,name,de,,,Resladeronit,1
+item,2257,name,en,,,Hawluchanite,1
+item,2257,name,es,,,Hawluchanita,1
+item,2257,name,es-419,,,Hawluchanita,1
+item,2257,name,fr,,,Brutalibrite,1
+item,2257,name,it,,,Hawluchite,1
+item,2257,name,ja,,,ルチャブルナイト,1
+item,2257,name,ko,,,루차불나이트,1
+item,2257,name,zh-Hans,,,摔角鹰人进化石,1
+item,2257,name,zh-Hant,,,摔角鷹人進化石,1
+item,2259,name,de,,,Sen-Longnit,1
+item,2259,name,en,,,Drampanite,1
+item,2259,name,es,,,Drampanita,1
+item,2259,name,es-419,,,Drampanita,1
+item,2259,name,fr,,,Draïeulite,1
+item,2259,name,it,,,Drampite,1
+item,2259,name,ja,,,ジジーロナイト,1
+item,2259,name,ko,,,할비롱나이트,1
+item,2259,name,zh-Hans,,,老翁龙进化石,1
+item,2259,name,zh-Hant,,,老翁龍進化石,1
+item,2261,name,de,,,Legiosnit,1
+item,2261,name,en,,,Falinksite,1
+item,2261,name,es,,,Falinksita,1
+item,2261,name,es-419,,,Falinksita,1
+item,2261,name,fr,,,Hexadronite,1
+item,2261,name,it,,,Falinksite,1
+item,2261,name,ja,,,タイレーツナイト,1
+item,2261,name,ko,,,대여르나이트,1
+item,2261,name,zh-Hans,,,列阵兵进化石,1
+item,2261,name,zh-Hant,,,列陣兵進化石,1
+item,2262,name,de,,,Raichunit X,1
+item,2262,name,en,,,Raichunite X,1
+item,2262,name,es,,,Raichunita X,1
+item,2262,name,es-419,,,Raichunita X,1
+item,2262,name,fr,,,Raichuïte X,1
+item,2262,name,it,,,Raichuite X,1
+item,2262,name,ja,,,ライチュウナイトＸ,1
+item,2262,name,ko,,,라이츄나이트X,1
+item,2262,name,zh-Hans,,,雷丘进化石Ｘ,1
+item,2262,name,zh-Hant,,,雷丘進化石Ｘ,1
+item,2263,name,de,,,Raichunit Y,1
+item,2263,name,en,,,Raichunite Y,1
+item,2263,name,es,,,Raichunita Y,1
+item,2263,name,es-419,,,Raichunita Y,1
+item,2263,name,fr,,,Raichuïte Y,1
+item,2263,name,it,,,Raichuite Y,1
+item,2263,name,ja,,,ライチュウナイトＹ,1
+item,2263,name,ko,,,라이츄나이트Y,1
+item,2263,name,zh-Hans,,,雷丘进化石Ｙ,1
+item,2263,name,zh-Hant,,,雷丘進化石Ｙ,1
+item,2264,name,de,,,Palimpalimonit,1
+item,2264,name,en,,,Chimechite,1
+item,2264,name,es,,,Chimechita,1
+item,2264,name,es-419,,,Chimechita,1
+item,2264,name,fr,,,Éokite,1
+item,2264,name,it,,,Chimechite,1
+item,2264,name,ja,,,チリーンナイト,1
+item,2264,name,ko,,,치렁나이트,1
+item,2264,name,zh-Hans,,,风铃铃进化石,1
+item,2264,name,zh-Hant,,,風鈴鈴進化石,1
+item,2265,name,de,,,Absolnit Z,1
+item,2265,name,en,,,Absolite Z,1
+item,2265,name,es,,,Absolita Z,1
+item,2265,name,es-419,,,Absolita Z,1
+item,2265,name,fr,,,Absolite Z,1
+item,2265,name,it,,,Absolite Z,1
+item,2265,name,ja,,,アブソルナイトＺ,1
+item,2265,name,ko,,,앱솔나이트Z,1
+item,2265,name,zh-Hans,,,阿勃梭鲁进化石Ｚ,1
+item,2265,name,zh-Hant,,,阿勃梭魯進化石Ｚ,1
+item,2266,name,de,,,Staraptornit,1
+item,2266,name,en,,,Staraptite,1
+item,2266,name,es,,,Staraptorita,1
+item,2266,name,es-419,,,Staraptorita,1
+item,2266,name,fr,,,Étouraptorite,1
+item,2266,name,it,,,Staraptorite,1
+item,2266,name,ja,,,ムクホークナイト,1
+item,2266,name,ko,,,찌르호크나이트,1
+item,2266,name,zh-Hans,,,姆克鹰进化石,1
+item,2266,name,zh-Hant,,,姆克鷹進化石,1
+item,2267,name,de,,,Knakracknit Z,1
+item,2267,name,en,,,Garchompite Z,1
+item,2267,name,es,,,Garchompita Z,1
+item,2267,name,es-419,,,Garchompita Z,1
+item,2267,name,fr,,,Carchacrokite Z,1
+item,2267,name,it,,,Garchompite Z,1
+item,2267,name,ja,,,ガブリアスナイトＺ,1
+item,2267,name,ko,,,한카리아스나이트Z,1
+item,2267,name,zh-Hans,,,烈咬陆鲨进化石Ｚ,1
+item,2267,name,zh-Hant,,,烈咬陸鯊進化石Ｚ,1
+item,2268,name,de,,,Lucarionit Z,1
+item,2268,name,en,,,Lucarionite Z,1
+item,2268,name,es,,,Lucarita Z,1
+item,2268,name,es-419,,,Lucarita Z,1
+item,2268,name,fr,,,Lucarite Z,1
+item,2268,name,it,,,Lucarite Z,1
+item,2268,name,ja,,,ルカリオナイトＺ,1
+item,2268,name,ko,,,루카리오나이트Z,1
+item,2268,name,zh-Hans,,,路卡利欧进化石Ｚ,1
+item,2268,name,zh-Hant,,,路卡利歐進化石Ｚ,1
+item,2269,name,de,,,Golgantesnit,1
+item,2269,name,en,,,Golurkite,1
+item,2269,name,es,,,Golurkita,1
+item,2269,name,es-419,,,Golurkita,1
+item,2269,name,fr,,,Golemastokite,1
+item,2269,name,it,,,Golurkite,1
+item,2269,name,ja,,,ゴルーグナイト,1
+item,2269,name,ko,,,골루그나이트,1
+item,2269,name,zh-Hans,,,泥偶巨人进化石,1
+item,2269,name,zh-Hant,,,泥偶巨人進化石,1
+item,2270,name,de,,,Psiaugonit,1
+item,2270,name,en,,,Meowsticite,1
+item,2270,name,es,,,Meowsticita,1
+item,2270,name,es-419,,,Meowsticita,1
+item,2270,name,fr,,,Mistigrixite,1
+item,2270,name,it,,,Meowsticite,1
+item,2270,name,ja,,,ニャオニクスナイト,1
+item,2270,name,ko,,,냐오닉스나이트,1
+item,2270,name,zh-Hans,,,超能妙喵进化石,1
+item,2270,name,zh-Hant,,,超能妙喵進化石,1
+item,2271,name,de,,,Krawellonit,1
+item,2271,name,en,,,Crabominite,1
+item,2271,name,es,,,Crabominablita,1
+item,2271,name,es-419,,,Crabominablita,1
+item,2271,name,fr,,,Crabominablite,1
+item,2271,name,it,,,Crabominablite,1
+item,2271,name,ja,,,ケケンカニナイト,1
+item,2271,name,ko,,,모단단게나이트,1
+item,2271,name,zh-Hans,,,好胜毛蟹进化石,1
+item,2271,name,zh-Hant,,,好勝毛蟹進化石,1
+item,2272,name,de,,,Tectassnit,1
+item,2272,name,en,,,Golisopite,1
+item,2272,name,es,,,Golisopodita,1
+item,2272,name,es-419,,,Golisopodita,1
+item,2272,name,fr,,,Sarmuraïte,1
+item,2272,name,it,,,Golisopodite,1
+item,2272,name,ja,,,グソクムシャナイト,1
+item,2272,name,ko,,,갑주무사나이트,1
+item,2272,name,zh-Hans,,,具甲武者进化石,1
+item,2272,name,zh-Hant,,,具甲武者進化石,1
+item,2274,name,de,,,Halupenjonit,1
+item,2274,name,en,,,Scovillainite,1
+item,2274,name,es,,,Scovillainita,1
+item,2274,name,es-419,,,Scovillainita,1
+item,2274,name,fr,,,Scovilainite,1
+item,2274,name,it,,,Scovillainite,1
+item,2274,name,ja,,,スコヴィラナイト,1
+item,2274,name,ko,,,스코빌런나이트,1
+item,2274,name,zh-Hans,,,狠辣椒进化石,1
+item,2274,name,zh-Hant,,,狠辣椒進化石,1
+item,2275,name,de,,,Espinodonit,1
+item,2275,name,en,,,Baxcalibrite,1
+item,2275,name,es,,,Baxcaliburita,1
+item,2275,name,es-419,,,Baxcaliburita,1
+item,2275,name,fr,,,Glaivodite,1
+item,2275,name,it,,,Baxcaliburite,1
+item,2275,name,ja,,,セグレイブナイト,1
+item,2275,name,ko,,,드닐레이브나이트,1
+item,2275,name,zh-Hans,,,戟脊龙进化石,1
+item,2275,name,zh-Hant,,,戟脊龍進化石,1
+item,2277,name,de,,,Lumifloranit,1
+item,2277,name,en,,,Glimmoranite,1
+item,2277,name,es,,,Glimmoranita,1
+item,2277,name,es-419,,,Glimmoranita,1
+item,2277,name,fr,,,Floréclatite,1
+item,2277,name,it,,,Glimmorite,1
+item,2277,name,ja,,,キラフロルナイト,1
+item,2277,name,ko,,,킬라플로르나이트,1
+item,2277,name,zh-Hans,,,晶光花进化石,1
+item,2277,name,zh-Hant,,,晶光花進化石,1
 item,2279,name,de,,,Hibisbeere,1
 item,2279,name,en,,,Roseli Berry,1
 item,2279,name,es,,,Baya Hibis,1

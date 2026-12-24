@@ -944,3 +944,7 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 64,availability,*,*,verify,,6,
 64,encounter,*,*,verify,,26,
 65,move_game,*,*,verify,,2956,
+66,item,*,*,verify,,89,
+66,item_game,*,*,verify,,327,
+66,move_game,*,*,verify,,2092,
+66,translation,*,*,verify,,890,

@@ -238,11 +238,25 @@ def main():
                                             "items": {str(i): item_names[i] for i in used if i in item_names}})
         clist.append({"id": c["id"], "species": sorted(chain_species[c["id"]])})
     write("evolution/index.json", clist)
+    item_games = collections.defaultdict(dict)
+    for r in q("SELECT * FROM item_game"):
+        key = rk(r["item_id"], r["game_id"])
+        if not okv("item_game", key):
+            continue
+        e = {"price": r["price"] if (r["price"] is not None and okv("item_game", key, "price")) else None}
+        if r["game_index"] is not None:
+            e["game_index"] = r["game_index"]
+        if r["extra"]:
+            try: e["extra"] = json.loads(r["extra"])
+            except (TypeError, ValueError): e["extra"] = r["extra"]
+        item_games[r["item_id"]][r["game_id"]] = e
     ilist = []
     for r in q("SELECT * FROM item ORDER BY id"):
         if okv("item", rk(r["id"])):
             o = {"id": r["id"], "slug": r["slug"], "category": r["category"], "names": names[("item", str(r["id"]))],
                  "aliases": aliases[("item", str(r["id"]))]}
+            if item_games.get(r["id"]):
+                o["games"] = dict(sorted(item_games[r["id"]].items(), key=lambda kv: game_order.index(kv[0])))
             write(f"item/{r['id']}.json", o)
             ilist.append({"id": r["id"], "slug": r["slug"], "names": o["names"]})
     write("item/index.json", ilist)
@@ -1105,7 +1119,7 @@ def main():
         write("map/index.json", {"note": "phase 6, liens seulement ; un fichier par jeu traité", "games": map_index})
     counts = {"species": len(index), "forms": len(form_objs), "abilities": len(alist), "games": len(glist),
               "translations": db.execute("SELECT COUNT(*) FROM translation").fetchone()[0],
-              "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist), "form_held_items": n_held,
+              "evolution_chains": len(clist), "evolutions": sum(len(v) for v in chains.values()), "items": len(ilist), "item_game": db.execute("SELECT COUNT(*) FROM item_game").fetchone()[0], "form_held_items": n_held,
               "pokedexes": len(dlist), "pokedex_entries": sum(d["count"] for d in dlist),
               "moves": len(mlist), "move_game": db.execute("SELECT COUNT(*) FROM move_game").fetchone()[0],
               "machines": db.execute("SELECT COUNT(*) FROM machine").fetchone()[0],

@@ -1131,3 +1131,23 @@ Origine : examen des sujets restants du 24/12/2026 (demande « Fait A ») ; **au
 - **Conservé.** Lot 8o inchangé (`availability` 55 165, `encounter` 68 081).
 - **Hors périmètre.** Capacités et objets propres à Champions ; nouveautés GO en attente ; Caverne de la Crique.
 - **Tests et publication.** Classe `Phase8pMoveGameLgpeBdsp` ajoutée ; assertions de `Phase8jEvoAndMoveGame`, `Phase8nMoveGameLegends` et `Phase8oVivillonSV` adaptées ; `update_log` 65, version `2026.12.24.5`.
+
+## 76. Lot 8q : Pokémon Champions — `move_game` (522 capacités) et `item` / `item_game` (173 objets de combat, hors tickets) (données 2026.12.24.6, schéma 1.12.0 inchangé)
+
+Origine : comptage préalable et validation explicite « Capacités + objets de combat » (sans les tickets) ; **aucun changement de schéma** (`1.12.0`).
+
+- **`move_game` (`scripts/phases/phase8q.py`, +522 lignes, 9 999 → 10 521 ; `game_id = 'champions'`).**
+  - Les 522 capacités disponibles de Pokémon Champions (Serebii `attackdex-champions`, toutes déjà présentes dans `move`), `is_usable = 1`.
+  - **PP :** règle fixe propre à Champions (5→8, 10→12, 15→16, ≥20→20, 1→1, plus les 10 exceptions confirmées par Serebii et Bulbapedia : Abri, Bouclier Royal, Blockhaus, Pico-Défense, Tempête de Sable, Chute de Neige, Vœu, Vole-Force, Bec-Canon à 8 PP ; Tranche-Nuit à 20 PP) ; 522/522 `unanimous` sur `type_pp`.
+  - **Capacités modifiées (30) :** accord Serebii + Bulbapedia sur tous les changements, dont les types (`74` Croissance → Plante, `779` Piège de Venin/Snap Trap → Acier), les puissances (16 capacités), les précisions (dont les 5 ajustements v1.3.0 : `103` Grincement, `157` Éboulement 95 %, `211` Ailes d'Acier, `319` Strido-Son, `524` Souffle Glacé à 100 %) et les chances d'effet secondaire (`157` 20 %, `442` Tête de Fer 20 %, `585` Pouvoir Lunaire 10 %, `827` Griffes Funestes 30 %). `775` Dracacophonie : précision `NULL`.
+  - **Puissance variable :** `462` Presse et `912` Tacle Lourd/Hard Press conservées à `power = NULL` (comme Bulbapedia et la série principale ; 2 écarts consignés sur le tableau Serebii qui affiche la borne max 120 / 100).
+- **`item` (+89 lignes, 222 → 311) et `translation` (+890 noms en 10 langues, 2 220 → 3 110).**
+  - 8 objets tenus (`held-items`) et 81 Méga-Gemmes (`mega-stones`), tous identifiés par leur ID PokeAPI et traduits dans les 10 langues officielles depuis PKHeX `names_moves_items.json` (rang 1, `game-data`) + PokeAPI.
+- **`item_game` (+173 lignes, 0 → 173 ; `game_id = 'champions'`).**
+  - 64 objets tenus + 81 Méga-Gemmes + 28 Baies (les 36 objets divers / tickets de la section 3 Serebii sont exclus).
+  - Prix en VP (`extra = {"currency":"VP"}`) : 145 `unanimous` (Serebii + Bulbapedia Frontier Shop, 0 écart de prix), 9 `single-source` (Bulbapedia, Serebii indiquant `??? VP`), 19 `price = NULL` (objets de départ, tutoriel Méga-Évolution, don ou dépôt HOME ; présence `single-source` Serebii).
+  - Note d'écart de couverture : Bulbapedia `Shop (Champions)` liste en plus `Adrenaline Orb` (classé en section 3 sur Serebii) et 4 Méga-Gemmes (`Latiasite`, `Latiosite`, `Heatranite`, `Tatsugirinite`), laissés hors du périmètre des 173 objets retenu.
+- **Export API (`scripts/export_api.py`).** Export additif des lignes `item_game` dans `item/{id}.json` (clé `games`) et du compteur `item_game` dans `index.json`.
+- **Écarts consignés (+3, 7 941 → 7 944 ; ouverts inchangés à 2 117).** 2 sur `move_game.power` (`462`, `912`), 1 sur la traduction coréenne de la Floettite (`2253`, tranché par PKHeX `game-data`).
+- **Hors périmètre.** Learnsets Champions, 36 divers/tickets Champions.
+- **Tests et publication.** Classe `Phase8qChampionsMovesAndItems` ajoutée ; assertions de `Phase8jEvoAndMoveGame`, `Phase8kAbilityDescAndHeldItems`, `Phase8nMoveGameLegends` et `Phase8pMoveGameLgpeBdsp` adaptées ; `update_log` 66, version `2026.12.24.6`.

@@ -8600,3 +8600,9 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8615,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/List_of_moves_by_availability_in_Generation_VIII,2026-12-24,2026-12-24T19:36:03Z,0d21cf8018241e1e0e27bd2fdcc7c3767baf862665490208fb2b72c89961b669
 8616,serebii,https://www.serebii.net/letsgopikachueevee/updatedattacks.shtml,2026-12-24,2026-12-24T19:36:03Z,83f44727e939c17f640d4d8489a099a0a8babc5cf22182dcd16c92fe4343e274
 8617,serebii,https://www.serebii.net/letsgopikachueevee/attacks.shtml,2026-12-24,2026-12-24T19:36:03Z,38764e4893e990b6bb582791fb4dcb28063b834fef6b54e38a097082f16b261f
+8618,serebii,https://www.serebii.net/attackdex-champions/,2026-12-24,2026-12-24T21:55:45Z,b7883261743182c86a5eaae531a31d59a600267599622bd5211a2c709bf92628
+8619,serebii,https://www.serebii.net/pokemonchampions/updatedattacks.shtml,2026-12-24,2026-12-24T21:55:45Z,5010be2a139ef2e6f206053871e44783e670b709306ba61a0201830728a02942
+8620,serebii,https://www.serebii.net/pokemonchampions/items.shtml,2026-12-24,2026-12-24T21:55:45Z,f3d755da8e6256ae702eb82d5a171fe343cf22397f9a9ad429fef9fc4567fc68
+8621,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Champions,2026-12-24,2026-12-24T21:55:45Z,4998b15400adf600a3e28e05597c45d520ab733dcd66a84520f3fb9606eb6d7f
+8622,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Champions (fiches capacités vérifiées),2026-12-24,2026-12-24T21:55:45Z,ae773a37252bfca24cf2d1f104741848114aff6258eef117b2664a92721de6d9
+8623,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Shop_(Champions),2026-12-24,2026-12-24T21:55:45Z,f5379bb0688c362324da7a7316227ff8d72231216f2683c8bebb47825586632f
