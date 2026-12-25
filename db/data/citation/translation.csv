@@ -149870,3 +149870,39 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 825175,translation,"[""location"",""passage-du-palais"",""name"",""zh-Hans"",null,null]",text,1020,"""宫廷廊街""",1
 825176,translation,"[""location"",""passage-du-palais"",""name"",""zh-Hant"",""za"",null]",text,1020,"""宮廷廊街""",1
 825177,translation,"[""location"",""passage-du-palais"",""name"",""zh-Hant"",null,null]",text,1020,"""宮廷廊街""",1
+825312,translation,"[""location"",""roaming-hoenn"",""name"",""de"",null,null]",text,1017,"""Wandert durch Hoenn""",1
+825313,translation,"[""location"",""roaming-hoenn"",""name"",""en"",null,null]",text,1017,"""Roaming Hoenn""",1
+825314,translation,"[""location"",""roaming-hoenn"",""name"",""es"",null,null]",text,8670,"""Hoenn""",1
+825315,translation,"[""location"",""roaming-hoenn"",""name"",""fr"",null,null]",text,1017,"""Sillonnant Hoenn""",1
+825316,translation,"[""location"",""roaming-hoenn"",""name"",""it"",null,null]",text,8670,"""Hoenn""",1
+825317,translation,"[""location"",""roaming-hoenn"",""name"",""ja"",null,null]",text,8670,"""ホウエン""",1
+825318,translation,"[""location"",""roaming-johto"",""name"",""de"",null,null]",text,1017,"""Wandert durch Johto""",1
+825319,translation,"[""location"",""roaming-johto"",""name"",""en"",null,null]",text,1017,"""Roaming Johto""",1
+825320,translation,"[""location"",""roaming-johto"",""name"",""es"",null,null]",text,8670,"""Johto""",1
+825321,translation,"[""location"",""roaming-johto"",""name"",""fr"",null,null]",text,1017,"""Sillonnant Johto""",1
+825322,translation,"[""location"",""roaming-johto"",""name"",""it"",null,null]",text,8670,"""Johto""",1
+825323,translation,"[""location"",""roaming-johto"",""name"",""ja"",null,null]",text,8670,"""ジョウト""",1
+825324,translation,"[""location"",""roaming-johto"",""name"",""ko"",null,null]",text,8670,"""성도""",1
+825325,translation,"[""location"",""roaming-kanto"",""name"",""de"",null,null]",text,1017,"""Wandert durch Kanto""",1
+825326,translation,"[""location"",""roaming-kanto"",""name"",""en"",null,null]",text,1017,"""Roaming Kanto""",1
+825327,translation,"[""location"",""roaming-kanto"",""name"",""es"",null,null]",text,8670,"""Kanto""",1
+825328,translation,"[""location"",""roaming-kanto"",""name"",""fr"",null,null]",text,1017,"""Sillonnant Kanto""",1
+825329,translation,"[""location"",""roaming-kanto"",""name"",""it"",null,null]",text,8670,"""Kanto""",1
+825330,translation,"[""location"",""roaming-kanto"",""name"",""ja"",null,null]",text,8670,"""カントー""",1
+825331,translation,"[""location"",""roaming-kanto"",""name"",""ko"",null,null]",text,8670,"""관동""",1
+825332,translation,"[""location"",""roaming-sinnoh"",""name"",""de"",null,null]",text,1017,"""Wandert durch Sinnoh""",1
+825333,translation,"[""location"",""roaming-sinnoh"",""name"",""en"",null,null]",text,1017,"""Roaming Sinnoh""",1
+825334,translation,"[""location"",""roaming-sinnoh"",""name"",""es"",null,null]",text,8670,"""Sinnoh""",1
+825335,translation,"[""location"",""roaming-sinnoh"",""name"",""fr"",null,null]",text,1017,"""Sillonnant Sinnoh""",1
+825336,translation,"[""location"",""roaming-sinnoh"",""name"",""it"",null,null]",text,8670,"""Sinnoh""",1
+825337,translation,"[""location"",""roaming-sinnoh"",""name"",""ja"",null,null]",text,8670,"""シンオウ""",1
+825338,translation,"[""location"",""roaming-sinnoh"",""name"",""ko"",null,null]",text,8670,"""신오""",1
+825339,translation,"[""location"",""roaming-sinnoh"",""name"",""zh-Hans"",null,null]",text,8670,"""神奥""",1
+825340,translation,"[""location"",""roaming-sinnoh"",""name"",""zh-Hant"",null,null]",text,8670,"""神奧""",1
+825341,translation,"[""location"",""roaming-unova"",""name"",""de"",null,null]",text,1017,"""Einall (wandernd)""",1
+825342,translation,"[""location"",""roaming-unova"",""name"",""en"",null,null]",text,1017,"""Unova (Roaming)""",1
+825343,translation,"[""location"",""roaming-unova"",""name"",""es"",null,null]",text,8670,"""Teselia""",1
+825344,translation,"[""location"",""roaming-unova"",""name"",""fr"",null,null]",text,1017,"""Unys (Sillonnant)""",1
+825345,translation,"[""location"",""roaming-unova"",""name"",""it"",null,null]",text,8670,"""Unima""",1
+825346,translation,"[""location"",""roaming-unova"",""name"",""ja"",null,null]",text,8670,"""イッシュ""",1
+825347,translation,"[""location"",""roaming-unova"",""name"",""ko"",null,null]",text,8670,"""하나""",1

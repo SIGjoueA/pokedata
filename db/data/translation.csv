@@ -33114,6 +33114,42 @@ location,rixy-chamber,name,it,,,Sala F-elce,1
 location,rixy-chamber,name,it,frlg,,Sala F-elce,1
 location,rixy-chamber,name,ja,,,アヌザのせきしつ,1
 location,rixy-chamber,name,ja,frlg,,アヌザのせきしつ,1
+location,roaming-hoenn,name,de,,,Wandert durch Hoenn,0
+location,roaming-hoenn,name,en,,,Roaming Hoenn,0
+location,roaming-hoenn,name,es,,,Hoenn,0
+location,roaming-hoenn,name,fr,,,Sillonnant Hoenn,0
+location,roaming-hoenn,name,it,,,Hoenn,0
+location,roaming-hoenn,name,ja,,,ホウエン,0
+location,roaming-johto,name,de,,,Wandert durch Johto,0
+location,roaming-johto,name,en,,,Roaming Johto,0
+location,roaming-johto,name,es,,,Johto,0
+location,roaming-johto,name,fr,,,Sillonnant Johto,0
+location,roaming-johto,name,it,,,Johto,0
+location,roaming-johto,name,ja,,,ジョウト,0
+location,roaming-johto,name,ko,,,성도,0
+location,roaming-kanto,name,de,,,Wandert durch Kanto,0
+location,roaming-kanto,name,en,,,Roaming Kanto,0
+location,roaming-kanto,name,es,,,Kanto,0
+location,roaming-kanto,name,fr,,,Sillonnant Kanto,0
+location,roaming-kanto,name,it,,,Kanto,0
+location,roaming-kanto,name,ja,,,カントー,0
+location,roaming-kanto,name,ko,,,관동,0
+location,roaming-sinnoh,name,de,,,Wandert durch Sinnoh,0
+location,roaming-sinnoh,name,en,,,Roaming Sinnoh,0
+location,roaming-sinnoh,name,es,,,Sinnoh,0
+location,roaming-sinnoh,name,fr,,,Sillonnant Sinnoh,0
+location,roaming-sinnoh,name,it,,,Sinnoh,0
+location,roaming-sinnoh,name,ja,,,シンオウ,0
+location,roaming-sinnoh,name,ko,,,신오,0
+location,roaming-sinnoh,name,zh-Hans,,,神奥,0
+location,roaming-sinnoh,name,zh-Hant,,,神奧,0
+location,roaming-unova,name,de,,,Einall (wandernd),0
+location,roaming-unova,name,en,,,Unova (Roaming),0
+location,roaming-unova,name,es,,,Teselia,0
+location,roaming-unova,name,fr,,,Unys (Sillonnant),0
+location,roaming-unova,name,it,,,Unima,0
+location,roaming-unova,name,ja,,,イッシュ,0
+location,roaming-unova,name,ko,,,하나,0
 location,roaring-sea-caves,name,de,,,Rauschende Höhlen (Kronen-Schneelande),1
 location,roaring-sea-caves,name,de,swcrown,,Rauschende Höhlen (Kronen-Schneelande),1
 location,roaring-sea-caves,name,en,,,Roaring-Sea Caves (Crown Tundra),1

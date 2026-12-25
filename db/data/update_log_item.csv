@@ -1333,3 +1333,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 73,location_area,*,*,verify,,5,
 73,location_game,*,*,verify,,9,
 73,translation,*,*,verify,,88,
+74,encounter,*,*,verify,,48,
+74,location,*,*,verify,,5,
+74,location_area,*,*,verify,,5,
+74,location_game,*,*,verify,,13,
+74,translation,*,*,verify,,36,

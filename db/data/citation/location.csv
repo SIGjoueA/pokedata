@@ -1703,3 +1703,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 825053,location,"[""lavender-town""]",*,1020,"{""met"":[[""lgpe"",32,""Lavender Town"",""gg""]]}",1
 825054,location,"[""nimbasa-city""]",*,1020,"{""met"":[[""b2w2"",9,""Nimbasa City"",""bw2""]]}",1
 825055,location,"[""passage-du-palais""]",*,1020,"{""met"":[[""za"",217,""Passage du Palais"",""za""]]}",1
+825289,location,"[""roaming-hoenn""]",*,1017,"{""location"":""roaming-hoenn"",""region"":""hoenn""}",1
+825290,location,"[""roaming-johto""]",*,1017,"{""location"":""roaming-johto"",""region"":""johto""}",1
+825291,location,"[""roaming-kanto""]",*,1017,"{""location"":""roaming-kanto"",""region"":""kanto""}",1
+825292,location,"[""roaming-sinnoh""]",*,1017,"{""location"":""roaming-sinnoh"",""region"":""sinnoh""}",1
+825293,location,"[""roaming-unova""]",*,1017,"{""location"":""roaming-unova"",""region"":""unova""}",1

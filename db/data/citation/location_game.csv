@@ -1638,3 +1638,16 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 825067,location_game,"[""nimbasa-city"",""b2w2""]",*,1020,"{""game"":""b2w2"",""location"":""nimbasa-city""}",1
 825068,location_game,"[""passage-du-palais"",""za""]",*,1020,"{""game"":""za"",""location"":""passage-du-palais""}",1
 825069,location_game,"[""quasartico-inc"",""za""]",*,1036,"{""game"":""za"",""location"":""quasartico-inc""}",1
+825299,location_game,"[""lavaridge-town"",""e""]",*,1025,"{""game"":""e"",""location"":""lavaridge-town""}",1
+825300,location_game,"[""lavaridge-town"",""rs""]",*,1025,"{""game"":""rs"",""location"":""lavaridge-town""}",1
+825301,location_game,"[""roaming-hoenn"",""e""]",*,1017,"{""game"":""e"",""location"":""roaming-hoenn""}",1
+825302,location_game,"[""roaming-hoenn"",""rs""]",*,1017,"{""game"":""rs"",""location"":""roaming-hoenn""}",1
+825303,location_game,"[""roaming-johto"",""c""]",*,1017,"{""game"":""c"",""location"":""roaming-johto""}",1
+825304,location_game,"[""roaming-johto"",""gs""]",*,1017,"{""game"":""gs"",""location"":""roaming-johto""}",1
+825305,location_game,"[""roaming-johto"",""hgss""]",*,1017,"{""game"":""hgss"",""location"":""roaming-johto""}",1
+825306,location_game,"[""roaming-kanto"",""frlg""]",*,1017,"{""game"":""frlg"",""location"":""roaming-kanto""}",1
+825307,location_game,"[""roaming-kanto"",""hgss""]",*,1017,"{""game"":""hgss"",""location"":""roaming-kanto""}",1
+825308,location_game,"[""roaming-sinnoh"",""bdsp""]",*,1017,"{""game"":""bdsp"",""location"":""roaming-sinnoh""}",1
+825309,location_game,"[""roaming-sinnoh"",""dp""]",*,1017,"{""game"":""dp"",""location"":""roaming-sinnoh""}",1
+825310,location_game,"[""roaming-sinnoh"",""pt""]",*,1017,"{""game"":""pt"",""location"":""roaming-sinnoh""}",1
+825311,location_game,"[""roaming-unova"",""bw""]",*,1017,"{""game"":""bw"",""location"":""roaming-unova""}",1

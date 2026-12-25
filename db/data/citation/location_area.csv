@@ -893,3 +893,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 825058,location_area,"[""lavender-town""]",*,1020,"{""location"":""lavender-town""}",1
 825059,location_area,"[""nimbasa-city""]",*,1020,"{""location"":""nimbasa-city""}",1
 825060,location_area,"[""passage-du-palais""]",*,1020,"{""location"":""passage-du-palais""}",1
+825294,location_area,"[""roaming-hoenn""]",*,1017,"{""location"":""roaming-hoenn""}",1
+825295,location_area,"[""roaming-johto""]",*,1017,"{""location"":""roaming-johto""}",1
+825296,location_area,"[""roaming-kanto""]",*,1017,"{""location"":""roaming-kanto""}",1
+825297,location_area,"[""roaming-sinnoh""]",*,1017,"{""location"":""roaming-sinnoh""}",1
+825298,location_area,"[""roaming-unova""]",*,1017,"{""location"":""roaming-unova""}",1

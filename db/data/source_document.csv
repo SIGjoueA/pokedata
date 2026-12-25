@@ -8652,3 +8652,5 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8667,pokepedia,https://www.pokepedia.fr/%C3%89change_interne,2026-12-25,2026-12-25T16:21:23Z,913a793e1021173722856d715937494c627cdad48e14f4de7e8787d6212d55fa
 8668,pokepedia,https://www.pokepedia.fr/Brenda,2026-12-25,2026-12-25T16:21:23Z,340c57821a78bbcaa472cfbba98af2c27ebc4d0024be57d1853d48a2b99b5a42
 8669,pokepedia,https://www.pokepedia.fr/Club_de_la_Ligue,2026-12-25,2026-12-25T16:21:23Z,683f76c0de0380f2f3b886f12f77942da623f272d6fb6f30f65f6750d44c5883
+8670,pokeapi,data/v2/csv/region_names.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,9380d909d2179a7f3bbad09969a0c89f623be135a100686596b6284c10231b48
+8671,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Gift_Pok%C3%A9mon,cache,2026-12-25T17:13:38Z,e78ed20d7ac3b365086fd29adb27441618bd58aca2dca847eb3367e04e734d3b
