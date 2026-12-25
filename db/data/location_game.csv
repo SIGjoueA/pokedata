@@ -102,10 +102,12 @@ bleu-sector-3,za
 bleu-sector-4,za
 bleu-sector-5,za
 bleu-sector-6,za
+bleu-sector-6,zadlc
 bleu-sector-7,za
 bleu-sector-8,za
 bleu-sector-9,za
 bleu-street,za
+blueberry-academy,svdisk
 blush-mountain,sm
 blush-mountain,usum
 bolderoll-ravine,la
@@ -141,6 +143,7 @@ celadon-city,c
 celadon-city,frlg
 celadon-city,gs
 celadon-city,hgss
+celadon-city,lgpe
 celadon-city,rb
 celadon-city,y
 celestial-tower,b2w2
@@ -307,6 +310,7 @@ fuchsia-city,c
 fuchsia-city,frlg
 fuchsia-city,gs
 fuchsia-city,hgss
+fuchsia-city,lgpe
 fuchsia-city,rb
 fuchsia-city,y
 fuego-ironworks,bdsp
@@ -552,6 +556,7 @@ iki-town,sm
 ilex-forest,c
 ilex-forest,gs
 ilex-forest,hgss
+indigo-plateau,lgpe
 infernal-pass,svmask
 inlet-grotto,sv
 insular-sea,swisle
@@ -887,6 +892,7 @@ lake-verity,pt
 lakeside-cave,swcrown
 lava-dome-sanctum,la
 lavaridge-town,oras
+lavender-town,lgpe
 laverre-city,xy
 liberty-garden,bw
 lilycove-city,e
@@ -1015,6 +1021,7 @@ new-mauville,oras
 new-mauville,rs
 newmoon-island,bdsp
 newmoon-island,pt
+nimbasa-city,b2w2
 north-boulevard,za
 north-lake-miloch,sw
 north-paldean-sea,sv
@@ -1086,6 +1093,7 @@ paniola-town,sm
 paniola-town,usum
 paradise-barrens,svmask
 parfum-palace,xy
+passage-du-palais,za
 pastoria-city,bdsp
 pastoria-city,dp
 pastoria-city,pt
@@ -1134,6 +1142,7 @@ poni-wilds,usum
 postwick,sw
 potbottom-desert,swisle
 primeval-grotto,la
+quasartico-inc,za
 quasartico-inc,zadlc
 ramanas-island,la
 ramanas-park-pure-space,bdsp

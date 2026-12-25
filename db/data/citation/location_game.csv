@@ -1629,3 +1629,12 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 824744,location_game,"[""rouge-sector-1"",""zadlc""]",*,1036,"{""game"":""zadlc"",""location"":""rouge-sector-1""}",1
 824745,location_game,"[""saffron-city"",""rb""]",*,1018,"{""game"":""rb"",""location"":""saffron-city""}",1
 824746,location_game,"[""saffron-city"",""y""]",*,1018,"{""game"":""y"",""location"":""saffron-city""}",1
+825061,location_game,"[""bleu-sector-6"",""zadlc""]",*,1036,"{""game"":""zadlc"",""location"":""bleu-sector-6""}",1
+825062,location_game,"[""blueberry-academy"",""svdisk""]",*,1020,"{""game"":""svdisk"",""location"":""blueberry-academy""}",1
+825063,location_game,"[""celadon-city"",""lgpe""]",*,1031,"{""game"":""lgpe"",""location"":""celadon-city""}",1
+825064,location_game,"[""fuchsia-city"",""lgpe""]",*,1031,"{""game"":""lgpe"",""location"":""fuchsia-city""}",1
+825065,location_game,"[""indigo-plateau"",""lgpe""]",*,1020,"{""game"":""lgpe"",""location"":""indigo-plateau""}",1
+825066,location_game,"[""lavender-town"",""lgpe""]",*,1020,"{""game"":""lgpe"",""location"":""lavender-town""}",1
+825067,location_game,"[""nimbasa-city"",""b2w2""]",*,1020,"{""game"":""b2w2"",""location"":""nimbasa-city""}",1
+825068,location_game,"[""passage-du-palais"",""za""]",*,1020,"{""game"":""za"",""location"":""passage-du-palais""}",1
+825069,location_game,"[""quasartico-inc"",""za""]",*,1036,"{""game"":""za"",""location"":""quasartico-inc""}",1

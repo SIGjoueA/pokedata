@@ -21200,6 +21200,24 @@ location,bleu-street,name,zh-Hans,,,浦蓝大道,1
 location,bleu-street,name,zh-Hans,za,,浦蓝大道,1
 location,bleu-street,name,zh-Hant,,,浦藍大道,1
 location,bleu-street,name,zh-Hant,za,,浦藍大道,1
+location,blueberry-academy,name,de,,,Blaubeer-Akademie,1
+location,blueberry-academy,name,de,svdisk,,Blaubeer-Akademie,1
+location,blueberry-academy,name,en,,,Blueberry Academy,1
+location,blueberry-academy,name,en,svdisk,,Blueberry Academy,1
+location,blueberry-academy,name,es,,,Academia Arándano,1
+location,blueberry-academy,name,es,svdisk,,Academia Arándano,1
+location,blueberry-academy,name,fr,,,Institut Myrtille,1
+location,blueberry-academy,name,fr,svdisk,,Institut Myrtille,1
+location,blueberry-academy,name,it,,,Istituto Mirtillo,1
+location,blueberry-academy,name,it,svdisk,,Istituto Mirtillo,1
+location,blueberry-academy,name,ja,,,ブルーベリー学園,1
+location,blueberry-academy,name,ja,svdisk,,ブルーベリー学園,1
+location,blueberry-academy,name,ko,,,블루베리 아카데미,1
+location,blueberry-academy,name,ko,svdisk,,블루베리 아카데미,1
+location,blueberry-academy,name,zh-Hans,,,蓝莓学园,1
+location,blueberry-academy,name,zh-Hans,svdisk,,蓝莓学园,1
+location,blueberry-academy,name,zh-Hant,,,藍莓學園,1
+location,blueberry-academy,name,zh-Hant,svdisk,,藍莓學園,1
 location,blush-mountain,name,de,,,Glühberg,1
 location,blush-mountain,name,de,sm,,Glühberg,1
 location,blush-mountain,name,de,usum,,Glühberg,1
@@ -26711,6 +26729,24 @@ location,ilex-forest,name,ja,hgss,,ウバメのもり,1
 location,ilex-forest,name,ko,,,너도밤나무숲,1
 location,ilex-forest,name,ko,gs,,너도밤나무 숲,1
 location,ilex-forest,name,ko,hgss,,너도밤나무숲,1
+location,indigo-plateau,name,de,,,Indigo-Plateau,1
+location,indigo-plateau,name,de,lgpe,,Indigo-Plateau,1
+location,indigo-plateau,name,en,,,Indigo Plateau,1
+location,indigo-plateau,name,en,lgpe,,Indigo Plateau,1
+location,indigo-plateau,name,es,,,Meseta Añil,1
+location,indigo-plateau,name,es,lgpe,,Meseta Añil,1
+location,indigo-plateau,name,fr,,,Plateau Indigo,1
+location,indigo-plateau,name,fr,lgpe,,Plateau Indigo,1
+location,indigo-plateau,name,it,,,Altopiano Blu,1
+location,indigo-plateau,name,it,lgpe,,Altopiano Blu,1
+location,indigo-plateau,name,ja,,,セキエイこうげん,1
+location,indigo-plateau,name,ja,lgpe,,セキエイこうげん,1
+location,indigo-plateau,name,ko,,,석영고원,1
+location,indigo-plateau,name,ko,lgpe,,석영고원,1
+location,indigo-plateau,name,zh-Hans,,,石英高原,1
+location,indigo-plateau,name,zh-Hans,lgpe,,石英高原,1
+location,indigo-plateau,name,zh-Hant,,,石英高原,1
+location,indigo-plateau,name,zh-Hant,lgpe,,石英高原,1
 location,infernal-pass,name,de,,,Infernopass,1
 location,infernal-pass,name,de,svmask,,Infernopass,1
 location,infernal-pass,name,en,,,Infernal Pass,1
@@ -29651,6 +29687,24 @@ location,lavaridge-town,name,ja,,,フエンタウン,1
 location,lavaridge-town,name,ja,oras,,フエンタウン,1
 location,lavaridge-town,name,ko,,,용암마을,1
 location,lavaridge-town,name,ko,oras,,용암마을,1
+location,lavender-town,name,de,,,Lavandia,1
+location,lavender-town,name,de,lgpe,,Lavandia,1
+location,lavender-town,name,en,,,Lavender Town,1
+location,lavender-town,name,en,lgpe,,Lavender Town,1
+location,lavender-town,name,es,,,Pueblo Lavanda,1
+location,lavender-town,name,es,lgpe,,Pueblo Lavanda,1
+location,lavender-town,name,fr,,,Lavanville,1
+location,lavender-town,name,fr,lgpe,,Lavanville,1
+location,lavender-town,name,it,,,Lavandonia,1
+location,lavender-town,name,it,lgpe,,Lavandonia,1
+location,lavender-town,name,ja,,,シオンタウン,1
+location,lavender-town,name,ja,lgpe,,シオンタウン,1
+location,lavender-town,name,ko,,,보라타운,1
+location,lavender-town,name,ko,lgpe,,보라타운,1
+location,lavender-town,name,zh-Hans,,,紫苑镇,1
+location,lavender-town,name,zh-Hans,lgpe,,紫苑镇,1
+location,lavender-town,name,zh-Hant,,,紫苑鎮,1
+location,lavender-town,name,zh-Hant,lgpe,,紫苑鎮,1
 location,laverre-city,name,de,,,Romantia City,1
 location,laverre-city,name,de,xy,,Romantia City,1
 location,laverre-city,name,en,,,Laverre City,1
@@ -31273,6 +31327,20 @@ location,newmoon-island,name,zh-Hans,,,新月岛,1
 location,newmoon-island,name,zh-Hans,bdsp,,新月岛,1
 location,newmoon-island,name,zh-Hant,,,新月島,1
 location,newmoon-island,name,zh-Hant,bdsp,,新月島,1
+location,nimbasa-city,name,de,,,Rayono City,1
+location,nimbasa-city,name,de,b2w2,,Rayono City,1
+location,nimbasa-city,name,en,,,Nimbasa City,1
+location,nimbasa-city,name,en,b2w2,,Nimbasa City,1
+location,nimbasa-city,name,es,,,Ciudad Mayólica,1
+location,nimbasa-city,name,es,b2w2,,Ciudad Mayólica,1
+location,nimbasa-city,name,fr,,,Méanville,1
+location,nimbasa-city,name,fr,b2w2,,Méanville,1
+location,nimbasa-city,name,it,,,Sciroccopoli,1
+location,nimbasa-city,name,it,b2w2,,Sciroccopoli,1
+location,nimbasa-city,name,ja,,,ライモンシティ,1
+location,nimbasa-city,name,ja,b2w2,,ライモンシティ,1
+location,nimbasa-city,name,ko,,,뇌문시티,1
+location,nimbasa-city,name,ko,b2w2,,뇌문시티,1
 location,north-boulevard,name,de,,,Nordring,1
 location,north-boulevard,name,de,za,,Nordring,1
 location,north-boulevard,name,en,,,North Boulevard,1
@@ -32187,6 +32255,26 @@ location,parfum-palace,name,ja,,,パルファムきゅうでん,1
 location,parfum-palace,name,ja,xy,,パルファムきゅうでん,1
 location,parfum-palace,name,ko,,,파르팽 궁전,1
 location,parfum-palace,name,ko,xy,,파르팽 궁전,1
+location,passage-du-palais,name,de,,,Passage Palais,1
+location,passage-du-palais,name,de,za,,Passage Palais,1
+location,passage-du-palais,name,en,,,Passage du Palais,1
+location,passage-du-palais,name,en,za,,Passage du Palais,1
+location,passage-du-palais,name,es,,,Pasaje del Palacio,1
+location,passage-du-palais,name,es,za,,Pasaje del Palacio,1
+location,passage-du-palais,name,es-419,,,Pasaje del Palacio,1
+location,passage-du-palais,name,es-419,za,,Pasaje del Palacio,1
+location,passage-du-palais,name,fr,,,Passage du Palais,1
+location,passage-du-palais,name,fr,za,,Passage du Palais,1
+location,passage-du-palais,name,it,,,Passage du Palais,1
+location,passage-du-palais,name,it,za,,Passage du Palais,1
+location,passage-du-palais,name,ja,,,パサージュ・デュ・パレ,1
+location,passage-du-palais,name,ja,za,,パサージュ・デュ・パレ,1
+location,passage-du-palais,name,ko,,,파사주 뒤 팔레,1
+location,passage-du-palais,name,ko,za,,파사주 뒤 팔레,1
+location,passage-du-palais,name,zh-Hans,,,宫廷廊街,1
+location,passage-du-palais,name,zh-Hans,za,,宫廷廊街,1
+location,passage-du-palais,name,zh-Hant,,,宮廷廊街,1
+location,passage-du-palais,name,zh-Hant,za,,宮廷廊街,1
 location,pastoria-city,name,de,,,Weideburg,1
 location,pastoria-city,name,de,bdsp,,Weideburg,1
 location,pastoria-city,name,de,dp,,Weideburg,1

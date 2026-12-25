@@ -8645,3 +8645,10 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8660,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_ko.txt,26.10.18,2026-11-25T19:57:08Z,159c748de23ec3a2245e9a0584a1a56bcc15b5cfee9dd4dbf77df2cb078138c2
 8661,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_zh-Hans.txt,26.10.18,2026-11-25T19:57:08Z,84abf606a569557d212a8547a3890dada12b7845492a13b9f021db6ce37708cf
 8662,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,fabc5c0d76f4ed960d08e59d5b8e94b0564c1f5f8731a8322ea741adcf1b80e3
+8663,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/In-game_trade,cache,2026-12-25T16:21:23Z,4a079792c3599da2086a93b9cb91b04072bf37513daab047314767dfc82e47c2
+8664,serebii,https://www.serebii.net/black2white2/ingametrade.shtml,2026-12-25,2026-12-25T16:21:23Z,aabdcb2d055240be09ade6f6b0fe10bc84b1aeb26e4979bb2a05feac24b7a5fb
+8665,serebii,https://www.serebii.net/legendsz-a/ingametrades.shtml,2026-12-25,2026-12-25T16:21:23Z,4650c281b66346ab3e05498cfbae4655bdbb7a3caf68def35a5d2a8df1fe28e1
+8666,serebii,https://www.serebii.net/scarletviolet/leagueclubtrades.shtml,2026-12-25,2026-12-25T16:21:23Z,42458cdcadd463efdc6958b0003092d28384c4b5fadf591be41148d124e388a6
+8667,pokepedia,https://www.pokepedia.fr/%C3%89change_interne,2026-12-25,2026-12-25T16:21:23Z,913a793e1021173722856d715937494c627cdad48e14f4de7e8787d6212d55fa
+8668,pokepedia,https://www.pokepedia.fr/Brenda,2026-12-25,2026-12-25T16:21:23Z,340c57821a78bbcaa472cfbba98af2c27ebc4d0024be57d1853d48a2b99b5a42
+8669,pokepedia,https://www.pokepedia.fr/Club_de_la_Ligue,2026-12-25,2026-12-25T16:21:23Z,683f76c0de0380f2f3b886f12f77942da623f272d6fb6f30f65f6750d44c5883

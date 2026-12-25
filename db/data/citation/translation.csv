@@ -149762,3 +149762,111 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 824956,translation,"[""location"",""royal-avenue"",""name"",""zh-Hant"",""usum"",null]",text,1020,"""皇家大道""",1
 824957,translation,"[""location"",""royal-avenue"",""name"",""zh-Hant"",null,null]",text,1017,"""皇家大道""",1
 824958,translation,"[""location"",""royal-avenue"",""name"",""zh-Hant"",null,null]",text,1020,"""皇家大道""",1
+825070,translation,"[""location"",""blueberry-academy"",""name"",""de"",""svdisk"",null]",text,1020,"""Blaubeer-Akademie""",1
+825071,translation,"[""location"",""blueberry-academy"",""name"",""de"",null,null]",text,1020,"""Blaubeer-Akademie""",1
+825072,translation,"[""location"",""blueberry-academy"",""name"",""en"",""svdisk"",null]",text,1020,"""Blueberry Academy""",1
+825073,translation,"[""location"",""blueberry-academy"",""name"",""en"",null,null]",text,1020,"""Blueberry Academy""",1
+825074,translation,"[""location"",""blueberry-academy"",""name"",""es"",""svdisk"",null]",text,1020,"""Academia Arándano""",1
+825075,translation,"[""location"",""blueberry-academy"",""name"",""es"",null,null]",text,1020,"""Academia Arándano""",1
+825076,translation,"[""location"",""blueberry-academy"",""name"",""fr"",""svdisk"",null]",text,1020,"""Institut Myrtille""",1
+825077,translation,"[""location"",""blueberry-academy"",""name"",""fr"",null,null]",text,1020,"""Institut Myrtille""",1
+825078,translation,"[""location"",""blueberry-academy"",""name"",""it"",""svdisk"",null]",text,1020,"""Istituto Mirtillo""",1
+825079,translation,"[""location"",""blueberry-academy"",""name"",""it"",null,null]",text,1020,"""Istituto Mirtillo""",1
+825080,translation,"[""location"",""blueberry-academy"",""name"",""ja"",""svdisk"",null]",text,1020,"""ブルーベリー学園""",1
+825081,translation,"[""location"",""blueberry-academy"",""name"",""ja"",null,null]",text,1020,"""ブルーベリー学園""",1
+825082,translation,"[""location"",""blueberry-academy"",""name"",""ko"",""svdisk"",null]",text,1020,"""블루베리 아카데미""",1
+825083,translation,"[""location"",""blueberry-academy"",""name"",""ko"",null,null]",text,1020,"""블루베리 아카데미""",1
+825084,translation,"[""location"",""blueberry-academy"",""name"",""zh-Hans"",""svdisk"",null]",text,1020,"""蓝莓学园""",1
+825085,translation,"[""location"",""blueberry-academy"",""name"",""zh-Hans"",null,null]",text,1020,"""蓝莓学园""",1
+825086,translation,"[""location"",""blueberry-academy"",""name"",""zh-Hant"",""svdisk"",null]",text,1020,"""藍莓學園""",1
+825087,translation,"[""location"",""blueberry-academy"",""name"",""zh-Hant"",null,null]",text,1020,"""藍莓學園""",1
+825088,translation,"[""location"",""indigo-plateau"",""name"",""de"",""lgpe"",null]",text,1017,"""Indigo-Plateau""",1
+825089,translation,"[""location"",""indigo-plateau"",""name"",""de"",""lgpe"",null]",text,1020,"""Indigo-Plateau""",1
+825090,translation,"[""location"",""indigo-plateau"",""name"",""de"",null,null]",text,1017,"""Indigo-Plateau""",1
+825091,translation,"[""location"",""indigo-plateau"",""name"",""de"",null,null]",text,1020,"""Indigo-Plateau""",1
+825092,translation,"[""location"",""indigo-plateau"",""name"",""en"",""lgpe"",null]",text,1017,"""Indigo Plateau""",1
+825093,translation,"[""location"",""indigo-plateau"",""name"",""en"",""lgpe"",null]",text,1020,"""Indigo Plateau""",1
+825094,translation,"[""location"",""indigo-plateau"",""name"",""en"",null,null]",text,1017,"""Indigo Plateau""",1
+825095,translation,"[""location"",""indigo-plateau"",""name"",""en"",null,null]",text,1020,"""Indigo Plateau""",1
+825096,translation,"[""location"",""indigo-plateau"",""name"",""es"",""lgpe"",null]",text,1020,"""Meseta Añil""",1
+825097,translation,"[""location"",""indigo-plateau"",""name"",""es"",null,null]",text,1020,"""Meseta Añil""",1
+825098,translation,"[""location"",""indigo-plateau"",""name"",""fr"",""lgpe"",null]",text,1017,"""Plateau Indigo""",1
+825099,translation,"[""location"",""indigo-plateau"",""name"",""fr"",""lgpe"",null]",text,1020,"""Plateau Indigo""",1
+825100,translation,"[""location"",""indigo-plateau"",""name"",""fr"",null,null]",text,1017,"""Plateau Indigo""",1
+825101,translation,"[""location"",""indigo-plateau"",""name"",""fr"",null,null]",text,1020,"""Plateau Indigo""",1
+825102,translation,"[""location"",""indigo-plateau"",""name"",""it"",""lgpe"",null]",text,1020,"""Altopiano Blu""",1
+825103,translation,"[""location"",""indigo-plateau"",""name"",""it"",null,null]",text,1020,"""Altopiano Blu""",1
+825104,translation,"[""location"",""indigo-plateau"",""name"",""ja"",""lgpe"",null]",text,1020,"""セキエイこうげん""",1
+825105,translation,"[""location"",""indigo-plateau"",""name"",""ja"",null,null]",text,1020,"""セキエイこうげん""",1
+825106,translation,"[""location"",""indigo-plateau"",""name"",""ko"",""lgpe"",null]",text,1020,"""석영고원""",1
+825107,translation,"[""location"",""indigo-plateau"",""name"",""ko"",null,null]",text,1020,"""석영고원""",1
+825108,translation,"[""location"",""indigo-plateau"",""name"",""zh-Hans"",""lgpe"",null]",text,1020,"""石英高原""",1
+825109,translation,"[""location"",""indigo-plateau"",""name"",""zh-Hans"",null,null]",text,1020,"""石英高原""",1
+825110,translation,"[""location"",""indigo-plateau"",""name"",""zh-Hant"",""lgpe"",null]",text,1020,"""石英高原""",1
+825111,translation,"[""location"",""indigo-plateau"",""name"",""zh-Hant"",null,null]",text,1020,"""石英高原""",1
+825112,translation,"[""location"",""lavender-town"",""name"",""de"",""lgpe"",null]",text,1017,"""Lavandia""",1
+825113,translation,"[""location"",""lavender-town"",""name"",""de"",""lgpe"",null]",text,1020,"""Lavandia""",1
+825114,translation,"[""location"",""lavender-town"",""name"",""de"",null,null]",text,1017,"""Lavandia""",1
+825115,translation,"[""location"",""lavender-town"",""name"",""de"",null,null]",text,1020,"""Lavandia""",1
+825116,translation,"[""location"",""lavender-town"",""name"",""en"",""lgpe"",null]",text,1017,"""Lavender Town""",1
+825117,translation,"[""location"",""lavender-town"",""name"",""en"",""lgpe"",null]",text,1020,"""Lavender Town""",1
+825118,translation,"[""location"",""lavender-town"",""name"",""en"",null,null]",text,1017,"""Lavender Town""",1
+825119,translation,"[""location"",""lavender-town"",""name"",""en"",null,null]",text,1020,"""Lavender Town""",1
+825120,translation,"[""location"",""lavender-town"",""name"",""es"",""lgpe"",null]",text,1020,"""Pueblo Lavanda""",1
+825121,translation,"[""location"",""lavender-town"",""name"",""es"",null,null]",text,1020,"""Pueblo Lavanda""",1
+825122,translation,"[""location"",""lavender-town"",""name"",""fr"",""lgpe"",null]",text,1017,"""Lavanville""",1
+825123,translation,"[""location"",""lavender-town"",""name"",""fr"",""lgpe"",null]",text,1020,"""Lavanville""",1
+825124,translation,"[""location"",""lavender-town"",""name"",""fr"",null,null]",text,1017,"""Lavanville""",1
+825125,translation,"[""location"",""lavender-town"",""name"",""fr"",null,null]",text,1020,"""Lavanville""",1
+825126,translation,"[""location"",""lavender-town"",""name"",""it"",""lgpe"",null]",text,1020,"""Lavandonia""",1
+825127,translation,"[""location"",""lavender-town"",""name"",""it"",null,null]",text,1020,"""Lavandonia""",1
+825128,translation,"[""location"",""lavender-town"",""name"",""ja"",""lgpe"",null]",text,1020,"""シオンタウン""",1
+825129,translation,"[""location"",""lavender-town"",""name"",""ja"",null,null]",text,1020,"""シオンタウン""",1
+825130,translation,"[""location"",""lavender-town"",""name"",""ko"",""lgpe"",null]",text,1020,"""보라타운""",1
+825131,translation,"[""location"",""lavender-town"",""name"",""ko"",null,null]",text,1020,"""보라타운""",1
+825132,translation,"[""location"",""lavender-town"",""name"",""zh-Hans"",""lgpe"",null]",text,1020,"""紫苑镇""",1
+825133,translation,"[""location"",""lavender-town"",""name"",""zh-Hans"",null,null]",text,1020,"""紫苑镇""",1
+825134,translation,"[""location"",""lavender-town"",""name"",""zh-Hant"",""lgpe"",null]",text,1020,"""紫苑鎮""",1
+825135,translation,"[""location"",""lavender-town"",""name"",""zh-Hant"",null,null]",text,1020,"""紫苑鎮""",1
+825136,translation,"[""location"",""nimbasa-city"",""name"",""de"",""b2w2"",null]",text,1017,"""Rayono City""",1
+825137,translation,"[""location"",""nimbasa-city"",""name"",""de"",""b2w2"",null]",text,1020,"""Rayono City""",1
+825138,translation,"[""location"",""nimbasa-city"",""name"",""de"",null,null]",text,1017,"""Rayono City""",1
+825139,translation,"[""location"",""nimbasa-city"",""name"",""de"",null,null]",text,1020,"""Rayono City""",1
+825140,translation,"[""location"",""nimbasa-city"",""name"",""en"",""b2w2"",null]",text,1017,"""Nimbasa City""",1
+825141,translation,"[""location"",""nimbasa-city"",""name"",""en"",""b2w2"",null]",text,1020,"""Nimbasa City""",1
+825142,translation,"[""location"",""nimbasa-city"",""name"",""en"",null,null]",text,1017,"""Nimbasa City""",1
+825143,translation,"[""location"",""nimbasa-city"",""name"",""en"",null,null]",text,1020,"""Nimbasa City""",1
+825144,translation,"[""location"",""nimbasa-city"",""name"",""es"",""b2w2"",null]",text,1020,"""Ciudad Mayólica""",1
+825145,translation,"[""location"",""nimbasa-city"",""name"",""es"",null,null]",text,1020,"""Ciudad Mayólica""",1
+825146,translation,"[""location"",""nimbasa-city"",""name"",""fr"",""b2w2"",null]",text,1017,"""Méanville""",1
+825147,translation,"[""location"",""nimbasa-city"",""name"",""fr"",""b2w2"",null]",text,1020,"""Méanville""",1
+825148,translation,"[""location"",""nimbasa-city"",""name"",""fr"",null,null]",text,1017,"""Méanville""",1
+825149,translation,"[""location"",""nimbasa-city"",""name"",""fr"",null,null]",text,1020,"""Méanville""",1
+825150,translation,"[""location"",""nimbasa-city"",""name"",""it"",""b2w2"",null]",text,1020,"""Sciroccopoli""",1
+825151,translation,"[""location"",""nimbasa-city"",""name"",""it"",null,null]",text,1020,"""Sciroccopoli""",1
+825152,translation,"[""location"",""nimbasa-city"",""name"",""ja"",""b2w2"",null]",text,1017,"""ライモンシティ""",1
+825153,translation,"[""location"",""nimbasa-city"",""name"",""ja"",""b2w2"",null]",text,1020,"""ライモンシティ""",1
+825154,translation,"[""location"",""nimbasa-city"",""name"",""ja"",null,null]",text,1017,"""ライモンシティ""",1
+825155,translation,"[""location"",""nimbasa-city"",""name"",""ja"",null,null]",text,1020,"""ライモンシティ""",1
+825156,translation,"[""location"",""nimbasa-city"",""name"",""ko"",""b2w2"",null]",text,1020,"""뇌문시티""",1
+825157,translation,"[""location"",""nimbasa-city"",""name"",""ko"",null,null]",text,1020,"""뇌문시티""",1
+825158,translation,"[""location"",""passage-du-palais"",""name"",""de"",""za"",null]",text,1020,"""Passage Palais""",1
+825159,translation,"[""location"",""passage-du-palais"",""name"",""de"",null,null]",text,1020,"""Passage Palais""",1
+825160,translation,"[""location"",""passage-du-palais"",""name"",""en"",""za"",null]",text,1020,"""Passage du Palais""",1
+825161,translation,"[""location"",""passage-du-palais"",""name"",""en"",null,null]",text,1020,"""Passage du Palais""",1
+825162,translation,"[""location"",""passage-du-palais"",""name"",""es"",""za"",null]",text,1020,"""Pasaje del Palacio""",1
+825163,translation,"[""location"",""passage-du-palais"",""name"",""es"",null,null]",text,1020,"""Pasaje del Palacio""",1
+825164,translation,"[""location"",""passage-du-palais"",""name"",""es-419"",""za"",null]",text,1020,"""Pasaje del Palacio""",1
+825165,translation,"[""location"",""passage-du-palais"",""name"",""es-419"",null,null]",text,1020,"""Pasaje del Palacio""",1
+825166,translation,"[""location"",""passage-du-palais"",""name"",""fr"",""za"",null]",text,1020,"""Passage du Palais""",1
+825167,translation,"[""location"",""passage-du-palais"",""name"",""fr"",null,null]",text,1020,"""Passage du Palais""",1
+825168,translation,"[""location"",""passage-du-palais"",""name"",""it"",""za"",null]",text,1020,"""Passage du Palais""",1
+825169,translation,"[""location"",""passage-du-palais"",""name"",""it"",null,null]",text,1020,"""Passage du Palais""",1
+825170,translation,"[""location"",""passage-du-palais"",""name"",""ja"",""za"",null]",text,1020,"""パサージュ・デュ・パレ""",1
+825171,translation,"[""location"",""passage-du-palais"",""name"",""ja"",null,null]",text,1020,"""パサージュ・デュ・パレ""",1
+825172,translation,"[""location"",""passage-du-palais"",""name"",""ko"",""za"",null]",text,1020,"""파사주 뒤 팔레""",1
+825173,translation,"[""location"",""passage-du-palais"",""name"",""ko"",null,null]",text,1020,"""파사주 뒤 팔레""",1
+825174,translation,"[""location"",""passage-du-palais"",""name"",""zh-Hans"",""za"",null]",text,1020,"""宫廷廊街""",1
+825175,translation,"[""location"",""passage-du-palais"",""name"",""zh-Hans"",null,null]",text,1020,"""宫廷廊街""",1
+825176,translation,"[""location"",""passage-du-palais"",""name"",""zh-Hant"",""za"",null]",text,1020,"""宮廷廊街""",1
+825177,translation,"[""location"",""passage-du-palais"",""name"",""zh-Hant"",null,null]",text,1020,"""宮廷廊街""",1

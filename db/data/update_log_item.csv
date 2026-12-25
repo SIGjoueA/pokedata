@@ -1328,3 +1328,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 72,location_area,*,*,verify,,2,
 72,location_game,*,*,verify,,8,
 72,translation,*,*,verify,,141,
+73,encounter,*,*,verify,,27,
+73,location,*,*,verify,,5,
+73,location_area,*,*,verify,,5,
+73,location_game,*,*,verify,,9,
+73,translation,*,*,verify,,88,

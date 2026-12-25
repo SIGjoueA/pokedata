@@ -888,3 +888,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 745475,location_area,"[""johto-safari-zone""]",*,1016,"{""location"":""johto-safari-zone""}",1
 824737,location_area,"[""lumiose-museum""]",*,8654,"{""location"":""lumiose-museum""}",1
 824738,location_area,"[""quasartico-inc""]",*,8654,"{""location"":""quasartico-inc""}",1
+825056,location_area,"[""blueberry-academy""]",*,1020,"{""location"":""blueberry-academy""}",1
+825057,location_area,"[""indigo-plateau""]",*,1020,"{""location"":""indigo-plateau""}",1
+825058,location_area,"[""lavender-town""]",*,1020,"{""location"":""lavender-town""}",1
+825059,location_area,"[""nimbasa-city""]",*,1020,"{""location"":""nimbasa-city""}",1
+825060,location_area,"[""passage-du-palais""]",*,1020,"{""location"":""passage-du-palais""}",1

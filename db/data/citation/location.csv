@@ -1698,3 +1698,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 745474,location,"[""kanto-safari-zone""]",*,1020,"{""met"":[[""rsefrlg"",136,""Safari Zone (Kanto)"",""pokeapi-index""]]}",1
 824735,location,"[""lumiose-museum""]",*,8654,"{""met"":[[""za"",30029,""the Lumiose Museum"",""text_za_30000""]]}",1
 824736,location,"[""quasartico-inc""]",*,8654,"{""met"":[[""zadlc"",30035,""Quasartico Inc."",""text_za_30000""]]}",1
+825051,location,"[""blueberry-academy""]",*,1020,"{""met"":[[""svdisk"",172,""Blueberry Academy"",""sv""]]}",1
+825052,location,"[""indigo-plateau""]",*,1020,"{""met"":[[""lgpe"",37,""Indigo Plateau"",""gg""]]}",1
+825053,location,"[""lavender-town""]",*,1020,"{""met"":[[""lgpe"",32,""Lavender Town"",""gg""]]}",1
+825054,location,"[""nimbasa-city""]",*,1020,"{""met"":[[""b2w2"",9,""Nimbasa City"",""bw2""]]}",1
+825055,location,"[""passage-du-palais""]",*,1020,"{""met"":[[""za"",217,""Passage du Palais"",""za""]]}",1
