@@ -2496,9 +2496,9 @@ class Phase8gGoFixes(unittest.TestCase):
         self.assertEqual(self.q("SELECT variant, release_status FROM go_release WHERE form_id='720' ORDER BY variant"), [("normal", "released")])
         # Galarian birds (uses {{#if:Data/Shiny}} on Fandom) still shiny via yearly pages + other wikis
         self.assertEqual(self.q("SELECT release_status FROM go_release WHERE form_id='144-galar' AND variant='shiny'"), [("released",)])
-        # Exclusions untouched: Mimikyu Busted and 182 shadow-shiny
+        # Exclusions untouched: Mimikyu Busted; shadow-shiny expanded to 356 in lot 8s
         self.assertEqual(self.q("SELECT release_status FROM go_release WHERE form_id='778-busted' AND variant='normal'"), [("released",)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE variant='shadow-shiny'"), [(182,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE variant='shadow-shiny'"), [(356,)])
 
     def test_gimmighoul_roaming(self):
         self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE form_id='999'"), [(0,)])
@@ -3060,7 +3060,7 @@ class Phase8oVivillonSV(unittest.TestCase):
 
     def test_discrepancies_totals_version(self):
         self.assertEqual(self.q("SELECT COUNT(*), COUNT(DISTINCT rule), MIN(opened_update_id), MAX(closed_update_id) FROM discrepancy WHERE note LIKE '%removed (lot 8o)%'"), [(144, 1, 64, 64)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), [(2117,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), [(1911,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8733,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(68081,)])
@@ -3151,8 +3151,8 @@ class Phase8pMoveGameLgpeBdsp(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 38)
         self.assertEqual(self.q("SELECT column_name, COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 GROUP BY column_name ORDER BY column_name"),
                          [("power", 24), ("priority", 4), ("type_pp", 10)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7951)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 2117)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7798)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1911)
         self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='move_game' AND update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 2956)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.5'"), [("2026.12.24.5", "1.12.0", 65)])
 
@@ -3292,7 +3292,7 @@ class Phase8rAlcremieSweets(unittest.TestCase):
             self.assertEqual(json.loads(rk)[:4], ["item", str(iid), "name", "es-419"])
             self.assertEqual((json.loads(chosen), rule), (es419, "game-data"))
             self.assertEqual([(a["source"], a["value"]) for a in json.loads(alt)], [("pokeapi", poke)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7951)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7798)
 
     def test_alcremie_evolutions(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM evolution"), 651)
@@ -3335,10 +3335,9 @@ class Phase8rAlcremieSweets(unittest.TestCase):
         self.assertEqual(self.one(f"SELECT COUNT(*) FROM availability WHERE form_id IN ({ph}) AND status='evolve' AND version_id IN ({sw})", *new_forms, *self.SWSH, *self.SVDISK), 432)
         self.assertEqual(self.one(f"SELECT COUNT(*) FROM availability WHERE form_id IN ({ph}) AND status='transfer' AND detail LIKE 'home:%' AND version_id IN ({sv})", *new_forms, *self.SV), 216)
         self.assertEqual(self.q("SELECT status, COUNT(*) FROM availability WHERE form_id='869-gmax' GROUP BY 1"), [("form-change", 6)])
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.1", "1.12.0", 67)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=67"), [("2026.12.25.1", "1.12.0", 67)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=67").startswith("Lot 8r"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.25.1")
         self.assertEqual((idx["counts"]["items"], idx["counts"]["evolutions"], idx["counts"]["availability_rows"]), (318, 651, 55165))
         item = json.loads((API / "item" / "1167.json").read_text("utf-8"))
         self.assertEqual((item["slug"], item["category"], item["names"]["fr"], item["names"]["es-419"]),
@@ -3353,3 +3352,97 @@ class Phase8rAlcremieSweets(unittest.TestCase):
         self.assertEqual(base["methods"]["go"][0]["trigger"], "go-candy")
         self.assertEqual(base["methods"]["sv"][0]["held_item_id"], 1167)
         self.assertEqual(sorted(chain["items"]), [str(i) for i in range(1167, 1174)])
+
+
+class Phase8sGoReleaseFixes(unittest.TestCase):
+    """Lot 8s : correctifs go_release Pokémon GO (11 formes, 174 shadow-shiny, dates 37/38-alola)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.q(s, *a)[0][0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_normal_and_shiny_missing_forms(self):
+        # Point 1 : les 8 formes qui avaient shiny sans normal ont désormais normal
+        expected_normal = {
+            "201-f": "2017-02-16",
+            "201-m": "2017-02-16",
+            "666-archipelago": "2022-12-15",
+            "678-female": None,
+            "800-dusk": "2024-05-30",
+            "800-dawn": "2024-05-30",
+            "876-female": "2025-09-16",
+            "916-female": "2023-09-05",
+            # Point 2 : les 3 formes absentes de go_release
+            "668-female": "2020-12-02",
+            "982-three-segment": "2025-09-23",
+            "1013-masterpiece": "2025-10-21",
+            # Bonus corrigé par le même parseur Poképédia (1er mars + Femelle)
+            "592-female": "2021-03-01",
+            "593-female": "2021-03-01",
+        }
+        for fid, dt in expected_normal.items():
+            self.assertEqual(
+                self.q("SELECT released_on, release_status FROM go_release WHERE form_id=? AND variant='normal'", fid),
+                [(dt, "released")],
+                fid,
+            )
+        # Plus aucune forme non-Méga/Primo n'a shiny sans normal
+        bad = self.q(
+            "SELECT form_id FROM go_release WHERE variant='shiny' "
+            "AND form_id NOT IN (SELECT form_id FROM go_release WHERE variant='normal') "
+            "AND form_id NOT LIKE '%-mega%' AND form_id NOT LIKE '%-primal'"
+        )
+        self.assertEqual(bad, [])
+        # Point 2 côté shiny : 668-female et 982-three-segment confirmés, 1013-masterpiece non sorti
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='668-female' AND variant='shiny'"), [(None, "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='982-three-segment' AND variant='shiny'"), [("2025-09-23", "released")])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM go_release WHERE form_id='1013-masterpiece' AND variant='shiny'"), [(0,)])
+
+    def test_shadow_shiny_and_propagation(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_release WHERE variant='shadow-shiny'"), 356)
+        # Les 15 formes manquantes (487, 862 et 13 formes d'Alola/Galar)
+        fifteen = [
+            "487", "862", "19-alola", "20-alola", "27-alola", "28-alola",
+            "37-alola", "38-alola", "74-alola", "75-alola", "76-alola",
+            "88-alola", "89-alola", "263-galar", "264-galar",
+        ]
+        ph = ",".join("?" * len(fifteen))
+        self.assertEqual(self.one(f"SELECT COUNT(*) FROM go_release WHERE variant='shadow-shiny' AND form_id IN ({ph})", *fifteen), 15)
+        # Évolutions régionales incluses ; formes non-Obscures et 659 exclus
+        for fid in ("103-alola", "105-alola", "110-galar"):
+            self.assertEqual(self.q("SELECT release_status FROM go_release WHERE form_id=? AND variant='shadow-shiny'", fid), [("released",)])
+        for fid in ("157-hisui", "899", "900", "659"):
+            self.assertEqual(self.one("SELECT COUNT(*) FROM go_release WHERE form_id=? AND variant='shadow-shiny'", fid), 0)
+        # Écart Bulbapedia consigné pour 659 shadow-shiny
+        self.assertEqual(
+            self.q("SELECT column_name, chosen_value, rule FROM discrepancy WHERE table_name='go_release' AND row_key=?", '["659","shadow-shiny"]'),
+            [("release_status", '"not-released"', "majority")],
+        )
+
+    def test_alola_vulpix_ninetales_shadow_dates(self):
+        for fid in ("37-alola", "38-alola"):
+            for var in ("shadow", "purified"):
+                self.assertEqual(
+                    self.q("SELECT released_on, release_status FROM go_release WHERE form_id=? AND variant=?", fid, var),
+                    [("2023-02-01", "released")],
+                    (fid, var),
+                )
+                self.assertEqual(
+                    self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='go_release' AND row_key=? AND rule='majority'",
+                             json.dumps([fid, var], separators=(",", ":"))),
+                    1,
+                )
+
+    def test_counts_version_and_api(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_release"), 3795)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7798)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.2", "1.12.0", 68)])
+        self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=68").startswith("Lot 8s"))
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["data_version"], "2026.12.25.2")
+        self.assertEqual(idx["counts"]["go_releases"], 3795)

@@ -53,7 +53,7 @@ def parse_date(s, year=None):
             return f"{y:04d}-{MONTHS_EN[m.group(1).lower()[:3]]:02d}-{int(m.group(2)):02d}"
     # French: "6 juillet" / "6 juillet 2016" / "12 décembre"
     m = re.search(
-        r"\b(\d{1,2})\s+(janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|"
+        r"\b(\d{1,2})(?:\s*er)?\s+(janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|"
         r"septembre|octobre|novembre|décembre|decembre)\s*(\d{4})?", s, re.I)
     if m:
         y = int(m.group(3) or year or 0)
@@ -228,7 +228,7 @@ CI_SUFFIX = {
     "east": "east", "west": None,
     "heat": "heat", "wash": "wash", "frost": "frost", "fan": "fan", "mow": "mow",
     "attack": "attack", "defense": "defense", "speed": "speed",
-    "sky": "sky", "origin": "origin", "originel": "origin",
+    "sky": "sky", "origin": "origin", "originel": "origin", "altered": None, "altered forme": None,
     "blue-striped": "blue-striped", "white-striped": "white-striped", "red-striped": None,
     "zen": "zen", "galarian zen": "galar-zen",
     "summer": "summer", "autumn": "autumn", "winter": "winter", "spring": None,
@@ -326,7 +326,7 @@ def map_fandom(cat, name, dex=None, extras=None):
     raw = re.sub(r"\bshiny\b", " ", raw)
     raw = re.sub(r"^.*?(\b(alolan|galarian|hisuian|paldean)\b)", r"\1", raw) if re.search(r"alolan|galarian|hisuian|paldean", raw) else raw
     # "Minior green core", "Rotom frost", "Furfrou heart", "Unown H", "Zygarde 10percent"
-    raw = re.sub(r"^[a-z0-9' \-]+?(?=\s+(alolan|galarian|hisuian|paldean|core|striped|mane|wings|form|style|drive)\b)", "", raw).strip() or raw
+    raw = re.sub(r"^[a-z0-9' \-]+?(?=\s+(alolan|galarian|hisuian|paldean|core|striped|form|style|drive)\b)", "", raw).strip() or raw
     # drop leading species name
     nm = (name or "").lower()
     if nm and raw.startswith(nm):
@@ -343,6 +343,8 @@ def map_fandom(cat, name, dex=None, extras=None):
             return "201-question"
         if m:
             return "201" if m.group(1) == "a" else f"201-{m.group(1)}"
+    if dex == 982 and raw == "three":
+        return apply_suffix(cat, dex, "three-segment")
     # try CI_SUFFIX, longest key first
     for k in sorted(CI_SUFFIX, key=len, reverse=True):
         if k and (raw == k or raw.endswith(" " + k) or k in raw.split() or raw.replace("-", " ") == k):
@@ -446,7 +448,7 @@ def parse_bulba_availability(text, cat):
             if code in ("GMax", "RGMax") or "gigantamax=yes" in tmpl.lower():
                 continue
             fid = map_msp(cat, dex, code, label or name)
-            variant = "mega" if (code in MEGA_CODE or (code == "P" and dex in (382, 383))) else "normal"
+            variant = "mega" if (fid and ("-mega" in fid or fid.endswith("-primal"))) else "normal"
             rec = {"form_id": fid, "dex": dex, "code": code, "name": name, "date": date, "variant": variant,
                    "unmapped": fid is None}
             out.append(rec)
@@ -481,6 +483,22 @@ def parse_bulba_availability(text, cat):
                 fid = map_msp(cat, dex, code, "")
                 mega_rows.append({"form_id": fid, "dex": dex, "code": code, "date": date, "variant": "mega",
                                   "unmapped": fid is None})
+    # fusions table (Necrozma Dusk Mane / Dawn Wings, Kyurem Black / White)
+    fus = re.search(r"(?s)===Fusions===(.*?)(?:===|==|$)", text)
+    if fus:
+        rows = re.split(r"\n\|-\s*(?:style=background:#FFF)?\s*\n", fus.group(1))
+        for row in rows:
+            date = parse_date(row)
+            if not date:
+                continue
+            for tmpl in templates(row, "MSP/GO"):
+                mm = re.search(r"\|(\d{3,4})([A-Za-z0-9]*)\|", tmpl)
+                if not mm:
+                    continue
+                dex, code = int(mm.group(1)), mm.group(2)
+                fid = map_msp(cat, dex, code, "")
+                out.append({"form_id": fid, "dex": dex, "code": code, "date": date, "variant": "normal",
+                            "unmapped": fid is None})
     return {"releases": out, "unreleased": unreleased, "megas": mega_rows}
 
 def parse_bulba_shiny(text, cat):
@@ -531,28 +549,27 @@ def parse_bulba_shiny(text, cat):
 
 def parse_bulba_shadow(text, cat):
     recs = []
-    for tmpl in templates(text, "lop/shadow/GO"):
+    for tmpl in templates(strip_comments(text), "lop/shadow/GO"):
         # {{lop/shadow/GO|0001|Bulbasaur|...|July 22, 2019|...|shiny=yes|form=...}}
-        mm = re.match(r"\{\{lop/shadow/GO\|(\d{3,4})\|([^|]+)\|", tmpl)
+        # Regional forms carry a suffix code on the dex number (0019A, 0037A, 0263G...); costumes/Apex return None via map_msp.
+        mm = re.match(r"\{\{lop/shadow/GO\|(\d{3,4})([A-Za-z0-9]*)\|([^|]+)\|", tmpl)
         if not mm:
             continue
-        dex, name = int(mm.group(1)), mm.group(2)
+        dex, code, name = int(mm.group(1)), mm.group(2), mm.group(3)
         form = re.search(r"\|form=([^|}]+)", tmpl)
         shiny = bool(re.search(r"\|shiny=yes", tmpl))
-        # date: first Month DD, YYYY after the stats numbers
         date = None
         for m in re.finditer(r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}", tmpl):
             date = parse_date(m.group(0))
-        code = ""
-        if form:
-            # Alolan Form etc. or a short code
+        if code:
+            fid = map_msp(cat, dex, code, form.group(1) if form else "")
+        elif form:
             label = form.group(1)
             fid = map_msp(cat, dex, "", label) or map_fandom(cat, name, dex, {"form": label})
         else:
-            # some use 0001A in the dex field? already just dex
             fid = cat["default"].get(dex)
         recs.append({"form_id": fid, "dex": dex, "name": name, "date": date, "shiny": shiny,
-                     "unmapped": fid is None, "form": form.group(1) if form else ""})
+                     "unmapped": fid is None, "form": form.group(1) if form else code})
     return recs
 
 def parse_fandom_yearly(text, year, cat, kind="Regular"):
@@ -580,6 +597,12 @@ def parse_fandom_yearly(text, year, cat, kind="Regular"):
             if not p.get("name"):
                 continue
             fid = map_fandom(cat, p["name"], p.get("dex"), p.get("extras") or {})
+            # Fandom default-sprite quirks: {{P|Unown||Psychic}} between E and G = Unown F;
+            # {{P|Vivillon|Bug|Flying}} between marine and high plains = Vivillon Archipelago.
+            if fid == "201" and recs and recs[-1]["date"] == date and recs[-1]["form_id"] == "201-e":
+                fid = "201-f"
+            elif fid == "666" and recs and recs[-1]["date"] == date and recs[-1]["form_id"] == "666-marine":
+                fid = "666-archipelago"
             recs.append({"form_id": fid, "name": p["name"], "dex": p.get("dex"), "date": date,
                          "variant": "shiny" if kind == "Shiny" else ("mega" if (p.get("extras") or {}).get("mega") or (p.get("extras") or {}).get("primal") else "normal"),
                          "unmapped": fid is None, "extras": p.get("extras")})
@@ -652,6 +675,8 @@ FR_FORM = {
     "rayure blanche": "white-striped", "rayure bleue": "blue-striped",
     "rayé bleu": "blue-striped", "rayé blanc": "white-striped", "rayé rouge": None,
     "crinière du soir": "dusk", "ailes de l'aurore": "dawn",
+    "forme exceptionnelle": "masterpiece", "forme médiocre": None,
+    "motif archipel": "archipelago",
 }
 
 def parse_pokepedia_chrono(text, cat, section_start, section_end=None, variant="normal"):
@@ -718,7 +743,8 @@ def _extract_fr_names(blob, cat, date, variant):
     recs = []
     # drop file links
     blob = re.sub(r"\[\[Fichier:[^\]]*\]\]", " ", blob)
-    blob = re.sub(r"\[\[:Fichier:([^|\]]+?)(?:\|[^\]]*)?\]\]", r" «\1» ", blob)
+    blob = re.sub(r"\[\[:Fichier:\s*([^|\]]+?)\|([^\]]+)\]\]", r" «\2» ", blob)
+    blob = re.sub(r"\[\[:Fichier:\s*([^|\]]+?)\]\]", r" «\1» ", blob)
     # "Tous les Pokémon de la première génération (sauf A, B et C)"
     tous = re.search(r"Tous les \[\[Liste des Pokémon de la (première|deuxième|troisième) génération[^\]]*\]\]"
                      r"[^[]*?(?:sauf ([^]]+))?", blob)
@@ -783,8 +809,9 @@ def _extract_fr_names(blob, cat, date, variant):
             dex, regional = forced[0], (forced[1] if not regional else regional)
         suffixes = []
         # captions in trail or «Sprite 0487 Originelle GO.png»
-        caps = re.findall(r"«([^»]+)»|\(([^)]+)\)", trail)
-        caps = [a or b for a, b in caps]
+        caps = re.findall(r"«([^»]+)»", trail)
+        if not caps:
+            caps = re.findall(r"\(([^)]+)\)", trail)
         # also form names inside the link text already handled
         blob_forms = re.findall(r"Forme [^])|]+|Coupe [^)]+|Sprite \d+ ([A-ZÉÈÂÎÔÛÄËÏÜÀÇ][^.]*) GO", trail)
         for cap in caps:

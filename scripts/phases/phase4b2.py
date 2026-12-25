@@ -99,6 +99,9 @@ for r in gr.parse_pokepedia_chrono(P_NORM, CAT, "== Pokémon Obscurs ==", "== No
 for r in gr.parse_pokepedia_chrono(P_SHINY, CAT, "== Pokémon et formes ==", "== Pokémon Dynamax ==", "shiny"):
     if r.get("form_id"):
         add(r["form_id"], "shiny", "pokepedia", d_pshiny, r.get("date"), True)
+for r in gr.parse_pokepedia_chrono(P_SHINY, CAT, "== Pokémon Obscurs ==", "== Notes et références ==", "shadow-shiny"):
+    if r.get("form_id"):
+        add(r["form_id"], "shadow-shiny", "pokepedia", d_pshiny, r.get("date"), True)
 
 for r in gr.parse_serebii_shiny(S_SHINY, CAT):
     if r.get("form_id"):
@@ -162,6 +165,38 @@ for d in list(decided):
             decided.append({**d, "variant": "purified", "verif": "majority",
                             "srcmap": {s: {**v, "derived": "purified-from-shadow"} for s, v in d["srcmap"].items()},
                             "note": "toute forme Obscure confirmée peut être purifiée"})
+
+# shadow-shiny propagation: any confirmed Shadow evolution whose ancestor has confirmed shadow-shiny
+_evo_parents_4b2 = collections.defaultdict(set)
+for _er in out["evolution"][1]:
+    _evo_parents_4b2[_er[2]].add(_er[1])
+_ss_confirmed = {d["form_id"]: d for d in decided if d["variant"] == "shadow-shiny" and d["release_status"] == "released"}
+_sh_confirmed = {d["form_id"]: d for d in decided if d["variant"] == "shadow" and d["release_status"] == "released"}
+def _ss_ancestor(fid):
+    seen, st = set(), list(_evo_parents_4b2.get(fid, ()))
+    while st:
+        x = st.pop()
+        if x in seen: continue
+        seen.add(x)
+        if x in _ss_confirmed: return x
+        st.extend(_evo_parents_4b2.get(x, ()))
+    return None
+for _fid in sorted(_sh_confirmed):
+    if _fid not in _ss_confirmed:
+        _anc = _ss_ancestor(_fid)
+        if _anc:
+            _ad = _ss_confirmed[_anc]
+            decided.append({"form_id": _fid, "variant": "shadow-shiny", "released_on": None, "methods": None,
+                            "is_regional": 0, "region_note": None, "release_status": "released", "verif": "majority",
+                            "srcmap": {s: {**v, "date": None, "derived": f"shadow-shiny-from-ancestor:{_anc}"} for s, v in _ad["srcmap"].items()},
+                            "date_status": None, "n_yes": _ad["n_yes"], "n_no": 0,
+                            "note": f"évolution Obscure d'une forme Obscure chromatique confirmée ({_anc})"})
+
+# 659 (Sapereau) shadow-shiny: Bulbapedia indique shiny=yes, contredit par Fandom et Poképédia (majorité 2/3 : non sorti)
+if "bulbapedia" in Obs.get(("659", "shadow-shiny"), {}) and ("659", "shadow-shiny") not in {(d["form_id"], d["variant"]) for d in decided}:
+    discreps.append(("go_release", row_key("659", "shadow-shiny"), "release_status", canon("not-released"), "majority",
+                     canon([{"source": "bulbapedia", "document_id": d_bshad, "value": "released"}]),
+                     "Sapereau Obscur chromatique : Bulbapedia indique shiny=yes, contredit par Pokémon GO Wiki (Fandom) et Poképédia (non sorti en chromatique Obscur)"))
 
 COLS = ["form_id", "variant", "released_on", "methods", "is_regional", "region_note", "release_status"]
 for d in decided:

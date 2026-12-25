@@ -1166,3 +1166,23 @@ Origine : la Fraise en Sucre manquait dans `item` ; les sept sucreries de Charmi
 - **`availability` (total inchangé, 55 165).** Pour les 54 formes, 648 lignes `form-change` sont remplacées par 432 `evolve` (Épée/Bouclier, Isolarmure, Couronneige, Disque Indigo) et 216 `transfer` HOME (Écarlate/Violet et Masque Turquoise).
 - **Écarts consignés (+7, 7 944 → 7 951 ; ouverts inchangés à 2 117).** Traductions es-419 des 7 sucreries : PKHeX « Dulce de Fresa »… l'emporte sur PokeAPI « Confite Fresa »… (`game-data`).
 - **Tests et publication.** Classe `Phase8rAlcremieSweets` ajoutée ; compteurs de `Phase8cGen2Evolutions`, `Phase8kAbilityDescAndHeldItems`, `Phase8pMoveGameLgpeBdsp` et `Phase8qChampionsMovesAndItems` adaptés ; `update_log` 67, version `2026.12.25.1`.
+
+## 78. Lot 8s : correctifs `go_release` Pokémon GO (données 2026.12.25.2, schéma 1.12.0 inchangé)
+
+Origine : audit en lecture seule des manques `go_release` bloquant Pokédex `v60.48` ; **aucun changement de schéma** (`1.12.0`). Les correctifs sont portés directement dans `scripts/phases/go_release_lib.py` et `scripts/phases/phase4b2.py` (aucune régression : 0 ligne supprimée sur les 3 606 existantes).
+
+- **Parseurs corrigés (`go_release_lib.py` et `phase4b2.py`).**
+  - `parse_bulba_availability` : variante `mega` réservée aux identifiants Méga/Primo (corrige `0201M` Zarbi M et `1013M` Théffroyable Chef-d'Œuvre) ; lecture de la section `===Fusions===` (`800-dusk`, `800-dawn`).
+  - `parse_bulba_shadow` : acceptation des codes régionaux (`0019A`, `0037A`, `0263G`…) tout en ignorant costumes et Apex.
+  - `map_fandom` / `CI_SUFFIX` / `parse_fandom_yearly` : conservation de `dusk`/`dawn` devant `mane`/`wings`, ajout de `altered`/`altered forme` (`487`) et `dudunsparce three` (`982-three-segment`), gestion des sprites par défaut Fandom sans `ci=` pour `201-f` et `666-archipelago`.
+  - `parse_date` et `_extract_fr_names` (Poképédia) : prise en charge des dates françaises `1er` (`1<sup>er</sup>`), conservation des légendes `[[:Fichier:…|légende]]` (`Femelle`, `Forme Triple`, `Forme Exceptionnelle`, `Motif Archipel`) et lecture de la section `== Pokémon Obscurs ==` de la chronologie chromatique (`shadow-shiny`).
+  - Propagation `shadow-shiny` aux évolutions ayant elles-mêmes `shadow` sorti dont un ancêtre a `shadow-shiny` confirmé.
+- **`go_release` (+189 lignes, 3 606 → 3 795 ; 0 suppression ; 222 dates `NULL` complétées à 2/3).**
+  - **+13 `normal`** (1 201 → 1 214) : les 8 formes qui avaient `shiny` sans `normal` (`201-f`, `201-m`, `666-archipelago`, `678-female`, `800-dusk`, `800-dawn`, `876-female`, `916-female`), les 3 formes absentes de `go_release` (`668-female`, `982-three-segment`, `1013-masterpiece`), plus `592-female` et `593-female` (`2021-03-01`). Plus aucune forme non-Méga/Primo n'a `shiny` sans `normal`.
+  - **+2 `shiny`** (1 187 → 1 189) : `668-female` (date non retenue : Bulbapedia `2026-03-03` contre Poképédia `2022-02-01`) et `982-three-segment` (`2025-09-23`) ; `1013-masterpiece` confirmé non sorti en chromatique.
+  - **+174 `shadow-shiny`** (182 → 356, dont 326 datés contre 0 auparavant) : les 15 formes manquantes (`487`, `862` et 13 formes d'Alola/Galar) + 159 évolutions Obscures (incluant `103-alola`, `105-alola`, `110-galar` ; excluant `157-hisui`, `899`, `900` non Obscurs).
+  - **`659` (Sapereau) `shadow-shiny`** : non ajouté (Fandom et Poképédia indiquent non chromatique en Obscur contre Bulbapedia `shiny=yes`), écart `majority` consigné dans `discrepancy`.
+  - **Dates `37-alola` et `38-alola` (`shadow` / `purified`)** : passent de `NULL` à `2023-02-01` (Bulbapedia + Fandom, corroborés par Serebii *Team GO Rocket Takeover February 2023* ; écart Poképédia `2023-01-23` consigné en `majority`).
+- **Écarts consignés (7 951 → 7 798 ; ouverts 2 117 → 1 911).** 206 écarts ouverts `released_on` résolus grâce aux dates Poképédia et Bulbapedia désormais lues ; écarts `majority` consignés pour `659` `shadow-shiny` et `37-alola`/`38-alola`.
+- **Hors périmètre.** Dynamax et Gigamax dans `go_release` (lot dédié à suivre).
+- **Tests et publication.** Classe `Phase8sGoReleaseFixes` ajoutée ; assertions de `Phase8gGoFixes` et `Phase8rAlcremieSweets` adaptées ; `update_log` 68, version `2026.12.25.2`.
