@@ -1320,3 +1320,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 69,go_release,"[""99"",""gigantamax""]",*,insert,,"[""2025-02-01"",""released""]",
 69,go_release,"[""99"",""gigantamax-shiny""]",*,insert,,"[""2025-02-01"",""released""]",
 70,learnset,*,*,verify,,38,
+71,item,*,*,verify,,908,
+71,item_game,*,*,verify,,1114,
+71,translation,*,*,verify,,9080,

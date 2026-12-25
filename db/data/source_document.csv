@@ -8633,3 +8633,5 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8648,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors ORAS (enhanced_oras.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,2665d25c9e12da6c7276edc0e0480df506d19f95e22880bc9f86eb967bccf536
 8649,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors SM (enhanced_sm.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,819b1ee6e044175d60db5096f7733692cd70d385b637e53584fc12996da88e30
 8650,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors USUM (enhanced_usum.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,64530f2d9587fcf70a91c5977c00eac4fc3fccfc912bde5939cbdc7e23e44d1c
+8651,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage9SV.cs,26.10.18,2026-11-25T19:57:08Z,4d643e25da315995c0544d824ef9dcae911dd8b10bc8d8fa27a3350f90e0e412
+8652,pokeapi,data/v2/csv/item_prices.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,a4c9e2165600959edd5c7c91df7e2747b0244556f9eff6f96b2b27d1c3647ea5

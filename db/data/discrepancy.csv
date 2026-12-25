@@ -7848,3 +7848,77 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 9898,learnset,"[""648-pirouette"",""sm"",""tutor""]",*,"{""n"":1,""sha256"":""30064503187c0cf6c8f9feb07360d4dce15c79f32a2c0040156ddc466df9a3e9""}",majority,"[{""document_id"":1001,""extra"":[],""missing"":[[547,0]],""source"":""pkhex""}]","lot 8u : tuteur PNJ dédié omis du dump PKHeX (EnhancedTutor non lu par Learn.cs), confirmé par PKHeX EnhancedTutor + PokeAPI + Bulbapedia + Serebii + Poképédia",70,70
 9899,learnset,"[""648-pirouette"",""usum"",""tutor""]",*,"{""n"":31,""sha256"":""e55744cbbc2e824b0175ecb5da6f02a672d47b0789ed9ee237df12e19cba62c1""}",majority,"[{""document_id"":1002,""extra"":[],""missing"":[[547,0]],""source"":""pkhex""}]","lot 8u : tuteur PNJ dédié omis du dump PKHeX (EnhancedTutor non lu par Learn.cs), confirmé par PKHeX EnhancedTutor + PokeAPI + Bulbapedia + Serebii + Poképédia",70,70
 9900,learnset,"[""648-pirouette"",""xy"",""tutor""]",*,"{""n"":1,""sha256"":""30064503187c0cf6c8f9feb07360d4dce15c79f32a2c0040156ddc466df9a3e9""}",majority,"[{""document_id"":999,""extra"":[],""missing"":[[547,0]],""source"":""pkhex""}]","lot 8u : tuteur PNJ dédié omis du dump PKHeX (EnhancedTutor non lu par Learn.cs), confirmé par PKHeX EnhancedTutor + PokeAPI + Bulbapedia + Serebii + Poképédia",70,70
+9901,translation,"[""item"",""1176"",""name"",""es-419"",null,null]",text,"""Aerosol Bucal""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Espray Bucal""}]",,71,71
+9902,translation,"[""item"",""1177"",""name"",""es-419"",null,null]",text,"""Mochila de Escape""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mochila Escape""}]",,71,71
+9903,translation,"[""item"",""1179"",""name"",""es"",null,null]",text,"""Seguro de Fallo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Seguro Fallo""}]",,71,71
+9904,translation,"[""item"",""1179"",""name"",""es-419"",null,null]",text,"""Seguro de Fallo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Seguro Fallo""}]",,71,71
+9905,translation,"[""item"",""1181"",""name"",""es-419"",null,null]",text,"""Paraguas Multiusos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Parasol Multiuso""}]",,71,71
+9906,translation,"[""item"",""1182"",""name"",""it"",null,null]",text,"""Caram. esp. XS""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caram. Esp. XS""}]",,71,71
+9907,translation,"[""item"",""1183"",""name"",""it"",null,null]",text,"""Caram. esp. S""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caram. Esp. S""}]",,71,71
+9908,translation,"[""item"",""1184"",""name"",""it"",null,null]",text,"""Caram. esp. M""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caram. Esp. M""}]",,71,71
+9909,translation,"[""item"",""1185"",""name"",""it"",null,null]",text,"""Caram. esp. L""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caram. Esp. L""}]",,71,71
+9910,translation,"[""item"",""1186"",""name"",""it"",null,null]",text,"""Caram. esp. XL""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caram. Esp. XL""}]",,71,71
+9911,translation,"[""item"",""1295"",""name"",""es-419"",null,null]",text,"""Menta Descuidada""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Menta Floja""}]",,71,71
+9912,translation,"[""item"",""1296"",""name"",""es-419"",null,null]",text,"""Menta Relajada""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Menta Plácida""}]",,71,71
+9913,translation,"[""item"",""1298"",""name"",""es-419"",null,null]",text,"""Menta Cordial""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Menta Afable""}]",,71,71
+9914,translation,"[""item"",""1300"",""name"",""es-419"",null,null]",text,"""Menta Apacible""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Menta Mansa""}]",,71,71
+9915,translation,"[""item"",""1638"",""name"",""es"",null,null]",text,"""Amuleto Experiencia""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Amuleto Exp""}]",,71,71
+9916,translation,"[""item"",""1638"",""name"",""es-419"",null,null]",text,"""Amuleto Experiencia""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Amuleto Exp""}]",,71,71
+9917,translation,"[""item"",""1703"",""name"",""ja"",null,null]",text,"""バゲット""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""バケット""}]",,71,71
+9918,translation,"[""item"",""1713"",""name"",""fr"",null,null]",text,"""Crème Fouettée""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Creme Fouettée""}]",,71,71
+9919,translation,"[""item"",""1756"",""name"",""ja"",null,null]",text,"""ハラペーニョ""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""バラペーニョ""}]",,71,71
+9920,translation,"[""item"",""183"",""name"",""es-419"",null,null]",text,"""Baya Lansat""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Baya Zonlan""}]",,71,71
+9921,translation,"[""item"",""19"",""name"",""es-419"",null,null]",text,"""Antiquemaduras""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Antiquemar""}]",,71,71
+9922,translation,"[""item"",""1941"",""name"",""fr"",null,null]",text,"""Membrane de Terracool""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Membrane de Tentacool""}]",,71,71
+9923,translation,"[""item"",""2052"",""name"",""fr"",null,null]",text,"""Gourde Inox (Bleu)""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Gourde Inox (Bleue)""}]",,71,71
+9924,translation,"[""item"",""2064"",""name"",""zh-Hans"",null,null]",text,"""瑜伽球""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""瑜珈球""}]",,71,71
+9925,translation,"[""item"",""2064"",""name"",""zh-Hant"",null,null]",text,"""瑜伽球""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""瑜珈球""}]",,71,71
+9926,translation,"[""item"",""2119"",""name"",""ja"",null,null]",text,"""アーボのキバ""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""アーボのきば""}]",,71,71
+9927,translation,"[""item"",""2123"",""name"",""ja"",null,null]",text,"""ニョロモのねんえき""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""ニョロモのめんえき""}]",,71,71
+9928,translation,"[""item"",""23"",""name"",""es-419"",null,null]",text,"""Restauratodo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Restaurar Todo""}]",,71,71
+9929,translation,"[""item"",""24"",""name"",""it"",null,null]",text,"""Pozione max""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pozione Max""}]",,71,71
+9930,translation,"[""item"",""257"",""name"",""es-419"",null,null]",text,"""Hilo Destino""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lazo Destino""}]",,71,71
+9931,translation,"[""item"",""27"",""name"",""es-419"",null,null]",text,"""Curación Total""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cura Total""}]",,71,71
+9932,translation,"[""item"",""39"",""name"",""it"",null,null]",text,"""Etere max""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Etere Max""}]",,71,71
+9933,translation,"[""item"",""40"",""name"",""es-419"",null,null]",text,"""Elíxir""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Elixir""}]",,71,71
+9934,translation,"[""item"",""41"",""name"",""es-419"",null,null]",text,"""Elíxir Máximo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Elixir Máximo""}]",,71,71
+9935,translation,"[""item"",""41"",""name"",""it"",null,null]",text,"""Elisir max""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Elisir Max""}]",,71,71
+9936,translation,"[""item"",""45"",""name"",""it"",null,null]",text,"""PS-su""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""PS-Su""}]",,71,71
+9937,translation,"[""item"",""458"",""name"",""it"",null,null]",text,"""Ghicocca rossa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ghicocca Rossa""}]",,71,71
+9938,translation,"[""item"",""459"",""name"",""it"",null,null]",text,"""Ghicocca blu""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ghicocca Blu""}]",,71,71
+9939,translation,"[""item"",""460"",""name"",""it"",null,null]",text,"""Ghicocca gialla""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ghicocca Gialla""}]",,71,71
+9940,translation,"[""item"",""461"",""name"",""it"",null,null]",text,"""Ghicocca verde""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ghicocca Verde""}]",,71,71
+9941,translation,"[""item"",""462"",""name"",""it"",null,null]",text,"""Ghicocca rosa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ghicocca Rosa""}]",,71,71
+9942,translation,"[""item"",""463"",""name"",""it"",null,null]",text,"""Ghicocca bianca""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ghicocca Bianca""}]",,71,71
+9943,translation,"[""item"",""464"",""name"",""it"",null,null]",text,"""Ghicocca nera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ghicocca Nera""}]",,71,71
+9944,translation,"[""item"",""48"",""name"",""es"",null,null]",text,"""Carbohidratos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carburante""}]",,71,71
+9945,translation,"[""item"",""48"",""name"",""es-419"",null,null]",text,"""Carbohidratos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carburante""}]",,71,71
+9946,translation,"[""item"",""51"",""name"",""it"",null,null]",text,"""PP-su""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""PP-Su""}]",,71,71
+9947,translation,"[""item"",""53"",""name"",""it"",null,null]",text,"""PP-max""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""PP-Max""}]",,71,71
+9948,translation,"[""item"",""581"",""name"",""es"",null,null]",text,"""Mineral Evolutivo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mineral Evol""}]",,71,71
+9949,translation,"[""item"",""581"",""name"",""es-419"",null,null]",text,"""Mineral Evolutivo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mineral Evol""}]",,71,71
+9950,translation,"[""item"",""61"",""name"",""es"",null,null]",text,"""Ataque Especial X""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""At. Especial X""}]",,71,71
+9951,translation,"[""item"",""61"",""name"",""es-419"",null,null]",text,"""Ataque Especial X""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""At. Especial X""}]",,71,71
+9952,translation,"[""item"",""61"",""name"",""it"",null,null]",text,"""Attacco Speciale X""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Att. Speciale X""}]",,71,71
+9953,translation,"[""item"",""62"",""name"",""es"",null,null]",text,"""Defensa Especial X""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Def. Especial X""}]",,71,71
+9954,translation,"[""item"",""62"",""name"",""es-419"",null,null]",text,"""Defensa Especial X""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Def. Especial X""}]",,71,71
+9955,translation,"[""item"",""62"",""name"",""it"",null,null]",text,"""Difesa Speciale X""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Dif. Speciale X""}]",,71,71
+9956,translation,"[""item"",""623"",""name"",""es"",null,null]",text,"""Sarta de Perlas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Sarta Perlas""}]",,71,71
+9957,translation,"[""item"",""623"",""name"",""es-419"",null,null]",text,"""Cordón de Perlas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Sarta Perlas""}]",,71,71
+9958,translation,"[""item"",""63"",""name"",""es"",null,null]",text,"""Pokémuñeco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Poké Muñeco""}]",,71,71
+9959,translation,"[""item"",""63"",""name"",""es-419"",null,null]",text,"""Pokémuñeco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Poké Muñeco""}]",,71,71
+9960,translation,"[""item"",""63"",""name"",""it"",null,null]",text,"""Pokébambola""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Poké Bambola""}]",,71,71
+9961,translation,"[""item"",""685"",""name"",""es"",null,null]",text,"""Cápsula Habilidad""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cáps. Habilidad""}]",,71,71
+9962,translation,"[""item"",""685"",""name"",""es-419"",null,null]",text,"""Cápsula Habilidad""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cáps. Habilidad""}]",,71,71
+9963,translation,"[""item"",""690"",""name"",""es-419"",null,null]",text,"""Visor Protector""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Gafa Protectora""}]",,71,71
+9964,translation,"[""item"",""728"",""name"",""es"",null,null]",text,"""Galette Luminalia""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Crêpe Luminalia""}]",,71,71
+9965,translation,"[""item"",""728"",""name"",""es-419"",null,null]",text,"""Galette Luminalia""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Crêpe Luminalia""}]",,71,71
+9966,translation,"[""item"",""732"",""name"",""es-419"",null,null]",text,"""Guía de Aventuras""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Guía de Aventura""}]",,71,71
+9967,translation,"[""item"",""732"",""name"",""it"",null,null]",text,"""Guida avventura""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Guida Avventura""}]",,71,71
+9968,translation,"[""item"",""78"",""name"",""es-419"",null,null]",text,"""Cuerda de Huida""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cuerda Huida""}]",,71,71
+9969,translation,"[""item"",""806"",""name"",""es"",null,null]",text,"""Vasija de Castigo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Vasija Castigo""}]",,71,71
+9970,translation,"[""item"",""806"",""name"",""es-419"",null,null]",text,"""Vasija de Castigo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Vasija Castigo""}]",,71,71
+9971,translation,"[""item"",""836"",""name"",""es-419"",null,null]",text,"""Tapa Plateada""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Chapa Plateada""}]",,71,71
+9972,translation,"[""item"",""837"",""name"",""es-419"",null,null]",text,"""Tapa Dorada""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Chapa Dorada""}]",,71,71
+9973,translation,"[""item"",""883"",""name"",""es-419"",null,null]",text,"""Nervioesfera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Nerviosfera""}]",,71,71
+9974,translation,"[""item"",""897"",""name"",""es-419"",null,null]",text,"""Almohadillas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Paracontacto""}]",,71,71
