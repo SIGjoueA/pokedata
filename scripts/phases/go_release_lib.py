@@ -1031,3 +1031,330 @@ def catalog_from_out(out, gp_rows):
         go_forms = {r[0] for r in gp_rows}
     return {"forms": by_id, "by_dex": by_dex, "default": default, "names": names,
             "form_names": form_names, "slugs": slugs, "go_forms": go_forms}
+
+
+# ----------------------------------------------------------------------------- lot 8t: Dynamax & Gigantamax parsers
+
+def _map_fandom_max(cat, name, dex, extras):
+    fid = map_fandom(cat, name, dex, extras)
+    if fid:
+        return fid
+    form = (extras.get("form") or "").lower()
+    ci = (extras.get("ci") or "").lower()
+    if dex == 849:
+        return "849-low-key" if ("low" in form or "lowkey" in ci) else "849"
+    if dex == 892:
+        return "892-rapid-strike" if ("rapid" in form or "rapid" in ci) else "892"
+    return None
+
+def parse_bulba_dynamax(text, cat):
+    """Parse Bulbapedia Dynamax_(GO) release table -> dict form_id -> earliest ISO date."""
+    text = strip_comments(text)
+    i = text.find("==List of Pokémon capable of Dynamaxing")
+    j = text.find("==Bugs and errors==", i) if i >= 0 else -1
+    sec = text[i:j] if (i >= 0 and j > i) else (text[i:] if i >= 0 else "")
+    out = {}
+    for row in re.split(r"\n\|-", sec):
+        date = parse_date(row)
+        if not date:
+            continue
+        for tmpl in templates(row, "MSP/GO"):
+            mm = re.search(r"\|(?:size=\d+\|)?(\d{3,4})\s*([A-Za-z0-9!?]*)\|([^}|]*)", tmpl)
+            if not mm:
+                continue
+            dex, code, name = int(mm.group(1)), mm.group(2), mm.group(3)
+            fid = map_msp(cat, dex, code, name) or (cat["default"].get(dex) if code in ("f", "m") else None)
+            if fid and (fid not in out or date < out[fid]):
+                out[fid] = date
+    return out
+
+def parse_bulba_gigantamax(text, cat):
+    """Parse Bulbapedia Gigantamax_(GO) table -> dict base form_id -> earliest ISO date."""
+    text = strip_comments(text)
+    i = text.find("==List of Gigantamax")
+    j = text.find("==References==", i) if i >= 0 else -1
+    sec = text[i:j] if (i >= 0 and j > i) else (text[i:] if i >= 0 else "")
+    out = {}
+    for row in re.split(r"\n\|-", sec):
+        m_d = re.search(r'data-sort-value="(\d{4}-\d{2}-\d{2})"', row)
+        date = m_d.group(1) if m_d else parse_date(row)
+        if not date:
+            continue
+        for tmpl in templates(row, "MSP/GO"):
+            mm = re.search(r"\|(?:size=\d+\|)?(\d{3,4})\s*([A-Za-z0-9!?]*)\|([^}|]*)", tmpl)
+            if not mm:
+                continue
+            dex, code, name = int(mm.group(1)), mm.group(2), mm.group(3)
+            c2 = re.sub(r"GMax$", "", code)
+            fid = map_msp(cat, dex, c2, name) or cat["default"].get(dex)
+            if fid and (fid not in out or date < out[fid]):
+                out[fid] = date
+    return out
+
+def parse_bulba_shiny_max(text, cat, dyn_forms, go_evo_children):
+    """Parse Bulbapedia List_of_Shiny_Pokémon_in_Pokémon_GO for dynamax-shiny and gigantamax-shiny.
+    Returns (dsh: dict[fid, date|None], gsh: dict[fid, date|None]).
+    Propagates dynamax-shiny along GO evolutions (go_evo_children) to Dynamax-capable descendants in the same family."""
+    text = strip_comments(text)
+    dsh, gsh = {}, {}
+    for tmpl in templates(text, "lop/shiny/GO"):
+        inner = tmpl[2:-2]
+        tparts, cur_s, d_b, d_sq = [], "", 0, 0
+        for ch in inner:
+            if ch == "{": d_b += 1
+            elif ch == "}": d_b -= 1
+            elif ch == "[": d_sq += 1
+            elif ch == "]": d_sq -= 1
+            if ch == "|" and d_b == 0 and d_sq == 0:
+                tparts.append(cur_s); cur_s = ""
+            else:
+                cur_s += ch
+        tparts.append(cur_s)
+        datesort, date_col = None, ""
+        for idx, p in enumerate(tparts):
+            if p.strip().startswith("datesort="):
+                datesort = parse_date(p.split("=", 1)[1])
+                if idx + 1 < len(tparts):
+                    date_col = tparts[idx + 1]
+                break
+        if not date_col:
+            for p in tparts[4:]:
+                if parse_date(p):
+                    datesort = parse_date(p); date_col = p; break
+        dyn_dates, gmax_dates = [], []
+        for seg in re.split(r"<br\s*/?>", date_col, flags=re.I):
+            sm = re.search(r"<small>\(([^)]*)\)</small>", seg, re.I)
+            note = sm.group(1).lower() if sm else ""
+            d_ = parse_date(seg)
+            if "gigantamax" in note:
+                if d_:
+                    gmax_dates.append((d_, note))
+            elif "dynamax" in note:
+                if "tba" in seg.lower() and not d_:
+                    dyn_dates.append(("TBA", note))
+                elif d_:
+                    dyn_dates.append((d_, note))
+        fam_fids, dyn_fids, gmax_fids = [], [], []
+        for sp in templates(tmpl, "MSP/GO"):
+            sp_n = re.sub(r"(\d{4})([A-Za-z0-9!?]*)\s+s\b", r"\1\2", sp)
+            mm = re.search(r"\|(?:size=\d+\|)?(\d{3,4})\s*([A-Za-z0-9!?]*)\|?([^}|]*)", sp_n)
+            if not mm:
+                continue
+            dex, code, nm = int(mm.group(1)), mm.group(2), mm.group(3)
+            if code.endswith("GMax") or "gigantamax=yes" in sp.lower():
+                c2 = re.sub(r"GMax$", "", code)
+                fid = map_msp(cat, dex, c2, nm) or cat["default"].get(dex)
+                if fid:
+                    gmax_fids.append((fid, nm.lower()))
+            else:
+                fid = map_msp(cat, dex, code, nm) or (cat["default"].get(dex) if code in ("f", "m") else None)
+                if fid:
+                    fam_fids.append(fid)
+                    if "dynamax=yes" in sp.lower():
+                        dyn_fids.append((fid, nm.lower()))
+        for fid, nm in gmax_fids:
+            dt = None
+            for d_, note in gmax_dates:
+                if nm and nm in note:
+                    dt = d_; break
+            if not dt and len(gmax_dates) == 1:
+                dt = gmax_dates[0][0]
+            if not dt and datesort and datesort >= "2024-10-26":
+                dt = datesort
+            if fid not in gsh or (dt and (not gsh[fid] or dt < gsh[fid])):
+                gsh[fid] = dt
+        if dyn_dates and all(d_ == "TBA" for d_, _ in dyn_dates):
+            continue
+        for fid, nm in dyn_fids:
+            dt = None
+            for d_, note in dyn_dates:
+                if d_ == "TBA":
+                    continue
+                if nm and nm in note:
+                    dt = d_; break
+            if not dt:
+                non_tba = [d_ for d_, _ in dyn_dates if d_ != "TBA"]
+                if len(non_tba) == 1:
+                    dt = non_tba[0]
+                elif not dyn_dates and datesort and datesort >= "2024-09-04":
+                    dt = datesort
+            to_mark, seen, st = [fid], {fid}, [fid]
+            while st:
+                x = st.pop()
+                for ch in go_evo_children.get(x, ()):
+                    if ch not in seen and ch in dyn_forms and ch in fam_fids:
+                        seen.add(ch); to_mark.append(ch); st.append(ch)
+            for tf in to_mark:
+                if tf not in dsh or (dt and (not dsh[tf] or dt < dsh[tf])):
+                    dsh[tf] = dt
+    return dsh, gsh
+
+def parse_fandom_dynamax_dates(text, cat):
+    """Parse Fandom List_of_Dynamax_Pokémon_by_release_date -> (dyn: dict, dsh: dict)."""
+    text = strip_comments(text)
+    dyn, dsh = {}, {}
+    chunks = re.split(r"\n(==[^=\n]+==)\s*\n", text)
+    cur_date = None
+    for ch in chunks:
+        if ch.startswith("==") and ch.endswith("=="):
+            h = re.sub(r"\{\{Nth\|(\d+)\}\}", r"\1", ch.strip("= "))
+            cur_date = parse_date(h)
+            continue
+        if not cur_date:
+            continue
+        m_sh = re.search(r"\|-\|\s*Shiny[^=]*=", ch)
+        reg_part = ch[:m_sh.start()] if m_sh else ch
+        sh_part = ch[m_sh.end():] if m_sh else ""
+        for part, target in [(reg_part, dyn), (sh_part, dsh)]:
+            for tname in ("P", "PS"):
+                for tmpl in templates(part, tname):
+                    p_ = parse_p_template(tmpl)
+                    name, extras = p_.get("name"), p_.get("extras", {})
+                    if not name:
+                        continue
+                    dex = p_.get("dex") or lookup_name(cat, name, "en")
+                    fid = _map_fandom_max(cat, name, dex, extras)
+                    if not fid:
+                        continue
+                    t_ = dsh if tname == "PS" else target
+                    if fid not in t_ or cur_date < t_[fid]:
+                        t_[fid] = cur_date
+    return dyn, dsh
+
+def parse_fandom_dynamax_list(text, cat):
+    """Parse Fandom List_of_Dynamax_Pokémon for s=t shiny presence -> set[fid]."""
+    text = strip_comments(text)
+    dsh = set()
+    for tmpl in templates(text, "P"):
+        p_ = parse_p_template(tmpl)
+        name, extras = p_.get("name"), p_.get("extras", {})
+        if name and extras.get("s") in ("t", "yes", "1"):
+            dex = p_.get("dex") or lookup_name(cat, name, "en")
+            fid = _map_fandom_max(cat, name, dex, extras)
+            if fid:
+                dsh.add(fid)
+    return dsh
+
+def parse_fandom_gigantamax_list(text, cat):
+    """Parse Fandom Gigantamax page Regular/Shiny tabs -> (gmax: set, gsh: set)."""
+    text = strip_comments(text)
+    gmax, gsh = set(), set()
+    m_sh = re.search(r"\|-\|\s*Shiny\s*=", text)
+    if not m_sh:
+        return gmax, gsh
+    for part, target in [(text[:m_sh.start()], gmax), (text[m_sh.end():], gsh)]:
+        u_i = part.find("Unreleased Gigantamax")
+        if u_i >= 0:
+            part = part[:u_i]
+        for tname in ("P", "PS"):
+            for tmpl in templates(part, tname):
+                p_ = parse_p_template(tmpl)
+                name, extras = p_.get("name"), p_.get("extras", {})
+                if extras.get("gigantamax") not in ("t", "yes", "1"):
+                    continue
+                extras2 = {k: v for k, v in extras.items() if k != "gigantamax"}
+                dex = p_.get("dex") or lookup_name(cat, name, "en")
+                fid = _map_fandom_max(cat, name, dex, extras2)
+                if fid:
+                    target.add(fid)
+    return gmax, gsh
+
+def parse_fandom_yearly_gigantamax(text, year, cat):
+    """Parse Fandom yearly release page for Gigantamax Regular (P) and Shiny (PS) dates -> (gmax: dict, gsh: dict)."""
+    text = strip_comments(text)
+    gmax, gsh = {}, {}
+    chunks = re.split(r"\n(==[^=\n]+==)\s*\n", text)
+    cd = None
+    for ch in chunks:
+        if ch.startswith("==") and ch.endswith("=="):
+            h = re.sub(r"\{\{Nth\|(\d+)\}\}", r"\1", ch.strip("= "))
+            cd = parse_date(f"{h}, {year}")
+            continue
+        if not cd:
+            continue
+        for tname in ("P", "PS"):
+            for tmpl in templates(ch, tname):
+                if "gigantamax=t" not in tmpl.lower():
+                    continue
+                p_ = parse_p_template(tmpl)
+                name, extras = p_.get("name"), p_.get("extras", {})
+                extras2 = {k: v for k, v in extras.items() if k != "gigantamax"}
+                dex = p_.get("dex") or lookup_name(cat, name, "en")
+                fid = _map_fandom_max(cat, name, dex, extras2)
+                if not fid:
+                    continue
+                target = gsh if tname == "PS" else gmax
+                if fid not in target or cd < target[fid]:
+                    target[fid] = cd
+    return gmax, gsh
+
+def parse_pokepedia_gigamax(text, cat, start_hdr, end_hdr, year_hdr_prefix):
+    """Parse Poképédia Gigamax (normal or shiny) tables -> dict base form_id -> earliest ISO date."""
+    i = text.find(start_hdr)
+    j = text.find(end_hdr, i) if i >= 0 else -1
+    if i < 0 or j < 0:
+        return {}
+    sec = text[i:j]
+    out = {}
+    for ysec in re.split(year_hdr_prefix, sec)[1:]:
+        yr = int(ysec[:4])
+        end_t = ysec.find("|}")
+        if end_t > 0:
+            ysec = ysec[:end_t]
+        for row in re.split(r"\n\|-", ysec):
+            if "Gigamax" not in row:
+                continue
+            cells = [c.strip() for c in re.split(r"\n\|", row)]
+            d = None
+            for c in cells[:4]:
+                c_clean = re.sub(r"<sup>.*?</sup>", "", c).strip("| ")
+                d = parse_date(f"{c_clean} {yr}")
+                if d:
+                    break
+            if not d:
+                continue
+            for nm in re.findall(r"\[\[([^\]|]+?) Gigamax\]\]", row):
+                dex = lookup_name(cat, nm, "fr")
+                if dex:
+                    fid = cat["default"].get(dex)
+                    if fid and (fid not in out or d < out[fid]):
+                        out[fid] = d
+    return out
+
+def parse_serebii_maxbattles(html, cat):
+    """Parse Serebii maxbattles.shtml -> (dyn: set, dsh: set, gmax: set, gsh: set)."""
+    gi = html.find("List of Gigantamax Capable")
+    di = html.find("List of Dynamax Capable")
+    def _sec(seg):
+        out_p, out_s = set(), set()
+        parts = re.split(r'(?=<td class="cen">\s*#\d{3,4})', seg)
+        for row in parts[1:]:
+            end_tbl = row.find("</table>\n</p>")
+            if end_tbl > 0:
+                row = row[:end_tbl]
+            md = re.search(r"#(\d{3,4})", row)
+            if not md:
+                continue
+            dex = int(md.group(1))
+            img = re.search(r'/pokemongo/pokemon/([^"\']+?)\.png', row)
+            img_s = img.group(1) if img else ""
+            nm = re.search(r'<a href="/pokemongo/pokemon/[^"]+">([^<]+)</a>', row)
+            name = nm.group(1).strip() if nm else ""
+            is_sh = "icons/shiny.png" in row
+            fid = None
+            if "-a" in img_s and f"{dex}-alola" in cat["forms"]: fid = f"{dex}-alola"
+            elif "-g" in img_s and not img_s.endswith("-gi") and f"{dex}-galar" in cat["forms"]: fid = f"{dex}-galar"
+            elif "-h" in img_s and f"{dex}-hisui" in cat["forms"]: fid = f"{dex}-hisui"
+            elif "-p" in img_s and f"{dex}-paldea" in cat["forms"]: fid = f"{dex}-paldea"
+            elif dex == 849 and ("-l" in img_s or "low" in name.lower()): fid = "849-low-key"
+            elif dex == 892 and ("-r" in img_s or "rapid" in name.lower()): fid = "892-rapid-strike"
+            elif dex == 555 and "-z" in img_s: fid = "555-zen"
+            else: fid = cat["default"].get(dex)
+            if fid:
+                out_p.add(fid)
+                if is_sh:
+                    out_s.add(fid)
+        return out_p, out_s
+    gmax, gsh = _sec(html[gi:di]) if (gi >= 0 and di > gi) else (set(), set())
+    dyn, dsh = _sec(html[di:]) if di >= 0 else (set(), set())
+    return dyn, dsh, gmax, gsh

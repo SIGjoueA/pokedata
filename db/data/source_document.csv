@@ -8609,3 +8609,12 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8624,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Alcremie_%28Pok%C3%A9mon%29,lot8r,2026-12-25T04:01:06Z,e5a8d76e224a928e62016a27d973720c855af8560be8f2988a4a609ea3fc1286
 8625,serebii,https://www.serebii.net/pokedex-swsh/alcremie,2026-12-25,2026-12-25T04:01:06Z,1021e60fd8d8575370308e5ba665a79ee1f6e7dbaedbba16b64f5659f22bb634
 8626,pokepedia,https://www.pokepedia.fr/Charmilly (oldid 3640656),3640656,2026-12-25T04:01:06Z,51d9a5bc9acb594ab8de7ca250f45e070e5ef42360642c82241e4353824ebaae
+8627,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Dynamax_(GO) (oldid 4691834),4691834,2026-12-25T06:01:11Z,b99b8d38cc02a086b6f6eef67a809baa66cd73657a961487976bffc9cbb43269
+8628,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Gigantamax_(GO) (oldid 4693222),4693222,2026-12-25T06:01:11Z,8c855fc179ee3d605c9ef278a74a31b59797cc2741fe207774ad86a62916641e
+8629,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/List_of_Shiny_Pok%C3%A9mon_in_Pok%C3%A9mon_GO (oldid 4693311),4693311,2026-12-25T06:01:11Z,0241b3ecd3f11db0e78816a24372ea4d971c29773be41fe6bfa519abbc638e72
+8630,pogowiki,https://pokemongo.fandom.com/wiki/List_of_Dynamax_Pok%C3%A9mon_by_release_date (oldid 193206),193206,2026-12-25T06:01:11Z,131094def00a52df80e575b43164df002f0ef67aafb78a6aa09f445155edd46c
+8631,pogowiki,https://pokemongo.fandom.com/wiki/List_of_Dynamax_Pok%C3%A9mon (oldid 193205),193205,2026-12-25T06:01:11Z,813ae74da3dd7229123dccbf87dc6eb8a8b09c6db44d0d5753d25fcc6544c578
+8632,pogowiki,https://pokemongo.fandom.com/wiki/Gigantamax (oldid 191582),191582,2026-12-25T06:01:11Z,85f6cb87a04604f0bb63ab6ddbf282cc8196cee74a876fbfbe36cdba9701ed63
+8633,pokepedia,https://www.pokepedia.fr/Chronologie_d%27ajout_des_Pok%C3%A9mon_dans_Pok%C3%A9mon_GO (oldid 3646191),3646191,2026-12-25T06:01:11Z,a66ab4d20142c99c8093097df514b37c4489bc5de2e143819ae50c30771ca00c
+8634,pokepedia,https://www.pokepedia.fr/Chronologie_d%27ajout_des_Pok%C3%A9mon_chromatiques_dans_Pok%C3%A9mon_GO (oldid 3646295),3646295,2026-12-25T06:01:11Z,3aadd309e8e1505924784f31b2a500af68b61d975ba48d79ccfc67639c4da836
+8635,serebii,https://www.serebii.net/pokemongo/maxbattles.shtml,2026-12-25,2026-12-25T06:01:11Z,dabe738ca57e289c18be8a7bd4003e5c0be5b05efcdb52729a975462ccc6c677

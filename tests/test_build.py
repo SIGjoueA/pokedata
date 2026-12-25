@@ -3438,11 +3438,97 @@ class Phase8sGoReleaseFixes(unittest.TestCase):
                 )
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM go_release"), 3795)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7798)
+        self.assertGreaterEqual(self.one("SELECT COUNT(*) FROM go_release"), 3795)
+        self.assertGreaterEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7798)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.2", "1.12.0", 68)])
+        self.assertEqual(self.q("SELECT data_version, schema_version FROM update_log WHERE id=68"), [("2026.12.25.2", "1.12.0")])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=68").startswith("Lot 8s"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.25.2")
-        self.assertEqual(idx["counts"]["go_releases"], 3795)
+        self.assertGreaterEqual(idx["counts"]["go_releases"], 3795)
+
+
+class Phase8tGoMaxReleases(unittest.TestCase):
+    """Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans go_release (données 2026.12.25.3)."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.q(s, *a)[0][0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_max_variant_counts_and_integrity(self):
+        counts = dict(self.q("SELECT variant, COUNT(*) FROM go_release WHERE variant IN ('dynamax','dynamax-shiny','gigantamax','gigantamax-shiny') GROUP BY variant"))
+        self.assertEqual(counts, {"dynamax": 166, "dynamax-shiny": 162, "gigantamax": 18, "gigantamax-shiny": 18})
+        # Toutes les lignes Max ont une date vérifiée à >= 2 sources
+        self.assertEqual(
+            self.one("SELECT COUNT(*) FROM go_release WHERE variant IN ('dynamax','dynamax-shiny','gigantamax','gigantamax-shiny') AND released_on IS NULL"),
+            0,
+        )
+        # Répartition released / not-released (annonces 2027)
+        by_st = {(v, st): n for v, st, n in self.q(
+            "SELECT variant, release_status, COUNT(*) FROM go_release WHERE variant IN ('dynamax','dynamax-shiny','gigantamax','gigantamax-shiny') GROUP BY 1, 2"
+        )}
+        self.assertEqual(by_st[("dynamax", "released")], 160)
+        self.assertEqual(by_st[("dynamax", "not-released")], 6)
+        self.assertEqual(by_st[("dynamax-shiny", "released")], 157)
+        self.assertEqual(by_st[("dynamax-shiny", "not-released")], 5)
+        self.assertEqual(by_st[("gigantamax", "released")], 18)
+        self.assertEqual(by_st[("gigantamax-shiny", "released")], 18)
+        # Aucun form_id hors go_pokemon (base form_id, jamais *-gmax)
+        self.assertEqual(
+            self.one("SELECT COUNT(*) FROM go_release WHERE form_id NOT IN (SELECT form_id FROM go_pokemon)"),
+            0,
+        )
+        # Toute ligne go_release a sa vérification
+        self.assertEqual(
+            self.one("SELECT COUNT(*) FROM go_release"),
+            self.one("SELECT COUNT(*) FROM verification WHERE table_name='go_release' AND status IN ('game-data','majority','unanimous','manual')"),
+        )
+
+    def test_max_samples_and_exclusions(self):
+        # Dynamax & Gigamax sortis
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='1' AND variant='dynamax'"), [("2024-09-10", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='1' AND variant='dynamax-shiny'"), [("2024-09-10", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='6' AND variant='gigantamax'"), [("2024-10-26", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='6' AND variant='gigantamax-shiny'"), [("2024-10-26", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='818' AND variant='gigantamax'"), [("2025-06-12", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='818' AND variant='gigantamax-shiny'"), [("2026-12-05", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='27-alola' AND variant='dynamax'"), [("2026-12-21", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='678-female' AND variant='dynamax-shiny'"), [("2026-11-23", "released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='849-low-key' AND variant='dynamax'"), [("2024-11-16", "released")])
+        # Shiny-locked en Dynamax : Wushours / Shifours
+        for fid in ("891", "892", "892-rapid-strike"):
+            self.assertEqual(self.q("SELECT release_status FROM go_release WHERE form_id=? AND variant='dynamax'", fid), [("released",)])
+            self.assertEqual(self.one("SELECT COUNT(*) FROM go_release WHERE form_id=? AND variant='dynamax-shiny'", fid), 0)
+        # Annonces futures 2027 (> 2026-12-25) -> not-released
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='79' AND variant='dynamax'"), [("2027-01-11", "not-released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='79' AND variant='dynamax-shiny'"), [("2027-01-11", "not-released")])
+        self.assertEqual(self.q("SELECT released_on, release_status FROM go_release WHERE form_id='26-alola' AND variant='dynamax'"), [("2027-02-27", "not-released")])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_release WHERE form_id='26-alola' AND variant='dynamax-shiny'"), 0)
+        # Exclusions 1 source / TBA : 303 (Mysdibule, Serebii seul) et 341 (Écrapince, TBA Bulbapedia)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_release WHERE form_id IN ('303','341') AND variant IN ('dynamax','dynamax-shiny')"), 0)
+
+    def test_no_regression_version_and_api(self):
+        # Aucune régression sur les 6 variantes antérieures
+        prev = dict(self.q("SELECT variant, COUNT(*) FROM go_release WHERE variant NOT IN ('dynamax','dynamax-shiny','gigantamax','gigantamax-shiny') GROUP BY variant"))
+        self.assertEqual(prev, {"mega": 64, "normal": 1214, "purified": 486, "shadow": 486, "shadow-shiny": 356, "shiny": 1189})
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_release"), 4159)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7829)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.3", "1.12.0", 69)])
+        self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=69").startswith("Lot 8t"))
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["data_version"], "2026.12.25.3")
+        self.assertEqual(idx["counts"]["go_releases"], 4159)
+        rel = json.loads((API / "go" / "releases.json").read_text("utf-8"))
+        self.assertEqual(rel["counts"]["dynamax"], 166)
+        self.assertEqual(rel["counts"]["dynamax-shiny"], 162)
+        self.assertEqual(rel["counts"]["gigantamax"], 18)
+        self.assertEqual(rel["counts"]["gigantamax-shiny"], 18)
+        p6 = json.loads((API / "pokemon" / "6" / "go.json").read_text("utf-8"))
+        v6 = {r["variant"]: r for r in p6["forms"]["6"]["releases"]}
+        self.assertEqual(v6["dynamax"]["released_on"], "2024-09-10")
+        self.assertEqual(v6["gigantamax"]["released_on"], "2024-10-26")
+        self.assertEqual(v6["gigantamax-shiny"]["released_on"], "2024-10-26")
