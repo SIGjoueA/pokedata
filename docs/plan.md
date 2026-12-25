@@ -1151,3 +1151,18 @@ Origine : comptage préalable et validation explicite « Capacités + objets de 
 - **Écarts consignés (+3, 7 941 → 7 944 ; ouverts inchangés à 2 117).** 2 sur `move_game.power` (`462`, `912`), 1 sur la traduction coréenne de la Floettite (`2253`, tranché par PKHeX `game-data`).
 - **Hors périmètre.** Learnsets Champions, 36 divers/tickets Champions.
 - **Tests et publication.** Classe `Phase8qChampionsMovesAndItems` ajoutée ; assertions de `Phase8jEvoAndMoveGame`, `Phase8kAbilityDescAndHeldItems`, `Phase8nMoveGameLegends` et `Phase8pMoveGameLgpeBdsp` adaptées ; `update_log` 66, version `2026.12.24.6`.
+
+## 77. Lot 8r : sucreries de Charmilly et 63 évolutions Crèmy → Charmilly (données 2026.12.25.1, schéma 1.12.0 inchangé)
+
+Origine : la Fraise en Sucre manquait dans `item` ; les sept sucreries de Charmilly étaient absentes, et `evolution` ne contenait que les 9 formes à la Fraise en Sucre, sans sucrerie tenue. Choix A : ajouter les sept sucreries et compléter les 63 évolutions. **Aucun changement de schéma** (`1.12.0`). Phase `8r` exécutée après `2b` et avant `3`, pour que la phase 3 recalcule `availability`.
+
+- **`item` (+7, 311 → 318) et `translation` (+70 noms en 10 langues, 68 893 → 68 963).**
+  - Fraise, Cœur, Baie, Trèfle, Fleur, Étoile et Ruban en Sucre : IDs PokeAPI 1167–1173, catégorie `evolution`, indices PKHeX 1109–1115 (`names_moves_items.json`, rang 1) + PokeAPI.
+  - `external_id` : +14 (`slug` et `game-index`), 10 727 → 10 741.
+- **`evolution` (+54, 597 → 651) et `evolution_method` (+324, 8 108 → 8 432).**
+  - Les 9 évolutions existantes vers les formes à la Fraise en Sucre (524–532) reçoivent `held_item_id = 1167` sur les 6 jeux `sw`, `swisle`, `swcrown`, `sv`, `svmask`, `svdisk`. La ligne GO `go-candy` de 869 est inchangée.
+  - 54 évolutions ajoutées (6 autres sucreries × 9 crèmes), ids 598–651. Les ids tiennent compte des évolutions GO 590–597, ajoutées seulement en phase 4, et réutilisent un id déjà publié pour rester stables.
+  - 324 méthodes `spin`, `conditions = {"spin":0}`, `held_item_id` 1168–1173 selon la sucrerie. Vérification `unanimous` : Bulbapedia, Serebii et Poképédia.
+- **`availability` (total inchangé, 55 165).** Pour les 54 formes, 648 lignes `form-change` sont remplacées par 432 `evolve` (Épée/Bouclier, Isolarmure, Couronneige, Disque Indigo) et 216 `transfer` HOME (Écarlate/Violet et Masque Turquoise).
+- **Écarts consignés (+7, 7 944 → 7 951 ; ouverts inchangés à 2 117).** Traductions es-419 des 7 sucreries : PKHeX « Dulce de Fresa »… l'emporte sur PokeAPI « Confite Fresa »… (`game-data`).
+- **Tests et publication.** Classe `Phase8rAlcremieSweets` ajoutée ; compteurs de `Phase8cGen2Evolutions`, `Phase8kAbilityDescAndHeldItems`, `Phase8pMoveGameLgpeBdsp` et `Phase8qChampionsMovesAndItems` adaptés ; `update_log` 67, version `2026.12.25.1`.

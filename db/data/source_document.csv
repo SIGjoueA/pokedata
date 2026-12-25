@@ -8606,3 +8606,6 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8621,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Champions,2026-12-24,2026-12-24T21:55:45Z,4998b15400adf600a3e28e05597c45d520ab733dcd66a84520f3fb9606eb6d7f
 8622,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Champions (fiches capacités vérifiées),2026-12-24,2026-12-24T21:55:45Z,ae773a37252bfca24cf2d1f104741848114aff6258eef117b2664a92721de6d9
 8623,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Shop_(Champions),2026-12-24,2026-12-24T21:55:45Z,f5379bb0688c362324da7a7316227ff8d72231216f2683c8bebb47825586632f
+8624,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Alcremie_%28Pok%C3%A9mon%29,lot8r,2026-12-25T04:01:06Z,e5a8d76e224a928e62016a27d973720c855af8560be8f2988a4a609ea3fc1286
+8625,serebii,https://www.serebii.net/pokedex-swsh/alcremie,2026-12-25,2026-12-25T04:01:06Z,1021e60fd8d8575370308e5ba665a79ee1f6e7dbaedbba16b64f5659f22bb634
+8626,pokepedia,https://www.pokepedia.fr/Charmilly (oldid 3640656),3640656,2026-12-25T04:01:06Z,51d9a5bc9acb594ab8de7ca250f45e070e5ef42360642c82241e4353824ebaae

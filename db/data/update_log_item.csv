@@ -948,3 +948,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 66,item_game,*,*,verify,,327,
 66,move_game,*,*,verify,,2092,
 66,translation,*,*,verify,,890,
+67,availability,*,*,verify,,648,
+67,evolution,*,*,verify,,54,
+67,evolution_method,*,*,verify,,378,
+67,item,*,*,verify,,7,
+67,translation,*,*,verify,,70,

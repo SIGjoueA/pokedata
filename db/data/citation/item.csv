@@ -709,3 +709,17 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 796028,item,[896],*,73,"""terrainextender""",1
 796029,item,[896],*,75,"""terrainextender""",1
 796030,item,[896],*,8620,"""terrainextender""",1
+802519,item,[1167],*,72,"""strawberrysweet""",1
+802520,item,[1167],*,75,"""strawberrysweet""",1
+802521,item,[1168],*,72,"""lovesweet""",1
+802522,item,[1168],*,75,"""lovesweet""",1
+802523,item,[1169],*,72,"""berrysweet""",1
+802524,item,[1169],*,75,"""berrysweet""",1
+802525,item,[1170],*,72,"""cloversweet""",1
+802526,item,[1170],*,75,"""cloversweet""",1
+802527,item,[1171],*,72,"""flowersweet""",1
+802528,item,[1171],*,75,"""flowersweet""",1
+802529,item,[1172],*,72,"""starsweet""",1
+802530,item,[1172],*,75,"""starsweet""",1
+802531,item,[1173],*,72,"""ribbonsweet""",1
+802532,item,[1173],*,75,"""ribbonsweet""",1

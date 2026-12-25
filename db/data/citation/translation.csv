@@ -132779,3 +132779,143 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 800572,translation,"[""item"",""896"",""name"",""zh-Hans"",null,null]",text,76,"""大地膜""",1
 800573,translation,"[""item"",""896"",""name"",""zh-Hant"",null,null]",text,73,"""大地膜""",1
 800574,translation,"[""item"",""896"",""name"",""zh-Hant"",null,null]",text,76,"""大地膜""",1
+802533,translation,"[""item"",""1167"",""name"",""de"",null,null]",text,73,"""Zucker-Erdbeere""",1
+802534,translation,"[""item"",""1167"",""name"",""de"",null,null]",text,76,"""Zucker-Erdbeere""",1
+802535,translation,"[""item"",""1167"",""name"",""en"",null,null]",text,73,"""Strawberry Sweet""",1
+802536,translation,"[""item"",""1167"",""name"",""en"",null,null]",text,76,"""Strawberry Sweet""",1
+802537,translation,"[""item"",""1167"",""name"",""es"",null,null]",text,73,"""Confite Fresa""",1
+802538,translation,"[""item"",""1167"",""name"",""es"",null,null]",text,76,"""Confite Fresa""",1
+802539,translation,"[""item"",""1167"",""name"",""es-419"",null,null]",text,73,"""Dulce de Fresa""",1
+802540,translation,"[""item"",""1167"",""name"",""es-419"",null,null]",text,76,"""Confite Fresa""",0
+802541,translation,"[""item"",""1167"",""name"",""fr"",null,null]",text,73,"""Fraise en Sucre""",1
+802542,translation,"[""item"",""1167"",""name"",""fr"",null,null]",text,76,"""Fraise en Sucre""",1
+802543,translation,"[""item"",""1167"",""name"",""it"",null,null]",text,73,"""Bonbonfragola""",1
+802544,translation,"[""item"",""1167"",""name"",""it"",null,null]",text,76,"""Bonbonfragola""",1
+802545,translation,"[""item"",""1167"",""name"",""ja"",null,null]",text,73,"""いちごアメざいく""",1
+802546,translation,"[""item"",""1167"",""name"",""ja"",null,null]",text,76,"""いちごアメざいく""",1
+802547,translation,"[""item"",""1167"",""name"",""ko"",null,null]",text,73,"""딸기사탕공예""",1
+802548,translation,"[""item"",""1167"",""name"",""ko"",null,null]",text,76,"""딸기사탕공예""",1
+802549,translation,"[""item"",""1167"",""name"",""zh-Hans"",null,null]",text,73,"""草莓糖饰""",1
+802550,translation,"[""item"",""1167"",""name"",""zh-Hans"",null,null]",text,76,"""草莓糖饰""",1
+802551,translation,"[""item"",""1167"",""name"",""zh-Hant"",null,null]",text,73,"""草莓糖飾""",1
+802552,translation,"[""item"",""1167"",""name"",""zh-Hant"",null,null]",text,76,"""草莓糖飾""",1
+802553,translation,"[""item"",""1168"",""name"",""de"",null,null]",text,73,"""Zucker-Herz""",1
+802554,translation,"[""item"",""1168"",""name"",""de"",null,null]",text,76,"""Zucker-Herz""",1
+802555,translation,"[""item"",""1168"",""name"",""en"",null,null]",text,73,"""Love Sweet""",1
+802556,translation,"[""item"",""1168"",""name"",""en"",null,null]",text,76,"""Love Sweet""",1
+802557,translation,"[""item"",""1168"",""name"",""es"",null,null]",text,73,"""Confite Corazón""",1
+802558,translation,"[""item"",""1168"",""name"",""es"",null,null]",text,76,"""Confite Corazón""",1
+802559,translation,"[""item"",""1168"",""name"",""es-419"",null,null]",text,73,"""Dulce de Corazón""",1
+802560,translation,"[""item"",""1168"",""name"",""es-419"",null,null]",text,76,"""Confite Corazón""",0
+802561,translation,"[""item"",""1168"",""name"",""fr"",null,null]",text,73,"""Cœur en Sucre""",1
+802562,translation,"[""item"",""1168"",""name"",""fr"",null,null]",text,76,"""Cœur en Sucre""",1
+802563,translation,"[""item"",""1168"",""name"",""it"",null,null]",text,73,"""Bonboncuore""",1
+802564,translation,"[""item"",""1168"",""name"",""it"",null,null]",text,76,"""Bonboncuore""",1
+802565,translation,"[""item"",""1168"",""name"",""ja"",null,null]",text,73,"""ハートアメざいく""",1
+802566,translation,"[""item"",""1168"",""name"",""ja"",null,null]",text,76,"""ハートアメざいく""",1
+802567,translation,"[""item"",""1168"",""name"",""ko"",null,null]",text,73,"""하트사탕공예""",1
+802568,translation,"[""item"",""1168"",""name"",""ko"",null,null]",text,76,"""하트사탕공예""",1
+802569,translation,"[""item"",""1168"",""name"",""zh-Hans"",null,null]",text,73,"""爱心糖饰""",1
+802570,translation,"[""item"",""1168"",""name"",""zh-Hans"",null,null]",text,76,"""爱心糖饰""",1
+802571,translation,"[""item"",""1168"",""name"",""zh-Hant"",null,null]",text,73,"""愛心糖飾""",1
+802572,translation,"[""item"",""1168"",""name"",""zh-Hant"",null,null]",text,76,"""愛心糖飾""",1
+802573,translation,"[""item"",""1169"",""name"",""de"",null,null]",text,73,"""Zucker-Beere""",1
+802574,translation,"[""item"",""1169"",""name"",""de"",null,null]",text,76,"""Zucker-Beere""",1
+802575,translation,"[""item"",""1169"",""name"",""en"",null,null]",text,73,"""Berry Sweet""",1
+802576,translation,"[""item"",""1169"",""name"",""en"",null,null]",text,76,"""Berry Sweet""",1
+802577,translation,"[""item"",""1169"",""name"",""es"",null,null]",text,73,"""Confite Fruto""",1
+802578,translation,"[""item"",""1169"",""name"",""es"",null,null]",text,76,"""Confite Fruto""",1
+802579,translation,"[""item"",""1169"",""name"",""es-419"",null,null]",text,73,"""Dulce de Fruto""",1
+802580,translation,"[""item"",""1169"",""name"",""es-419"",null,null]",text,76,"""Confite Fruto""",0
+802581,translation,"[""item"",""1169"",""name"",""fr"",null,null]",text,73,"""Baie en Sucre""",1
+802582,translation,"[""item"",""1169"",""name"",""fr"",null,null]",text,76,"""Baie en Sucre""",1
+802583,translation,"[""item"",""1169"",""name"",""it"",null,null]",text,73,"""Bonbonbosco""",1
+802584,translation,"[""item"",""1169"",""name"",""it"",null,null]",text,76,"""Bonbonbosco""",1
+802585,translation,"[""item"",""1169"",""name"",""ja"",null,null]",text,73,"""ベリーアメざいく""",1
+802586,translation,"[""item"",""1169"",""name"",""ja"",null,null]",text,76,"""ベリーアメざいく""",1
+802587,translation,"[""item"",""1169"",""name"",""ko"",null,null]",text,73,"""베리사탕공예""",1
+802588,translation,"[""item"",""1169"",""name"",""ko"",null,null]",text,76,"""베리사탕공예""",1
+802589,translation,"[""item"",""1169"",""name"",""zh-Hans"",null,null]",text,73,"""野莓糖饰""",1
+802590,translation,"[""item"",""1169"",""name"",""zh-Hans"",null,null]",text,76,"""野莓糖饰""",1
+802591,translation,"[""item"",""1169"",""name"",""zh-Hant"",null,null]",text,73,"""野莓糖飾""",1
+802592,translation,"[""item"",""1169"",""name"",""zh-Hant"",null,null]",text,76,"""野莓糖飾""",1
+802593,translation,"[""item"",""1170"",""name"",""de"",null,null]",text,73,"""Zucker-Kleeblatt""",1
+802594,translation,"[""item"",""1170"",""name"",""de"",null,null]",text,76,"""Zucker-Kleeblatt""",1
+802595,translation,"[""item"",""1170"",""name"",""en"",null,null]",text,73,"""Clover Sweet""",1
+802596,translation,"[""item"",""1170"",""name"",""en"",null,null]",text,76,"""Clover Sweet""",1
+802597,translation,"[""item"",""1170"",""name"",""es"",null,null]",text,73,"""Confite Trébol""",1
+802598,translation,"[""item"",""1170"",""name"",""es"",null,null]",text,76,"""Confite Trébol""",1
+802599,translation,"[""item"",""1170"",""name"",""es-419"",null,null]",text,73,"""Dulce de Trébol""",1
+802600,translation,"[""item"",""1170"",""name"",""es-419"",null,null]",text,76,"""Confite Trébol""",0
+802601,translation,"[""item"",""1170"",""name"",""fr"",null,null]",text,73,"""Trèfle en Sucre""",1
+802602,translation,"[""item"",""1170"",""name"",""fr"",null,null]",text,76,"""Trèfle en Sucre""",1
+802603,translation,"[""item"",""1170"",""name"",""it"",null,null]",text,73,"""Bonbonfoglio""",1
+802604,translation,"[""item"",""1170"",""name"",""it"",null,null]",text,76,"""Bonbonfoglio""",1
+802605,translation,"[""item"",""1170"",""name"",""ja"",null,null]",text,73,"""よつばアメざいく""",1
+802606,translation,"[""item"",""1170"",""name"",""ja"",null,null]",text,76,"""よつばアメざいく""",1
+802607,translation,"[""item"",""1170"",""name"",""ko"",null,null]",text,73,"""네잎사탕공예""",1
+802608,translation,"[""item"",""1170"",""name"",""ko"",null,null]",text,76,"""네잎사탕공예""",1
+802609,translation,"[""item"",""1170"",""name"",""zh-Hans"",null,null]",text,73,"""幸运草糖饰""",1
+802610,translation,"[""item"",""1170"",""name"",""zh-Hans"",null,null]",text,76,"""幸运草糖饰""",1
+802611,translation,"[""item"",""1170"",""name"",""zh-Hant"",null,null]",text,73,"""幸運草糖飾""",1
+802612,translation,"[""item"",""1170"",""name"",""zh-Hant"",null,null]",text,76,"""幸運草糖飾""",1
+802613,translation,"[""item"",""1171"",""name"",""de"",null,null]",text,73,"""Zucker-Blume""",1
+802614,translation,"[""item"",""1171"",""name"",""de"",null,null]",text,76,"""Zucker-Blume""",1
+802615,translation,"[""item"",""1171"",""name"",""en"",null,null]",text,73,"""Flower Sweet""",1
+802616,translation,"[""item"",""1171"",""name"",""en"",null,null]",text,76,"""Flower Sweet""",1
+802617,translation,"[""item"",""1171"",""name"",""es"",null,null]",text,73,"""Confite Flor""",1
+802618,translation,"[""item"",""1171"",""name"",""es"",null,null]",text,76,"""Confite Flor""",1
+802619,translation,"[""item"",""1171"",""name"",""es-419"",null,null]",text,73,"""Dulce de Flor""",1
+802620,translation,"[""item"",""1171"",""name"",""es-419"",null,null]",text,76,"""Confite Flor""",0
+802621,translation,"[""item"",""1171"",""name"",""fr"",null,null]",text,73,"""Fleur en Sucre""",1
+802622,translation,"[""item"",""1171"",""name"",""fr"",null,null]",text,76,"""Fleur en Sucre""",1
+802623,translation,"[""item"",""1171"",""name"",""it"",null,null]",text,73,"""Bonbonfiore""",1
+802624,translation,"[""item"",""1171"",""name"",""it"",null,null]",text,76,"""Bonbonfiore""",1
+802625,translation,"[""item"",""1171"",""name"",""ja"",null,null]",text,73,"""おはなアメざいく""",1
+802626,translation,"[""item"",""1171"",""name"",""ja"",null,null]",text,76,"""おはなアメざいく""",1
+802627,translation,"[""item"",""1171"",""name"",""ko"",null,null]",text,73,"""꽃사탕공예""",1
+802628,translation,"[""item"",""1171"",""name"",""ko"",null,null]",text,76,"""꽃사탕공예""",1
+802629,translation,"[""item"",""1171"",""name"",""zh-Hans"",null,null]",text,73,"""花朵糖饰""",1
+802630,translation,"[""item"",""1171"",""name"",""zh-Hans"",null,null]",text,76,"""花朵糖饰""",1
+802631,translation,"[""item"",""1171"",""name"",""zh-Hant"",null,null]",text,73,"""花朵糖飾""",1
+802632,translation,"[""item"",""1171"",""name"",""zh-Hant"",null,null]",text,76,"""花朵糖飾""",1
+802633,translation,"[""item"",""1172"",""name"",""de"",null,null]",text,73,"""Zucker-Stern""",1
+802634,translation,"[""item"",""1172"",""name"",""de"",null,null]",text,76,"""Zucker-Stern""",1
+802635,translation,"[""item"",""1172"",""name"",""en"",null,null]",text,73,"""Star Sweet""",1
+802636,translation,"[""item"",""1172"",""name"",""en"",null,null]",text,76,"""Star Sweet""",1
+802637,translation,"[""item"",""1172"",""name"",""es"",null,null]",text,73,"""Confite Estrella""",1
+802638,translation,"[""item"",""1172"",""name"",""es"",null,null]",text,76,"""Confite Estrella""",1
+802639,translation,"[""item"",""1172"",""name"",""es-419"",null,null]",text,73,"""Dulce de Estrella""",1
+802640,translation,"[""item"",""1172"",""name"",""es-419"",null,null]",text,76,"""Confite Estrella""",0
+802641,translation,"[""item"",""1172"",""name"",""fr"",null,null]",text,73,"""Étoile en Sucre""",1
+802642,translation,"[""item"",""1172"",""name"",""fr"",null,null]",text,76,"""Étoile en Sucre""",1
+802643,translation,"[""item"",""1172"",""name"",""it"",null,null]",text,73,"""Bonbonstella""",1
+802644,translation,"[""item"",""1172"",""name"",""it"",null,null]",text,76,"""Bonbonstella""",1
+802645,translation,"[""item"",""1172"",""name"",""ja"",null,null]",text,73,"""スターアメざいく""",1
+802646,translation,"[""item"",""1172"",""name"",""ja"",null,null]",text,76,"""スターアメざいく""",1
+802647,translation,"[""item"",""1172"",""name"",""ko"",null,null]",text,73,"""스타사탕공예""",1
+802648,translation,"[""item"",""1172"",""name"",""ko"",null,null]",text,76,"""스타사탕공예""",1
+802649,translation,"[""item"",""1172"",""name"",""zh-Hans"",null,null]",text,73,"""星星糖饰""",1
+802650,translation,"[""item"",""1172"",""name"",""zh-Hans"",null,null]",text,76,"""星星糖饰""",1
+802651,translation,"[""item"",""1172"",""name"",""zh-Hant"",null,null]",text,73,"""星星糖飾""",1
+802652,translation,"[""item"",""1172"",""name"",""zh-Hant"",null,null]",text,76,"""星星糖飾""",1
+802653,translation,"[""item"",""1173"",""name"",""de"",null,null]",text,73,"""Zucker-Schleife""",1
+802654,translation,"[""item"",""1173"",""name"",""de"",null,null]",text,76,"""Zucker-Schleife""",1
+802655,translation,"[""item"",""1173"",""name"",""en"",null,null]",text,73,"""Ribbon Sweet""",1
+802656,translation,"[""item"",""1173"",""name"",""en"",null,null]",text,76,"""Ribbon Sweet""",1
+802657,translation,"[""item"",""1173"",""name"",""es"",null,null]",text,73,"""Confite Lazo""",1
+802658,translation,"[""item"",""1173"",""name"",""es"",null,null]",text,76,"""Confite Lazo""",1
+802659,translation,"[""item"",""1173"",""name"",""es-419"",null,null]",text,73,"""Dulce de Cinta""",1
+802660,translation,"[""item"",""1173"",""name"",""es-419"",null,null]",text,76,"""Confite Lazo""",0
+802661,translation,"[""item"",""1173"",""name"",""fr"",null,null]",text,73,"""Ruban en Sucre""",1
+802662,translation,"[""item"",""1173"",""name"",""fr"",null,null]",text,76,"""Ruban en Sucre""",1
+802663,translation,"[""item"",""1173"",""name"",""it"",null,null]",text,73,"""Bonbonfiocco""",1
+802664,translation,"[""item"",""1173"",""name"",""it"",null,null]",text,76,"""Bonbonfiocco""",1
+802665,translation,"[""item"",""1173"",""name"",""ja"",null,null]",text,73,"""リボンアメざいく""",1
+802666,translation,"[""item"",""1173"",""name"",""ja"",null,null]",text,76,"""リボンアメざいく""",1
+802667,translation,"[""item"",""1173"",""name"",""ko"",null,null]",text,73,"""리본사탕공예""",1
+802668,translation,"[""item"",""1173"",""name"",""ko"",null,null]",text,76,"""리본사탕공예""",1
+802669,translation,"[""item"",""1173"",""name"",""zh-Hans"",null,null]",text,73,"""蝴蝶结糖饰""",1
+802670,translation,"[""item"",""1173"",""name"",""zh-Hans"",null,null]",text,76,"""蝴蝶结糖饰""",1
+802671,translation,"[""item"",""1173"",""name"",""zh-Hant"",null,null]",text,73,"""蝴蝶結糖飾""",1
+802672,translation,"[""item"",""1173"",""name"",""zh-Hant"",null,null]",text,76,"""蝴蝶結糖飾""",1
