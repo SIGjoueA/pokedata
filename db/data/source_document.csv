@@ -8635,3 +8635,13 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8650,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors USUM (enhanced_usum.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,64530f2d9587fcf70a91c5977c00eac4fc3fccfc912bde5939cbdc7e23e44d1c
 8651,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage9SV.cs,26.10.18,2026-11-25T19:57:08Z,4d643e25da315995c0544d824ef9dcae911dd8b10bc8d8fa27a3350f90e0e412
 8652,pokeapi,data/v2/csv/item_prices.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,a4c9e2165600959edd5c7c91df7e2747b0244556f9eff6f96b2b27d1c3647ea5
+8653,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_de.txt,26.10.18,2026-11-25T19:57:08Z,13d5e6cbf97f404b25f17d87a57b63033bbc331dc7817f27d234606ae443e7cd
+8654,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_en.txt,26.10.18,2026-11-25T19:57:08Z,9548216e4066d5ab4e64ae2903b12c7f3352d592d45d473c6b67a08575499400
+8655,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_es.txt,26.10.18,2026-11-25T19:57:08Z,4c785dc94cc845d15542c8d5bb32cd296ddcbf06afb8186a07eed4ef02e1c839
+8656,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_es-419.txt,26.10.18,2026-11-25T19:57:08Z,74bc213239170edf9fd8c73141a87a8b901554231c085fd40b0e6f7a1ffc0b78
+8657,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_fr.txt,26.10.18,2026-11-25T19:57:08Z,2a8ad840f28ea9ab1fc1a7e1ff4b2ccbd225ef9e47d78e0ce74bdbf9b6e7ee09
+8658,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_it.txt,26.10.18,2026-11-25T19:57:08Z,5d86f27fafcc1ec26adf03b42a4eda886845ff23a6e1531878a70b77bf0dec60
+8659,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_ja.txt,26.10.18,2026-11-25T19:57:08Z,ff305c9d46a5cabe88a1db5ddeee410de46974472e152320830f80b0c9951a16
+8660,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_ko.txt,26.10.18,2026-11-25T19:57:08Z,159c748de23ec3a2245e9a0584a1a56bcc15b5cfee9dd4dbf77df2cb078138c2
+8661,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_zh-Hans.txt,26.10.18,2026-11-25T19:57:08Z,84abf606a569557d212a8547a3890dada12b7845492a13b9f021db6ce37708cf
+8662,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen9a/text_za_30000_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,fabc5c0d76f4ed960d08e59d5b8e94b0564c1f5f8731a8322ea741adcf1b80e3

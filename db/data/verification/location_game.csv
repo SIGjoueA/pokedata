@@ -791,6 +791,8 @@ location_game,"[""kanto-route-4"",""frlg""]",*,game-data,a9a24f7b36b76e6839c1ed7
 location_game,"[""kanto-route-4"",""gs""]",*,game-data,7f0f8c6bafeabb5b71406999f7f0cc41a18ef09795b09512673671dc4d054142,d49036daa42078b32e820d2d61682f19fb650109624888b959662155cb9e4deb,2026-11-26T05:44:27Z,5
 location_game,"[""kanto-route-4"",""hgss""]",*,game-data,471c841adf2c8aaf15050ead75774f0c52951529288a10ef7af20a1dc714b684,59823a87a5ed7c36ed74e7fcd7f4553ebfed17ffbffefd0d8c71d9695508172f,2026-11-26T06:49:44Z,7
 location_game,"[""kanto-route-4"",""lgpe""]",*,game-data,bb1b43f252ef07fc828665d4c44df6203fd25912ba4d555296e70a8397f7b2eb,739652836a4f8f7b4bfac8cbfd115da9180b9b6617aea2db416f9d55ec1893c5,2026-11-26T07:38:40Z,10
+location_game,"[""kanto-route-4"",""rb""]",*,game-data,4b9f259f4012fd72b8c9761a70c7a143daaadb7a26b6a98d637eeb50cbaa475a,f8ce129f67e77acc72bf08b12cf2b040e03f503310e59df2f49f66f202e63200,2026-12-25T15:21:07Z,72
+location_game,"[""kanto-route-4"",""y""]",*,game-data,9e351c3eb3c0eda4d2a8715f0c8a85efb6ff5e17b916dea303c2ae7869a6c33b,932438f4ee5844ffc2a59ee8524237feced60b708ad65394f988f6ccbdb2909d,2026-12-25T15:21:07Z,72
 location_game,"[""kanto-route-5"",""c""]",*,game-data,e0f6c0b4cc23476042e8d353f7358a4b223f9522bf8968b10822c801ef1f548f,97d756fe441e1d8f84637ede1c3e3c54eb7ed09642a41042ab97d494c9d7ab7c,2026-11-26T05:44:27Z,5
 location_game,"[""kanto-route-5"",""frlg""]",*,game-data,4d1f18096b4df07448e37ce1d690118dcb6262486bb9a4bd8fb5940aed16b6c9,53c8fd1a84e7e954c298e37437ee8d863730ee973a30d0a1acf1373e4ba67e8d,2026-11-26T06:35:38Z,6
 location_game,"[""kanto-route-5"",""gs""]",*,game-data,f00c46c5ca5ba2b2f08872528cb4e006f151255a459f7025d50b262fe8e3e2a3,a9666e3e513438a2e5267c8d0041e1dabadcc19e35c83f283741f30938dcb286,2026-11-26T05:44:27Z,5
@@ -901,6 +903,8 @@ location_game,"[""lostlorn-forest"",""bw""]",*,game-data,f8b85896b651ed39e7f182a
 location_game,"[""loyalty-plaza"",""svdisk""]",*,game-data,cf7f9dacb2d0bf587ed6c7b79505916d44ee3588fd7cc83607cf24dff8dc0af8,0930807c53758188c67187a1319dcbe6f150295f3bcf347dfaa076e0042dd050,2026-11-26T08:10:34Z,12
 location_game,"[""loyalty-plaza"",""svmask""]",*,game-data,e03e3e00cb47b15a4203df3cae869d425efdc1d2fd2c341aeb2c4da1f4f585ab,bf03117b4a6cbe5830228978735c6046a17442ee6dfab27a43faf753f4727f2f,2026-11-26T08:10:34Z,12
 location_game,"[""lumiose-city"",""xy""]",*,game-data,212af5573d1b0f8e1d41b92881f9a93bccfffa748f877400d8a97c4dfd1a6f65,a98478c7f71303e2a28f20994d0be3f96a1e4bd9622370a97540a6ca0c5654fa,2026-11-26T07:13:33Z,9
+location_game,"[""lumiose-city"",""za""]",*,game-data,5a656a4d59d82f09cf8f96d52a69a01e34f406a8bce529ebe5d7a9193f3b1438,681829ea76f1fe60d65e364405fa81623879f95cced870aaf72893741959a60d,2026-12-25T15:21:07Z,72
+location_game,"[""lumiose-museum"",""za""]",*,game-data,4340c06e43af027a8c3af00d3fe25bcb78ba3afebe97c32303efbab9db80a9f9,5c08123d4573bb5166821b270dfcf968c60aa6a47479c3d4a64299d9784e889c,2026-12-25T15:21:07Z,72
 location_game,"[""lunkers-lair"",""la""]",*,game-data,017d775246d2a8e14c71f6d9fa77b0dbf1aaab381dab625bde9ceb0b6adc3021,3276ad10c1535242732494a1fbe01d4a18692d19172662c7774696bc918b5838,2026-11-26T07:52:04Z,11
 location_game,"[""lush-jungle"",""sm""]",*,game-data,203fddf959341024408f2f6eefe51c25d3930b2c2a0e2dec484158b53c666b64,d1e66e6d58bf86fbc68ad861405154a9d989419a09d60c2488cacda7777e0237,2026-11-26T07:38:40Z,10
 location_game,"[""lush-jungle"",""usum""]",*,game-data,7b81122094613f636743bd1b41a030ca2f6777a1c247df349de835dae1f8ef88,5ef5b71b116ca2b7d568a202e701aca2fd9bc50fb8497ea2bfd809b11d6ff10b,2026-11-26T07:38:40Z,10
@@ -1130,6 +1134,7 @@ location_game,"[""poni-wilds"",""usum""]",*,game-data,4353213877c9b38313a1b306bc
 location_game,"[""postwick"",""sw""]",*,game-data,dcdb9fe3deeec60f895b97916024f4e81c16a919b833d89966787d21792d6d09,47eb690bf068ea8b884994a011f5e5df192344f3aa27c9d03de69d0fa767793b,2026-11-26T07:52:04Z,11
 location_game,"[""potbottom-desert"",""swisle""]",*,game-data,97394ffc1aee222557dc788cf181a0f3bc7b5164f4054e0f1936e9498e7d2d52,fbaf6b73e76850acc96d0d43df3ee8f6bd92b625215ed893398087757dcf1ee5,2026-11-26T07:52:04Z,11
 location_game,"[""primeval-grotto"",""la""]",*,game-data,c7ebf18fc219f39757f4c302789de27d803eba2b233767e4c34c15bbaa1f5d7d,7b9a072b8d5937ea1accb80c7c625cdfc7b97317ad8aed90fd0908ca0e92f919,2026-12-11T19:50:11Z,48
+location_game,"[""quasartico-inc"",""zadlc""]",*,game-data,a92f4b0908ab156f8bab56a71be91ceb541354bb4eb6494c8aaba9883404fb30,f91994293734566fd715222618590de8675fb4d81859a2d624083897ef1c173d,2026-12-25T15:21:07Z,72
 location_game,"[""ramanas-island"",""la""]",*,game-data,e09bc0621a8215f36416d6e93fb51348e479d0345345d663763e6ef3121b4091,a94c0532b427344f107f40de153ccdd0beb33366ed33d7e89d70ddfabb95a5d8,2026-11-26T07:52:04Z,11
 location_game,"[""ramanas-park-pure-space"",""bdsp""]",*,game-data,93fc2948c868f74179df8d6416d13a0449a1e27fbfa151ef2ff106e993359276,9d6ad09966e5c0edbf74b2ec6b14613212a7dc75507ae3e8886d984910e33184,2026-11-26T07:52:04Z,11
 location_game,"[""ramanas-park-strange-space"",""bdsp""]",*,game-data,6b15888875d19237ae0d9d85d9fe3a6dbc5d4cc7062536fd657aece7090c9fbf,da6241943de2aa04b6de35007c79e2fae542519bcbbd2f29c7021eafb54c3afe,2026-11-26T07:52:04Z,11
@@ -1163,6 +1168,7 @@ location_game,"[""rolling-fields"",""sw""]",*,game-data,df67c7d65c3f7036c6b74dae
 location_game,"[""rolling-fields"",""swcrown""]",*,game-data,98278491b6067e246171970215f779f0f0ae49b3dae6b07978b29f4d482b2989,b71b109b2cda198c5c803aa5334fe369e3a1ab6a51de9230f729e78bf1ef8a37,2026-11-26T07:52:04Z,11
 location_game,"[""rouge-plaza"",""za""]",*,game-data,c4de3b73f4c31d9969cdf23b17ef15d589d6099eadc03b07fdc8ddb658bd65b5,49947065fc2397857314262b8a5c9aa6917120e82d282e1f0a5911017a91d338,2026-11-26T08:10:34Z,12
 location_game,"[""rouge-sector-1"",""za""]",*,game-data,d5444b2ab457d925c0972b650ce56edb67f337e2404cbd8f9bb3ccfd918a59a8,b105b8ba6176ca25da7f3e98ec78d6ad141c946d1560142380e8e7e7195e40ca,2026-11-26T08:10:34Z,12
+location_game,"[""rouge-sector-1"",""zadlc""]",*,game-data,adbaa50cda5328eaaafcec680d599c6899b6df7b090f3e60a2dfb7e9052ba6de,22e416ad7803192bd01ab54a0f7e253285bfaa43b232a889b3db4f734f5a3c24,2026-12-25T15:21:07Z,72
 location_game,"[""rouge-sector-2"",""za""]",*,game-data,b38282fd4e3d71b6d100e1321f530fb3a1221f0cf277ddaf331c3b3bb850f84e,a965c93394310d46fa8aab86f23d2b3d15a8c7546138edb9342d091d4cd5e4c2,2026-11-26T08:10:34Z,12
 location_game,"[""rouge-sector-3"",""za""]",*,game-data,baa1e6c290ec417939d4b9615f088571119aa3017c4fbad8821bd0c8fcfccd07,561ea2c272a9568e6ed35f6c4b52151f931540d1e44afe46a14c8dca6b5ab22d,2026-11-26T08:10:34Z,12
 location_game,"[""rouge-sector-4"",""za""]",*,game-data,5e651c0111eb29ec18e60fef567dfc029174913fd0433ef1c3dd84e4323704f3,16fb7c774be4db0f7ee5a72819abb89ce66c6985ea22fa69cec9b04823b34d80,2026-11-26T08:10:34Z,12
@@ -1199,6 +1205,8 @@ location_game,"[""safari-zone-gate"",""hgss""]",*,game-data,d5883a92ed844c449bc1
 location_game,"[""saffron-city"",""frlg""]",*,game-data,e5936f6336560d39ae849076d42614a5515791b7146ee6f9d0c73869e39d697d,555abb8129222dc534842c1a37b918468a794850a902ab057dad3cac4695034a,2026-11-26T06:35:38Z,6
 location_game,"[""saffron-city"",""hgss""]",*,game-data,28a3a057b1a8c08f27f9c92b7a4bf7b791f33ff1383d8eb8ad4c07d22591d939,b176be2098941ecefe32ba75654137ca4aed3d71ea05cabf71dbacfc5386e186,2026-11-26T06:49:44Z,7
 location_game,"[""saffron-city"",""lgpe""]",*,game-data,fe72892e0558c563ca2ae4fbfc8f54f39b24d079bc7e7b5e704e63028b9dcc34,b244f950e5b581edbc06ea398ff368205929f3dc6aa0eb09806140fc6b99ed8d,2026-11-26T07:38:40Z,10
+location_game,"[""saffron-city"",""rb""]",*,game-data,66f57611ab0a921f1c86e0b2c463dc6958f75107165fec8541b722e0a7e3f4d2,27f3d77ae4517d5f3ab99a4dda230803fb8ada7e7304eb7726aff2f536a16371,2026-12-25T15:21:07Z,72
+location_game,"[""saffron-city"",""y""]",*,game-data,a96ba054e49a69faccb259864973fc9102a5a9193a33975297ba933bc34d2819,75772bc8c159a82649d5469ec0786954fcf91b9422b263ab82248136d6a1bca5,2026-12-25T15:21:07Z,72
 location_game,"[""saison-canal"",""za""]",*,game-data,caaaa7667d331aff7e0081a45d73a16e3dd3c7b741e132af219c9ebcd5933911,0115d39ff9628f02dab117d3db3a864db15089ecf9a8897114e1b1c1e1f0a1e2,2026-11-26T08:10:34Z,12
 location_game,"[""saison-canalside"",""za""]",*,game-data,d2f31ac1f59300882e50a6de35fb67aab00b404e3320daa8c7bc4b8bead8a13b,693c4b15f71bb0d12aac07796120646bd0436f70778fa1e6e0a186803bedbf1f,2026-11-26T08:10:34Z,12
 location_game,"[""sandgem-flats"",""la""]",*,game-data,c5dedffffe0b8c41bbfc5f6c087cf9dc23b76d97d86f84271c1606383984cc48,a44d5ccd511ba1f8eec67e04c6073b7a197e6b48dd66bb9cac8f366ee86acceb,2026-12-11T19:50:11Z,48

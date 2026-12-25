@@ -1323,3 +1323,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 71,item,*,*,verify,,908,
 71,item_game,*,*,verify,,1114,
 71,translation,*,*,verify,,9080,
+72,encounter,*,*,verify,,29,
+72,location,*,*,verify,,2,
+72,location_area,*,*,verify,,2,
+72,location_game,*,*,verify,,8,
+72,translation,*,*,verify,,141,

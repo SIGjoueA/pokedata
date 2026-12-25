@@ -149550,3 +149550,215 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 824683,translation,"[""item"",""990"",""name"",""zh-Hans"",null,null]",text,76,"""奈克洛露奈合体器""",1
 824684,translation,"[""item"",""990"",""name"",""zh-Hant"",null,null]",text,73,"""奈克洛露奈合體器""",1
 824685,translation,"[""item"",""990"",""name"",""zh-Hant"",null,null]",text,76,"""奈克洛露奈合體器""",1
+824747,translation,"[""location"",""accumula-town"",""name"",""de"",""b2w2"",null]",text,1017,"""Gavina""",1
+824748,translation,"[""location"",""accumula-town"",""name"",""de"",""b2w2"",null]",text,1020,"""Gavina""",1
+824749,translation,"[""location"",""accumula-town"",""name"",""de"",null,null]",text,1017,"""Gavina""",1
+824750,translation,"[""location"",""accumula-town"",""name"",""de"",null,null]",text,1020,"""Gavina""",1
+824751,translation,"[""location"",""accumula-town"",""name"",""en"",""b2w2"",null]",text,1017,"""Accumula Town""",1
+824752,translation,"[""location"",""accumula-town"",""name"",""en"",""b2w2"",null]",text,1020,"""Accumula Town""",1
+824753,translation,"[""location"",""accumula-town"",""name"",""en"",null,null]",text,1017,"""Accumula Town""",1
+824754,translation,"[""location"",""accumula-town"",""name"",""en"",null,null]",text,1020,"""Accumula Town""",1
+824755,translation,"[""location"",""accumula-town"",""name"",""es"",""b2w2"",null]",text,1020,"""Pueblo Terracota""",1
+824756,translation,"[""location"",""accumula-town"",""name"",""es"",null,null]",text,1020,"""Pueblo Terracota""",1
+824757,translation,"[""location"",""accumula-town"",""name"",""fr"",""b2w2"",null]",text,1017,"""Arabelle""",1
+824758,translation,"[""location"",""accumula-town"",""name"",""fr"",""b2w2"",null]",text,1020,"""Arabelle""",1
+824759,translation,"[""location"",""accumula-town"",""name"",""fr"",null,null]",text,1017,"""Arabelle""",1
+824760,translation,"[""location"",""accumula-town"",""name"",""fr"",null,null]",text,1020,"""Arabelle""",1
+824761,translation,"[""location"",""accumula-town"",""name"",""it"",""b2w2"",null]",text,1020,"""Quattroventi""",1
+824762,translation,"[""location"",""accumula-town"",""name"",""it"",null,null]",text,1020,"""Quattroventi""",1
+824763,translation,"[""location"",""accumula-town"",""name"",""ja"",""b2w2"",null]",text,1017,"""カラクサタウン""",1
+824764,translation,"[""location"",""accumula-town"",""name"",""ja"",""b2w2"",null]",text,1020,"""カラクサタウン""",1
+824765,translation,"[""location"",""accumula-town"",""name"",""ja"",null,null]",text,1017,"""カラクサタウン""",1
+824766,translation,"[""location"",""accumula-town"",""name"",""ja"",null,null]",text,1020,"""カラクサタウン""",1
+824767,translation,"[""location"",""accumula-town"",""name"",""ko"",""b2w2"",null]",text,1020,"""넝쿨마을""",1
+824768,translation,"[""location"",""accumula-town"",""name"",""ko"",null,null]",text,1020,"""넝쿨마을""",1
+824769,translation,"[""location"",""alola-route-1"",""name"",""de"",""sm"",null]",text,1017,"""Route 1""",1
+824770,translation,"[""location"",""alola-route-1"",""name"",""de"",""sm"",null]",text,1020,"""Route 1""",1
+824771,translation,"[""location"",""alola-route-1"",""name"",""de"",""usum"",null]",text,1017,"""Route 1""",1
+824772,translation,"[""location"",""alola-route-1"",""name"",""de"",""usum"",null]",text,1020,"""Route 1""",1
+824773,translation,"[""location"",""alola-route-1"",""name"",""de"",null,null]",text,1017,"""Route 1""",1
+824774,translation,"[""location"",""alola-route-1"",""name"",""de"",null,null]",text,1020,"""Route 1""",1
+824775,translation,"[""location"",""alola-route-1"",""name"",""en"",""sm"",null]",text,1017,"""Route 1""",1
+824776,translation,"[""location"",""alola-route-1"",""name"",""en"",""sm"",null]",text,1020,"""Route 1""",1
+824777,translation,"[""location"",""alola-route-1"",""name"",""en"",""usum"",null]",text,1017,"""Route 1""",1
+824778,translation,"[""location"",""alola-route-1"",""name"",""en"",""usum"",null]",text,1020,"""Route 1""",1
+824779,translation,"[""location"",""alola-route-1"",""name"",""en"",null,null]",text,1017,"""Route 1""",1
+824780,translation,"[""location"",""alola-route-1"",""name"",""en"",null,null]",text,1020,"""Route 1""",1
+824781,translation,"[""location"",""alola-route-1"",""name"",""es"",""sm"",null]",text,1017,"""Ruta 1""",1
+824782,translation,"[""location"",""alola-route-1"",""name"",""es"",""sm"",null]",text,1020,"""Ruta 1""",1
+824783,translation,"[""location"",""alola-route-1"",""name"",""es"",""usum"",null]",text,1017,"""Ruta 1""",1
+824784,translation,"[""location"",""alola-route-1"",""name"",""es"",""usum"",null]",text,1020,"""Ruta 1""",1
+824785,translation,"[""location"",""alola-route-1"",""name"",""es"",null,null]",text,1017,"""Ruta 1""",1
+824786,translation,"[""location"",""alola-route-1"",""name"",""es"",null,null]",text,1020,"""Ruta 1""",1
+824787,translation,"[""location"",""alola-route-1"",""name"",""fr"",""sm"",null]",text,1017,"""Route 1""",1
+824788,translation,"[""location"",""alola-route-1"",""name"",""fr"",""sm"",null]",text,1020,"""Route 1""",1
+824789,translation,"[""location"",""alola-route-1"",""name"",""fr"",""usum"",null]",text,1017,"""Route 1""",1
+824790,translation,"[""location"",""alola-route-1"",""name"",""fr"",""usum"",null]",text,1020,"""Route 1""",1
+824791,translation,"[""location"",""alola-route-1"",""name"",""fr"",null,null]",text,1017,"""Route 1""",1
+824792,translation,"[""location"",""alola-route-1"",""name"",""fr"",null,null]",text,1020,"""Route 1""",1
+824793,translation,"[""location"",""alola-route-1"",""name"",""it"",""sm"",null]",text,1017,"""Percorso 1""",1
+824794,translation,"[""location"",""alola-route-1"",""name"",""it"",""sm"",null]",text,1020,"""Percorso 1""",1
+824795,translation,"[""location"",""alola-route-1"",""name"",""it"",""usum"",null]",text,1017,"""Percorso 1""",1
+824796,translation,"[""location"",""alola-route-1"",""name"",""it"",""usum"",null]",text,1020,"""Percorso 1""",1
+824797,translation,"[""location"",""alola-route-1"",""name"",""it"",null,null]",text,1017,"""Percorso 1""",1
+824798,translation,"[""location"",""alola-route-1"",""name"",""it"",null,null]",text,1020,"""Percorso 1""",1
+824799,translation,"[""location"",""alola-route-1"",""name"",""ja"",""sm"",null]",text,1017,"""１ばんどうろ""",1
+824800,translation,"[""location"",""alola-route-1"",""name"",""ja"",""sm"",null]",text,1020,"""１ばんどうろ""",1
+824801,translation,"[""location"",""alola-route-1"",""name"",""ja"",""usum"",null]",text,1017,"""１ばんどうろ""",1
+824802,translation,"[""location"",""alola-route-1"",""name"",""ja"",""usum"",null]",text,1020,"""１ばんどうろ""",1
+824803,translation,"[""location"",""alola-route-1"",""name"",""ja"",null,null]",text,1017,"""１ばんどうろ""",1
+824804,translation,"[""location"",""alola-route-1"",""name"",""ja"",null,null]",text,1020,"""１ばんどうろ""",1
+824805,translation,"[""location"",""alola-route-1"",""name"",""ko"",""sm"",null]",text,1017,"""1번도로""",1
+824806,translation,"[""location"",""alola-route-1"",""name"",""ko"",""sm"",null]",text,1020,"""1번도로""",1
+824807,translation,"[""location"",""alola-route-1"",""name"",""ko"",""usum"",null]",text,1017,"""1번도로""",1
+824808,translation,"[""location"",""alola-route-1"",""name"",""ko"",""usum"",null]",text,1020,"""1번도로""",1
+824809,translation,"[""location"",""alola-route-1"",""name"",""ko"",null,null]",text,1017,"""1번도로""",1
+824810,translation,"[""location"",""alola-route-1"",""name"",""ko"",null,null]",text,1020,"""1번도로""",1
+824811,translation,"[""location"",""alola-route-1"",""name"",""zh-Hans"",""sm"",null]",text,1017,"""１号道路""",1
+824812,translation,"[""location"",""alola-route-1"",""name"",""zh-Hans"",""sm"",null]",text,1020,"""１号道路""",1
+824813,translation,"[""location"",""alola-route-1"",""name"",""zh-Hans"",""usum"",null]",text,1017,"""１号道路""",1
+824814,translation,"[""location"",""alola-route-1"",""name"",""zh-Hans"",""usum"",null]",text,1020,"""１号道路""",1
+824815,translation,"[""location"",""alola-route-1"",""name"",""zh-Hans"",null,null]",text,1017,"""１号道路""",1
+824816,translation,"[""location"",""alola-route-1"",""name"",""zh-Hans"",null,null]",text,1020,"""１号道路""",1
+824817,translation,"[""location"",""alola-route-1"",""name"",""zh-Hant"",""sm"",null]",text,1017,"""１號道路""",1
+824818,translation,"[""location"",""alola-route-1"",""name"",""zh-Hant"",""sm"",null]",text,1020,"""１號道路""",1
+824819,translation,"[""location"",""alola-route-1"",""name"",""zh-Hant"",""usum"",null]",text,1017,"""１號道路""",1
+824820,translation,"[""location"",""alola-route-1"",""name"",""zh-Hant"",""usum"",null]",text,1020,"""１號道路""",1
+824821,translation,"[""location"",""alola-route-1"",""name"",""zh-Hant"",null,null]",text,1017,"""１號道路""",1
+824822,translation,"[""location"",""alola-route-1"",""name"",""zh-Hant"",null,null]",text,1020,"""１號道路""",1
+824823,translation,"[""location"",""birth-island"",""name"",""de"",""e"",null]",text,1017,"""Entstehungsinsel""",1
+824824,translation,"[""location"",""birth-island"",""name"",""de"",""e"",null]",text,1020,"""Entstehungsinsel""",1
+824825,translation,"[""location"",""birth-island"",""name"",""de"",""frlg"",null]",text,1017,"""Entstehungsinsel""",1
+824826,translation,"[""location"",""birth-island"",""name"",""de"",""frlg"",null]",text,1020,"""Entstehungsinsel""",1
+824827,translation,"[""location"",""birth-island"",""name"",""de"",null,null]",text,1017,"""Entstehungsinsel""",1
+824828,translation,"[""location"",""birth-island"",""name"",""de"",null,null]",text,1020,"""Entstehungsinsel""",1
+824829,translation,"[""location"",""birth-island"",""name"",""es"",""e"",null]",text,1020,"""Isla Origen""",1
+824830,translation,"[""location"",""birth-island"",""name"",""es"",""frlg"",null]",text,1020,"""Isla Origen""",1
+824831,translation,"[""location"",""birth-island"",""name"",""es"",null,null]",text,1020,"""Isla Origen""",1
+824832,translation,"[""location"",""birth-island"",""name"",""fr"",""e"",null]",text,1017,"""Île Aurore""",1
+824833,translation,"[""location"",""birth-island"",""name"",""fr"",""e"",null]",text,1020,"""Île Aurore""",1
+824834,translation,"[""location"",""birth-island"",""name"",""fr"",""frlg"",null]",text,1017,"""Île Aurore""",1
+824835,translation,"[""location"",""birth-island"",""name"",""fr"",""frlg"",null]",text,1020,"""Île Aurore""",1
+824836,translation,"[""location"",""birth-island"",""name"",""fr"",null,null]",text,1017,"""Île Aurore""",1
+824837,translation,"[""location"",""birth-island"",""name"",""fr"",null,null]",text,1020,"""Île Aurore""",1
+824838,translation,"[""location"",""birth-island"",""name"",""it"",""e"",null]",text,1020,"""Isola Materna""",1
+824839,translation,"[""location"",""birth-island"",""name"",""it"",""frlg"",null]",text,1020,"""Isola Materna""",1
+824840,translation,"[""location"",""birth-island"",""name"",""it"",null,null]",text,1020,"""Isola Materna""",1
+824841,translation,"[""location"",""lumiose-museum"",""name"",""de"",""za"",null]",text,8653,"""Illumina-Kunstmuseum""",1
+824842,translation,"[""location"",""lumiose-museum"",""name"",""de"",null,null]",text,8653,"""Illumina-Kunstmuseum""",1
+824843,translation,"[""location"",""lumiose-museum"",""name"",""en"",""za"",null]",text,8654,"""Lumiose Museum""",1
+824844,translation,"[""location"",""lumiose-museum"",""name"",""en"",null,null]",text,8654,"""Lumiose Museum""",1
+824845,translation,"[""location"",""lumiose-museum"",""name"",""es"",""za"",null]",text,8655,"""Museo de Arte de Luminalia""",1
+824846,translation,"[""location"",""lumiose-museum"",""name"",""es"",null,null]",text,8655,"""Museo de Arte de Luminalia""",1
+824847,translation,"[""location"",""lumiose-museum"",""name"",""es-419"",""za"",null]",text,8656,"""Museo de Luminalia""",1
+824848,translation,"[""location"",""lumiose-museum"",""name"",""es-419"",null,null]",text,8656,"""Museo de Luminalia""",1
+824849,translation,"[""location"",""lumiose-museum"",""name"",""fr"",""za"",null]",text,8657,"""Musée d’Illumis""",1
+824850,translation,"[""location"",""lumiose-museum"",""name"",""fr"",null,null]",text,8657,"""Musée d’Illumis""",1
+824851,translation,"[""location"",""lumiose-museum"",""name"",""it"",""za"",null]",text,8658,"""Museo di Luminopoli""",1
+824852,translation,"[""location"",""lumiose-museum"",""name"",""it"",null,null]",text,8658,"""Museo di Luminopoli""",1
+824853,translation,"[""location"",""lumiose-museum"",""name"",""ja"",""za"",null]",text,8659,"""ミアレ美術館""",1
+824854,translation,"[""location"",""lumiose-museum"",""name"",""ja"",null,null]",text,8659,"""ミアレ美術館""",1
+824855,translation,"[""location"",""lumiose-museum"",""name"",""ko"",""za"",null]",text,8660,"""미르 미술관""",1
+824856,translation,"[""location"",""lumiose-museum"",""name"",""ko"",null,null]",text,8660,"""미르 미술관""",1
+824857,translation,"[""location"",""lumiose-museum"",""name"",""zh-Hans"",""za"",null]",text,8661,"""密阿雷美术馆""",1
+824858,translation,"[""location"",""lumiose-museum"",""name"",""zh-Hans"",null,null]",text,8661,"""密阿雷美术馆""",1
+824859,translation,"[""location"",""lumiose-museum"",""name"",""zh-Hant"",""za"",null]",text,8662,"""密阿雷美術館""",1
+824860,translation,"[""location"",""lumiose-museum"",""name"",""zh-Hant"",null,null]",text,8662,"""密阿雷美術館""",1
+824861,translation,"[""location"",""malie-city"",""name"",""de"",""sm"",null]",text,1017,"""Malihe City""",1
+824862,translation,"[""location"",""malie-city"",""name"",""de"",""sm"",null]",text,1020,"""Malihe City""",1
+824863,translation,"[""location"",""malie-city"",""name"",""de"",null,null]",text,1017,"""Malihe City""",1
+824864,translation,"[""location"",""malie-city"",""name"",""de"",null,null]",text,1020,"""Malihe City""",1
+824865,translation,"[""location"",""malie-city"",""name"",""en"",""sm"",null]",text,1017,"""Malie City""",1
+824866,translation,"[""location"",""malie-city"",""name"",""en"",""sm"",null]",text,1020,"""Malie City""",1
+824867,translation,"[""location"",""malie-city"",""name"",""en"",null,null]",text,1017,"""Malie City""",1
+824868,translation,"[""location"",""malie-city"",""name"",""en"",null,null]",text,1020,"""Malie City""",1
+824869,translation,"[""location"",""malie-city"",""name"",""es"",""sm"",null]",text,1020,"""Ciudad Malíe""",1
+824870,translation,"[""location"",""malie-city"",""name"",""es"",null,null]",text,1020,"""Ciudad Malíe""",1
+824871,translation,"[""location"",""malie-city"",""name"",""fr"",""sm"",null]",text,1017,"""Malié""",1
+824872,translation,"[""location"",""malie-city"",""name"",""fr"",""sm"",null]",text,1020,"""Malié""",1
+824873,translation,"[""location"",""malie-city"",""name"",""fr"",null,null]",text,1017,"""Malié""",1
+824874,translation,"[""location"",""malie-city"",""name"",""fr"",null,null]",text,1020,"""Malié""",1
+824875,translation,"[""location"",""malie-city"",""name"",""it"",""sm"",null]",text,1020,"""Malie""",1
+824876,translation,"[""location"",""malie-city"",""name"",""it"",null,null]",text,1020,"""Malie""",1
+824877,translation,"[""location"",""malie-city"",""name"",""ja"",""sm"",null]",text,1020,"""マリエシティ""",1
+824878,translation,"[""location"",""malie-city"",""name"",""ja"",null,null]",text,1020,"""マリエシティ""",1
+824879,translation,"[""location"",""malie-city"",""name"",""ko"",""sm"",null]",text,1020,"""말리에시티""",1
+824880,translation,"[""location"",""malie-city"",""name"",""ko"",null,null]",text,1020,"""말리에시티""",1
+824881,translation,"[""location"",""malie-city"",""name"",""zh-Hans"",""sm"",null]",text,1020,"""马利埃静市""",1
+824882,translation,"[""location"",""malie-city"",""name"",""zh-Hans"",null,null]",text,1020,"""马利埃静市""",1
+824883,translation,"[""location"",""malie-city"",""name"",""zh-Hant"",""sm"",null]",text,1020,"""馬利埃靜市""",1
+824884,translation,"[""location"",""malie-city"",""name"",""zh-Hant"",null,null]",text,1020,"""馬利埃靜市""",1
+824885,translation,"[""location"",""navel-rock"",""name"",""de"",""e"",null]",text,1017,"""Nabelfels""",1
+824886,translation,"[""location"",""navel-rock"",""name"",""de"",""e"",null]",text,1020,"""Nabelfels""",1
+824887,translation,"[""location"",""navel-rock"",""name"",""de"",""frlg"",null]",text,1017,"""Nabelfels""",1
+824888,translation,"[""location"",""navel-rock"",""name"",""de"",""frlg"",null]",text,1020,"""Nabelfels""",1
+824889,translation,"[""location"",""navel-rock"",""name"",""de"",null,null]",text,1017,"""Nabelfels""",1
+824890,translation,"[""location"",""navel-rock"",""name"",""de"",null,null]",text,1020,"""Nabelfels""",1
+824891,translation,"[""location"",""navel-rock"",""name"",""es"",""e"",null]",text,1020,"""Roca Ombligo""",1
+824892,translation,"[""location"",""navel-rock"",""name"",""es"",""frlg"",null]",text,1020,"""Roca Ombligo""",1
+824893,translation,"[""location"",""navel-rock"",""name"",""es"",null,null]",text,1020,"""Roca Ombligo""",1
+824894,translation,"[""location"",""navel-rock"",""name"",""fr"",""e"",null]",text,1017,"""Roc Nombri""",1
+824895,translation,"[""location"",""navel-rock"",""name"",""fr"",""e"",null]",text,1020,"""Roc Nombri""",1
+824896,translation,"[""location"",""navel-rock"",""name"",""fr"",""frlg"",null]",text,1017,"""Roc Nombri""",1
+824897,translation,"[""location"",""navel-rock"",""name"",""fr"",""frlg"",null]",text,1020,"""Roc Nombri""",1
+824898,translation,"[""location"",""navel-rock"",""name"",""fr"",null,null]",text,1017,"""Roc Nombri""",1
+824899,translation,"[""location"",""navel-rock"",""name"",""fr"",null,null]",text,1020,"""Roc Nombri""",1
+824900,translation,"[""location"",""navel-rock"",""name"",""it"",""e"",null]",text,1020,"""Monte Cordone""",1
+824901,translation,"[""location"",""navel-rock"",""name"",""it"",""frlg"",null]",text,1020,"""Monte Cordone""",1
+824902,translation,"[""location"",""navel-rock"",""name"",""it"",null,null]",text,1020,"""Monte Cordone""",1
+824903,translation,"[""location"",""quasartico-inc"",""name"",""de"",""zadlc"",null]",text,8653,"""Quazar Corporation""",1
+824904,translation,"[""location"",""quasartico-inc"",""name"",""de"",null,null]",text,8653,"""Quazar Corporation""",1
+824905,translation,"[""location"",""quasartico-inc"",""name"",""en"",""zadlc"",null]",text,8654,"""Quasartico Inc.""",1
+824906,translation,"[""location"",""quasartico-inc"",""name"",""en"",null,null]",text,8654,"""Quasartico Inc.""",1
+824907,translation,"[""location"",""quasartico-inc"",""name"",""es"",""zadlc"",null]",text,8655,"""Quastelar S. A.""",1
+824908,translation,"[""location"",""quasartico-inc"",""name"",""es"",null,null]",text,8655,"""Quastelar S. A.""",1
+824909,translation,"[""location"",""quasartico-inc"",""name"",""es-419"",""zadlc"",null]",text,8656,"""Quastelar S. A.""",1
+824910,translation,"[""location"",""quasartico-inc"",""name"",""es-419"",null,null]",text,8656,"""Quastelar S. A.""",1
+824911,translation,"[""location"",""quasartico-inc"",""name"",""fr"",""zadlc"",null]",text,8657,"""Société Quazar""",1
+824912,translation,"[""location"",""quasartico-inc"",""name"",""fr"",null,null]",text,8657,"""Société Quazar""",1
+824913,translation,"[""location"",""quasartico-inc"",""name"",""it"",""zadlc"",null]",text,8658,"""Q-asar Inc.""",1
+824914,translation,"[""location"",""quasartico-inc"",""name"",""it"",null,null]",text,8658,"""Q-asar Inc.""",1
+824915,translation,"[""location"",""quasartico-inc"",""name"",""ja"",""zadlc"",null]",text,8659,"""クエーサー社""",1
+824916,translation,"[""location"",""quasartico-inc"",""name"",""ja"",null,null]",text,8659,"""クエーサー社""",1
+824917,translation,"[""location"",""quasartico-inc"",""name"",""ko"",""zadlc"",null]",text,8660,"""퀘이사 주식회사""",1
+824918,translation,"[""location"",""quasartico-inc"",""name"",""ko"",null,null]",text,8660,"""퀘이사 주식회사""",1
+824919,translation,"[""location"",""quasartico-inc"",""name"",""zh-Hans"",""zadlc"",null]",text,8661,"""阔星公司""",1
+824920,translation,"[""location"",""quasartico-inc"",""name"",""zh-Hans"",null,null]",text,8661,"""阔星公司""",1
+824921,translation,"[""location"",""quasartico-inc"",""name"",""zh-Hant"",""zadlc"",null]",text,8662,"""闊星公司""",1
+824922,translation,"[""location"",""quasartico-inc"",""name"",""zh-Hant"",null,null]",text,8662,"""闊星公司""",1
+824923,translation,"[""location"",""royal-avenue"",""name"",""de"",""usum"",null]",text,1017,"""Avenue Royale""",1
+824924,translation,"[""location"",""royal-avenue"",""name"",""de"",""usum"",null]",text,1020,"""Avenue Royale""",1
+824925,translation,"[""location"",""royal-avenue"",""name"",""de"",null,null]",text,1017,"""Avenue Royale""",1
+824926,translation,"[""location"",""royal-avenue"",""name"",""de"",null,null]",text,1020,"""Avenue Royale""",1
+824927,translation,"[""location"",""royal-avenue"",""name"",""en"",""usum"",null]",text,1017,"""Royal Avenue""",1
+824928,translation,"[""location"",""royal-avenue"",""name"",""en"",""usum"",null]",text,1020,"""Royal Avenue""",1
+824929,translation,"[""location"",""royal-avenue"",""name"",""en"",null,null]",text,1017,"""Royal Avenue""",1
+824930,translation,"[""location"",""royal-avenue"",""name"",""en"",null,null]",text,1020,"""Royal Avenue""",1
+824931,translation,"[""location"",""royal-avenue"",""name"",""es"",""usum"",null]",text,1017,"""Avenida Royale""",1
+824932,translation,"[""location"",""royal-avenue"",""name"",""es"",""usum"",null]",text,1020,"""Avenida Royale""",1
+824933,translation,"[""location"",""royal-avenue"",""name"",""es"",null,null]",text,1017,"""Avenida Royale""",1
+824934,translation,"[""location"",""royal-avenue"",""name"",""es"",null,null]",text,1020,"""Avenida Royale""",1
+824935,translation,"[""location"",""royal-avenue"",""name"",""fr"",""usum"",null]",text,1017,"""Rue du Dôme Royal""",1
+824936,translation,"[""location"",""royal-avenue"",""name"",""fr"",""usum"",null]",text,1020,"""Rue du Dôme Royal""",1
+824937,translation,"[""location"",""royal-avenue"",""name"",""fr"",null,null]",text,1017,"""Rue du Dôme Royal""",1
+824938,translation,"[""location"",""royal-avenue"",""name"",""fr"",null,null]",text,1020,"""Rue du Dôme Royal""",1
+824939,translation,"[""location"",""royal-avenue"",""name"",""it"",""usum"",null]",text,1017,"""Viale Royale""",1
+824940,translation,"[""location"",""royal-avenue"",""name"",""it"",""usum"",null]",text,1020,"""Viale Royale""",1
+824941,translation,"[""location"",""royal-avenue"",""name"",""it"",null,null]",text,1017,"""Viale Royale""",1
+824942,translation,"[""location"",""royal-avenue"",""name"",""it"",null,null]",text,1020,"""Viale Royale""",1
+824943,translation,"[""location"",""royal-avenue"",""name"",""ja"",""usum"",null]",text,1017,"""ロイヤルアベニュー""",1
+824944,translation,"[""location"",""royal-avenue"",""name"",""ja"",""usum"",null]",text,1020,"""ロイヤルアベニュー""",1
+824945,translation,"[""location"",""royal-avenue"",""name"",""ja"",null,null]",text,1017,"""ロイヤルアベニュー""",1
+824946,translation,"[""location"",""royal-avenue"",""name"",""ja"",null,null]",text,1020,"""ロイヤルアベニュー""",1
+824947,translation,"[""location"",""royal-avenue"",""name"",""ko"",""usum"",null]",text,1017,"""로열 애버뉴""",1
+824948,translation,"[""location"",""royal-avenue"",""name"",""ko"",""usum"",null]",text,1020,"""로열 애버뉴""",1
+824949,translation,"[""location"",""royal-avenue"",""name"",""ko"",null,null]",text,1017,"""로열 애버뉴""",1
+824950,translation,"[""location"",""royal-avenue"",""name"",""ko"",null,null]",text,1020,"""로열 애버뉴""",1
+824951,translation,"[""location"",""royal-avenue"",""name"",""zh-Hans"",""usum"",null]",text,1017,"""皇家大道""",1
+824952,translation,"[""location"",""royal-avenue"",""name"",""zh-Hans"",""usum"",null]",text,1020,"""皇家大道""",1
+824953,translation,"[""location"",""royal-avenue"",""name"",""zh-Hans"",null,null]",text,1017,"""皇家大道""",1
+824954,translation,"[""location"",""royal-avenue"",""name"",""zh-Hans"",null,null]",text,1020,"""皇家大道""",1
+824955,translation,"[""location"",""royal-avenue"",""name"",""zh-Hant"",""usum"",null]",text,1017,"""皇家大道""",1
+824956,translation,"[""location"",""royal-avenue"",""name"",""zh-Hant"",""usum"",null]",text,1020,"""皇家大道""",1
+824957,translation,"[""location"",""royal-avenue"",""name"",""zh-Hant"",null,null]",text,1017,"""皇家大道""",1
+824958,translation,"[""location"",""royal-avenue"",""name"",""zh-Hant"",null,null]",text,1020,"""皇家大道""",1

@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.25.7 — Lot 8w (Lot A lieux/rencontres) : 6 noms de lieux FR (+101 tr, 0 lieu sans FR/EN), cadeaux rb (+56) et y (+10), cadeaux Légendes Z-A (+19 za, +4 zadlc, +2 lieux)
+
+- Type : release · schéma 1.12.0 · 2026-12-25T15:21:07Z → 2026-12-25T15:21:07Z (UTC)
+- Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 651 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 10521 lignes capacité×jeu, 2061 CT/CS/DT, 644543 lignes de movesets, 889 lieux, 68170 rencontres, 55165 lignes de disponibilité, 1515 formes GO, 435 attaques GO, 10112 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 4159 sorties GO, 78184 traductions ; 7928 écarts notés ; 182 données (re)vérifiées.
+- Statuts de vérification : disputed 86, game-data 295165, majority 4981, manual 1895, single-source 10780, unanimous 95558
+- Lignes : species 1025, form 1706, form_game 17497, form_ability 31019, ability 314, evolution 651, evolution_method 8432, pokedex_entry 7460, item 1226, move 953, move_game 10521, machine 2061, learnset 644543, location 889, encounter 68170, availability 55165, shiny_rule 23, translation 78184, discrepancy 7928, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1123, move_variant_link 5068, raid_tier 56, raid_boss 7142
+
 ## 2026.12.25.6 — Lot 8v : objets Écarlate / Violet (sac PKHeX SV, 1 113 index → 1 103 objets ; +908 item dont 93 hors PokeAPI ids ≥ 10000, +1 103 item_game sv)
 
 - Type : release · schéma 1.12.0 · 2026-12-25T13:14:19Z → 2026-12-25T13:14:19Z (UTC)

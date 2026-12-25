@@ -1696,3 +1696,5 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 745472,location,"[""johto-safari-zone""]",*,1016,"{""identifier"":""johto-safari-zone"",""region"":""johto""}",1
 745473,location,"[""johto-safari-zone""]",*,1020,"{""met"":[[""hgss"",202,""Safari Zone"",""created""]]}",1
 745474,location,"[""kanto-safari-zone""]",*,1020,"{""met"":[[""rsefrlg"",136,""Safari Zone (Kanto)"",""pokeapi-index""]]}",1
+824735,location,"[""lumiose-museum""]",*,8654,"{""met"":[[""za"",30029,""the Lumiose Museum"",""text_za_30000""]]}",1
+824736,location,"[""quasartico-inc""]",*,8654,"{""met"":[[""zadlc"",30035,""Quasartico Inc."",""text_za_30000""]]}",1

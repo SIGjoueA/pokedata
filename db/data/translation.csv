@@ -19765,6 +19765,20 @@ location,academie-etoile,name,zh-Hans,,,艾特瓦鲁学校,1
 location,academie-etoile,name,zh-Hans,za,,艾特瓦鲁学校,1
 location,academie-etoile,name,zh-Hant,,,艾特瓦魯學校,1
 location,academie-etoile,name,zh-Hant,za,,艾特瓦魯學校,1
+location,accumula-town,name,de,,,Gavina,1
+location,accumula-town,name,de,b2w2,,Gavina,1
+location,accumula-town,name,en,,,Accumula Town,1
+location,accumula-town,name,en,b2w2,,Accumula Town,1
+location,accumula-town,name,es,,,Pueblo Terracota,1
+location,accumula-town,name,es,b2w2,,Pueblo Terracota,1
+location,accumula-town,name,fr,,,Arabelle,1
+location,accumula-town,name,fr,b2w2,,Arabelle,1
+location,accumula-town,name,it,,,Quattroventi,1
+location,accumula-town,name,it,b2w2,,Quattroventi,1
+location,accumula-town,name,ja,,,カラクサタウン,1
+location,accumula-town,name,ja,b2w2,,カラクサタウン,1
+location,accumula-town,name,ko,,,넝쿨마을,1
+location,accumula-town,name,ko,b2w2,,넝쿨마을,1
 location,acuity-cavern,name,de,,,Stärkegrotte,1
 location,acuity-cavern,name,de,dp,,Stärkegrotte,1
 location,acuity-cavern,name,de,la,,Stärkegrotte,1
@@ -19973,6 +19987,33 @@ location,alola-berry-fields,name,zh-Hans,usum,,树果园,1
 location,alola-berry-fields,name,zh-Hant,,,樹果園,1
 location,alola-berry-fields,name,zh-Hant,sm,,樹果園,1
 location,alola-berry-fields,name,zh-Hant,usum,,樹果園,1
+location,alola-route-1,name,de,,,Route 1,1
+location,alola-route-1,name,de,sm,,Route 1,1
+location,alola-route-1,name,de,usum,,Route 1,1
+location,alola-route-1,name,en,,,Route 1,1
+location,alola-route-1,name,en,sm,,Route 1,1
+location,alola-route-1,name,en,usum,,Route 1,1
+location,alola-route-1,name,es,,,Ruta 1,1
+location,alola-route-1,name,es,sm,,Ruta 1,1
+location,alola-route-1,name,es,usum,,Ruta 1,1
+location,alola-route-1,name,fr,,,Route 1,1
+location,alola-route-1,name,fr,sm,,Route 1,1
+location,alola-route-1,name,fr,usum,,Route 1,1
+location,alola-route-1,name,it,,,Percorso 1,1
+location,alola-route-1,name,it,sm,,Percorso 1,1
+location,alola-route-1,name,it,usum,,Percorso 1,1
+location,alola-route-1,name,ja,,,１ばんどうろ,1
+location,alola-route-1,name,ja,sm,,１ばんどうろ,1
+location,alola-route-1,name,ja,usum,,１ばんどうろ,1
+location,alola-route-1,name,ko,,,1번도로,1
+location,alola-route-1,name,ko,sm,,1번도로,1
+location,alola-route-1,name,ko,usum,,1번도로,1
+location,alola-route-1,name,zh-Hans,,,１号道路,1
+location,alola-route-1,name,zh-Hans,sm,,１号道路,1
+location,alola-route-1,name,zh-Hans,usum,,１号道路,1
+location,alola-route-1,name,zh-Hant,,,１號道路,1
+location,alola-route-1,name,zh-Hant,sm,,１號道路,1
+location,alola-route-1,name,zh-Hant,usum,,１號道路,1
 location,alola-route-1-trainers-school,name,de,,,Route 1 (Trainerschule),1
 location,alola-route-1-trainers-school,name,de,usum,,Route 1 (Trainerschule),1
 location,alola-route-1-trainers-school,name,en,,,Route 1 (Trainers’ School),1
@@ -20934,9 +20975,21 @@ location,berry-forest,name,it,,,Bosco Baccoso,1
 location,berry-forest,name,it,frlg,,Bosco Baccoso,1
 location,berry-forest,name,ja,,,きのみのもり,1
 location,berry-forest,name,ja,frlg,,きのみのもり,1
+location,birth-island,name,de,,,Entstehungsinsel,1
+location,birth-island,name,de,e,,Entstehungsinsel,1
+location,birth-island,name,de,frlg,,Entstehungsinsel,1
 location,birth-island,name,en,,,Birth Island,1
 location,birth-island,name,en,e,,Birth Island,1
 location,birth-island,name,en,frlg,,Birth Island,1
+location,birth-island,name,es,,,Isla Origen,1
+location,birth-island,name,es,e,,Isla Origen,1
+location,birth-island,name,es,frlg,,Isla Origen,1
+location,birth-island,name,fr,,,Île Aurore,1
+location,birth-island,name,fr,e,,Île Aurore,1
+location,birth-island,name,fr,frlg,,Île Aurore,1
+location,birth-island,name,it,,,Isola Materna,1
+location,birth-island,name,it,e,,Isola Materna,1
+location,birth-island,name,it,frlg,,Isola Materna,1
 location,birth-island,name,ja,,,たんじょうのしま,1
 location,birth-island,name,ja,e,,たんじょうのしま,1
 location,birth-island,name,ja,frlg,,たんじょうのしま,1
@@ -29800,6 +29853,26 @@ location,lumiose-city,name,ja,,,ミアレシティ,1
 location,lumiose-city,name,ja,xy,,ミアレシティ,1
 location,lumiose-city,name,ko,,,미르시티,1
 location,lumiose-city,name,ko,xy,,미르시티,1
+location,lumiose-museum,name,de,,,Illumina-Kunstmuseum,1
+location,lumiose-museum,name,de,za,,Illumina-Kunstmuseum,1
+location,lumiose-museum,name,en,,,Lumiose Museum,1
+location,lumiose-museum,name,en,za,,Lumiose Museum,1
+location,lumiose-museum,name,es,,,Museo de Arte de Luminalia,1
+location,lumiose-museum,name,es,za,,Museo de Arte de Luminalia,1
+location,lumiose-museum,name,es-419,,,Museo de Luminalia,1
+location,lumiose-museum,name,es-419,za,,Museo de Luminalia,1
+location,lumiose-museum,name,fr,,,Musée d’Illumis,1
+location,lumiose-museum,name,fr,za,,Musée d’Illumis,1
+location,lumiose-museum,name,it,,,Museo di Luminopoli,1
+location,lumiose-museum,name,it,za,,Museo di Luminopoli,1
+location,lumiose-museum,name,ja,,,ミアレ美術館,1
+location,lumiose-museum,name,ja,za,,ミアレ美術館,1
+location,lumiose-museum,name,ko,,,미르 미술관,1
+location,lumiose-museum,name,ko,za,,미르 미술관,1
+location,lumiose-museum,name,zh-Hans,,,密阿雷美术馆,1
+location,lumiose-museum,name,zh-Hans,za,,密阿雷美术馆,1
+location,lumiose-museum,name,zh-Hant,,,密阿雷美術館,1
+location,lumiose-museum,name,zh-Hant,za,,密阿雷美術館,1
 location,lunkers-lair,name,de,,,Großfischfelsen,1
 location,lunkers-lair,name,de,la,,Großfischfelsen,1
 location,lunkers-lair,name,en,,,Lunker’s Lair,1
@@ -30115,6 +30188,24 @@ location,mahogany-town,name,ja,c,,チョウジタウン,1
 location,mahogany-town,name,ja,gs,,チョウジタウン,1
 location,mahogany-town,name,ko,,,황토마을,1
 location,mahogany-town,name,ko,gs,,황토마을,1
+location,malie-city,name,de,,,Malihe City,1
+location,malie-city,name,de,sm,,Malihe City,1
+location,malie-city,name,en,,,Malie City,1
+location,malie-city,name,en,sm,,Malie City,1
+location,malie-city,name,es,,,Ciudad Malíe,1
+location,malie-city,name,es,sm,,Ciudad Malíe,1
+location,malie-city,name,fr,,,Malié,1
+location,malie-city,name,fr,sm,,Malié,1
+location,malie-city,name,it,,,Malie,1
+location,malie-city,name,it,sm,,Malie,1
+location,malie-city,name,ja,,,マリエシティ,1
+location,malie-city,name,ja,sm,,マリエシティ,1
+location,malie-city,name,ko,,,말리에시티,1
+location,malie-city,name,ko,sm,,말리에시티,1
+location,malie-city,name,zh-Hans,,,马利埃静市,1
+location,malie-city,name,zh-Hans,sm,,马利埃静市,1
+location,malie-city,name,zh-Hant,,,馬利埃靜市,1
+location,malie-city,name,zh-Hant,sm,,馬利埃靜市,1
 location,malie-city--outer-cape,name,de,,,Malihe City (Kap am Stadtrand),1
 location,malie-city--outer-cape,name,de,sm,,Malihe City (Kap am Stadtrand),1
 location,malie-city--outer-cape,name,de,usum,,Malihe City (Kap am Stadtrand),1
@@ -31086,9 +31177,21 @@ location,natures-pantry,name,zh-Hans,,,森林膳房,1
 location,natures-pantry,name,zh-Hans,la,,森林膳房,1
 location,natures-pantry,name,zh-Hant,,,森林膳房,1
 location,natures-pantry,name,zh-Hant,la,,森林膳房,1
+location,navel-rock,name,de,,,Nabelfels,1
+location,navel-rock,name,de,e,,Nabelfels,1
+location,navel-rock,name,de,frlg,,Nabelfels,1
 location,navel-rock,name,en,,,Navel Rock,1
 location,navel-rock,name,en,e,,Navel Rock,1
 location,navel-rock,name,en,frlg,,Navel Rock,1
+location,navel-rock,name,es,,,Roca Ombligo,1
+location,navel-rock,name,es,e,,Roca Ombligo,1
+location,navel-rock,name,es,frlg,,Roca Ombligo,1
+location,navel-rock,name,fr,,,Roc Nombri,1
+location,navel-rock,name,fr,e,,Roc Nombri,1
+location,navel-rock,name,fr,frlg,,Roc Nombri,1
+location,navel-rock,name,it,,,Monte Cordone,1
+location,navel-rock,name,it,e,,Monte Cordone,1
+location,navel-rock,name,it,frlg,,Monte Cordone,1
 location,navel-rock,name,ja,,,へそのいわ,1
 location,navel-rock,name,ja,e,,へそのいわ,1
 location,navel-rock,name,ja,frlg,,へそのいわ,1
@@ -32653,6 +32756,26 @@ location,primeval-grotto,name,zh-Hans,,,太古洞穴,1
 location,primeval-grotto,name,zh-Hans,la,,太古洞穴,1
 location,primeval-grotto,name,zh-Hant,,,太古洞穴,1
 location,primeval-grotto,name,zh-Hant,la,,太古洞穴,1
+location,quasartico-inc,name,de,,,Quazar Corporation,1
+location,quasartico-inc,name,de,zadlc,,Quazar Corporation,1
+location,quasartico-inc,name,en,,,Quasartico Inc.,1
+location,quasartico-inc,name,en,zadlc,,Quasartico Inc.,1
+location,quasartico-inc,name,es,,,Quastelar S. A.,1
+location,quasartico-inc,name,es,zadlc,,Quastelar S. A.,1
+location,quasartico-inc,name,es-419,,,Quastelar S. A.,1
+location,quasartico-inc,name,es-419,zadlc,,Quastelar S. A.,1
+location,quasartico-inc,name,fr,,,Société Quazar,1
+location,quasartico-inc,name,fr,zadlc,,Société Quazar,1
+location,quasartico-inc,name,it,,,Q-asar Inc.,1
+location,quasartico-inc,name,it,zadlc,,Q-asar Inc.,1
+location,quasartico-inc,name,ja,,,クエーサー社,1
+location,quasartico-inc,name,ja,zadlc,,クエーサー社,1
+location,quasartico-inc,name,ko,,,퀘이사 주식회사,1
+location,quasartico-inc,name,ko,zadlc,,퀘이사 주식회사,1
+location,quasartico-inc,name,zh-Hans,,,阔星公司,1
+location,quasartico-inc,name,zh-Hans,zadlc,,阔星公司,1
+location,quasartico-inc,name,zh-Hant,,,闊星公司,1
+location,quasartico-inc,name,zh-Hant,zadlc,,闊星公司,1
 location,ramanas-island,name,de,,,Hamanasu-Insel,1
 location,ramanas-island,name,de,la,,Hamanasu-Insel,1
 location,ramanas-island,name,en,,,Ramanas Island,1
@@ -33220,6 +33343,24 @@ location,rouge-street,name,zh-Hans,,,榴红大道,1
 location,rouge-street,name,zh-Hans,za,,榴红大道,1
 location,rouge-street,name,zh-Hant,,,榴紅大道,1
 location,rouge-street,name,zh-Hant,za,,榴紅大道,1
+location,royal-avenue,name,de,,,Avenue Royale,1
+location,royal-avenue,name,de,usum,,Avenue Royale,1
+location,royal-avenue,name,en,,,Royal Avenue,1
+location,royal-avenue,name,en,usum,,Royal Avenue,1
+location,royal-avenue,name,es,,,Avenida Royale,1
+location,royal-avenue,name,es,usum,,Avenida Royale,1
+location,royal-avenue,name,fr,,,Rue du Dôme Royal,1
+location,royal-avenue,name,fr,usum,,Rue du Dôme Royal,1
+location,royal-avenue,name,it,,,Viale Royale,1
+location,royal-avenue,name,it,usum,,Viale Royale,1
+location,royal-avenue,name,ja,,,ロイヤルアベニュー,1
+location,royal-avenue,name,ja,usum,,ロイヤルアベニュー,1
+location,royal-avenue,name,ko,,,로열 애버뉴,1
+location,royal-avenue,name,ko,usum,,로열 애버뉴,1
+location,royal-avenue,name,zh-Hans,,,皇家大道,1
+location,royal-avenue,name,zh-Hans,usum,,皇家大道,1
+location,royal-avenue,name,zh-Hant,,,皇家大道,1
+location,royal-avenue,name,zh-Hant,usum,,皇家大道,1
 location,ruin-maniac-cave,name,de,,,Maniac-Höhle,1
 location,ruin-maniac-cave,name,de,bdsp,,Maniac-Höhle,1
 location,ruin-maniac-cave,name,de,dp,,Maniac-Höhle,1

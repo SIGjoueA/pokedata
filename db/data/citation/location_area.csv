@@ -886,3 +886,5 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 738465,location_area,"[""windswept-run""]",*,1016,"{""location"":""windswept-run""}",1
 738466,location_area,"[""worn-bridge""]",*,1016,"{""location"":""worn-bridge""}",1
 745475,location_area,"[""johto-safari-zone""]",*,1016,"{""location"":""johto-safari-zone""}",1
+824737,location_area,"[""lumiose-museum""]",*,8654,"{""location"":""lumiose-museum""}",1
+824738,location_area,"[""quasartico-inc""]",*,8654,"{""location"":""quasartico-inc""}",1

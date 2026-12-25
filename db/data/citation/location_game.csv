@@ -1621,3 +1621,11 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 740836,location_game,"[""team-rocket-hq"",""c""]",*,1019,"{""game"":""c"",""location"":""team-rocket-hq""}",1
 740837,location_game,"[""team-rocket-hq"",""gs""]",*,1019,"{""game"":""gs"",""location"":""team-rocket-hq""}",1
 745476,location_game,"[""johto-safari-zone"",""hgss""]",*,1026,"{""game"":""hgss"",""location"":""johto-safari-zone""}",1
+824739,location_game,"[""kanto-route-4"",""rb""]",*,1018,"{""game"":""rb"",""location"":""kanto-route-4""}",1
+824740,location_game,"[""kanto-route-4"",""y""]",*,1018,"{""game"":""y"",""location"":""kanto-route-4""}",1
+824741,location_game,"[""lumiose-city"",""za""]",*,1036,"{""game"":""za"",""location"":""lumiose-city""}",1
+824742,location_game,"[""lumiose-museum"",""za""]",*,8654,"{""game"":""za"",""location"":""lumiose-museum""}",1
+824743,location_game,"[""quasartico-inc"",""zadlc""]",*,8654,"{""game"":""zadlc"",""location"":""quasartico-inc""}",1
+824744,location_game,"[""rouge-sector-1"",""zadlc""]",*,1036,"{""game"":""zadlc"",""location"":""rouge-sector-1""}",1
+824745,location_game,"[""saffron-city"",""rb""]",*,1018,"{""game"":""rb"",""location"":""saffron-city""}",1
+824746,location_game,"[""saffron-city"",""y""]",*,1018,"{""game"":""y"",""location"":""saffron-city""}",1

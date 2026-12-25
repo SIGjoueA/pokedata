@@ -791,6 +791,8 @@ kanto-route-4,frlg
 kanto-route-4,gs
 kanto-route-4,hgss
 kanto-route-4,lgpe
+kanto-route-4,rb
+kanto-route-4,y
 kanto-route-5,c
 kanto-route-5,frlg
 kanto-route-5,gs
@@ -901,6 +903,8 @@ lostlorn-forest,bw
 loyalty-plaza,svdisk
 loyalty-plaza,svmask
 lumiose-city,xy
+lumiose-city,za
+lumiose-museum,za
 lunkers-lair,la
 lush-jungle,sm
 lush-jungle,usum
@@ -1130,6 +1134,7 @@ poni-wilds,usum
 postwick,sw
 potbottom-desert,swisle
 primeval-grotto,la
+quasartico-inc,zadlc
 ramanas-island,la
 ramanas-park-pure-space,bdsp
 ramanas-park-strange-space,bdsp
@@ -1163,6 +1168,7 @@ rolling-fields,sw
 rolling-fields,swcrown
 rouge-plaza,za
 rouge-sector-1,za
+rouge-sector-1,zadlc
 rouge-sector-2,za
 rouge-sector-3,za
 rouge-sector-4,za
@@ -1199,6 +1205,8 @@ safari-zone-gate,hgss
 saffron-city,frlg
 saffron-city,hgss
 saffron-city,lgpe
+saffron-city,rb
+saffron-city,y
 saison-canal,za
 saison-canalside,za
 sandgem-flats,la
