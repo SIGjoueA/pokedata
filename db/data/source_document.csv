@@ -8618,3 +8618,18 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8633,pokepedia,https://www.pokepedia.fr/Chronologie_d%27ajout_des_Pok%C3%A9mon_dans_Pok%C3%A9mon_GO (oldid 3646191),3646191,2026-12-25T06:01:11Z,a66ab4d20142c99c8093097df514b37c4489bc5de2e143819ae50c30771ca00c
 8634,pokepedia,https://www.pokepedia.fr/Chronologie_d%27ajout_des_Pok%C3%A9mon_chromatiques_dans_Pok%C3%A9mon_GO (oldid 3646295),3646295,2026-12-25T06:01:11Z,3aadd309e8e1505924784f31b2a500af68b61d975ba48d79ccfc67639c4da836
 8635,serebii,https://www.serebii.net/pokemongo/maxbattles.shtml,2026-12-25,2026-12-25T06:01:11Z,dabe738ca57e289c18be8a7bd4003e5c0be5b05efcdb52729a975462ccc6c677
+8636,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Secret_Sword_%28move%29 (oldid 4693427),4693427,2026-12-25T10:07:55Z,d7eea8e2c532a37b088f40be23021066b3f6fbbea7ec8f57eebb7edecd5a1a4f
+8637,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Volt_Tackle_%28move%29 (oldid 4685119),4685119,2026-12-25T10:07:55Z,8671361f4186ae9c70e9adad826f89c94b9d6c60554af6f22477d05894e9bafb
+8638,serebii,https://www.serebii.net/blackwhite/movetutor.shtml,2026-12-25,2026-12-25T10:07:55Z,39438de8b0a9bce81d676e333982b36eb2dbb64a5a3746dfc9bad25e7a9dd37c
+8639,serebii,https://www.serebii.net/attackdex-bw/secretsword.shtml,2026-12-25,2026-12-25T10:07:55Z,7687751c58e068fbb4a1b48bc85f2739efb5bf98d0403d784403865a346d0064
+8640,serebii,https://www.serebii.net/xy/movetutor.shtml,2026-12-25,2026-12-25T10:07:55Z,9323c9d1bf7cf8c82c74972819d02878a037f19d59c8dbd04511418c7871dd4b
+8641,serebii,https://www.serebii.net/sunmoon/movetutors.shtml,2026-12-25,2026-12-25T10:07:55Z,097c19c310d29737361e8fb0cc39ff29130464da49dcb12e1a0e7b5479a92162
+8642,serebii,https://www.serebii.net/ultrasunultramoon/movetutors.shtml,2026-12-25,2026-12-25T10:07:55Z,08320604443144aed831d9ea04ecd62bf14a9e17609a30b960e85cd15b10355f
+8643,serebii,https://www.serebii.net/attackdex-sm/volttackle.shtml,2026-12-25,2026-12-25T10:07:55Z,435f3a6bdf5a02e6a62deb1bf7a187baef5ecbb9fa88efed502cf139996666c0
+8644,serebii,https://www.serebii.net/attackdex-bw/relicsong.shtml,2026-12-25,2026-12-25T10:07:55Z,73938e362cb84bc8b0ad3348d9de920d1d73e05844e1a9482bbb5a6f2f535d67
+8645,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors BW (enhanced_bw.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,04fddbbd9d79b7c4548aa62a1f40eb673be9169dac9222b0a686dee16d3c38ae
+8646,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors B2W2 (enhanced_b2w2.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,2665d25c9e12da6c7276edc0e0480df506d19f95e22880bc9f86eb967bccf536
+8647,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors XY (enhanced_xy.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,2665d25c9e12da6c7276edc0e0480df506d19f95e22880bc9f86eb967bccf536
+8648,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors ORAS (enhanced_oras.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,2665d25c9e12da6c7276edc0e0480df506d19f95e22880bc9f86eb967bccf536
+8649,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors SM (enhanced_sm.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,819b1ee6e044175d60db5096f7733692cd70d385b637e53584fc12996da88e30
+8650,pkhex,PKHeX.Core 26.10.18 · Enhanced tutors USUM (enhanced_usum.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,64530f2d9587fcf70a91c5977c00eac4fc3fccfc912bde5939cbdc7e23e44d1c

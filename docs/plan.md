@@ -1199,3 +1199,17 @@ Origine : ajout des quatre variantes Max déjà prévues par le schéma (`dynama
   - **`gigantamax` (+18, 18 `released`)** et **`gigantamax-shiny` (+18, 18 `released`)** : les 18 formes Gigamax sorties à fin décembre 2026 (`3`, `6`, `9`, `12`, `25`, `52`, `68`, `94`, `99`, `131`, `143`, `569`, `812`, `815`, `818`, `849`, `861`, `884`), toutes datées (100 % unanime sur `gigantamax-shiny`).
 - **Écarts consignés (+31, 7 798 → 7 829 ; ouverts inchangés à 1 911).** 31 écarts de date résolus à la majorité 2/3 (16 `dynamax`, 13 `dynamax-shiny`, 2 `gigantamax` sur `815`/`818`).
 - **Tests et publication.** Classe `Phase8tGoMaxReleases` ajoutée ; compteurs de `Phase8sGoReleaseFixes` adaptés ; `update_log` 69, version `2026.12.25.4`.
+
+## 80. Lot 8u : tuteurs PNJ dédiés dans `learnset` (données 2026.12.25.5, schéma 1.12.0 inchangé)
+
+Origine : signalement de PokéBot En Chef (P-Bec) avant la publication du Pokédex `v60.49` : 3 tuteurs PNJ dédiés absents de `learnset`. **Aucun changement de schéma** (`1.12.0`). Cause : `scripts/fetch/pkhex_dumper/Learn.cs` lit les tuteurs PKHeX avec `TypeTutor | SpecialTutor`, ce qui exclut `MoveSourceType.EnhancedTutor`, où PKHeX range ces tuteurs PNJ dédiés. Correctif ciblé par une phase dédiée `scripts/phases/phase8u.py` (exécutée en fin d'import) plutôt que régénération des dumps : seules les 38 lignes concernées sont ajoutées.
+
+- **Sources recoupées à 2-sur-3** (`cache/lot8u/`) : extraction PKHeX `EnhancedTutor` séparée (`enhanced_<jeu>.json`), PokeAPI, Bulbapedia (pages des capacités `Secret_Sword`, `Relic_Song`, `Volt_Tackle`), Serebii (Move Tutors / AttackDex), Poképédia (`Donneur_de_capacités`).
+- **`learnset` (+38 lignes `tutor`, 644 505 → 644 543 ; 0 suppression).**
+  - **Lame Ointe (548)** : 11 lignes — Keldeo `647` en `bw`, `b2w2`, `xy`, `oras`, `sm`, `usum` ; Keldeo Résolu `647-resolute` en `b2w2`, `xy`, `oras`, `sm`, `usum`.
+  - **Chant Antique (547)** : 12 lignes — Meloetta `648` et `648-pirouette` en `bw`, `b2w2`, `xy`, `oras`, `sm`, `usum`.
+  - **Électacle (344)** : 15 lignes — Pikachu `25` et ses casquettes : 7 formes en `sm` (Konikoni), 8 formes en `usum` (Club Hano-Hano, avec `25-partner-cap`).
+- **Raichu (`26`, `26-alola`) exclu.** PKHeX `EnhancedTutor` autorise 344 en `sm`/`usum`, mais Bulbapedia, Serebii et Poképédia réservent le tuteur PNJ à Pikachu (PokeAPI concordant) : non ajouté (majorité des encyclopédies). Écart consigné sur les ensembles `tutor` `usum` de `26` et `26-alola` ; en `sm`, ces formes n'ont aucun ensemble `tutor` publié, l'exclusion est donc seulement notée ici.
+- **Écarts (+20, 7 829 → 7 849 ; ouverts inchangés à 1 911).** 18 nouveaux ensembles `tutor` (formes sans tuteur auparavant : Pikachu et casquettes en `sm`, Keldeo/Meloetta en `bw`, `xy`, `sm`) + 2 écarts Raichu. Les 20 ensembles déjà publiés voient leur écart PokeAPI « extra » réécrit en écart PKHeX (dump sans le tuteur dédié), dont les 4 ensembles ORAS de Keldeo/Meloetta qui conservent l'écart du fantôme 214. Les 38 ensembles touchés sont vérifiés `majority`.
+- **Hors périmètre.** Capacités de forme de Motisma (`479-*`), Zygarde (`718*`) et Necrozma (`800*`), également `EnhancedTutor` ; capacités Œuf programmées mais inobtenables (`gs` 204/142, `usum` 386), règle actuelle conservée.
+- **Tests et publication.** Classe `Phase8uNpcTutors` ajoutée ; compteurs adaptés dans `Phase8hOrasTutors` (`learnset` 644 543, écarts PokeAPI ORAS 4 → 0), `Phase8pMoveGameLgpeBdsp`, `Phase8rAlcremieSweets` et `Phase8tGoMaxReleases` (`discrepancy` 7 849) ; `update_log` 70, version `2026.12.25.5`.

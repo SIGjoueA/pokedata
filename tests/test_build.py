@@ -2567,8 +2567,8 @@ class Phase8hOrasTutors(unittest.TestCase):
                          [(214, 844), (355, 124), (399, 174)])
         # Snore (173) remains a real ORAS tutor on 843 forms
         self.assertEqual(self.one("SELECT COUNT(*) FROM learnset WHERE game_id='oras' AND method_id='tutor' AND move_id=173"), 843)
-        # Total learnset count: 645 613 - 1 108 = 644 505
-        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset"), 644505)
+        # Total learnset count: 645 613 - 1 108 = 644 505, puis +38 au lot 8u (tuteurs PNJ dédiés) = 644 543
+        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset"), 644543)
 
     def test_provenance_and_discrepancies(self):
         # All 843 affected ORAS tutor sets are verified by majority with PKHeX dissenting and PokeAPI + 3 wikis agreeing
@@ -2576,7 +2576,8 @@ class Phase8hOrasTutors(unittest.TestCase):
         self.assertEqual(self.one("""SELECT COUNT(*) FROM discrepancy WHERE table_name='learnset' AND rule='majority' AND row_key LIKE '%,"oras","tutor"]'"""), 843)
         # No PokeAPI dissent left on ORAS tutor for the 3 ghost moves
         pk_diffs = self.q("""SELECT alternatives FROM discrepancy WHERE table_name='learnset' AND row_key LIKE '%,"oras","tutor"]' AND alternatives LIKE '%"pokeapi"%'""")
-        self.assertEqual(len(pk_diffs), 4)
+        # lot 8u : les 4 écarts PokeAPI « extra » (548 sur Keldeo, 547 sur Meloetta en ORAS) sont résolus, PokeAPI concorde désormais
+        self.assertEqual(len(pk_diffs), 0)
         for (alt,) in pk_diffs:
             for item in json.loads(alt):
                 if item.get("source") == "pokeapi":
@@ -3151,7 +3152,7 @@ class Phase8pMoveGameLgpeBdsp(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 38)
         self.assertEqual(self.q("SELECT column_name, COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 GROUP BY column_name ORDER BY column_name"),
                          [("power", 24), ("priority", 4), ("type_pp", 10)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7829)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419), 7798 since lot 8s, 7829 since lot 8t (+31)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7849)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419), 7798 since lot 8s, 7829 since lot 8t (+31), 7849 since lot 8u (+20)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1911)
         self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='move_game' AND update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 2956)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.5'"), [("2026.12.24.5", "1.12.0", 65)])
@@ -3292,7 +3293,7 @@ class Phase8rAlcremieSweets(unittest.TestCase):
             self.assertEqual(json.loads(rk)[:4], ["item", str(iid), "name", "es-419"])
             self.assertEqual((json.loads(chosen), rule), (es419, "game-data"))
             self.assertEqual([(a["source"], a["value"]) for a in json.loads(alt)], [("pokeapi", poke)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7829)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7849)
 
     def test_alcremie_evolutions(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM evolution"), 651)
@@ -3515,12 +3516,12 @@ class Phase8tGoMaxReleases(unittest.TestCase):
         prev = dict(self.q("SELECT variant, COUNT(*) FROM go_release WHERE variant NOT IN ('dynamax','dynamax-shiny','gigantamax','gigantamax-shiny') GROUP BY variant"))
         self.assertEqual(prev, {"mega": 64, "normal": 1214, "purified": 486, "shadow": 486, "shadow-shiny": 356, "shiny": 1189})
         self.assertEqual(self.one("SELECT COUNT(*) FROM go_release"), 4159)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7829)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7849)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.4", "1.12.0", 69)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=69"), [("2026.12.25.4", "1.12.0", 69)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=69").startswith("Lot 8t"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.25.4")
+        self.assertGreaterEqual(idx["data_version"], "2026.12.25.4")
         self.assertEqual(idx["counts"]["go_releases"], 4159)
         rel = json.loads((API / "go" / "releases.json").read_text("utf-8"))
         self.assertEqual(rel["counts"]["dynamax"], 166)
@@ -3532,3 +3533,101 @@ class Phase8tGoMaxReleases(unittest.TestCase):
         self.assertEqual(v6["dynamax"]["released_on"], "2024-09-10")
         self.assertEqual(v6["gigantamax"]["released_on"], "2024-10-26")
         self.assertEqual(v6["gigantamax-shiny"]["released_on"], "2024-10-26")
+
+
+class Phase8uNpcTutors(unittest.TestCase):
+    """Lot 8u : tuteurs PNJ dédiés dans learnset (Lame Ointe 548, Chant Antique 547, Électacle 344) ; Raichu exclu (données 2026.12.25.5)."""
+
+    G6 = ["bw", "b2w2", "xy", "oras", "sm", "usum"]
+    CAPS_SM = ["25", "25-original-cap", "25-hoenn-cap", "25-sinnoh-cap", "25-unova-cap", "25-kalos-cap", "25-alola-cap"]
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.q(s, *a)[0][0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def expected(self):
+        rows = []
+        for g in self.G6:
+            rows.append(("647", g, 548))
+            if g != "bw":
+                rows.append(("647-resolute", g, 548))
+            for f in ("648", "648-pirouette"):
+                rows.append((f, g, 547))
+        for f in self.CAPS_SM:
+            rows.append((f, "sm", 344))
+        for f in self.CAPS_SM + ["25-partner-cap"]:
+            rows.append((f, "usum", 344))
+        return rows
+
+    def test_38_tutor_rows(self):
+        exp = self.expected()
+        self.assertEqual(len(exp), 38)
+        for f, g, mv in exp:
+            self.assertEqual(self.q("SELECT level, version_id FROM learnset WHERE form_id=? AND game_id=? AND move_id=? AND method_id='tutor'", f, g, mv),
+                             [(0, None)], (f, g, mv))
+        got = self.q("""SELECT form_id, game_id, move_id FROM learnset WHERE method_id='tutor' AND move_id IN (344, 547, 548)
+                        AND game_id IN ('bw','b2w2','xy','oras','sm','usum') AND (form_id IN ('647','647-resolute','648','648-pirouette') OR form_id='25' OR form_id LIKE '25-%')""")
+        self.assertEqual(sorted(got), sorted(exp))
+        self.assertEqual(self.q("SELECT move_id, COUNT(*) FROM learnset WHERE method_id='tutor' AND ((move_id=548 AND form_id IN ('647','647-resolute')) OR (move_id=547 AND form_id IN ('648','648-pirouette')) OR (move_id=344 AND (form_id='25' OR form_id LIKE '25-%') AND game_id IN ('sm','usum'))) GROUP BY move_id ORDER BY move_id"),
+                         [(344, 15), (547, 12), (548, 11)])
+        # 647-resolute n'existe pas en bw ; pas de casquette Partenaire en sm
+        self.assertEqual(self.one("SELECT COUNT(*) FROM form_game WHERE form_id='647-resolute' AND game_id='bw'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset WHERE form_id='25-partner-cap' AND game_id='sm' AND move_id=344"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset"), 644543)
+
+    def test_raichu_excluded_and_discrepancy(self):
+        for f in ("26", "26-alola"):
+            for g in ("sm", "usum"):
+                self.assertEqual(self.one("SELECT COUNT(*) FROM learnset WHERE form_id=? AND game_id=? AND move_id=344", f, g), 0, (f, g))
+            rk = json.dumps([f, "usum", "tutor"], separators=(",", ":"))
+            d = self.q("SELECT rule, alternatives, note FROM discrepancy WHERE table_name='learnset' AND row_key=?", rk)
+            self.assertEqual(len(d), 1, rk)
+            rule, alt, note = d[0]
+            self.assertEqual(rule, "majority")
+            self.assertEqual([(a["source"], a["extra"]) for a in json.loads(alt)], [("pkhex", [[344, 0]])])
+            self.assertIn("Raichu", note)
+            self.assertIn("lot 8u", note)
+            cits = self.q("""SELECT sd.source_id FROM citation c JOIN source_document sd ON sd.id=c.document_id
+                             WHERE c.table_name='learnset' AND c.row_key=? AND c.observed_value='{"tutor_move_excluded":344}' AND c.agrees=1 ORDER BY 1""", rk)
+            self.assertEqual(cits, [("bulbapedia",), ("pokepedia",), ("serebii",)])
+
+    def test_provenance_discrepancies_and_no_regression(self):
+        exp = self.expected()
+        for f, g, mv in exp:
+            rk = json.dumps([f, g, "tutor"], separators=(",", ":"))
+            self.assertEqual(self.q("SELECT status, update_id FROM verification WHERE table_name='learnset' AND row_key=?", rk), [("majority", 70)], rk)
+            d = self.q("SELECT rule, alternatives FROM discrepancy WHERE table_name='learnset' AND row_key=?", rk)
+            self.assertEqual(len(d), 1, rk)
+            self.assertEqual(d[0][0], "majority")
+            alts = json.loads(d[0][1])
+            self.assertIn(("pkhex", [[mv, 0]]), [(a["source"], a["missing"]) for a in alts], rk)
+            self.assertNotIn("pokeapi", [a["source"] for a in alts], rk)
+            srcs = dict(self.q("""SELECT sd.source_id, MAX(c.agrees) FROM citation c JOIN source_document sd ON sd.id=c.document_id
+                                  WHERE c.table_name='learnset' AND c.row_key=? GROUP BY 1""", rk))
+            for s_ in ("pokeapi", "bulbapedia", "serebii", "pokepedia"):
+                self.assertEqual(srcs.get(s_), 1, (rk, s_))
+        # écarts : 7 829 → 7 849 (+20 nouveaux ensembles), 20 écarts PokeAPI « extra » réécrits en écart PKHeX, ouverts inchangés
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7849)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE note LIKE 'lot 8u : PKHeX (EnhancedTutor) autorise%'"), 2)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='learnset' AND alternatives LIKE '%\"pokeapi\"%' AND alternatives LIKE '%[[344,0]%'"), 0)
+        # aucune régression sur les lots précédents
+        self.assertEqual(self.one("SELECT COUNT(*) FROM go_release"), 4159)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM learnset WHERE game_id='oras' AND method_id='tutor' AND move_id IN (214, 355, 399)"), 0)
+
+    def test_version_and_api(self):
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.5", "1.12.0", 70)])
+        self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=70").startswith("Lot 8u"))
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["data_version"], "2026.12.25.5")
+        for fid, g, mv in (("647", "bw", 548), ("647-resolute", "usum", 548), ("648", "xy", 547), ("648-pirouette", "oras", 547), ("25", "sm", 344), ("25-partner-cap", "usum", 344)):
+            ls = json.loads((API / "learnset" / f"{fid}.json").read_text("utf-8"))
+            self.assertIn([mv, 0], ls["games"][g]["tutor"], (fid, g, mv))
+        for fid in ("26", "26-alola"):
+            ls = json.loads((API / "learnset" / f"{fid}.json").read_text("utf-8"))
+            for g in ("sm", "usum"):
+                self.assertNotIn([344, 0], ls["games"].get(g, {}).get("tutor", []), (fid, g))

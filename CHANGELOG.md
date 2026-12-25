@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.25.5 — Lot 8u : tuteurs PNJ dédiés dans learnset (+38 lignes tutor : Lame Ointe 548 sur Keldeo, Chant Antique 547 sur Meloetta, Électacle 344 sur Pikachu et casquettes ; Raichu exclu, écart consigné)
+
+- Type : release · schéma 1.12.0 · 2026-12-25T10:07:55Z → 2026-12-25T10:07:55Z (UTC)
+- Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 651 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 10521 lignes capacité×jeu, 2061 CT/CS/DT, 644543 lignes de movesets, 887 lieux, 68081 rencontres, 55165 lignes de disponibilité, 1515 formes GO, 435 attaques GO, 10112 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 4159 sorties GO, 68963 traductions ; 7849 écarts notés ; 38 données (re)vérifiées.
+- Statuts de vérification : disputed 86, game-data 283892, majority 4981, manual 1895, single-source 10769, unanimous 95558
+- Lignes : species 1025, form 1706, form_game 17497, form_ability 31019, ability 314, evolution 651, evolution_method 8432, pokedex_entry 7460, item 318, move 953, move_game 10521, machine 2061, learnset 644543, location 887, encounter 68081, availability 55165, shiny_rule 23, translation 68963, discrepancy 7849, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1123, move_variant_link 5068, raid_tier 56, raid_boss 7142
+
 ## 2026.12.25.4 — Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans go_release (+364 lignes : 166 dynamax, 162 dynamax-shiny, 18 gigantamax, 18 gigantamax-shiny)
 
 - Type : release · schéma 1.12.0 · 2026-12-25T06:01:11Z → 2026-12-25T06:01:11Z (UTC)
