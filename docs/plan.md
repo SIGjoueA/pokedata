@@ -1187,7 +1187,7 @@ Origine : audit en lecture seule des manques `go_release` bloquant Pokédex `v60
 - **Hors périmètre.** Dynamax et Gigamax dans `go_release` (lot dédié à suivre).
 - **Tests et publication.** Classe `Phase8sGoReleaseFixes` ajoutée ; assertions de `Phase8gGoFixes` et `Phase8rAlcremieSweets` adaptées ; `update_log` 68, version `2026.12.25.2`.
 
-## 79. Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans `go_release` (données 2026.12.25.3, schéma 1.12.0 inchangé)
+## 79. Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans `go_release` (données 2026.12.25.4, schéma 1.12.0 inchangé)
 
 Origine : ajout des quatre variantes Max déjà prévues par le schéma (`dynamax`, `dynamax-shiny`, `gigantamax`, `gigantamax-shiny`) dans `go_release`, sans changement de schéma (`1.12.0`) ni régression sur les 3 795 lignes existantes. Phase dédiée `scripts/phases/phase8t.py` et parseurs réutilisables ajoutés dans `scripts/phases/go_release_lib.py`.
 
@@ -1198,4 +1198,4 @@ Origine : ajout des quatre variantes Max déjà prévues par le schéma (`dynama
   - **`dynamax-shiny` (+162)** : 157 `released` et 5 `not-released` (`79`, `80`, `199`, `747`, `748`). Exclut les 3 shiny-locked (`891`, `892`, `892-rapid-strike`), `303` (1 source), `26-alola` (1 source Fandom) et `341` (Écrapince `TBA` chez Bulbapedia).
   - **`gigantamax` (+18, 18 `released`)** et **`gigantamax-shiny` (+18, 18 `released`)** : les 18 formes Gigamax sorties à fin décembre 2026 (`3`, `6`, `9`, `12`, `25`, `52`, `68`, `94`, `99`, `131`, `143`, `569`, `812`, `815`, `818`, `849`, `861`, `884`), toutes datées (100 % unanime sur `gigantamax-shiny`).
 - **Écarts consignés (+31, 7 798 → 7 829 ; ouverts inchangés à 1 911).** 31 écarts de date résolus à la majorité 2/3 (16 `dynamax`, 13 `dynamax-shiny`, 2 `gigantamax` sur `815`/`818`).
-- **Tests et publication.** Classe `Phase8tGoMaxReleases` ajoutée ; compteurs de `Phase8sGoReleaseFixes` adaptés ; `update_log` 69, version `2026.12.25.3`.
+- **Tests et publication.** Classe `Phase8tGoMaxReleases` ajoutée ; compteurs de `Phase8sGoReleaseFixes` adaptés ; `update_log` 69, version `2026.12.25.4`.

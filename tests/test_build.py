@@ -3151,7 +3151,7 @@ class Phase8pMoveGameLgpeBdsp(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 38)
         self.assertEqual(self.q("SELECT column_name, COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 GROUP BY column_name ORDER BY column_name"),
                          [("power", 24), ("priority", 4), ("type_pp", 10)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7798)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7829)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419), 7798 since lot 8s, 7829 since lot 8t (+31)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1911)
         self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='move_game' AND update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 2956)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.5'"), [("2026.12.24.5", "1.12.0", 65)])
@@ -3292,7 +3292,7 @@ class Phase8rAlcremieSweets(unittest.TestCase):
             self.assertEqual(json.loads(rk)[:4], ["item", str(iid), "name", "es-419"])
             self.assertEqual((json.loads(chosen), rule), (es419, "game-data"))
             self.assertEqual([(a["source"], a["value"]) for a in json.loads(alt)], [("pokeapi", poke)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7798)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7829)
 
     def test_alcremie_evolutions(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM evolution"), 651)
@@ -3448,7 +3448,7 @@ class Phase8sGoReleaseFixes(unittest.TestCase):
 
 
 class Phase8tGoMaxReleases(unittest.TestCase):
-    """Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans go_release (données 2026.12.25.3)."""
+    """Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans go_release (données 2026.12.25.4)."""
 
     def setUp(self):
         self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
@@ -3517,10 +3517,10 @@ class Phase8tGoMaxReleases(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM go_release"), 4159)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7829)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.3", "1.12.0", 69)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.25.4", "1.12.0", 69)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=69").startswith("Lot 8t"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.25.3")
+        self.assertEqual(idx["data_version"], "2026.12.25.4")
         self.assertEqual(idx["counts"]["go_releases"], 4159)
         rel = json.loads((API / "go" / "releases.json").read_text("utf-8"))
         self.assertEqual(rel["counts"]["dynamax"], 166)

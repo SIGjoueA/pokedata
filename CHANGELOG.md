@@ -3,7 +3,7 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
-## 2026.12.25.3 — Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans go_release (+364 lignes : 166 dynamax, 162 dynamax-shiny, 18 gigantamax, 18 gigantamax-shiny)
+## 2026.12.25.4 — Lot 8t : sorties Dynamax et Gigamax Pokémon GO dans go_release (+364 lignes : 166 dynamax, 162 dynamax-shiny, 18 gigantamax, 18 gigantamax-shiny)
 
 - Type : release · schéma 1.12.0 · 2026-12-25T06:01:11Z → 2026-12-25T06:01:11Z (UTC)
 - Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 651 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 10521 lignes capacité×jeu, 2061 CT/CS/DT, 644505 lignes de movesets, 887 lieux, 68081 rencontres, 55165 lignes de disponibilité, 1515 formes GO, 435 attaques GO, 10112 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 4159 sorties GO, 68963 traductions ; 7829 écarts notés ; 364 données (re)vérifiées.
