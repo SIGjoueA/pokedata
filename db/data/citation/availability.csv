@@ -564,8 +564,6 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 488203,availability,"[""137"",""silver"",""breed""]",*,1019,"{""detail"":null,""status"":""breed""}",1
 488204,availability,"[""137"",""silver"",""event""]",*,1019,"{""detail"":null,""status"":""event""}",1
 488205,availability,"[""137"",""silver"",""gift""]",*,1019,"{""detail"":null,""status"":""gift""}",1
-488206,availability,"[""137"",""yellow"",""trade-version-exclusive""]",*,1018,"{""detail"":""from:rb"",""status"":""trade-version-exclusive""}",1
-488207,availability,"[""137"",""yellow"",""transfer""]",*,1018,"{""detail"":""time-capsule:c,gs"",""status"":""transfer""}",1
 488208,availability,"[""138"",""blue"",""event""]",*,1018,"{""detail"":null,""status"":""event""}",1
 488209,availability,"[""138"",""blue"",""gift""]",*,1018,"{""detail"":null,""status"":""gift""}",1
 488210,availability,"[""138"",""crystal"",""trade-version-exclusive""]",*,1019,"{""detail"":""from:gs"",""status"":""trade-version-exclusive""}",1
@@ -58740,3 +58738,9 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 801220,availability,"[""869-vanilla-cream-star-sweet"",""the-teal-mask-scarlet"",""transfer""]",*,1035,"{""detail"":""home:sw,swisle,swcrown,sv,svdisk"",""status"":""transfer""}",1
 801221,availability,"[""869-vanilla-cream-star-sweet"",""the-teal-mask-violet"",""transfer""]",*,1035,"{""detail"":""home:sw,swisle,swcrown,sv,svdisk"",""status"":""transfer""}",1
 801222,availability,"[""869-vanilla-cream-star-sweet"",""violet"",""transfer""]",*,1035,"{""detail"":""home:sw,swisle,swcrown,svdisk"",""status"":""transfer""}",1
+828837,availability,"[""137"",""yellow"",""gift""]",*,1015,"{""detail"":null,""status"":""gift""}",1
+828838,availability,"[""137"",""yellow"",""gift""]",*,8709,"{""detail"":null,""status"":""gift""}",1
+828839,availability,"[""137"",""yellow"",""gift""]",*,8710,"{""level"":26,""status"":""gift""}",1
+828840,availability,"[""63"",""yellow"",""gift""]",*,1015,"{""detail"":null,""status"":""gift""}",1
+828841,availability,"[""63"",""yellow"",""gift""]",*,8709,"{""detail"":null,""status"":""gift""}",1
+828842,availability,"[""63"",""yellow"",""gift""]",*,8710,"{""level"":15,""status"":""gift""}",1

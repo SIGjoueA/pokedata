@@ -150428,3 +150428,129 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 828834,translation,"[""location_area"",""wayward-cave-b1f"",""name"",""de"",null,null]",text,8673,Bizarre Höhle (1.UG),1
 828835,translation,"[""location_area"",""wayward-cave-b1f"",""name"",""en"",null,null]",text,8673,Wayward Cave (B1F),1
 828836,translation,"[""location_area"",""wayward-cave-b1f"",""name"",""fr"",null,null]",text,8673,Grotte Revèche (sous-sol),1
+828919,translation,"[""location"",""kalos-hotels"",""name"",""de"",""xy"",null]",text,8711,"""Hotels von Kalos""",1
+828920,translation,"[""location"",""kalos-hotels"",""name"",""de"",null,null]",text,8711,"""Hotels von Kalos""",1
+828921,translation,"[""location"",""kalos-hotels"",""name"",""en"",""xy"",null]",text,8711,"""Kalos Hotels""",1
+828922,translation,"[""location"",""kalos-hotels"",""name"",""en"",null,null]",text,8711,"""Kalos Hotels""",1
+828923,translation,"[""location"",""kalos-hotels"",""name"",""fr"",""xy"",null]",text,8711,"""Hôtels de Kalos""",1
+828924,translation,"[""location"",""kalos-hotels"",""name"",""fr"",null,null]",text,8711,"""Hôtels de Kalos""",1
+828925,translation,"[""location"",""poke-pelago"",""name"",""de"",""sm"",null]",text,1017,"""Pokémon-Resort""",1
+828926,translation,"[""location"",""poke-pelago"",""name"",""de"",""sm"",null]",text,8712,"""Pokémon-Resort""",1
+828927,translation,"[""location"",""poke-pelago"",""name"",""de"",""usum"",null]",text,1017,"""Pokémon-Resort""",1
+828928,translation,"[""location"",""poke-pelago"",""name"",""de"",""usum"",null]",text,8712,"""Pokémon-Resort""",1
+828929,translation,"[""location"",""poke-pelago"",""name"",""de"",null,null]",text,1017,"""Pokémon-Resort""",1
+828930,translation,"[""location"",""poke-pelago"",""name"",""de"",null,null]",text,8712,"""Pokémon-Resort""",1
+828931,translation,"[""location"",""poke-pelago"",""name"",""en"",""sm"",null]",text,1017,"""Poké Pelago""",1
+828932,translation,"[""location"",""poke-pelago"",""name"",""en"",""sm"",null]",text,8713,"""Poké Pelago""",1
+828933,translation,"[""location"",""poke-pelago"",""name"",""en"",""usum"",null]",text,1017,"""Poké Pelago""",1
+828934,translation,"[""location"",""poke-pelago"",""name"",""en"",""usum"",null]",text,8713,"""Poké Pelago""",1
+828935,translation,"[""location"",""poke-pelago"",""name"",""en"",null,null]",text,1017,"""Poké Pelago""",1
+828936,translation,"[""location"",""poke-pelago"",""name"",""en"",null,null]",text,8713,"""Poké Pelago""",1
+828937,translation,"[""location"",""poke-pelago"",""name"",""es"",""sm"",null]",text,8714,"""Poké Resort""",1
+828938,translation,"[""location"",""poke-pelago"",""name"",""es"",""usum"",null]",text,8714,"""Poké Resort""",1
+828939,translation,"[""location"",""poke-pelago"",""name"",""es"",null,null]",text,8714,"""Poké Resort""",1
+828940,translation,"[""location"",""poke-pelago"",""name"",""fr"",""sm"",null]",text,1017,"""Poké Loisir""",1
+828941,translation,"[""location"",""poke-pelago"",""name"",""fr"",""sm"",null]",text,8715,"""Poké Loisir""",1
+828942,translation,"[""location"",""poke-pelago"",""name"",""fr"",""usum"",null]",text,1017,"""Poké Loisir""",1
+828943,translation,"[""location"",""poke-pelago"",""name"",""fr"",""usum"",null]",text,8715,"""Poké Loisir""",1
+828944,translation,"[""location"",""poke-pelago"",""name"",""fr"",null,null]",text,1017,"""Poké Loisir""",1
+828945,translation,"[""location"",""poke-pelago"",""name"",""fr"",null,null]",text,8715,"""Poké Loisir""",1
+828946,translation,"[""location"",""poke-pelago"",""name"",""it"",""sm"",null]",text,8716,"""Poké Resort""",1
+828947,translation,"[""location"",""poke-pelago"",""name"",""it"",""usum"",null]",text,8716,"""Poké Resort""",1
+828948,translation,"[""location"",""poke-pelago"",""name"",""it"",null,null]",text,8716,"""Poké Resort""",1
+828949,translation,"[""location"",""poke-pelago"",""name"",""ja"",""sm"",null]",text,8717,"""ポケリゾート""",1
+828950,translation,"[""location"",""poke-pelago"",""name"",""ja"",""usum"",null]",text,8717,"""ポケリゾート""",1
+828951,translation,"[""location"",""poke-pelago"",""name"",""ja"",null,null]",text,8717,"""ポケリゾート""",1
+828952,translation,"[""location"",""poke-pelago"",""name"",""ko"",""sm"",null]",text,8718,"""포켓리조트""",1
+828953,translation,"[""location"",""poke-pelago"",""name"",""ko"",""usum"",null]",text,8718,"""포켓리조트""",1
+828954,translation,"[""location"",""poke-pelago"",""name"",""ko"",null,null]",text,8718,"""포켓리조트""",1
+828955,translation,"[""location"",""poke-pelago"",""name"",""zh-Hans"",""sm"",null]",text,8719,"""宝可度假地""",1
+828956,translation,"[""location"",""poke-pelago"",""name"",""zh-Hans"",""usum"",null]",text,8719,"""宝可度假地""",1
+828957,translation,"[""location"",""poke-pelago"",""name"",""zh-Hans"",null,null]",text,8719,"""宝可度假地""",1
+828958,translation,"[""location"",""poke-pelago"",""name"",""zh-Hant"",""sm"",null]",text,8720,"""度假勝地""",1
+828959,translation,"[""location"",""poke-pelago"",""name"",""zh-Hant"",""usum"",null]",text,8720,"""度假勝地""",1
+828960,translation,"[""location"",""poke-pelago"",""name"",""zh-Hant"",null,null]",text,8720,"""度假勝地""",1
+828961,translation,"[""location"",""santalune-city"",""name"",""de"",""xy"",null]",text,1017,"""Nouvaria City""",1
+828962,translation,"[""location"",""santalune-city"",""name"",""de"",""xy"",null]",text,1020,"""Nouvaria City""",1
+828963,translation,"[""location"",""santalune-city"",""name"",""de"",null,null]",text,1017,"""Nouvaria City""",1
+828964,translation,"[""location"",""santalune-city"",""name"",""de"",null,null]",text,1020,"""Nouvaria City""",1
+828965,translation,"[""location"",""santalune-city"",""name"",""en"",""xy"",null]",text,1017,"""Santalune City""",1
+828966,translation,"[""location"",""santalune-city"",""name"",""en"",""xy"",null]",text,1020,"""Santalune City""",1
+828967,translation,"[""location"",""santalune-city"",""name"",""en"",null,null]",text,1017,"""Santalune City""",1
+828968,translation,"[""location"",""santalune-city"",""name"",""en"",null,null]",text,1020,"""Santalune City""",1
+828969,translation,"[""location"",""santalune-city"",""name"",""es"",""xy"",null]",text,1017,"""Ciudad Novarte""",1
+828970,translation,"[""location"",""santalune-city"",""name"",""es"",""xy"",null]",text,1020,"""Ciudad Novarte""",1
+828971,translation,"[""location"",""santalune-city"",""name"",""es"",null,null]",text,1017,"""Ciudad Novarte""",1
+828972,translation,"[""location"",""santalune-city"",""name"",""es"",null,null]",text,1020,"""Ciudad Novarte""",1
+828973,translation,"[""location"",""santalune-city"",""name"",""fr"",""xy"",null]",text,1017,"""Neuvartault""",1
+828974,translation,"[""location"",""santalune-city"",""name"",""fr"",""xy"",null]",text,1020,"""Neuvartault""",1
+828975,translation,"[""location"",""santalune-city"",""name"",""fr"",null,null]",text,1017,"""Neuvartault""",1
+828976,translation,"[""location"",""santalune-city"",""name"",""fr"",null,null]",text,1020,"""Neuvartault""",1
+828977,translation,"[""location"",""santalune-city"",""name"",""it"",""xy"",null]",text,1017,"""Novartopoli""",1
+828978,translation,"[""location"",""santalune-city"",""name"",""it"",""xy"",null]",text,1020,"""Novartopoli""",1
+828979,translation,"[""location"",""santalune-city"",""name"",""it"",null,null]",text,1017,"""Novartopoli""",1
+828980,translation,"[""location"",""santalune-city"",""name"",""it"",null,null]",text,1020,"""Novartopoli""",1
+828981,translation,"[""location"",""santalune-city"",""name"",""ja"",""xy"",null]",text,1017,"""ハクダンシティ""",1
+828982,translation,"[""location"",""santalune-city"",""name"",""ja"",""xy"",null]",text,1020,"""ハクダンシティ""",1
+828983,translation,"[""location"",""santalune-city"",""name"",""ja"",null,null]",text,1017,"""ハクダンシティ""",1
+828984,translation,"[""location"",""santalune-city"",""name"",""ja"",null,null]",text,1020,"""ハクダンシティ""",1
+828985,translation,"[""location"",""santalune-city"",""name"",""ko"",""xy"",null]",text,1017,"""백단시티""",1
+828986,translation,"[""location"",""santalune-city"",""name"",""ko"",""xy"",null]",text,1020,"""백단시티""",1
+828987,translation,"[""location"",""santalune-city"",""name"",""ko"",null,null]",text,1017,"""백단시티""",1
+828988,translation,"[""location"",""santalune-city"",""name"",""ko"",null,null]",text,1020,"""백단시티""",1
+828989,translation,"[""location"",""snowbelle-city"",""name"",""de"",""xy"",null]",text,1017,"""Fractalia City""",1
+828990,translation,"[""location"",""snowbelle-city"",""name"",""de"",""xy"",null]",text,1020,"""Fractalia City""",1
+828991,translation,"[""location"",""snowbelle-city"",""name"",""de"",null,null]",text,1017,"""Fractalia City""",1
+828992,translation,"[""location"",""snowbelle-city"",""name"",""de"",null,null]",text,1020,"""Fractalia City""",1
+828993,translation,"[""location"",""snowbelle-city"",""name"",""en"",""xy"",null]",text,1017,"""Snowbelle City""",1
+828994,translation,"[""location"",""snowbelle-city"",""name"",""en"",""xy"",null]",text,1020,"""Snowbelle City""",1
+828995,translation,"[""location"",""snowbelle-city"",""name"",""en"",null,null]",text,1017,"""Snowbelle City""",1
+828996,translation,"[""location"",""snowbelle-city"",""name"",""en"",null,null]",text,1020,"""Snowbelle City""",1
+828997,translation,"[""location"",""snowbelle-city"",""name"",""es"",""xy"",null]",text,1017,"""Ciudad Fractal""",1
+828998,translation,"[""location"",""snowbelle-city"",""name"",""es"",""xy"",null]",text,1020,"""Ciudad Fractal""",1
+828999,translation,"[""location"",""snowbelle-city"",""name"",""es"",null,null]",text,1017,"""Ciudad Fractal""",1
+829000,translation,"[""location"",""snowbelle-city"",""name"",""es"",null,null]",text,1020,"""Ciudad Fractal""",1
+829001,translation,"[""location"",""snowbelle-city"",""name"",""fr"",""xy"",null]",text,1017,"""Auffrac-les-Congères""",1
+829002,translation,"[""location"",""snowbelle-city"",""name"",""fr"",""xy"",null]",text,1020,"""Auffrac-les-Congères""",1
+829003,translation,"[""location"",""snowbelle-city"",""name"",""fr"",null,null]",text,1017,"""Auffrac-les-Congères""",1
+829004,translation,"[""location"",""snowbelle-city"",""name"",""fr"",null,null]",text,1020,"""Auffrac-les-Congères""",1
+829005,translation,"[""location"",""snowbelle-city"",""name"",""it"",""xy"",null]",text,1017,"""Fractalopoli""",1
+829006,translation,"[""location"",""snowbelle-city"",""name"",""it"",""xy"",null]",text,1020,"""Fractalopoli""",1
+829007,translation,"[""location"",""snowbelle-city"",""name"",""it"",null,null]",text,1017,"""Fractalopoli""",1
+829008,translation,"[""location"",""snowbelle-city"",""name"",""it"",null,null]",text,1020,"""Fractalopoli""",1
+829009,translation,"[""location"",""snowbelle-city"",""name"",""ja"",""xy"",null]",text,1017,"""エイセツシティ""",1
+829010,translation,"[""location"",""snowbelle-city"",""name"",""ja"",""xy"",null]",text,1020,"""エイセツシティ""",1
+829011,translation,"[""location"",""snowbelle-city"",""name"",""ja"",null,null]",text,1017,"""エイセツシティ""",1
+829012,translation,"[""location"",""snowbelle-city"",""name"",""ja"",null,null]",text,1020,"""エイセツシティ""",1
+829013,translation,"[""location"",""snowbelle-city"",""name"",""ko"",""xy"",null]",text,1017,"""이설시티""",1
+829014,translation,"[""location"",""snowbelle-city"",""name"",""ko"",""xy"",null]",text,1020,"""이설시티""",1
+829015,translation,"[""location"",""snowbelle-city"",""name"",""ko"",null,null]",text,1017,"""이설시티""",1
+829016,translation,"[""location"",""snowbelle-city"",""name"",""ko"",null,null]",text,1020,"""이설시티""",1
+829017,translation,"[""location"",""vaniville-town"",""name"",""de"",""xy"",null]",text,1017,"""Escissia""",1
+829018,translation,"[""location"",""vaniville-town"",""name"",""de"",""xy"",null]",text,1020,"""Escissia""",1
+829019,translation,"[""location"",""vaniville-town"",""name"",""de"",null,null]",text,1017,"""Escissia""",1
+829020,translation,"[""location"",""vaniville-town"",""name"",""de"",null,null]",text,1020,"""Escissia""",1
+829021,translation,"[""location"",""vaniville-town"",""name"",""en"",""xy"",null]",text,1017,"""Vaniville Town""",1
+829022,translation,"[""location"",""vaniville-town"",""name"",""en"",""xy"",null]",text,1020,"""Vaniville Town""",1
+829023,translation,"[""location"",""vaniville-town"",""name"",""en"",null,null]",text,1017,"""Vaniville Town""",1
+829024,translation,"[""location"",""vaniville-town"",""name"",""en"",null,null]",text,1020,"""Vaniville Town""",1
+829025,translation,"[""location"",""vaniville-town"",""name"",""es"",""xy"",null]",text,1017,"""Pueblo Boceto""",1
+829026,translation,"[""location"",""vaniville-town"",""name"",""es"",""xy"",null]",text,1020,"""Pueblo Boceto""",1
+829027,translation,"[""location"",""vaniville-town"",""name"",""es"",null,null]",text,1017,"""Pueblo Boceto""",1
+829028,translation,"[""location"",""vaniville-town"",""name"",""es"",null,null]",text,1020,"""Pueblo Boceto""",1
+829029,translation,"[""location"",""vaniville-town"",""name"",""fr"",""xy"",null]",text,1017,"""Bourg Croquis""",1
+829030,translation,"[""location"",""vaniville-town"",""name"",""fr"",""xy"",null]",text,1020,"""Bourg Croquis""",1
+829031,translation,"[""location"",""vaniville-town"",""name"",""fr"",null,null]",text,1017,"""Bourg Croquis""",1
+829032,translation,"[""location"",""vaniville-town"",""name"",""fr"",null,null]",text,1020,"""Bourg Croquis""",1
+829033,translation,"[""location"",""vaniville-town"",""name"",""it"",""xy"",null]",text,1017,"""Borgo Bozzetto""",1
+829034,translation,"[""location"",""vaniville-town"",""name"",""it"",""xy"",null]",text,1020,"""Borgo Bozzetto""",1
+829035,translation,"[""location"",""vaniville-town"",""name"",""it"",null,null]",text,1017,"""Borgo Bozzetto""",1
+829036,translation,"[""location"",""vaniville-town"",""name"",""it"",null,null]",text,1020,"""Borgo Bozzetto""",1
+829037,translation,"[""location"",""vaniville-town"",""name"",""ja"",""xy"",null]",text,1017,"""アサメタウン""",1
+829038,translation,"[""location"",""vaniville-town"",""name"",""ja"",""xy"",null]",text,1020,"""アサメタウン""",1
+829039,translation,"[""location"",""vaniville-town"",""name"",""ja"",null,null]",text,1017,"""アサメタウン""",1
+829040,translation,"[""location"",""vaniville-town"",""name"",""ja"",null,null]",text,1020,"""アサメタウン""",1
+829041,translation,"[""location"",""vaniville-town"",""name"",""ko"",""xy"",null]",text,1017,"""조아마을""",1
+829042,translation,"[""location"",""vaniville-town"",""name"",""ko"",""xy"",null]",text,1020,"""조아마을""",1
+829043,translation,"[""location"",""vaniville-town"",""name"",""ko"",null,null]",text,1017,"""조아마을""",1
+829044,translation,"[""location"",""vaniville-town"",""name"",""ko"",null,null]",text,1020,"""조아마을""",1

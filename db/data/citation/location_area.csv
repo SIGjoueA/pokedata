@@ -1140,3 +1140,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 828486,location_area,"[""solaceon-ruins-b5f""]",*,8672,"{""id"":""solaceon-ruins-b5f"",""location"":""solaceon-ruins"",""pokeapi_id"":47}",1
 828487,location_area,"[""wayward-cave-1f""]",*,8672,"{""id"":""wayward-cave-1f"",""location"":""wayward-cave"",""pokeapi_id"":113}",1
 828488,location_area,"[""wayward-cave-b1f""]",*,8672,"{""id"":""wayward-cave-b1f"",""location"":""wayward-cave"",""pokeapi_id"":114}",1
+828908,location_area,"[""kalos-hotels""]",*,1029,"{""location"":""kalos-hotels""}",1
+828909,location_area,"[""poke-pelago""]",*,8713,"{""location"":""poke-pelago""}",1
+828910,location_area,"[""santalune-city""]",*,1020,"{""location"":""santalune-city""}",1
+828911,location_area,"[""snowbelle-city""]",*,1020,"{""location"":""snowbelle-city""}",1
+828912,location_area,"[""vaniville-town""]",*,1020,"{""location"":""vaniville-town""}",1

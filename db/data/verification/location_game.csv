@@ -644,6 +644,7 @@ location_game,"[""johto-sea-route-41"",""hgss""]",*,game-data,205c3ce1be62058a11
 location_game,"[""jubilife-village"",""la""]",*,game-data,543f7b2080c2c8245e85ceee4d1829206b30833d2e41d437d06b9e4da00aeb38,5af59572ae502eda396ae04b165f1f1831d0c48c6e52e82d94142f48506a6385,2026-11-26T07:52:04Z,11
 location_game,"[""kalae-bay"",""sm""]",*,game-data,d37a054efbca94ec0690770ac6683c4880e9e0ceb991d21a2c9094a5e066ef0a,628cd3888217100ed1fcd4a8aef876e58371d75e0ee94fd470ccd90e74735388,2026-11-26T07:38:40Z,10
 location_game,"[""kalae-bay"",""usum""]",*,game-data,bbd277980aeb9ad8a5d275c8f49f35fa202cdac5c5425ed82686e414c5497fbb,942d95696c04eb064fb76ca87f3667f6328f976b217c2794871c10f95c6454f1,2026-11-26T07:38:40Z,10
+location_game,"[""kalos-hotels"",""xy""]",*,game-data,548557d5fc7876ae3c92b6deb102c5aa27b2a45f2c7baeb4edea38636259584a,12bca927c23db776fe3594f65d995d8aedc7bd45fc49e8dd4562684326163c1a,2026-12-26T09:14:11Z,77
 location_game,"[""kalos-route-10"",""xy""]",*,game-data,ddbc05214cbd93eddfc80eebef3e57545d3998113e6023aff65b7fb136d83450,c69b020f0abe8e4bf00d00398e02ec27c66d48c26c4fb49e80ffb527bf02c444,2026-11-26T07:13:33Z,9
 location_game,"[""kalos-route-11"",""xy""]",*,game-data,9bded3f1129db19414c8f96d184015fbfad027bef3983c34d93b8dcc0d09523f,60376ac10451735b73c3e30b946001388aee6f1ecebc953b3e599b3b682aebf0,2026-11-26T07:13:33Z,9
 location_game,"[""kalos-route-12"",""xy""]",*,game-data,9b5bf4588683d893944307dfddf68cc3b76a37806e3c270dda3a85ea27cb9ce0,9624cfb6c59ae58007717a20ac941f772440f9afd20f6a48dcf5a6a48c138f6c,2026-11-26T07:13:33Z,9
@@ -1113,6 +1114,8 @@ location_game,"[""pewter-city"",""hgss""]",*,game-data,0d0aa8da7e77835835f9ed527
 location_game,"[""pinwheel-forest"",""b2w2""]",*,game-data,22dcaa6d3e49890163777b08924df6352840e433f729da9f97996e9a51dea3b6,26049a9954df2c5a0ad9e75790456212ab88f54f2f059a27887319b7442d6d21,2026-11-26T07:03:02Z,8
 location_game,"[""pinwheel-forest"",""bw""]",*,game-data,96505274bbfa87df98b12ec2eeed50d443fc9b08daabdd977e319728dce015df,38cf33c7f4787fb400b91f5027a5d077f0e7a84368ead45fa2415d618c2852c2,2026-11-26T07:03:02Z,8
 location_game,"[""poco-path"",""sv""]",*,game-data,48c9f214885d10783dd7412183ee1d24e0b38292229b451c136466be72f6fc03,05d558de8989182833a8c86e80796025ea49c3f60d0aca38bb9bc73323dfbef1,2026-11-26T08:10:34Z,12
+location_game,"[""poke-pelago"",""sm""]",*,game-data,51c2a3d1ef7d2b544c518b701d4c28e7ddcb73b8b517e0a6cc77e923e415ea8c,59c19faf15d5913c59f8d48ba0ff26962bd3e628aefed74f845279b404951b17,2026-12-26T09:14:11Z,77
+location_game,"[""poke-pelago"",""usum""]",*,game-data,a631c6cef3992f7c6fcdd633bc8ecef784eca73f2094c5983e6811bd39315dd6,43b606874e56e26dd499d70179778639162ca98d16aec44493cd33b3bcf6e582,2026-12-26T09:14:11Z,77
 location_game,"[""pokemon-league"",""sv""]",*,game-data,d0b149e652ddbe7d08704ea561769382c92f8566704ae7936801d0ee8aa9664f,c0606b1992ebeb1f21250da299243c5b1a5c6d8b94cc95ee5f9b82300b6bbe31,2026-11-26T08:10:34Z,12
 location_game,"[""pokemon-league"",""svdisk""]",*,game-data,4ff4652fbc86fb4a3cb7e4d2d4f4eb6fc19f96b1685f5ab0b829e39501718375,34e5f8badbcabbf070170d5806518bf2066b5d1da5f88b2e4c6d4b4c850eba5c,2026-11-26T08:10:34Z,12
 location_game,"[""pokemon-mansion"",""frlg""]",*,game-data,81db3cb027775fc1e1e7072a37cc69c8ba44e615155e83894b6603cc72e4473a,6c5f6c8b675ea5ec716576eca534648c55ba5d6133091edb530caf14e5b983f0,2026-11-26T06:35:38Z,6
@@ -1234,6 +1237,7 @@ location_game,"[""saison-canalside"",""za""]",*,game-data,d2f31ac1f59300882e50a6
 location_game,"[""sandgem-flats"",""la""]",*,game-data,c5dedffffe0b8c41bbfc5f6c087cf9dc23b76d97d86f84271c1606383984cc48,a44d5ccd511ba1f8eec67e04c6073b7a197e6b48dd66bb9cac8f366ee86acceb,2026-12-11T19:50:11Z,48
 location_game,"[""sands-reach"",""la""]",*,game-data,f5fd9bf2207d45881163452d8ee2aefa9b69d4a19a0d049193f22ff23b6c56c9,dacdd4d37f7ab264dc283e4231e3c51dceef2c10280e7e4e3e59b2b8db5755f0,2026-11-26T07:52:04Z,11
 location_game,"[""sandy-cave"",""usum""]",*,game-data,ec259f4061951bd83f39869687d2fc44afa818acba008f1b9cb897f95a206ecf,21249d47563d5f62854395880510c9afe36151bf18c19582da1088139719fbf3,2026-11-26T07:38:40Z,10
+location_game,"[""santalune-city"",""xy""]",*,game-data,fa5df1072f79382652fdb30c1f63f5e45f2fb25631fef003686e94d81960c724,c07b26a750fc629766589dc23b67cb50ce2b737818df0c33ade94aa3bd3c062c,2026-12-26T09:14:11Z,77
 location_game,"[""santalune-forest"",""xy""]",*,game-data,5d81f5aa0421c45431489a6ed40fd0e8b8352df5709297ff145bb96447b8a404,34191ee31331bb9b7c0cff4721b0ecc77dc2bbcfb4d3d8d08e53594299002b8c,2026-11-26T07:13:33Z,9
 location_game,"[""savanna-biome"",""svdisk""]",*,game-data,259089846bc035f548e1b6c7489d27f074ec5fd6cee3ef2456d6e7f08642539b,47aab0f12d689b7acb8bea89f11cb2c3aeac90aaeedf68fba4dcd0d74eff96b5,2026-11-26T08:10:34Z,12
 location_game,"[""savanna-plaza"",""svdisk""]",*,game-data,838f4f01f56cd45f2c5da1727982e80d56998f5969fd21268a6f5937aa7588f6,7fff18ddbb18833e05049c6d2258da714aaebc0f80440ad880a4c74f93dbe25a,2026-11-26T08:10:34Z,12
@@ -1378,6 +1382,7 @@ location_game,"[""slowpoke-well"",""gs""]",*,game-data,222cdbb4be0dc8c42394c3918
 location_game,"[""slowpoke-well"",""hgss""]",*,game-data,7ed78a70b414982015714badf591eb0e77742d98261bf9571eb1c718b1e65ba3,53ff183850268777f828e3acc2c8725892e5d098998f9412948fe3d9336608b7,2026-11-26T06:49:44Z,7
 location_game,"[""sludge-mound"",""la""]",*,game-data,dd123ad0506e5459b676c423288c44abfe4f59784991422b8962e18b622a4929,9a8eff86f33881ea7b72357491e775134202d3608c18b876121d46c7274d0e5d,2026-11-26T07:52:04Z,11
 location_game,"[""slumbering-weald"",""sw""]",*,game-data,688b76f5f677c1abc0faba70ada58470f5ecc852c65a7e36b29c12c554378ac3,ee59442912de5ea2a19b31233c1c0c75377cbf7605b6be94a369a810802759a7,2026-11-26T07:52:04Z,11
+location_game,"[""snowbelle-city"",""xy""]",*,game-data,574f785ec2862b0b1905716755688829c8953d38961c580616842208f7f3bbe9,e446501dd3e3dd96cf5b6781f87563ade489680d47ae88e9b3260175f0b04513,2026-12-26T09:14:11Z,77
 location_game,"[""snowfall-hot-spring"",""la""]",*,game-data,e892c7d0d52580ea531e139ee81015ff3e3890f437b36daf863cf09a2101b3bd,8e01876eec40294f72c46eb7b7677f009eca931544a75beedfcb412080c8b438,2026-11-26T07:52:04Z,11
 location_game,"[""snowpoint-city"",""dp""]",*,game-data,f9cbd192aaa33cbe4026bc85889ac4cf497c87b5ce189df0918328a399a92710,e90504bfcfcf82c27d87cf18072c9481b587f64ad51fdee3de12a5defaf608d9,2026-11-26T06:49:44Z,7
 location_game,"[""snowpoint-city"",""pt""]",*,game-data,426389a453ccc5de3d5039553e87c2cdaff857caa0afbfe8940e362fa7f0047e,845bd7ddb2de4b8f72dcae3357e2ef37697cb76e79999c12f6c919da62fd0a35,2026-11-26T06:49:44Z,7
@@ -1558,6 +1563,7 @@ location_game,"[""valor-cavern"",""pt""]",*,game-data,9103691efa6f760810910eda21
 location_game,"[""valor-lakefront"",""bdsp""]",*,game-data,c7268633a00dfa21e6250d2411a023f96960d337cdc51d0f3eeeef78cadd56a2,68526f03a8c093179baa75f949b7663f5ce5482d019949cdfad9216ccc34fca7,2026-11-26T07:52:04Z,11
 location_game,"[""valor-lakefront"",""dp""]",*,game-data,88ab97aed6a0d3db237228cab3139b9a16441bb0f308f7d7b36f0fce4ed68032,7c2576ea82c5811f36cd3a11b4d1a35fa6d3f4fadb53aaf444177988ea41182f,2026-11-26T06:49:44Z,7
 location_game,"[""valor-lakefront"",""pt""]",*,game-data,20add7b07796851eeb3bee8816a3f808cb1421769740feecacf675bfdf6826ea,647edb9665b9847889a34b769cad7ed8ff9acd2d78dd790c69c6266fb5a57389,2026-11-26T06:49:44Z,7
+location_game,"[""vaniville-town"",""xy""]",*,game-data,d0872b13609016e8b45fe4f83a6d143ef97220f8495fa0c6d646419f42739579,d27b21200b04411c90c9da017b1aa62d1c5fdf1cd7577e992cf0ae86c5d10897,2026-12-26T09:14:11Z,77
 location_game,"[""vast-poni-canyon"",""sm""]",*,game-data,8175e5d8f9e3f14815d8e9c8338379a4300d2c02fa475345f5a8d7faba71edf8,bc6acba6ebff27953521fd8526610ad8ac07ff30a0607f4bd29393007f619abd,2026-11-26T07:38:40Z,10
 location_game,"[""vast-poni-canyon"",""usum""]",*,game-data,260fe2dbc0ec932a1992894bb94620325ec6cac4669dccfe3d4f3d07ec80b57e,ddc1b8fd23a25abd2e8d1ea8b5264a72cf6a9822770610184a3dd69998d7a45f,2026-11-26T07:38:40Z,10
 location_game,"[""veilstone-cape"",""la""]",*,game-data,85187ab3aaf5c0f37d9650f3504aff279e99e7a9f70cc98ef11bb214ba13d5d3,c4397547d4a6941da623ad3a2c4b068c9f62c12600149dce69cc3e239bdd9da2,2026-12-11T19:50:11Z,48

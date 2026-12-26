@@ -27746,6 +27746,12 @@ location,kalae-bay,name,zh-Hans,usum,,卡拉蔚湾,1
 location,kalae-bay,name,zh-Hant,,,卡拉蔚灣,1
 location,kalae-bay,name,zh-Hant,sm,,卡拉蔚灣,1
 location,kalae-bay,name,zh-Hant,usum,,卡拉蔚灣,1
+location,kalos-hotels,name,de,,,Hotels von Kalos,0
+location,kalos-hotels,name,de,xy,,Hotels von Kalos,0
+location,kalos-hotels,name,en,,,Kalos Hotels,0
+location,kalos-hotels,name,en,xy,,Kalos Hotels,0
+location,kalos-hotels,name,fr,,,Hôtels de Kalos,0
+location,kalos-hotels,name,fr,xy,,Hôtels de Kalos,0
 location,kalos-route-10,name,de,,,Route 10 (Menhir-Weg),1
 location,kalos-route-10,name,de,xy,,Route 10 (Menhir-Weg),1
 location,kalos-route-10,name,en,,,Route 10 (Menhir Trail),1
@@ -32456,6 +32462,33 @@ location,poco-path,name,zh-Hans,,,小匙小径,1
 location,poco-path,name,zh-Hans,sv,,小匙小径,1
 location,poco-path,name,zh-Hant,,,小匙小徑,1
 location,poco-path,name,zh-Hant,sv,,小匙小徑,1
+location,poke-pelago,name,de,,,Pokémon-Resort,1
+location,poke-pelago,name,de,sm,,Pokémon-Resort,1
+location,poke-pelago,name,de,usum,,Pokémon-Resort,1
+location,poke-pelago,name,en,,,Poké Pelago,1
+location,poke-pelago,name,en,sm,,Poké Pelago,1
+location,poke-pelago,name,en,usum,,Poké Pelago,1
+location,poke-pelago,name,es,,,Poké Resort,1
+location,poke-pelago,name,es,sm,,Poké Resort,1
+location,poke-pelago,name,es,usum,,Poké Resort,1
+location,poke-pelago,name,fr,,,Poké Loisir,1
+location,poke-pelago,name,fr,sm,,Poké Loisir,1
+location,poke-pelago,name,fr,usum,,Poké Loisir,1
+location,poke-pelago,name,it,,,Poké Resort,1
+location,poke-pelago,name,it,sm,,Poké Resort,1
+location,poke-pelago,name,it,usum,,Poké Resort,1
+location,poke-pelago,name,ja,,,ポケリゾート,1
+location,poke-pelago,name,ja,sm,,ポケリゾート,1
+location,poke-pelago,name,ja,usum,,ポケリゾート,1
+location,poke-pelago,name,ko,,,포켓리조트,1
+location,poke-pelago,name,ko,sm,,포켓리조트,1
+location,poke-pelago,name,ko,usum,,포켓리조트,1
+location,poke-pelago,name,zh-Hans,,,宝可度假地,1
+location,poke-pelago,name,zh-Hans,sm,,宝可度假地,1
+location,poke-pelago,name,zh-Hans,usum,,宝可度假地,1
+location,poke-pelago,name,zh-Hant,,,度假勝地,1
+location,poke-pelago,name,zh-Hant,sm,,度假勝地,1
+location,poke-pelago,name,zh-Hant,usum,,度假勝地,1
 location,pokemon-league,name,de,,,Pokémon-Liga,1
 location,pokemon-league,name,de,sv,,Pokémon-Liga,1
 location,pokemon-league,name,de,svdisk,,Pokémon-Liga,1
@@ -33887,6 +33920,20 @@ location,sandy-cave,name,zh-Hans,,,海滩洞穴,1
 location,sandy-cave,name,zh-Hans,usum,,海滩洞穴,1
 location,sandy-cave,name,zh-Hant,,,海灘洞穴,1
 location,sandy-cave,name,zh-Hant,usum,,海灘洞穴,1
+location,santalune-city,name,de,,,Nouvaria City,1
+location,santalune-city,name,de,xy,,Nouvaria City,1
+location,santalune-city,name,en,,,Santalune City,1
+location,santalune-city,name,en,xy,,Santalune City,1
+location,santalune-city,name,es,,,Ciudad Novarte,1
+location,santalune-city,name,es,xy,,Ciudad Novarte,1
+location,santalune-city,name,fr,,,Neuvartault,1
+location,santalune-city,name,fr,xy,,Neuvartault,1
+location,santalune-city,name,it,,,Novartopoli,1
+location,santalune-city,name,it,xy,,Novartopoli,1
+location,santalune-city,name,ja,,,ハクダンシティ,1
+location,santalune-city,name,ja,xy,,ハクダンシティ,1
+location,santalune-city,name,ko,,,백단시티,1
+location,santalune-city,name,ko,xy,,백단시티,1
 location,santalune-forest,name,de,,,Nouvaria-Wald,1
 location,santalune-forest,name,de,xy,,Nouvaria-Wald,1
 location,santalune-forest,name,en,,,Santalune Forest,1
@@ -35481,6 +35528,20 @@ location,slumbering-weald,name,zh-Hans,,,微寐森林,1
 location,slumbering-weald,name,zh-Hans,sw,,微寐森林,1
 location,slumbering-weald,name,zh-Hant,,,微寐森林,1
 location,slumbering-weald,name,zh-Hant,sw,,微寐森林,1
+location,snowbelle-city,name,de,,,Fractalia City,1
+location,snowbelle-city,name,de,xy,,Fractalia City,1
+location,snowbelle-city,name,en,,,Snowbelle City,1
+location,snowbelle-city,name,en,xy,,Snowbelle City,1
+location,snowbelle-city,name,es,,,Ciudad Fractal,1
+location,snowbelle-city,name,es,xy,,Ciudad Fractal,1
+location,snowbelle-city,name,fr,,,Auffrac-les-Congères,1
+location,snowbelle-city,name,fr,xy,,Auffrac-les-Congères,1
+location,snowbelle-city,name,it,,,Fractalopoli,1
+location,snowbelle-city,name,it,xy,,Fractalopoli,1
+location,snowbelle-city,name,ja,,,エイセツシティ,1
+location,snowbelle-city,name,ja,xy,,エイセツシティ,1
+location,snowbelle-city,name,ko,,,이설시티,1
+location,snowbelle-city,name,ko,xy,,이설시티,1
 location,snowfall-hot-spring,name,de,,,Schneeblicktherme,1
 location,snowfall-hot-spring,name,de,la,,Schneeblicktherme,1
 location,snowfall-hot-spring,name,en,,,Snowfall Hot Spring,1
@@ -37683,6 +37744,20 @@ location,valor-lakefront,name,zh-Hans,,,立志湖畔,1
 location,valor-lakefront,name,zh-Hans,bdsp,,立志湖畔,1
 location,valor-lakefront,name,zh-Hant,,,立志湖畔,1
 location,valor-lakefront,name,zh-Hant,bdsp,,立志湖畔,1
+location,vaniville-town,name,de,,,Escissia,1
+location,vaniville-town,name,de,xy,,Escissia,1
+location,vaniville-town,name,en,,,Vaniville Town,1
+location,vaniville-town,name,en,xy,,Vaniville Town,1
+location,vaniville-town,name,es,,,Pueblo Boceto,1
+location,vaniville-town,name,es,xy,,Pueblo Boceto,1
+location,vaniville-town,name,fr,,,Bourg Croquis,1
+location,vaniville-town,name,fr,xy,,Bourg Croquis,1
+location,vaniville-town,name,it,,,Borgo Bozzetto,1
+location,vaniville-town,name,it,xy,,Borgo Bozzetto,1
+location,vaniville-town,name,ja,,,アサメタウン,1
+location,vaniville-town,name,ja,xy,,アサメタウン,1
+location,vaniville-town,name,ko,,,조아마을,1
+location,vaniville-town,name,ko,xy,,조아마을,1
 location,vast-poni-canyon,name,de,,,Canyon von Poni,1
 location,vast-poni-canyon,name,de,sm,,Canyon von Poni,1
 location,vast-poni-canyon,name,de,usum,,Canyon von Poni,1

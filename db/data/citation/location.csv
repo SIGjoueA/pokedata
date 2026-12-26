@@ -1708,3 +1708,8 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 825291,location,"[""roaming-kanto""]",*,1017,"{""location"":""roaming-kanto"",""region"":""kanto""}",1
 825292,location,"[""roaming-sinnoh""]",*,1017,"{""location"":""roaming-sinnoh"",""region"":""sinnoh""}",1
 825293,location,"[""roaming-unova""]",*,1017,"{""location"":""roaming-unova"",""region"":""unova""}",1
+828903,location,"[""kalos-hotels""]",*,1029,"{""location"":""kalos-hotels"",""region"":""kalos"",""synthetic"":true}",1
+828904,location,"[""poke-pelago""]",*,8713,"{""met"":[[""sm"",30016,""Poké Pelago"",""text_sm_30000""]],""pokeapi_id"":1052}",1
+828905,location,"[""santalune-city""]",*,1020,"{""met"":[[""xy"",18,""Santalune City"",""xy""]],""pokeapi_id"":596}",1
+828906,location,"[""snowbelle-city""]",*,1020,"{""met"":[[""xy"",94,""Snowbelle City"",""xy""]],""pokeapi_id"":649}",1
+828907,location,"[""vaniville-town""]",*,1020,"{""met"":[[""xy"",6,""Vaniville Town"",""xy""]],""pokeapi_id"":587}",1

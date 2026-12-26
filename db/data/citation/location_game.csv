@@ -1651,3 +1651,9 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 825309,location_game,"[""roaming-sinnoh"",""dp""]",*,1017,"{""game"":""dp"",""location"":""roaming-sinnoh""}",1
 825310,location_game,"[""roaming-sinnoh"",""pt""]",*,1017,"{""game"":""pt"",""location"":""roaming-sinnoh""}",1
 825311,location_game,"[""roaming-unova"",""bw""]",*,1017,"{""game"":""bw"",""location"":""roaming-unova""}",1
+828913,location_game,"[""kalos-hotels"",""xy""]",*,1029,"{""game"":""xy"",""location"":""kalos-hotels""}",1
+828914,location_game,"[""poke-pelago"",""sm""]",*,8713,"{""game"":""sm"",""location"":""poke-pelago""}",1
+828915,location_game,"[""poke-pelago"",""usum""]",*,8713,"{""game"":""usum"",""location"":""poke-pelago""}",1
+828916,location_game,"[""santalune-city"",""xy""]",*,1020,"{""game"":""xy"",""location"":""santalune-city""}",1
+828917,location_game,"[""snowbelle-city"",""xy""]",*,1020,"{""game"":""xy"",""location"":""snowbelle-city""}",1
+828918,location_game,"[""vaniville-town"",""xy""]",*,1020,"{""game"":""xy"",""location"":""vaniville-town""}",1
