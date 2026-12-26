@@ -1056,7 +1056,13 @@ class Phase6bLinks(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_link WHERE (kind='page' AND game_id IS NOT NULL AND NOT (source_id='serebii' AND game_id IN ('rb','y','gs','c','frlg','hgss') AND url LIKE 'https://www.serebii.net/pokearth/kanto/%/%.shtml')) OR kind NOT IN ('page','interactive')"), 0)
         missing = self.one(f"SELECT COUNT(DISTINCT lg.location_id) FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
                            f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", *self.GAMES)
-        self.assertLessEqual(missing, 6)   # the rest are open cases in discrepancy
+        # lot 9b : +5 lieux sans lien (vaniville-town, santalune-city, snowbelle-city, kalos-hotels, poke-pelago), 5 -> 10
+        self.assertLessEqual(missing, 10)   # the rest are open cases in discrepancy
+        self.assertEqual(sorted(r[0] for r in self.db.execute(
+            f"SELECT DISTINCT lg.location_id FROM location_game lg WHERE lg.game_id IN ({lot}) AND NOT EXISTS "
+            f"(SELECT 1 FROM location_link ll WHERE ll.location_id=lg.location_id)", self.GAMES)),
+            ["indigo-plateau", "kalos-hotels", "lavender-town", "nimbasa-city", "poke-pelago",
+             "roaming-unova", "santalune-city", "snowbelle-city", "thrifty-megamart--abandoned-site", "vaniville-town"])
         # Lumiose City: Serebii's Kalos page now redirects to the Z-A hub, so only the two wikis are published (open case recorded)
         self.assertEqual(self.one("SELECT group_concat(source_id) FROM (SELECT source_id FROM location_link WHERE location_id='lumiose-city' ORDER BY 1)"), "bulbapedia,pokepedia")
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='location_link' AND row_key='[\"location\",\"lumiose-city\",\"serebii\"]' AND rule='open'"), 1)
@@ -3819,7 +3825,7 @@ class Phase8wLocationsAndGifts(unittest.TestCase):
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=72"), [("2026.12.25.7", "1.12.0", 72)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=72").startswith("Lot 8w"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.26.3")
+        self.assertEqual(idx["data_version"], "2026.12.26.4")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 71605, 78905))
         eevee = json.loads((API / "pokemon" / "133" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "celadon-city" and e["method"] == "gift" and e["min_level"] == 25 for e in eevee["forms"]["133"]["red"]["encounters"]))
@@ -3917,7 +3923,7 @@ class Phase8xNpcTrades(unittest.TestCase):
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=73"), [("2026.12.25.8", "1.12.0", 73)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=73").startswith("Lot 8x"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.26.3")
+        self.assertEqual(idx["data_version"], "2026.12.26.4")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 71605, 78905))
         raichu = json.loads((API / "pokemon" / "26" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "quasartico-inc" and e["method"] == "npc-trade" and e["min_level"] == 64 for e in raichu["forms"]["26-alola"]["legends-za"]["encounters"]))
@@ -4011,7 +4017,7 @@ class Phase8yRoamersAndGiftEggs(unittest.TestCase):
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=74"), [("2026.12.25.9", "1.12.0", 74)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=74").startswith("Lot 8y"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.26.3")
+        self.assertEqual(idx["data_version"], "2026.12.26.4")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 71605, 78905))
         raikou = json.loads((API / "pokemon" / "243" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "roaming-johto" and e["method"] == "roaming" and e["min_level"] == 40 for e in raikou["forms"]["243"]["gold"]["encounters"]))
@@ -4078,7 +4084,7 @@ class Phase8zGen12Floors(unittest.TestCase):
         self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log WHERE id=75'), [('2026.12.26.1', '1.12.0', 75)])
         self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=75').startswith('Lot 8z'))
         idx = json.loads((API / 'index.json').read_text('utf-8'))
-        self.assertEqual(idx['data_version'], '2026.12.26.3')
+        self.assertEqual(idx['data_version'], '2026.12.26.4')
         self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (904, 71605, 78905))
         rb = json.loads((API / 'location' / 'rb.json').read_text('utf-8'))
         mm = next(x for x in rb['locations'] if x['id'] == 'mt-moon')
@@ -4153,10 +4159,10 @@ class Phase9aGen34Floors(unittest.TestCase):
 
     def test_version_and_api_gen34(self):
         self.assertEqual(self.one('SELECT COUNT(*) FROM translation'), 78905)
-        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2026.12.26.3', '1.12.0', 77)])
+        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2026.12.26.4', '1.12.0', 78)])
         self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=76').startswith('Lot 9a'))
         idx = json.loads((API / 'index.json').read_text('utf-8'))
-        self.assertEqual(idx['data_version'], '2026.12.26.3')
+        self.assertEqual(idx['data_version'], '2026.12.26.4')
         self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (904, 71605, 78905))
         # Exemple API Gen 3 (e.json -> shoal-cave)
         em = json.loads((API / 'location' / 'e.json').read_text('utf-8'))
@@ -4320,11 +4326,11 @@ class Phase9bEncountersFixes(unittest.TestCase):
                 SELECT 1 FROM translation t WHERE t.entity_type='location' AND t.entity_id=l.id
                   AND t.field='name' AND t.language_id=? AND t.game_id IS NULL)""", lang)
             self.assertEqual(missing, [], lang)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.26.3", "1.12.0", 77)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2026.12.26.4", "1.12.0", 78)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=77").startswith("Lot 9b"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.26.3")
+        self.assertEqual(idx["data_version"], "2026.12.26.4")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 71605, 78905))
         dl = json.loads((API / "download.json").read_text("utf-8"))
-        self.assertEqual(dl["data_version"], "2026.12.26.3")
-        self.assertTrue(dl["url"].endswith("/data-2026.12.26.3/pokedata-2026.12.26.3.sqlite.gz"))
+        self.assertEqual(dl["data_version"], "2026.12.26.4")
+        self.assertTrue(dl["url"].endswith("/data-2026.12.26.4/pokedata-2026.12.26.4.sqlite.gz"))
