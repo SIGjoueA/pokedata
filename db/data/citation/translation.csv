@@ -150554,3 +150554,114 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 829042,translation,"[""location"",""vaniville-town"",""name"",""ko"",""xy"",null]",text,1020,"""조아마을""",1
 829043,translation,"[""location"",""vaniville-town"",""name"",""ko"",null,null]",text,1017,"""조아마을""",1
 829044,translation,"[""location"",""vaniville-town"",""name"",""ko"",null,null]",text,1020,"""조아마을""",1
+829546,translation,"[""location_area"",""celestial-tower-2f"",""name"",""de"",null,null]",text,8673,Turm des Himmels (1.OG),1
+829547,translation,"[""location_area"",""celestial-tower-2f"",""name"",""en"",null,null]",text,8673,Celestial Tower (2F),1
+829548,translation,"[""location_area"",""celestial-tower-2f"",""name"",""fr"",null,null]",text,8673,Tour des Cieux (1er ét.),1
+829549,translation,"[""location_area"",""celestial-tower-3f"",""name"",""de"",null,null]",text,8673,Turm des Himmels (2.OG),1
+829550,translation,"[""location_area"",""celestial-tower-3f"",""name"",""en"",null,null]",text,8673,Celestial Tower (3F),1
+829551,translation,"[""location_area"",""celestial-tower-3f"",""name"",""fr"",null,null]",text,8673,Tour des Cieux (2e ét.),1
+829552,translation,"[""location_area"",""celestial-tower-4f"",""name"",""de"",null,null]",text,8673,Turm des Himmels (3.OG),1
+829553,translation,"[""location_area"",""celestial-tower-4f"",""name"",""en"",null,null]",text,8673,Celestial Tower (4F),1
+829554,translation,"[""location_area"",""celestial-tower-4f"",""name"",""fr"",null,null]",text,8673,Tour des Cieux (3e ét.),1
+829555,translation,"[""location_area"",""celestial-tower-5f"",""name"",""de"",null,null]",text,8673,Turm des Himmels (4.OG),1
+829556,translation,"[""location_area"",""celestial-tower-5f"",""name"",""en"",null,null]",text,8673,Celestial Tower (5F),1
+829557,translation,"[""location_area"",""celestial-tower-5f"",""name"",""fr"",null,null]",text,8673,Tour des Cieux (4e ét.),1
+829558,translation,"[""location_area"",""challengers-cave-1f"",""name"",""de"",null,null]",text,8673,Höhle der Schulung (EG),1
+829559,translation,"[""location_area"",""challengers-cave-1f"",""name"",""en"",null,null]",text,8673,Challengers Cave (1F),1
+829560,translation,"[""location_area"",""challengers-cave-1f"",""name"",""fr"",null,null]",text,8673,Antre d'Entraînement (RdC),1
+829561,translation,"[""location_area"",""challengers-cave-b1f"",""name"",""de"",null,null]",text,8673,Höhle der Schulung (1.UG),1
+829562,translation,"[""location_area"",""challengers-cave-b1f"",""name"",""en"",null,null]",text,8673,Challengers Cave (B1F),1
+829563,translation,"[""location_area"",""challengers-cave-b1f"",""name"",""fr"",null,null]",text,8673,Antre d'Entraînement (1er s-sol),1
+829564,translation,"[""location_area"",""challengers-cave-b2f"",""name"",""de"",null,null]",text,8673,Höhle der Schulung (2.UG),1
+829565,translation,"[""location_area"",""challengers-cave-b2f"",""name"",""en"",null,null]",text,8673,Challengers Cave (B2F),1
+829566,translation,"[""location_area"",""challengers-cave-b2f"",""name"",""fr"",null,null]",text,8673,Antre d'Entraînement (2e s-sol),1
+829567,translation,"[""location_area"",""chargestone-cave-1f"",""name"",""de"",null,null]",text,8673,Elektrolithhöhle (EG),1
+829568,translation,"[""location_area"",""chargestone-cave-1f"",""name"",""en"",null,null]",text,8673,Chargestone Cave (1F),1
+829569,translation,"[""location_area"",""chargestone-cave-1f"",""name"",""fr"",null,null]",text,8673,Grotte Électrolithe (RdC),1
+829570,translation,"[""location_area"",""chargestone-cave-b1f"",""name"",""de"",null,null]",text,8673,Elektrolithhöhle (1.UG),1
+829571,translation,"[""location_area"",""chargestone-cave-b1f"",""name"",""en"",null,null]",text,8673,Chargestone Cave (B1F),1
+829572,translation,"[""location_area"",""chargestone-cave-b1f"",""name"",""fr"",null,null]",text,8673,Grotte Électrolithe (1er s-sol),1
+829573,translation,"[""location_area"",""chargestone-cave-b2f"",""name"",""de"",null,null]",text,8673,Elektrolithhöhle (2.UG),1
+829574,translation,"[""location_area"",""chargestone-cave-b2f"",""name"",""en"",null,null]",text,8673,Chargestone Cave (B2F),1
+829575,translation,"[""location_area"",""chargestone-cave-b2f"",""name"",""fr"",null,null]",text,8673,Grotte Électrolithe (2e s-sol),1
+829576,translation,"[""location_area"",""dragonspiral-tower-1f"",""name"",""de"",null,null]",text,8673,Drachenstiege (EG),1
+829577,translation,"[""location_area"",""dragonspiral-tower-1f"",""name"",""en"",null,null]",text,8673,Dragonspiral Tower (1F),1
+829578,translation,"[""location_area"",""dragonspiral-tower-1f"",""name"",""fr"",null,null]",text,8673,Tour Dragospire (RdC),1
+829579,translation,"[""location_area"",""dragonspiral-tower-2f"",""name"",""de"",null,null]",text,8673,Drachenstiege (1.OG),1
+829580,translation,"[""location_area"",""dragonspiral-tower-2f"",""name"",""en"",null,null]",text,8673,Dragonspiral Tower (2F),1
+829581,translation,"[""location_area"",""dragonspiral-tower-2f"",""name"",""fr"",null,null]",text,8673,Tour Dragospire (1er ét.),1
+829582,translation,"[""location_area"",""dragonspiral-tower-entrance"",""name"",""de"",null,null]",text,8673,Drachenstiege (Eingang),1
+829583,translation,"[""location_area"",""dragonspiral-tower-entrance"",""name"",""en"",null,null]",text,8673,Dragonspiral Tower (entrance),1
+829584,translation,"[""location_area"",""dragonspiral-tower-entrance"",""name"",""fr"",null,null]",text,8673,Tour Dragospire (entrée),1
+829585,translation,"[""location_area"",""dragonspiral-tower-outside"",""name"",""de"",null,null]",text,8673,Drachenstiege (außen),1
+829586,translation,"[""location_area"",""dragonspiral-tower-outside"",""name"",""en"",null,null]",text,8673,Dragonspiral Tower (outside),1
+829587,translation,"[""location_area"",""dragonspiral-tower-outside"",""name"",""fr"",null,null]",text,8673,Tour Dragospire (extérieur),1
+829588,translation,"[""location_area"",""dreamyard-b1f"",""name"",""de"",null,null]",text,8673,Traumbrache (1.UG),1
+829589,translation,"[""location_area"",""dreamyard-b1f"",""name"",""en"",null,null]",text,8673,Dreamyard (B1F),1
+829590,translation,"[""location_area"",""dreamyard-b1f"",""name"",""fr"",null,null]",text,8673,Vestiges du Rêve (sous-sol),1
+829591,translation,"[""location_area"",""giant-chasm-forest"",""name"",""de"",null,null]",text,8673,Riesengrotte (Wald),1
+829592,translation,"[""location_area"",""giant-chasm-forest"",""name"",""en"",null,null]",text,8673,Giant Chasm (forest),1
+829593,translation,"[""location_area"",""giant-chasm-forest"",""name"",""fr"",null,null]",text,8673,Grotte Cyclopéenne (forêt),1
+829594,translation,"[""location_area"",""giant-chasm-forest-cave"",""name"",""de"",null,null]",text,8673,Riesengrotte (Höhle im Wald),1
+829595,translation,"[""location_area"",""giant-chasm-forest-cave"",""name"",""en"",null,null]",text,8673,Giant Chasm (forest cave),1
+829596,translation,"[""location_area"",""giant-chasm-forest-cave"",""name"",""fr"",null,null]",text,8673,Grotte Cyclopéenne (caverne-forêt),1
+829597,translation,"[""location_area"",""giant-chasm-outside"",""name"",""de"",null,null]",text,8673,Riesengrotte (außen),1
+829598,translation,"[""location_area"",""giant-chasm-outside"",""name"",""en"",null,null]",text,8673,Giant Chasm (outside),1
+829599,translation,"[""location_area"",""giant-chasm-outside"",""name"",""fr"",null,null]",text,8673,Grotte Cyclopéenne (extérieur),1
+829600,translation,"[""location_area"",""relic-castle-a"",""name"",""de"",null,null]",text,8673,Relikt-Schloss (A),1
+829601,translation,"[""location_area"",""relic-castle-a"",""name"",""en"",null,null]",text,8673,Relic Castle (A),1
+829602,translation,"[""location_area"",""relic-castle-a"",""name"",""fr"",null,null]",text,8673,Château Enfoui (A),1
+829603,translation,"[""location_area"",""relic-castle-b"",""name"",""de"",null,null]",text,8673,Relikt-Schloss (B),1
+829604,translation,"[""location_area"",""relic-castle-b"",""name"",""en"",null,null]",text,8673,Relic Castle (B),1
+829605,translation,"[""location_area"",""relic-castle-b"",""name"",""fr"",null,null]",text,8673,Château Enfoui (B),1
+829606,translation,"[""location_area"",""relic-castle-c"",""name"",""de"",null,null]",text,8673,Relikt-Schloss (C),1
+829607,translation,"[""location_area"",""relic-castle-c"",""name"",""en"",null,null]",text,8673,Relic Castle (C),1
+829608,translation,"[""location_area"",""relic-castle-c"",""name"",""fr"",null,null]",text,8673,Château Enfoui (C),1
+829609,translation,"[""location_area"",""relic-castle-d"",""name"",""de"",null,null]",text,8673,Relikt-Schloss (D),1
+829610,translation,"[""location_area"",""relic-castle-d"",""name"",""en"",null,null]",text,8673,Relic Castle (D),1
+829611,translation,"[""location_area"",""relic-castle-d"",""name"",""fr"",null,null]",text,8673,Château Enfoui (D),1
+829612,translation,"[""location_area"",""relic-passage-castelia-sewers-entrance"",""name"",""de"",null,null]",text,8673,Alter Fluchtweg (Stratos-Kanalisation Eingang),1
+829613,translation,"[""location_area"",""relic-passage-castelia-sewers-entrance"",""name"",""en"",null,null]",text,8673,Relic Tunnel (Castelia Sewers entrance),1
+829614,translation,"[""location_area"",""relic-passage-castelia-sewers-entrance"",""name"",""fr"",null,null]",text,8673,Chemin Enfoui (entrée des égouts de Volucité),1
+829615,translation,"[""location_area"",""relic-passage-pwt-entrance"",""name"",""de"",null,null]",text,8673,Alter Fluchtweg (PWT Eingang),1
+829616,translation,"[""location_area"",""relic-passage-pwt-entrance"",""name"",""en"",null,null]",text,8673,Relic Tunnel (PWT entrance),1
+829617,translation,"[""location_area"",""relic-passage-pwt-entrance"",""name"",""fr"",null,null]",text,8673,Chemin Enfoui (entrée PWT),1
+829618,translation,"[""location_area"",""relic-passage-relic-castle-entrance"",""name"",""de"",null,null]",text,8673,Alter Fluchtweg (Alter Palast Eingang),1
+829619,translation,"[""location_area"",""relic-passage-relic-castle-entrance"",""name"",""en"",null,null]",text,8673,Relic Tunnel (Relic Castle entrance),1
+829620,translation,"[""location_area"",""relic-passage-relic-castle-entrance"",""name"",""fr"",null,null]",text,8673,Chemin Enfoui (entrée du Château Enfoui),1
+829621,translation,"[""location_area"",""scorched-slab-b1f"",""name"",""de"",null,null]",text,8673,Sonnengrotte (1.UG),1
+829622,translation,"[""location_area"",""scorched-slab-b1f"",""name"",""en"",null,null]",text,8673,Scorched Slab (B1F),1
+829623,translation,"[""location_area"",""scorched-slab-b1f"",""name"",""fr"",null,null]",text,8673,Grotte Zénith (-1),1
+829624,translation,"[""location_area"",""scorched-slab-b2f"",""name"",""de"",null,null]",text,8673,Sonnengrotte (2.UG),1
+829625,translation,"[""location_area"",""scorched-slab-b2f"",""name"",""en"",null,null]",text,8673,Scorched Slab (B2F),1
+829626,translation,"[""location_area"",""scorched-slab-b2f"",""name"",""fr"",null,null]",text,8673,Grotte Zénith (-2),1
+829627,translation,"[""location_area"",""scorched-slab-b3f"",""name"",""de"",null,null]",text,8673,Sonnengrotte (3.UG),1
+829628,translation,"[""location_area"",""scorched-slab-b3f"",""name"",""en"",null,null]",text,8673,Scorched Slab (B3F),1
+829629,translation,"[""location_area"",""scorched-slab-b3f"",""name"",""fr"",null,null]",text,8673,Grotte Zénith (-3),1
+829630,translation,"[""location_area"",""seaside-cave-1f"",""name"",""de"",null,null]",text,8673,Strandgrotte (EG),1
+829631,translation,"[""location_area"",""seaside-cave-1f"",""name"",""en"",null,null]",text,8673,Seaside Cave (1F),1
+829632,translation,"[""location_area"",""seaside-cave-1f"",""name"",""fr"",null,null]",text,8673,Grotte Littorale (RdC),1
+829633,translation,"[""location_area"",""seaside-cave-b1f"",""name"",""de"",null,null]",text,8673,Strandgrotte (1.UG),1
+829634,translation,"[""location_area"",""seaside-cave-b1f"",""name"",""en"",null,null]",text,8673,Seaside Cave (B1F),1
+829635,translation,"[""location_area"",""seaside-cave-b1f"",""name"",""fr"",null,null]",text,8673,Grotte Littorale (sous-sol),1
+829636,translation,"[""location_area"",""strange-house-1f"",""name"",""de"",null,null]",text,8673,Seltsames Haus (EG),1
+829637,translation,"[""location_area"",""strange-house-1f"",""name"",""en"",null,null]",text,8673,Strange House (1F),1
+829638,translation,"[""location_area"",""strange-house-1f"",""name"",""fr"",null,null]",text,8673,Manoir de l'Étrange (RdC),1
+829639,translation,"[""location_area"",""strange-house-b1f"",""name"",""de"",null,null]",text,8673,Seltsames Haus (1.UG),1
+829640,translation,"[""location_area"",""strange-house-b1f"",""name"",""en"",null,null]",text,8673,Strange House (B1F),1
+829641,translation,"[""location_area"",""strange-house-b1f"",""name"",""fr"",null,null]",text,8673,Manoir de l'Étrange (sous-sol),1
+829642,translation,"[""location_area"",""terminus-cave-1f"",""name"",""de"",null,null]",text,8673,Omega-Höhle (EG),1
+829643,translation,"[""location_area"",""terminus-cave-1f"",""name"",""en"",null,null]",text,8673,Terminus Cave (1F),1
+829644,translation,"[""location_area"",""terminus-cave-1f"",""name"",""fr"",null,null]",text,8673,Grotte Coda (RdC),1
+829645,translation,"[""location_area"",""terminus-cave-b1f-left"",""name"",""de"",null,null]",text,8673,Omega-Höhle (1.UG links),1
+829646,translation,"[""location_area"",""terminus-cave-b1f-left"",""name"",""en"",null,null]",text,8673,Terminus Cave (B1F left),1
+829647,translation,"[""location_area"",""terminus-cave-b1f-left"",""name"",""fr"",null,null]",text,8673,Grotte Coda (1er s-sol gauche),1
+829648,translation,"[""location_area"",""terminus-cave-b1f-right"",""name"",""de"",null,null]",text,8673,Omega-Höhle (1.UG rechts),1
+829649,translation,"[""location_area"",""terminus-cave-b1f-right"",""name"",""en"",null,null]",text,8673,Terminus Cave (B1F right),1
+829650,translation,"[""location_area"",""terminus-cave-b1f-right"",""name"",""fr"",null,null]",text,8673,Grotte Coda (1er s-sol droite),1
+829651,translation,"[""location_area"",""terminus-cave-b2f"",""name"",""de"",null,null]",text,8673,Omega-Höhle (2.UG),1
+829652,translation,"[""location_area"",""terminus-cave-b2f"",""name"",""en"",null,null]",text,8673,Terminus Cave (B2F),1
+829653,translation,"[""location_area"",""terminus-cave-b2f"",""name"",""fr"",null,null]",text,8673,Grotte Coda (2e s-sol),1
+829654,translation,"[""location_area"",""terminus-cave-zygardes-chamber"",""name"",""de"",null,null]",text,8673,Omega-Höhle (Zygarde's Raum),1
+829655,translation,"[""location_area"",""terminus-cave-zygardes-chamber"",""name"",""en"",null,null]",text,8673,Terminus Cave (Zygarde's Chamber),1
+829656,translation,"[""location_area"",""terminus-cave-zygardes-chamber"",""name"",""fr"",null,null]",text,8673,Grotte Coda (chambre de Zygarde),1

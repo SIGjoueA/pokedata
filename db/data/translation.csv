@@ -39157,6 +39157,18 @@ location_area,cave-of-origin-b3f,name,fr,,,Grotte Origine (3e s-sol),0
 location_area,cave-of-origin-entrance,name,de,,,Urzeithöhle (Eingang),0
 location_area,cave-of-origin-entrance,name,en,,,Cave of Origin (entrance),0
 location_area,cave-of-origin-entrance,name,fr,,,Grotte Origine (entrée),0
+location_area,celestial-tower-2f,name,de,,,Turm des Himmels (1.OG),0
+location_area,celestial-tower-2f,name,en,,,Celestial Tower (2F),0
+location_area,celestial-tower-2f,name,fr,,,Tour des Cieux (1er ét.),0
+location_area,celestial-tower-3f,name,de,,,Turm des Himmels (2.OG),0
+location_area,celestial-tower-3f,name,en,,,Celestial Tower (3F),0
+location_area,celestial-tower-3f,name,fr,,,Tour des Cieux (2e ét.),0
+location_area,celestial-tower-4f,name,de,,,Turm des Himmels (3.OG),0
+location_area,celestial-tower-4f,name,en,,,Celestial Tower (4F),0
+location_area,celestial-tower-4f,name,fr,,,Tour des Cieux (3e ét.),0
+location_area,celestial-tower-5f,name,de,,,Turm des Himmels (4.OG),0
+location_area,celestial-tower-5f,name,en,,,Celestial Tower (5F),0
+location_area,celestial-tower-5f,name,fr,,,Tour des Cieux (4e ét.),0
 location_area,cerulean-cave-1f,name,de,,,Azuria-Höhle (EG),0
 location_area,cerulean-cave-1f,name,en,,,Cerulean Cave (1F),0
 location_area,cerulean-cave-1f,name,fr,,,Caverne Azurée (RdC),0
@@ -39166,6 +39178,48 @@ location_area,cerulean-cave-2f,name,fr,,,Caverne Azurée (étage),0
 location_area,cerulean-cave-b1f,name,de,,,Azuria-Höhle (1.UG),0
 location_area,cerulean-cave-b1f,name,en,,,Cerulean Cave (B1F),0
 location_area,cerulean-cave-b1f,name,fr,,,Caverne Azurée (sous-sol),0
+location_area,challengers-cave-1f,name,de,,,Höhle der Schulung (EG),0
+location_area,challengers-cave-1f,name,en,,,Challengers Cave (1F),0
+location_area,challengers-cave-1f,name,fr,,,Antre d'Entraînement (RdC),0
+location_area,challengers-cave-b1f,name,de,,,Höhle der Schulung (1.UG),0
+location_area,challengers-cave-b1f,name,en,,,Challengers Cave (B1F),0
+location_area,challengers-cave-b1f,name,fr,,,Antre d'Entraînement (1er s-sol),0
+location_area,challengers-cave-b2f,name,de,,,Höhle der Schulung (2.UG),0
+location_area,challengers-cave-b2f,name,en,,,Challengers Cave (B2F),0
+location_area,challengers-cave-b2f,name,fr,,,Antre d'Entraînement (2e s-sol),0
+location_area,chargestone-cave-1f,name,de,,,Elektrolithhöhle (EG),0
+location_area,chargestone-cave-1f,name,en,,,Chargestone Cave (1F),0
+location_area,chargestone-cave-1f,name,fr,,,Grotte Électrolithe (RdC),0
+location_area,chargestone-cave-b1f,name,de,,,Elektrolithhöhle (1.UG),0
+location_area,chargestone-cave-b1f,name,en,,,Chargestone Cave (B1F),0
+location_area,chargestone-cave-b1f,name,fr,,,Grotte Électrolithe (1er s-sol),0
+location_area,chargestone-cave-b2f,name,de,,,Elektrolithhöhle (2.UG),0
+location_area,chargestone-cave-b2f,name,en,,,Chargestone Cave (B2F),0
+location_area,chargestone-cave-b2f,name,fr,,,Grotte Électrolithe (2e s-sol),0
+location_area,dragonspiral-tower-1f,name,de,,,Drachenstiege (EG),0
+location_area,dragonspiral-tower-1f,name,en,,,Dragonspiral Tower (1F),0
+location_area,dragonspiral-tower-1f,name,fr,,,Tour Dragospire (RdC),0
+location_area,dragonspiral-tower-2f,name,de,,,Drachenstiege (1.OG),0
+location_area,dragonspiral-tower-2f,name,en,,,Dragonspiral Tower (2F),0
+location_area,dragonspiral-tower-2f,name,fr,,,Tour Dragospire (1er ét.),0
+location_area,dragonspiral-tower-entrance,name,de,,,Drachenstiege (Eingang),0
+location_area,dragonspiral-tower-entrance,name,en,,,Dragonspiral Tower (entrance),0
+location_area,dragonspiral-tower-entrance,name,fr,,,Tour Dragospire (entrée),0
+location_area,dragonspiral-tower-outside,name,de,,,Drachenstiege (außen),0
+location_area,dragonspiral-tower-outside,name,en,,,Dragonspiral Tower (outside),0
+location_area,dragonspiral-tower-outside,name,fr,,,Tour Dragospire (extérieur),0
+location_area,dreamyard-b1f,name,de,,,Traumbrache (1.UG),0
+location_area,dreamyard-b1f,name,en,,,Dreamyard (B1F),0
+location_area,dreamyard-b1f,name,fr,,,Vestiges du Rêve (sous-sol),0
+location_area,giant-chasm-forest,name,de,,,Riesengrotte (Wald),0
+location_area,giant-chasm-forest,name,en,,,Giant Chasm (forest),0
+location_area,giant-chasm-forest,name,fr,,,Grotte Cyclopéenne (forêt),0
+location_area,giant-chasm-forest-cave,name,de,,,Riesengrotte (Höhle im Wald),0
+location_area,giant-chasm-forest-cave,name,en,,,Giant Chasm (forest cave),0
+location_area,giant-chasm-forest-cave,name,fr,,,Grotte Cyclopéenne (caverne-forêt),0
+location_area,giant-chasm-outside,name,de,,,Riesengrotte (außen),0
+location_area,giant-chasm-outside,name,en,,,Giant Chasm (outside),0
+location_area,giant-chasm-outside,name,fr,,,Grotte Cyclopéenne (extérieur),0
 location_area,granite-cave-1f,name,de,,,Granithöhle (EG),0
 location_area,granite-cave-1f,name,en,,,Granite Cave (1F),0
 location_area,granite-cave-1f,name,fr,,,Grotte Granite (RdC),0
@@ -39457,12 +39511,42 @@ location_area,pokemon-tower-6f,name,fr,,,Tour Pokémon (5e ét.),0
 location_area,pokemon-tower-7f,name,de,,,Pokémon-Turm (6.OG),0
 location_area,pokemon-tower-7f,name,en,,,Pokemon Tower (7F),0
 location_area,pokemon-tower-7f,name,fr,,,Tour Pokémon (6e ét.),0
+location_area,relic-castle-a,name,de,,,Relikt-Schloss (A),0
+location_area,relic-castle-a,name,en,,,Relic Castle (A),0
+location_area,relic-castle-a,name,fr,,,Château Enfoui (A),0
+location_area,relic-castle-b,name,de,,,Relikt-Schloss (B),0
+location_area,relic-castle-b,name,en,,,Relic Castle (B),0
+location_area,relic-castle-b,name,fr,,,Château Enfoui (B),0
+location_area,relic-castle-c,name,de,,,Relikt-Schloss (C),0
+location_area,relic-castle-c,name,en,,,Relic Castle (C),0
+location_area,relic-castle-c,name,fr,,,Château Enfoui (C),0
+location_area,relic-castle-d,name,de,,,Relikt-Schloss (D),0
+location_area,relic-castle-d,name,en,,,Relic Castle (D),0
+location_area,relic-castle-d,name,fr,,,Château Enfoui (D),0
+location_area,relic-passage-castelia-sewers-entrance,name,de,,,Alter Fluchtweg (Stratos-Kanalisation Eingang),0
+location_area,relic-passage-castelia-sewers-entrance,name,en,,,Relic Tunnel (Castelia Sewers entrance),0
+location_area,relic-passage-castelia-sewers-entrance,name,fr,,,Chemin Enfoui (entrée des égouts de Volucité),0
+location_area,relic-passage-pwt-entrance,name,de,,,Alter Fluchtweg (PWT Eingang),0
+location_area,relic-passage-pwt-entrance,name,en,,,Relic Tunnel (PWT entrance),0
+location_area,relic-passage-pwt-entrance,name,fr,,,Chemin Enfoui (entrée PWT),0
+location_area,relic-passage-relic-castle-entrance,name,de,,,Alter Fluchtweg (Alter Palast Eingang),0
+location_area,relic-passage-relic-castle-entrance,name,en,,,Relic Tunnel (Relic Castle entrance),0
+location_area,relic-passage-relic-castle-entrance,name,fr,,,Chemin Enfoui (entrée du Château Enfoui),0
 location_area,rock-tunnel-1f,name,de,,,Felstunnel (EG),0
 location_area,rock-tunnel-1f,name,en,,,Rock Tunnel (1F),0
 location_area,rock-tunnel-1f,name,fr,,,Grotte (RdC),0
 location_area,rock-tunnel-b1f,name,de,,,Felstunnel (1.UG),0
 location_area,rock-tunnel-b1f,name,en,,,Rock Tunnel (B1F),0
 location_area,rock-tunnel-b1f,name,fr,,,Grotte (1er s-sol),0
+location_area,scorched-slab-b1f,name,de,,,Sonnengrotte (1.UG),0
+location_area,scorched-slab-b1f,name,en,,,Scorched Slab (B1F),0
+location_area,scorched-slab-b1f,name,fr,,,Grotte Zénith (-1),0
+location_area,scorched-slab-b2f,name,de,,,Sonnengrotte (2.UG),0
+location_area,scorched-slab-b2f,name,en,,,Scorched Slab (B2F),0
+location_area,scorched-slab-b2f,name,fr,,,Grotte Zénith (-2),0
+location_area,scorched-slab-b3f,name,de,,,Sonnengrotte (3.UG),0
+location_area,scorched-slab-b3f,name,en,,,Scorched Slab (B3F),0
+location_area,scorched-slab-b3f,name,fr,,,Grotte Zénith (-3),0
 location_area,seafoam-islands-1f,name,de,,,Seeschauminseln (EG),0
 location_area,seafoam-islands-1f,name,en,,,Seafoam Islands (1F),0
 location_area,seafoam-islands-1f,name,fr,,,Iles Ecume (RdC),0
@@ -39478,6 +39562,12 @@ location_area,seafoam-islands-b3f,name,fr,,,Iles Ecume (3e s-sol),0
 location_area,seafoam-islands-b4f,name,de,,,Seeschauminseln (4.UG),0
 location_area,seafoam-islands-b4f,name,en,,,Seafoam Islands (B4F),0
 location_area,seafoam-islands-b4f,name,fr,,,Iles Ecume (4e s-sol),0
+location_area,seaside-cave-1f,name,de,,,Strandgrotte (EG),0
+location_area,seaside-cave-1f,name,en,,,Seaside Cave (1F),0
+location_area,seaside-cave-1f,name,fr,,,Grotte Littorale (RdC),0
+location_area,seaside-cave-b1f,name,de,,,Strandgrotte (1.UG),0
+location_area,seaside-cave-b1f,name,en,,,Seaside Cave (B1F),0
+location_area,seaside-cave-b1f,name,fr,,,Grotte Littorale (sous-sol),0
 location_area,shoal-cave-b1f,name,de,,,Brandungshöhle (1.UG),0
 location_area,shoal-cave-b1f,name,en,,,Shoal Cave (B1F),0
 location_area,shoal-cave-b1f,name,fr,,,Grotte Tréfonds (sous-sol),0
@@ -39604,6 +39694,27 @@ location_area,sprout-tower-2f,name,fr,,,Tour CHETIFLOR (1er ét.),0
 location_area,sprout-tower-3f,name,de,,,Knofensa-Turm (2.OG),0
 location_area,sprout-tower-3f,name,en,,,Sprout Tower (3F),0
 location_area,sprout-tower-3f,name,fr,,,Tour CHETIFLOR (2e ét.),0
+location_area,strange-house-1f,name,de,,,Seltsames Haus (EG),0
+location_area,strange-house-1f,name,en,,,Strange House (1F),0
+location_area,strange-house-1f,name,fr,,,Manoir de l'Étrange (RdC),0
+location_area,strange-house-b1f,name,de,,,Seltsames Haus (1.UG),0
+location_area,strange-house-b1f,name,en,,,Strange House (B1F),0
+location_area,strange-house-b1f,name,fr,,,Manoir de l'Étrange (sous-sol),0
+location_area,terminus-cave-1f,name,de,,,Omega-Höhle (EG),0
+location_area,terminus-cave-1f,name,en,,,Terminus Cave (1F),0
+location_area,terminus-cave-1f,name,fr,,,Grotte Coda (RdC),0
+location_area,terminus-cave-b1f-left,name,de,,,Omega-Höhle (1.UG links),0
+location_area,terminus-cave-b1f-left,name,en,,,Terminus Cave (B1F left),0
+location_area,terminus-cave-b1f-left,name,fr,,,Grotte Coda (1er s-sol gauche),0
+location_area,terminus-cave-b1f-right,name,de,,,Omega-Höhle (1.UG rechts),0
+location_area,terminus-cave-b1f-right,name,en,,,Terminus Cave (B1F right),0
+location_area,terminus-cave-b1f-right,name,fr,,,Grotte Coda (1er s-sol droite),0
+location_area,terminus-cave-b2f,name,de,,,Omega-Höhle (2.UG),0
+location_area,terminus-cave-b2f,name,en,,,Terminus Cave (B2F),0
+location_area,terminus-cave-b2f,name,fr,,,Grotte Coda (2e s-sol),0
+location_area,terminus-cave-zygardes-chamber,name,de,,,Omega-Höhle (Zygarde's Raum),0
+location_area,terminus-cave-zygardes-chamber,name,en,,,Terminus Cave (Zygarde's Chamber),0
+location_area,terminus-cave-zygardes-chamber,name,fr,,,Grotte Coda (chambre de Zygarde),0
 location_area,union-cave-1f,name,de,,,Einheitstunnel (EG),0
 location_area,union-cave-1f,name,en,,,Union Cave (1F),0
 location_area,union-cave-1f,name,fr,,,Caves Jumelles (RdC),0
