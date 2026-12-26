@@ -1353,3 +1353,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 79,encounter,*,*,verify,,232,
 79,location_area,*,*,verify,,37,
 79,translation,*,*,verify,,111,
+80,encounter,*,*,verify,,314,
+80,location_area,*,*,verify,,12,
+80,translation,*,*,verify,,36,

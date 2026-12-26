@@ -150665,3 +150665,39 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 829654,translation,"[""location_area"",""terminus-cave-zygardes-chamber"",""name"",""de"",null,null]",text,8673,Omega-Höhle (Zygarde's Raum),1
 829655,translation,"[""location_area"",""terminus-cave-zygardes-chamber"",""name"",""en"",null,null]",text,8673,Terminus Cave (Zygarde's Chamber),1
 829656,translation,"[""location_area"",""terminus-cave-zygardes-chamber"",""name"",""fr"",null,null]",text,8673,Grotte Coda (chambre de Zygarde),1
+830107,translation,"[""location_area"",""lush-jungle-east-cave"",""name"",""de"",null,null]",text,8672,Schattendschungel (Osthöhle),1
+830108,translation,"[""location_area"",""lush-jungle-east-cave"",""name"",""en"",null,null]",text,8672,Lush Jungle (east cave),1
+830109,translation,"[""location_area"",""lush-jungle-east-cave"",""name"",""fr"",null,null]",text,8672,Jungle Sombrefeuille (grotte est),1
+830110,translation,"[""location_area"",""lush-jungle-north"",""name"",""de"",null,null]",text,8672,Schattendschungel (Norden),1
+830111,translation,"[""location_area"",""lush-jungle-north"",""name"",""en"",null,null]",text,8672,Lush Jungle (north),1
+830112,translation,"[""location_area"",""lush-jungle-north"",""name"",""fr"",null,null]",text,8672,Jungle Sombrefeuille (nord),1
+830113,translation,"[""location_area"",""lush-jungle-south"",""name"",""de"",null,null]",text,8672,Schattendschungel (Süden),1
+830114,translation,"[""location_area"",""lush-jungle-south"",""name"",""en"",null,null]",text,8672,Lush Jungle (south),1
+830115,translation,"[""location_area"",""lush-jungle-south"",""name"",""fr"",null,null]",text,8672,Jungle Sombrefeuille (sud),1
+830116,translation,"[""location_area"",""lush-jungle-west"",""name"",""de"",null,null]",text,8672,Schattendschungel (Westen),1
+830117,translation,"[""location_area"",""lush-jungle-west"",""name"",""en"",null,null]",text,8672,Lush Jungle (west),1
+830118,translation,"[""location_area"",""lush-jungle-west"",""name"",""fr"",null,null]",text,8672,Jungle Sombrefeuille (ouest),1
+830119,translation,"[""location_area"",""mount-lanakila-base"",""name"",""de"",null,null]",text,8672,Mount Lanakila (Fuß),1
+830120,translation,"[""location_area"",""mount-lanakila-base"",""name"",""en"",null,null]",text,8672,Mount Lanakila (base),1
+830121,translation,"[""location_area"",""mount-lanakila-base"",""name"",""fr"",null,null]",text,8672,Mont Lanakila (base),1
+830122,translation,"[""location_area"",""mount-lanakila-cave"",""name"",""de"",null,null]",text,8672,Mount Lanakila (Höhle),1
+830123,translation,"[""location_area"",""mount-lanakila-cave"",""name"",""en"",null,null]",text,8672,Mount Lanakila (cave),1
+830124,translation,"[""location_area"",""mount-lanakila-cave"",""name"",""fr"",null,null]",text,8672,Mont Lanakila (grotte),1
+830125,translation,"[""location_area"",""mount-lanakila-outside"",""name"",""de"",null,null]",text,8672,Mount Lanakila (außen),1
+830126,translation,"[""location_area"",""mount-lanakila-outside"",""name"",""en"",null,null]",text,8672,Mount Lanakila (outside),1
+830127,translation,"[""location_area"",""mount-lanakila-outside"",""name"",""fr"",null,null]",text,8672,Mont Lanakila (extérieur),1
+830128,translation,"[""location_area"",""stark-mountain-entrance"",""name"",""de"",null,null]",text,8673,Kahlberg (Eingang),1
+830129,translation,"[""location_area"",""stark-mountain-entrance"",""name"",""en"",null,null]",text,8673,Stark Mountain entrance,1
+830130,translation,"[""location_area"",""stark-mountain-entrance"",""name"",""fr"",null,null]",text,8673,Mont Abrupt (entrée),1
+830131,translation,"[""location_area"",""stark-mountain-inside"",""name"",""de"",null,null]",text,8673,Kahlberg (Hauptgrotte),1
+830132,translation,"[""location_area"",""stark-mountain-inside"",""name"",""en"",null,null]",text,8673,Stark Mountain main cavern,1
+830133,translation,"[""location_area"",""stark-mountain-inside"",""name"",""fr"",null,null]",text,8673,Mont Abrupt (caverne principale),1
+830134,translation,"[""location_area"",""vast-poni-canyon-inside"",""name"",""de"",null,null]",text,8672,Canyon von Poni (innen),1
+830135,translation,"[""location_area"",""vast-poni-canyon-inside"",""name"",""en"",null,null]",text,8672,Vast Poni Canyon (inside),1
+830136,translation,"[""location_area"",""vast-poni-canyon-inside"",""name"",""fr"",null,null]",text,8672,Grand Canyon de Poni (intérieur),1
+830137,translation,"[""location_area"",""vast-poni-canyon-northwest"",""name"",""de"",null,null]",text,8672,Canyon von Poni (Nordwesten),1
+830138,translation,"[""location_area"",""vast-poni-canyon-northwest"",""name"",""en"",null,null]",text,8672,Vast Poni Canyon (northwest),1
+830139,translation,"[""location_area"",""vast-poni-canyon-northwest"",""name"",""fr"",null,null]",text,8672,Grand Canyon de Poni (nord-ouest),1
+830140,translation,"[""location_area"",""vast-poni-canyon-outside"",""name"",""de"",null,null]",text,8672,Canyon von Poni (außen),1
+830141,translation,"[""location_area"",""vast-poni-canyon-outside"",""name"",""en"",null,null]",text,8672,Vast Poni Canyon (outside),1
+830142,translation,"[""location_area"",""vast-poni-canyon-outside"",""name"",""fr"",null,null]",text,8672,Grand Canyon de Poni (extérieur),1

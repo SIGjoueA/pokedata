@@ -1182,3 +1182,15 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 829543,location_area,"[""terminus-cave-b1f-right""]",*,8672,"{""id"":""terminus-cave-b1f-right"",""location"":""terminus-cave"",""pokeapi_id"":756}",1
 829544,location_area,"[""terminus-cave-b2f""]",*,8672,"{""id"":""terminus-cave-b2f"",""location"":""terminus-cave"",""pokeapi_id"":757}",1
 829545,location_area,"[""terminus-cave-zygardes-chamber""]",*,8672,"{""id"":""terminus-cave-zygardes-chamber"",""location"":""terminus-cave"",""pokeapi_id"":758}",1
+830095,location_area,"[""lush-jungle-east-cave""]",*,8672,"{""id"":""lush-jungle-east-cave"",""location"":""lush-jungle"",""pokeapi_id"":1094}",1
+830096,location_area,"[""lush-jungle-north""]",*,8672,"{""id"":""lush-jungle-north"",""location"":""lush-jungle"",""pokeapi_id"":1095}",1
+830097,location_area,"[""lush-jungle-south""]",*,8672,"{""id"":""lush-jungle-south"",""location"":""lush-jungle"",""pokeapi_id"":1096}",1
+830098,location_area,"[""lush-jungle-west""]",*,8672,"{""id"":""lush-jungle-west"",""location"":""lush-jungle"",""pokeapi_id"":1097}",1
+830099,location_area,"[""mount-lanakila-base""]",*,8672,"{""id"":""mount-lanakila-base"",""location"":""mount-lanakila"",""pokeapi_id"":1108}",1
+830100,location_area,"[""mount-lanakila-cave""]",*,8672,"{""id"":""mount-lanakila-cave"",""location"":""mount-lanakila"",""pokeapi_id"":1109}",1
+830101,location_area,"[""mount-lanakila-outside""]",*,8672,"{""id"":""mount-lanakila-outside"",""location"":""mount-lanakila"",""pokeapi_id"":1110}",1
+830102,location_area,"[""stark-mountain-entrance""]",*,8672,"{""id"":""stark-mountain-entrance"",""location"":""stark-mountain"",""pokeapi_id"":58}",1
+830103,location_area,"[""stark-mountain-inside""]",*,8672,"{""id"":""stark-mountain-inside"",""location"":""stark-mountain"",""pokeapi_id"":59}",1
+830104,location_area,"[""vast-poni-canyon-inside""]",*,8672,"{""id"":""vast-poni-canyon-inside"",""location"":""vast-poni-canyon"",""pokeapi_id"":1151}",1
+830105,location_area,"[""vast-poni-canyon-northwest""]",*,8672,"{""id"":""vast-poni-canyon-northwest"",""location"":""vast-poni-canyon"",""pokeapi_id"":1152}",1
+830106,location_area,"[""vast-poni-canyon-outside""]",*,8672,"{""id"":""vast-poni-canyon-outside"",""location"":""vast-poni-canyon"",""pokeapi_id"":1153}",1

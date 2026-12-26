@@ -39301,6 +39301,18 @@ location_area,kanto-victory-road-2-2f,name,fr,,,Route Victoire 2 (1er ét.),0
 location_area,kanto-victory-road-2-3f,name,de,,,Siegesstraße 2 (2.OG),0
 location_area,kanto-victory-road-2-3f,name,en,,,Victory Road 2 (3F),0
 location_area,kanto-victory-road-2-3f,name,fr,,,Route Victoire 2 (2e ét.),0
+location_area,lush-jungle-east-cave,name,de,,,Schattendschungel (Osthöhle),0
+location_area,lush-jungle-east-cave,name,en,,,Lush Jungle (east cave),0
+location_area,lush-jungle-east-cave,name,fr,,,Jungle Sombrefeuille (grotte est),0
+location_area,lush-jungle-north,name,de,,,Schattendschungel (Norden),0
+location_area,lush-jungle-north,name,en,,,Lush Jungle (north),0
+location_area,lush-jungle-north,name,fr,,,Jungle Sombrefeuille (nord),0
+location_area,lush-jungle-south,name,de,,,Schattendschungel (Süden),0
+location_area,lush-jungle-south,name,en,,,Lush Jungle (south),0
+location_area,lush-jungle-south,name,fr,,,Jungle Sombrefeuille (sud),0
+location_area,lush-jungle-west,name,de,,,Schattendschungel (Westen),0
+location_area,lush-jungle-west,name,en,,,Lush Jungle (west),0
+location_area,lush-jungle-west,name,fr,,,Jungle Sombrefeuille (ouest),0
 location_area,meteor-falls-b1f,name,de,,,Meteorfälle (1.UG),0
 location_area,meteor-falls-b1f,name,en,,,Meteor Falls (B1F),0
 location_area,meteor-falls-b1f,name,fr,,,Site Météore (sous-sol),0
@@ -39310,6 +39322,15 @@ location_area,meteor-falls-back,name,fr,,,Site Météore (arrière),0
 location_area,meteor-falls-backsmall-room,name,de,,,Meteorfälle (kleiner Raum),0
 location_area,meteor-falls-backsmall-room,name,en,,,Meteor Falls (back/small room),0
 location_area,meteor-falls-backsmall-room,name,fr,,,Site Météore (petite salle),0
+location_area,mount-lanakila-base,name,de,,,Mount Lanakila (Fuß),0
+location_area,mount-lanakila-base,name,en,,,Mount Lanakila (base),0
+location_area,mount-lanakila-base,name,fr,,,Mont Lanakila (base),0
+location_area,mount-lanakila-cave,name,de,,,Mount Lanakila (Höhle),0
+location_area,mount-lanakila-cave,name,en,,,Mount Lanakila (cave),0
+location_area,mount-lanakila-cave,name,fr,,,Mont Lanakila (grotte),0
+location_area,mount-lanakila-outside,name,de,,,Mount Lanakila (außen),0
+location_area,mount-lanakila-outside,name,en,,,Mount Lanakila (outside),0
+location_area,mount-lanakila-outside,name,fr,,,Mont Lanakila (extérieur),0
 location_area,mt-coronet-1f-from-exterior,name,de,,,Kraterberg (EG vom Außenbereich),0
 location_area,mt-coronet-1f-from-exterior,name,en,,,Mount Coronet (1F from exterior),0
 location_area,mt-coronet-1f-from-exterior,name,fr,,,Mont Couronné (RdC depuis l'extérieur),0
@@ -39694,6 +39715,12 @@ location_area,sprout-tower-2f,name,fr,,,Tour CHETIFLOR (1er ét.),0
 location_area,sprout-tower-3f,name,de,,,Knofensa-Turm (2.OG),0
 location_area,sprout-tower-3f,name,en,,,Sprout Tower (3F),0
 location_area,sprout-tower-3f,name,fr,,,Tour CHETIFLOR (2e ét.),0
+location_area,stark-mountain-entrance,name,de,,,Kahlberg (Eingang),0
+location_area,stark-mountain-entrance,name,en,,,Stark Mountain entrance,0
+location_area,stark-mountain-entrance,name,fr,,,Mont Abrupt (entrée),0
+location_area,stark-mountain-inside,name,de,,,Kahlberg (Hauptgrotte),0
+location_area,stark-mountain-inside,name,en,,,Stark Mountain main cavern,0
+location_area,stark-mountain-inside,name,fr,,,Mont Abrupt (caverne principale),0
 location_area,strange-house-1f,name,de,,,Seltsames Haus (EG),0
 location_area,strange-house-1f,name,en,,,Strange House (1F),0
 location_area,strange-house-1f,name,fr,,,Manoir de l'Étrange (RdC),0
@@ -39724,6 +39751,15 @@ location_area,union-cave-b1f,name,fr,,,Caves Jumelles (1er s-sol),0
 location_area,union-cave-b2f,name,de,,,Einheitstunnel (2.UG),0
 location_area,union-cave-b2f,name,en,,,Union Cave (B2F),0
 location_area,union-cave-b2f,name,fr,,,Caves Jumelles (2e s-sol),0
+location_area,vast-poni-canyon-inside,name,de,,,Canyon von Poni (innen),0
+location_area,vast-poni-canyon-inside,name,en,,,Vast Poni Canyon (inside),0
+location_area,vast-poni-canyon-inside,name,fr,,,Grand Canyon de Poni (intérieur),0
+location_area,vast-poni-canyon-northwest,name,de,,,Canyon von Poni (Nordwesten),0
+location_area,vast-poni-canyon-northwest,name,en,,,Vast Poni Canyon (northwest),0
+location_area,vast-poni-canyon-northwest,name,fr,,,Grand Canyon de Poni (nord-ouest),0
+location_area,vast-poni-canyon-outside,name,de,,,Canyon von Poni (außen),0
+location_area,vast-poni-canyon-outside,name,en,,,Vast Poni Canyon (outside),0
+location_area,vast-poni-canyon-outside,name,fr,,,Grand Canyon de Poni (extérieur),0
 location_area,wayward-cave-1f,name,de,,,Bizarre Höhle (EG),0
 location_area,wayward-cave-1f,name,en,,,Wayward Cave (1F),0
 location_area,wayward-cave-1f,name,fr,,,Grotte Revèche (RdC),0

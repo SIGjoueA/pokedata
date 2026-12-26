@@ -536,6 +536,10 @@ lumiose-city,lumiose-city,
 lumiose-museum,lumiose-museum,
 lunkers-lair,lunkers-lair,
 lush-jungle,lush-jungle,
+lush-jungle-east-cave,lush-jungle,1094
+lush-jungle-north,lush-jungle,1095
+lush-jungle-south,lush-jungle,1096
+lush-jungle-west,lush-jungle,1097
 lysandre-labs,lysandre-labs,
 magenta-plaza,magenta-plaza,
 magenta-sector-1,magenta-sector-1,
@@ -588,6 +592,9 @@ motostoke-riverbank,motostoke-riverbank,
 motostoke-stadium,motostoke-stadium,
 mount-hokulani,mount-hokulani,
 mount-lanakila,mount-lanakila,
+mount-lanakila-base,mount-lanakila,1108
+mount-lanakila-cave,mount-lanakila,1109
+mount-lanakila-outside,mount-lanakila,1110
 mt-coronet,mt-coronet,
 mt-coronet-1f-from-exterior,mt-coronet,20
 mt-coronet-1f-route-207,mt-coronet,11
@@ -939,6 +946,8 @@ sprout-tower-2f,sprout-tower,190
 sprout-tower-3f,sprout-tower,191
 ss-anne,ss-anne,
 stark-mountain,stark-mountain,
+stark-mountain-entrance,stark-mountain,58
+stark-mountain-inside,stark-mountain,59
 stepping-stone-sea,stepping-stone-sea,
 stonetooth-rows,stonetooth-rows,
 stony-wilderness,stony-wilderness,
@@ -1042,6 +1051,9 @@ valor-cavern,valor-cavern,
 valor-lakefront,valor-lakefront,
 vaniville-town,vaniville-town,
 vast-poni-canyon,vast-poni-canyon,
+vast-poni-canyon-inside,vast-poni-canyon,1151
+vast-poni-canyon-northwest,vast-poni-canyon,1152
+vast-poni-canyon-outside,vast-poni-canyon,1153
 veilstone-cape,veilstone-cape,
 veilstone-city,veilstone-city,
 verdant-cavern,verdant-cavern,
