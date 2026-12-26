@@ -2353,7 +2353,7 @@ class Phase8dEncountersFix(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM source WHERE id='pokeheartgold'"), [(1,)])
 
     def test_totals_and_untouched(self):
-        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(69396,)])          # 68105 - 3 + 31 + 12 + 4 ; lot 8m: -4 ; lot 8o: -64
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(71481,)])          # 68105 - 3 + 31 + 12 + 4 ; lot 8m: -4 ; lot 8o: -64
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])   # lot 8o: -142
         self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])   # lot 8o: 664-poke-ball / 665-poke-ball unobtainable in sv, svmask, svdisk, za, zadlc
         # documented choice untouched: in Gold / Silver / Crystal the encounters of Unown stay on form 201
@@ -2668,7 +2668,7 @@ class Phase8iSilvallyAndJohtoSafari(unittest.TestCase):
         k_ext = json.loads(self.one("SELECT value FROM external_id WHERE entity_type='location' AND entity_id='kanto-safari-zone' AND system='pokedex-legacy'"))
         self.assertEqual(k_ext, ["Parc Safari (Zone 1, est)", "Parc Safari (Zone 2, nord)", "Parc Safari (Zone 3, ouest)", "Parc Safari (centre)"])
         # Total encounters & availability unchanged
-        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 69396)   # lot 8m: -4 ; lot 8o: -64
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 71481)   # lot 8m: -4 ; lot 8o: -64
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55165)   # lot 8o: -142
 
     def test_update_log_and_api(self):
@@ -2951,7 +2951,7 @@ class Phase8mVivillonXY(unittest.TestCase):
     def test_totals_obtainable_version(self):
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])   # -8 removed + 8 derived kept ; lot 8o: -142
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8733,)])   # lot 8o: -114
-        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(69396,)])   # lot 8o: -64
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(71481,)])   # lot 8o: -64
         self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])   # lot 8o: 664-poke-ball / 665-poke-ball unobtainable in sv, svmask, svdisk, za, zadlc
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.2'"), [("2026.12.24.2", "1.12.0", 62)])
 
@@ -3064,7 +3064,7 @@ class Phase8oVivillonSV(unittest.TestCase):
         self.assertEqual(self.q("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), [(1911,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability"), [(55165,)])
         self.assertEqual(self.q("SELECT COUNT(*) FROM availability WHERE status='breed'"), [(8733,)])
-        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(69396,)])
+        self.assertEqual(self.q("SELECT COUNT(*) FROM encounter"), [(71481,)])
         self.assertEqual(self.q("SELECT obtainable, COUNT(*) FROM v_form_game_obtainable GROUP BY 1 ORDER BY 1"), [(None, 414), (0, 102), (1, 16981)])
         self.assertEqual(self.q("SELECT form_id, game_id, obtainable FROM v_form_game_obtainable WHERE form_id IN ('664-poke-ball','665-poke-ball') AND game_id IN ('sv','svmask','svdisk','za','zadlc') ORDER BY 1, 2"),
                          [(f, g, 0) for f in ("664-poke-ball", "665-poke-ball") for g in ("sv", "svdisk", "svmask", "za", "zadlc")])
@@ -3104,7 +3104,7 @@ class Phase8pMoveGameLgpeBdsp(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(DISTINCT move_id) FROM move_game"), 917)
         # lot 8o preserved
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55165)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 69396)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 71481)
         # every lgpe move usable
         self.assertEqual(self.one("SELECT COUNT(*) FROM move_game WHERE game_id='lgpe' AND is_usable<>1"), 0)
         # no extra JSON for lgpe / bdsp
@@ -3703,11 +3703,11 @@ class Phase8vSvItems(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=71 AND table_name='translation' AND rule='game-data'"), 74)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1911)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78482)  # 78 043 + 141 (lot 8w)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78830)  # 78 043 + 141 (lot 8w)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=71"), [("2026.12.25.6", "1.12.0", 71)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=71").startswith("Lot 8v"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (1226, 1276, 78482))
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (1226, 1276, 78830))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 1226)
         self.assertEqual(sum(1 for e in ilist if e["id"] >= 10000), 93)
@@ -3743,7 +3743,7 @@ class Phase8wLocationsAndGifts(unittest.TestCase):
 
     def test_six_locations_and_invariant(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM location"), 899)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_area"), 957)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_area"), 1073)
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_game"), 1652)
         # Invariant : 0 lieu sans fr ni en (générique game_id IS NULL)
         for lang in ("fr", "en"):
@@ -3770,7 +3770,7 @@ class Phase8wLocationsAndGifts(unittest.TestCase):
             self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='location' AND entity_id=? AND field='name'", lid), 18)
 
     def test_rby_gifts(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 69396)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 71481)
         # rb : 12 fossiles existants + 56 nouveaux = 68 ; y : 6 existants + 10 nouveaux = 16
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter e JOIN version v ON v.id=e.version_id WHERE v.game_id='rb' AND e.method_id='gift'"), 68)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter e JOIN version v ON v.id=e.version_id WHERE v.game_id='y' AND e.method_id='gift'"), 16)
@@ -3815,12 +3815,12 @@ class Phase8wLocationsAndGifts(unittest.TestCase):
     def test_version_discrepancies_and_api(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7934)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78482)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78830)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=72"), [("2026.12.25.7", "1.12.0", 72)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=72").startswith("Lot 8w"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.26.1")
-        self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (899, 69396, 78482))
+        self.assertEqual(idx["data_version"], "2026.12.26.2")
+        self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (899, 71481, 78830))
         eevee = json.loads((API / "pokemon" / "133" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "celadon-city" and e["method"] == "gift" and e["min_level"] == 25 for e in eevee["forms"]["133"]["red"]["encounters"]))
         magearna = json.loads((API / "pokemon" / "801" / "locations.json").read_text("utf-8"))
@@ -3848,7 +3848,7 @@ class Phase8xNpcTrades(unittest.TestCase):
 
     def test_locations_and_invariants(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM location"), 899)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_area"), 957)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_area"), 1073)
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_game"), 1652)
         for lang in ("fr", "en"):
             missing = self.q("""SELECT l.id FROM location l WHERE NOT EXISTS (
@@ -3872,7 +3872,7 @@ class Phase8xNpcTrades(unittest.TestCase):
             self.assertEqual(self.one("SELECT COUNT(*) FROM location_game WHERE location_id=? AND game_id=?", lid, g), 1)
 
     def test_npc_trades_by_game(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 69396)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 71481)
         counts = {
             "lgpe": 16,
             "sm": 14,      # 12 existants + 2 (75-alola)
@@ -3913,12 +3913,12 @@ class Phase8xNpcTrades(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7934)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=73"), 4)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78482)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78830)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=73"), [("2026.12.25.8", "1.12.0", 73)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=73").startswith("Lot 8x"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.26.1")
-        self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (899, 69396, 78482))
+        self.assertEqual(idx["data_version"], "2026.12.26.2")
+        self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (899, 71481, 78830))
         raichu = json.loads((API / "pokemon" / "26" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "quasartico-inc" and e["method"] == "npc-trade" and e["min_level"] == 64 for e in raichu["forms"]["26-alola"]["legends-za"]["encounters"]))
         self.assertTrue(any(e["location"] == "saffron-city" and e["method"] == "npc-trade" and e["min_level"] == 30 for e in raichu["forms"]["26-alola"]["lets-go-pikachu"]["encounters"]))
@@ -3949,7 +3949,7 @@ class Phase8yRoamersAndGiftEggs(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter_method"), 31)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter_method WHERE id='roaming'"), 1)
         self.assertEqual(self.one("SELECT COUNT(*) FROM location"), 899)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM location_area"), 957)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM location_area"), 1073)
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_game"), 1652)
         for lang in ("fr", "en"):
             missing = self.q("""SELECT l.id FROM location l WHERE NOT EXISTS (
@@ -3972,7 +3972,7 @@ class Phase8yRoamersAndGiftEggs(unittest.TestCase):
             self.assertEqual(self.one("SELECT COUNT(*) FROM location_game WHERE location_id=? AND game_id=?", lid, g), 1)
 
     def test_roaming_encounters(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 69396)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 71481)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter WHERE method_id='roaming'"), 39)
         by_game = dict(self.q("SELECT v.game_id, COUNT(*) FROM encounter e JOIN version v ON v.id=e.version_id WHERE e.method_id='roaming' GROUP BY v.game_id"))
         self.assertEqual(by_game, {"bdsp": 4, "bw": 2, "c": 2, "dp": 4, "e": 2, "frlg": 6, "gs": 6, "hgss": 6, "pt": 5, "rs": 2})
@@ -4007,12 +4007,12 @@ class Phase8yRoamersAndGiftEggs(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 7934)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1911)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=74"), 2)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78482)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 78830)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=74"), [("2026.12.25.9", "1.12.0", 74)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=74").startswith("Lot 8y"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2026.12.26.1")
-        self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (899, 69396, 78482))
+        self.assertEqual(idx["data_version"], "2026.12.26.2")
+        self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (899, 71481, 78830))
         raikou = json.loads((API / "pokemon" / "243" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "roaming-johto" and e["method"] == "roaming" and e["min_level"] == 40 for e in raikou["forms"]["243"]["gold"]["encounters"]))
         self.assertTrue(any(e["location"] == "roaming-kanto" and e["method"] == "roaming" and e["min_level"] == 50 for e in raikou["forms"]["243"]["firered"]["encounters"]))
@@ -4040,9 +4040,9 @@ class Phase8zGen12Floors(unittest.TestCase):
 
     def test_areas_and_translations(self):
         self.assertEqual(self.one('SELECT COUNT(*) FROM location'), 899)
-        self.assertEqual(self.one('SELECT COUNT(*) FROM location_area'), 957)
-        self.assertEqual(self.one('SELECT COUNT(*) FROM location_area WHERE id<>location_id'), 58)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='location_area'"), 174)
+        self.assertEqual(self.one('SELECT COUNT(*) FROM location_area'), 1073)
+        self.assertEqual(self.one('SELECT COUNT(*) FROM location_area WHERE id<>location_id'), 174)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='location_area'"), 522)
         for lang in ('fr', 'en', 'de'):
             missing = self.q("""SELECT la.id FROM location_area la WHERE la.id<>la.location_id AND NOT EXISTS (
                 SELECT 1 FROM translation t WHERE t.entity_type='location_area' AND t.entity_id=la.id
@@ -4054,11 +4054,11 @@ class Phase8zGen12Floors(unittest.TestCase):
         self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='location_area' AND entity_id='mt-silver-cave-top' AND language_id='fr'"), 'Mont Argenté (sommet)')
 
     def test_encounters_and_invariants(self):
-        self.assertEqual(self.one('SELECT COUNT(*) FROM encounter'), 69396)
+        self.assertEqual(self.one('SELECT COUNT(*) FROM encounter'), 71481)
         self.assertEqual(self.one('SELECT COUNT(*) FROM encounter WHERE rate_pct IS NOT NULL'), 0)
         other_games = self.q("""SELECT DISTINCT v.game_id FROM encounter e
             JOIN location_area la ON la.id=e.area_id JOIN version v ON v.id=e.version_id
-            WHERE la.id<>la.location_id AND v.game_id NOT IN ('rb','y','gs','c')""")
+            WHERE la.id<>la.location_id AND v.game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss')""")
         self.assertEqual(other_games, [])
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter WHERE area_id='cerulean-cave' AND version_id='red' AND method_id='static' AND form_id='150'"), 1)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter WHERE area_id='union-cave' AND version_id='crystal' AND method_id='static' AND form_id='131'"), 1)
@@ -4074,12 +4074,12 @@ class Phase8zGen12Floors(unittest.TestCase):
                          [('mt-silver-cave-outside',)])
 
     def test_version_and_api_backcompat(self):
-        self.assertEqual(self.one('SELECT COUNT(*) FROM translation'), 78482)
-        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2026.12.26.1', '1.12.0', 75)])
+        self.assertEqual(self.one('SELECT COUNT(*) FROM translation'), 78830)
+        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log WHERE id=75'), [('2026.12.26.1', '1.12.0', 75)])
         self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=75').startswith('Lot 8z'))
         idx = json.loads((API / 'index.json').read_text('utf-8'))
-        self.assertEqual(idx['data_version'], '2026.12.26.1')
-        self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (899, 69396, 78482))
+        self.assertEqual(idx['data_version'], '2026.12.26.2')
+        self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (899, 71481, 78830))
         rb = json.loads((API / 'location' / 'rb.json').read_text('utf-8'))
         mm = next(x for x in rb['locations'] if x['id'] == 'mt-moon')
         self.assertEqual(sorted(mm['areas'].keys()), ['mt-moon-1f', 'mt-moon-b1f', 'mt-moon-b2f'])
@@ -4089,5 +4089,90 @@ class Phase8zGen12Floors(unittest.TestCase):
         red_enc = p35['forms']['35']['red']['encounters']
         self.assertTrue(any(e['location'] == 'mt-moon' and e.get('area') == 'mt-moon-b2f' and e['max_level'] == 12 for e in red_enc))
         self.assertTrue(any(e['location'] == 'celadon-city' and 'area' not in e for e in red_enc))
-        frlg = json.loads((API / 'location' / 'frlg.json').read_text('utf-8'))
-        self.assertEqual([x['id'] for x in frlg['locations'] if 'areas' in x], [])
+        oras = json.loads((API / 'location' / 'oras.json').read_text('utf-8'))
+        self.assertEqual([x['id'] for x in oras['locations'] if 'areas' in x], [])
+
+class Phase9aGen34Floors(unittest.TestCase):
+    """Lot 9a (Option A Lot 2 — lieux multi-étages Gen 3 et Gen 4 : rs, e, frlg, dp, pt, hgss, 100 % cache) :
+    - +116 sous-zones location_area (957 -> 1 073, schéma 1.12.0 inchangé) sur 34 vrais donjons multi-étages
+      (réutilisation des sous-zones Kanto/Johto du lot 8z) ;
+    - +348 traductions location_area (174 -> 522, FR / EN / DE, 0 sous-zone sans FR ni EN) ;
+    - Découpage étage par étage des rencontres sauvages dans rs, e, frlg, dp, pt, hgss (-1 182 / +3 267,
+      net +2 085 -> 71 481) : pret/pokeheartgold (rang 1 game-data) pour HGSS + PokeAPI (single-source)
+      recoupé PKHeX pour rs/e/frlg/dp/pt (Barpau/Feebas sur mt-coronet-b1f, rate_pct 100 % NULL) ;
+    - Export API rétrocompatible ('area' et 'areas' sur Gen 3–4, autres jeux inchangés).
+    Données 2026.12.26.2."""
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / 'pokedata.sqlite')
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.q(s, *a)[0][0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_areas_and_translations(self):
+        self.assertEqual(self.one('SELECT COUNT(*) FROM location'), 899)
+        self.assertEqual(self.one('SELECT COUNT(*) FROM location_area'), 1073)
+        self.assertEqual(self.one('SELECT COUNT(*) FROM location_area WHERE id<>location_id'), 174)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='location_area'"), 522)
+        for lang in ('fr', 'en', 'de'):
+            missing = self.q("""SELECT la.id FROM location_area la WHERE la.id<>la.location_id AND NOT EXISTS (
+                SELECT 1 FROM translation t WHERE t.entity_type='location_area' AND t.entity_id=la.id
+                  AND t.field='name' AND t.language_id=? AND t.game_id IS NULL)""", lang)
+            self.assertEqual(missing, [], lang)
+        # Vérification des traductions FR clés (dont Grotte Tréfonds et Mont Couronné)
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='location_area' AND entity_id='mt-coronet-b1f' AND language_id='fr'"), 'Mont Couronné (sous-sol)')
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='location_area' AND entity_id='shoal-cave-b3f' AND language_id='fr'"), 'Grotte Tréfonds (3e s-sol)')
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='location_area' AND entity_id='shoal-cave-low-tide' AND language_id='fr'"), 'Grotte Tréfonds (marée basse)')
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='location_area' AND entity_id='bell-tower-10f' AND language_id='fr'"), 'Tour Carillon (9e ét.)')
+        self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='location_area' AND entity_id='kanto-victory-road-1-1f' AND language_id='fr'"), 'Route Victoire 1 (RdC)')
+
+    def test_encounters_and_invariants(self):
+        self.assertEqual(self.one('SELECT COUNT(*) FROM encounter'), 71481)
+        self.assertEqual(self.one('SELECT COUNT(*) FROM encounter WHERE rate_pct IS NOT NULL'), 0)
+        # Aucun jeu hors Gen 1–4 ne pointe vers une sous-zone découpée
+        other_games = self.q("""SELECT DISTINCT v.game_id FROM encounter e
+            JOIN location_area la ON la.id=e.area_id JOIN version v ON v.id=e.version_id
+            WHERE la.id<>la.location_id AND v.game_id NOT IN ('rb','y','gs','c','rs','e','frlg','dp','pt','hgss')""")
+        self.assertEqual(other_games, [])
+        # Rencontres non sauvages préservées sur la zone de base
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter WHERE area_id='mt-silver-cave' AND version_id='heartgold' AND method_id='static' AND form_id='146'"), 1)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter WHERE area_id='iron-island' AND version_id='diamond' AND method_id='gift-egg' AND form_id='447'"), 1)
+        # Cas emblématiques : Barpau/Feebas uniquement au sous-sol du Mont Couronné, Stalgamin uniquement au 3e s-sol de la Grotte Tréfonds
+        self.assertEqual(self.q("SELECT DISTINCT area_id FROM encounter WHERE version_id='platinum' AND form_id='349' AND area_id LIKE 'mt-coronet%'"),
+                         [('mt-coronet-b1f',)])
+        self.assertEqual(self.q("SELECT DISTINCT area_id FROM encounter WHERE version_id='emerald' AND form_id='361' AND area_id LIKE 'shoal-cave%'"),
+                         [('shoal-cave-b3f',)])
+        # HGSS : Mt. Silver Cave headbutt sur mountainside (pret/pokeheartgold headbutt.json, game-data)
+        self.assertEqual(self.q("SELECT DISTINCT area_id FROM encounter WHERE version_id='heartgold' AND method_id='headbutt' AND area_id LIKE 'mt-silver-cave%'"),
+                         [('mt-silver-cave-mountainside',)])
+        # Statuts de vérification honnêtes : game-data pour HGSS, single-source pour Gen 3 & Sinnoh
+        self.assertEqual(self.one("SELECT status FROM verification WHERE table_name='encounter' AND row_key=json_array('bell-tower-10f','heartgold','walk')"), 'game-data')
+        self.assertEqual(self.one("SELECT status FROM verification WHERE table_name='encounter' AND row_key=json_array('mt-coronet-b1f','platinum','old-rod')"), 'single-source')
+
+    def test_version_and_api_gen34(self):
+        self.assertEqual(self.one('SELECT COUNT(*) FROM translation'), 78830)
+        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2026.12.26.2', '1.12.0', 76)])
+        self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=76').startswith('Lot 9a'))
+        idx = json.loads((API / 'index.json').read_text('utf-8'))
+        self.assertEqual(idx['data_version'], '2026.12.26.2')
+        self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (899, 71481, 78830))
+        # Exemple API Gen 3 (e.json -> shoal-cave)
+        em = json.loads((API / 'location' / 'e.json').read_text('utf-8'))
+        sc = next(x for x in em['locations'] if x['id'] == 'shoal-cave')
+        self.assertIn('shoal-cave-b3f', sc['areas'])
+        self.assertEqual(sc['areas']['shoal-cave-b3f']['fr'], 'Grotte Tréfonds (3e s-sol)')
+        self.assertTrue(any(e['form_id'] == '361' and e.get('area') == 'shoal-cave-b3f' for e in sc['encounters']['emerald']))
+        # Exemple API Gen 4 (pt.json -> mt-coronet + hgss.json -> bell-tower)
+        pt = json.loads((API / 'location' / 'pt.json').read_text('utf-8'))
+        mc = next(x for x in pt['locations'] if x['id'] == 'mt-coronet')
+        self.assertIn('mt-coronet-b1f', mc['areas'])
+        self.assertTrue(any(e['form_id'] == '349' and e.get('area') == 'mt-coronet-b1f' for e in mc['encounters']['platinum']))
+        hg = json.loads((API / 'location' / 'hgss.json').read_text('utf-8'))
+        bt = next(x for x in hg['locations'] if x['id'] == 'bell-tower')
+        self.assertIn('bell-tower-10f', bt['areas'])
+        self.assertTrue(all(e.get('area') in bt['areas'] for e in bt['encounters']['heartgold'] if e['method'] == 'walk'))
+        # Autres jeux non découpés (ex. oras) : pas de clé 'areas'
+        oras = json.loads((API / 'location' / 'oras.json').read_text('utf-8'))
+        self.assertEqual([x['id'] for x in oras['locations'] if 'areas' in x], [])

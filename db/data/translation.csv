@@ -39034,6 +39034,9 @@ location,worn-bridge,name,zh-Hans,,,削石桥,1
 location,worn-bridge,name,zh-Hans,la,,削石桥,1
 location,worn-bridge,name,zh-Hant,,,削石橋,1
 location,worn-bridge,name,zh-Hant,la,,削石橋,1
+location_area,bell-tower-10f,name,de,,,Glockenturm (9.OG),0
+location_area,bell-tower-10f,name,en,,,Bell Tower (10F),0
+location_area,bell-tower-10f,name,fr,,,Tour Carillon (9e ét.),0
 location_area,bell-tower-2f,name,de,,,Glockenturm (1.OG),0
 location_area,bell-tower-2f,name,en,,,Bell Tower (2F),0
 location_area,bell-tower-2f,name,fr,,,Tour Carillon (1er ét.),0
@@ -39064,6 +39067,21 @@ location_area,burned-tower-1f,name,fr,,,Tour Cendrée (RdC),0
 location_area,burned-tower-b1f,name,de,,,Turmruine (1.UG),0
 location_area,burned-tower-b1f,name,en,,,Burned Tower (B1F),0
 location_area,burned-tower-b1f,name,fr,,,Tour Cendrée (sous-sol),0
+location_area,cave-of-origin-1f,name,de,,,Urzeithöhle (EG),0
+location_area,cave-of-origin-1f,name,en,,,Cave of Origin (1F),0
+location_area,cave-of-origin-1f,name,fr,,,Grotte Origine (RdC),0
+location_area,cave-of-origin-b1f,name,de,,,Urzeithöhle (1.UG),0
+location_area,cave-of-origin-b1f,name,en,,,Cave of Origin (B1F),0
+location_area,cave-of-origin-b1f,name,fr,,,Grotte Origine (1er s-sol),0
+location_area,cave-of-origin-b2f,name,de,,,Urzeithöhle (2.UG),0
+location_area,cave-of-origin-b2f,name,en,,,Cave of Origin (B2F),0
+location_area,cave-of-origin-b2f,name,fr,,,Grotte Origine (2e s-sol),0
+location_area,cave-of-origin-b3f,name,de,,,Urzeithöhle (3.UG),0
+location_area,cave-of-origin-b3f,name,en,,,Cave of Origin (B3F),0
+location_area,cave-of-origin-b3f,name,fr,,,Grotte Origine (3e s-sol),0
+location_area,cave-of-origin-entrance,name,de,,,Urzeithöhle (Eingang),0
+location_area,cave-of-origin-entrance,name,en,,,Cave of Origin (entrance),0
+location_area,cave-of-origin-entrance,name,fr,,,Grotte Origine (entrée),0
 location_area,cerulean-cave-1f,name,de,,,Azuria-Höhle (EG),0
 location_area,cerulean-cave-1f,name,en,,,Cerulean Cave (1F),0
 location_area,cerulean-cave-1f,name,fr,,,Caverne Azurée (RdC),0
@@ -39073,6 +39091,27 @@ location_area,cerulean-cave-2f,name,fr,,,Caverne Azurée (étage),0
 location_area,cerulean-cave-b1f,name,de,,,Azuria-Höhle (1.UG),0
 location_area,cerulean-cave-b1f,name,en,,,Cerulean Cave (B1F),0
 location_area,cerulean-cave-b1f,name,fr,,,Caverne Azurée (sous-sol),0
+location_area,granite-cave-1f,name,de,,,Granithöhle (EG),0
+location_area,granite-cave-1f,name,en,,,Granite Cave (1F),0
+location_area,granite-cave-1f,name,fr,,,Grotte Granite (RdC),0
+location_area,granite-cave-1fsmall-room,name,de,,,"Granithöhle (EG, kleiner Raum)",0
+location_area,granite-cave-1fsmall-room,name,en,,,Granite Cave (1F/small room),0
+location_area,granite-cave-1fsmall-room,name,fr,,,"Grotte Granite (RdC, petite salle)",0
+location_area,granite-cave-b1f,name,de,,,Granithöhle (1.UG),0
+location_area,granite-cave-b1f,name,en,,,Granite Cave (B1F),0
+location_area,granite-cave-b1f,name,fr,,,Grotte Granite (1er s-sol),0
+location_area,granite-cave-b2f,name,de,,,Granithöhle (2.UG),0
+location_area,granite-cave-b2f,name,en,,,Granite Cave (B2F),0
+location_area,granite-cave-b2f,name,fr,,,Grotte Granite (2e s-sol),0
+location_area,hoenn-victory-road-1f,name,de,,,Siegesstraße (EG),0
+location_area,hoenn-victory-road-1f,name,en,,,Victory Road (1F),0
+location_area,hoenn-victory-road-1f,name,fr,,,Route Victoire (RdC),0
+location_area,hoenn-victory-road-b1f,name,de,,,Siegesstraße (1.UG),0
+location_area,hoenn-victory-road-b1f,name,en,,,Victory Road (B1F),0
+location_area,hoenn-victory-road-b1f,name,fr,,,Route Victoire (1er s-sol),0
+location_area,hoenn-victory-road-b2f,name,de,,,Siegesstraße (2.UG),0
+location_area,hoenn-victory-road-b2f,name,en,,,Victory Road (B2F),0
+location_area,hoenn-victory-road-b2f,name,fr,,,Route Victoire (2e s-sol),0
 location_area,ice-path-1f,name,de,,,Eispfad (EG),0
 location_area,ice-path-1f,name,en,,,Ice Path (1F),0
 location_area,ice-path-1f,name,fr,,,Route de Glace (RdC),0
@@ -39085,6 +39124,45 @@ location_area,ice-path-b2f,name,fr,,,Route de Glace (2e s-sol),0
 location_area,ice-path-b3f,name,de,,,Eispfad (3.UG),0
 location_area,ice-path-b3f,name,en,,,Ice Path (B3F),0
 location_area,ice-path-b3f,name,fr,,,Route de Glace (3e s-sol),0
+location_area,icefall-cave-1f,name,de,,,Eiskaskadenhöhle (EG),0
+location_area,icefall-cave-1f,name,en,,,Icefall Cave (1F),0
+location_area,icefall-cave-1f,name,fr,,,Grotte de Glace (RdC),0
+location_area,icefall-cave-b1f,name,de,,,Eiskaskadenhöhle (1.UG),0
+location_area,icefall-cave-b1f,name,en,,,Icefall Cave (B1F),0
+location_area,icefall-cave-b1f,name,fr,,,Grotte de Glace (sous-sol),0
+location_area,icefall-cave-entrance,name,de,,,Eiskaskadenhöhle (Eingang),0
+location_area,icefall-cave-entrance,name,en,,,Icefall Cave (entrance),0
+location_area,icefall-cave-entrance,name,fr,,,Grotte de Glace (entrée),0
+location_area,icefall-cave-waterfall,name,de,,,Eiskaskadenhöhle (Wasserfall),0
+location_area,icefall-cave-waterfall,name,en,,,Icefall Cave (waterfall),0
+location_area,icefall-cave-waterfall,name,fr,,,Grotte de Glace (cascade),0
+location_area,iron-island-1f,name,de,,,Eiseninsel (EG),0
+location_area,iron-island-1f,name,en,,,Iron Island (1F),0
+location_area,iron-island-1f,name,fr,,,Ile de Fer (RdC),0
+location_area,iron-island-b1f-left,name,de,,,Eiseninsel (1.UG links),0
+location_area,iron-island-b1f-left,name,en,,,Iron Island (B1F left),0
+location_area,iron-island-b1f-left,name,fr,,,Ile de Fer (1er s-sol gauche),0
+location_area,iron-island-b1f-right,name,de,,,Eiseninsel (1.UG rechts),0
+location_area,iron-island-b1f-right,name,en,,,Iron Island (B1F right),0
+location_area,iron-island-b1f-right,name,fr,,,Ile de Fer (1er s-sol droit),0
+location_area,iron-island-b2f-left,name,de,,,Eiseninsel (2.UG links),0
+location_area,iron-island-b2f-left,name,en,,,Iron Island (B2F left),0
+location_area,iron-island-b2f-left,name,fr,,,Ile de Fer (2e s-sol gauche),0
+location_area,iron-island-b2f-right,name,de,,,Eiseninsel (2.UG rechts),0
+location_area,iron-island-b2f-right,name,en,,,Iron Island (B2F right),0
+location_area,iron-island-b2f-right,name,fr,,,Ile de Fer (2e s-sol droit),0
+location_area,iron-island-b3f,name,de,,,Eiseninsel (3.UG),0
+location_area,iron-island-b3f,name,en,,,Iron Island (B3F),0
+location_area,iron-island-b3f,name,fr,,,Ile de Fer (3e s-sol),0
+location_area,kanto-victory-road-1-1f,name,de,,,Siegesstraße 1 (EG),0
+location_area,kanto-victory-road-1-1f,name,en,,,Victory Road 1 (1F),0
+location_area,kanto-victory-road-1-1f,name,fr,,,Route Victoire 1 (RdC),0
+location_area,kanto-victory-road-1-2f,name,de,,,Siegesstraße 1 (1.OG),0
+location_area,kanto-victory-road-1-2f,name,en,,,Victory Road 1 (2F),0
+location_area,kanto-victory-road-1-2f,name,fr,,,Route Victoire 1 (1er ét.),0
+location_area,kanto-victory-road-1-3f,name,de,,,Siegesstraße 1 (2.OG),0
+location_area,kanto-victory-road-1-3f,name,en,,,Victory Road 1 (3F),0
+location_area,kanto-victory-road-1-3f,name,fr,,,Route Victoire 1 (2e ét.),0
 location_area,kanto-victory-road-2-1f,name,de,,,Siegesstraße 2 (EG),0
 location_area,kanto-victory-road-2-1f,name,en,,,Victory Road 2 (1F),0
 location_area,kanto-victory-road-2-1f,name,fr,,,Route Victoire 2 (RdC),0
@@ -39094,15 +39172,90 @@ location_area,kanto-victory-road-2-2f,name,fr,,,Route Victoire 2 (1er ét.),0
 location_area,kanto-victory-road-2-3f,name,de,,,Siegesstraße 2 (2.OG),0
 location_area,kanto-victory-road-2-3f,name,en,,,Victory Road 2 (3F),0
 location_area,kanto-victory-road-2-3f,name,fr,,,Route Victoire 2 (2e ét.),0
+location_area,meteor-falls-b1f,name,de,,,Meteorfälle (1.UG),0
+location_area,meteor-falls-b1f,name,en,,,Meteor Falls (B1F),0
+location_area,meteor-falls-b1f,name,fr,,,Site Météore (sous-sol),0
+location_area,meteor-falls-back,name,de,,,Meteorfälle (rückseite),0
+location_area,meteor-falls-back,name,en,,,Meteor Falls (back),0
+location_area,meteor-falls-back,name,fr,,,Site Météore (arrière),0
+location_area,meteor-falls-backsmall-room,name,de,,,Meteorfälle (kleiner Raum),0
+location_area,meteor-falls-backsmall-room,name,en,,,Meteor Falls (back/small room),0
+location_area,meteor-falls-backsmall-room,name,fr,,,Site Météore (petite salle),0
+location_area,mt-coronet-1f-from-exterior,name,de,,,Kraterberg (EG vom Außenbereich),0
+location_area,mt-coronet-1f-from-exterior,name,en,,,Mount Coronet (1F from exterior),0
+location_area,mt-coronet-1f-from-exterior,name,fr,,,Mont Couronné (RdC depuis l'extérieur),0
+location_area,mt-coronet-1f-route-207,name,de,,,Kraterberg (EG Route 207),0
+location_area,mt-coronet-1f-route-207,name,en,,,Mount Coronet (1F Road 207),0
+location_area,mt-coronet-1f-route-207,name,fr,,,Mont Couronné (RdC côté route 207),0
+location_area,mt-coronet-1f-route-211,name,de,,,Kraterberg (EG Route 211),0
+location_area,mt-coronet-1f-route-211,name,en,,,Mount Coronet (1F Road 211),0
+location_area,mt-coronet-1f-route-211,name,fr,,,Mont Couronné (RdC côté route 211),0
+location_area,mt-coronet-1f-route-216,name,de,,,Kraterberg (EG Route 216),0
+location_area,mt-coronet-1f-route-216,name,en,,,Mount Coronet (1F Road 216),0
+location_area,mt-coronet-1f-route-216,name,fr,,,Mont Couronné (RdC côté route 216),0
+location_area,mt-coronet-2f,name,de,,,Kraterberg (1.OG),0
+location_area,mt-coronet-2f,name,en,,,Mount Coronet (2F),0
+location_area,mt-coronet-2f,name,fr,,,Mont Couronné (1er ét.),0
+location_area,mt-coronet-3f,name,de,,,Kraterberg (2.OG),0
+location_area,mt-coronet-3f,name,en,,,Mount Coronet (3F),0
+location_area,mt-coronet-3f,name,fr,,,Mont Couronné (2e ét.),0
+location_area,mt-coronet-4f,name,de,,,Kraterberg (3.OG),0
+location_area,mt-coronet-4f,name,en,,,Mount Coronet (4F),0
+location_area,mt-coronet-4f,name,fr,,,Mont Couronné (3e ét.),0
+location_area,mt-coronet-4f-small-room,name,de,,,"Kraterberg (3.OG, kleiner Raum)",0
+location_area,mt-coronet-4f-small-room,name,en,,,Mount Coronet (4F small room),0
+location_area,mt-coronet-4f-small-room,name,fr,,,"Mont Couronné (3e ét., petite salle)",0
+location_area,mt-coronet-5f,name,de,,,Kraterberg (4.OG),0
+location_area,mt-coronet-5f,name,en,,,Mount Coronet (5F),0
+location_area,mt-coronet-5f,name,fr,,,Mont Couronné (4e ét.),0
+location_area,mt-coronet-6f,name,de,,,Kraterberg (5.OG),0
+location_area,mt-coronet-6f,name,en,,,Mount Coronet (6F),0
+location_area,mt-coronet-6f,name,fr,,,Mont Couronné (5e ét.),0
+location_area,mt-coronet-b1f,name,de,,,Kraterberg (1.UG),0
+location_area,mt-coronet-b1f,name,en,,,Mount Coronet (B1F),0
+location_area,mt-coronet-b1f,name,fr,,,Mont Couronné (sous-sol),0
+location_area,mt-coronet-exterior-blizzard,name,de,,,Kraterberg (Außenbereich Schneesturm),0
+location_area,mt-coronet-exterior-blizzard,name,en,,,Mount Coronet (exterior blizzard),0
+location_area,mt-coronet-exterior-blizzard,name,fr,,,Mont Couronné (extérieur blizzard),0
+location_area,mt-coronet-exterior-snowfall,name,de,,,Kraterberg (Außenbereich Schneefall),0
+location_area,mt-coronet-exterior-snowfall,name,en,,,Mount Coronet (exterior snowfall),0
+location_area,mt-coronet-exterior-snowfall,name,fr,,,Mont Couronné (extérieur neige),0
+location_area,mt-ember-1f-cave-behind-team-rocket,name,de,,,"Glutberg (EG, Höhle hinter Team Rocket)",0
+location_area,mt-ember-1f-cave-behind-team-rocket,name,en,,,"Mount Ember (1F, cave behind team rocket)",0
+location_area,mt-ember-1f-cave-behind-team-rocket,name,fr,,,"Mont Braise (RdC, caverne derrière Team Rocket)",0
+location_area,mt-ember-b1f,name,de,,,Glutberg (1.UG),0
+location_area,mt-ember-b1f,name,en,,,Mount Ember (B1F),0
+location_area,mt-ember-b1f,name,fr,,,Mont Braise (1er s-sol),0
+location_area,mt-ember-b2f,name,de,,,Glutberg (2.UG),0
+location_area,mt-ember-b2f,name,en,,,Mount Ember (B2F),0
+location_area,mt-ember-b2f,name,fr,,,Mont Braise (2e s-sol),0
+location_area,mt-ember-b3f,name,de,,,Glutberg (3.UG),0
+location_area,mt-ember-b3f,name,en,,,Mount Ember (B3F),0
+location_area,mt-ember-b3f,name,fr,,,Mont Braise (3e s-sol),0
+location_area,mt-ember-cave,name,de,,,Glutberg (Höhle),0
+location_area,mt-ember-cave,name,en,,,Mount Ember (cave),0
+location_area,mt-ember-cave,name,fr,,,Mont Braise (caverne),0
+location_area,mt-ember-inside,name,de,,,Glutberg (innen),0
+location_area,mt-ember-inside,name,en,,,Mount Ember (inside),0
+location_area,mt-ember-inside,name,fr,,,Mont Braise (intérieur),0
+location_area,mt-ember-summit,name,de,,,Glutberg Gipfel,0
+location_area,mt-ember-summit,name,en,,,Mount Ember Summit,0
+location_area,mt-ember-summit,name,fr,,,Mont Braise (sommet),0
 location_area,mt-moon-1f,name,de,,,Mondberg (EG),0
 location_area,mt-moon-1f,name,en,,,Mount Moon (1F),0
 location_area,mt-moon-1f,name,fr,,,Mont Sélénite (RdC),0
+location_area,mt-moon-2f,name,de,,,Mondberg (1.OG),0
+location_area,mt-moon-2f,name,en,,,Mount Moon (2F),0
+location_area,mt-moon-2f,name,fr,,,Mont Sélénite (étage),0
 location_area,mt-moon-b1f,name,de,,,Mondberg (1.UG),0
 location_area,mt-moon-b1f,name,en,,,Mount Moon (B1F),0
 location_area,mt-moon-b1f,name,fr,,,Mont Sélénite (1er s-sol),0
 location_area,mt-moon-b2f,name,de,,,Mondberg (2.UG),0
 location_area,mt-moon-b2f,name,en,,,Mount Moon (B2F),0
 location_area,mt-moon-b2f,name,fr,,,Mont Sélénite (2e s-sol),0
+location_area,mt-moon-mt-moon-square,name,de,,,Mondbergspitze,0
+location_area,mt-moon-mt-moon-square,name,en,,,Mount Moon Square,0
+location_area,mt-moon-mt-moon-square,name,fr,,,Aire de repos du Mont Sélénite,0
 location_area,mt-mortar-1f,name,de,,,Kesselberg (EG),0
 location_area,mt-mortar-1f,name,en,,,Mount Mortar (1F),0
 location_area,mt-mortar-1f,name,fr,,,Mont Creuset (RdC),0
@@ -39115,18 +39268,93 @@ location_area,mt-mortar-lower-cave,name,fr,,,Mont Creuset (caverne inférieure),
 location_area,mt-mortar-upper-cave,name,de,,,Kesselberg (obere Höhle),0
 location_area,mt-mortar-upper-cave,name,en,,,Mount Mortar (Upper Cave),0
 location_area,mt-mortar-upper-cave,name,fr,,,Mont Creuset (caverne supérieure),0
+location_area,mt-pyre-1f,name,de,,,Pyroberg (EG),0
+location_area,mt-pyre-1f,name,en,,,Mount Pyre (1F),0
+location_area,mt-pyre-1f,name,fr,,,Mont Mémoria (RdC),0
+location_area,mt-pyre-2f,name,de,,,Pyroberg (1.OG),0
+location_area,mt-pyre-2f,name,en,,,Mount Pyre (2F),0
+location_area,mt-pyre-2f,name,fr,,,Mont Mémoria (1er ét.),0
+location_area,mt-pyre-3f,name,de,,,Pyroberg (2.OG),0
+location_area,mt-pyre-3f,name,en,,,Mount Pyre (3F),0
+location_area,mt-pyre-3f,name,fr,,,Mont Mémoria (2e ét.),0
+location_area,mt-pyre-4f,name,de,,,Pyroberg (3.OG),0
+location_area,mt-pyre-4f,name,en,,,Mount Pyre (4F),0
+location_area,mt-pyre-4f,name,fr,,,Mont Mémoria (3e ét.),0
+location_area,mt-pyre-5f,name,de,,,Pyroberg (4.OG),0
+location_area,mt-pyre-5f,name,en,,,Mount Pyre (5F),0
+location_area,mt-pyre-5f,name,fr,,,Mont Mémoria (4e ét.),0
+location_area,mt-pyre-6f,name,de,,,Pyroberg (5.OG),0
+location_area,mt-pyre-6f,name,en,,,Mount Pyre (6F),0
+location_area,mt-pyre-6f,name,fr,,,Mont Mémoria (5e ét.),0
+location_area,mt-pyre-outside,name,de,,,Pyroberg (außen),0
+location_area,mt-pyre-outside,name,en,,,Mount Pyre (outside),0
+location_area,mt-pyre-outside,name,fr,,,Mont Mémoria (extérieur),0
+location_area,mt-pyre-summit,name,de,,,Pyroberg (Gipfel),0
+location_area,mt-pyre-summit,name,en,,,Mount Pyre (summit),0
+location_area,mt-pyre-summit,name,fr,,,Mont Mémoria (sommet),0
 location_area,mt-silver-cave-1f,name,de,,,Silberberg (EG),0
 location_area,mt-silver-cave-1f,name,en,,,Mount Silver (1F),0
 location_area,mt-silver-cave-1f,name,fr,,,Mont Argenté (RdC),0
+location_area,mt-silver-cave-1f-top,name,de,,,Silberberg 1F top,0
+location_area,mt-silver-cave-1f-top,name,en,,,Mount Silver (1F top),0
+location_area,mt-silver-cave-1f-top,name,fr,,,Mont Argenté (RdC haut),0
 location_area,mt-silver-cave-2f,name,de,,,Silberberg (1.OG),0
 location_area,mt-silver-cave-2f,name,en,,,Mount Silver (2F),0
 location_area,mt-silver-cave-2f,name,fr,,,Mont Argenté (1er étage),0
+location_area,mt-silver-cave-3f,name,de,,,Silberberg (2.OG),0
+location_area,mt-silver-cave-3f,name,en,,,Mount Silver (3F),0
+location_area,mt-silver-cave-3f,name,fr,,,Mont Argenté (2e étage),0
+location_area,mt-silver-cave-4f,name,de,,,Silberberg (3.OG),0
+location_area,mt-silver-cave-4f,name,en,,,Mount Silver (4F),0
+location_area,mt-silver-cave-4f,name,fr,,,Mont Argenté (3e étage),0
+location_area,mt-silver-cave-mountainside,name,de,,,Silberberg (Berghang),0
+location_area,mt-silver-cave-mountainside,name,en,,,Mount Silver (mountainside),0
+location_area,mt-silver-cave-mountainside,name,fr,,,Mont Argenté (flancs),0
 location_area,mt-silver-cave-outside,name,de,,,Silberberg (außen),0
 location_area,mt-silver-cave-outside,name,en,,,Mount Silver (outside),0
 location_area,mt-silver-cave-outside,name,fr,,,Mont Argenté (extérieur),0
 location_area,mt-silver-cave-top,name,de,,,Silberberg (Gipfel),0
 location_area,mt-silver-cave-top,name,en,,,Mount Silver (top),0
 location_area,mt-silver-cave-top,name,fr,,,Mont Argenté (sommet),0
+location_area,old-chateau-2f,name,de,,,Alte Villa (1.OG),0
+location_area,old-chateau-2f,name,en,,,Old Chateau (2F),0
+location_area,old-chateau-2f,name,fr,,,Vieux Château (étage),0
+location_area,old-chateau-2f-left-room,name,de,,,Alte Villa (1.OG Zimmer links),0
+location_area,old-chateau-2f-left-room,name,en,,,Old Chateau (2F left room),0
+location_area,old-chateau-2f-left-room,name,fr,,,Vieux Château (étage pièce centre gauche),0
+location_area,old-chateau-2f-leftmost-room,name,de,,,Alte Villa (1.OG Zimmer ganz links),0
+location_area,old-chateau-2f-leftmost-room,name,en,,,Old Chateau (2F leftmost room),0
+location_area,old-chateau-2f-leftmost-room,name,fr,,,Vieux Château (étage pièce tout à gauche),0
+location_area,old-chateau-2f-middle-room,name,de,,,Alte Villa (1.OG Zimmer mitte),0
+location_area,old-chateau-2f-middle-room,name,en,,,Old Chateau (2F middle room),0
+location_area,old-chateau-2f-middle-room,name,fr,,,Vieux Château (étage pièce du centre),0
+location_area,old-chateau-2f-private-room,name,de,,,Alte Villa (1.OG privater Raum),0
+location_area,old-chateau-2f-private-room,name,en,,,Old Chateau (2F private room),0
+location_area,old-chateau-2f-private-room,name,fr,,,Vieux Château (étage pièce privée),0
+location_area,old-chateau-2f-right-room,name,de,,,Alte Villa (1.OG Zimmer rechts),0
+location_area,old-chateau-2f-right-room,name,en,,,Old Chateau (2F right room),0
+location_area,old-chateau-2f-right-room,name,fr,,,Vieux Château (étage pièce centre droite),0
+location_area,old-chateau-2f-rightmost-room,name,de,,,Alte Villa (1.OG Zimmer ganz rechts),0
+location_area,old-chateau-2f-rightmost-room,name,en,,,Old Chateau (2F rightmost room),0
+location_area,old-chateau-2f-rightmost-room,name,fr,,,Vieux Château (étage pièce tout à droite),0
+location_area,old-chateau-dining-room,name,de,,,Alte Villa (Speisesaal),0
+location_area,old-chateau-dining-room,name,en,,,Old Chateau (dining room),0
+location_area,old-chateau-dining-room,name,fr,,,Vieux Château (salle à manger),0
+location_area,old-chateau-entrance,name,de,,,Alte Villa Eingang,0
+location_area,old-chateau-entrance,name,en,,,Old Chateau (entrance),0
+location_area,old-chateau-entrance,name,fr,,,Vieux Château (entrée),0
+location_area,oreburgh-gate-1f,name,de,,,Erzelingen-Tor (EG),0
+location_area,oreburgh-gate-1f,name,en,,,Oreburgh Gate (1F),0
+location_area,oreburgh-gate-1f,name,fr,,,Entrée Charbourg (RdC),0
+location_area,oreburgh-gate-b1f,name,de,,,Erzelingen-Tor (1.UG),0
+location_area,oreburgh-gate-b1f,name,en,,,Oreburgh Gate (B1F),0
+location_area,oreburgh-gate-b1f,name,fr,,,Entrée Charbourg (sous-sol),0
+location_area,oreburgh-mine-1f,name,de,,,Erzelingen-Mine (EG),0
+location_area,oreburgh-mine-1f,name,en,,,Oreburgh mine (1F),0
+location_area,oreburgh-mine-1f,name,fr,,,Mine Charbourg (RdC),0
+location_area,oreburgh-mine-b1f,name,de,,,Erzelingen-Mine (1.UG),0
+location_area,oreburgh-mine-b1f,name,en,,,Oreburgh mine (B1F),0
+location_area,oreburgh-mine-b1f,name,fr,,,Mine Charbourg (sous-sol),0
 location_area,pokemon-mansion-1f,name,de,,,Pokémon-Haus (EG),0
 location_area,pokemon-mansion-1f,name,en,,,Pokemon Mansion (1F),0
 location_area,pokemon-mansion-1f,name,fr,,,Manoir Pokémon (RdC),0
@@ -39175,12 +39403,126 @@ location_area,seafoam-islands-b3f,name,fr,,,Iles Ecume (3e s-sol),0
 location_area,seafoam-islands-b4f,name,de,,,Seeschauminseln (4.UG),0
 location_area,seafoam-islands-b4f,name,en,,,Seafoam Islands (B4F),0
 location_area,seafoam-islands-b4f,name,fr,,,Iles Ecume (4e s-sol),0
+location_area,shoal-cave-b1f,name,de,,,Brandungshöhle (1.UG),0
+location_area,shoal-cave-b1f,name,en,,,Shoal Cave (B1F),0
+location_area,shoal-cave-b1f,name,fr,,,Grotte Tréfonds (sous-sol),0
+location_area,shoal-cave-b2f,name,de,,,Küstenhöhle (2.UG),0
+location_area,shoal-cave-b2f,name,en,,,Shoal Cave (B2F),0
+location_area,shoal-cave-b2f,name,fr,,,Grotte Tréfonds (2e s-sol),0
+location_area,shoal-cave-b3f,name,de,,,Küstenhöhle (3.UG),0
+location_area,shoal-cave-b3f,name,en,,,Shoal Cave (B3F),0
+location_area,shoal-cave-b3f,name,fr,,,Grotte Tréfonds (3e s-sol),0
+location_area,shoal-cave-high-tide,name,de,,,Küstenhöhle (Flut),0
+location_area,shoal-cave-high-tide,name,en,,,Shoal Cave (high tide),0
+location_area,shoal-cave-high-tide,name,fr,,,Grotte Tréfonds (marée haute),0
+location_area,shoal-cave-low-tide,name,de,,,Küstenhöhle (Ebbe),0
+location_area,shoal-cave-low-tide,name,en,,,Shoal Cave (low tide),0
+location_area,shoal-cave-low-tide,name,fr,,,Grotte Tréfonds (marée basse),0
+location_area,sinnoh-victory-road-1f,name,de,,,Siegesstraße (EG),0
+location_area,sinnoh-victory-road-1f,name,en,,,Victory Road (1F),0
+location_area,sinnoh-victory-road-1f,name,fr,,,Route Victoire (RdC),0
+location_area,sinnoh-victory-road-2f,name,de,,,Siegesstraße (1.OG),0
+location_area,sinnoh-victory-road-2f,name,en,,,Victory Road (2F),0
+location_area,sinnoh-victory-road-2f,name,fr,,,Route Victoire (étage),0
+location_area,sinnoh-victory-road-b1f,name,de,,,Siegesstraße (1.UG),0
+location_area,sinnoh-victory-road-b1f,name,en,,,Victory Road (B1F),0
+location_area,sinnoh-victory-road-b1f,name,fr,,,Route Victoire (sous-sol),0
+location_area,sinnoh-victory-road-inside,name,de,,,Siegesstraße inside,0
+location_area,sinnoh-victory-road-inside,name,en,,,Victory Road (inside),0
+location_area,sinnoh-victory-road-inside,name,fr,,,Route Victoire (intérieur),0
+location_area,sinnoh-victory-road-inside-b1f,name,de,,,"Siegesstraße (innen, 1.UG)",0
+location_area,sinnoh-victory-road-inside-b1f,name,en,,,Victory Road (inside B1F),0
+location_area,sinnoh-victory-road-inside-b1f,name,fr,,,Route Victoire (intérieur sous-sol),0
+location_area,sinnoh-victory-road-inside-exit,name,de,,,"Siegesstraße (innen, Ausgang)",0
+location_area,sinnoh-victory-road-inside-exit,name,en,,,Victory Road (inside exit),0
+location_area,sinnoh-victory-road-inside-exit,name,fr,,,"Route Victoire (intérieur, sortie)",0
+location_area,sky-pillar-1f,name,de,,,Himmelsturm (EG),0
+location_area,sky-pillar-1f,name,en,,,Sky Pillar (1F),0
+location_area,sky-pillar-1f,name,fr,,,Pilier Céleste (RdC),0
+location_area,sky-pillar-3f,name,de,,,Himmelsturm (2.OG),0
+location_area,sky-pillar-3f,name,en,,,Sky Pillar (3F),0
+location_area,sky-pillar-3f,name,fr,,,Pilier Céleste (2e ét.),0
+location_area,sky-pillar-5f,name,de,,,Himmelsturm (4.OG),0
+location_area,sky-pillar-5f,name,en,,,Sky Pillar (5F),0
+location_area,sky-pillar-5f,name,fr,,,Pilier Céleste (4e ét.),0
 location_area,slowpoke-well-1f,name,de,,,Flegmon-Brunnen (EG),0
 location_area,slowpoke-well-1f,name,en,,,Slowpoke Well (1F),0
 location_area,slowpoke-well-1f,name,fr,,,Puits RAMOLOSS (RdC),0
 location_area,slowpoke-well-b1f,name,de,,,Flegmon-Brunnen (1.UG),0
 location_area,slowpoke-well-b1f,name,en,,,Slowpoke Well (B1F),0
 location_area,slowpoke-well-b1f,name,fr,,,Puits RAMOLOSS (Sous-sol),0
+location_area,snowpoint-temple-1f,name,de,,,Blizzach-Tempel (EG),0
+location_area,snowpoint-temple-1f,name,en,,,Snowpoint Temple (1F),0
+location_area,snowpoint-temple-1f,name,fr,,,Temple Frimapic (RdC),0
+location_area,snowpoint-temple-b1f,name,de,,,Blizzach-Tempel (1.UG),0
+location_area,snowpoint-temple-b1f,name,en,,,Snowpoint Temple (B1F),0
+location_area,snowpoint-temple-b1f,name,fr,,,Temple Frimapic (1er s-sol),0
+location_area,snowpoint-temple-b2f,name,de,,,Blizzach-Tempel (2.UG),0
+location_area,snowpoint-temple-b2f,name,en,,,Snowpoint Temple (B2F),0
+location_area,snowpoint-temple-b2f,name,fr,,,Temple Frimapic (2e s-sol),0
+location_area,snowpoint-temple-b3f,name,de,,,Blizzach-Tempel (3.UG),0
+location_area,snowpoint-temple-b3f,name,en,,,Snowpoint Temple (B3F),0
+location_area,snowpoint-temple-b3f,name,fr,,,Temple Frimapic (3e s-sol),0
+location_area,snowpoint-temple-b4f,name,de,,,Blizzach-Tempel (4.UG),0
+location_area,snowpoint-temple-b4f,name,en,,,Snowpoint Temple (B4F),0
+location_area,snowpoint-temple-b4f,name,fr,,,Temple Frimapic (4e s-sol),0
+location_area,snowpoint-temple-b5f,name,de,,,Blizzach-Tempel (5.UG),0
+location_area,snowpoint-temple-b5f,name,en,,,Snowpoint Temple (B5F),0
+location_area,snowpoint-temple-b5f,name,fr,,,Temple Frimapic (5e s-sol),0
+location_area,solaceon-ruins-1f,name,de,,,Trostu-Ruinen (EG),0
+location_area,solaceon-ruins-1f,name,en,,,Solaceon Ruins (1F),0
+location_area,solaceon-ruins-1f,name,fr,,,Ruines Bonville (RdC),0
+location_area,solaceon-ruins-2f,name,de,,,Trostu-Ruinen (1.OG),0
+location_area,solaceon-ruins-2f,name,en,,,Solaceon Ruins (2F),0
+location_area,solaceon-ruins-2f,name,fr,,,Ruines Bonville (étage),0
+location_area,solaceon-ruins-b1f-a,name,de,,,Trostu-Ruinen (1.UG A),0
+location_area,solaceon-ruins-b1f-a,name,en,,,Solaceon Ruins (B1F A),0
+location_area,solaceon-ruins-b1f-a,name,fr,,,Ruines Bonville (1er s-sol A),0
+location_area,solaceon-ruins-b1f-b,name,de,,,Trostu-Ruinen (1.UG B),0
+location_area,solaceon-ruins-b1f-b,name,en,,,Solaceon Ruins (B1F B),0
+location_area,solaceon-ruins-b1f-b,name,fr,,,Ruines Bonville (1er s-sol B),0
+location_area,solaceon-ruins-b1f-c,name,de,,,Trostu-Ruinen (1.UG C),0
+location_area,solaceon-ruins-b1f-c,name,en,,,Solaceon Ruins (B1F C),0
+location_area,solaceon-ruins-b1f-c,name,fr,,,Ruines Bonville (1er s-sol C),0
+location_area,solaceon-ruins-b2f-a,name,de,,,Trostu-Ruinen (2.UG A),0
+location_area,solaceon-ruins-b2f-a,name,en,,,Solaceon Ruins (B2F A),0
+location_area,solaceon-ruins-b2f-a,name,fr,,,Ruines Bonville (2e s-sol A),0
+location_area,solaceon-ruins-b2f-b,name,de,,,Trostu-Ruinen (2.UG B),0
+location_area,solaceon-ruins-b2f-b,name,en,,,Solaceon Ruins (B2F B),0
+location_area,solaceon-ruins-b2f-b,name,fr,,,Ruines Bonville (2e s-sol B),0
+location_area,solaceon-ruins-b2f-c,name,de,,,Trostu-Ruinen (2.UG C),0
+location_area,solaceon-ruins-b2f-c,name,en,,,Solaceon Ruins (B2F C),0
+location_area,solaceon-ruins-b2f-c,name,fr,,,Ruines Bonville (2e s-sol C),0
+location_area,solaceon-ruins-b3f-a,name,de,,,Trostu-Ruinen (3.UG A),0
+location_area,solaceon-ruins-b3f-a,name,en,,,Solaceon Ruins (B3F A),0
+location_area,solaceon-ruins-b3f-a,name,fr,,,Ruines Bonville (3e s-sol A),0
+location_area,solaceon-ruins-b3f-b,name,de,,,Trostu-Ruinen (3.UG B),0
+location_area,solaceon-ruins-b3f-b,name,en,,,Solaceon Ruins (B3F B),0
+location_area,solaceon-ruins-b3f-b,name,fr,,,Ruines Bonville (3e s-sol B),0
+location_area,solaceon-ruins-b3f-c,name,de,,,Trostu-Ruinen (3.UG C),0
+location_area,solaceon-ruins-b3f-c,name,en,,,Solaceon Ruins (B3F C),0
+location_area,solaceon-ruins-b3f-c,name,fr,,,Ruines Bonville (3e s-sol C),0
+location_area,solaceon-ruins-b3f-d,name,de,,,Trostu-Ruinen (3.UG D),0
+location_area,solaceon-ruins-b3f-d,name,en,,,Solaceon Ruins (B3F D),0
+location_area,solaceon-ruins-b3f-d,name,fr,,,Ruines Bonville (3e s-sol D),0
+location_area,solaceon-ruins-b3f-e,name,de,,,Trostu-Ruinen (3.UG E),0
+location_area,solaceon-ruins-b3f-e,name,en,,,Solaceon Ruins (B3F E),0
+location_area,solaceon-ruins-b3f-e,name,fr,,,Ruines Bonville (3e s-sol E),0
+location_area,solaceon-ruins-b4f-a,name,de,,,Trostu-Ruinen (4.UG A),0
+location_area,solaceon-ruins-b4f-a,name,en,,,Solaceon Ruins (B4F A),0
+location_area,solaceon-ruins-b4f-a,name,fr,,,Ruines Bonville (4e s-sol A),0
+location_area,solaceon-ruins-b4f-b,name,de,,,Trostu-Ruinen (4.UG B),0
+location_area,solaceon-ruins-b4f-b,name,en,,,Solaceon Ruins (B4F B),0
+location_area,solaceon-ruins-b4f-b,name,fr,,,Ruines Bonville (4e s-sol B),0
+location_area,solaceon-ruins-b4f-c,name,de,,,Trostu-Ruinen (4.UG C),0
+location_area,solaceon-ruins-b4f-c,name,en,,,Solaceon Ruins (B4F C),0
+location_area,solaceon-ruins-b4f-c,name,fr,,,Ruines Bonville (4e s-sol C),0
+location_area,solaceon-ruins-b4f-d,name,de,,,Trostu-Ruinen (4.UG D),0
+location_area,solaceon-ruins-b4f-d,name,en,,,Solaceon Ruins (B4F D),0
+location_area,solaceon-ruins-b4f-d,name,fr,,,Ruines Bonville (4e s-sol D),0
+location_area,solaceon-ruins-b5f,name,de,,,Trostu-Ruinen (5.UG),0
+location_area,solaceon-ruins-b5f,name,en,,,Solaceon Ruins (B5F),0
+location_area,solaceon-ruins-b5f,name,fr,,,Ruines Bonville (5e s-sol),0
 location_area,sprout-tower-2f,name,de,,,Knofensa-Turm (1.OG),0
 location_area,sprout-tower-2f,name,en,,,Sprout Tower (2F),0
 location_area,sprout-tower-2f,name,fr,,,Tour CHETIFLOR (1er ét.),0
@@ -39196,6 +39538,12 @@ location_area,union-cave-b1f,name,fr,,,Caves Jumelles (1er s-sol),0
 location_area,union-cave-b2f,name,de,,,Einheitstunnel (2.UG),0
 location_area,union-cave-b2f,name,en,,,Union Cave (B2F),0
 location_area,union-cave-b2f,name,fr,,,Caves Jumelles (2e s-sol),0
+location_area,wayward-cave-1f,name,de,,,Bizarre Höhle (EG),0
+location_area,wayward-cave-1f,name,en,,,Wayward Cave (1F),0
+location_area,wayward-cave-1f,name,fr,,,Grotte Revèche (RdC),0
+location_area,wayward-cave-b1f,name,de,,,Bizarre Höhle (1.UG),0
+location_area,wayward-cave-b1f,name,en,,,Wayward Cave (B1F),0
+location_area,wayward-cave-b1f,name,fr,,,Grotte Revèche (sous-sol),0
 location_area,whirl-islands-1f,name,de,,,Strudelinseln (EG),0
 location_area,whirl-islands-1f,name,en,,,Whirl Islands (1F),0
 location_area,whirl-islands-1f,name,fr,,,Tourb'Iles (RdC),0
