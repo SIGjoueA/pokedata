@@ -8256,6 +8256,16 @@ item,94,name,ja,,,あまいミツ,1
 item,94,name,ko,,,달콤한꿀,1
 item,94,name,zh-Hans,,,甜甜蜜,1
 item,94,name,zh-Hant,,,甜甜蜜,1
+item,103,name,de,,,Altbernstein,1
+item,103,name,en,,,Old Amber,1
+item,103,name,es,,,Ámbar Viejo,1
+item,103,name,es-419,,,Ámbar Viejo,1
+item,103,name,fr,,,Vieil Ambre,1
+item,103,name,it,,,Ambra antica,1
+item,103,name,ja,,,ひみつのコハク,1
+item,103,name,ko,,,비밀의호박,1
+item,103,name,zh-Hans,,,秘密琥珀,1
+item,103,name,zh-Hant,,,秘密琥珀,1
 item,106,name,de,,,Steinknochen,1
 item,106,name,en,,,Rare Bone,1
 item,106,name,es,,,Hueso Raro,1
@@ -10986,6 +10996,26 @@ item,464,name,ja,,,くろぼんぐり,1
 item,464,name,ko,,,검은규토리,1
 item,464,name,zh-Hans,,,黑球果,1
 item,464,name,zh-Hant,,,黑球果,1
+item,467,name,de,,,Roter Edelstein,1
+item,467,name,en,,,Red Orb,1
+item,467,name,es,,,Prisma Rojo,1
+item,467,name,es-419,,,Prisma Rojo,1
+item,467,name,fr,,,Gemme Rouge,1
+item,467,name,it,,,Gemma rossa,1
+item,467,name,ja,,,べにいろのたま,1
+item,467,name,ko,,,주홍구슬,1
+item,467,name,zh-Hans,,,朱红色宝珠,1
+item,467,name,zh-Hant,,,朱紅色寶珠,1
+item,468,name,de,,,Blauer Edelstein,1
+item,468,name,en,,,Blue Orb,1
+item,468,name,es,,,Prisma Azul,1
+item,468,name,es-419,,,Prisma Azul,1
+item,468,name,fr,,,Gemme Bleue,1
+item,468,name,it,,,Gemma blu,1
+item,468,name,ja,,,あいいろのたま,1
+item,468,name,ko,,,쪽빛구슬,1
+item,468,name,zh-Hans,,,靛蓝色宝珠,1
+item,468,name,zh-Hant,,,靛藍色寶珠,1
 item,537,name,de,,,Meteorit,1
 item,537,name,en,,,Meteorite,1
 item,537,name,es,,,Meteorito,1
@@ -10996,6 +11026,46 @@ item,537,name,ja,,,いんせき,1
 item,537,name,ko,,,운석,1
 item,537,name,zh-Hans,,,陨石,1
 item,537,name,zh-Hant,,,隕石,1
+item,563,name,de,,,Aquamodul,1
+item,563,name,en,,,Douse Drive,1
+item,563,name,es,,,HidroROM,1
+item,563,name,es-419,,,HidroROM,1
+item,563,name,fr,,,Module Aqua,1
+item,563,name,it,,,Idromodulo,1
+item,563,name,ja,,,アクアカセット,1
+item,563,name,ko,,,아쿠아카세트,1
+item,563,name,zh-Hans,,,水流卡带,1
+item,563,name,zh-Hant,,,水流卡帶,1
+item,564,name,de,,,Blitzmodul,1
+item,564,name,en,,,Shock Drive,1
+item,564,name,es,,,FulgoROM,1
+item,564,name,es-419,,,FulgoROM,1
+item,564,name,fr,,,Module Choc,1
+item,564,name,it,,,Voltmodulo,1
+item,564,name,ja,,,イナズマカセット,1
+item,564,name,ko,,,번개카세트,1
+item,564,name,zh-Hans,,,闪电卡带,1
+item,564,name,zh-Hant,,,閃電卡帶,1
+item,565,name,de,,,Flammenmodul,1
+item,565,name,en,,,Burn Drive,1
+item,565,name,es,,,PiroROM,1
+item,565,name,es-419,,,PiroROM,1
+item,565,name,fr,,,Module Pyro,1
+item,565,name,it,,,Piromodulo,1
+item,565,name,ja,,,ブレイズカセット,1
+item,565,name,ko,,,블레이즈카세트,1
+item,565,name,zh-Hans,,,火焰卡带,1
+item,565,name,zh-Hant,,,火焰卡帶,1
+item,566,name,de,,,Gefriermodul,1
+item,566,name,en,,,Chill Drive,1
+item,566,name,es,,,CrioROM,1
+item,566,name,es-419,,,CrioROM,1
+item,566,name,fr,,,Module Cryo,1
+item,566,name,it,,,Gelomodulo,1
+item,566,name,ja,,,フリーズカセット,1
+item,566,name,ko,,,프리즈카세트,1
+item,566,name,zh-Hans,,,冰冻卡带,1
+item,566,name,zh-Hant,,,冰凍卡帶,1
 item,580,name,de,,,Schönschuppe,1
 item,580,name,en,,,Prism Scale,1
 item,580,name,es,,,Escama Bella,1
@@ -11616,6 +11686,26 @@ item,700,name,ja,,,カメックスナイト,1
 item,700,name,ko,,,거북왕나이트,1
 item,700,name,zh-Hans,,,水箭龟进化石,1
 item,700,name,zh-Hant,,,水箭龜進化石,1
+item,701,name,de,,,Mewtunit X,1
+item,701,name,en,,,Mewtwonite X,1
+item,701,name,es,,,Mewtwoita X,1
+item,701,name,es-419,,,Mewtwoita X,1
+item,701,name,fr,,,Mewtwoïte X,1
+item,701,name,it,,,Mewtwoite X,1
+item,701,name,ja,,,ミュウツナイトＸ,1
+item,701,name,ko,,,뮤츠나이트X,1
+item,701,name,zh-Hans,,,超梦进化石Ｘ,1
+item,701,name,zh-Hant,,,超夢進化石Ｘ,1
+item,702,name,de,,,Mewtunit Y,1
+item,702,name,en,,,Mewtwonite Y,1
+item,702,name,es,,,Mewtwoita Y,1
+item,702,name,es-419,,,Mewtwoita Y,1
+item,702,name,fr,,,Mewtwoïte Y,1
+item,702,name,it,,,Mewtwoite Y,1
+item,702,name,ja,,,ミュウツナイトＹ,1
+item,702,name,ko,,,뮤츠나이트Y,1
+item,702,name,zh-Hans,,,超梦进化石Ｙ,1
+item,702,name,zh-Hant,,,超夢進化石Ｙ,1
 item,703,name,de,,,Lohgocknit,1
 item,703,name,en,,,Blazikenite,1
 item,703,name,es,,,Blazikenita,1
@@ -11846,6 +11936,26 @@ item,728,name,ja,,,ミアレガレット,1
 item,728,name,ko,,,미르갈레트,1
 item,728,name,zh-Hans,,,密阿雷格雷派饼,1
 item,728,name,zh-Hant,,,密阿雷格雷派餅,1
+item,729,name,de,,,Kieferfossil,1
+item,729,name,en,,,Jaw Fossil,1
+item,729,name,es,,,Fósil Mandíbula,1
+item,729,name,es-419,,,Fósil Mandíbula,1
+item,729,name,fr,,,Fossile Mâchoire,1
+item,729,name,it,,,Fossilmascella,1
+item,729,name,ja,,,アゴのカセキ,1
+item,729,name,ko,,,턱화석,1
+item,729,name,zh-Hans,,,颚之化石,1
+item,729,name,zh-Hant,,,顎之化石,1
+item,730,name,de,,,Flossenfossil,1
+item,730,name,en,,,Sail Fossil,1
+item,730,name,es,,,Fósil Aleta,1
+item,730,name,es-419,,,Fósil Aleta,1
+item,730,name,fr,,,Fossile Nageoire,1
+item,730,name,it,,,Fossilpinna,1
+item,730,name,ja,,,ヒレのカセキ,1
+item,730,name,ko,,,지느러미화석,1
+item,730,name,zh-Hans,,,鳍之化石,1
+item,730,name,zh-Hant,,,鰭之化石,1
 item,731,name,de,,,Feenjuwel,1
 item,731,name,en,,,Fairy Gem,1
 item,731,name,es,,,Gema Hada,1
@@ -11866,6 +11976,16 @@ item,732,name,ja,,,たんけんこころえ,1
 item,732,name,ko,,,탐험수칙,1
 item,732,name,zh-Hans,,,探险心得,1
 item,732,name,zh-Hant,,,探險心得,1
+item,733,name,de,,,Liftschlüssel,1
+item,733,name,en,,,Elevator Key,1
+item,733,name,es,,,Llave del Ascensor,1
+item,733,name,es-419,,,Llave del Elevador,1
+item,733,name,fr,,,Clé Ascenseur,1
+item,733,name,it,,,Chiave ascensore,1
+item,733,name,ja,,,エレベータのキー,1
+item,733,name,ko,,,엘리베이터키,1
+item,733,name,zh-Hans,,,电梯钥匙,1
+item,733,name,zh-Hant,,,電梯鑰匙,1
 item,745,name,de,,,TM96,1
 item,745,name,en,,,TM96,1
 item,745,name,es,,,MT96,1
@@ -11916,6 +12036,26 @@ item,749,name,ja,,,わざマシン１００,1
 item,749,name,ko,,,기술머신100,1
 item,749,name,zh-Hans,,,招式学习器１００,1
 item,749,name,zh-Hant,,,招式學習器１００,1
+item,760,name,de,,,Latiasnit,1
+item,760,name,en,,,Latiasite,1
+item,760,name,es,,,Latiasita,1
+item,760,name,es-419,,,Latiasita,1
+item,760,name,fr,,,Latiasite,1
+item,760,name,it,,,Latiasite,1
+item,760,name,ja,,,ラティアスナイト,1
+item,760,name,ko,,,라티아스나이트,1
+item,760,name,zh-Hans,,,拉帝亚斯进化石,1
+item,760,name,zh-Hant,,,拉帝亞斯進化石,1
+item,761,name,de,,,Latiosnit,1
+item,761,name,en,,,Latiosite,1
+item,761,name,es,,,Latiosita,1
+item,761,name,es-419,,,Latiosita,1
+item,761,name,fr,,,Latiosite,1
+item,761,name,it,,,Latiosite,1
+item,761,name,ja,,,ラティオスナイト,1
+item,761,name,ko,,,라티오스나이트,1
+item,761,name,zh-Hans,,,拉帝欧斯进化石,1
+item,761,name,zh-Hant,,,拉帝歐斯進化石,1
 item,765,name,de,,,Yantara-Sablé,1
 item,765,name,en,,,Shalour Sable,1
 item,765,name,es,,,Galleta Yantra,1
@@ -12046,6 +12186,16 @@ item,804,name,ja,,,オニゴーリナイト,1
 item,804,name,ko,,,얼음귀신나이트,1
 item,804,name,zh-Hans,,,冰鬼护进化石,1
 item,804,name,zh-Hant,,,冰鬼護進化石,1
+item,805,name,de,,,Diancienit,1
+item,805,name,en,,,Diancite,1
+item,805,name,es,,,Diancita,1
+item,805,name,es-419,,,Diancita,1
+item,805,name,fr,,,Diancite,1
+item,805,name,it,,,Diancite,1
+item,805,name,ja,,,ディアンシナイト,1
+item,805,name,ko,,,디안시나이트,1
+item,805,name,zh-Hans,,,蒂安希进化石,1
+item,805,name,zh-Hant,,,蒂安希進化石,1
 item,806,name,de,,,Banngefäß,1
 item,806,name,en,,,Prison Bottle,1
 item,806,name,es,,,Vasija de Castigo,1
@@ -12126,6 +12276,16 @@ item,883,name,ja,,,ビビリだま,1
 item,883,name,ko,,,주눅구슬,1
 item,883,name,zh-Hans,,,胆怯球,1
 item,883,name,zh-Hant,,,膽怯球,1
+item,884,name,de,,,Zygarde-Würfel,1
+item,884,name,en,,,Zygarde Cube,1
+item,884,name,es,,,Arca de Zygarde,1
+item,884,name,es-419,,,Arca de Zygarde,1
+item,884,name,fr,,,Boîte Zygarde,1
+item,884,name,it,,,Teca Zygarde,1
+item,884,name,ja,,,ジガルデキューブ,1
+item,884,name,ko,,,지가르데큐브,1
+item,884,name,zh-Hans,,,基格尔德多面体,1
+item,884,name,zh-Hant,,,基格爾德多面體,1
 item,885,name,de,,,Eisstein,1
 item,885,name,en,,,Ice Stone,1
 item,885,name,es,,,Piedra Hielo,1
@@ -18456,6 +18616,26 @@ item,2240,name,ja,,,ユキメノコナイト,1
 item,2240,name,ko,,,눈여아나이트,1
 item,2240,name,zh-Hans,,,雪妖女进化石,1
 item,2240,name,zh-Hant,,,雪妖女進化石,1
+item,2241,name,de,,,Heatranit,1
+item,2241,name,en,,,Heatranite,1
+item,2241,name,es,,,Heatranita,1
+item,2241,name,es-419,,,Heatranita,1
+item,2241,name,fr,,,Heatranite,1
+item,2241,name,it,,,Heatranite,1
+item,2241,name,ja,,,ヒードラナイト,1
+item,2241,name,ko,,,히드런나이트,1
+item,2241,name,zh-Hans,,,席多蓝恩进化石,1
+item,2241,name,zh-Hant,,,席多藍恩進化石,1
+item,2242,name,de,,,Darkrainit,1
+item,2242,name,en,,,Darkranite,1
+item,2242,name,es,,,Darkrainita,1
+item,2242,name,es-419,,,Darkrainita,1
+item,2242,name,fr,,,Darkraïte,1
+item,2242,name,it,,,Darkraite,1
+item,2242,name,ja,,,ダークライナイト,1
+item,2242,name,ko,,,다크라이나이트,1
+item,2242,name,zh-Hans,,,达克莱伊进化石,1
+item,2242,name,zh-Hant,,,達克萊伊進化石,1
 item,2243,name,de,,,Flambirexonit,1
 item,2243,name,en,,,Emboarite,1
 item,2243,name,es,,,Emboarita,1
@@ -18606,6 +18786,16 @@ item,2257,name,ja,,,ルチャブルナイト,1
 item,2257,name,ko,,,루차불나이트,1
 item,2257,name,zh-Hans,,,摔角鹰人进化石,1
 item,2257,name,zh-Hant,,,摔角鷹人進化石,1
+item,2258,name,de,,,Zygardenit,1
+item,2258,name,en,,,Zygardite,1
+item,2258,name,es,,,Zygardita,1
+item,2258,name,es-419,,,Zygardita,1
+item,2258,name,fr,,,Zygardite,1
+item,2258,name,it,,,Zygardite,1
+item,2258,name,ja,,,ジガルデナイト,1
+item,2258,name,ko,,,지가르데나이트,1
+item,2258,name,zh-Hans,,,基格尔德进化石,1
+item,2258,name,zh-Hant,,,基格爾德進化石,1
 item,2259,name,de,,,Sen-Longnit,1
 item,2259,name,en,,,Drampanite,1
 item,2259,name,es,,,Drampanita,1
@@ -18616,6 +18806,16 @@ item,2259,name,ja,,,ジジーロナイト,1
 item,2259,name,ko,,,할비롱나이트,1
 item,2259,name,zh-Hans,,,老翁龙进化石,1
 item,2259,name,zh-Hant,,,老翁龍進化石,1
+item,2260,name,de,,,Zeraoranit,1
+item,2260,name,en,,,Zeraorite,1
+item,2260,name,es,,,Zeraoranita,1
+item,2260,name,es-419,,,Zeraoranita,1
+item,2260,name,fr,,,Zeraorite,1
+item,2260,name,it,,,Zeraorite,1
+item,2260,name,ja,,,ゼラオラナイト,1
+item,2260,name,ko,,,제라오라나이트,1
+item,2260,name,zh-Hans,,,捷拉奥拉进化石,1
+item,2260,name,zh-Hant,,,捷拉奧拉進化石,1
 item,2261,name,de,,,Legiosnit,1
 item,2261,name,en,,,Falinksite,1
 item,2261,name,es,,,Falinksita,1
@@ -18736,6 +18936,16 @@ item,2272,name,ja,,,グソクムシャナイト,1
 item,2272,name,ko,,,갑주무사나이트,1
 item,2272,name,zh-Hans,,,具甲武者进化石,1
 item,2272,name,zh-Hant,,,具甲武者進化石,1
+item,2273,name,de,,,Magearnanit,1
+item,2273,name,en,,,Magearnite,1
+item,2273,name,es,,,Magearnita,1
+item,2273,name,es-419,,,Magearnita,1
+item,2273,name,fr,,,Magearnite,1
+item,2273,name,it,,,Magearnite,1
+item,2273,name,ja,,,マギアナイト,1
+item,2273,name,ko,,,마기아나이트,1
+item,2273,name,zh-Hans,,,玛机雅娜进化石,1
+item,2273,name,zh-Hant,,,瑪機雅娜進化石,1
 item,2274,name,de,,,Halupenjonit,1
 item,2274,name,en,,,Scovillainite,1
 item,2274,name,es,,,Scovillainita,1
@@ -18756,6 +18966,16 @@ item,2275,name,ja,,,セグレイブナイト,1
 item,2275,name,ko,,,드닐레이브나이트,1
 item,2275,name,zh-Hans,,,戟脊龙进化石,1
 item,2275,name,zh-Hant,,,戟脊龍進化石,1
+item,2276,name,de,,,Nigiraginit,1
+item,2276,name,en,,,Tatsugirinite,1
+item,2276,name,es,,,Tatsugirita,1
+item,2276,name,es-419,,,Tatsugirita,1
+item,2276,name,fr,,,Nigirigonite,1
+item,2276,name,it,,,Tatsugirite,1
+item,2276,name,ja,,,シャリタツナイト,1
+item,2276,name,ko,,,싸리용나이트,1
+item,2276,name,zh-Hans,,,米立龙进化石,1
+item,2276,name,zh-Hant,,,米立龍進化石,1
 item,2277,name,de,,,Lumifloranit,1
 item,2277,name,en,,,Glimmoranite,1
 item,2277,name,es,,,Glimmoranita,1
@@ -19706,6 +19926,656 @@ item,12557,name,ja,,,ゼロの秘宝,1
 item,12557,name,ko,,,제로의 비보,1
 item,12557,name,zh-Hans,,,零之秘宝,1
 item,12557,name,zh-Hant,,,零之秘寶,1
+item,12558,name,de,,,Meistersamen,1
+item,12558,name,en,,,Seed of Mastery,1
+item,12558,name,es,,,Semilla Dominio,1
+item,12558,name,es-419,,,Semilla Dominio,1
+item,12558,name,fr,,,Graine Maîtrise,1
+item,12558,name,it,,,Seme padronanza,1
+item,12558,name,ja,,,かいでんのタネ,1
+item,12558,name,ko,,,숙달의씨,1
+item,12558,name,zh-Hans,,,精通种子,1
+item,12558,name,zh-Hant,,,精通種子,1
+item,12588,name,de,,,Zimmerschlüssel 202,1
+item,12588,name,en,,,Key to Room 202,1
+item,12588,name,es,,,Llave Habitación 202,1
+item,12588,name,es-419,,,Llave Habitación 202,1
+item,12588,name,fr,,,Clé de la Chambre 202,1
+item,12588,name,it,,,Chiave stanza 202,1
+item,12588,name,ja,,,２０２ごうしつのカギ,1
+item,12588,name,ko,,,202호실열쇠,1
+item,12588,name,zh-Hans,,,２０２号客房的钥匙,1
+item,12588,name,zh-Hant,,,２０２號客房的鑰匙,1
+item,12589,name,de,,,Illumina-Gigalette,1
+item,12589,name,en,,,Super Lumiose Galette,1
+item,12589,name,es,,,Supergalette Luminalia,1
+item,12589,name,es-419,,,Supergalette Luminalia,1
+item,12589,name,fr,,,Galette de Choc,1
+item,12589,name,it,,,Pan di Lumi speciale,1
+item,12589,name,ja,,,すごいミアレガレット,1
+item,12589,name,ko,,,대단한미르갈레트,1
+item,12589,name,zh-Hans,,,厉害密阿雷格雷派饼,1
+item,12589,name,zh-Hant,,,厲害密阿雷格雷派餅,1
+item,12590,name,de,,,Laborpass A,1
+item,12590,name,en,,,Lab Key Card A,1
+item,12590,name,es,,,Llave Laboratorio A,1
+item,12590,name,es-419,,,Llave Laboratorio A,1
+item,12590,name,fr,,,Passe du Labo A,1
+item,12590,name,it,,,Chiave laboratorio A,1
+item,12590,name,ja,,,ラボのカードキーＡ,1
+item,12590,name,ko,,,랩카드키A,1
+item,12590,name,zh-Hans,,,研究所的钥匙卡Ａ,1
+item,12590,name,zh-Hant,,,研究所的鑰匙卡Ａ,1
+item,12591,name,de,,,Laborpass B,1
+item,12591,name,en,,,Lab Key Card B,1
+item,12591,name,es,,,Llave Laboratorio B,1
+item,12591,name,es-419,,,Llave Laboratorio B,1
+item,12591,name,fr,,,Passe du Labo B,1
+item,12591,name,it,,,Chiave laboratorio B,1
+item,12591,name,ja,,,ラボのカードキーＢ,1
+item,12591,name,ko,,,랩카드키B,1
+item,12591,name,zh-Hans,,,研究所的钥匙卡Ｂ,1
+item,12591,name,zh-Hant,,,研究所的鑰匙卡Ｂ,1
+item,12592,name,de,,,Laborpass C,1
+item,12592,name,en,,,Lab Key Card C,1
+item,12592,name,es,,,Llave Laboratorio C,1
+item,12592,name,es-419,,,Llave Laboratorio C,1
+item,12592,name,fr,,,Passe du Labo C,1
+item,12592,name,it,,,Chiave laboratorio C,1
+item,12592,name,ja,,,ラボのカードキーＣ,1
+item,12592,name,ko,,,랩카드키C,1
+item,12592,name,zh-Hans,,,研究所的钥匙卡Ｃ,1
+item,12592,name,zh-Hant,,,研究所的鑰匙卡Ｃ,1
+item,12595,name,de,,,Kieselstein,1
+item,12595,name,en,,,Pebble,1
+item,12595,name,es,,,Piedrecita,1
+item,12595,name,es-419,,,Piedrita,1
+item,12595,name,fr,,,Caillou,1
+item,12595,name,it,,,Sasso,1
+item,12595,name,ja,,,いしころ,1
+item,12595,name,ko,,,돌멩이,1
+item,12595,name,zh-Hans,,,小石头,1
+item,12595,name,zh-Hant,,,小石頭,1
+item,12596,name,de,,,Besonderer Ring,1
+item,12596,name,en,,,Cherished Ring,1
+item,12596,name,es,,,Anillo Preciado,1
+item,12596,name,es-419,,,Anillo Entrañable,1
+item,12596,name,fr,,,Bague Souvenirs,1
+item,12596,name,it,,,Anello prezioso,1
+item,12596,name,ja,,,おもいでのゆびわ,1
+item,12596,name,ko,,,추억의반지,1
+item,12596,name,zh-Hans,,,纪念戒指,1
+item,12596,name,zh-Hant,,,紀念戒指,1
+item,12597,name,de,,,Signierter Anhänger,1
+item,12597,name,en,,,Autographed Plush,1
+item,12597,name,es,,,Amuleto de Naria Firmado,1
+item,12597,name,es-419,,,Nariamuleto Autografiado,1
+item,12597,name,fr,,,Naricâline Dédicacée,1
+item,12597,name,it,,,Peluche autografato,1
+item,12597,name,ja,,,サインいりのぬい,1
+item,12597,name,ko,,,친필사인인형,1
+item,12597,name,zh-Hans,,,签名玩偶,1
+item,12597,name,zh-Hant,,,簽名玩偶,1
+item,12598,name,de,,,Gourmetmüll,1
+item,12598,name,en,,,Tasty Trash,1
+item,12598,name,es,,,Basura Suculenta,1
+item,12598,name,es-419,,,Basura Suculenta,1
+item,12598,name,fr,,,Déchets Alléchants,1
+item,12598,name,it,,,Rifiuti prelibati,1
+item,12598,name,ja,,,おいしいゴミ,1
+item,12598,name,ko,,,맛있는쓰레기,1
+item,12598,name,zh-Hans,,,美味垃圾,1
+item,12598,name,zh-Hant,,,美味垃圾,1
+item,12599,name,de,,,Vitalzweig,1
+item,12599,name,en,,,Revitalizing Twig,1
+item,12599,name,es,,,Ramita Revitalizante,1
+item,12599,name,es-419,,,Ramita Revitalizante,1
+item,12599,name,fr,,,Rameau de Vie,1
+item,12599,name,it,,,Rametto energizzante,1
+item,12599,name,ja,,,げんきのこえだ,1
+item,12599,name,ko,,,기력의잔가지,1
+item,12599,name,zh-Hans,,,活力小树枝,1
+item,12599,name,zh-Hant,,,活力小樹枝,1
+item,12600,name,de,,,Duros Tasche,1
+item,12600,name,en,,,Lida’s Things,1
+item,12600,name,es,,,Enseres de Bárbara,1
+item,12600,name,es-419,,,Cosas de Adira,1
+item,12600,name,fr,,,Sacoche de Rudi,1
+item,12600,name,it,,,Sacca di Cerril,1
+item,12600,name,ja,,,デウロのわすれもの,1
+item,12600,name,ko,,,루디의 잊은물건,1
+item,12600,name,zh-Hans,,,玳萝的遗忘物,1
+item,12600,name,zh-Hant,,,玳蘿的遺忘物,1
+item,12601,name,de,,,Illumina-Butter,1
+item,12601,name,en,,,Lumiosian Butter,1
+item,12601,name,es,,,Mantequilla de Luminalia,1
+item,12601,name,es-419,,,Mantequilla de Luminalia,1
+item,12601,name,fr,,,Beurre d’Illumis,1
+item,12601,name,it,,,Burro di Luminopoli,1
+item,12601,name,ja,,,ミアレバター,1
+item,12601,name,ko,,,미르버터,1
+item,12601,name,zh-Hans,,,密阿雷黄油,1
+item,12601,name,zh-Hant,,,密阿雷奶油,1
+item,12602,name,de,,,Superbutter,1
+item,12602,name,en,,,Nice Butter,1
+item,12602,name,es,,,Supermantequilla,1
+item,12602,name,es-419,,,Supermantequilla,1
+item,12602,name,fr,,,Super Beurre,1
+item,12602,name,it,,,Burro super,1
+item,12602,name,ja,,,スーパーバター,1
+item,12602,name,ko,,,슈퍼버터,1
+item,12602,name,zh-Hans,,,超级黄油,1
+item,12602,name,zh-Hant,,,超級奶油,1
+item,12603,name,de,,,Hyperbutter,1
+item,12603,name,en,,,Great Butter,1
+item,12603,name,es,,,Hipermantequilla,1
+item,12603,name,es-419,,,Hipermantequilla,1
+item,12603,name,fr,,,Hyper Beurre,1
+item,12603,name,it,,,Burro mega,1
+item,12603,name,ja,,,ハイパーバター,1
+item,12603,name,ko,,,하이퍼버터,1
+item,12603,name,zh-Hans,,,高级黄油,1
+item,12603,name,zh-Hant,,,高級奶油,1
+item,12604,name,de,,,Ultrabutter,1
+item,12604,name,en,,,Amazing Butter,1
+item,12604,name,es,,,Ultramantequilla,1
+item,12604,name,es-419,,,Ultramantequilla,1
+item,12604,name,fr,,,Ultra Beurre,1
+item,12604,name,it,,,Burro ultra,1
+item,12604,name,ja,,,ウルトラバター,1
+item,12604,name,ko,,,울트라버터,1
+item,12604,name,zh-Hans,,,究极黄油,1
+item,12604,name,zh-Hant,,,究極奶油,1
+item,12605,name,de,,,Meisterbutter,1
+item,12605,name,en,,,Supreme Butter,1
+item,12605,name,es,,,Mantequilla Máxima,1
+item,12605,name,es-419,,,Mantequilla Máxima,1
+item,12605,name,fr,,,Master Beurre,1
+item,12605,name,it,,,Burro master,1
+item,12605,name,ja,,,マスターバター,1
+item,12605,name,ko,,,마스터버터,1
+item,12605,name,zh-Hans,,,大师黄油,1
+item,12605,name,zh-Hant,,,大師奶油,1
+item,12606,name,de,,,Dimensionsbutter,1
+item,12606,name,en,,,Hyperspace Butter,1
+item,12606,name,es,,,Mantequilla D,1
+item,12606,name,es-419,,,Mantequilla D,1
+item,12606,name,fr,,,Extra Beurre,1
+item,12606,name,it,,,Burro dimensionale,1
+item,12606,name,ja,,,いじげんバター,1
+item,12606,name,ko,,,이차원버터,1
+item,12606,name,zh-Hans,,,异次元黄油,1
+item,12606,name,zh-Hant,,,異次元奶油,1
+item,12607,name,de,,,Hoenn-Steinsalz,1
+item,12607,name,en,,,Hoennian Salt,1
+item,12607,name,es,,,Sal Gruesa de Hoenn,1
+item,12607,name,es-419,,,Sal Gruesa de Hoenn,1
+item,12607,name,fr,,,Gros Sel de Hoenn,1
+item,12607,name,it,,,Sale grosso di Hoenn,1
+item,12607,name,ja,,,ホウエンのあらじお,1
+item,12607,name,ko,,,호연산왕소금,1
+item,12607,name,zh-Hans,,,丰缘的粗盐,1
+item,12607,name,zh-Hant,,,豐緣的粗鹽,1
+item,12608,name,de,,,Dunkelwürze,1
+item,12608,name,en,,,Épice Noire,1
+item,12608,name,es,,,Especia Negra,1
+item,12608,name,es-419,,,Especia Negra,1
+item,12608,name,fr,,,Épice Noire,1
+item,12608,name,it,,,Nero di spezie,1
+item,12608,name,ja,,,スパイスブラック,1
+item,12608,name,ko,,,스파이스블랙,1
+item,12608,name,zh-Hans,,,黑香料,1
+item,12608,name,zh-Hant,,,黑香料,1
+item,12609,name,de,,,Olithena-Öl,1
+item,12609,name,en,,,Arboliva Oil,1
+item,12609,name,es,,,Aceite de Arboliva,1
+item,12609,name,es-419,,,Aceite de Arboliva,1
+item,12609,name,fr,,,Huile d’Arboliva,1
+item,12609,name,it,,,Olio d’Arboliva,1
+item,12609,name,ja,,,オリーヴァオイル,1
+item,12609,name,ko,,,올리르바오일,1
+item,12609,name,zh-Hans,,,奥利瓦油,1
+item,12609,name,zh-Hant,,,奧利瓦油,1
+item,12610,name,de,,,Knisterbrause,1
+item,12610,name,en,,,Popping Candy,1
+item,12610,name,es,,,Caramelos Chispeantes,1
+item,12610,name,es-419,,,Caramelos Chispeantes,1
+item,12610,name,fr,,,Bonbon Zap-Zap,1
+item,12610,name,it,,,Caramelle zipzap,1
+item,12610,name,ja,,,パチパチキャンディ,1
+item,12610,name,ko,,,톡톡캔디,1
+item,12610,name,zh-Hans,,,噼里啪啦糖果,1
+item,12610,name,zh-Hant,,,劈哩啪啦糖果,1
+item,12611,name,de,,,Wichtiger Brief,1
+item,12611,name,en,,,Important Letter,1
+item,12611,name,es,,,Carta Importante,1
+item,12611,name,es-419,,,Carta Importante,1
+item,12611,name,fr,,,Lettre Importante,1
+item,12611,name,it,,,Lettera importante,1
+item,12611,name,ja,,,たいせつなてがみ,1
+item,12611,name,ko,,,중요한편지,1
+item,12611,name,zh-Hans,,,重要信件,1
+item,12611,name,zh-Hant,,,重要信件,1
+item,12613,name,de,,,Dreckiger Schal,1
+item,12613,name,en,,,Dirty Scarf,1
+item,12613,name,es,,,Pañuelo Mugriento,1
+item,12613,name,es-419,,,Pañuelo Mugriento,1
+item,12613,name,fr,,,Mouchoir Sale,1
+item,12613,name,it,,,Sciarpa sporca,1
+item,12613,name,ja,,,よごれたスカーフ,1
+item,12613,name,ko,,,더러운스카프,1
+item,12613,name,zh-Hans,,,脏围巾,1
+item,12613,name,zh-Hant,,,髒圍巾,1
+item,12618,name,de,,,Mega-Splitter,1
+item,12618,name,en,,,Mega Shard,1
+item,12618,name,es,,,Megaesquirla,1
+item,12618,name,es-419,,,Megafragmento,1
+item,12618,name,fr,,,Méga-Fragment,1
+item,12618,name,it,,,Megaframmento,1
+item,12618,name,ja,,,メガカケラ,1
+item,12618,name,ko,,,메가조각,1
+item,12618,name,zh-Hans,,,超级碎片,1
+item,12618,name,zh-Hant,,,超級碎片,1
+item,12619,name,de,,,Bunte Schraube,1
+item,12619,name,en,,,Colorful Screw,1
+item,12619,name,es,,,Tornillo Colorido,1
+item,12619,name,es-419,,,Tornillo Colorido,1
+item,12619,name,fr,,,Vis Colorée,1
+item,12619,name,it,,,Vite colorata,1
+item,12619,name,ja,,,カラフルなネジ,1
+item,12619,name,ko,,,컬러풀한나사,1
+item,12619,name,zh-Hans,,,彩色螺丝,1
+item,12619,name,zh-Hant,,,彩色螺絲,1
+item,12620,name,de,,,Roter Canary-Anhänger,1
+item,12620,name,en,,,Red Canari Plush,1
+item,12620,name,es,,,Amuleto de Naria Rojo,1
+item,12620,name,es-419,,,Nariamuleto Rojo,1
+item,12620,name,fr,,,Naricâline Rouge,1
+item,12620,name,it,,,Peluche di Canary rosso,1
+item,12620,name,ja,,,あかのカナリィぬい,1
+item,12620,name,ko,,,빨강카나리인형,1
+item,12620,name,zh-Hans,,,红色卡娜莉玩偶,1
+item,12620,name,zh-Hant,,,紅色卡娜莉玩偶,1
+item,12623,name,de,,,Goldener Canary-Anhänger,1
+item,12623,name,en,,,Gold Canari Plush,1
+item,12623,name,es,,,Amuleto de Naria Dorado,1
+item,12623,name,es-419,,,Nariamuleto Dorado,1
+item,12623,name,fr,,,Naricâline Dorée,1
+item,12623,name,it,,,Peluche di Canary oro,1
+item,12623,name,ja,,,きんのカナリィぬい,1
+item,12623,name,ko,,,금색카나리인형,1
+item,12623,name,zh-Hans,,,金色卡娜莉玩偶,1
+item,12623,name,zh-Hant,,,金色卡娜莉玩偶,1
+item,12626,name,de,,,Pinker Canary-Anhänger,1
+item,12626,name,en,,,Pink Canari Plush,1
+item,12626,name,es,,,Amuleto de Naria Rosa,1
+item,12626,name,es-419,,,Nariamuleto Rosa,1
+item,12626,name,fr,,,Naricâline Rose,1
+item,12626,name,it,,,Peluche di Canary rosa,1
+item,12626,name,ja,,,ピンクのカナリィぬい,1
+item,12626,name,ko,,,분홍카나리인형,1
+item,12626,name,zh-Hans,,,粉红色卡娜莉玩偶,1
+item,12626,name,zh-Hant,,,粉紅色卡娜莉玩偶,1
+item,12629,name,de,,,Grüner Canary-Anhänger,1
+item,12629,name,en,,,Green Canari Plush,1
+item,12629,name,es,,,Amuleto de Naria Verde,1
+item,12629,name,es-419,,,Nariamuleto Verde,1
+item,12629,name,fr,,,Naricâline Verte,1
+item,12629,name,it,,,Peluche di Canary verde,1
+item,12629,name,ja,,,みどりのカナリィぬい,1
+item,12629,name,ko,,,초록카나리인형,1
+item,12629,name,zh-Hans,,,绿色卡娜莉玩偶,1
+item,12629,name,zh-Hant,,,綠色卡娜莉玩偶,1
+item,12632,name,de,,,Blauer Canary-Anhänger,1
+item,12632,name,en,,,Blue Canari Plush,1
+item,12632,name,es,,,Amuleto de Naria Azul,1
+item,12632,name,es-419,,,Nariamuleto Azul,1
+item,12632,name,fr,,,Naricâline Bleue,1
+item,12632,name,it,,,Peluche di Canary blu,1
+item,12632,name,ja,,,あおのカナリィぬい,1
+item,12632,name,ko,,,파랑카나리인형,1
+item,12632,name,zh-Hans,,,蓝色卡娜莉玩偶,1
+item,12632,name,zh-Hant,,,藍色卡娜莉玩偶,1
+item,12651,name,de,,,Dimensions-Amrenabeere,1
+item,12651,name,en,,,Hyper Cheri Berry,1
+item,12651,name,es,,,Baya Zreza D,1
+item,12651,name,es-419,,,Baya Zreza D,1
+item,12651,name,fr,,,Extra Baie Ceriz,1
+item,12651,name,it,,,Baccaliegia dimensionale,1
+item,12651,name,ja,,,いじげんクラボのみ,1
+item,12651,name,ko,,,이차원 버치열매,1
+item,12651,name,zh-Hans,,,异次元樱子果,1
+item,12651,name,zh-Hant,,,異次元櫻子果,1
+item,12652,name,de,,,Dimensions-Maronbeere,1
+item,12652,name,en,,,Hyper Chesto Berry,1
+item,12652,name,es,,,Baya Atania D,1
+item,12652,name,es-419,,,Baya Atania D,1
+item,12652,name,fr,,,Extra Baie Maron,1
+item,12652,name,it,,,Baccastagna dimensionale,1
+item,12652,name,ja,,,いじげんカゴのみ,1
+item,12652,name,ko,,,이차원 유루열매,1
+item,12652,name,zh-Hans,,,异次元零余果,1
+item,12652,name,zh-Hant,,,異次元零餘果,1
+item,12653,name,de,,,Dimensions-Pirsifbeere,1
+item,12653,name,en,,,Hyper Pecha Berry,1
+item,12653,name,es,,,Baya Meloc D,1
+item,12653,name,es-419,,,Baya Duraz D,1
+item,12653,name,fr,,,Extra Baie Pêcha,1
+item,12653,name,it,,,Baccapesca dimensionale,1
+item,12653,name,ja,,,いじげんモモンのみ,1
+item,12653,name,ko,,,이차원 복슝열매,1
+item,12653,name,zh-Hans,,,异次元桃桃果,1
+item,12653,name,zh-Hant,,,異次元桃桃果,1
+item,12654,name,de,,,Dimensions-Fragiabeere,1
+item,12654,name,en,,,Hyper Rawst Berry,1
+item,12654,name,es,,,Baya Safre D,1
+item,12654,name,es-419,,,Baya Safre D,1
+item,12654,name,fr,,,Extra Baie Fraive,1
+item,12654,name,it,,,Baccafrago dimensionale,1
+item,12654,name,ja,,,いじげんチーゴのみ,1
+item,12654,name,ko,,,이차원 복분열매,1
+item,12654,name,zh-Hans,,,异次元莓莓果,1
+item,12654,name,zh-Hant,,,異次元莓莓果,1
+item,12655,name,de,,,Dimensions-Wilbirbeere,1
+item,12655,name,en,,,Hyper Aspear Berry,1
+item,12655,name,es,,,Baya Perasi D,1
+item,12655,name,es-419,,,Baya Perasi D,1
+item,12655,name,fr,,,Extra Baie Willia,1
+item,12655,name,it,,,Baccaperina dimensionale,1
+item,12655,name,ja,,,いじげんナナシのみ,1
+item,12655,name,ko,,,이차원 배리열매,1
+item,12655,name,zh-Hans,,,异次元利木果,1
+item,12655,name,zh-Hant,,,異次元利木果,1
+item,12656,name,de,,,Dimensions-Sinelbeere,1
+item,12656,name,en,,,Hyper Oran Berry,1
+item,12656,name,es,,,Baya Aranja D,1
+item,12656,name,es-419,,,Baya Aranja D,1
+item,12656,name,fr,,,Extra Baie Oran,1
+item,12656,name,it,,,Baccarancia dimensionale,1
+item,12656,name,ja,,,いじげんオレンのみ,1
+item,12656,name,ko,,,이차원 오랭열매,1
+item,12656,name,zh-Hans,,,异次元橙橙果,1
+item,12656,name,zh-Hant,,,異次元橙橙果,1
+item,12657,name,de,,,Dimensions-Persimbeere,1
+item,12657,name,en,,,Hyper Persim Berry,1
+item,12657,name,es,,,Baya Caquic D,1
+item,12657,name,es-419,,,Baya Caquic D,1
+item,12657,name,fr,,,Extra Baie Kika,1
+item,12657,name,it,,,Baccaki dimensionale,1
+item,12657,name,ja,,,いじげんキーのみ,1
+item,12657,name,ko,,,이차원 시몬열매,1
+item,12657,name,zh-Hans,,,异次元柿仔果,1
+item,12657,name,zh-Hant,,,異次元柿仔果,1
+item,12658,name,de,,,Dimensions-Prunusbeere,1
+item,12658,name,en,,,Hyper Lum Berry,1
+item,12658,name,es,,,Baya Ziuela D,1
+item,12658,name,es-419,,,Baya Ziuela D,1
+item,12658,name,fr,,,Extra Baie Prine,1
+item,12658,name,it,,,Baccaprugna dimensionale,1
+item,12658,name,ja,,,いじげんラムのみ,1
+item,12658,name,ko,,,이차원 리샘열매,1
+item,12658,name,zh-Hans,,,异次元木子果,1
+item,12658,name,zh-Hant,,,異次元木子果,1
+item,12659,name,de,,,Dimensions-Tsitrubeere,1
+item,12659,name,en,,,Hyper Sitrus Berry,1
+item,12659,name,es,,,Baya Zidra D,1
+item,12659,name,es-419,,,Baya Citrón D,1
+item,12659,name,fr,,,Extra Baie Sitrus,1
+item,12659,name,it,,,Baccacedro dimensionale,1
+item,12659,name,ja,,,いじげんオボンのみ,1
+item,12659,name,ko,,,이차원 자뭉열매,1
+item,12659,name,zh-Hans,,,异次元文柚果,1
+item,12659,name,zh-Hant,,,異次元文柚果,1
+item,12660,name,de,,,Dimensions-Granabeere,1
+item,12660,name,en,,,Hyper Pomeg Berry,1
+item,12660,name,es,,,Baya Grana D,1
+item,12660,name,es-419,,,Baya Grana D,1
+item,12660,name,fr,,,Extra Baie Grena,1
+item,12660,name,it,,,Baccagrana dimensionale,1
+item,12660,name,ja,,,いじげんザロクのみ,1
+item,12660,name,ko,,,이차원 유석열매,1
+item,12660,name,zh-Hans,,,异次元榴石果,1
+item,12660,name,zh-Hant,,,異次元榴石果,1
+item,12661,name,de,,,Dimensions-Setangbeere,1
+item,12661,name,en,,,Hyper Kelpsy Berry,1
+item,12661,name,es,,,Baya Algama D,1
+item,12661,name,es-419,,,Baya Algama D,1
+item,12661,name,fr,,,Extra Baie Alga,1
+item,12661,name,it,,,Baccalga dimensionale,1
+item,12661,name,ja,,,いじげんネコブのみ,1
+item,12661,name,ko,,,이차원 시마열매,1
+item,12661,name,zh-Hans,,,异次元藻根果,1
+item,12661,name,zh-Hant,,,異次元藻根果,1
+item,12662,name,de,,,Dimensions-Qualotbeere,1
+item,12662,name,en,,,Hyper Qualot Berry,1
+item,12662,name,es,,,Baya Ispero D,1
+item,12662,name,es-419,,,Baya Ispero D,1
+item,12662,name,fr,,,Extra Baie Qualot,1
+item,12662,name,it,,,Baccaloquat dimensionale,1
+item,12662,name,ja,,,いじげんタポルのみ,1
+item,12662,name,ko,,,이차원 파비열매,1
+item,12662,name,zh-Hans,,,异次元比巴果,1
+item,12662,name,zh-Hant,,,異次元比巴果,1
+item,12663,name,de,,,Dimensions-Honmelbeere,1
+item,12663,name,en,,,Hyper Hondew Berry,1
+item,12663,name,es,,,Baya Meluce D,1
+item,12663,name,es-419,,,Baya Meluce D,1
+item,12663,name,fr,,,Extra Baie Lonme,1
+item,12663,name,it,,,Baccamelon dimensionale,1
+item,12663,name,ja,,,いじげんロメのみ,1
+item,12663,name,ko,,,이차원 로매열매,1
+item,12663,name,zh-Hans,,,异次元哈密果,1
+item,12663,name,zh-Hant,,,異次元哈密果,1
+item,12664,name,de,,,Dimensions-Labrusbeere,1
+item,12664,name,en,,,Hyper Grepa Berry,1
+item,12664,name,es,,,Baya Uvav D,1
+item,12664,name,es-419,,,Baya Uvav D,1
+item,12664,name,fr,,,Extra Baie Résin,1
+item,12664,name,it,,,Baccauva dimensionale,1
+item,12664,name,ja,,,いじげんウブのみ,1
+item,12664,name,ko,,,이차원 또뽀열매,1
+item,12664,name,zh-Hans,,,异次元萄葡果,1
+item,12664,name,zh-Hant,,,異次元萄葡果,1
+item,12665,name,de,,,Dimensions-Tamotbeere,1
+item,12665,name,en,,,Hyper Tamato Berry,1
+item,12665,name,es,,,Baya Tamate D,1
+item,12665,name,es-419,,,Baya Tamate D,1
+item,12665,name,fr,,,Extra Baie Tamato,1
+item,12665,name,it,,,Baccamodoro dimensionale,1
+item,12665,name,ja,,,いじげんマトマのみ,1
+item,12665,name,ko,,,이차원 토망열매,1
+item,12665,name,zh-Hans,,,异次元茄番果,1
+item,12665,name,zh-Hant,,,異次元茄番果,1
+item,12666,name,de,,,Dimensions-Koakobeere,1
+item,12666,name,en,,,Hyper Occa Berry,1
+item,12666,name,es,,,Baya Caoca D,1
+item,12666,name,es-419,,,Baya Caoca D,1
+item,12666,name,fr,,,Extra Baie Chocco,1
+item,12666,name,it,,,Baccacao dimensionale,1
+item,12666,name,ja,,,いじげんオッカのみ,1
+item,12666,name,ko,,,이차원 오카열매,1
+item,12666,name,zh-Hans,,,异次元巧可果,1
+item,12666,name,zh-Hant,,,異次元巧可果,1
+item,12667,name,de,,,Dimensions-Foepasbeere,1
+item,12667,name,en,,,Hyper Passho Berry,1
+item,12667,name,es,,,Baya Pasio D,1
+item,12667,name,es-419,,,Baya Pasio D,1
+item,12667,name,fr,,,Extra Baie Pocpoc,1
+item,12667,name,it,,,Baccapasflo dimensionale,1
+item,12667,name,ja,,,いじげんイトケのみ,1
+item,12667,name,ko,,,이차원 꼬시개열매,1
+item,12667,name,zh-Hans,,,异次元千香果,1
+item,12667,name,zh-Hant,,,異次元千香果,1
+item,12668,name,de,,,Dimensions-Kerzalbeere,1
+item,12668,name,en,,,Hyper Wacan Berry,1
+item,12668,name,es,,,Baya Gualot D,1
+item,12668,name,es-419,,,Baya Gualot D,1
+item,12668,name,fr,,,Extra Baie Parma,1
+item,12668,name,it,,,Baccaparmen dimensionale,1
+item,12668,name,ja,,,いじげんソクノのみ,1
+item,12668,name,ko,,,이차원 초나열매,1
+item,12668,name,zh-Hans,,,异次元烛木果,1
+item,12668,name,zh-Hant,,,異次元燭木果,1
+item,12669,name,de,,,Dimensions-Grindobeere,1
+item,12669,name,en,,,Hyper Rindo Berry,1
+item,12669,name,es,,,Baya Tamar D,1
+item,12669,name,es-419,,,Baya Tamar D,1
+item,12669,name,fr,,,Extra Baie Ratam,1
+item,12669,name,it,,,Baccarindo dimensionale,1
+item,12669,name,ja,,,いじげんリンドのみ,1
+item,12669,name,ko,,,이차원 린드열매,1
+item,12669,name,zh-Hans,,,异次元罗子果,1
+item,12669,name,zh-Hant,,,異次元羅子果,1
+item,12670,name,de,,,Dimensions-Kiroyabeere,1
+item,12670,name,en,,,Hyper Yache Berry,1
+item,12670,name,es,,,Baya Rimoya D,1
+item,12670,name,es-419,,,Baya Rimoya D,1
+item,12670,name,fr,,,Extra Baie Nanone,1
+item,12670,name,it,,,Baccamoya dimensionale,1
+item,12670,name,ja,,,いじげんヤチェのみ,1
+item,12670,name,ko,,,이차원 플카열매,1
+item,12670,name,zh-Hans,,,异次元番荔果,1
+item,12670,name,zh-Hant,,,異次元番荔果,1
+item,12671,name,de,,,Dimensions-Rospelbeere,1
+item,12671,name,en,,,Hyper Chople Berry,1
+item,12671,name,es,,,Baya Pomaro D,1
+item,12671,name,es-419,,,Baya Pomaro D,1
+item,12671,name,fr,,,Extra Baie Pomroz,1
+item,12671,name,it,,,Baccarosmel dimensionale,1
+item,12671,name,ja,,,いじげんヨプのみ,1
+item,12671,name,ko,,,이차원 로플열매,1
+item,12671,name,zh-Hans,,,异次元莲蒲果,1
+item,12671,name,zh-Hant,,,異次元蓮蒲果,1
+item,12672,name,de,,,Dimensions-Grarzbeere,1
+item,12672,name,en,,,Hyper Kebia Berry,1
+item,12672,name,es,,,Baya Kebia D,1
+item,12672,name,es-419,,,Baya Kebia D,1
+item,12672,name,fr,,,Extra Baie Kébia,1
+item,12672,name,it,,,Baccakebia dimensionale,1
+item,12672,name,ja,,,いじげんビアーのみ,1
+item,12672,name,ko,,,이차원 으름열매,1
+item,12672,name,zh-Hans,,,异次元通通果,1
+item,12672,name,zh-Hant,,,異次元通通果,1
+item,12673,name,de,,,Dimensions-Schukebeere,1
+item,12673,name,en,,,Hyper Shuca Berry,1
+item,12673,name,es,,,Baya Acardo D,1
+item,12673,name,es-419,,,Baya Acardo D,1
+item,12673,name,fr,,,Extra Baie Jouca,1
+item,12673,name,it,,,Baccanaca dimensionale,1
+item,12673,name,ja,,,いじげんシュカのみ,1
+item,12673,name,ko,,,이차원 슈캐열매,1
+item,12673,name,zh-Hans,,,异次元腰木果,1
+item,12673,name,zh-Hant,,,異次元腰木果,1
+item,12674,name,de,,,Dimensions-Kobabeere,1
+item,12674,name,en,,,Hyper Coba Berry,1
+item,12674,name,es,,,Baya Kouba D,1
+item,12674,name,es-419,,,Baya Kouba D,1
+item,12674,name,fr,,,Extra Baie Cobaba,1
+item,12674,name,it,,,Baccababa dimensionale,1
+item,12674,name,ja,,,いじげんバコウのみ,1
+item,12674,name,ko,,,이차원 바코열매,1
+item,12674,name,zh-Hans,,,异次元棱瓜果,1
+item,12674,name,zh-Hant,,,異次元稜瓜果,1
+item,12675,name,de,,,Dimensions-Pyapabeere,1
+item,12675,name,en,,,Hyper Payapa Berry,1
+item,12675,name,es,,,Baya Payapa D,1
+item,12675,name,es-419,,,Baya Payapa D,1
+item,12675,name,fr,,,Extra Baie Yapap,1
+item,12675,name,it,,,Baccapayapa dimensionale,1
+item,12675,name,ja,,,いじげんウタンのみ,1
+item,12675,name,ko,,,이차원 야파열매,1
+item,12675,name,zh-Hans,,,异次元福禄果,1
+item,12675,name,zh-Hant,,,異次元福祿果,1
+item,12676,name,de,,,Dimensions-Tanigabeere,1
+item,12676,name,en,,,Hyper Tanga Berry,1
+item,12676,name,es,,,Baya Yecana D,1
+item,12676,name,es-419,,,Baya Yecana D,1
+item,12676,name,fr,,,Extra Baie Panga,1
+item,12676,name,it,,,Baccaitan dimensionale,1
+item,12676,name,ja,,,いじげんタンガのみ,1
+item,12676,name,ko,,,이차원 리체열매,1
+item,12676,name,zh-Hans,,,异次元扁樱果,1
+item,12676,name,zh-Hant,,,異次元扁櫻果,1
+item,12677,name,de,,,Dimensions-Chiaribeere,1
+item,12677,name,en,,,Hyper Charti Berry,1
+item,12677,name,es,,,Baya Alcho D,1
+item,12677,name,es-419,,,Baya Alcho D,1
+item,12677,name,fr,,,Extra Baie Charti,1
+item,12677,name,it,,,Baccaciofo dimensionale,1
+item,12677,name,ja,,,いじげんヨロギのみ,1
+item,12677,name,ko,,,이차원 루미열매,1
+item,12677,name,zh-Hans,,,异次元草蚕果,1
+item,12677,name,zh-Hant,,,異次元草蠶果,1
+item,12678,name,de,,,Dimensions-Zitarzbeere,1
+item,12678,name,en,,,Hyper Kasib Berry,1
+item,12678,name,es,,,Baya Drasi D,1
+item,12678,name,es-419,,,Baya Drasi D,1
+item,12678,name,fr,,,Extra Baie Sédra,1
+item,12678,name,it,,,Baccacitrus dimensionale,1
+item,12678,name,ja,,,いじげんカシブのみ,1
+item,12678,name,ko,,,이차원 수불열매,1
+item,12678,name,zh-Hans,,,异次元佛柑果,1
+item,12678,name,zh-Hant,,,異次元佛柑果,1
+item,12679,name,de,,,Dimensions-Terirobeere,1
+item,12679,name,en,,,Hyper Haban Berry,1
+item,12679,name,es,,,Baya Anjiro D,1
+item,12679,name,es-419,,,Baya Anjiro D,1
+item,12679,name,fr,,,Extra Baie Fraigo,1
+item,12679,name,it,,,Baccahaban dimensionale,1
+item,12679,name,ja,,,いじげんハバンのみ,1
+item,12679,name,ko,,,이차원 하반열매,1
+item,12679,name,zh-Hans,,,异次元莓榴果,1
+item,12679,name,zh-Hant,,,異次元莓榴果,1
+item,12680,name,de,,,Dimensions-Burleobeere,1
+item,12680,name,en,,,Hyper Colbur Berry,1
+item,12680,name,es,,,Baya Dillo D,1
+item,12680,name,es-419,,,Baya Dillo D,1
+item,12680,name,fr,,,Extra Baie Lampou,1
+item,12680,name,it,,,Baccaxan dimensionale,1
+item,12680,name,ja,,,いじげんナモのみ,1
+item,12680,name,ko,,,이차원 마코열매,1
+item,12680,name,zh-Hans,,,异次元刺耳果,1
+item,12680,name,zh-Hant,,,異次元刺耳果,1
+item,12681,name,de,,,Dimensions-Babiribeere,1
+item,12681,name,en,,,Hyper Babiri Berry,1
+item,12681,name,es,,,Baya Baribá D,1
+item,12681,name,es-419,,,Baya Baribá D,1
+item,12681,name,fr,,,Extra Baie Babiri,1
+item,12681,name,it,,,Baccababiri dimensionale,1
+item,12681,name,ja,,,いじげんリリバのみ,1
+item,12681,name,ko,,,이차원 바리비열매,1
+item,12681,name,zh-Hans,,,异次元霹霹果,1
+item,12681,name,zh-Hant,,,異次元霹霹果,1
+item,12682,name,de,,,Dimensions-Latchibeere,1
+item,12682,name,en,,,Hyper Chilan Berry,1
+item,12682,name,es,,,Baya Chilan D,1
+item,12682,name,es-419,,,Baya Chilan D,1
+item,12682,name,fr,,,Extra Baie Zalis,1
+item,12682,name,it,,,Baccacinlan dimensionale,1
+item,12682,name,ja,,,いじげんホズのみ,1
+item,12682,name,ko,,,이차원 카리열매,1
+item,12682,name,zh-Hans,,,异次元灯浆果,1
+item,12682,name,zh-Hant,,,異次元燈漿果,1
+item,12683,name,de,,,Dimensions-Hibisbeere,1
+item,12683,name,en,,,Hyper Roseli Berry,1
+item,12683,name,es,,,Baya Hibis D,1
+item,12683,name,es-419,,,Baya Hibis D,1
+item,12683,name,fr,,,Extra Baie Selro,1
+item,12683,name,it,,,Baccarcadè dimensionale,1
+item,12683,name,ja,,,いじげんロゼルのみ,1
+item,12683,name,ko,,,이차원 로셀열매,1
+item,12683,name,zh-Hans,,,异次元洛玫果,1
+item,12683,name,zh-Hant,,,異次元洛玫果,1
+item,12684,name,de,,,Canary-Brot,1
+item,12684,name,en,,,Canari Bread,1
+item,12684,name,es,,,Pan de Naria,1
+item,12684,name,es-419,,,Pan de Naria,1
+item,12684,name,fr,,,Pain Narica,1
+item,12684,name,it,,,Pan di Canary,1
+item,12684,name,ja,,,カナリィパン,1
+item,12684,name,ko,,,카나리빵,1
+item,12684,name,zh-Hans,,,卡娜莉面包,1
+item,12684,name,zh-Hant,,,卡娜莉麵包,1
 location,abandoned-ship,name,de,,,Schiffswrack,1
 location,abandoned-ship,name,de,e,,Schiffswrack,1
 location,abandoned-ship,name,de,rs,,Schiffswrack,1

@@ -8704,3 +8704,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8719,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen7/text_sm_30000_zh-Hans.txt,26.10.18,2026-11-25T19:57:08Z,11d87dab35f1f999d05935c217a84a11d0d49231357934b4a4586b007bb75da3
 8720,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen7/text_sm_30000_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,768876b87586f425b95ed8c858d988715ebaf529d9fb8a41a67f926ced21b96c
 8721,pkhex,PKHeX.Core 26.10.18 · Encounters7GG (encounters_7b.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,6fe40bd561c8edd13b81b9eb15c9b9d3ba424c34b7407948d853c5236c38febd
+8722,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage9ZA.cs,26.10.18,2026-11-25T19:57:08Z,fea32cc3560e75ca5121c29bf4864eece36e2051b89d7b74a7b96a7c6814e926

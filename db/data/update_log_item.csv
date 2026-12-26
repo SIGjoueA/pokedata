@@ -1356,3 +1356,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 80,encounter,*,*,verify,,314,
 80,location_area,*,*,verify,,12,
 80,translation,*,*,verify,,36,
+82,item,*,*,verify,,87,
+82,item_game,*,*,verify,,536,
+82,translation,*,*,verify,,870,
