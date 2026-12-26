@@ -363,6 +363,7 @@ def main():
     for r in q("SELECT * FROM encounter_condition_link"):
         conds[r["encounter_id"]].append(r["condition_id"])
     loc_enc = collections.defaultdict(lambda: collections.defaultdict(list))   # (game, location) -> version -> rows
+    loc_areas_used = collections.defaultdict(set)                            # (game, location) -> set of sub-area ids
     sp_enc = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))   # species -> form -> version -> rows
     form_sp = {r["id"]: r["species_id"] for r in q("SELECT id, species_id FROM form")}
     loc_of_area = {r["id"]: r["location_id"] for r in q("SELECT * FROM location_area")}
@@ -377,6 +378,9 @@ def main():
         if r["is_alpha"]: e["alpha"] = True
         if r["extra"]: e.update(json.loads(r["extra"]))
         loc = loc_of_area[r["area_id"]]
+        if r["area_id"] != loc:
+            e["area"] = r["area_id"]
+            loc_areas_used[(version_game[r["version_id"]], loc)].add(r["area_id"])
         loc_enc[(version_game[r["version_id"]], loc)][r["version_id"]].append(e)
         e2 = {k: v for k, v in e.items() if k != "form_id"}
         e2["location"] = loc
@@ -396,7 +400,7 @@ def main():
     disc_lg = collections.defaultdict(dict)   # (location, game) -> {key: sources}
     for k, v in enc_disc.items():
         k_ = json.loads(k)
-        if len(k_) == 3: disc_lg[(k_[0], version_game.get(k_[1]))][k] = v
+        if len(k_) == 3: disc_lg[(loc_of_area.get(k_[0], k_[0]), version_game.get(k_[1]))][k] = v
     nloc_files = 0
     for g, lids in loc_games.items():
         lst = []
@@ -405,6 +409,9 @@ def main():
                  "names": gnames.get(("location", lid, g)) or names.get(("location", lid), {}),
                  "aliases": dict(aliases.get(("location", lid), {})),
                  "encounters": {v: rows for v, rows in sorted(loc_enc[(g, lid)].items())}}
+            ua = loc_areas_used.get((g, lid))
+            if ua:
+                o["areas"] = {aid: names.get(("location_area", aid), {}) for aid in sorted(ua)}
             dd = disc_lg.get((lid, g), {})
             if dd:
                 o["discrepancies"] = [{"version": json.loads(k)[1], "method": json.loads(k)[2], "sources": v} for k, v in sorted(dd.items())]

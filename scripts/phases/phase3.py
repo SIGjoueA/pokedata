@@ -1364,6 +1364,10 @@ if (PDX / "loc.json").exists():
         n_ = len(set(entries))
         if n_ >= 3 and best and best[0][1] >= 0.8 * n_ and (len(best) == 1 or best[1][1] < best[0][1]): legacy[best[0][0]].add(name)
         else: p3_legacy_unmatched[name] += len(entries)
+if not legacy:
+    for _r in read_csv("external_id"):
+        if _r["entity_type"] == "location" and _r["system"] == "pokedex-legacy":
+            legacy[_r["entity_id"]].update(json.loads(_r["value"]))
 for l, names in sorted(legacy.items()):
     out["external_id"][1].append(["location", l, "pokedex-legacy", canon(sorted(names))])
 

@@ -149906,3 +149906,177 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 825345,translation,"[""location"",""roaming-unova"",""name"",""it"",null,null]",text,8670,"""Unima""",1
 825346,translation,"[""location"",""roaming-unova"",""name"",""ja"",null,null]",text,8670,"""イッシュ""",1
 825347,translation,"[""location"",""roaming-unova"",""name"",""ko"",null,null]",text,8670,"""하나""",1
+826457,translation,"[""location_area"",""bell-tower-2f"",""name"",""de"",null,null]",text,8673,Glockenturm (1.OG),1
+826458,translation,"[""location_area"",""bell-tower-2f"",""name"",""en"",null,null]",text,8673,Bell Tower (2F),1
+826459,translation,"[""location_area"",""bell-tower-2f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (1er ét.),1
+826460,translation,"[""location_area"",""bell-tower-3f"",""name"",""de"",null,null]",text,8673,Glockenturm (2.OG),1
+826461,translation,"[""location_area"",""bell-tower-3f"",""name"",""en"",null,null]",text,8673,Bell Tower (3F),1
+826462,translation,"[""location_area"",""bell-tower-3f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (2e ét.),1
+826463,translation,"[""location_area"",""bell-tower-4f"",""name"",""de"",null,null]",text,8673,Glockenturm (3.OG),1
+826464,translation,"[""location_area"",""bell-tower-4f"",""name"",""en"",null,null]",text,8673,Bell Tower (4F),1
+826465,translation,"[""location_area"",""bell-tower-4f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (3e ét.),1
+826466,translation,"[""location_area"",""bell-tower-5f"",""name"",""de"",null,null]",text,8673,Glockenturm (4.OG),1
+826467,translation,"[""location_area"",""bell-tower-5f"",""name"",""en"",null,null]",text,8673,Bell Tower (5F),1
+826468,translation,"[""location_area"",""bell-tower-5f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (4e ét.),1
+826469,translation,"[""location_area"",""bell-tower-6f"",""name"",""de"",null,null]",text,8673,Glockenturm (5.OG),1
+826470,translation,"[""location_area"",""bell-tower-6f"",""name"",""en"",null,null]",text,8673,Bell Tower (6F),1
+826471,translation,"[""location_area"",""bell-tower-6f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (5e ét.),1
+826472,translation,"[""location_area"",""bell-tower-7f"",""name"",""de"",null,null]",text,8673,Glockenturm (6.OG),1
+826473,translation,"[""location_area"",""bell-tower-7f"",""name"",""en"",null,null]",text,8673,Bell Tower (7F),1
+826474,translation,"[""location_area"",""bell-tower-7f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (6e ét.),1
+826475,translation,"[""location_area"",""bell-tower-8f"",""name"",""de"",null,null]",text,8673,Glockenturm (7.OG),1
+826476,translation,"[""location_area"",""bell-tower-8f"",""name"",""en"",null,null]",text,8673,Bell Tower (8F),1
+826477,translation,"[""location_area"",""bell-tower-8f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (7e ét.),1
+826478,translation,"[""location_area"",""bell-tower-9f"",""name"",""de"",null,null]",text,8673,Glockenturm (8.OG),1
+826479,translation,"[""location_area"",""bell-tower-9f"",""name"",""en"",null,null]",text,8673,Bell Tower (9F),1
+826480,translation,"[""location_area"",""bell-tower-9f"",""name"",""fr"",null,null]",text,8673,Tour Carillon (8e ét.),1
+826481,translation,"[""location_area"",""burned-tower-1f"",""name"",""de"",null,null]",text,8673,Turmruine (EG),1
+826482,translation,"[""location_area"",""burned-tower-1f"",""name"",""en"",null,null]",text,8673,Burned Tower (1F),1
+826483,translation,"[""location_area"",""burned-tower-1f"",""name"",""fr"",null,null]",text,8673,Tour Cendrée (RdC),1
+826484,translation,"[""location_area"",""burned-tower-b1f"",""name"",""de"",null,null]",text,8673,Turmruine (1.UG),1
+826485,translation,"[""location_area"",""burned-tower-b1f"",""name"",""en"",null,null]",text,8673,Burned Tower (B1F),1
+826486,translation,"[""location_area"",""burned-tower-b1f"",""name"",""fr"",null,null]",text,8673,Tour Cendrée (sous-sol),1
+826487,translation,"[""location_area"",""cerulean-cave-1f"",""name"",""de"",null,null]",text,8673,Azuria-Höhle (EG),1
+826488,translation,"[""location_area"",""cerulean-cave-1f"",""name"",""en"",null,null]",text,8673,Cerulean Cave (1F),1
+826489,translation,"[""location_area"",""cerulean-cave-1f"",""name"",""fr"",null,null]",text,8673,Caverne Azurée (RdC),1
+826490,translation,"[""location_area"",""cerulean-cave-2f"",""name"",""de"",null,null]",text,8673,Azuria-Höhle (1.OG),1
+826491,translation,"[""location_area"",""cerulean-cave-2f"",""name"",""en"",null,null]",text,8673,Cerulean Cave (2F),1
+826492,translation,"[""location_area"",""cerulean-cave-2f"",""name"",""fr"",null,null]",text,8673,Caverne Azurée (étage),1
+826493,translation,"[""location_area"",""cerulean-cave-b1f"",""name"",""de"",null,null]",text,8673,Azuria-Höhle (1.UG),1
+826494,translation,"[""location_area"",""cerulean-cave-b1f"",""name"",""en"",null,null]",text,8673,Cerulean Cave (B1F),1
+826495,translation,"[""location_area"",""cerulean-cave-b1f"",""name"",""fr"",null,null]",text,8673,Caverne Azurée (sous-sol),1
+826496,translation,"[""location_area"",""ice-path-1f"",""name"",""de"",null,null]",text,8673,Eispfad (EG),1
+826497,translation,"[""location_area"",""ice-path-1f"",""name"",""en"",null,null]",text,8673,Ice Path (1F),1
+826498,translation,"[""location_area"",""ice-path-1f"",""name"",""fr"",null,null]",text,8673,Route de Glace (RdC),1
+826499,translation,"[""location_area"",""ice-path-b1f"",""name"",""de"",null,null]",text,8673,Eispfad (1.UG),1
+826500,translation,"[""location_area"",""ice-path-b1f"",""name"",""en"",null,null]",text,8673,Ice Path (B1F),1
+826501,translation,"[""location_area"",""ice-path-b1f"",""name"",""fr"",null,null]",text,8673,Route de Glace (1er s-sol),1
+826502,translation,"[""location_area"",""ice-path-b2f"",""name"",""de"",null,null]",text,8673,Eispfad (2.UG),1
+826503,translation,"[""location_area"",""ice-path-b2f"",""name"",""en"",null,null]",text,8673,Ice Path (B2F),1
+826504,translation,"[""location_area"",""ice-path-b2f"",""name"",""fr"",null,null]",text,8673,Route de Glace (2e s-sol),1
+826505,translation,"[""location_area"",""ice-path-b3f"",""name"",""de"",null,null]",text,8673,Eispfad (3.UG),1
+826506,translation,"[""location_area"",""ice-path-b3f"",""name"",""en"",null,null]",text,8673,Ice Path (B3F),1
+826507,translation,"[""location_area"",""ice-path-b3f"",""name"",""fr"",null,null]",text,8673,Route de Glace (3e s-sol),1
+826508,translation,"[""location_area"",""kanto-victory-road-2-1f"",""name"",""de"",null,null]",text,8673,Siegesstraße 2 (EG),1
+826509,translation,"[""location_area"",""kanto-victory-road-2-1f"",""name"",""en"",null,null]",text,8673,Victory Road 2 (1F),1
+826510,translation,"[""location_area"",""kanto-victory-road-2-1f"",""name"",""fr"",null,null]",text,8673,Route Victoire 2 (RdC),1
+826511,translation,"[""location_area"",""kanto-victory-road-2-2f"",""name"",""de"",null,null]",text,8673,Siegesstraße 2 (1.OG),1
+826512,translation,"[""location_area"",""kanto-victory-road-2-2f"",""name"",""en"",null,null]",text,8673,Victory Road 2 (2F),1
+826513,translation,"[""location_area"",""kanto-victory-road-2-2f"",""name"",""fr"",null,null]",text,8673,Route Victoire 2 (1er ét.),1
+826514,translation,"[""location_area"",""kanto-victory-road-2-3f"",""name"",""de"",null,null]",text,8673,Siegesstraße 2 (2.OG),1
+826515,translation,"[""location_area"",""kanto-victory-road-2-3f"",""name"",""en"",null,null]",text,8673,Victory Road 2 (3F),1
+826516,translation,"[""location_area"",""kanto-victory-road-2-3f"",""name"",""fr"",null,null]",text,8673,Route Victoire 2 (2e ét.),1
+826517,translation,"[""location_area"",""mt-moon-1f"",""name"",""de"",null,null]",text,8673,Mondberg (EG),1
+826518,translation,"[""location_area"",""mt-moon-1f"",""name"",""en"",null,null]",text,8673,Mount Moon (1F),1
+826519,translation,"[""location_area"",""mt-moon-1f"",""name"",""fr"",null,null]",text,8673,Mont Sélénite (RdC),1
+826520,translation,"[""location_area"",""mt-moon-b1f"",""name"",""de"",null,null]",text,8673,Mondberg (1.UG),1
+826521,translation,"[""location_area"",""mt-moon-b1f"",""name"",""en"",null,null]",text,8673,Mount Moon (B1F),1
+826522,translation,"[""location_area"",""mt-moon-b1f"",""name"",""fr"",null,null]",text,8673,Mont Sélénite (1er s-sol),1
+826523,translation,"[""location_area"",""mt-moon-b2f"",""name"",""de"",null,null]",text,8673,Mondberg (2.UG),1
+826524,translation,"[""location_area"",""mt-moon-b2f"",""name"",""en"",null,null]",text,8673,Mount Moon (B2F),1
+826525,translation,"[""location_area"",""mt-moon-b2f"",""name"",""fr"",null,null]",text,8673,Mont Sélénite (2e s-sol),1
+826526,translation,"[""location_area"",""mt-mortar-1f"",""name"",""de"",null,null]",text,8673,Kesselberg (EG),1
+826527,translation,"[""location_area"",""mt-mortar-1f"",""name"",""en"",null,null]",text,8673,Mount Mortar (1F),1
+826528,translation,"[""location_area"",""mt-mortar-1f"",""name"",""fr"",null,null]",text,8673,Mont Creuset (RdC),1
+826529,translation,"[""location_area"",""mt-mortar-b1f"",""name"",""de"",null,null]",text,8673,Kesselberg (1.UG),1
+826530,translation,"[""location_area"",""mt-mortar-b1f"",""name"",""en"",null,null]",text,8673,Mount Mortar (B1F),1
+826531,translation,"[""location_area"",""mt-mortar-b1f"",""name"",""fr"",null,null]",text,8673,Mont Creuset (sous-sol),1
+826532,translation,"[""location_area"",""mt-mortar-lower-cave"",""name"",""de"",null,null]",text,8673,Kesselberg (untere Höhle),1
+826533,translation,"[""location_area"",""mt-mortar-lower-cave"",""name"",""en"",null,null]",text,8673,Mount Mortar (Lower Cave),1
+826534,translation,"[""location_area"",""mt-mortar-lower-cave"",""name"",""fr"",null,null]",text,8673,Mont Creuset (caverne inférieure),1
+826535,translation,"[""location_area"",""mt-mortar-upper-cave"",""name"",""de"",null,null]",text,8673,Kesselberg (obere Höhle),1
+826536,translation,"[""location_area"",""mt-mortar-upper-cave"",""name"",""en"",null,null]",text,8673,Mount Mortar (Upper Cave),1
+826537,translation,"[""location_area"",""mt-mortar-upper-cave"",""name"",""fr"",null,null]",text,8673,Mont Creuset (caverne supérieure),1
+826538,translation,"[""location_area"",""mt-silver-cave-1f"",""name"",""de"",null,null]",text,8673,Silberberg (EG),1
+826539,translation,"[""location_area"",""mt-silver-cave-1f"",""name"",""en"",null,null]",text,8673,Mount Silver (1F),1
+826540,translation,"[""location_area"",""mt-silver-cave-1f"",""name"",""fr"",null,null]",text,8673,Mont Argenté (RdC),1
+826541,translation,"[""location_area"",""mt-silver-cave-2f"",""name"",""de"",null,null]",text,8673,Silberberg (1.OG),1
+826542,translation,"[""location_area"",""mt-silver-cave-2f"",""name"",""en"",null,null]",text,8673,Mount Silver (2F),1
+826543,translation,"[""location_area"",""mt-silver-cave-2f"",""name"",""fr"",null,null]",text,8673,Mont Argenté (1er étage),1
+826544,translation,"[""location_area"",""mt-silver-cave-outside"",""name"",""de"",null,null]",text,8673,Silberberg (außen),1
+826545,translation,"[""location_area"",""mt-silver-cave-outside"",""name"",""en"",null,null]",text,8673,Mount Silver (outside),1
+826546,translation,"[""location_area"",""mt-silver-cave-outside"",""name"",""fr"",null,null]",text,8673,Mont Argenté (extérieur),1
+826547,translation,"[""location_area"",""mt-silver-cave-top"",""name"",""de"",null,null]",text,8673,Silberberg (Gipfel),1
+826548,translation,"[""location_area"",""mt-silver-cave-top"",""name"",""en"",null,null]",text,8673,Mount Silver (top),1
+826549,translation,"[""location_area"",""mt-silver-cave-top"",""name"",""fr"",null,null]",text,8673,Mont Argenté (sommet),1
+826550,translation,"[""location_area"",""pokemon-mansion-1f"",""name"",""de"",null,null]",text,8673,Pokémon-Haus (EG),1
+826551,translation,"[""location_area"",""pokemon-mansion-1f"",""name"",""en"",null,null]",text,8673,Pokemon Mansion (1F),1
+826552,translation,"[""location_area"",""pokemon-mansion-1f"",""name"",""fr"",null,null]",text,8673,Manoir Pokémon (RdC),1
+826553,translation,"[""location_area"",""pokemon-mansion-2f"",""name"",""de"",null,null]",text,8673,Pokémon-Haus (1.OG),1
+826554,translation,"[""location_area"",""pokemon-mansion-2f"",""name"",""en"",null,null]",text,8673,Pokemon Mansion (2F),1
+826555,translation,"[""location_area"",""pokemon-mansion-2f"",""name"",""fr"",null,null]",text,8673,Manoir Pokémon (1er ét.),1
+826556,translation,"[""location_area"",""pokemon-mansion-3f"",""name"",""de"",null,null]",text,8673,Pokémon-Haus (2.OG),1
+826557,translation,"[""location_area"",""pokemon-mansion-3f"",""name"",""en"",null,null]",text,8673,Pokemon Mansion (3F),1
+826558,translation,"[""location_area"",""pokemon-mansion-3f"",""name"",""fr"",null,null]",text,8673,Manoir Pokémon (2e ét.),1
+826559,translation,"[""location_area"",""pokemon-mansion-b1f"",""name"",""de"",null,null]",text,8673,Pokémon-Haus (1.UG),1
+826560,translation,"[""location_area"",""pokemon-mansion-b1f"",""name"",""en"",null,null]",text,8673,Pokemon Mansion (B1F),1
+826561,translation,"[""location_area"",""pokemon-mansion-b1f"",""name"",""fr"",null,null]",text,8673,Manoir Pokémon (sous-sol),1
+826562,translation,"[""location_area"",""pokemon-tower-3f"",""name"",""de"",null,null]",text,8673,Pokémon-Turm (2.OG),1
+826563,translation,"[""location_area"",""pokemon-tower-3f"",""name"",""en"",null,null]",text,8673,Pokemon Tower (3F),1
+826564,translation,"[""location_area"",""pokemon-tower-3f"",""name"",""fr"",null,null]",text,8673,Tour Pokémon (2e ét.),1
+826565,translation,"[""location_area"",""pokemon-tower-4f"",""name"",""de"",null,null]",text,8673,Pokémon-Turm (3.OG),1
+826566,translation,"[""location_area"",""pokemon-tower-4f"",""name"",""en"",null,null]",text,8673,Pokemon Tower (4F),1
+826567,translation,"[""location_area"",""pokemon-tower-4f"",""name"",""fr"",null,null]",text,8673,Tour Pokémon (3e ét.),1
+826568,translation,"[""location_area"",""pokemon-tower-5f"",""name"",""de"",null,null]",text,8673,Pokémon-Turm (4.OG),1
+826569,translation,"[""location_area"",""pokemon-tower-5f"",""name"",""en"",null,null]",text,8673,Pokemon Tower (5F),1
+826570,translation,"[""location_area"",""pokemon-tower-5f"",""name"",""fr"",null,null]",text,8673,Tour Pokémon (4e ét.),1
+826571,translation,"[""location_area"",""pokemon-tower-6f"",""name"",""de"",null,null]",text,8673,Pokémon-Turm (5.OG),1
+826572,translation,"[""location_area"",""pokemon-tower-6f"",""name"",""en"",null,null]",text,8673,Pokemon Tower (6F),1
+826573,translation,"[""location_area"",""pokemon-tower-6f"",""name"",""fr"",null,null]",text,8673,Tour Pokémon (5e ét.),1
+826574,translation,"[""location_area"",""pokemon-tower-7f"",""name"",""de"",null,null]",text,8673,Pokémon-Turm (6.OG),1
+826575,translation,"[""location_area"",""pokemon-tower-7f"",""name"",""en"",null,null]",text,8673,Pokemon Tower (7F),1
+826576,translation,"[""location_area"",""pokemon-tower-7f"",""name"",""fr"",null,null]",text,8673,Tour Pokémon (6e ét.),1
+826577,translation,"[""location_area"",""rock-tunnel-1f"",""name"",""de"",null,null]",text,8673,Felstunnel (EG),1
+826578,translation,"[""location_area"",""rock-tunnel-1f"",""name"",""en"",null,null]",text,8673,Rock Tunnel (1F),1
+826579,translation,"[""location_area"",""rock-tunnel-1f"",""name"",""fr"",null,null]",text,8673,Grotte (RdC),1
+826580,translation,"[""location_area"",""rock-tunnel-b1f"",""name"",""de"",null,null]",text,8673,Felstunnel (1.UG),1
+826581,translation,"[""location_area"",""rock-tunnel-b1f"",""name"",""en"",null,null]",text,8673,Rock Tunnel (B1F),1
+826582,translation,"[""location_area"",""rock-tunnel-b1f"",""name"",""fr"",null,null]",text,8673,Grotte (1er s-sol),1
+826583,translation,"[""location_area"",""seafoam-islands-1f"",""name"",""de"",null,null]",text,8673,Seeschauminseln (EG),1
+826584,translation,"[""location_area"",""seafoam-islands-1f"",""name"",""en"",null,null]",text,8673,Seafoam Islands (1F),1
+826585,translation,"[""location_area"",""seafoam-islands-1f"",""name"",""fr"",null,null]",text,8673,Iles Ecume (RdC),1
+826586,translation,"[""location_area"",""seafoam-islands-b1f"",""name"",""de"",null,null]",text,8673,Seeschauminseln (1.UG),1
+826587,translation,"[""location_area"",""seafoam-islands-b1f"",""name"",""en"",null,null]",text,8673,Seafoam Islands (B1F),1
+826588,translation,"[""location_area"",""seafoam-islands-b1f"",""name"",""fr"",null,null]",text,8673,Iles Ecume (1er s-sol),1
+826589,translation,"[""location_area"",""seafoam-islands-b2f"",""name"",""de"",null,null]",text,8673,Seeschauminseln (2.UG),1
+826590,translation,"[""location_area"",""seafoam-islands-b2f"",""name"",""en"",null,null]",text,8673,Seafoam Islands (B2F),1
+826591,translation,"[""location_area"",""seafoam-islands-b2f"",""name"",""fr"",null,null]",text,8673,Iles Ecume (2e s-sol),1
+826592,translation,"[""location_area"",""seafoam-islands-b3f"",""name"",""de"",null,null]",text,8673,Seeschauminseln (3.UG),1
+826593,translation,"[""location_area"",""seafoam-islands-b3f"",""name"",""en"",null,null]",text,8673,Seafoam Islands (B3F),1
+826594,translation,"[""location_area"",""seafoam-islands-b3f"",""name"",""fr"",null,null]",text,8673,Iles Ecume (3e s-sol),1
+826595,translation,"[""location_area"",""seafoam-islands-b4f"",""name"",""de"",null,null]",text,8673,Seeschauminseln (4.UG),1
+826596,translation,"[""location_area"",""seafoam-islands-b4f"",""name"",""en"",null,null]",text,8673,Seafoam Islands (B4F),1
+826597,translation,"[""location_area"",""seafoam-islands-b4f"",""name"",""fr"",null,null]",text,8673,Iles Ecume (4e s-sol),1
+826598,translation,"[""location_area"",""slowpoke-well-1f"",""name"",""de"",null,null]",text,8673,Flegmon-Brunnen (EG),1
+826599,translation,"[""location_area"",""slowpoke-well-1f"",""name"",""en"",null,null]",text,8673,Slowpoke Well (1F),1
+826600,translation,"[""location_area"",""slowpoke-well-1f"",""name"",""fr"",null,null]",text,8673,Puits RAMOLOSS (RdC),1
+826601,translation,"[""location_area"",""slowpoke-well-b1f"",""name"",""de"",null,null]",text,8673,Flegmon-Brunnen (1.UG),1
+826602,translation,"[""location_area"",""slowpoke-well-b1f"",""name"",""en"",null,null]",text,8673,Slowpoke Well (B1F),1
+826603,translation,"[""location_area"",""slowpoke-well-b1f"",""name"",""fr"",null,null]",text,8673,Puits RAMOLOSS (Sous-sol),1
+826604,translation,"[""location_area"",""sprout-tower-2f"",""name"",""de"",null,null]",text,8673,Knofensa-Turm (1.OG),1
+826605,translation,"[""location_area"",""sprout-tower-2f"",""name"",""en"",null,null]",text,8673,Sprout Tower (2F),1
+826606,translation,"[""location_area"",""sprout-tower-2f"",""name"",""fr"",null,null]",text,8673,Tour CHETIFLOR (1er ét.),1
+826607,translation,"[""location_area"",""sprout-tower-3f"",""name"",""de"",null,null]",text,8673,Knofensa-Turm (2.OG),1
+826608,translation,"[""location_area"",""sprout-tower-3f"",""name"",""en"",null,null]",text,8673,Sprout Tower (3F),1
+826609,translation,"[""location_area"",""sprout-tower-3f"",""name"",""fr"",null,null]",text,8673,Tour CHETIFLOR (2e ét.),1
+826610,translation,"[""location_area"",""union-cave-1f"",""name"",""de"",null,null]",text,8673,Einheitstunnel (EG),1
+826611,translation,"[""location_area"",""union-cave-1f"",""name"",""en"",null,null]",text,8673,Union Cave (1F),1
+826612,translation,"[""location_area"",""union-cave-1f"",""name"",""fr"",null,null]",text,8673,Caves Jumelles (RdC),1
+826613,translation,"[""location_area"",""union-cave-b1f"",""name"",""de"",null,null]",text,8673,Einheitstunnel (1.UG),1
+826614,translation,"[""location_area"",""union-cave-b1f"",""name"",""en"",null,null]",text,8673,Union Cave (B1F),1
+826615,translation,"[""location_area"",""union-cave-b1f"",""name"",""fr"",null,null]",text,8673,Caves Jumelles (1er s-sol),1
+826616,translation,"[""location_area"",""union-cave-b2f"",""name"",""de"",null,null]",text,8673,Einheitstunnel (2.UG),1
+826617,translation,"[""location_area"",""union-cave-b2f"",""name"",""en"",null,null]",text,8673,Union Cave (B2F),1
+826618,translation,"[""location_area"",""union-cave-b2f"",""name"",""fr"",null,null]",text,8673,Caves Jumelles (2e s-sol),1
+826619,translation,"[""location_area"",""whirl-islands-1f"",""name"",""de"",null,null]",text,8673,Strudelinseln (EG),1
+826620,translation,"[""location_area"",""whirl-islands-1f"",""name"",""en"",null,null]",text,8673,Whirl Islands (1F),1
+826621,translation,"[""location_area"",""whirl-islands-1f"",""name"",""fr"",null,null]",text,8673,Tourb'Iles (RdC),1
+826622,translation,"[""location_area"",""whirl-islands-b1f"",""name"",""de"",null,null]",text,8673,Strudelinseln (1.UG),1
+826623,translation,"[""location_area"",""whirl-islands-b1f"",""name"",""en"",null,null]",text,8673,Whirl Islands (B1F),1
+826624,translation,"[""location_area"",""whirl-islands-b1f"",""name"",""fr"",null,null]",text,8673,Tourb'Iles (1er s-sol),1
+826625,translation,"[""location_area"",""whirl-islands-b2f"",""name"",""de"",null,null]",text,8673,Strudelinseln (2.UG),1
+826626,translation,"[""location_area"",""whirl-islands-b2f"",""name"",""en"",null,null]",text,8673,Whirl Islands (B2F),1
+826627,translation,"[""location_area"",""whirl-islands-b2f"",""name"",""fr"",null,null]",text,8673,Tourb'Iles (2e s-sol),1
+826628,translation,"[""location_area"",""whirl-islands-b3f"",""name"",""de"",null,null]",text,8673,Strudelinseln (3.UG),1
+826629,translation,"[""location_area"",""whirl-islands-b3f"",""name"",""en"",null,null]",text,8673,Whirl Islands (B3F),1
+826630,translation,"[""location_area"",""whirl-islands-b3f"",""name"",""fr"",null,null]",text,8673,Tourb'Iles (3e s-sol),1

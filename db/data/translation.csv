@@ -39034,6 +39034,180 @@ location,worn-bridge,name,zh-Hans,,,削石桥,1
 location,worn-bridge,name,zh-Hans,la,,削石桥,1
 location,worn-bridge,name,zh-Hant,,,削石橋,1
 location,worn-bridge,name,zh-Hant,la,,削石橋,1
+location_area,bell-tower-2f,name,de,,,Glockenturm (1.OG),0
+location_area,bell-tower-2f,name,en,,,Bell Tower (2F),0
+location_area,bell-tower-2f,name,fr,,,Tour Carillon (1er ét.),0
+location_area,bell-tower-3f,name,de,,,Glockenturm (2.OG),0
+location_area,bell-tower-3f,name,en,,,Bell Tower (3F),0
+location_area,bell-tower-3f,name,fr,,,Tour Carillon (2e ét.),0
+location_area,bell-tower-4f,name,de,,,Glockenturm (3.OG),0
+location_area,bell-tower-4f,name,en,,,Bell Tower (4F),0
+location_area,bell-tower-4f,name,fr,,,Tour Carillon (3e ét.),0
+location_area,bell-tower-5f,name,de,,,Glockenturm (4.OG),0
+location_area,bell-tower-5f,name,en,,,Bell Tower (5F),0
+location_area,bell-tower-5f,name,fr,,,Tour Carillon (4e ét.),0
+location_area,bell-tower-6f,name,de,,,Glockenturm (5.OG),0
+location_area,bell-tower-6f,name,en,,,Bell Tower (6F),0
+location_area,bell-tower-6f,name,fr,,,Tour Carillon (5e ét.),0
+location_area,bell-tower-7f,name,de,,,Glockenturm (6.OG),0
+location_area,bell-tower-7f,name,en,,,Bell Tower (7F),0
+location_area,bell-tower-7f,name,fr,,,Tour Carillon (6e ét.),0
+location_area,bell-tower-8f,name,de,,,Glockenturm (7.OG),0
+location_area,bell-tower-8f,name,en,,,Bell Tower (8F),0
+location_area,bell-tower-8f,name,fr,,,Tour Carillon (7e ét.),0
+location_area,bell-tower-9f,name,de,,,Glockenturm (8.OG),0
+location_area,bell-tower-9f,name,en,,,Bell Tower (9F),0
+location_area,bell-tower-9f,name,fr,,,Tour Carillon (8e ét.),0
+location_area,burned-tower-1f,name,de,,,Turmruine (EG),0
+location_area,burned-tower-1f,name,en,,,Burned Tower (1F),0
+location_area,burned-tower-1f,name,fr,,,Tour Cendrée (RdC),0
+location_area,burned-tower-b1f,name,de,,,Turmruine (1.UG),0
+location_area,burned-tower-b1f,name,en,,,Burned Tower (B1F),0
+location_area,burned-tower-b1f,name,fr,,,Tour Cendrée (sous-sol),0
+location_area,cerulean-cave-1f,name,de,,,Azuria-Höhle (EG),0
+location_area,cerulean-cave-1f,name,en,,,Cerulean Cave (1F),0
+location_area,cerulean-cave-1f,name,fr,,,Caverne Azurée (RdC),0
+location_area,cerulean-cave-2f,name,de,,,Azuria-Höhle (1.OG),0
+location_area,cerulean-cave-2f,name,en,,,Cerulean Cave (2F),0
+location_area,cerulean-cave-2f,name,fr,,,Caverne Azurée (étage),0
+location_area,cerulean-cave-b1f,name,de,,,Azuria-Höhle (1.UG),0
+location_area,cerulean-cave-b1f,name,en,,,Cerulean Cave (B1F),0
+location_area,cerulean-cave-b1f,name,fr,,,Caverne Azurée (sous-sol),0
+location_area,ice-path-1f,name,de,,,Eispfad (EG),0
+location_area,ice-path-1f,name,en,,,Ice Path (1F),0
+location_area,ice-path-1f,name,fr,,,Route de Glace (RdC),0
+location_area,ice-path-b1f,name,de,,,Eispfad (1.UG),0
+location_area,ice-path-b1f,name,en,,,Ice Path (B1F),0
+location_area,ice-path-b1f,name,fr,,,Route de Glace (1er s-sol),0
+location_area,ice-path-b2f,name,de,,,Eispfad (2.UG),0
+location_area,ice-path-b2f,name,en,,,Ice Path (B2F),0
+location_area,ice-path-b2f,name,fr,,,Route de Glace (2e s-sol),0
+location_area,ice-path-b3f,name,de,,,Eispfad (3.UG),0
+location_area,ice-path-b3f,name,en,,,Ice Path (B3F),0
+location_area,ice-path-b3f,name,fr,,,Route de Glace (3e s-sol),0
+location_area,kanto-victory-road-2-1f,name,de,,,Siegesstraße 2 (EG),0
+location_area,kanto-victory-road-2-1f,name,en,,,Victory Road 2 (1F),0
+location_area,kanto-victory-road-2-1f,name,fr,,,Route Victoire 2 (RdC),0
+location_area,kanto-victory-road-2-2f,name,de,,,Siegesstraße 2 (1.OG),0
+location_area,kanto-victory-road-2-2f,name,en,,,Victory Road 2 (2F),0
+location_area,kanto-victory-road-2-2f,name,fr,,,Route Victoire 2 (1er ét.),0
+location_area,kanto-victory-road-2-3f,name,de,,,Siegesstraße 2 (2.OG),0
+location_area,kanto-victory-road-2-3f,name,en,,,Victory Road 2 (3F),0
+location_area,kanto-victory-road-2-3f,name,fr,,,Route Victoire 2 (2e ét.),0
+location_area,mt-moon-1f,name,de,,,Mondberg (EG),0
+location_area,mt-moon-1f,name,en,,,Mount Moon (1F),0
+location_area,mt-moon-1f,name,fr,,,Mont Sélénite (RdC),0
+location_area,mt-moon-b1f,name,de,,,Mondberg (1.UG),0
+location_area,mt-moon-b1f,name,en,,,Mount Moon (B1F),0
+location_area,mt-moon-b1f,name,fr,,,Mont Sélénite (1er s-sol),0
+location_area,mt-moon-b2f,name,de,,,Mondberg (2.UG),0
+location_area,mt-moon-b2f,name,en,,,Mount Moon (B2F),0
+location_area,mt-moon-b2f,name,fr,,,Mont Sélénite (2e s-sol),0
+location_area,mt-mortar-1f,name,de,,,Kesselberg (EG),0
+location_area,mt-mortar-1f,name,en,,,Mount Mortar (1F),0
+location_area,mt-mortar-1f,name,fr,,,Mont Creuset (RdC),0
+location_area,mt-mortar-b1f,name,de,,,Kesselberg (1.UG),0
+location_area,mt-mortar-b1f,name,en,,,Mount Mortar (B1F),0
+location_area,mt-mortar-b1f,name,fr,,,Mont Creuset (sous-sol),0
+location_area,mt-mortar-lower-cave,name,de,,,Kesselberg (untere Höhle),0
+location_area,mt-mortar-lower-cave,name,en,,,Mount Mortar (Lower Cave),0
+location_area,mt-mortar-lower-cave,name,fr,,,Mont Creuset (caverne inférieure),0
+location_area,mt-mortar-upper-cave,name,de,,,Kesselberg (obere Höhle),0
+location_area,mt-mortar-upper-cave,name,en,,,Mount Mortar (Upper Cave),0
+location_area,mt-mortar-upper-cave,name,fr,,,Mont Creuset (caverne supérieure),0
+location_area,mt-silver-cave-1f,name,de,,,Silberberg (EG),0
+location_area,mt-silver-cave-1f,name,en,,,Mount Silver (1F),0
+location_area,mt-silver-cave-1f,name,fr,,,Mont Argenté (RdC),0
+location_area,mt-silver-cave-2f,name,de,,,Silberberg (1.OG),0
+location_area,mt-silver-cave-2f,name,en,,,Mount Silver (2F),0
+location_area,mt-silver-cave-2f,name,fr,,,Mont Argenté (1er étage),0
+location_area,mt-silver-cave-outside,name,de,,,Silberberg (außen),0
+location_area,mt-silver-cave-outside,name,en,,,Mount Silver (outside),0
+location_area,mt-silver-cave-outside,name,fr,,,Mont Argenté (extérieur),0
+location_area,mt-silver-cave-top,name,de,,,Silberberg (Gipfel),0
+location_area,mt-silver-cave-top,name,en,,,Mount Silver (top),0
+location_area,mt-silver-cave-top,name,fr,,,Mont Argenté (sommet),0
+location_area,pokemon-mansion-1f,name,de,,,Pokémon-Haus (EG),0
+location_area,pokemon-mansion-1f,name,en,,,Pokemon Mansion (1F),0
+location_area,pokemon-mansion-1f,name,fr,,,Manoir Pokémon (RdC),0
+location_area,pokemon-mansion-2f,name,de,,,Pokémon-Haus (1.OG),0
+location_area,pokemon-mansion-2f,name,en,,,Pokemon Mansion (2F),0
+location_area,pokemon-mansion-2f,name,fr,,,Manoir Pokémon (1er ét.),0
+location_area,pokemon-mansion-3f,name,de,,,Pokémon-Haus (2.OG),0
+location_area,pokemon-mansion-3f,name,en,,,Pokemon Mansion (3F),0
+location_area,pokemon-mansion-3f,name,fr,,,Manoir Pokémon (2e ét.),0
+location_area,pokemon-mansion-b1f,name,de,,,Pokémon-Haus (1.UG),0
+location_area,pokemon-mansion-b1f,name,en,,,Pokemon Mansion (B1F),0
+location_area,pokemon-mansion-b1f,name,fr,,,Manoir Pokémon (sous-sol),0
+location_area,pokemon-tower-3f,name,de,,,Pokémon-Turm (2.OG),0
+location_area,pokemon-tower-3f,name,en,,,Pokemon Tower (3F),0
+location_area,pokemon-tower-3f,name,fr,,,Tour Pokémon (2e ét.),0
+location_area,pokemon-tower-4f,name,de,,,Pokémon-Turm (3.OG),0
+location_area,pokemon-tower-4f,name,en,,,Pokemon Tower (4F),0
+location_area,pokemon-tower-4f,name,fr,,,Tour Pokémon (3e ét.),0
+location_area,pokemon-tower-5f,name,de,,,Pokémon-Turm (4.OG),0
+location_area,pokemon-tower-5f,name,en,,,Pokemon Tower (5F),0
+location_area,pokemon-tower-5f,name,fr,,,Tour Pokémon (4e ét.),0
+location_area,pokemon-tower-6f,name,de,,,Pokémon-Turm (5.OG),0
+location_area,pokemon-tower-6f,name,en,,,Pokemon Tower (6F),0
+location_area,pokemon-tower-6f,name,fr,,,Tour Pokémon (5e ét.),0
+location_area,pokemon-tower-7f,name,de,,,Pokémon-Turm (6.OG),0
+location_area,pokemon-tower-7f,name,en,,,Pokemon Tower (7F),0
+location_area,pokemon-tower-7f,name,fr,,,Tour Pokémon (6e ét.),0
+location_area,rock-tunnel-1f,name,de,,,Felstunnel (EG),0
+location_area,rock-tunnel-1f,name,en,,,Rock Tunnel (1F),0
+location_area,rock-tunnel-1f,name,fr,,,Grotte (RdC),0
+location_area,rock-tunnel-b1f,name,de,,,Felstunnel (1.UG),0
+location_area,rock-tunnel-b1f,name,en,,,Rock Tunnel (B1F),0
+location_area,rock-tunnel-b1f,name,fr,,,Grotte (1er s-sol),0
+location_area,seafoam-islands-1f,name,de,,,Seeschauminseln (EG),0
+location_area,seafoam-islands-1f,name,en,,,Seafoam Islands (1F),0
+location_area,seafoam-islands-1f,name,fr,,,Iles Ecume (RdC),0
+location_area,seafoam-islands-b1f,name,de,,,Seeschauminseln (1.UG),0
+location_area,seafoam-islands-b1f,name,en,,,Seafoam Islands (B1F),0
+location_area,seafoam-islands-b1f,name,fr,,,Iles Ecume (1er s-sol),0
+location_area,seafoam-islands-b2f,name,de,,,Seeschauminseln (2.UG),0
+location_area,seafoam-islands-b2f,name,en,,,Seafoam Islands (B2F),0
+location_area,seafoam-islands-b2f,name,fr,,,Iles Ecume (2e s-sol),0
+location_area,seafoam-islands-b3f,name,de,,,Seeschauminseln (3.UG),0
+location_area,seafoam-islands-b3f,name,en,,,Seafoam Islands (B3F),0
+location_area,seafoam-islands-b3f,name,fr,,,Iles Ecume (3e s-sol),0
+location_area,seafoam-islands-b4f,name,de,,,Seeschauminseln (4.UG),0
+location_area,seafoam-islands-b4f,name,en,,,Seafoam Islands (B4F),0
+location_area,seafoam-islands-b4f,name,fr,,,Iles Ecume (4e s-sol),0
+location_area,slowpoke-well-1f,name,de,,,Flegmon-Brunnen (EG),0
+location_area,slowpoke-well-1f,name,en,,,Slowpoke Well (1F),0
+location_area,slowpoke-well-1f,name,fr,,,Puits RAMOLOSS (RdC),0
+location_area,slowpoke-well-b1f,name,de,,,Flegmon-Brunnen (1.UG),0
+location_area,slowpoke-well-b1f,name,en,,,Slowpoke Well (B1F),0
+location_area,slowpoke-well-b1f,name,fr,,,Puits RAMOLOSS (Sous-sol),0
+location_area,sprout-tower-2f,name,de,,,Knofensa-Turm (1.OG),0
+location_area,sprout-tower-2f,name,en,,,Sprout Tower (2F),0
+location_area,sprout-tower-2f,name,fr,,,Tour CHETIFLOR (1er ét.),0
+location_area,sprout-tower-3f,name,de,,,Knofensa-Turm (2.OG),0
+location_area,sprout-tower-3f,name,en,,,Sprout Tower (3F),0
+location_area,sprout-tower-3f,name,fr,,,Tour CHETIFLOR (2e ét.),0
+location_area,union-cave-1f,name,de,,,Einheitstunnel (EG),0
+location_area,union-cave-1f,name,en,,,Union Cave (1F),0
+location_area,union-cave-1f,name,fr,,,Caves Jumelles (RdC),0
+location_area,union-cave-b1f,name,de,,,Einheitstunnel (1.UG),0
+location_area,union-cave-b1f,name,en,,,Union Cave (B1F),0
+location_area,union-cave-b1f,name,fr,,,Caves Jumelles (1er s-sol),0
+location_area,union-cave-b2f,name,de,,,Einheitstunnel (2.UG),0
+location_area,union-cave-b2f,name,en,,,Union Cave (B2F),0
+location_area,union-cave-b2f,name,fr,,,Caves Jumelles (2e s-sol),0
+location_area,whirl-islands-1f,name,de,,,Strudelinseln (EG),0
+location_area,whirl-islands-1f,name,en,,,Whirl Islands (1F),0
+location_area,whirl-islands-1f,name,fr,,,Tourb'Iles (RdC),0
+location_area,whirl-islands-b1f,name,de,,,Strudelinseln (1.UG),0
+location_area,whirl-islands-b1f,name,en,,,Whirl Islands (B1F),0
+location_area,whirl-islands-b1f,name,fr,,,Tourb'Iles (1er s-sol),0
+location_area,whirl-islands-b2f,name,de,,,Strudelinseln (2.UG),0
+location_area,whirl-islands-b2f,name,en,,,Whirl Islands (B2F),0
+location_area,whirl-islands-b2f,name,fr,,,Tourb'Iles (2e s-sol),0
+location_area,whirl-islands-b3f,name,de,,,Strudelinseln (3.UG),0
+location_area,whirl-islands-b3f,name,en,,,Whirl Islands (B3F),0
+location_area,whirl-islands-b3f,name,fr,,,Tourb'Iles (3e s-sol),0
 move,1,flavor,en,b2w2,,"The target is physically pounded with a long tail or a foreleg, etc.",1
 move,1,flavor,en,bw,,"The target is physically pounded with a long tail or a foreleg, etc.",1
 move,1,flavor,en,dp,,"The foe is physically pounded with a long tail or a foreleg, etc.",1
