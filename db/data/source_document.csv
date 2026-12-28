@@ -8705,3 +8705,6 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8720,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/locations/gen7/text_sm_30000_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,768876b87586f425b95ed8c858d988715ebaf529d9fb8a41a67f926ced21b96c
 8721,pkhex,PKHeX.Core 26.10.18 · Encounters7GG (encounters_7b.json),PKHeX.Core 26.10.18,2026-11-25T19:57:08Z,6fe40bd561c8edd13b81b9eb15c9b9d3ba424c34b7407948d853c5236c38febd
 8722,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage9ZA.cs,26.10.18,2026-11-25T19:57:08Z,fea32cc3560e75ca5121c29bf4864eece36e2051b89d7b74a7b96a7c6814e926
+8723,official,https://pokemongolive.com/news/type-null-and-silvally,2026-12-19,2026-12-28T16:34:59Z,b6882e9212b1f7f05504c9ff80f8f1f1f808a8b10c703915df57107d3a7e45ca
+8724,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_availability_in_Pok%C3%A9mon_GO (oldid 4691275),4691275,2026-12-28T16:34:59Z,c6ff99ce133d3a50d7fbe2916eeaf6e4167a10781abea31ded35d459658229ca
+8725,pogowiki,https://pokemongo.fandom.com/wiki/Silvally (oldid 193217),193217,2026-12-28T16:34:59Z,b1e67215eea5435d0c4c20655251de74ae3aa101a505ed2fd7a5f0db89969d0c

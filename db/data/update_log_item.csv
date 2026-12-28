@@ -1359,3 +1359,8 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 82,item,*,*,verify,,87,
 82,item_game,*,*,verify,,536,
 82,translation,*,*,verify,,870,
+83,go_release,*,*,verify,,4,
+83,go_release,"[""772"",""normal""]",*,insert,,"[""2027-02-19"",""not-released""]",
+83,go_release,"[""772"",""shiny""]",*,insert,,"[""2027-02-19"",""not-released""]",
+83,go_release,"[""773"",""normal""]",*,insert,,"[""2027-02-19"",""not-released""]",
+83,go_release,"[""773"",""shiny""]",*,insert,,"[""2027-02-19"",""not-released""]",
