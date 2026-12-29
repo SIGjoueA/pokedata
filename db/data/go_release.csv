@@ -3225,8 +3225,11 @@ form_id,variant,released_on,methods,is_regional,region_note,release_status
 835,normal,2025-06-20,,0,,released
 836,normal,2025-06-20,,0,,released
 837,normal,2025-12-24,,0,,released
+837,shiny,2026-12-22,,0,,released
 838,normal,2025-12-24,,0,,released
+838,shiny,2026-12-22,,0,,released
 839,normal,2025-12-24,,0,,released
+839,shiny,2026-12-22,,0,,released
 840,normal,2025-04-24,,0,,released
 840,shiny,2026-09-29,,0,,released
 841,normal,2025-04-24,,0,,released
@@ -3511,6 +3514,8 @@ form_id,variant,released_on,methods,is_regional,region_note,release_status
 110-galar,shadow,2024-09-26,,0,,released
 110-galar,shadow-shiny,2024-09-26,,0,,released
 110-galar,shiny,2021-08-20,,0,,released
+114-winter202601,normal,2026-12-22,,0,,released
+114-winter202601,shiny,2026-12-22,,0,,released
 115-mega,mega,2022-04-29,,0,,released
 115-mega,shiny,2022-04-29,,0,,released
 121-mega,mega,2026-08-22,,0,,released
@@ -3567,6 +3572,8 @@ form_id,variant,released_on,methods,is_regional,region_note,release_status
 19-alola,shiny,2019-06-28,,0,,released
 194-paldea,normal,2023-11-05,,0,,released
 194-paldea,shiny,2023-11-05,,0,,released
+194-paldeawinter202601,normal,2026-12-22,,0,,released
+194-paldeawinter202601,shiny,2026-12-22,,0,,released
 196-dayscarf,normal,2024-05-30,,0,,released
 196-dayscarf,shiny,2024-05-30,,0,,released
 197-nightscarf,normal,2024-05-30,,0,,released
@@ -3819,6 +3826,8 @@ form_id,variant,released_on,methods,is_regional,region_note,release_status
 448-mega,shiny,2024-07-27,,0,,released
 460-mega,mega,2020-12-01,,0,,released
 460-mega,shiny,2020-12-01,,0,,released
+465-winter202601,normal,2026-12-22,,0,,released
+465-winter202601,shiny,2026-12-22,,0,,released
 475-mega,mega,2025-01-11,,0,,released
 475-mega,shiny,2025-01-11,,0,,released
 479-fan,normal,2025-05-29,,0,,released
@@ -4158,6 +4167,8 @@ form_id,variant,released_on,methods,is_regional,region_note,release_status
 94-mega,shiny,2020-10-24,,0,,released
 978-droopy,normal,2025-07-15,,0,,released
 978-stretchy,normal,2025-07-15,,0,,released
+980-winter202601,normal,2026-12-22,,0,,released
+980-winter202601,shiny,2026-12-22,,0,,released
 982-three-segment,normal,2025-09-23,,0,,released
 982-three-segment,shiny,2025-09-23,,0,,released
 999-roaming,normal,2023-02-27,,0,,released

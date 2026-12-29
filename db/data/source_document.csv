@@ -8708,3 +8708,8 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8723,official,https://pokemongolive.com/news/type-null-and-silvally,2026-12-19,2026-12-28T16:34:59Z,b6882e9212b1f7f05504c9ff80f8f1f1f808a8b10c703915df57107d3a7e45ca
 8724,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_availability_in_Pok%C3%A9mon_GO (oldid 4691275),4691275,2026-12-28T16:34:59Z,c6ff99ce133d3a50d7fbe2916eeaf6e4167a10781abea31ded35d459658229ca
 8725,pogowiki,https://pokemongo.fandom.com/wiki/Silvally (oldid 193217),193217,2026-12-28T16:34:59Z,b1e67215eea5435d0c4c20655251de74ae3aa101a505ed2fd7a5f0db89969d0c
+8726,go-gm,https://github.com/alexelgt/game_masters/blob/b1da7dde5759ccef267886843a6299fd9bd2bba8/GAME_MASTER.json,b1da7dde5759ccef267886843a6299fd9bd2bba8,2026-12-29T19:19:50Z,5235342ce2765817377f68fb1b5bdef8f18364574a720e9c48cdaa88ceb7ca5c
+8727,official,https://pokemongolive.com/news/winter-holiday-2026,2026-12-02,2026-12-29T19:19:50Z,53d6a302883373090835657ba7287828d7e96cd32b66baecbc47f488f5b0f152
+8728,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Event_Pok%C3%A9mon_(GO) (oldid 4693321),4693321,2026-12-29T19:19:50Z,f73fef501ae8230dbe5496a87cdfa945a8430e6126fb9d7493478df9a626fd3c
+8729,serebii,https://www.serebii.net/pokemongo/events/winterholiday2026.shtml,2026-12-29,2026-12-29T19:19:50Z,b3f945af05b0954e645428e8fe3971de5a77df051f0fefb54a087f48b20eba48
+8730,serebii,https://www.serebii.net/pokemongo/shiny.shtml,2026-12-29,2026-12-29T19:19:50Z,71498ba717adf8ef85da40f12232cd7456fe6ac73dea12c585bc688c934a9517

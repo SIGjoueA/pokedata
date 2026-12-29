@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2026.12.29.1 — Lot 9g : Fêtes d'hiver Pokémon GO — 11 sorties du 2026-12-22 dans go_release (+3 chromatiques de la lignée de Charbi, +8 variantes de quatre costumes) ; 4 écarts go_costume clos
+
+- Type : release · schéma 1.12.0 · 2026-12-29T19:19:50Z → 2026-12-29T19:19:50Z (UTC)
+- Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 651 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 10521 lignes capacité×jeu, 2061 CT/CS/DT, 644543 lignes de movesets, 904 lieux, 73415 rencontres, 55165 lignes de disponibilité, 1515 formes GO, 435 attaques GO, 10112 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 4174 sorties GO, 79922 traductions ; 7937 écarts notés ; 15 données (re)vérifiées.
+- Statuts de vérification : disputed 86, game-data 297294, majority 4985, manual 1908, single-source 12605, unanimous 95573
+- Lignes : species 1025, form 1706, form_game 17497, form_ability 31019, ability 314, evolution 651, evolution_method 8432, pokedex_entry 7460, item 1313, move 953, move_game 10521, machine 2061, learnset 644543, location 904, encounter 73415, availability 55165, shiny_rule 23, translation 79922, discrepancy 7937, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1123, move_variant_link 5068, raid_tier 56, raid_boss 7142
+
 ## 2026.12.28.1 — Lot 9f : Circuit Pokémon GO : Alola — sorties annoncées de Type:0 (772) et Silvallié (773, type Normal) dans go_release (+4 lignes not-released au 2027-02-19) ; vérif hebdo 2026-12-28 : GAME_MASTER du 26/12 (b418c1824164) comparé à celui du 22/12, aucun changement publiable ; seconde vérification des Fêtes d'hiver GO du 22/12 : 11 lignes go_release manquantes, laissées en attente
 
 - Type : release · schéma 1.12.0 · 2026-12-28T16:34:59Z → 2026-12-28T16:34:59Z (UTC)
