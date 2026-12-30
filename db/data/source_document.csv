@@ -8715,3 +8715,10 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8730,serebii,https://www.serebii.net/pokemongo/shiny.shtml,2026-12-29,2026-12-29T19:19:50Z,71498ba717adf8ef85da40f12232cd7456fe6ac73dea12c585bc688c934a9517
 8731,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage8SWSH.cs,26.10.18,2026-11-25T19:57:08Z,44e527492540530fd962ca251e8de5657abf89fef3a8eb948e5f1294210fb983
 8732,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage7SM.cs,26.10.18,2026-11-25T19:57:08Z,b3af61f9de8cf739002ea4a09c55eb7d5c19d1d55cf56b6d1ad32c7d5510dc59
+8733,pokeapi,data/v2/csv/pokemon_form_conditions.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,31b426cebab4bf4ee618d1c49b91cc0189f8a8ef4b29847d3c19218210b39736
+8734,bulbapedia,https://bulbapedia.bulbagarden.net/wiki/Mega_Evolution (oldid 4680159),4680159,2026-12-30T23:33:36Z,03262ca0cb0eb284bd1882d2ea2c32e263bedecd944a27856aa1f678ce3a97ec
+8735,serebii,https://www.serebii.net/legendsz-a/megastones.shtml,2026-12-31,2026-12-30T23:33:36Z,c51d8b89cee0d5700257769341f8e6070921d91b8d25b14c03177eca53bb123a
+8736,serebii,https://www.serebii.net/itemdex/baxcalibrite.shtml,2026-12-31,2026-12-30T23:33:36Z,96a18f97c6afdb81a964ff1d53464ac50e6c28dd936de9fce722f3a2110a1b23
+8737,serebii,https://www.serebii.net/pokedex-bw/641.shtml,2026-12-31,2026-12-30T23:33:36Z,70d0702327bb5ad0959d0cd930d8482fdfbf4af900e7a401eee31ab97b85ead2
+8738,serebii,https://www.serebii.net/pokedex-bw/642.shtml,2026-12-31,2026-12-30T23:33:36Z,e6c265c5dc4f71aa426754d2685996ed1a39d18b71de223ad3ccf9e9c11425e8
+8739,serebii,https://www.serebii.net/pokedex-bw/645.shtml,2026-12-31,2026-12-30T23:33:36Z,a542dac27c4d8105868a312141904efaa6726abc2720598d498e3ae973b4a042

@@ -653,6 +653,32 @@ for l in used_locs:
         break
 
 # ----------------------------------------------------------------------------- availability
+# Lot 9l: gifts at a PKHeX location exclusive to Mega Dimension belong to mega-dimension, not legends-za.
+# PKHeX Encounters9a.Gifts, region « Sankaku » (Mega Dimension): 30033 Rouge Sector 1, 30034 Hyperspace Lumiose,
+# 30035 Quasartico Inc. These ids are outside the numeric DLC location range (273–299).
+# Only availability changes here; encounter placement was already corrected in phase 8w.
+ZA_DLC_GIFT_LOCATIONS = {30033: "Rouge Sector 1", 30034: "Hyperspace Lumiose", 30035: "Quasartico Inc."}
+def _l_za_dlc(metid):
+    return metid is not None and (dlc_of("za", metid) == "zadlc" or metid in ZA_DLC_GIFT_LOCATIONS)
+L_DLC_GIFTS = []
+if "za" in P3_GAMES:
+    _l_gifts = [x for x in json.load(open(DUMP / "encounters_9a.json", encoding="utf-8")) if x.get("_type") == "EncounterGift9a"]
+    _l_base_gifts = set()
+    for _x in _l_gifts:
+        if not _l_za_dlc(_x.get("Location")):
+            _l_base_gifts.update(mforms(_x["Species"], _x.get("Form", 0), "za", _x.get("IsRandomUnspecificForm", False)))
+    for _x in _l_gifts:
+        if not _l_za_dlc(_x.get("Location")): continue
+        for _f in mforms(_x["Species"], _x.get("Form", 0), "za", _x.get("IsRandomUnspecificForm", False)):
+            L_DLC_GIFTS.append((_f, _x))
+            for _v0 in VERSIONS_OF["za"]:
+                if _f not in _l_base_gifts:
+                    AVAIL_SRC[(_f, _v0)].discard("gift")
+                _dv = DLCV.get(("zadlc", _v0))
+                if _dv and "zadlc" in P3_GAMES:
+                    for _df in mforms(_x["Species"], _x.get("Form", 0), "zadlc", _x.get("IsRandomUnspecificForm", False)):
+                        AVAIL_SRC[(_df, _dv)].add("gift")
+
 evo_game = collections.defaultdict(set)      # game -> {(from, to)}
 _evo_pairs = {r[0]: (r[1], r[2]) for r in evo_rows}
 for r in em_rows:
@@ -961,6 +987,158 @@ for _g in P3_GAMES:
                 _dx = set().union(*(dex_of_game[x] for x in DLC_CHAIN.get(_g, [_g])))
                 FC_CAND.append((_g, _v, _f, 1 if any(sp_of[_f] in in_dex[d_] for d_ in _dx) else 0)); FC_TRANSFER_CAND.append((_g, _v, _f))
 FC_AV = {(v, f) for (g, v, f), st in FINAL.items() if st - {"unobtainable"}}
+# ----------------------------------------------------------------------------- lot 9l (31/12/2026): Mega Evolutions and Primal Reversions
+# A Mega / Primal form gets 'form-change' only when its base form is obtainable in that version other than by transfer and its
+# Mega Stone / orb exists in that game. In legends-za the stone must be obtainable in the base game, not only in Mega Dimension.
+# Trading (trade-version-exclusive), events and other in-game form changes give access to the base form.
+from html.parser import HTMLParser as _LHTMLParser
+_L_PKX_PATH = CACHE / "pkhex-src" / "ItemStorage9ZA.cs"
+_L_PKX = _L_PKX_PATH.read_text(encoding="utf-8")
+d_l_pkx = doc("pkhex", "https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage9ZA.cs", "26.10.18", file_sha(_L_PKX_PATH))
+d_l_cond = pkdoc("pokemon_form_conditions")
+# (the shared _file_doc helper is defined further below)
+_l_m = MAN["bulbapedia:battle:Mega Evolution"]
+_l_bp_txt = (ROOT / _l_m["path"]).read_text("utf-8")
+d_l_bp = doc("bulbapedia", _l_m["url"] + f" (oldid {_l_m['revision']})", _l_m["revision"], _l_m["sha256"])
+_L_SER_PATH = CACHE / "lot9l" / "ser_megastones.html"
+d_l_ser = doc("serebii", "https://www.serebii.net/legendsz-a/megastones.shtml", "2026-12-31", file_sha(_L_SER_PATH))
+_L_BAX_PATH = CACHE / "lot9l" / "ser_baxcalibrite.html"
+d_l_bax = doc("serebii", "https://www.serebii.net/itemdex/baxcalibrite.shtml", "2026-12-31", file_sha(_L_BAX_PATH))
+
+def _l_norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
+_l_items = {r["id"]: r["identifier"] for r in pcsv("items")}
+_l_form_by_pk = {str(v): f for f, v in _fpk.items() if v}
+L_MEGA_ITEM = {}
+for _c in pcsv("pokemon_form_conditions"):
+    _f = _l_form_by_pk.get(_c["pokemon_form_id"])
+    if _f and _fcat.get(_f) in ("mega", "primal") and _c["trigger_item_id"]:
+        L_MEGA_ITEM[_f] = (_c["trigger_item_id"], _l_items[_c["trigger_item_id"]])
+_l_item_gens = collections.defaultdict(set)
+for _c in pcsv("item_game_indices"): _l_item_gens[_c["item_id"]].add(int(_c["generation_id"]))
+
+def _l_pocket(name):
+    m = re.search(r"\b" + name + r"\s*=>[^\n]*\n\s*\[([\s\S]*?)\];", _L_PKX)
+    if not m: raise AssertionError(f"lot 9l: PKHeX pocket {name} not found")
+    body = re.sub(r"//[^\n]*", "", m.group(1))
+    return {int(x) for x in re.findall(r"\b\d+\b", body)}
+
+_l_za_inventory = set()
+for _pocket in ("Medicine", "Balls", "Other", "Treasure", "Key", "Berry", "TM", "MegaStones"):
+    _l_za_inventory |= _l_pocket(_pocket)
+_l_za_inventory -= _l_pocket("Unreleased")
+_l_za_names = json.load(open(DUMP / "items_en.json", encoding="utf-8"))["gen9a"]
+_l_za_index = {}
+for _idx in sorted(_l_za_inventory):
+    if _idx < len(_l_za_names) and _l_za_names[_idx]:
+        _l_za_index[_l_norm(_l_za_names[_idx])] = _idx
+
+# PKHeX groups mapping entries by introduction; Bulbapedia and Serebii determine where the player actually obtains each stone.
+_l_pkx_section_by_idx = {}
+_l_section = ""
+for _line in _L_PKX.splitlines():
+    if re.search(r"// .*(?:Mega Evolutions|Primal Reversions)", _line):
+        _l_section = _line.split("// ", 1)[1].strip()
+    _m = re.search(r"\w+ when form .*?=>\s*(\d+)", _line)
+    if _m: _l_pkx_section_by_idx[int(_m.group(1))] = _l_section
+
+# Bulbapedia « Mega Evolution »: stone → availability of that Mega (X/Y, ORAS, SM/USUM, Z-A, Mega Dimension).
+_l_bp_table = _l_bp_txt[_l_bp_txt.index("==Pokémon capable of Mega Evolution=="):_l_bp_txt.index("==In the core series games==")]
+L_BP = {}
+_l_bp_stone = None
+_l_bp_species = None
+for _line in _l_bp_table.splitlines():
+    _m = re.search(r"<br>\[\[([^\]]+)\]\]", _line)
+    if "[[File:Bag " in _line and _m: _l_bp_stone = _l_norm(_m.group(1))
+    _m2 = re.search(r"#(\d{4})", _line)
+    if _m2: _l_bp_species = int(_m2.group(1))
+    if "gameabbrev" in _line:
+        _key = _l_bp_stone or ("rayquaza-dragon-ascent" if _l_bp_species == 384 else None)
+        if _key: L_BP.setdefault(_key, _line)
+        _l_bp_stone = None
+
+class _LRows(_LHTMLParser):
+    def __init__(self):
+        super().__init__(); self.rows = []; self.row = None; self.cell = None
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr": self.row = []
+        elif tag in ("td", "th") and self.row is not None: self.cell = []
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self.cell is not None and self.row is not None:
+            self.row.append(" ".join("".join(self.cell).split())); self.cell = None
+        elif tag == "tr" and self.row is not None:
+            self.rows.append(self.row); self.row = None
+    def handle_data(self, data):
+        if self.cell is not None: self.cell.append(data + " ")
+
+_l_ser_parser = _LRows()
+_l_ser_parser.feed(_L_SER_PATH.read_text(encoding="utf-8", errors="replace"))
+L_SER = {}
+for _r in _l_ser_parser.rows:
+    _cells = [x for x in _r if x]
+    if len(_cells) >= 2:
+        L_SER[_l_norm(_cells[0])] = " | ".join(x for x in _cells[1:] if "will be able to Mega Evolve" not in x)
+
+def _l_bp_allows(f, g, key):
+    line = L_BP.get(key)
+    if line is None: return None
+    if g in ("za", "zadlc"):
+        if "{{gameabbrev9|ZA}}" in line: return True
+        if "{{gameabbrev9|MD}}" in line: return g == "zadlc"
+        return False
+    if g in ("xy", "oras"):
+        m = re.search(r"\{\{gameabbrev6(?:\|([^}]+))?\}\}", line)
+        if not m: return False
+        return not m.group(1) or ("XY" if g == "xy" else "ORAS") in m.group(1)
+    if g in ("sm", "usum"):
+        return "{{gameabbrev7" in line
+    return None
+
+def _l_stone_key(f):
+    if f == "384-mega": return "rayquaza-dragon-ascent"   # Rayquaza Mega Evolves with Dragon Ascent, no Mega Stone
+    return _l_norm(L_MEGA_ITEM[f][1]) if f in L_MEGA_ITEM else None
+
+def _l_stone_available(f, g):
+    if g not in ("xy", "oras", "sm", "usum", "lgpe", "za", "zadlc"): return False
+    key = _l_stone_key(f)
+    if key is None: return False
+    if f == "384-mega":
+        return _l_bp_allows(f, g, key) is not False
+    item_id, _slug = L_MEGA_ITEM[f]
+    if g in ("za", "zadlc"):
+        idx = _l_za_index.get(key)
+        if idx is None: return False
+        if g == "zadlc": return True
+        bp = _l_bp_allows(f, g, key)
+        pkx_dlc = _l_pkx_section_by_idx.get(idx) == "Mega Dimension Mega Evolutions"
+        ser = L_SER.get(key, "")
+        # Serebii locations exclusive to Mega Dimension; stored here are the locations of the verified DLC-only stones.
+        ser_dlc = bool(re.search(r"Hyperspace|Side Mission (?:139|141|189|197):", ser)) or key == "magearnite" and "Quasartico" in ser
+        if bp is not None:
+            # Bulbapedia agrees with Serebii on the actual locations. PKHeX differs for Heatranite / Darkranite (listed under base
+            # Z-A) and Baxcalibrite (listed under Mega Dimension, obtainable through ranked battles without the DLC).
+            votes = [not pkx_dlc, bp, not ser_dlc]
+            return sum(1 for x in votes if x) >= 2
+        return not pkx_dlc and not ser_dlc
+    if P3_GEN[g] not in _l_item_gens[item_id]: return False
+    return _l_bp_allows(f, g, key) is not False
+
+_L_NO_BASE = {"unobtainable", "transfer", "storable-only"}
+L_AV = collections.defaultdict(set)
+for _r in avail_rows: L_AV[(_r[1], _r[0])].add(_r[2])
+# Zygarde 50 % reaches its in-game form later (lot 9j, Zygarde Cube from Zygarde 10 %); account for that form change now.
+if "za" in P3_GAMES:
+    for _v in [v for g_ in ("za", "zadlc") if g_ in P3_GAMES for v in VERSIONS_OF[g_]]:
+        if any(L_AV[(_v, _z)] - {"unobtainable", "transfer", "trade-version-exclusive"}
+               for _z in ("718-10", "718-10-power-construct")):
+            L_AV[(_v, "718")].add("form-change")
+L_BLOCKED = {}
+def _l_mega_reason(f, g, v, base):
+    if _fcat.get(f) not in ("mega", "primal"): return None
+    reasons = []
+    if not (L_AV[(v, base)] - _L_NO_BASE): reasons.append("base-transfer-only")
+    if not _l_stone_available(f, g): reasons.append("mega-stone-unavailable")
+    return "+".join(reasons) or None
+
 fc_done, fc_kinds, fc_votes = set(), collections.Counter(), {}
 fc_status = collections.Counter()
 FC_LEFT = collections.defaultdict(set)   # (form, reason) -> games
@@ -971,12 +1149,18 @@ while _progress:   # a changed form can be the base of another (Ogerpon's masks 
         if (g, v, f) in fc_done: continue
         kind, base = fc_kind(f, g)
         if not kind or (v, base) not in FC_AV: continue
+        _l_reason = _l_mega_reason(f, g, v, base)
+        if _l_reason:
+            L_BLOCKED[(g, v, f)] = _l_reason
+            continue
+        L_BLOCKED.pop((g, v, f), None)
         if kind == "gigantamax" and not any((sp_of[f], vv) in GMAX_OK for vv in chain_versions(g, v) if vv): continue
         if (f, g) not in fc_votes: fc_votes[(f, g)] = (sd_vote(f, g), pk_vote(f, g))
         sdv, pkv = fc_votes[(f, g)]
         agree = 1 + (sdv is True) + (pkv is True)
         if agree < 2: continue
         fc_done.add((g, v, f)); FC_AV.add((v, f)); _progress = True
+        L_AV[(v, f)].add("form-change")
         rk = row_key(f, v, "form-change")
         val = canon(["form-change", kind, dex])
         pk_doc = _FG_DOC.get(row_key(f, g)) or d_pkxenc[DKEY[g]]
@@ -999,6 +1183,7 @@ for g, v, f, dex in FC_CAND:
     if (g, v, f) in fc_done: continue
     kind, base = fc_kind(f, g)
     if not kind: reason = base
+    elif (g, v, f) in L_BLOCKED: reason = L_BLOCKED[(g, v, f)]
     elif (v, base) not in FC_AV: reason = "base-unavailable"
     elif kind == "gigantamax" and not any((sp_of[f], vv) in GMAX_OK for vv in chain_versions(g, v) if vv): reason = "no-gigantamax-encounter"
     else:
@@ -1213,21 +1398,62 @@ if "la" in P3_GAMES:
                    {"form_in_game_data": True, "from": ["487-origin"], "item": "griseous-core"})
             LOT9J["giratina_la_added"].append(("487", v, ["487-origin"]))
 
-# (7) Mega Stones exclusive to Mega Dimension (PKHeX ItemStorage9ZA: « Mega Dimension Mega Evolutions »; Bulbapedia « Mega Evolution »,
-#     section « Introduced with Mega Dimension »). Baxcalibrite is obtainable without the DLC (Bulbapedia note), so 998-mega stays.
+# (7) Lot 9l: the former lot 9j exclusions are now produced by the general Mega / Primal rule above.
+# Record why each previously possible Mega / Primal row is unpublished, with the sources used.
 LOT9J_MEGA_DLC_ONLY = {"26-mega-x", "26-mega-y", "359-mega-z", "445-mega-z", "448-mega-z", "678-male-mega"}
+for (_g, _v, _f), _reason in sorted(L_BLOCKED.items()):
+    if (_g, _v, _f) in fc_done: continue
+    _kind, _base = fc_kind(_f, _g)
+    _rk = row_key(_f, _v, "form-change")
+    _key = _l_stone_key(_f)
+    _stone = L_MEGA_ITEM.get(_f, (None, "Dragon Ascent"))[1]
+    _alts = []
+    _bp = L_BP.get(_key)
+    if _bp is not None:
+        _alts.append({"source": "bulbapedia", "value": _bp.strip("| ").strip(), "document_id": d_l_bp})
+    if _g == "za":
+        _idx = _l_za_index.get(_key)
+        _alts.append({"source": "pkhex", "value": {"item": _stone, "game_index": _idx, "section": _l_pkx_section_by_idx.get(_idx)},
+                      "document_id": d_l_pkx})
+        if _key in L_SER:
+            _alts.append({"source": "serebii", "value": L_SER[_key], "document_id": d_l_ser})
+        if _f == "998-mega":
+            _alts.append({"source": "serebii", "value": "Baxcalibrite: Legends: Z-A, Ranked Battle Rank-up reward", "document_id": d_l_bax})
+    else:
+        _alts.append({"source": "pokeapi", "value": {"item": _stone, "generations": sorted(_l_item_gens[L_MEGA_ITEM[_f][0]]) if _f in L_MEGA_ITEM else []},
+                      "document_id": d_l_cond})
+    _base_st = sorted(L_AV[(_v, _base)])
+    _alts.append({"source": "pkhex", "value": {"base_form": _base, "availability": _base_st}, "document_id": d_pkxenc[DKEY[_g]]})
+    discreps.append(("availability", _rk, "*", None, "manual", canon(_alts),
+                     f"lot 9l: {_kind} form-change not published ({_reason}); base {_base}: {', '.join(_base_st) or 'none'}; item: {_stone}"))
+    if _g == "za" and _f in LOT9J_MEGA_DLC_ONLY:
+        LOT9J["mega_za_removed"].append([_f, _v, "form-change"])
+
 if "za" in P3_GAMES:
-    for v in VERSIONS_OF["za"]:
-        for f in sorted(LOT9J_MEGA_DLC_ONLY):
-            idx = [i for i, r in enumerate(avail_rows) if r[0] == f and r[1] == v and r[2] == "form-change"]
-            for _i in reversed(idx):
-                LOT9J["mega_za_removed"].append(list(avail_rows[_i])); del avail_rows[_i]
-            if idx:
-                rk = row_key(f, v, "form-change")
-                citations[:] = [c for c in citations if not (c[0] == "availability" and c[1] == rk)]
-                verifs[:] = [x_ for x_ in verifs if not (x_[0] == "availability" and x_[1] == rk)]
-                discreps[:] = [d for d in discreps if not (d[0] == "availability" and d[1] == rk)]
-                p3_avail[("za", "form-change")] -= len(idx)
+    for _f, _x in L_DLC_GIFTS:
+        _loc = _x["Location"]
+        _name = ZA_DLC_GIFT_LOCATIONS.get(_loc) or PKX_LOCN["za"]["en"].get(str(_loc), str(_loc))
+        for _v in VERSIONS_OF["za"]:
+            _alts = [{"source": "pkhex", "value": {"table": _x["_table"], "location": _loc, "level": _x.get("Level")},
+                      "document_id": d_pkxenc[DKEY["za"]]}]
+            if _f == "801":
+                _alts += [{"source": "serebii", "value": "Magearnite at Quasartico Inc.", "document_id": d_l_ser},
+                          {"source": "bulbapedia", "value": L_BP.get("magearnite", "").strip("| ").strip(), "document_id": d_l_bp}]
+            discreps.append(("availability", row_key(_f, _v, "gift"), "*", None, "manual", canon(_alts),
+                             f"lot 9l: gift is exclusive to Mega Dimension ({_name}, {_loc}); published in mega-dimension only"))
+
+if "b2w2" in P3_GAMES:
+    for _sp in (641, 642, 645):
+        _path = CACHE / "lot9l" / f"ser_{_sp}.html"
+        _doc = doc("serebii", f"https://www.serebii.net/pokedex-bw/{_sp}.shtml", "2026-12-31", file_sha(_path))
+        for _v in VERSIONS_OF["b2w2"]:
+            if "trade-version-exclusive" in L_AV[(_v, str(_sp))]:
+                discreps.append(("availability", row_key(str(_sp), _v, "form-change"), "*", None, "manual",
+                                 canon([{"source": "serebii", "value": "Black 2 / White 2: trade required; Dream Radar gives Therian Forme; Reveal Glass switches forms",
+                                         "document_id": _doc},
+                                        {"source": "pkhex", "value": "Encounters5DR: Dream Radar gives the Therian Forme",
+                                         "document_id": d_pkxenc[DKEY["b2w2"]]}]),
+                                 "lot 9l: no form-change added to the Incarnate Forme; already obtainable by trade-version-exclusive from Black / White"))
 
 # ----------------------------------------------------------------------------- Shiny rules and locks
 text_shiny, d_bshiny = bulba("Shiny Pokémon")

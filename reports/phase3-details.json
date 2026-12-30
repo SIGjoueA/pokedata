@@ -31,7 +31,7 @@
 "locations": 844,
 "encounters": 68081,
 "encounter_sets": 8325,
-"availability": 55331,
+"availability": 55298,
 "shiny_rules": 23,
 "shiny_locks": 162,
 "gen1_tables_placed": 42,
@@ -1936,7 +1936,7 @@
 "sm:breed": 382,
 "sm:event": 164,
 "sm:evolve": 426,
-"sm:form-change": 180,
+"sm:form-change": 176,
 "sm:gift": 46,
 "sm:npc-trade": 14,
 "sm:trade-version-exclusive": 640,
@@ -1999,7 +1999,7 @@
 "usum:breed": 560,
 "usum:event": 132,
 "usum:evolve": 624,
-"usum:form-change": 192,
+"usum:form-change": 188,
 "usum:gift": 62,
 "usum:npc-trade": 14,
 "usum:trade-version-exclusive": 220,
@@ -2022,11 +2022,11 @@
 "y:transfer": 15,
 "y:wild": 91,
 "za:event": 9,
-"za:evolve": 150,
-"za:form-change": 113,
-"za:gift": 21,
+"za:evolve": 149,
+"za:form-change": 88,
+"za:gift": 17,
 "za:npc-trade": 5,
-"za:transfer": 194,
+"za:transfer": 199,
 "za:wild": 217,
 "zadlc:event": 9,
 "zadlc:evolve": 204,
@@ -2398,6 +2398,7 @@
 "lgpe:totem": 4,
 "oras:fixed-at-capture": 6,
 "pt:fixed-at-capture": 2,
+"sm:base-transfer-only": 4,
 "sm:fixed-at-capture": 12,
 "sm:totem": 2,
 "sv:fixed-at-capture": 22,
@@ -2412,10 +2413,14 @@
 "swcrown:no-gigantamax-encounter": 12,
 "swisle:fixed-at-capture": 2,
 "swisle:no-gigantamax-encounter": 12,
+"usum:base-transfer-only": 4,
 "usum:fixed-at-capture": 12,
 "usum:totem": 2,
 "xy:fixed-at-capture": 6,
+"za:base-transfer-only": 6,
+"za:base-transfer-only+mega-stone-unavailable": 18,
 "za:fixed-at-capture": 3,
+"za:mega-stone-unavailable": 7,
 "za:sources:showdown=None,pokeapi=False": 1,
 "zadlc:fixed-at-capture": 3,
 "zadlc:sources:showdown=None,pokeapi=False": 1
@@ -2424,8 +2429,8 @@
 "item-or-action": 848,
 "battle": 287,
 "gender": 44,
-"mega": 572,
-"primal": 16,
+"mega": 535,
+"primal": 14,
 "gigantamax": 168
 },
 "no_hatch": {
@@ -2490,8 +2495,8 @@ true
 ]
 ],
 "form_change_status": {
-"unanimous": 1082,
-"majority": 849,
+"unanimous": 1074,
+"majority": 818,
 "manual": 4
 },
 "form_change_left_forms": {
@@ -2544,11 +2549,54 @@ true
 "20-totem-alola|totem": [
 "lgpe"
 ],
+"254-mega|base-transfer-only": [
+"za"
+],
+"257-mega|base-transfer-only": [
+"za"
+],
+"26-mega-x|mega-stone-unavailable": [
+"za"
+],
+"26-mega-y|mega-stone-unavailable": [
+"za"
+],
+"260-mega|base-transfer-only": [
+"za"
+],
+"323-mega|base-transfer-only": [
+"sm",
+"usum"
+],
+"358-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"359-mega-z|mega-stone-unavailable": [
+"za"
+],
+"380-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"381-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"382-primal|base-transfer-only": [
+"za"
+],
+"383-primal|base-transfer-only": [
+"za"
+],
+"384-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
 "386-attack|deoxys-form-by-game": [
 "frlg"
 ],
 "386-defense|deoxys-form-by-game": [
 "frlg"
+],
+"398-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
 ],
 "413-sandy|fixed-at-capture": [
 "b2w2",
@@ -2580,11 +2628,26 @@ true
 "sm",
 "usum"
 ],
+"445-mega-z|mega-stone-unavailable": [
+"za"
+],
+"448-mega-z|mega-stone-unavailable": [
+"za"
+],
+"485-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"491-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
 "549-lady|totem": [
 "la"
 ],
 "59-lord|totem": [
 "la"
+],
+"623-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
 ],
 "664-poke-ball|fixed-at-capture": [
 "sv",
@@ -2613,16 +2676,41 @@ true
 "usum",
 "xy"
 ],
+"678-female-mega|mega-stone-unavailable": [
+"za"
+],
+"678-male-mega|mega-stone-unavailable": [
+"za"
+],
 "713-lord|totem": [
 "la"
+],
+"719-mega|base-transfer-only": [
+"sm",
+"usum"
+],
+"740-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"768-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
 ],
 "778-totem-busted|totem": [
 "sm",
 "usum"
 ],
+"801-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
 "801-original|fixed-at-capture": [
 "sm",
 "usum"
+],
+"801-original-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"807-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
 ],
 "809-gmax|no-gigantamax-encounter": [
 "sw",
@@ -2661,6 +2749,24 @@ true
 ],
 "900-lord|totem": [
 "la"
+],
+"952-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"970-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"978-curly-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"978-droopy-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"978-stretchy-mega|base-transfer-only+mega-stone-unavailable": [
+"za"
+],
+"998-mega|base-transfer-only": [
+"za"
 ],
 "999-roaming|fixed-at-capture": [
 "sv",

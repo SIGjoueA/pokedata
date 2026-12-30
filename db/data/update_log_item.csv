@@ -1396,3 +1396,4 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 88,item,*,*,verify,,90,
 88,item_game,*,*,verify,,617,
 88,translation,*,*,verify,,900,
+89,availability,*,*,verify,,29,
