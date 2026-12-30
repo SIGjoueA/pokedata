@@ -8076,6 +8076,86 @@ item,63,name,ja,,,ピッピにんぎょう,1
 item,63,name,ko,,,삐삐인형,1
 item,63,name,zh-Hans,,,皮皮玩偶,1
 item,63,name,zh-Hant,,,皮皮玩偶,1
+item,64,name,de,,,Eneco-Rute,1
+item,64,name,en,,,Fluffy Tail,1
+item,64,name,es,,,Cola de Skitty,1
+item,64,name,es-419,,,Cola de Skitty,1
+item,64,name,fr,,,Queue Skitty,1
+item,64,name,it,,,Coda Skitty,1
+item,64,name,ja,,,エネコのシッポ,1
+item,64,name,ko,,,에나비꼬리,1
+item,64,name,zh-Hans,,,向尾喵的尾巴,1
+item,64,name,zh-Hant,,,向尾喵的尾巴,1
+item,65,name,de,,,Blaue Flöte,1
+item,65,name,en,,,Blue Flute,1
+item,65,name,es,,,Flauta Azul,1
+item,65,name,es-419,,,Flauta Azul,1
+item,65,name,fr,,,Flûte Bleue,1
+item,65,name,it,,,Flauto blu,1
+item,65,name,ja,,,あおいビードロ,1
+item,65,name,ko,,,파랑비드로,1
+item,65,name,zh-Hans,,,蓝色玻璃哨,1
+item,65,name,zh-Hant,,,藍色玻璃哨,1
+item,66,name,de,,,Gelbe Flöte,1
+item,66,name,en,,,Yellow Flute,1
+item,66,name,es,,,Flauta Amarilla,1
+item,66,name,es-419,,,Flauta Amarilla,1
+item,66,name,fr,,,Flûte Jaune,1
+item,66,name,it,,,Flauto giallo,1
+item,66,name,ja,,,きいろビードロ,1
+item,66,name,ko,,,노랑비드로,1
+item,66,name,zh-Hans,,,黄色玻璃哨,1
+item,66,name,zh-Hant,,,黃色玻璃哨,1
+item,67,name,de,,,Rote Flöte,1
+item,67,name,en,,,Red Flute,1
+item,67,name,es,,,Flauta Roja,1
+item,67,name,es-419,,,Flauta Roja,1
+item,67,name,fr,,,Flûte Rouge,1
+item,67,name,it,,,Flauto rosso,1
+item,67,name,ja,,,あかいビードロ,1
+item,67,name,ko,,,빨강비드로,1
+item,67,name,zh-Hans,,,红色玻璃哨,1
+item,67,name,zh-Hant,,,紅色玻璃哨,1
+item,68,name,de,,,Schwarze Flöte,1
+item,68,name,en,,,Black Flute,1
+item,68,name,es,,,Flauta Negra,1
+item,68,name,es-419,,,Flauta Negra,1
+item,68,name,fr,,,Flûte Noire,1
+item,68,name,it,,,Flauto nero,1
+item,68,name,ja,,,くろいビードロ,1
+item,68,name,ko,,,검정비드로,1
+item,68,name,zh-Hans,,,黑色玻璃哨,1
+item,68,name,zh-Hant,,,黑色玻璃哨,1
+item,69,name,de,,,Weiße Flöte,1
+item,69,name,en,,,White Flute,1
+item,69,name,es,,,Flauta Blanca,1
+item,69,name,es-419,,,Flauta Blanca,1
+item,69,name,fr,,,Flûte Blanche,1
+item,69,name,it,,,Flauto bianco,1
+item,69,name,ja,,,しろいビードロ,1
+item,69,name,ko,,,하양비드로,1
+item,69,name,zh-Hans,,,白色玻璃哨,1
+item,69,name,zh-Hant,,,白色玻璃哨,1
+item,70,name,de,,,Küstensalz,1
+item,70,name,en,,,Shoal Salt,1
+item,70,name,es,,,Sal Cardumen,1
+item,70,name,es-419,,,Sal Cardumen,1
+item,70,name,fr,,,Sel Tréfonds,1
+item,70,name,it,,,Sale ondoso,1
+item,70,name,ja,,,あさせのしお,1
+item,70,name,ko,,,여울소금,1
+item,70,name,zh-Hans,,,浅滩海盐,1
+item,70,name,zh-Hant,,,淺灘海鹽,1
+item,71,name,de,,,Küstenschale,1
+item,71,name,en,,,Shoal Shell,1
+item,71,name,es,,,Concha Cardumen,1
+item,71,name,es-419,,,Caracola Cardumen,1
+item,71,name,fr,,,CoquilleTréfonds,1
+item,71,name,it,,,Gusciondoso,1
+item,71,name,ja,,,あさせのかいがら,1
+item,71,name,ko,,,여울조개껍질,1
+item,71,name,zh-Hans,,,浅滩贝壳,1
+item,71,name,zh-Hant,,,淺灘貝殼,1
 item,72,name,de,,,Purpurstück,1
 item,72,name,en,,,Red Shard,1
 item,72,name,es,,,Parte Roja,1
@@ -8306,6 +8386,46 @@ item,94,name,ja,,,あまいミツ,1
 item,94,name,ko,,,달콤한꿀,1
 item,94,name,zh-Hans,,,甜甜蜜,1
 item,94,name,zh-Hant,,,甜甜蜜,1
+item,99,name,de,,,Wurzelfossil,1
+item,99,name,en,,,Root Fossil,1
+item,99,name,es,,,Fósil Raíz,1
+item,99,name,es-419,,,Fósil Raíz,1
+item,99,name,fr,,,Fossile Racine,1
+item,99,name,it,,,Radifossile,1
+item,99,name,ja,,,ねっこのカセキ,1
+item,99,name,ko,,,뿌리화석,1
+item,99,name,zh-Hans,,,根状化石,1
+item,99,name,zh-Hant,,,根狀化石,1
+item,100,name,de,,,Klauenfossil,1
+item,100,name,en,,,Claw Fossil,1
+item,100,name,es,,,Fósil Garra,1
+item,100,name,es-419,,,Fósil Garra,1
+item,100,name,fr,,,Fossile Griffe,1
+item,100,name,it,,,Fossilunghia,1
+item,100,name,ja,,,ツメのカセキ,1
+item,100,name,ko,,,발톱화석,1
+item,100,name,zh-Hans,,,爪子化石,1
+item,100,name,zh-Hant,,,爪子化石,1
+item,101,name,de,,,Helixfossil,1
+item,101,name,en,,,Helix Fossil,1
+item,101,name,es,,,Fósil Hélix,1
+item,101,name,es-419,,,Fósil Hélix,1
+item,101,name,fr,,,Nautile,1
+item,101,name,it,,,Helixfossile,1
+item,101,name,ja,,,かいのカセキ,1
+item,101,name,ko,,,조개화석,1
+item,101,name,zh-Hans,,,贝壳化石,1
+item,101,name,zh-Hant,,,貝殼化石,1
+item,102,name,de,,,Domfossil,1
+item,102,name,en,,,Dome Fossil,1
+item,102,name,es,,,Fósil Domo,1
+item,102,name,es-419,,,Fósil Domo,1
+item,102,name,fr,,,Fossile Dôme,1
+item,102,name,it,,,Domofossile,1
+item,102,name,ja,,,こうらのカセキ,1
+item,102,name,ko,,,껍질화석,1
+item,102,name,zh-Hans,,,甲壳化石,1
+item,102,name,zh-Hant,,,甲殼化石,1
 item,103,name,de,,,Altbernstein,1
 item,103,name,en,,,Old Amber,1
 item,103,name,es,,,Ámbar Viejo,1
@@ -8316,6 +8436,26 @@ item,103,name,ja,,,ひみつのコハク,1
 item,103,name,ko,,,비밀의호박,1
 item,103,name,zh-Hans,,,秘密琥珀,1
 item,103,name,zh-Hant,,,秘密琥珀,1
+item,104,name,de,,,Panzerfossil,1
+item,104,name,en,,,Armor Fossil,1
+item,104,name,es,,,Fósil Coraza,1
+item,104,name,es-419,,,Fósil Coraza,1
+item,104,name,fr,,,Fossile Armure,1
+item,104,name,it,,,Fossilscudo,1
+item,104,name,ja,,,たてのカセキ,1
+item,104,name,ko,,,방패의화석,1
+item,104,name,zh-Hans,,,盾甲化石,1
+item,104,name,zh-Hant,,,盾甲化石,1
+item,105,name,de,,,Kopffossil,1
+item,105,name,en,,,Skull Fossil,1
+item,105,name,es,,,Fósil Cráneo,1
+item,105,name,es-419,,,Fósil Cráneo,1
+item,105,name,fr,,,Fossile Crâne,1
+item,105,name,it,,,Fossilcranio,1
+item,105,name,ja,,,ずがいのカセキ,1
+item,105,name,ko,,,두개의화석,1
+item,105,name,zh-Hans,,,头盖化石,1
+item,105,name,zh-Hant,,,頭蓋化石,1
 item,106,name,de,,,Steinknochen,1
 item,106,name,en,,,Rare Bone,1
 item,106,name,es,,,Hueso Raro,1
@@ -8546,6 +8686,56 @@ item,140,name,ja,,,イアのみ,1
 item,140,name,ko,,,파야열매,1
 item,140,name,zh-Hans,,,芭亚果,1
 item,140,name,zh-Hant,,,芭亞果,1
+item,141,name,de,,,Himmihbeere,1
+item,141,name,en,,,Razz Berry,1
+item,141,name,es,,,Baya Frambu,1
+item,141,name,es-419,,,Baya Frambu,1
+item,141,name,fr,,,Baie Framby,1
+item,141,name,it,,,Baccalampon,1
+item,141,name,ja,,,ズリのみ,1
+item,141,name,ko,,,라즈열매,1
+item,141,name,zh-Hans,,,蔓莓果,1
+item,141,name,zh-Hant,,,蔓莓果,1
+item,142,name,de,,,Morbbeere,1
+item,142,name,en,,,Bluk Berry,1
+item,142,name,es,,,Baya Oram,1
+item,142,name,es-419,,,Baya Oram,1
+item,142,name,fr,,,Baie Remu,1
+item,142,name,it,,,Baccamora,1
+item,142,name,ja,,,ブリーのみ,1
+item,142,name,ko,,,블리열매,1
+item,142,name,zh-Hans,,,墨莓果,1
+item,142,name,zh-Hant,,,墨莓果,1
+item,143,name,de,,,Nanabbeere,1
+item,143,name,en,,,Nanab Berry,1
+item,143,name,es,,,Baya Latano,1
+item,143,name,es-419,,,Baya Látano,1
+item,143,name,fr,,,Baie Nanab,1
+item,143,name,it,,,Baccabana,1
+item,143,name,ja,,,ナナのみ,1
+item,143,name,ko,,,나나열매,1
+item,143,name,zh-Hans,,,蕉香果,1
+item,143,name,zh-Hant,,,蕉香果,1
+item,144,name,de,,,Nirbebeere,1
+item,144,name,en,,,Wepear Berry,1
+item,144,name,es,,,Baya Peragu,1
+item,144,name,es-419,,,Baya Peragu,1
+item,144,name,fr,,,Baie Repoi,1
+item,144,name,it,,,Baccapera,1
+item,144,name,ja,,,セシナのみ,1
+item,144,name,ko,,,서배열매,1
+item,144,name,zh-Hans,,,西梨果,1
+item,144,name,zh-Hant,,,西梨果,1
+item,145,name,de,,,Sananabeere,1
+item,145,name,en,,,Pinap Berry,1
+item,145,name,es,,,Baya Pinia,1
+item,145,name,es-419,,,Baya Pinia,1
+item,145,name,fr,,,Baie Nanana,1
+item,145,name,it,,,Baccananas,1
+item,145,name,ja,,,パイルのみ,1
+item,145,name,ko,,,파인열매,1
+item,145,name,zh-Hans,,,凰梨果,1
+item,145,name,zh-Hant,,,凰梨果,1
 item,146,name,de,,,Granabeere,1
 item,146,name,en,,,Pomeg Berry,1
 item,146,name,es,,,Baya Grana,1
@@ -8606,6 +8796,96 @@ item,151,name,ja,,,マトマのみ,1
 item,151,name,ko,,,토망열매,1
 item,151,name,zh-Hans,,,茄番果,1
 item,151,name,zh-Hant,,,茄番果,1
+item,152,name,de,,,Saimbeere,1
+item,152,name,en,,,Cornn Berry,1
+item,152,name,es,,,Baya Mais,1
+item,152,name,es-419,,,Baya Mais,1
+item,152,name,fr,,,Baie Siam,1
+item,152,name,it,,,Baccavena,1
+item,152,name,ja,,,モコシのみ,1
+item,152,name,ko,,,수숙열매,1
+item,152,name,zh-Hans,,,玉黍果,1
+item,152,name,zh-Hant,,,玉黍果,1
+item,153,name,de,,,Magostbeere,1
+item,153,name,en,,,Magost Berry,1
+item,153,name,es,,,Baya Aostan,1
+item,153,name,es-419,,,Baya Aostan,1
+item,153,name,fr,,,Baie Mangou,1
+item,153,name,it,,,Baccagostan,1
+item,153,name,ja,,,ゴスのみ,1
+item,153,name,ko,,,고스티열매,1
+item,153,name,zh-Hans,,,岳竹果,1
+item,153,name,zh-Hant,,,岳竹果,1
+item,154,name,de,,,Rabutabeere,1
+item,154,name,en,,,Rabuta Berry,1
+item,154,name,es,,,Baya Rautan,1
+item,154,name,es-419,,,Baya Rautan,1
+item,154,name,fr,,,Baie Rabuta,1
+item,154,name,it,,,Baccambutan,1
+item,154,name,ja,,,ラブタのみ,1
+item,154,name,ko,,,라부탐열매,1
+item,154,name,zh-Hans,,,茸丹果,1
+item,154,name,zh-Hant,,,茸丹果,1
+item,155,name,de,,,Tronzibeere,1
+item,155,name,en,,,Nomel Berry,1
+item,155,name,es,,,Baya Monli,1
+item,155,name,es-419,,,Baya Monli,1
+item,155,name,fr,,,Baie Tronci,1
+item,155,name,it,,,Baccalemon,1
+item,155,name,ja,,,ノメルのみ,1
+item,155,name,ko,,,노멜열매,1
+item,155,name,zh-Hans,,,檬柠果,1
+item,155,name,zh-Hant,,,檬檸果,1
+item,156,name,de,,,Kiwanbeere,1
+item,156,name,en,,,Spelon Berry,1
+item,156,name,es,,,Baya Wikano,1
+item,156,name,es-419,,,Baya Wikano,1
+item,156,name,fr,,,Baie Kiwan,1
+item,156,name,it,,,Baccamelos,1
+item,156,name,ja,,,ノワキのみ,1
+item,156,name,ko,,,메호키열매,1
+item,156,name,zh-Hans,,,刺角果,1
+item,156,name,zh-Hant,,,刺角果,1
+item,157,name,de,,,Pallmbeere,1
+item,157,name,en,,,Pamtre Berry,1
+item,157,name,es,,,Baya Plama,1
+item,157,name,es-419,,,Baya Plama,1
+item,157,name,fr,,,Baie Palma,1
+item,157,name,it,,,Baccapalma,1
+item,157,name,ja,,,シーヤのみ,1
+item,157,name,ko,,,자야열매,1
+item,157,name,zh-Hans,,,椰木果,1
+item,157,name,zh-Hant,,,椰木果,1
+item,158,name,de,,,Wasmelbeere,1
+item,158,name,en,,,Watmel Berry,1
+item,158,name,es,,,Baya Sambia,1
+item,158,name,es-419,,,Baya Sambia,1
+item,158,name,fr,,,Baie Stekpa,1
+item,158,name,it,,,Baccacomero,1
+item,158,name,ja,,,カイスのみ,1
+item,158,name,ko,,,슈박열매,1
+item,158,name,zh-Hans,,,瓜西果,1
+item,158,name,zh-Hant,,,瓜西果,1
+item,159,name,de,,,Durinbeere,1
+item,159,name,en,,,Durin Berry,1
+item,159,name,es,,,Baya Rudion,1
+item,159,name,es-419,,,Baya Rudion,1
+item,159,name,fr,,,Baie Durin,1
+item,159,name,it,,,Baccadurian,1
+item,159,name,ja,,,ドリのみ,1
+item,159,name,ko,,,두리열매,1
+item,159,name,zh-Hans,,,金枕果,1
+item,159,name,zh-Hant,,,金枕果,1
+item,160,name,de,,,Myrtilbeere,1
+item,160,name,en,,,Belue Berry,1
+item,160,name,es,,,Baya Andano,1
+item,160,name,es-419,,,Baya Andano,1
+item,160,name,fr,,,Baie Myrte,1
+item,160,name,it,,,Baccartillo,1
+item,160,name,ja,,,ベリブのみ,1
+item,160,name,ko,,,루베열매,1
+item,160,name,zh-Hans,,,靛莓果,1
+item,160,name,zh-Hant,,,靛莓果,1
 item,161,name,de,,,Koakobeere,1
 item,161,name,en,,,Occa Berry,1
 item,161,name,es,,,Baya Caoca,1
@@ -8926,6 +9206,16 @@ item,192,name,ja,,,きょうせいギプス,1
 item,192,name,ko,,,교정깁스,1
 item,192,name,zh-Hans,,,强制锻炼器,1
 item,192,name,zh-Hant,,,強制鍛鍊器,1
+item,193,name,de,,,EP-Teiler,1
+item,193,name,en,,,Exp. Share,1
+item,193,name,es,,,Repartir Experiencia,1
+item,193,name,es-419,,,Repartir Experiencia,1
+item,193,name,fr,,,Multi Exp,1
+item,193,name,it,,,Condividi esperienza,1
+item,193,name,ja,,,がくしゅうそうち,1
+item,193,name,ko,,,학습장치,1
+item,193,name,zh-Hans,,,学习装置,1
+item,193,name,zh-Hant,,,學習裝置,1
 item,194,name,de,,,Flinkklaue,1
 item,194,name,en,,,Quick Claw,1
 item,194,name,es,,,Garra Rápida,1
@@ -9356,6 +9646,56 @@ item,236,name,ja,,,ながねぎ,1
 item,236,name,ko,,,대파,1
 item,236,name,zh-Hans,,,大葱,1
 item,236,name,zh-Hant,,,大蔥,1
+item,237,name,de,,,Roter Schal,1
+item,237,name,en,,,Red Scarf,1
+item,237,name,es,,,Pañuelo Rojo,1
+item,237,name,es-419,,,Pañuelo Rojo,1
+item,237,name,fr,,,Foulard Rouge,1
+item,237,name,it,,,Fascia rossa,1
+item,237,name,ja,,,あかいバンダナ,1
+item,237,name,ko,,,빨강밴드,1
+item,237,name,zh-Hans,,,红色头巾,1
+item,237,name,zh-Hant,,,紅色頭巾,1
+item,238,name,de,,,Blauer Schal,1
+item,238,name,en,,,Blue Scarf,1
+item,238,name,es,,,Pañuelo Azul,1
+item,238,name,es-419,,,Pañuelo Azul,1
+item,238,name,fr,,,Foulard Bleu,1
+item,238,name,it,,,Fascia blu,1
+item,238,name,ja,,,あおいバンダナ,1
+item,238,name,ko,,,파랑밴드,1
+item,238,name,zh-Hans,,,蓝色头巾,1
+item,238,name,zh-Hant,,,藍色頭巾,1
+item,239,name,de,,,Rosa Schal,1
+item,239,name,en,,,Pink Scarf,1
+item,239,name,es,,,Pañuelo Rosa,1
+item,239,name,es-419,,,Pañuelo Rosa,1
+item,239,name,fr,,,Foulard Rose,1
+item,239,name,it,,,Fascia rosa,1
+item,239,name,ja,,,ピンクのバンダナ,1
+item,239,name,ko,,,분홍밴드,1
+item,239,name,zh-Hans,,,粉红头巾,1
+item,239,name,zh-Hant,,,粉紅頭巾,1
+item,240,name,de,,,Grüner Schal,1
+item,240,name,en,,,Green Scarf,1
+item,240,name,es,,,Pañuelo Verde,1
+item,240,name,es-419,,,Pañuelo Esmeralda,1
+item,240,name,fr,,,Foulard Vert,1
+item,240,name,it,,,Fascia verde,1
+item,240,name,ja,,,みどりのバンダナ,1
+item,240,name,ko,,,초록밴드,1
+item,240,name,zh-Hans,,,绿色头巾,1
+item,240,name,zh-Hant,,,綠色頭巾,1
+item,241,name,de,,,Gelber Schal,1
+item,241,name,en,,,Yellow Scarf,1
+item,241,name,es,,,Pañuelo Amarillo,1
+item,241,name,es-419,,,Pañuelo Amarillo,1
+item,241,name,fr,,,Foulard Jaune,1
+item,241,name,it,,,Fascia gialla,1
+item,241,name,ja,,,きいろのバンダナ,1
+item,241,name,ko,,,노랑밴드,1
+item,241,name,zh-Hans,,,黄色头巾,1
+item,241,name,zh-Hant,,,黃色頭巾,1
 item,242,name,de,,,Großlinse,1
 item,242,name,en,,,Wide Lens,1
 item,242,name,es,,,Lupa,1
@@ -10916,6 +11256,16 @@ item,442,name,ja,,,はっきんだま,1
 item,442,name,ko,,,백금옥,1
 item,442,name,zh-Hans,,,白金宝珠,1
 item,442,name,zh-Hant,,,白金寶珠,1
+item,443,name,de,,,Kampfkamera,1
+item,443,name,en,,,Vs. Recorder,1
+item,443,name,es,,,Cámara Lucha,1
+item,443,name,es-419,,,Cámara Lucha,1
+item,443,name,fr,,,Magnéto VS,1
+item,443,name,it,,,Registradati,1
+item,443,name,ja,,,バトルレコーダー,1
+item,443,name,ko,,,배틀레코더,1
+item,443,name,zh-Hans,,,对战记录器,1
+item,443,name,zh-Hant,,,對戰記錄器,1
 item,444,name,de,,,Gracidea,1
 item,444,name,en,,,Gracidea,1
 item,444,name,es,,,Gracídea,1
@@ -11176,6 +11526,16 @@ item,567,name,ja,,,ハートスイーツ,1
 item,567,name,ko,,,하트스위트,1
 item,567,name,zh-Hans,,,心形甜点,1
 item,567,name,zh-Hant,,,心形甜點,1
+item,568,name,de,,,Grußbrief,1
+item,568,name,en,,,Greet Mail,1
+item,568,name,es,,,Carta Inicial,1
+item,568,name,es-419,,,Carta Inicial,1
+item,568,name,fr,,,Lettre Salut,1
+item,568,name,it,,,Messaggio Inizio,1
+item,568,name,ja,,,はじめてメール,1
+item,568,name,ko,,,첫메일,1
+item,568,name,zh-Hans,,,初次邮件,1
+item,568,name,zh-Hant,,,初次郵件,1
 item,580,name,de,,,Schönschuppe,1
 item,580,name,en,,,Prism Scale,1
 item,580,name,es,,,Escama Bella,1
@@ -11506,6 +11866,26 @@ item,612,name,ja,,,きれいなハネ,1
 item,612,name,ko,,,고운깃털,1
 item,612,name,zh-Hans,,,美丽之羽,1
 item,612,name,zh-Hant,,,美麗之羽,1
+item,613,name,de,,,Schildfossil,1
+item,613,name,en,,,Cover Fossil,1
+item,613,name,es,,,Fósil Tapa,1
+item,613,name,es-419,,,Fósil Cubierta,1
+item,613,name,fr,,,Fossile Plaque,1
+item,613,name,it,,,Fossiltappo,1
+item,613,name,ja,,,ふたのカセキ,1
+item,613,name,ko,,,덮개화석,1
+item,613,name,zh-Hans,,,背盖化石,1
+item,613,name,zh-Hant,,,背蓋化石,1
+item,614,name,de,,,Federfossil,1
+item,614,name,en,,,Plume Fossil,1
+item,614,name,es,,,Fósil Pluma,1
+item,614,name,es-419,,,Fósil Pluma,1
+item,614,name,fr,,,Fossile Plume,1
+item,614,name,it,,,Fossilpiuma,1
+item,614,name,ja,,,はねのカセキ,1
+item,614,name,ko,,,깃털화석,1
+item,614,name,zh-Hans,,,羽毛化石,1
+item,614,name,zh-Hant,,,羽毛化石,1
 item,617,name,de,,,Traumball,1
 item,617,name,en,,,Dream Ball,1
 item,617,name,es,,,Ensueño Ball,1
@@ -11516,6 +11896,16 @@ item,617,name,ja,,,ドリームボール,1
 item,617,name,ko,,,드림볼,1
 item,617,name,zh-Hans,,,梦境球,1
 item,617,name,zh-Hant,,,夢境球,1
+item,618,name,de,,,Pokéwedel,1
+item,618,name,en,,,Poké Toy,1
+item,618,name,es,,,Pokéseñuelo,1
+item,618,name,es-419,,,Pokéseñuelo,1
+item,618,name,fr,,,Poké Plumet,1
+item,618,name,it,,,Pokégingillo,1
+item,618,name,ja,,,ポケじゃらし,1
+item,618,name,ko,,,포켓풀,1
+item,618,name,zh-Hans,,,宝可尾草,1
+item,618,name,zh-Hant,,,寶可尾草,1
 item,621,name,de,,,Duftpilz,1
 item,621,name,en,,,Balm Mushroom,1
 item,621,name,es,,,Seta Aroma,1
@@ -11556,6 +11946,76 @@ item,624,name,ja,,,すいせいのかけら,1
 item,624,name,ko,,,혜성조각,1
 item,624,name,zh-Hans,,,彗星碎片,1
 item,624,name,zh-Hant,,,彗星碎片,1
+item,625,name,de,,,Alter Heller,1
+item,625,name,en,,,Relic Copper,1
+item,625,name,es,,,Real de Cobre,1
+item,625,name,es-419,,,Reliquia de Cobre,1
+item,625,name,fr,,,Vieux Sou,1
+item,625,name,it,,,Soldantico,1
+item,625,name,ja,,,こだいのどうか,1
+item,625,name,ko,,,고대의동화,1
+item,625,name,zh-Hans,,,古代铜币,1
+item,625,name,zh-Hant,,,古代銅幣,1
+item,626,name,de,,,Alter Taler,1
+item,626,name,en,,,Relic Silver,1
+item,626,name,es,,,Real de Plata,1
+item,626,name,es-419,,,Reliquia de Plata,1
+item,626,name,fr,,,Vieil Écu,1
+item,626,name,it,,,Ducatantico,1
+item,626,name,ja,,,こだいのぎんか,1
+item,626,name,ko,,,고대의은화,1
+item,626,name,zh-Hans,,,古代银币,1
+item,626,name,zh-Hant,,,古代銀幣,1
+item,627,name,de,,,Alter Dukat,1
+item,627,name,en,,,Relic Gold,1
+item,627,name,es,,,Real de Oro,1
+item,627,name,es-419,,,Reliquia de Oro,1
+item,627,name,fr,,,Vieux Ducat,1
+item,627,name,it,,,Doblonantico,1
+item,627,name,ja,,,こだいのきんか,1
+item,627,name,ko,,,고대의금화,1
+item,627,name,zh-Hans,,,古代金币,1
+item,627,name,zh-Hant,,,古代金幣,1
+item,628,name,de,,,Alte Vase,1
+item,628,name,en,,,Relic Vase,1
+item,628,name,es,,,Ánfora Antigua,1
+item,628,name,es-419,,,Ánfora Antigua,1
+item,628,name,fr,,,Vieux Vase,1
+item,628,name,it,,,Vasantico,1
+item,628,name,ja,,,こだいのツボ,1
+item,628,name,ko,,,고대의항아리,1
+item,628,name,zh-Hans,,,古代之壶,1
+item,628,name,zh-Hant,,,古代之壺,1
+item,629,name,de,,,Alter Reif,1
+item,629,name,en,,,Relic Band,1
+item,629,name,es,,,Brazal Antiguo,1
+item,629,name,es-419,,,Brazalete Antiguo,1
+item,629,name,fr,,,Vieux Bijou,1
+item,629,name,it,,,Bracciantico,1
+item,629,name,ja,,,こだいのうでわ,1
+item,629,name,ko,,,고대의팔찌,1
+item,629,name,zh-Hans,,,古代手镯,1
+item,629,name,zh-Hant,,,古代手鐲,1
+item,630,name,de,,,Alte Statue,1
+item,630,name,en,,,Relic Statue,1
+item,630,name,es,,,Efigie Antigua,1
+item,630,name,es-419,,,Estatua Antigua,1
+item,630,name,fr,,,Vieux Santon,1
+item,630,name,it,,,Statuantica,1
+item,630,name,ja,,,こだいのせきぞう,1
+item,630,name,ko,,,고대의석상,1
+item,630,name,zh-Hans,,,古代石像,1
+item,630,name,zh-Hant,,,古代石像,1
+item,631,name,de,,,Alte Krone,1
+item,631,name,en,,,Relic Crown,1
+item,631,name,es,,,Corona Antigua,1
+item,631,name,es-419,,,Corona Antigua,1
+item,631,name,fr,,,Vieux Tortil,1
+item,631,name,it,,,Coronantica,1
+item,631,name,ja,,,こだいのおうかん,1
+item,631,name,ko,,,고대의왕관,1
+item,631,name,zh-Hans,,,古代王冠,1
+item,631,name,zh-Hant,,,古代王冠,1
 item,632,name,de,,,Stratos-Eis,1
 item,632,name,en,,,Casteliacone,1
 item,632,name,es,,,Porcehelado,1
@@ -12046,6 +12506,26 @@ item,725,name,ja,,,タラプのみ,1
 item,725,name,ko,,,타라프열매,1
 item,725,name,zh-Hans,,,香罗果,1
 item,725,name,zh-Hant,,,香羅果,1
+item,726,name,de,,,Rabattmarke,1
+item,726,name,en,,,Discount Coupon,1
+item,726,name,es,,,Vale de Descuento,1
+item,726,name,es-419,,,Cupón de Descuento,1
+item,726,name,fr,,,Bon Réduction,1
+item,726,name,it,,,Buono sconto,1
+item,726,name,ja,,,バーゲンチケット,1
+item,726,name,ko,,,바겐세일티켓,1
+item,726,name,zh-Hans,,,折价券,1
+item,726,name,zh-Hant,,,折價券,1
+item,727,name,de,,,Skurriloskulptur,1
+item,727,name,en,,,Strange Souvenir,1
+item,727,name,es,,,Estatuilla Rara,1
+item,727,name,es-419,,,Estatuilla Rara,1
+item,727,name,fr,,,Bibelot Bizarre,1
+item,727,name,it,,,Strano ninnolo,1
+item,727,name,ja,,,ふしぎなおきもの,1
+item,727,name,ko,,,이상한장식품,1
+item,727,name,zh-Hans,,,神秘摆设,1
+item,727,name,zh-Hant,,,神秘擺設,1
 item,728,name,de,,,Illumina-Galette,1
 item,728,name,en,,,Lumiose Galette,1
 item,728,name,es,,,Galette Luminalia,1
@@ -12106,6 +12586,16 @@ item,733,name,ja,,,エレベータのキー,1
 item,733,name,ko,,,엘리베이터키,1
 item,733,name,zh-Hans,,,电梯钥匙,1
 item,733,name,zh-Hant,,,電梯鑰匙,1
+item,737,name,de,,,Linsenetui,1
+item,737,name,en,,,Lens Case,1
+item,737,name,es,,,Portalentillas,1
+item,737,name,es-419,,,Portalentes,1
+item,737,name,fr,,,Boîte Lentilles,1
+item,737,name,it,,,Portalenti,1
+item,737,name,ja,,,レンズケース,1
+item,737,name,ko,,,렌즈케이스,1
+item,737,name,zh-Hans,,,隐形眼镜盒,1
+item,737,name,zh-Hant,,,隱形眼鏡盒,1
 item,745,name,de,,,TM96,1
 item,745,name,en,,,TM96,1
 item,745,name,es,,,MT96,1
@@ -12176,6 +12666,16 @@ item,761,name,ja,,,ラティオスナイト,1
 item,761,name,ko,,,라티오스나이트,1
 item,761,name,zh-Hans,,,拉帝欧斯进化石,1
 item,761,name,zh-Hant,,,拉帝歐斯進化石,1
+item,763,name,de,,,Kosmetiketui,1
+item,763,name,en,,,Makeup Bag,1
+item,763,name,es,,,Kit de Maquillaje,1
+item,763,name,es-419,,,Kit de Maquillaje,1
+item,763,name,fr,,,Trousse Beauté,1
+item,763,name,it,,,Trousse,1
+item,763,name,ja,,,コスメポーチ,1
+item,763,name,ko,,,코스메틱파우치,1
+item,763,name,zh-Hans,,,化妆包,1
+item,763,name,zh-Hant,,,化妝包,1
 item,765,name,de,,,Yantara-Sablé,1
 item,765,name,en,,,Shalour Sable,1
 item,765,name,es,,,Galleta Yantra,1
@@ -12366,6 +12866,206 @@ item,811,name,ja,,,スピアナイト,1
 item,811,name,ko,,,독침붕나이트,1
 item,811,name,zh-Hans,,,大针蜂进化石,1
 item,811,name,zh-Hant,,,大針蜂進化石,1
+item,814,name,de,,,Schlüssel-Stein,1
+item,814,name,en,,,Key Stone,1
+item,814,name,es,,,Piedra Activadora,1
+item,814,name,es-419,,,Piedra Llave,1
+item,814,name,fr,,,Gemme Sésame,1
+item,814,name,it,,,Pietrachiave,1
+item,814,name,ja,,,キーストーン,1
+item,814,name,ko,,,키스톤,1
+item,814,name,zh-Hans,,,钥石,1
+item,814,name,zh-Hant,,,鑰石,1
+item,817,name,de,,,Normium Z,1
+item,817,name,en,,,Normalium Z,1
+item,817,name,es,,,Normastal Z,1
+item,817,name,es-419,,,Normastal Z,1
+item,817,name,fr,,,Normazélite,1
+item,817,name,it,,,Normium Z,1
+item,817,name,ja,,,ノーマルＺ,1
+item,817,name,ko,,,노말Z,1
+item,817,name,zh-Hans,,,一般Ｚ,1
+item,817,name,zh-Hant,,,一般Ｚ,1
+item,818,name,de,,,Pyrium Z,1
+item,818,name,en,,,Firium Z,1
+item,818,name,es,,,Pirostal Z,1
+item,818,name,es-419,,,Pirostal Z,1
+item,818,name,fr,,,Pyrozélite,1
+item,818,name,it,,,Pirium Z,1
+item,818,name,ja,,,ホノオＺ,1
+item,818,name,ko,,,불꽃Z,1
+item,818,name,zh-Hans,,,火Ｚ,1
+item,818,name,zh-Hant,,,火Ｚ,1
+item,819,name,de,,,Aquium Z,1
+item,819,name,en,,,Waterium Z,1
+item,819,name,es,,,Hidrostal Z,1
+item,819,name,es-419,,,Hidrostal Z,1
+item,819,name,fr,,,Aquazélite,1
+item,819,name,it,,,Idrium Z,1
+item,819,name,ja,,,ミズＺ,1
+item,819,name,ko,,,물Z,1
+item,819,name,zh-Hans,,,水Ｚ,1
+item,819,name,zh-Hant,,,水Ｚ,1
+item,820,name,de,,,Voltium Z,1
+item,820,name,en,,,Electrium Z,1
+item,820,name,es,,,Electrostal Z,1
+item,820,name,es-419,,,Electrostal Z,1
+item,820,name,fr,,,Voltazélite,1
+item,820,name,it,,,Electrium Z,1
+item,820,name,ja,,,デンキＺ,1
+item,820,name,ko,,,전기Z,1
+item,820,name,zh-Hans,,,电Ｚ,1
+item,820,name,zh-Hant,,,電Ｚ,1
+item,821,name,de,,,Botanium Z,1
+item,821,name,en,,,Grassium Z,1
+item,821,name,es,,,Fitostal Z,1
+item,821,name,es-419,,,Fitostal Z,1
+item,821,name,fr,,,Florazélite,1
+item,821,name,it,,,Herbium Z,1
+item,821,name,ja,,,クサＺ,1
+item,821,name,ko,,,풀Z,1
+item,821,name,zh-Hans,,,草Ｚ,1
+item,821,name,zh-Hant,,,草Ｚ,1
+item,822,name,de,,,Glacium Z,1
+item,822,name,en,,,Icium Z,1
+item,822,name,es,,,Criostal Z,1
+item,822,name,es-419,,,Criostal Z,1
+item,822,name,fr,,,Cryozélite,1
+item,822,name,it,,,Glacium Z,1
+item,822,name,ja,,,コオリＺ,1
+item,822,name,ko,,,얼음Z,1
+item,822,name,zh-Hans,,,冰Ｚ,1
+item,822,name,zh-Hant,,,冰Ｚ,1
+item,823,name,de,,,Battalium Z,1
+item,823,name,en,,,Fightinium Z,1
+item,823,name,es,,,Lizastal Z,1
+item,823,name,es-419,,,Lizastal Z,1
+item,823,name,fr,,,Combazélite,1
+item,823,name,it,,,Luctium Z,1
+item,823,name,ja,,,カクトウＺ,1
+item,823,name,ko,,,격투Z,1
+item,823,name,zh-Hans,,,格斗Ｚ,1
+item,823,name,zh-Hant,,,格鬥Ｚ,1
+item,824,name,de,,,Toxium Z,1
+item,824,name,en,,,Poisonium Z,1
+item,824,name,es,,,Toxistal Z,1
+item,824,name,es-419,,,Toxistal Z,1
+item,824,name,fr,,,Toxizélite,1
+item,824,name,it,,,Venenium Z,1
+item,824,name,ja,,,ドクＺ,1
+item,824,name,ko,,,독Z,1
+item,824,name,zh-Hans,,,毒Ｚ,1
+item,824,name,zh-Hant,,,毒Ｚ,1
+item,825,name,de,,,Terrium Z,1
+item,825,name,en,,,Groundium Z,1
+item,825,name,es,,,Geostal Z,1
+item,825,name,es-419,,,Geostal Z,1
+item,825,name,fr,,,Terrazélite,1
+item,825,name,it,,,Terrium Z,1
+item,825,name,ja,,,ジメンＺ,1
+item,825,name,ko,,,땅Z,1
+item,825,name,zh-Hans,,,地面Ｚ,1
+item,825,name,zh-Hant,,,地面Ｚ,1
+item,826,name,de,,,Aerium Z,1
+item,826,name,en,,,Flyinium Z,1
+item,826,name,es,,,Aerostal Z,1
+item,826,name,es-419,,,Aerostal Z,1
+item,826,name,fr,,,Aérozélite,1
+item,826,name,it,,,Volantium Z,1
+item,826,name,ja,,,ヒコウＺ,1
+item,826,name,ko,,,비행Z,1
+item,826,name,zh-Hans,,,飞行Ｚ,1
+item,826,name,zh-Hant,,,飛行Ｚ,1
+item,827,name,de,,,Psium Z,1
+item,827,name,en,,,Psychium Z,1
+item,827,name,es,,,Psicostal Z,1
+item,827,name,es-419,,,Psicostal Z,1
+item,827,name,fr,,,Psychézélite,1
+item,827,name,it,,,Psichium Z,1
+item,827,name,ja,,,エスパーＺ,1
+item,827,name,ko,,,에스퍼Z,1
+item,827,name,zh-Hans,,,超能力Ｚ,1
+item,827,name,zh-Hant,,,超能力Ｚ,1
+item,828,name,de,,,Insectium Z,1
+item,828,name,en,,,Buginium Z,1
+item,828,name,es,,,Insectostal Z,1
+item,828,name,es-419,,,Insectostal Z,1
+item,828,name,fr,,,Insectozélite,1
+item,828,name,it,,,Insectium Z,1
+item,828,name,ja,,,ムシＺ,1
+item,828,name,ko,,,벌레Z,1
+item,828,name,zh-Hans,,,虫Ｚ,1
+item,828,name,zh-Hant,,,蟲Ｚ,1
+item,829,name,de,,,Petrium Z,1
+item,829,name,en,,,Rockium Z,1
+item,829,name,es,,,Litostal Z,1
+item,829,name,es-419,,,Litostal Z,1
+item,829,name,fr,,,Rocazélite,1
+item,829,name,it,,,Petrium Z,1
+item,829,name,ja,,,イワＺ,1
+item,829,name,ko,,,바위Z,1
+item,829,name,zh-Hans,,,岩石Ｚ,1
+item,829,name,zh-Hant,,,岩石Ｚ,1
+item,830,name,de,,,Phantomium Z,1
+item,830,name,en,,,Ghostium Z,1
+item,830,name,es,,,Espectrostal Z,1
+item,830,name,es-419,,,Espectrostal Z,1
+item,830,name,fr,,,Spectrozélite,1
+item,830,name,it,,,Spectrium Z,1
+item,830,name,ja,,,ゴーストＺ,1
+item,830,name,ko,,,고스트Z,1
+item,830,name,zh-Hans,,,幽灵Ｚ,1
+item,830,name,zh-Hant,,,幽靈Ｚ,1
+item,831,name,de,,,Dracium Z,1
+item,831,name,en,,,Dragonium Z,1
+item,831,name,es,,,Dracostal Z,1
+item,831,name,es-419,,,Dracostal Z,1
+item,831,name,fr,,,Dracozélite,1
+item,831,name,it,,,Draconium Z,1
+item,831,name,ja,,,ドラゴンＺ,1
+item,831,name,ko,,,드래곤Z,1
+item,831,name,zh-Hans,,,龙Ｚ,1
+item,831,name,zh-Hant,,,龍Ｚ,1
+item,832,name,de,,,Noctium Z,1
+item,832,name,en,,,Darkinium Z,1
+item,832,name,es,,,Nictostal Z,1
+item,832,name,es-419,,,Nictostal Z,1
+item,832,name,fr,,,Ténébrozélite,1
+item,832,name,it,,,Obscurium Z,1
+item,832,name,ja,,,アクＺ,1
+item,832,name,ko,,,악Z,1
+item,832,name,zh-Hans,,,恶Ｚ,1
+item,832,name,zh-Hant,,,惡Ｚ,1
+item,833,name,de,,,Metallium Z,1
+item,833,name,en,,,Steelium Z,1
+item,833,name,es,,,Metalostal Z,1
+item,833,name,es-419,,,Metalostal Z,1
+item,833,name,fr,,,Métallozélite,1
+item,833,name,it,,,Metallium Z,1
+item,833,name,ja,,,ハガネＺ,1
+item,833,name,ko,,,강철Z,1
+item,833,name,zh-Hans,,,钢Ｚ,1
+item,833,name,zh-Hant,,,鋼Ｚ,1
+item,834,name,de,,,Sylphium Z,1
+item,834,name,en,,,Fairium Z,1
+item,834,name,es,,,Feeristal Z,1
+item,834,name,es-419,,,Feeristal Z,1
+item,834,name,fr,,,Nymphézélite,1
+item,834,name,it,,,Follectium Z,1
+item,834,name,ja,,,フェアリーＺ,1
+item,834,name,ko,,,페어리Z,1
+item,834,name,zh-Hans,,,妖精Ｚ,1
+item,834,name,zh-Hant,,,妖精Ｚ,1
+item,835,name,de,,,Pikachium Z,1
+item,835,name,en,,,Pikanium Z,1
+item,835,name,es,,,Pikastal Z,1
+item,835,name,es-419,,,Pikastal Z,1
+item,835,name,fr,,,Pikazélite,1
+item,835,name,it,,,Pikacium Z,1
+item,835,name,ja,,,ピカチュウＺ,1
+item,835,name,ko,,,피카츄Z,1
+item,835,name,zh-Hans,,,皮卡丘Ｚ,1
+item,835,name,zh-Hant,,,皮卡丘Ｚ,1
 item,836,name,de,,,Silberkronkorken,1
 item,836,name,en,,,Bottle Cap,1
 item,836,name,es,,,Chapa Plateada,1
@@ -12386,6 +13086,166 @@ item,837,name,ja,,,きんのおうかん,1
 item,837,name,ko,,,금색병뚜껑,1
 item,837,name,zh-Hans,,,金色王冠,1
 item,837,name,zh-Hant,,,金色王冠,1
+item,838,name,de,,,Z-Ring,1
+item,838,name,en,,,Z-Ring,1
+item,838,name,es,,,Pulsera Z,1
+item,838,name,es-419,,,Pulsera Z,1
+item,838,name,fr,,,Bracelet Z,1
+item,838,name,it,,,Cerchio Z,1
+item,838,name,ja,,,Ｚリング,1
+item,838,name,ko,,,Z링,1
+item,838,name,zh-Hans,,,Ｚ手环,1
+item,838,name,zh-Hant,,,Ｚ手環,1
+item,839,name,de,,,Silvarronium Z,1
+item,839,name,en,,,Decidium Z,1
+item,839,name,es,,,Dueyestal Z,1
+item,839,name,es-419,,,Dueyestal Z,1
+item,839,name,fr,,,Archézélite,1
+item,839,name,it,,,Deciduenium Z,1
+item,839,name,ja,,,ジュナイパーＺ,1
+item,839,name,ko,,,모크나이퍼Z,1
+item,839,name,zh-Hans,,,狙射树枭Ｚ,1
+item,839,name,zh-Hant,,,狙射樹梟Ｚ,1
+item,840,name,de,,,Fuegronium Z,1
+item,840,name,en,,,Incinium Z,1
+item,840,name,es,,,Incinostal Z,1
+item,840,name,es-419,,,Incinostal Z,1
+item,840,name,fr,,,Félinozélite,1
+item,840,name,it,,,Incineronium Z,1
+item,840,name,ja,,,ガオガエンＺ,1
+item,840,name,ko,,,어흥염Z,1
+item,840,name,zh-Hans,,,炽焰咆哮虎Ｚ,1
+item,840,name,zh-Hant,,,熾焰咆哮虎Ｚ,1
+item,841,name,de,,,Primarenium Z,1
+item,841,name,en,,,Primarium Z,1
+item,841,name,es,,,Primastal Z,1
+item,841,name,es-419,,,Primastal Z,1
+item,841,name,fr,,,Oratozélite,1
+item,841,name,it,,,Primarinium Z,1
+item,841,name,ja,,,アシレーヌＺ,1
+item,841,name,ko,,,누리레느Z,1
+item,841,name,zh-Hans,,,西狮海壬Ｚ,1
+item,841,name,zh-Hant,,,西獅海壬Ｚ,1
+item,842,name,de,,,Kapium Z,1
+item,842,name,en,,,Tapunium Z,1
+item,842,name,es,,,Tapistal Z,1
+item,842,name,es-419,,,Tapistal Z,1
+item,842,name,fr,,,Tokozélite,1
+item,842,name,it,,,Tapium Z,1
+item,842,name,ja,,,カプＺ,1
+item,842,name,ko,,,카푸Z,1
+item,842,name,zh-Hans,,,卡璞Ｚ,1
+item,842,name,zh-Hant,,,卡璞Ｚ,1
+item,843,name,de,,,Marshadownium Z,1
+item,843,name,en,,,Marshadium Z,1
+item,843,name,es,,,Marshastal Z,1
+item,843,name,es-419,,,Marshastal Z,1
+item,843,name,fr,,,Marshadozélite,1
+item,843,name,it,,,Marshadium Z,1
+item,843,name,ja,,,マーシャドーＺ,1
+item,843,name,ko,,,마샤도Z,1
+item,843,name,zh-Hans,,,玛夏多Ｚ,1
+item,843,name,zh-Hant,,,瑪夏多Ｚ,1
+item,844,name,de,,,A-Raichunium Z,1
+item,844,name,en,,,Aloraichium Z,1
+item,844,name,es,,,Alo-Raistal Z,1
+item,844,name,es-419,,,Alo-Raistal Z,1
+item,844,name,fr,,,Aloraïzélite,1
+item,844,name,it,,,Aloraicium Z,1
+item,844,name,ja,,,アロライＺ,1
+item,844,name,ko,,,알로라이Z,1
+item,844,name,zh-Hans,,,阿罗雷Ｚ,1
+item,844,name,zh-Hant,,,阿羅雷Ｚ,1
+item,845,name,de,,,Relaxonium Z,1
+item,845,name,en,,,Snorlium Z,1
+item,845,name,es,,,Snorlastal Z,1
+item,845,name,es-419,,,Snorlastal Z,1
+item,845,name,fr,,,Ronflézélite,1
+item,845,name,it,,,Snorlactium Z,1
+item,845,name,ja,,,カビゴンＺ,1
+item,845,name,ko,,,잠만보Z,1
+item,845,name,zh-Hans,,,卡比兽Ｚ,1
+item,845,name,zh-Hant,,,卡比獸Ｚ,1
+item,846,name,de,,,Evolium Z,1
+item,846,name,en,,,Eevium Z,1
+item,846,name,es,,,Eeveestal Z,1
+item,846,name,es-419,,,Eeveestal Z,1
+item,846,name,fr,,,Évolizélite,1
+item,846,name,it,,,Eevium Z,1
+item,846,name,ja,,,イーブイＺ,1
+item,846,name,ko,,,이브이Z,1
+item,846,name,zh-Hans,,,伊布Ｚ,1
+item,846,name,zh-Hant,,,伊布Ｚ,1
+item,847,name,de,,,Mewnium Z,1
+item,847,name,en,,,Mewnium Z,1
+item,847,name,es,,,Mewstal Z,1
+item,847,name,es-419,,,Mewstal Z,1
+item,847,name,fr,,,Mewzélite,1
+item,847,name,it,,,Mewnium Z,1
+item,847,name,ja,,,ミュウＺ,1
+item,847,name,ko,,,뮤Z,1
+item,847,name,zh-Hans,,,梦幻Ｚ,1
+item,847,name,zh-Hant,,,夢幻Ｚ,1
+item,877,name,de,,,Ash-Pikachium Z,1
+item,877,name,en,,,Pikashunium Z,1
+item,877,name,es,,,Ash-Pikastal Z,1
+item,877,name,es-419,,,Ash-Pikastal Z,1
+item,877,name,fr,,,Pikachazélite,1
+item,877,name,it,,,Ashpikacium Z,1
+item,877,name,ja,,,サトピカＺ,1
+item,877,name,ko,,,지우피카Z,1
+item,877,name,zh-Hans,,,智皮卡Ｚ,1
+item,877,name,zh-Hant,,,智皮卡Ｚ,1
+item,878,name,de,,,Zutatenbeutel,1
+item,878,name,en,,,Forage Bag,1
+item,878,name,es,,,Zurrón,1
+item,878,name,es-419,,,Morral,1
+item,878,name,fr,,,Sac Ingrédients,1
+item,878,name,it,,,Portaingredienti,1
+item,878,name,ja,,,ざいりょうぶくろ,1
+item,878,name,ko,,,재료주머니,1
+item,878,name,zh-Hans,,,材料袋,1
+item,878,name,zh-Hant,,,材料袋,1
+item,879,name,de,,,Angel,1
+item,879,name,en,,,Fishing Rod,1
+item,879,name,es,,,Caña,1
+item,879,name,es-419,,,Caña,1
+item,879,name,fr,,,Canne à Pêche,1
+item,879,name,it,,,Canna da pesca,1
+item,879,name,ja,,,つりざお,1
+item,879,name,ko,,,낚싯대,1
+item,879,name,zh-Hans,,,钓竿,1
+item,879,name,zh-Hant,,,釣竿,1
+item,880,name,de,,,Maske des Profs,1
+item,880,name,en,,,Professor’s Mask,1
+item,880,name,es,,,Máscara del Profesor,1
+item,880,name,es-419,,,Máscara del Profesor,1
+item,880,name,fr,,,Masque du Prof,1
+item,880,name,it,,,Maschera del Prof,1
+item,880,name,ja,,,はかせのふくめん,1
+item,880,name,ko,,,박사의복면,1
+item,880,name,zh-Hans,,,博士的面罩,1
+item,880,name,zh-Hant,,,博士的面罩,1
+item,881,name,de,,,Festival-Ticket,1
+item,881,name,en,,,Festival Ticket,1
+item,881,name,es,,,Festicupón,1
+item,881,name,es-419,,,Festicupón,1
+item,881,name,fr,,,Festicket,1
+item,881,name,it,,,Festicket,1
+item,881,name,ja,,,フェスチケット,1
+item,881,name,ko,,,페스티켓,1
+item,881,name,zh-Hans,,,圆庆票,1
+item,881,name,zh-Hant,,,圓慶票,1
+item,882,name,de,,,Glitzerstein,1
+item,882,name,en,,,Sparkling Stone,1
+item,882,name,es,,,Piedra Brillante,1
+item,882,name,es-419,,,Piedra Brillante,1
+item,882,name,fr,,,Gemme Lumière,1
+item,882,name,it,,,Pietra lucente,1
+item,882,name,ja,,,かがやくいし,1
+item,882,name,ko,,,빛나는돌,1
+item,882,name,zh-Hans,,,光辉石,1
+item,882,name,zh-Hant,,,光輝石,1
 item,883,name,de,,,Zitter-Orb,1
 item,883,name,en,,,Adrenaline Orb,1
 item,883,name,es,,,Nerviosfera,1
@@ -12416,6 +13276,16 @@ item,885,name,ja,,,こおりのいし,1
 item,885,name,ko,,,얼음의돌,1
 item,885,name,zh-Hans,,,冰之石,1
 item,885,name,zh-Hant,,,冰之石,1
+item,886,name,de,,,PokéMobil-Funk,1
+item,886,name,en,,,Ride Pager,1
+item,886,name,es,,,Buscamontura,1
+item,886,name,es-419,,,Buscamontura,1
+item,886,name,fr,,,Appel-Monture,1
+item,886,name,it,,,Chiamapassaggio,1
+item,886,name,ja,,,ライドギア,1
+item,886,name,ko,,,라이드기어,1
+item,886,name,zh-Hans,,,骑行装置,1
+item,886,name,zh-Hant,,,騎行裝置,1
 item,887,name,de,,,Ultraball,1
 item,887,name,en,,,Beast Ball,1
 item,887,name,es,,,Ente Ball,1
@@ -12476,6 +13346,36 @@ item,892,name,ja,,,むらさきのミツ,1
 item,892,name,ko,,,보라꿀,1
 item,892,name,zh-Hans,,,兰紫色花蜜,1
 item,892,name,zh-Hant,,,蘭紫色花蜜,1
+item,893,name,de,,,Sonnenflöte,1
+item,893,name,en,,,Sun Flute,1
+item,893,name,es,,,Flauta Solar,1
+item,893,name,es-419,,,Flauta Solar,1
+item,893,name,fr,,,Flûte du Soleil,1
+item,893,name,it,,,Flauto solare,1
+item,893,name,ja,,,たいようのふえ,1
+item,893,name,ko,,,태양의피리,1
+item,893,name,zh-Hans,,,太阳之笛,1
+item,893,name,zh-Hant,,,太陽之笛,1
+item,894,name,de,,,Mondflöte,1
+item,894,name,en,,,Moon Flute,1
+item,894,name,es,,,Flauta Lunar,1
+item,894,name,es-419,,,Flauta Lunar,1
+item,894,name,fr,,,Flûte de la Lune,1
+item,894,name,it,,,Flauto lunare,1
+item,894,name,ja,,,つきのふえ,1
+item,894,name,ko,,,달의피리,1
+item,894,name,zh-Hans,,,月亮之笛,1
+item,894,name,zh-Hant,,,月亮之笛,1
+item,895,name,de,,,Seltsame Karte,1
+item,895,name,en,,,Enigmatic Card,1
+item,895,name,es,,,Nota Intrigante,1
+item,895,name,es-419,,,Nota Intrigante,1
+item,895,name,fr,,,Message Mystère,1
+item,895,name,it,,,Lettera segreta,1
+item,895,name,ja,,,あやしいカード,1
+item,895,name,ko,,,괴상한카드,1
+item,895,name,zh-Hans,,,奇异卡片,1
+item,895,name,zh-Hant,,,奇異卡片,1
 item,896,name,de,,,Feldbeschichtung,1
 item,896,name,en,,,Terrain Extender,1
 item,896,name,es,,,Cubresuelos,1

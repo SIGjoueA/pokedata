@@ -8023,3 +8023,45 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10074,availability,"[""741-pau"",""violet"",""form-change""]",*,"[""form-change"",""item-or-action"",1]",majority,"[{""document_id"":1037,""source"":""pokeapi"",""value"":""absent""}]",,87,87
 10075,availability,"[""741-sensu"",""scarlet"",""form-change""]",*,"[""form-change"",""item-or-action"",1]",majority,"[{""document_id"":1037,""source"":""pokeapi"",""value"":""absent""}]",,87,87
 10076,availability,"[""741-sensu"",""violet"",""form-change""]",*,"[""form-change"",""item-or-action"",1]",majority,"[{""document_id"":1037,""source"":""pokeapi"",""value"":""absent""}]",,87,87
+10077,translation,"[""item"",""143"",""name"",""es-419"",null,null]",text,"""Baya Látano""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Baya Latano""}]",,88,88
+10078,translation,"[""item"",""193"",""name"",""es"",null,null]",text,"""Repartir Experiencia""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Repartir Exp""}]",,88,88
+10079,translation,"[""item"",""193"",""name"",""es-419"",null,null]",text,"""Repartir Experiencia""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Repartir Exp""}]",,88,88
+10080,translation,"[""item"",""193"",""name"",""it"",null,null]",text,"""Condividi esperienza""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Condividi esp.""}]",,88,88
+10081,translation,"[""item"",""237"",""name"",""it"",null,null]",text,"""Fascia rossa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fascia Rossa""}]",,88,88
+10082,translation,"[""item"",""238"",""name"",""it"",null,null]",text,"""Fascia blu""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fascia Blu""}]",,88,88
+10083,translation,"[""item"",""239"",""name"",""it"",null,null]",text,"""Fascia rosa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fascia Rosa""}]",,88,88
+10084,translation,"[""item"",""240"",""name"",""es-419"",null,null]",text,"""Pañuelo Esmeralda""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pañuelo Verde""}]",,88,88
+10085,translation,"[""item"",""240"",""name"",""it"",null,null]",text,"""Fascia verde""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fascia Verde""}]",,88,88
+10086,translation,"[""item"",""241"",""name"",""it"",null,null]",text,"""Fascia gialla""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fascia Gialla""}]",,88,88
+10087,translation,"[""item"",""613"",""name"",""es-419"",null,null]",text,"""Fósil Cubierta""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fósil Tapa""}]",,88,88
+10088,translation,"[""item"",""625"",""name"",""es"",null,null]",text,"""Real de Cobre""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Real Cobre""}]",,88,88
+10089,translation,"[""item"",""625"",""name"",""es-419"",null,null]",text,"""Reliquia de Cobre""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Real Cobre""}]",,88,88
+10090,translation,"[""item"",""626"",""name"",""es"",null,null]",text,"""Real de Plata""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Real Plata""}]",,88,88
+10091,translation,"[""item"",""626"",""name"",""es-419"",null,null]",text,"""Reliquia de Plata""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Real Plata""}]",,88,88
+10092,translation,"[""item"",""627"",""name"",""es"",null,null]",text,"""Real de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Real Oro""}]",,88,88
+10093,translation,"[""item"",""627"",""name"",""es-419"",null,null]",text,"""Reliquia de Oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Real Oro""}]",,88,88
+10094,translation,"[""item"",""628"",""name"",""es"",null,null]",text,"""Ánfora Antigua""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ánfora""}]",,88,88
+10095,translation,"[""item"",""628"",""name"",""es-419"",null,null]",text,"""Ánfora Antigua""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ánfora""}]",,88,88
+10096,translation,"[""item"",""629"",""name"",""es"",null,null]",text,"""Brazal Antiguo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Brazal""}]",,88,88
+10097,translation,"[""item"",""629"",""name"",""es-419"",null,null]",text,"""Brazalete Antiguo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Brazal""}]",,88,88
+10098,translation,"[""item"",""630"",""name"",""es-419"",null,null]",text,"""Estatua Antigua""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Efigie Antigua""}]",,88,88
+10099,translation,"[""item"",""64"",""name"",""es"",null,null]",text,"""Cola de Skitty""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cola Skitty""}]",,88,88
+10100,translation,"[""item"",""64"",""name"",""es-419"",null,null]",text,"""Cola de Skitty""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cola Skitty""}]",,88,88
+10101,translation,"[""item"",""65"",""name"",""it"",null,null]",text,"""Flauto blu""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Flauto Blu""}]",,88,88
+10102,translation,"[""item"",""66"",""name"",""it"",null,null]",text,"""Flauto giallo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Flauto Giallo""}]",,88,88
+10103,translation,"[""item"",""67"",""name"",""it"",null,null]",text,"""Flauto rosso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Flauto Rosso""}]",,88,88
+10104,translation,"[""item"",""68"",""name"",""it"",null,null]",text,"""Flauto nero""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Flauto Nero""}]",,88,88
+10105,translation,"[""item"",""69"",""name"",""it"",null,null]",text,"""Flauto bianco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Flauto Bianco""}]",,88,88
+10106,translation,"[""item"",""70"",""name"",""it"",null,null]",text,"""Sale ondoso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Sale Ondoso""}]",,88,88
+10107,translation,"[""item"",""71"",""name"",""es-419"",null,null]",text,"""Caracola Cardumen""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Concha Cardumen""}]",,88,88
+10108,translation,"[""item"",""726"",""name"",""es"",null,null]",text,"""Vale de Descuento""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Vale Descuento""}]",,88,88
+10109,translation,"[""item"",""726"",""name"",""es-419"",null,null]",text,"""Cupón de Descuento""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Vale Descuento""}]",,88,88
+10110,translation,"[""item"",""737"",""name"",""es-419"",null,null]",text,"""Portalentes""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Portalentillas""}]",,88,88
+10111,translation,"[""item"",""763"",""name"",""es"",null,null]",text,"""Kit de Maquillaje""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Kit Maquillaje""}]",,88,88
+10112,translation,"[""item"",""763"",""name"",""es-419"",null,null]",text,"""Kit de Maquillaje""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Kit Maquillaje""}]",,88,88
+10113,translation,"[""item"",""814"",""name"",""es-419"",null,null]",text,"""Piedra Llave""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Piedra Activadora""}]",,88,88
+10114,translation,"[""item"",""878"",""name"",""es-419"",null,null]",text,"""Morral""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Zurrón""}]",,88,88
+10115,translation,"[""item"",""879"",""name"",""it"",null,null]",text,"""Canna da pesca""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Amo""}]",,88,88
+10116,translation,"[""item"",""880"",""name"",""es"",null,null]",text,"""Máscara del Profesor""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Máscara Profesor""}]",,88,88
+10117,translation,"[""item"",""880"",""name"",""es-419"",null,null]",text,"""Máscara del Profesor""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Máscara Profesor""}]",,88,88
+10118,translation,"[""item"",""880"",""name"",""it"",null,null]",text,"""Maschera del Prof""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Maschera Prof.""}]",,88,88

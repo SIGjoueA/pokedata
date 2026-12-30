@@ -8714,3 +8714,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8729,serebii,https://www.serebii.net/pokemongo/events/winterholiday2026.shtml,2026-12-29,2026-12-29T19:19:50Z,b3f945af05b0954e645428e8fe3971de5a77df051f0fefb54a087f48b20eba48
 8730,serebii,https://www.serebii.net/pokemongo/shiny.shtml,2026-12-29,2026-12-29T19:19:50Z,71498ba717adf8ef85da40f12232cd7456fe6ac73dea12c585bc688c934a9517
 8731,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage8SWSH.cs,26.10.18,2026-11-25T19:57:08Z,44e527492540530fd962ca251e8de5657abf89fef3a8eb948e5f1294210fb983
+8732,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage7SM.cs,26.10.18,2026-11-25T19:57:08Z,b3af61f9de8cf739002ea4a09c55eb7d5c19d1d55cf56b6d1ad32c7d5510dc59
