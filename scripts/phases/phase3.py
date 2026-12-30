@@ -664,8 +664,10 @@ for d_ in out["pokedex"][1]: dex_of_game[d_[1]].add(d_[0])
 in_dex = collections.defaultdict(set)
 for pid, sid, num in out["pokedex_entry"][1]: in_dex[pid].add(int(sid))
 # Unown: the letter is drawn at random at each encounter, so every letter shares the default form's sources
+# Lot 9j (c): also generation 4 Sinnoh / Johto (dp, pt, hgss: Solaceon Ruins, Ruins of Alph), where the letters were transfer-only.
+UNOWN_SHARE_GAMES = {"dp", "pt", "hgss"}
 for (f_, v_), src_ in list(AVAIL_SRC.items()):
-    if f_ == "201" and P3_GEN[GAME_OF_VERSION[v_]] == 2:
+    if f_ == "201" and (P3_GEN[GAME_OF_VERSION[v_]] == 2 or GAME_OF_VERSION[v_] in UNOWN_SHARE_GAMES):
         for (ff, gg) in present:
             if ff.startswith("201-") and gg == GAME_OF_VERSION[v_]: AVAIL_SRC[(ff, v_)] |= src_ - {"event"}
 avail_rows = []
@@ -926,6 +928,38 @@ _FG_DOC = {}
 for t_, rk_, col_, d_, obs_, ag_ in citations:
     if t_ == "form_game" and col_ == "*" and rk_ not in _FG_DOC: _FG_DOC[rk_] = d_
 d_pkfgen = pkdoc("pokemon_form_generations")
+# Lot 9j (b), 30/12/2026: a non-default form whose only availability is a transfer (HOME, Poké Transfer, Poké Bank…) can still
+# be reached in game by changing a form obtainable in THAT game outside transfer / pal-park / trade-version-exclusive, provided
+# the form-change item or mechanic exists in that game (Rotom's appliances / Catalog, Deoxys' meteorites, Keldeo's Secret Sword,
+# Burmy's cloaks in BDSP, Giratina's Griseous Orb, Forces of Nature's Reveal Glass, Oricorio's Nectars). Their transfer rows are
+# kept and the 'form-change' row is added next to them.
+_NON_NATIVE_TR = {"unobtainable", "transfer", "trade-version-exclusive"}
+FC_AV_NATIVE = {(v, f) for (g, v, f), st in FINAL.items() if st - _NON_NATIVE_TR}
+FC_TRANSFER_ITEM_GAMES = {
+    386: {"dp", "pt", "hgss", "bw", "b2w2", "xy", "oras", "sm", "usum", "bdsp", "sv", "svmask", "svdisk"},   # Meteorites
+    412: {"dp", "pt", "hgss", "bw", "b2w2", "xy", "oras", "sm", "usum", "bdsp", "la"},                      # Battle cloak
+    479: {"pt", "hgss", "bw", "b2w2", "xy", "oras", "sm", "usum", "sw", "swisle", "swcrown", "bdsp", "la", "sv", "svmask", "svdisk", "zadlc"},   # Appliances / Rotom Catalog
+    487: {"pt", "hgss", "bw", "b2w2", "xy", "oras", "sm", "usum", "sw", "swisle", "swcrown", "bdsp", "la", "sv", "svmask", "svdisk"},            # Griseous Orb / Core
+    641: {"b2w2", "xy", "oras", "sm", "usum", "sw", "swisle", "swcrown", "la", "sv", "svmask", "svdisk"},   # Reveal Glass
+    642: {"b2w2", "xy", "oras", "sm", "usum", "sw", "swisle", "swcrown", "la", "sv", "svmask", "svdisk"},   # Reveal Glass
+    645: {"b2w2", "xy", "oras", "sm", "usum", "sw", "swisle", "swcrown", "la", "sv", "svmask", "svdisk"},   # Reveal Glass
+    647: {"b2w2", "xy", "oras", "sm", "usum", "sw", "swisle", "swcrown", "sv", "svmask", "svdisk", "za", "zadlc"},   # Secret Sword
+    741: {"sm", "usum", "sv", "svmask", "svdisk"},                                                          # Nectars (Delibird Presents in SV)
+}
+FC_TRANSFER_CAND = []
+_fc_have = collections.defaultdict(set)
+for _r in avail_rows: _fc_have[(_r[0], _r[1])].add(_r[2])
+for _g in P3_GAMES:
+    for _v in VERSIONS_OF[_g]:
+        for _f in sorted({f for (f, gg) in present if gg == _g}):
+            if _f not in FORM_INFO or FORM_INFO[_f][0] != "0": continue
+            _sts = _fc_have.get((_f, _v), set())
+            if "transfer" in _sts and _sts <= {"transfer", "trade-version-exclusive"}:
+                _kind, _base = fc_kind(_f, _g)
+                if _kind != "item-or-action" or (_v, _base) not in FC_AV_NATIVE: continue
+                if _g not in FC_TRANSFER_ITEM_GAMES.get(sp_of[_f], ()): continue
+                _dx = set().union(*(dex_of_game[x] for x in DLC_CHAIN.get(_g, [_g])))
+                FC_CAND.append((_g, _v, _f, 1 if any(sp_of[_f] in in_dex[d_] for d_ in _dx) else 0)); FC_TRANSFER_CAND.append((_g, _v, _f))
 FC_AV = {(v, f) for (g, v, f), st in FINAL.items() if st - {"unobtainable"}}
 fc_done, fc_kinds, fc_votes = set(), collections.Counter(), {}
 fc_status = collections.Counter()
@@ -1104,6 +1138,96 @@ for g, v, f, why in NO_HATCH_HIT:
     discreps.append(("availability", rk, "*", None, "manual", canon([]),
                      f"breed row (given until 2026.11.26.9 by the family rule) removed: {why} ({n_ok}/{len(obs)} sources)"))
     nh_counts[(why, n_ok == len(obs))] += 1
+
+# ----------------------------------------------------------------------------- lot 9j (30/12/2026): availability of forms
+# (a) Second evolution pass, AFTER the form changes: a form obtained only by 'form-change' (Burmy Sandy / Trash Cloak) evolves
+#     into its evolution of the same form (Wormadam Sandy / Trash Cloak, fixed at obtention, plan §22 « hors règle »), which gets
+#     'evolve'. The first evolution pass runs before the form changes, so it never saw these pre-evolutions. Only forms reached
+#     by a form change count as new pre-evolutions (a pre-evolution that is only transferred does not give 'evolve', as before).
+# (7) Mega Evolutions whose Mega Stone is exclusive to the Mega Dimension DLC are not obtainable in the base game of Legends: Z-A.
+LOT9J = {"evolve_from_form_change": [], "mega_za_removed": [], "zygarde_added": [], "giratina_la_added": []}
+LOT9J_NO_EVO_COSMETIC = {"414-sandy", "414-trash"}   # Mothim has no cloak; unused cosmetic slots in Gen 7+
+_j_status = collections.defaultdict(set)
+for _r in avail_rows: _j_status[(_r[0], _r[1])].add(_r[2])
+_j_dex = {(_r[0], _r[1]): _r[4] for _r in avail_rows}
+def _j_drop_unobtainable(f, v):
+    for _i in reversed([i for i, r in enumerate(avail_rows) if r[0] == f and r[1] == v and r[2] == "unobtainable"]):
+        del avail_rows[_i]
+    rk_u = row_key(f, v, "unobtainable")
+    citations[:] = [c for c in citations if not (c[0] == "availability" and c[1] == rk_u)]
+    verifs[:] = [x_ for x_ in verifs if not (x_[0] == "availability" and x_[1] == rk_u)]
+    _j_status[(f, v)].discard("unobtainable")
+def _j_add(f, v, status, detail, dex, src_doc, obs):
+    avail_rows.append([f, v, status, detail, dex])
+    _j_status[(f, v)].add(status)
+    rk = row_key(f, v, status)
+    val = canon([status, detail, dex])
+    citations.append(("availability", rk, "*", src_doc, canon(obs), 1))
+    verifs.append(("availability", rk, "*", "game-data", sha256_text(val), sha256_text(f"pkhex:{val}")))
+    p3_avail[(GAME_OF_VERSION[v], status)] += 1
+_j_src = set()   # (version, form) obtainable by a form change
+for _r in avail_rows:
+    if _r[2] == "form-change": _j_src.add((_r[1], _r[0]))
+_j_changed = True
+while _j_changed:
+    _j_changed = False
+    for g in P3_GAMES:
+        forms_g = {f for (f, gg) in present if gg == g}
+        pre = collections.defaultdict(set)
+        for a_, b_ in evo_game[g] | evo_game[DLC_BASE.get(g, g)]: pre[b_].add(a_)
+        for v in VERSIONS_OF[g]:
+            for b_ in sorted(forms_g):
+                if b_ in LOT9J_NO_EVO_COSMETIC or "evolve" in _j_status.get((b_, v), set()): continue
+                froms = sorted(p for p in pre[b_] if (v, p) in _j_src and (g, p) not in NO_EVOLVE)
+                if not froms: continue
+                dex = _j_dex.get((b_, v))
+                if dex is None:
+                    _dx = set().union(*(dex_of_game[x] for x in DLC_CHAIN.get(g, [g])))
+                    dex = 1 if any(sp_of[b_] in in_dex[d_] for d_ in _dx) else 0
+                if _j_status.get((b_, v)) == {"unobtainable"}: _j_drop_unobtainable(b_, v)
+                _j_add(b_, v, "evolve", None, dex, d_pkxenc[DKEY[g]], {"status": "evolve", "from": froms, "pre_evolution": "form-change"})
+                LOT9J["evolve_from_form_change"].append((b_, v, froms))
+                _j_src.add((v, b_)); _j_changed = True
+
+# (5) Zygarde 50 % Forme (718, default form) in Legends: Z-A and Mega Dimension: the Zygarde Cube (item_game za) changes the
+#     10 % Forme into the 50 % Forme. 718 is the default form, so the form-change rule (§22, non-default forms) never considers it.
+LOT9J_ZYGARDE_FROM = ["718-10", "718-10-power-construct"]
+if "za" in P3_GAMES:
+    for v in [v for g_ in ("za", "zadlc") if g_ in P3_GAMES for v in VERSIONS_OF[g_]]:
+        froms = sorted(f for f in LOT9J_ZYGARDE_FROM if _j_status.get((f, v), set()) - {"unobtainable", "transfer", "trade-version-exclusive"})
+        if froms and "form-change" not in _j_status.get(("718", v), set()):
+            dex = _j_dex.get(("718", v), 0)
+            if _j_status.get(("718", v)) == {"unobtainable"}: _j_drop_unobtainable("718", v)
+            _j_add("718", v, "form-change", "item-or-action", dex, d_pkxenc[DKEY["za"]], {"form_in_game_data": True, "from": froms, "item": "zygarde-cube"})
+            LOT9J["zygarde_added"].append(("718", v, froms))
+
+# (5b) Giratina Altered Forme (487, default form) in Legends: Arceus: the Griseous Core (Orbe Platiné) switches between
+#      Origin Forme (wild) and Altered Forme. 487 is the default form, so §22 (non-default forms) never considers it.
+if "la" in P3_GAMES:
+    for v in VERSIONS_OF["la"]:
+        if (_j_status.get(("487-origin", v), set()) - {"unobtainable", "transfer", "trade-version-exclusive"}
+                and "form-change" not in _j_status.get(("487", v), set())):
+            dex = _j_dex.get(("487", v), 0)
+            if _j_status.get(("487", v)) == {"unobtainable"}: _j_drop_unobtainable("487", v)
+            _j_add("487", v, "form-change", "item-or-action", dex, d_pkxenc[DKEY["la"]],
+                   {"form_in_game_data": True, "from": ["487-origin"], "item": "griseous-core"})
+            LOT9J["giratina_la_added"].append(("487", v, ["487-origin"]))
+
+# (7) Mega Stones exclusive to Mega Dimension (PKHeX ItemStorage9ZA: « Mega Dimension Mega Evolutions »; Bulbapedia « Mega Evolution »,
+#     section « Introduced with Mega Dimension »). Baxcalibrite is obtainable without the DLC (Bulbapedia note), so 998-mega stays.
+LOT9J_MEGA_DLC_ONLY = {"26-mega-x", "26-mega-y", "359-mega-z", "445-mega-z", "448-mega-z", "678-male-mega"}
+if "za" in P3_GAMES:
+    for v in VERSIONS_OF["za"]:
+        for f in sorted(LOT9J_MEGA_DLC_ONLY):
+            idx = [i for i, r in enumerate(avail_rows) if r[0] == f and r[1] == v and r[2] == "form-change"]
+            for _i in reversed(idx):
+                LOT9J["mega_za_removed"].append(list(avail_rows[_i])); del avail_rows[_i]
+            if idx:
+                rk = row_key(f, v, "form-change")
+                citations[:] = [c for c in citations if not (c[0] == "availability" and c[1] == rk)]
+                verifs[:] = [x_ for x_ in verifs if not (x_[0] == "availability" and x_[1] == rk)]
+                discreps[:] = [d for d in discreps if not (d[0] == "availability" and d[1] == rk)]
+                p3_avail[("za", "form-change")] -= len(idx)
 
 # ----------------------------------------------------------------------------- Shiny rules and locks
 text_shiny, d_bshiny = bulba("Shiny Pokémon")
