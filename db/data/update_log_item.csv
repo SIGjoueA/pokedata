@@ -1389,3 +1389,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 84,go_release,"[""839"",""shiny""]",*,insert,,"[""2026-12-22"",""released""]",
 84,go_release,"[""980-winter202601"",""normal""]",*,insert,,"[""2026-12-22"",""released""]",
 84,go_release,"[""980-winter202601"",""shiny""]",*,insert,,"[""2026-12-22"",""released""]",
+86,item,*,*,verify,,491,
+86,item_game,*,*,verify,,968,
+86,translation,*,*,verify,,4910,

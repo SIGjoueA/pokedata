@@ -7936,3 +7936,25 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 9987,translation,"[""item"",""2241"",""name"",""it"",null,null]",text,"""Heatranite""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Heatranita""}]",,82,82
 9988,translation,"[""item"",""733"",""name"",""es"",null,null]",text,"""Llave del Ascensor""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Ascensor""}]",,82,82
 9989,translation,"[""item"",""733"",""name"",""es-419"",null,null]",text,"""Llave del Elevador""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Ascensor""}]",,82,82
+9990,translation,"[""item"",""1141"",""name"",""es-419"",null,null]",text,"""Banda Dinamax""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Maximuñequera""}]",,86,86
+9991,translation,"[""item"",""1142"",""name"",""it"",null,null]",text,"""Canna da pesca""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Amo""}]",,86,86
+9992,translation,"[""item"",""1147"",""name"",""es-419"",null,null]",text,"""Lata de Frijoles""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lata de Habas""}]",,86,86
+9993,translation,"[""item"",""1150"",""name"",""es-419"",null,null]",text,"""Hongos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Setas""}]",,86,86
+9994,translation,"[""item"",""1155"",""name"",""es-419"",null,null]",text,"""Papitas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Patatas""}]",,86,86
+9995,translation,"[""item"",""1160"",""name"",""es-419"",null,null]",text,"""Kit de Campamento""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Kit de Acampada""}]",,86,86
+9996,translation,"[""item"",""1187"",""name"",""it"",null,null]",text,"""Caramella Dynamax""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caram. Dynamax""}]",,86,86
+9997,translation,"[""item"",""1310"",""name"",""es-419"",null,null]",text,"""Fragmento Deseo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Trozo Deseo""}]",,86,86
+9998,translation,"[""item"",""1313"",""name"",""es-419"",null,null]",text,"""Superauriculares""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Supertapones""}]",,86,86
+9999,translation,"[""item"",""1317"",""name"",""es-419"",null,null]",text,"""Crema Fresca""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Nata Fresca""}]",,86,86
+10000,translation,"[""item"",""1318"",""name"",""es-419"",null,null]",text,"""Curry Instantáneo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Curri de Bote""}]",,86,86
+10001,translation,"[""item"",""1320"",""name"",""es-419"",null,null]",text,"""Fideos Instantáneos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Fideos de Bote""}]",,86,86
+10002,translation,"[""item"",""1326"",""name"",""es-419"",null,null]",text,"""Carta Vieja""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carta Ajada""}]",,86,86
+10003,translation,"[""item"",""1327"",""name"",""es"",null,null]",text,"""Autógrafo del Grupo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Autógrafo Grupo""}]",,86,86
+10004,translation,"[""item"",""1327"",""name"",""es-419"",null,null]",text,"""Autógrafo del Grupo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Autógrafo Grupo""}]",,86,86
+10005,translation,"[""item"",""1631"",""name"",""es-419"",null,null]",text,"""Maxihongo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Maxiseta""}]",,86,86
+10006,translation,"[""item"",""1656"",""name"",""es"",null,null]",text,"""Semillas Zanahoria""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Sem. Zanahoria""}]",,86,86
+10007,translation,"[""item"",""1656"",""name"",""es-419"",null,null]",text,"""Semillas Zanahoria""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Sem. Zanahoria""}]",,86,86
+10008,translation,"[""item"",""54"",""name"",""it"",null,null]",text,"""Dolce gateau""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Dolce Gateau""}]",,86,86
+10009,translation,"[""item"",""77"",""name"",""it"",null,null]",text,"""Repellente max""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Repellente Max""}]",,86,86
+10010,translation,"[""item"",""902"",""name"",""es-419"",null,null]",text,"""Disco Pelea""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Disco Lucha""}]",,86,86
+10011,translation,"[""item"",""907"",""name"",""es-419"",null,null]",text,"""Disco Insecto""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Disco Bicho""}]",,86,86
