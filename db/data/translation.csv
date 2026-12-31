@@ -11296,6 +11296,26 @@ item,401,name,ja,,,ひでんマシン０５,1
 item,401,name,ko,,,비전머신05,1
 item,401,name,zh-Hans,,,秘传学习器０５,1
 item,401,name,zh-Hant,,,秘傳學習器０５,1
+item,402,name,de,,,VM06,1
+item,402,name,en,,,HM06,1
+item,402,name,es,,,MO06,1
+item,402,name,es-419,,,MO06,1
+item,402,name,fr,,,CS06,1
+item,402,name,it,,,MN06,1
+item,402,name,ja,,,ひでんマシン０６,1
+item,402,name,ko,,,비전머신06,1
+item,402,name,zh-Hans,,,秘传学习器０６,1
+item,402,name,zh-Hant,,,秘傳學習器０６,1
+item,403,name,de,,,VM07,1
+item,403,name,en,,,HM07,1
+item,403,name,es,,,MO07,1
+item,403,name,es-419,,,MO07,1
+item,403,name,fr,,,CS07,1
+item,403,name,it,,,MN07,1
+item,403,name,ja,,,ひでんマシン０７,1
+item,403,name,ko,,,비전머신07,1
+item,403,name,zh-Hans,,,秘传学习器０７,1
+item,403,name,zh-Hant,,,秘傳學習器０７,1
 item,408,name,de,,,Pokéradar,1
 item,408,name,en,,,Poké Radar,1
 item,408,name,es,,,Poké Radar,1
@@ -11356,6 +11376,16 @@ item,424,name,ja,,,すごいつりざお,1
 item,424,name,ko,,,대단한낚싯대,1
 item,424,name,zh-Hans,,,厉害钓竿,1
 item,424,name,zh-Hant,,,厲害釣竿,1
+item,434,name,de,,,Wettbewerbskarte,1
+item,434,name,en,,,Contest Pass,1
+item,434,name,es,,,Pase de Concurso,1
+item,434,name,es-419,,,Pase de Concurso,1
+item,434,name,fr,,,Passe Concours,1
+item,434,name,it,,,Tessera Gare,1
+item,434,name,ja,,,コンテストパス,1
+item,434,name,ko,,,콘테스트패스,1
+item,434,name,zh-Hans,,,华丽大赛参加证,1
+item,434,name,zh-Hant,,,華麗大賽參加證,1
 item,442,name,de,,,Platinum-Orb,1
 item,442,name,en,,,Griseous Orb,1
 item,442,name,es,,,Griseosfera,1
@@ -11586,6 +11616,106 @@ item,468,name,ja,,,あいいろのたま,1
 item,468,name,ko,,,쪽빛구슬,1
 item,468,name,zh-Hans,,,靛蓝色宝珠,1
 item,468,name,zh-Hant,,,靛藍色寶珠,1
+item,474,name,de,,,Klarglocke,1
+item,474,name,en,,,Clear Bell,1
+item,474,name,es,,,Cascabel Claro,1
+item,474,name,es-419,,,Cascabel Claro,1
+item,474,name,fr,,,Glas Transparent,1
+item,474,name,it,,,Campana chiara,1
+item,474,name,ja,,,とうめいなスズ,1
+item,474,name,ko,,,크리스탈방울,1
+item,474,name,zh-Hans,,,透明铃铛,1
+item,474,name,zh-Hant,,,透明鈴鐺,1
+item,485,name,de,,,Gischtglocke,1
+item,485,name,en,,,Tidal Bell,1
+item,485,name,es,,,Cascabel Oleaje,1
+item,485,name,es-419,,,Cascabel Oleaje,1
+item,485,name,fr,,,Glas Tempête,1
+item,485,name,it,,,Campana onda,1
+item,485,name,ja,,,うみなりのスズ,1
+item,485,name,ko,,,해명의방울,1
+item,485,name,zh-Hans,,,海声铃铛,1
+item,485,name,zh-Hant,,,海聲鈴鐺,1
+item,527,name,de,,,Eilrad,1
+item,527,name,en,,,Mach Bike,1
+item,527,name,es,,,Bici de Carreras,1
+item,527,name,es-419,,,Bici de Carreras,1
+item,527,name,fr,,,Vélo de Course,1
+item,527,name,it,,,Bici da corsa,1
+item,527,name,ja,,,マッハじてんしゃ,1
+item,527,name,ko,,,마하자전거,1
+item,527,name,zh-Hans,,,音速自行车,1
+item,527,name,zh-Hant,,,音速自行車,1
+item,528,name,de,,,Kunstrad,1
+item,528,name,en,,,Acro Bike,1
+item,528,name,es,,,Bici Acrobática,1
+item,528,name,es-419,,,Bici Acrobática,1
+item,528,name,fr,,,Vélo Cross,1
+item,528,name,it,,,Bici da cross,1
+item,528,name,ja,,,ダートじてんしゃ,1
+item,528,name,ko,,,더트자전거,1
+item,528,name,zh-Hans,,,越野自行车,1
+item,528,name,zh-Hant,,,越野自行車,1
+item,529,name,de,,,Wailmerkanne,1
+item,529,name,en,,,Wailmer Pail,1
+item,529,name,es,,,Wailmegadera,1
+item,529,name,es-419,,,Wailrregadera,1
+item,529,name,fr,,,Wailmerrosoir,1
+item,529,name,it,,,Vaso Wailmer,1
+item,529,name,ja,,,ホエルコじょうろ,1
+item,529,name,ko,,,고래왕자물뿌리개,1
+item,529,name,zh-Hans,,,吼吼鲸喷壶,1
+item,529,name,zh-Hant,,,吼吼鯨噴壺,1
+item,531,name,de,,,Aschetasche,1
+item,531,name,en,,,Soot Sack,1
+item,531,name,es,,,Saco de Hollín,1
+item,531,name,es-419,,,Saco de Hollín,1
+item,531,name,fr,,,Sac à Suie,1
+item,531,name,it,,,Sacco cenere,1
+item,531,name,ja,,,はいぶくろ,1
+item,531,name,ko,,,재주머니,1
+item,531,name,zh-Hans,,,集灰袋,1
+item,531,name,zh-Hant,,,集灰袋,1
+item,533,name,de,,,Brief an Troy,1
+item,533,name,en,,,Letter,1
+item,533,name,es,,,Carta a Máximo,1
+item,533,name,es-419,,,Carta para Steven,1
+item,533,name,fr,,,Lettre à Pierre,1
+item,533,name,it,,,Lettera,1
+item,533,name,ja,,,ダイゴへのてがみ,1
+item,533,name,ko,,,성호에게줄편지,1
+item,533,name,zh-Hans,,,给大吾的信,1
+item,533,name,zh-Hant,,,給大吾的信,1
+item,534,name,de,,,Äon-Ticket,1
+item,534,name,en,,,Eon Ticket,1
+item,534,name,es,,,Ticket Eón,1
+item,534,name,es-419,,,Boleto Eón,1
+item,534,name,fr,,,Passe Éon,1
+item,534,name,it,,,Biglietto Eone,1
+item,534,name,ja,,,むげんのチケット,1
+item,534,name,ko,,,무한티켓,1
+item,534,name,zh-Hans,,,无限船票,1
+item,534,name,zh-Hant,,,無限船票,1
+item,535,name,de,,,Scanner,1
+item,535,name,en,,,Scanner,1
+item,535,name,es,,,Escáner,1
+item,535,name,es-419,,,Escáner,1
+item,535,name,fr,,,Scanner,1
+item,535,name,it,,,Scanner,1
+item,535,name,ja,,,たんちき,1
+item,535,name,ko,,,탐지기,1
+item,535,name,zh-Hans,,,探测器,1
+item,535,name,zh-Hant,,,探測器,1
+item,536,name,de,,,Wüstenbrille,1
+item,536,name,en,,,Go-Goggles,1
+item,536,name,es,,,Gafas Aislantes,1
+item,536,name,es-419,,,Lentes Aislantes,1
+item,536,name,fr,,,Lunettes Sable,1
+item,536,name,it,,,Occhialoni,1
+item,536,name,ja,,,ゴーゴーゴーグル,1
+item,536,name,ko,,,고고고글,1
+item,536,name,zh-Hans,,,ＧＯＧＯ护目镜,1
+item,536,name,zh-Hant,,,ＧＯＧＯ護目鏡,1
 item,537,name,de,,,Meteorit,1
 item,537,name,en,,,Meteorite,1
 item,537,name,es,,,Meteorito,1
@@ -11596,6 +11726,16 @@ item,537,name,ja,,,いんせき,1
 item,537,name,ko,,,운석,1
 item,537,name,zh-Hans,,,陨石,1
 item,537,name,zh-Hant,,,隕石,1
+item,542,name,de,,,Devon-Scope,1
+item,542,name,en,,,Devon Scope,1
+item,542,name,es,,,Detector Devon,1
+item,542,name,es-419,,,Detector Devon,1
+item,542,name,fr,,,Devon Scope,1
+item,542,name,it,,,Devonscopio,1
+item,542,name,ja,,,デボンスコープ,1
+item,542,name,ko,,,데봉스코프,1
+item,542,name,zh-Hans,,,得文侦测镜,1
+item,542,name,zh-Hant,,,得文偵測鏡,1
 item,544,name,de,,,Pokéflöte,1
 item,544,name,en,,,Poké Flute,1
 item,544,name,es,,,Pokéflauta,1
@@ -12966,6 +13106,126 @@ item,765,name,ja,,,シャラサブレ,1
 item,765,name,ko,,,사라사블레,1
 item,765,name,zh-Hans,,,娑罗沙布蕾,1
 item,765,name,zh-Hant,,,娑羅沙布蕾,1
+item,770,name,de,,,Devon-Waren,1
+item,770,name,en,,,Devon Parts,1
+item,770,name,es,,,Piezas Devon,1
+item,770,name,es-419,,,Piezas Devon,1
+item,770,name,fr,,,Pack Devon,1
+item,770,name,it,,,Merce Devon,1
+item,770,name,ja,,,デボンのにもつ,1
+item,770,name,ko,,,데봉화물,1
+item,770,name,zh-Hans,,,得文的物品,1
+item,770,name,zh-Hant,,,得文的物品,1
+item,772,name,de,,,Pokériegel-Set,1
+item,772,name,en,,,Pokéblock Kit,1
+item,772,name,es,,,Kit de Pokécubos,1
+item,772,name,es-419,,,Kit de Pokécubos,1
+item,772,name,fr,,,Kit Pokébloc,1
+item,772,name,it,,,Kit Pokémelle,1
+item,772,name,ja,,,ポロックキット,1
+item,772,name,ko,,,포켓몬스낵키트,1
+item,772,name,zh-Hans,,,宝可方块套装,1
+item,772,name,zh-Hant,,,寶可方塊組合,1
+item,773,name,de,,,R1-Schlüssel,1
+item,773,name,en,,,Key to Room 1,1
+item,773,name,es,,,Llave Habitación 1,1
+item,773,name,es-419,,,Llave Habitación 1,1
+item,773,name,fr,,,Clé Salle 1,1
+item,773,name,it,,,Chiave stanza 1,1
+item,773,name,ja,,,１ごうしつのカギ,1
+item,773,name,ko,,,1호실열쇠,1
+item,773,name,zh-Hans,,,１号客房的钥匙,1
+item,773,name,zh-Hant,,,１號客房的鑰匙,1
+item,774,name,de,,,R2-Schlüssel,1
+item,774,name,en,,,Key to Room 2,1
+item,774,name,es,,,Llave Habitación 2,1
+item,774,name,es-419,,,Llave Habitación 2,1
+item,774,name,fr,,,Clé Salle 2,1
+item,774,name,it,,,Chiave stanza 2,1
+item,774,name,ja,,,２ごうしつのカギ,1
+item,774,name,ko,,,2호실열쇠,1
+item,774,name,zh-Hans,,,２号客房的钥匙,1
+item,774,name,zh-Hant,,,２號客房的鑰匙,1
+item,775,name,de,,,R4-Schlüssel,1
+item,775,name,en,,,Key to Room 4,1
+item,775,name,es,,,Llave Habitación 4,1
+item,775,name,es-419,,,Llave Habitación 4,1
+item,775,name,fr,,,Clé Salle 4,1
+item,775,name,it,,,Chiave stanza 4,1
+item,775,name,ja,,,４ごうしつのカギ,1
+item,775,name,ko,,,4호실열쇠,1
+item,775,name,zh-Hans,,,４号客房的钥匙,1
+item,775,name,zh-Hant,,,４號客房的鑰匙,1
+item,776,name,de,,,R6-Schlüssel,1
+item,776,name,en,,,Key to Room 6,1
+item,776,name,es,,,Llave Habitación 6,1
+item,776,name,es-419,,,Llave Habitación 6,1
+item,776,name,fr,,,Clé Salle 6,1
+item,776,name,it,,,Chiave stanza 6,1
+item,776,name,ja,,,６ごうしつのカギ,1
+item,776,name,ko,,,6호실열쇠,1
+item,776,name,zh-Hans,,,６号客房的钥匙,1
+item,776,name,zh-Hant,,,６號客房的鑰匙,1
+item,779,name,de,,,Devon-Atemgerät,1
+item,779,name,en,,,Devon Scuba Gear,1
+item,779,name,es,,,Bombona Devon,1
+item,779,name,es-419,,,Tanque Devon,1
+item,779,name,fr,,,Plongeur Devon,1
+item,779,name,it,,,Maschera Devon,1
+item,779,name,ja,,,デボンボンベ,1
+item,779,name,ko,,,데봉봄베,1
+item,779,name,zh-Hans,,,得文潜水装备,1
+item,779,name,zh-Hant,,,得文潛水裝備,1
+item,780,name,de,,,Live-Anzug,1
+item,780,name,en,,,Contest Costume,1
+item,780,name,es,,,Traje de Gala,1
+item,780,name,es-419,,,Traje de Concurso,1
+item,780,name,fr,,,Costume Live,1
+item,780,name,it,,,Costume Live,1
+item,780,name,ja,,,ライブスーツ,1
+item,780,name,ko,,,라이브슈트,1
+item,780,name,zh-Hans,,,演出礼服,1
+item,780,name,zh-Hant,,,演出禮服,1
+item,782,name,de,,,Magma-Anzug,1
+item,782,name,en,,,Magma Suit,1
+item,782,name,es,,,Traje Magma,1
+item,782,name,es-419,,,Traje Magma,1
+item,782,name,fr,,,Scaph. Magma,1
+item,782,name,it,,,Tuta Magma,1
+item,782,name,ja,,,マグマスーツ,1
+item,782,name,ko,,,마그마슈트,1
+item,782,name,zh-Hans,,,熔岩装,1
+item,782,name,zh-Hant,,,熔岩裝,1
+item,783,name,de,,,Aqua-Anzug,1
+item,783,name,en,,,Aqua Suit,1
+item,783,name,es,,,Traje Aqua,1
+item,783,name,es-419,,,Traje Aqua,1
+item,783,name,fr,,,Scaphandre Aqua,1
+item,783,name,it,,,Tuta Idro,1
+item,783,name,ja,,,アクアスーツ,1
+item,783,name,ko,,,아쿠아슈트,1
+item,783,name,zh-Hans,,,海洋装,1
+item,783,name,zh-Hant,,,海洋裝,1
+item,784,name,de,,,Zweierticket,1
+item,784,name,en,,,Pair of Tickets,1
+item,784,name,es,,,Entrada para Dos,1
+item,784,name,es-419,,,Boleto para dos,1
+item,784,name,fr,,,Ticket Duo,1
+item,784,name,it,,,Biglietto doppio,1
+item,784,name,ja,,,ペアチケット,1
+item,784,name,ko,,,페어티켓,1
+item,784,name,zh-Hans,,,双人票,1
+item,784,name,zh-Hant,,,雙人票,1
+item,785,name,de,,,Mega-Armreif,1
+item,785,name,en,,,Mega Bracelet,1
+item,785,name,es,,,Megapulsera,1
+item,785,name,es-419,,,Megapulsera,1
+item,785,name,fr,,,Méga-Bracelet,1
+item,785,name,it,,,Megabracciale,1
+item,785,name,ja,,,メガバングル,1
+item,785,name,ko,,,메가뱅글,1
+item,785,name,zh-Hans,,,超级手镯,1
+item,785,name,zh-Hant,,,超級手鐲,1
 item,793,name,de,,,Sumpexnit,1
 item,793,name,en,,,Swampertite,1
 item,793,name,es,,,Swampertita,1
@@ -13156,6 +13416,26 @@ item,814,name,ja,,,キーストーン,1
 item,814,name,ko,,,키스톤,1
 item,814,name,zh-Hans,,,钥石,1
 item,814,name,zh-Hant,,,鑰石,1
+item,815,name,de,,,Meteoritenstück,1
+item,815,name,en,,,Meteorite Shard,1
+item,815,name,es,,,Fragmento Meteorito,1
+item,815,name,es-419,,,Fragmento Meteorito,1
+item,815,name,fr,,,Éclat Météorite,1
+item,815,name,it,,,Framm. meteorite,1
+item,815,name,ja,,,いんせきのかけら,1
+item,815,name,ko,,,운석조각,1
+item,815,name,zh-Hans,,,陨石碎片,1
+item,815,name,zh-Hant,,,隕石碎片,1
+item,816,name,de,,,Äon-Flöte,1
+item,816,name,en,,,Eon Flute,1
+item,816,name,es,,,Flauta Eón,1
+item,816,name,es-419,,,Flauta Eón,1
+item,816,name,fr,,,Flûte Éon,1
+item,816,name,it,,,Flauto Eone,1
+item,816,name,ja,,,むげんのふえ,1
+item,816,name,ko,,,무한의피리,1
+item,816,name,zh-Hans,,,无限之笛,1
+item,816,name,zh-Hant,,,無限之笛,1
 item,817,name,de,,,Normium Z,1
 item,817,name,en,,,Normalium Z,1
 item,817,name,es,,,Normastal Z,1
@@ -13896,6 +14176,36 @@ item,919,name,ja,,,じてんしゃ,1
 item,919,name,ko,,,자전거,1
 item,919,name,zh-Hans,,,自行车,1
 item,919,name,zh-Hant,,,自行車,1
+item,932,name,de,,,Lagerschlüssel,1
+item,932,name,en,,,Storage Key,1
+item,932,name,es,,,Llave del Almacén,1
+item,932,name,es-419,,,Llave del Almacén,1
+item,932,name,fr,,,Clé du Hangar,1
+item,932,name,it,,,Chiave magazzino,1
+item,932,name,ja,,,そうこのカギ,1
+item,932,name,ko,,,창고열쇠,1
+item,932,name,zh-Hans,,,仓库钥匙,1
+item,932,name,zh-Hant,,,倉庫鑰匙,1
+item,933,name,de,,,Bootsticket,1
+item,933,name,en,,,S.S. Ticket,1
+item,933,name,es,,,Ticket del Barco,1
+item,933,name,es-419,,,Boleto del Barco,1
+item,933,name,fr,,,Passe Bateau,1
+item,933,name,it,,,Biglietto nave,1
+item,933,name,ja,,,ふねのチケット,1
+item,933,name,ko,,,승선티켓,1
+item,933,name,zh-Hans,,,船票,1
+item,933,name,zh-Hant,,,船票,1
+item,934,name,de,,,Live-Kleid,1
+item,934,name,en,,,Contest Costume,1
+item,934,name,es,,,Vestido de Gala,1
+item,934,name,es-419,,,Vestido de Concurso,1
+item,934,name,fr,,,Robe Live,1
+item,934,name,it,,,Vestito Live,1
+item,934,name,ja,,,ライブドレス,1
+item,934,name,ko,,,라이브드레스,1
+item,934,name,zh-Hans,,,演出礼裙,1
+item,934,name,zh-Hant,,,演出禮裙,1
 item,967,name,de,,,Solgalium Z,1
 item,967,name,en,,,Solganium Z,1
 item,967,name,es,,,Solgaleostal Z,1

@@ -8135,3 +8135,33 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10194,translation,"[""item"",""741"",""name"",""es-419"",null,null]",text,"""Carta del Profesor""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carta Profesor""}]",,91,91
 10195,translation,"[""item"",""743"",""name"",""es-419"",null,null]",text,"""Lotarregadera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lotadgadera""}]",,91,91
 10196,translation,"[""item"",""744"",""name"",""es-419"",null,null]",text,"""Pase del TMV""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Abono del TMV""}]",,91,91
+10197,translation,"[""item"",""434"",""name"",""es"",null,null]",text,"""Pase de Concurso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pase Concurso""}]",,92,92
+10198,translation,"[""item"",""434"",""name"",""es-419"",null,null]",text,"""Pase de Concurso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pase Concurso""}]",,92,92
+10199,translation,"[""item"",""474"",""name"",""it"",null,null]",text,"""Campana chiara""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Campana Chiara""}]",,92,92
+10200,translation,"[""item"",""485"",""name"",""it"",null,null]",text,"""Campana onda""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Campana Onda""}]",,92,92
+10201,translation,"[""item"",""529"",""name"",""es-419"",null,null]",text,"""Wailrregadera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Wailmegadera""}]",,92,92
+10202,translation,"[""item"",""531"",""name"",""es"",null,null]",text,"""Saco de Hollín""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Saco Hollín""}]",,92,92
+10203,translation,"[""item"",""531"",""name"",""es-419"",null,null]",text,"""Saco de Hollín""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Saco Hollín""}]",,92,92
+10204,translation,"[""item"",""533"",""name"",""es-419"",null,null]",text,"""Carta para Steven""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carta a Máximo""}]",,92,92
+10205,translation,"[""item"",""534"",""name"",""es-419"",null,null]",text,"""Boleto Eón""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Eón""}]",,92,92
+10206,translation,"[""item"",""536"",""name"",""es-419"",null,null]",text,"""Lentes Aislantes""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Gafas Aislantes""}]",,92,92
+10207,translation,"[""item"",""773"",""name"",""es"",null,null]",text,"""Llave Habitación 1""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 1""}]",,92,92
+10208,translation,"[""item"",""773"",""name"",""es-419"",null,null]",text,"""Llave Habitación 1""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 1""}]",,92,92
+10209,translation,"[""item"",""774"",""name"",""es"",null,null]",text,"""Llave Habitación 2""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 2""}]",,92,92
+10210,translation,"[""item"",""774"",""name"",""es-419"",null,null]",text,"""Llave Habitación 2""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 2""}]",,92,92
+10211,translation,"[""item"",""775"",""name"",""es"",null,null]",text,"""Llave Habitación 4""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 4""}]",,92,92
+10212,translation,"[""item"",""775"",""name"",""es-419"",null,null]",text,"""Llave Habitación 4""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 4""}]",,92,92
+10213,translation,"[""item"",""776"",""name"",""es"",null,null]",text,"""Llave Habitación 6""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 6""}]",,92,92
+10214,translation,"[""item"",""776"",""name"",""es-419"",null,null]",text,"""Llave Habitación 6""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ll. Habitación 6""}]",,92,92
+10215,translation,"[""item"",""779"",""name"",""es-419"",null,null]",text,"""Tanque Devon""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bombona Devon""}]",,92,92
+10216,translation,"[""item"",""780"",""name"",""es-419"",null,null]",text,"""Traje de Concurso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Traje de Gala""}]",,92,92
+10217,translation,"[""item"",""784"",""name"",""es"",null,null]",text,"""Entrada para Dos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Entrada para dos""}]",,92,92
+10218,translation,"[""item"",""784"",""name"",""es-419"",null,null]",text,"""Boleto para dos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Entrada para dos""}]",,92,92
+10219,translation,"[""item"",""815"",""name"",""es"",null,null]",text,"""Fragmento Meteorito""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Frag. Meteorito""}]",,92,92
+10220,translation,"[""item"",""815"",""name"",""es-419"",null,null]",text,"""Fragmento Meteorito""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Frag. Meteorito""}]",,92,92
+10221,translation,"[""item"",""932"",""name"",""es"",null,null]",text,"""Llave del Almacén""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Almacén""}]",,92,92
+10222,translation,"[""item"",""932"",""name"",""es-419"",null,null]",text,"""Llave del Almacén""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Almacén""}]",,92,92
+10223,translation,"[""item"",""932"",""name"",""fr"",null,null]",text,"""Clé du Hangar""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Clé Stockage""}]",,92,92
+10224,translation,"[""item"",""933"",""name"",""es"",null,null]",text,"""Ticket del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,92,92
+10225,translation,"[""item"",""933"",""name"",""es-419"",null,null]",text,"""Boleto del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,92,92
+10226,translation,"[""item"",""934"",""name"",""es-419"",null,null]",text,"""Vestido de Concurso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Vestido de Gala""}]",,92,92
