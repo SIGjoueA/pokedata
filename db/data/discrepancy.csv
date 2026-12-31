@@ -8210,3 +8210,19 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10269,translation,"[""item"",""441"",""name"",""es-419"",null,null]",text,"""Medicamento Secreto""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Poción Secreta""}]",,93,93
 10270,translation,"[""item"",""441"",""name"",""fr"",null,null]",text,"""Remède Secret""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Potion Secrète""}]",,93,93
 10271,translation,"[""item"",""441"",""name"",""it"",null,null]",text,"""Rimedio segreto""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pozione Segreta""}]",,93,93
+10272,translation,"[""item"",""414"",""name"",""es"",null,null]",text,"""Bloc de Amigos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bloc amigos""}]",,94,94
+10273,translation,"[""item"",""414"",""name"",""es-419"",null,null]",text,"""Libreta de Amistades""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bloc amigos""}]",,94,94
+10274,translation,"[""item"",""414"",""name"",""it"",null,null]",text,"""Blocco amici""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Blocco Amici""}]",,94,94
+10275,translation,"[""item"",""513"",""name"",""it"",null,null]",text,"""Capsula scrigno""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Capsula Scrigno""}]",,94,94
+10276,translation,"[""item"",""570"",""name"",""es-419"",null,null]",text,"""Carta Invitación""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carta Invitar""}]",,94,94
+10277,translation,"[""item"",""573"",""name"",""it"",null,null]",text,"""Messaggio Consiglio""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mess. Sugg.""}]",,94,94
+10278,translation,"[""item"",""574"",""name"",""it"",null,null]",text,"""Messaggio Risposta""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mess. Risp.""}]",,94,94
+10279,translation,"[""item"",""575"",""name"",""it"",null,null]",text,"""Messaggio Ponte F""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mess. Frec.""}]",,94,94
+10280,translation,"[""item"",""576"",""name"",""it"",null,null]",text,"""Messaggio Ponte L""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mess. Libec.""}]",,94,94
+10281,translation,"[""item"",""577"",""name"",""it"",null,null]",text,"""Messaggio Ponte P""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mess. Prop.""}]",,94,94
+10282,translation,"[""item"",""578"",""name"",""it"",null,null]",text,"""Messaggio Ponte V""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mess. Vill.""}]",,94,94
+10283,translation,"[""item"",""579"",""name"",""it"",null,null]",text,"""Messaggio Ponte M""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mess. Merav.""}]",,94,94
+10284,translation,"[""item"",""616"",""name"",""es-419"",null,null]",text,"""Regaloesfera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Regalosfera""}]",,94,94
+10285,translation,"[""item"",""620"",""name"",""es"",null,null]",text,"""Cráneo de Dragón""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cráneo Dragón""}]",,94,94
+10286,translation,"[""item"",""620"",""name"",""es-419"",null,null]",text,"""Cráneo de Dragón""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cráneo Dragón""}]",,94,94
+10287,translation,"[""item"",""98"",""name"",""es-419"",null,null]",text,"""Abono Germinador""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Abono Brote""}]",,94,94

@@ -8386,6 +8386,46 @@ item,94,name,ja,,,あまいミツ,1
 item,94,name,ko,,,달콤한꿀,1
 item,94,name,zh-Hans,,,甜甜蜜,1
 item,94,name,zh-Hant,,,甜甜蜜,1
+item,95,name,de,,,Wachsmulch,1
+item,95,name,en,,,Growth Mulch,1
+item,95,name,es,,,Abono Rápido,1
+item,95,name,es-419,,,Abono Rápido,1
+item,95,name,fr,,,Fertipousse,1
+item,95,name,it,,,Fertilrapido,1
+item,95,name,ja,,,すくすくこやし,1
+item,95,name,ko,,,무럭무럭비료,1
+item,95,name,zh-Hans,,,速速肥,1
+item,95,name,zh-Hant,,,速速肥,1
+item,96,name,de,,,Feuchtmulch,1
+item,96,name,en,,,Damp Mulch,1
+item,96,name,es,,,Abono Lento,1
+item,96,name,es-419,,,Abono Lento,1
+item,96,name,fr,,,Fertihumide,1
+item,96,name,it,,,Fertilidro,1
+item,96,name,ja,,,じめじめこやし,1
+item,96,name,ko,,,축축이비료,1
+item,96,name,zh-Hans,,,湿湿肥,1
+item,96,name,zh-Hant,,,濕濕肥,1
+item,97,name,de,,,Stabilmulch,1
+item,97,name,en,,,Stable Mulch,1
+item,97,name,es,,,Abono Fijador,1
+item,97,name,es-419,,,Abono Fijador,1
+item,97,name,fr,,,Fertistable,1
+item,97,name,it,,,Fertilsaldo,1
+item,97,name,ja,,,ながながこやし,1
+item,97,name,ko,,,오래오래비료,1
+item,97,name,zh-Hans,,,久久肥,1
+item,97,name,zh-Hant,,,久久肥,1
+item,98,name,de,,,Neumulch,1
+item,98,name,en,,,Gooey Mulch,1
+item,98,name,es,,,Abono Brote,1
+item,98,name,es-419,,,Abono Germinador,1
+item,98,name,fr,,,Fertiglu,1
+item,98,name,it,,,Fertilcolla,1
+item,98,name,ja,,,ねばねばこやし,1
+item,98,name,ko,,,끈적끈적비료,1
+item,98,name,zh-Hans,,,粘粘肥,1
+item,98,name,zh-Hant,,,黏黏肥,1
 item,99,name,de,,,Wurzelfossil,1
 item,99,name,en,,,Root Fossil,1
 item,99,name,es,,,Fósil Raíz,1
@@ -11366,6 +11406,16 @@ item,410,name,ja,,,ぼうけんノート,1
 item,410,name,ko,,,모험노트,1
 item,410,name,zh-Hans,,,冒险笔记,1
 item,410,name,zh-Hant,,,冒險筆記,1
+item,414,name,de,,,Adressbuch,1
+item,414,name,en,,,Pal Pad,1
+item,414,name,es,,,Bloc de Amigos,1
+item,414,name,es-419,,,Libreta de Amistades,1
+item,414,name,fr,,,Registre Ami,1
+item,414,name,it,,,Blocco amici,1
+item,414,name,ja,,,ともだちてちょう,1
+item,414,name,ko,,,친구수첩,1
+item,414,name,zh-Hans,,,朋友手册,1
+item,414,name,zh-Hant,,,朋友手冊,1
 item,415,name,de,,,K-Schlüssel,1
 item,415,name,en,,,Works Key,1
 item,415,name,es,,,Llave de la Central,1
@@ -11846,6 +11896,16 @@ item,485,name,ja,,,うみなりのスズ,1
 item,485,name,ko,,,해명의방울,1
 item,485,name,zh-Hans,,,海声铃铛,1
 item,485,name,zh-Hant,,,海聲鈴鐺,1
+item,513,name,de,,,Tresorkapsel,1
+item,513,name,en,,,Lock Capsule,1
+item,513,name,es,,,Cápsula Candado,1
+item,513,name,es-419,,,Cápsula Candado,1
+item,513,name,fr,,,Poké Écrin,1
+item,513,name,it,,,Capsula scrigno,1
+item,513,name,ja,,,ロックカプセル,1
+item,513,name,ko,,,록캡슐,1
+item,513,name,zh-Hans,,,上锁的容器,1
+item,513,name,zh-Hant,,,上鎖的容器,1
 item,527,name,de,,,Eilrad,1
 item,527,name,en,,,Mach Bike,1
 item,527,name,es,,,Bici de Carreras,1
@@ -12016,6 +12076,116 @@ item,568,name,ja,,,はじめてメール,1
 item,568,name,ko,,,첫메일,1
 item,568,name,zh-Hans,,,初次邮件,1
 item,568,name,zh-Hant,,,初次郵件,1
+item,569,name,de,,,Faiblebrief,1
+item,569,name,en,,,Favored Mail,1
+item,569,name,es,,,Carta Favoritos,1
+item,569,name,es-419,,,Carta Favoritos,1
+item,569,name,fr,,,Lettre Fan,1
+item,569,name,it,,,Messaggio TVB,1
+item,569,name,ja,,,だいすきメール,1
+item,569,name,ko,,,애호메일,1
+item,569,name,zh-Hans,,,喜爱邮件,1
+item,569,name,zh-Hant,,,喜愛郵件,1
+item,570,name,de,,,Einladebrief,1
+item,570,name,en,,,RSVP Mail,1
+item,570,name,es,,,Carta Invitar,1
+item,570,name,es-419,,,Carta Invitación,1
+item,570,name,fr,,,Lettre Invit,1
+item,570,name,it,,,Messaggio Invito,1
+item,570,name,ja,,,おさそいメール,1
+item,570,name,ko,,,권유메일,1
+item,570,name,zh-Hans,,,邀请邮件,1
+item,570,name,zh-Hant,,,邀請郵件,1
+item,571,name,de,,,Dankesbrief,1
+item,571,name,en,,,Thanks Mail,1
+item,571,name,es,,,Carta Gracias,1
+item,571,name,es-419,,,Carta Gracias,1
+item,571,name,fr,,,Lettre Merci,1
+item,571,name,it,,,Messaggio Grazie,1
+item,571,name,ja,,,かんしゃメール,1
+item,571,name,ko,,,감사메일,1
+item,571,name,zh-Hans,,,感谢邮件,1
+item,571,name,zh-Hant,,,感謝郵件,1
+item,572,name,de,,,Fragebrief,1
+item,572,name,en,,,Inquiry Mail,1
+item,572,name,es,,,Carta Pregunta,1
+item,572,name,es-419,,,Carta Pregunta,1
+item,572,name,fr,,,Lettre Demande,1
+item,572,name,it,,,Messaggio Chiedi,1
+item,572,name,ja,,,しつもんメール,1
+item,572,name,ko,,,질문메일,1
+item,572,name,zh-Hans,,,询问邮件,1
+item,572,name,zh-Hant,,,詢問郵件,1
+item,573,name,de,,,Insiderbrief,1
+item,573,name,en,,,Like Mail,1
+item,573,name,es,,,Carta Gustos,1
+item,573,name,es-419,,,Carta Gustos,1
+item,573,name,fr,,,Lettre Avis,1
+item,573,name,it,,,Messaggio Consiglio,1
+item,573,name,ja,,,おすすめメール,1
+item,573,name,ko,,,추천메일,1
+item,573,name,zh-Hans,,,推荐邮件,1
+item,573,name,zh-Hant,,,推薦郵件,1
+item,574,name,de,,,Rückbrief,1
+item,574,name,en,,,Reply Mail,1
+item,574,name,es,,,Carta Respuesta,1
+item,574,name,es-419,,,Carta Respuesta,1
+item,574,name,fr,,,Lettre Réponse,1
+item,574,name,it,,,Messaggio Risposta,1
+item,574,name,ja,,,おかえしメール,1
+item,574,name,ko,,,답장메일,1
+item,574,name,zh-Hans,,,回复邮件,1
+item,574,name,zh-Hant,,,回覆郵件,1
+item,575,name,de,,,Brückbrief H,1
+item,575,name,en,,,Bridge Mail S,1
+item,575,name,es,,,Carta Puente S,1
+item,575,name,es-419,,,Carta Puente S,1
+item,575,name,fr,,,Lettre Pont S,1
+item,575,name,it,,,Messaggio Ponte F,1
+item,575,name,ja,,,ブリッジメールＳ,1
+item,575,name,ko,,,브리지메일S,1
+item,575,name,zh-Hans,,,桥梁邮件Ｓ,1
+item,575,name,zh-Hant,,,橋梁郵件Ｓ,1
+item,576,name,de,,,Brückbrief M,1
+item,576,name,en,,,Bridge Mail D,1
+item,576,name,es,,,Carta Puente F,1
+item,576,name,es-419,,,Carta Puente F,1
+item,576,name,fr,,,Lettre Pont Y,1
+item,576,name,it,,,Messaggio Ponte L,1
+item,576,name,ja,,,ブリッジメールＨ,1
+item,576,name,ko,,,브리지메일M,1
+item,576,name,zh-Hans,,,桥梁邮件Ｈ,1
+item,576,name,zh-Hant,,,橋梁郵件Ｈ,1
+item,577,name,de,,,Brückbrief Z,1
+item,577,name,en,,,Bridge Mail T,1
+item,577,name,es,,,Carta Puente A,1
+item,577,name,es-419,,,Carta Puente A,1
+item,577,name,fr,,,Lettre Pont F,1
+item,577,name,it,,,Messaggio Ponte P,1
+item,577,name,ja,,,ブリッジメールＣ,1
+item,577,name,ko,,,브리지메일C,1
+item,577,name,zh-Hans,,,桥梁邮件Ｃ,1
+item,577,name,zh-Hant,,,橋梁郵件Ｃ,1
+item,578,name,de,,,Brückbrief D,1
+item,578,name,en,,,Bridge Mail V,1
+item,578,name,es,,,Carta Puente V,1
+item,578,name,es-419,,,Carta Puente V,1
+item,578,name,fr,,,Lettre Pont H,1
+item,578,name,it,,,Messaggio Ponte V,1
+item,578,name,ja,,,ブリッジメールＶ,1
+item,578,name,ko,,,브리지메일V,1
+item,578,name,zh-Hans,,,桥梁邮件Ｖ,1
+item,578,name,zh-Hant,,,橋梁郵件Ｖ,1
+item,579,name,de,,,Brückbrief W,1
+item,579,name,en,,,Bridge Mail M,1
+item,579,name,es,,,Carta Puente P,1
+item,579,name,es-419,,,Carta Puente P,1
+item,579,name,fr,,,Lettre Pont I,1
+item,579,name,it,,,Messaggio Ponte M,1
+item,579,name,ja,,,ブリッジメールＷ,1
+item,579,name,ko,,,브리지메일W,1
+item,579,name,zh-Hans,,,桥梁邮件Ｗ,1
+item,579,name,zh-Hant,,,橋梁郵件Ｗ,1
 item,580,name,de,,,Schönschuppe,1
 item,580,name,en,,,Prism Scale,1
 item,580,name,es,,,Escama Bella,1
@@ -12366,6 +12536,26 @@ item,614,name,ja,,,はねのカセキ,1
 item,614,name,ko,,,깃털화석,1
 item,614,name,zh-Hans,,,羽毛化石,1
 item,614,name,zh-Hant,,,羽毛化石,1
+item,615,name,de,,,Gartenpass,1
+item,615,name,en,,,Liberty Pass,1
+item,615,name,es,,,Tarjeta Libertad,1
+item,615,name,es-419,,,Tarjeta Libertad,1
+item,615,name,fr,,,Passe Liberté,1
+item,615,name,it,,,Liberticket,1
+item,615,name,ja,,,リバティチケット,1
+item,615,name,ko,,,리버티티켓,1
+item,615,name,zh-Hans,,,自由船票,1
+item,615,name,zh-Hant,,,自由船票,1
+item,616,name,de,,,Transfer-Orb,1
+item,616,name,en,,,Pass Orb,1
+item,616,name,es,,,Regalosfera,1
+item,616,name,es-419,,,Regaloesfera,1
+item,616,name,fr,,,Offrisphère,1
+item,616,name,it,,,Passabilia,1
+item,616,name,ja,,,デルダマ,1
+item,616,name,ko,,,딜구슬,1
+item,616,name,zh-Hans,,,释出之玉,1
+item,616,name,zh-Hant,,,釋出之玉,1
 item,617,name,de,,,Traumball,1
 item,617,name,en,,,Dream Ball,1
 item,617,name,es,,,Ensueño Ball,1
@@ -12386,6 +12576,26 @@ item,618,name,ja,,,ポケじゃらし,1
 item,618,name,ko,,,포켓풀,1
 item,618,name,zh-Hans,,,宝可尾草,1
 item,618,name,zh-Hant,,,寶可尾草,1
+item,619,name,de,,,Deko-Box,1
+item,619,name,en,,,Prop Case,1
+item,619,name,es,,,Neceser,1
+item,619,name,es-419,,,Neceser,1
+item,619,name,fr,,,Boîte Parure,1
+item,619,name,it,,,Portagadget,1
+item,619,name,ja,,,グッズケース,1
+item,619,name,ko,,,굿즈케이스,1
+item,619,name,zh-Hans,,,物品箱,1
+item,619,name,zh-Hant,,,物品箱,1
+item,620,name,de,,,Drakoschädel,1
+item,620,name,en,,,Dragon Skull,1
+item,620,name,es,,,Cráneo de Dragón,1
+item,620,name,es-419,,,Cráneo de Dragón,1
+item,620,name,fr,,,Crâne Dragon,1
+item,620,name,it,,,Teschio,1
+item,620,name,ja,,,ドラゴンのホネ,1
+item,620,name,ko,,,드래곤의뼈,1
+item,620,name,zh-Hans,,,龙之骨,1
+item,620,name,zh-Hant,,,龍之骨,1
 item,621,name,de,,,Duftpilz,1
 item,621,name,en,,,Balm Mushroom,1
 item,621,name,es,,,Seta Aroma,1
@@ -12506,6 +12716,26 @@ item,632,name,ja,,,ヒウンアイス,1
 item,632,name,ko,,,구름아이스,1
 item,632,name,zh-Hans,,,飞云冰淇淋,1
 item,632,name,zh-Hant,,,飛雲冰淇淋,1
+item,657,name,de,,,Lichtstein,1
+item,657,name,en,,,Light Stone,1
+item,657,name,es,,,Orbe Claro,1
+item,657,name,es-419,,,Orbe Claro,1
+item,657,name,fr,,,Galet Blanc,1
+item,657,name,it,,,Chiarolite,1
+item,657,name,ja,,,ライトストーン,1
+item,657,name,ko,,,라이트스톤,1
+item,657,name,zh-Hans,,,光明石,1
+item,657,name,zh-Hant,,,光明石,1
+item,658,name,de,,,Dunkelstein,1
+item,658,name,en,,,Dark Stone,1
+item,658,name,es,,,Orbe Oscuro,1
+item,658,name,es-419,,,Orbe Oscuro,1
+item,658,name,fr,,,Galet Noir,1
+item,658,name,it,,,Scurolite,1
+item,658,name,ja,,,ダークストーン,1
+item,658,name,ko,,,다크스톤,1
+item,658,name,zh-Hans,,,黑暗石,1
+item,658,name,zh-Hant,,,黑闇石,1
 item,659,name,de,,,TM93,1
 item,659,name,en,,,TM93,1
 item,659,name,es,,,MT93,1
@@ -12536,6 +12766,46 @@ item,661,name,ja,,,わざマシン９５,1
 item,661,name,ko,,,기술머신95,1
 item,661,name,zh-Hans,,,招式学习器９５,1
 item,661,name,zh-Hant,,,招式學習器９５,1
+item,662,name,de,,,Viso-Caster,1
+item,662,name,en,,,Xtransceiver,1
+item,662,name,es,,,Videomisor,1
+item,662,name,es-419,,,Videomisor,1
+item,662,name,fr,,,Vokit,1
+item,662,name,it,,,Interpoké,1
+item,662,name,ja,,,ライブキャスター,1
+item,662,name,ko,,,라이브캐스터,1
+item,662,name,zh-Hans,,,即时通讯器,1
+item,662,name,zh-Hant,,,即時通訊器,1
+item,664,name,de,,,Briefpost 1,1
+item,664,name,en,,,Gram 1,1
+item,664,name,es,,,Envío 1,1
+item,664,name,es-419,,,Envío 1,1
+item,664,name,fr,,,Courrier 1,1
+item,664,name,it,,,Missiva 1,1
+item,664,name,ja,,,はいたつぶつ１,1
+item,664,name,ko,,,배달물1,1
+item,664,name,zh-Hans,,,配送物品１,1
+item,664,name,zh-Hant,,,配送物品１,1
+item,665,name,de,,,Briefpost 2,1
+item,665,name,en,,,Gram 2,1
+item,665,name,es,,,Envío 2,1
+item,665,name,es-419,,,Envío 2,1
+item,665,name,fr,,,Courrier 2,1
+item,665,name,it,,,Missiva 2,1
+item,665,name,ja,,,はいたつぶつ２,1
+item,665,name,ko,,,배달물2,1
+item,665,name,zh-Hans,,,配送物品２,1
+item,665,name,zh-Hant,,,配送物品２,1
+item,666,name,de,,,Briefpost 3,1
+item,666,name,en,,,Gram 3,1
+item,666,name,es,,,Envío 3,1
+item,666,name,es-419,,,Envío 3,1
+item,666,name,fr,,,Courrier 3,1
+item,666,name,it,,,Missiva 3,1
+item,666,name,ja,,,はいたつぶつ３,1
+item,666,name,ko,,,배달물3,1
+item,666,name,zh-Hans,,,配送物品３,1
+item,666,name,zh-Hant,,,配送物品３,1
 item,668,name,de,,,Drakojuwel,1
 item,668,name,en,,,Dragon Gem,1
 item,668,name,es,,,Gema Dragón,1

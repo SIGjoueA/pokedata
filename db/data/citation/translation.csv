@@ -165752,3 +165752,543 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 851783,translation,"[""item"",""445"",""name"",""zh-Hans"",null,null]",text,76,"""秘密钥匙""",1
 851784,translation,"[""item"",""445"",""name"",""zh-Hant"",null,null]",text,73,"""秘密鑰匙""",1
 851785,translation,"[""item"",""445"",""name"",""zh-Hant"",null,null]",text,76,"""秘密鑰匙""",1
+852341,translation,"[""item"",""414"",""name"",""de"",null,null]",text,73,"""Adressbuch""",1
+852342,translation,"[""item"",""414"",""name"",""de"",null,null]",text,76,"""Adressbuch""",1
+852343,translation,"[""item"",""414"",""name"",""en"",null,null]",text,73,"""Pal Pad""",1
+852344,translation,"[""item"",""414"",""name"",""en"",null,null]",text,76,"""Pal Pad""",1
+852345,translation,"[""item"",""414"",""name"",""es"",null,null]",text,73,"""Bloc de Amigos""",1
+852346,translation,"[""item"",""414"",""name"",""es"",null,null]",text,76,"""Bloc amigos""",0
+852347,translation,"[""item"",""414"",""name"",""es-419"",null,null]",text,73,"""Libreta de Amistades""",1
+852348,translation,"[""item"",""414"",""name"",""es-419"",null,null]",text,76,"""Bloc amigos""",0
+852349,translation,"[""item"",""414"",""name"",""fr"",null,null]",text,73,"""Registre Ami""",1
+852350,translation,"[""item"",""414"",""name"",""fr"",null,null]",text,76,"""Registre Ami""",1
+852351,translation,"[""item"",""414"",""name"",""it"",null,null]",text,73,"""Blocco amici""",1
+852352,translation,"[""item"",""414"",""name"",""it"",null,null]",text,76,"""Blocco Amici""",0
+852353,translation,"[""item"",""414"",""name"",""ja"",null,null]",text,73,"""ともだちてちょう""",1
+852354,translation,"[""item"",""414"",""name"",""ja"",null,null]",text,76,"""ともだちてちょう""",1
+852355,translation,"[""item"",""414"",""name"",""ko"",null,null]",text,73,"""친구수첩""",1
+852356,translation,"[""item"",""414"",""name"",""ko"",null,null]",text,76,"""친구수첩""",1
+852357,translation,"[""item"",""414"",""name"",""zh-Hans"",null,null]",text,73,"""朋友手册""",1
+852358,translation,"[""item"",""414"",""name"",""zh-Hans"",null,null]",text,76,"""朋友手册""",1
+852359,translation,"[""item"",""414"",""name"",""zh-Hant"",null,null]",text,73,"""朋友手冊""",1
+852360,translation,"[""item"",""414"",""name"",""zh-Hant"",null,null]",text,76,"""朋友手冊""",1
+852361,translation,"[""item"",""513"",""name"",""de"",null,null]",text,73,"""Tresorkapsel""",1
+852362,translation,"[""item"",""513"",""name"",""de"",null,null]",text,76,"""Tresorkapsel""",1
+852363,translation,"[""item"",""513"",""name"",""en"",null,null]",text,73,"""Lock Capsule""",1
+852364,translation,"[""item"",""513"",""name"",""en"",null,null]",text,76,"""Lock Capsule""",1
+852365,translation,"[""item"",""513"",""name"",""es"",null,null]",text,73,"""Cápsula Candado""",1
+852366,translation,"[""item"",""513"",""name"",""es"",null,null]",text,76,"""Cápsula Candado""",1
+852367,translation,"[""item"",""513"",""name"",""es-419"",null,null]",text,73,"""Cápsula Candado""",1
+852368,translation,"[""item"",""513"",""name"",""es-419"",null,null]",text,76,"""Cápsula Candado""",1
+852369,translation,"[""item"",""513"",""name"",""fr"",null,null]",text,73,"""Poké Écrin""",1
+852370,translation,"[""item"",""513"",""name"",""fr"",null,null]",text,76,"""Poké Écrin""",1
+852371,translation,"[""item"",""513"",""name"",""it"",null,null]",text,73,"""Capsula scrigno""",1
+852372,translation,"[""item"",""513"",""name"",""it"",null,null]",text,76,"""Capsula Scrigno""",0
+852373,translation,"[""item"",""513"",""name"",""ja"",null,null]",text,73,"""ロックカプセル""",1
+852374,translation,"[""item"",""513"",""name"",""ja"",null,null]",text,76,"""ロックカプセル""",1
+852375,translation,"[""item"",""513"",""name"",""ko"",null,null]",text,73,"""록캡슐""",1
+852376,translation,"[""item"",""513"",""name"",""ko"",null,null]",text,76,"""록캡슐""",1
+852377,translation,"[""item"",""513"",""name"",""zh-Hans"",null,null]",text,73,"""上锁的容器""",1
+852378,translation,"[""item"",""513"",""name"",""zh-Hans"",null,null]",text,76,"""上锁的容器""",1
+852379,translation,"[""item"",""513"",""name"",""zh-Hant"",null,null]",text,73,"""上鎖的容器""",1
+852380,translation,"[""item"",""513"",""name"",""zh-Hant"",null,null]",text,76,"""上鎖的容器""",1
+852381,translation,"[""item"",""569"",""name"",""de"",null,null]",text,73,"""Faiblebrief""",1
+852382,translation,"[""item"",""569"",""name"",""de"",null,null]",text,76,"""Faiblebrief""",1
+852383,translation,"[""item"",""569"",""name"",""en"",null,null]",text,73,"""Favored Mail""",1
+852384,translation,"[""item"",""569"",""name"",""en"",null,null]",text,76,"""Favored Mail""",1
+852385,translation,"[""item"",""569"",""name"",""es"",null,null]",text,73,"""Carta Favoritos""",1
+852386,translation,"[""item"",""569"",""name"",""es"",null,null]",text,76,"""Carta Favoritos""",1
+852387,translation,"[""item"",""569"",""name"",""es-419"",null,null]",text,73,"""Carta Favoritos""",1
+852388,translation,"[""item"",""569"",""name"",""es-419"",null,null]",text,76,"""Carta Favoritos""",1
+852389,translation,"[""item"",""569"",""name"",""fr"",null,null]",text,73,"""Lettre Fan""",1
+852390,translation,"[""item"",""569"",""name"",""fr"",null,null]",text,76,"""Lettre Fan""",1
+852391,translation,"[""item"",""569"",""name"",""it"",null,null]",text,73,"""Messaggio TVB""",1
+852392,translation,"[""item"",""569"",""name"",""it"",null,null]",text,76,"""Messaggio TVB""",1
+852393,translation,"[""item"",""569"",""name"",""ja"",null,null]",text,73,"""だいすきメール""",1
+852394,translation,"[""item"",""569"",""name"",""ja"",null,null]",text,76,"""だいすきメール""",1
+852395,translation,"[""item"",""569"",""name"",""ko"",null,null]",text,73,"""애호메일""",1
+852396,translation,"[""item"",""569"",""name"",""ko"",null,null]",text,76,"""애호메일""",1
+852397,translation,"[""item"",""569"",""name"",""zh-Hans"",null,null]",text,73,"""喜爱邮件""",1
+852398,translation,"[""item"",""569"",""name"",""zh-Hans"",null,null]",text,76,"""喜爱邮件""",1
+852399,translation,"[""item"",""569"",""name"",""zh-Hant"",null,null]",text,73,"""喜愛郵件""",1
+852400,translation,"[""item"",""569"",""name"",""zh-Hant"",null,null]",text,76,"""喜愛郵件""",1
+852401,translation,"[""item"",""570"",""name"",""de"",null,null]",text,73,"""Einladebrief""",1
+852402,translation,"[""item"",""570"",""name"",""de"",null,null]",text,76,"""Einladebrief""",1
+852403,translation,"[""item"",""570"",""name"",""en"",null,null]",text,73,"""RSVP Mail""",1
+852404,translation,"[""item"",""570"",""name"",""en"",null,null]",text,76,"""RSVP Mail""",1
+852405,translation,"[""item"",""570"",""name"",""es"",null,null]",text,73,"""Carta Invitar""",1
+852406,translation,"[""item"",""570"",""name"",""es"",null,null]",text,76,"""Carta Invitar""",1
+852407,translation,"[""item"",""570"",""name"",""es-419"",null,null]",text,73,"""Carta Invitación""",1
+852408,translation,"[""item"",""570"",""name"",""es-419"",null,null]",text,76,"""Carta Invitar""",0
+852409,translation,"[""item"",""570"",""name"",""fr"",null,null]",text,73,"""Lettre Invit""",1
+852410,translation,"[""item"",""570"",""name"",""fr"",null,null]",text,76,"""Lettre Invit""",1
+852411,translation,"[""item"",""570"",""name"",""it"",null,null]",text,73,"""Messaggio Invito""",1
+852412,translation,"[""item"",""570"",""name"",""it"",null,null]",text,76,"""Messaggio Invito""",1
+852413,translation,"[""item"",""570"",""name"",""ja"",null,null]",text,73,"""おさそいメール""",1
+852414,translation,"[""item"",""570"",""name"",""ja"",null,null]",text,76,"""おさそいメール""",1
+852415,translation,"[""item"",""570"",""name"",""ko"",null,null]",text,73,"""권유메일""",1
+852416,translation,"[""item"",""570"",""name"",""ko"",null,null]",text,76,"""권유메일""",1
+852417,translation,"[""item"",""570"",""name"",""zh-Hans"",null,null]",text,73,"""邀请邮件""",1
+852418,translation,"[""item"",""570"",""name"",""zh-Hans"",null,null]",text,76,"""邀请邮件""",1
+852419,translation,"[""item"",""570"",""name"",""zh-Hant"",null,null]",text,73,"""邀請郵件""",1
+852420,translation,"[""item"",""570"",""name"",""zh-Hant"",null,null]",text,76,"""邀請郵件""",1
+852421,translation,"[""item"",""571"",""name"",""de"",null,null]",text,73,"""Dankesbrief""",1
+852422,translation,"[""item"",""571"",""name"",""de"",null,null]",text,76,"""Dankesbrief""",1
+852423,translation,"[""item"",""571"",""name"",""en"",null,null]",text,73,"""Thanks Mail""",1
+852424,translation,"[""item"",""571"",""name"",""en"",null,null]",text,76,"""Thanks Mail""",1
+852425,translation,"[""item"",""571"",""name"",""es"",null,null]",text,73,"""Carta Gracias""",1
+852426,translation,"[""item"",""571"",""name"",""es"",null,null]",text,76,"""Carta Gracias""",1
+852427,translation,"[""item"",""571"",""name"",""es-419"",null,null]",text,73,"""Carta Gracias""",1
+852428,translation,"[""item"",""571"",""name"",""es-419"",null,null]",text,76,"""Carta Gracias""",1
+852429,translation,"[""item"",""571"",""name"",""fr"",null,null]",text,73,"""Lettre Merci""",1
+852430,translation,"[""item"",""571"",""name"",""fr"",null,null]",text,76,"""Lettre Merci""",1
+852431,translation,"[""item"",""571"",""name"",""it"",null,null]",text,73,"""Messaggio Grazie""",1
+852432,translation,"[""item"",""571"",""name"",""it"",null,null]",text,76,"""Messaggio Grazie""",1
+852433,translation,"[""item"",""571"",""name"",""ja"",null,null]",text,73,"""かんしゃメール""",1
+852434,translation,"[""item"",""571"",""name"",""ja"",null,null]",text,76,"""かんしゃメール""",1
+852435,translation,"[""item"",""571"",""name"",""ko"",null,null]",text,73,"""감사메일""",1
+852436,translation,"[""item"",""571"",""name"",""ko"",null,null]",text,76,"""감사메일""",1
+852437,translation,"[""item"",""571"",""name"",""zh-Hans"",null,null]",text,73,"""感谢邮件""",1
+852438,translation,"[""item"",""571"",""name"",""zh-Hans"",null,null]",text,76,"""感谢邮件""",1
+852439,translation,"[""item"",""571"",""name"",""zh-Hant"",null,null]",text,73,"""感謝郵件""",1
+852440,translation,"[""item"",""571"",""name"",""zh-Hant"",null,null]",text,76,"""感謝郵件""",1
+852441,translation,"[""item"",""572"",""name"",""de"",null,null]",text,73,"""Fragebrief""",1
+852442,translation,"[""item"",""572"",""name"",""de"",null,null]",text,76,"""Fragebrief""",1
+852443,translation,"[""item"",""572"",""name"",""en"",null,null]",text,73,"""Inquiry Mail""",1
+852444,translation,"[""item"",""572"",""name"",""en"",null,null]",text,76,"""Inquiry Mail""",1
+852445,translation,"[""item"",""572"",""name"",""es"",null,null]",text,73,"""Carta Pregunta""",1
+852446,translation,"[""item"",""572"",""name"",""es"",null,null]",text,76,"""Carta Pregunta""",1
+852447,translation,"[""item"",""572"",""name"",""es-419"",null,null]",text,73,"""Carta Pregunta""",1
+852448,translation,"[""item"",""572"",""name"",""es-419"",null,null]",text,76,"""Carta Pregunta""",1
+852449,translation,"[""item"",""572"",""name"",""fr"",null,null]",text,73,"""Lettre Demande""",1
+852450,translation,"[""item"",""572"",""name"",""fr"",null,null]",text,76,"""Lettre Demande""",1
+852451,translation,"[""item"",""572"",""name"",""it"",null,null]",text,73,"""Messaggio Chiedi""",1
+852452,translation,"[""item"",""572"",""name"",""it"",null,null]",text,76,"""Messaggio Chiedi""",1
+852453,translation,"[""item"",""572"",""name"",""ja"",null,null]",text,73,"""しつもんメール""",1
+852454,translation,"[""item"",""572"",""name"",""ja"",null,null]",text,76,"""しつもんメール""",1
+852455,translation,"[""item"",""572"",""name"",""ko"",null,null]",text,73,"""질문메일""",1
+852456,translation,"[""item"",""572"",""name"",""ko"",null,null]",text,76,"""질문메일""",1
+852457,translation,"[""item"",""572"",""name"",""zh-Hans"",null,null]",text,73,"""询问邮件""",1
+852458,translation,"[""item"",""572"",""name"",""zh-Hans"",null,null]",text,76,"""询问邮件""",1
+852459,translation,"[""item"",""572"",""name"",""zh-Hant"",null,null]",text,73,"""詢問郵件""",1
+852460,translation,"[""item"",""572"",""name"",""zh-Hant"",null,null]",text,76,"""詢問郵件""",1
+852461,translation,"[""item"",""573"",""name"",""de"",null,null]",text,73,"""Insiderbrief""",1
+852462,translation,"[""item"",""573"",""name"",""de"",null,null]",text,76,"""Insiderbrief""",1
+852463,translation,"[""item"",""573"",""name"",""en"",null,null]",text,73,"""Like Mail""",1
+852464,translation,"[""item"",""573"",""name"",""en"",null,null]",text,76,"""Like Mail""",1
+852465,translation,"[""item"",""573"",""name"",""es"",null,null]",text,73,"""Carta Gustos""",1
+852466,translation,"[""item"",""573"",""name"",""es"",null,null]",text,76,"""Carta Gustos""",1
+852467,translation,"[""item"",""573"",""name"",""es-419"",null,null]",text,73,"""Carta Gustos""",1
+852468,translation,"[""item"",""573"",""name"",""es-419"",null,null]",text,76,"""Carta Gustos""",1
+852469,translation,"[""item"",""573"",""name"",""fr"",null,null]",text,73,"""Lettre Avis""",1
+852470,translation,"[""item"",""573"",""name"",""fr"",null,null]",text,76,"""Lettre Avis""",1
+852471,translation,"[""item"",""573"",""name"",""it"",null,null]",text,73,"""Messaggio Consiglio""",1
+852472,translation,"[""item"",""573"",""name"",""it"",null,null]",text,76,"""Mess. Sugg.""",0
+852473,translation,"[""item"",""573"",""name"",""ja"",null,null]",text,73,"""おすすめメール""",1
+852474,translation,"[""item"",""573"",""name"",""ja"",null,null]",text,76,"""おすすめメール""",1
+852475,translation,"[""item"",""573"",""name"",""ko"",null,null]",text,73,"""추천메일""",1
+852476,translation,"[""item"",""573"",""name"",""ko"",null,null]",text,76,"""추천메일""",1
+852477,translation,"[""item"",""573"",""name"",""zh-Hans"",null,null]",text,73,"""推荐邮件""",1
+852478,translation,"[""item"",""573"",""name"",""zh-Hans"",null,null]",text,76,"""推荐邮件""",1
+852479,translation,"[""item"",""573"",""name"",""zh-Hant"",null,null]",text,73,"""推薦郵件""",1
+852480,translation,"[""item"",""573"",""name"",""zh-Hant"",null,null]",text,76,"""推薦郵件""",1
+852481,translation,"[""item"",""574"",""name"",""de"",null,null]",text,73,"""Rückbrief""",1
+852482,translation,"[""item"",""574"",""name"",""de"",null,null]",text,76,"""Rückbrief""",1
+852483,translation,"[""item"",""574"",""name"",""en"",null,null]",text,73,"""Reply Mail""",1
+852484,translation,"[""item"",""574"",""name"",""en"",null,null]",text,76,"""Reply Mail""",1
+852485,translation,"[""item"",""574"",""name"",""es"",null,null]",text,73,"""Carta Respuesta""",1
+852486,translation,"[""item"",""574"",""name"",""es"",null,null]",text,76,"""Carta Respuesta""",1
+852487,translation,"[""item"",""574"",""name"",""es-419"",null,null]",text,73,"""Carta Respuesta""",1
+852488,translation,"[""item"",""574"",""name"",""es-419"",null,null]",text,76,"""Carta Respuesta""",1
+852489,translation,"[""item"",""574"",""name"",""fr"",null,null]",text,73,"""Lettre Réponse""",1
+852490,translation,"[""item"",""574"",""name"",""fr"",null,null]",text,76,"""Lettre Réponse""",1
+852491,translation,"[""item"",""574"",""name"",""it"",null,null]",text,73,"""Messaggio Risposta""",1
+852492,translation,"[""item"",""574"",""name"",""it"",null,null]",text,76,"""Mess. Risp.""",0
+852493,translation,"[""item"",""574"",""name"",""ja"",null,null]",text,73,"""おかえしメール""",1
+852494,translation,"[""item"",""574"",""name"",""ja"",null,null]",text,76,"""おかえしメール""",1
+852495,translation,"[""item"",""574"",""name"",""ko"",null,null]",text,73,"""답장메일""",1
+852496,translation,"[""item"",""574"",""name"",""ko"",null,null]",text,76,"""답장메일""",1
+852497,translation,"[""item"",""574"",""name"",""zh-Hans"",null,null]",text,73,"""回复邮件""",1
+852498,translation,"[""item"",""574"",""name"",""zh-Hans"",null,null]",text,76,"""回复邮件""",1
+852499,translation,"[""item"",""574"",""name"",""zh-Hant"",null,null]",text,73,"""回覆郵件""",1
+852500,translation,"[""item"",""574"",""name"",""zh-Hant"",null,null]",text,76,"""回覆郵件""",1
+852501,translation,"[""item"",""575"",""name"",""de"",null,null]",text,73,"""Brückbrief H""",1
+852502,translation,"[""item"",""575"",""name"",""de"",null,null]",text,76,"""Brückbrief H""",1
+852503,translation,"[""item"",""575"",""name"",""en"",null,null]",text,73,"""Bridge Mail S""",1
+852504,translation,"[""item"",""575"",""name"",""en"",null,null]",text,76,"""Bridge Mail S""",1
+852505,translation,"[""item"",""575"",""name"",""es"",null,null]",text,73,"""Carta Puente S""",1
+852506,translation,"[""item"",""575"",""name"",""es"",null,null]",text,76,"""Carta Puente S""",1
+852507,translation,"[""item"",""575"",""name"",""es-419"",null,null]",text,73,"""Carta Puente S""",1
+852508,translation,"[""item"",""575"",""name"",""es-419"",null,null]",text,76,"""Carta Puente S""",1
+852509,translation,"[""item"",""575"",""name"",""fr"",null,null]",text,73,"""Lettre Pont S""",1
+852510,translation,"[""item"",""575"",""name"",""fr"",null,null]",text,76,"""Lettre Pont S""",1
+852511,translation,"[""item"",""575"",""name"",""it"",null,null]",text,73,"""Messaggio Ponte F""",1
+852512,translation,"[""item"",""575"",""name"",""it"",null,null]",text,76,"""Mess. Frec.""",0
+852513,translation,"[""item"",""575"",""name"",""ja"",null,null]",text,73,"""ブリッジメールＳ""",1
+852514,translation,"[""item"",""575"",""name"",""ja"",null,null]",text,76,"""ブリッジメールＳ""",1
+852515,translation,"[""item"",""575"",""name"",""ko"",null,null]",text,73,"""브리지메일S""",1
+852516,translation,"[""item"",""575"",""name"",""ko"",null,null]",text,76,"""브리지메일S""",1
+852517,translation,"[""item"",""575"",""name"",""zh-Hans"",null,null]",text,73,"""桥梁邮件Ｓ""",1
+852518,translation,"[""item"",""575"",""name"",""zh-Hans"",null,null]",text,76,"""桥梁邮件Ｓ""",1
+852519,translation,"[""item"",""575"",""name"",""zh-Hant"",null,null]",text,73,"""橋梁郵件Ｓ""",1
+852520,translation,"[""item"",""575"",""name"",""zh-Hant"",null,null]",text,76,"""橋梁郵件Ｓ""",1
+852521,translation,"[""item"",""576"",""name"",""de"",null,null]",text,73,"""Brückbrief M""",1
+852522,translation,"[""item"",""576"",""name"",""de"",null,null]",text,76,"""Brückbrief M""",1
+852523,translation,"[""item"",""576"",""name"",""en"",null,null]",text,73,"""Bridge Mail D""",1
+852524,translation,"[""item"",""576"",""name"",""en"",null,null]",text,76,"""Bridge Mail D""",1
+852525,translation,"[""item"",""576"",""name"",""es"",null,null]",text,73,"""Carta Puente F""",1
+852526,translation,"[""item"",""576"",""name"",""es"",null,null]",text,76,"""Carta Puente F""",1
+852527,translation,"[""item"",""576"",""name"",""es-419"",null,null]",text,73,"""Carta Puente F""",1
+852528,translation,"[""item"",""576"",""name"",""es-419"",null,null]",text,76,"""Carta Puente F""",1
+852529,translation,"[""item"",""576"",""name"",""fr"",null,null]",text,73,"""Lettre Pont Y""",1
+852530,translation,"[""item"",""576"",""name"",""fr"",null,null]",text,76,"""Lettre Pont Y""",1
+852531,translation,"[""item"",""576"",""name"",""it"",null,null]",text,73,"""Messaggio Ponte L""",1
+852532,translation,"[""item"",""576"",""name"",""it"",null,null]",text,76,"""Mess. Libec.""",0
+852533,translation,"[""item"",""576"",""name"",""ja"",null,null]",text,73,"""ブリッジメールＨ""",1
+852534,translation,"[""item"",""576"",""name"",""ja"",null,null]",text,76,"""ブリッジメールＨ""",1
+852535,translation,"[""item"",""576"",""name"",""ko"",null,null]",text,73,"""브리지메일M""",1
+852536,translation,"[""item"",""576"",""name"",""ko"",null,null]",text,76,"""브리지메일M""",1
+852537,translation,"[""item"",""576"",""name"",""zh-Hans"",null,null]",text,73,"""桥梁邮件Ｈ""",1
+852538,translation,"[""item"",""576"",""name"",""zh-Hans"",null,null]",text,76,"""桥梁邮件Ｈ""",1
+852539,translation,"[""item"",""576"",""name"",""zh-Hant"",null,null]",text,73,"""橋梁郵件Ｈ""",1
+852540,translation,"[""item"",""576"",""name"",""zh-Hant"",null,null]",text,76,"""橋梁郵件Ｈ""",1
+852541,translation,"[""item"",""577"",""name"",""de"",null,null]",text,73,"""Brückbrief Z""",1
+852542,translation,"[""item"",""577"",""name"",""de"",null,null]",text,76,"""Brückbrief Z""",1
+852543,translation,"[""item"",""577"",""name"",""en"",null,null]",text,73,"""Bridge Mail T""",1
+852544,translation,"[""item"",""577"",""name"",""en"",null,null]",text,76,"""Bridge Mail T""",1
+852545,translation,"[""item"",""577"",""name"",""es"",null,null]",text,73,"""Carta Puente A""",1
+852546,translation,"[""item"",""577"",""name"",""es"",null,null]",text,76,"""Carta Puente A""",1
+852547,translation,"[""item"",""577"",""name"",""es-419"",null,null]",text,73,"""Carta Puente A""",1
+852548,translation,"[""item"",""577"",""name"",""es-419"",null,null]",text,76,"""Carta Puente A""",1
+852549,translation,"[""item"",""577"",""name"",""fr"",null,null]",text,73,"""Lettre Pont F""",1
+852550,translation,"[""item"",""577"",""name"",""fr"",null,null]",text,76,"""Lettre Pont F""",1
+852551,translation,"[""item"",""577"",""name"",""it"",null,null]",text,73,"""Messaggio Ponte P""",1
+852552,translation,"[""item"",""577"",""name"",""it"",null,null]",text,76,"""Mess. Prop.""",0
+852553,translation,"[""item"",""577"",""name"",""ja"",null,null]",text,73,"""ブリッジメールＣ""",1
+852554,translation,"[""item"",""577"",""name"",""ja"",null,null]",text,76,"""ブリッジメールＣ""",1
+852555,translation,"[""item"",""577"",""name"",""ko"",null,null]",text,73,"""브리지메일C""",1
+852556,translation,"[""item"",""577"",""name"",""ko"",null,null]",text,76,"""브리지메일C""",1
+852557,translation,"[""item"",""577"",""name"",""zh-Hans"",null,null]",text,73,"""桥梁邮件Ｃ""",1
+852558,translation,"[""item"",""577"",""name"",""zh-Hans"",null,null]",text,76,"""桥梁邮件Ｃ""",1
+852559,translation,"[""item"",""577"",""name"",""zh-Hant"",null,null]",text,73,"""橋梁郵件Ｃ""",1
+852560,translation,"[""item"",""577"",""name"",""zh-Hant"",null,null]",text,76,"""橋梁郵件Ｃ""",1
+852561,translation,"[""item"",""578"",""name"",""de"",null,null]",text,73,"""Brückbrief D""",1
+852562,translation,"[""item"",""578"",""name"",""de"",null,null]",text,76,"""Brückbrief D""",1
+852563,translation,"[""item"",""578"",""name"",""en"",null,null]",text,73,"""Bridge Mail V""",1
+852564,translation,"[""item"",""578"",""name"",""en"",null,null]",text,76,"""Bridge Mail V""",1
+852565,translation,"[""item"",""578"",""name"",""es"",null,null]",text,73,"""Carta Puente V""",1
+852566,translation,"[""item"",""578"",""name"",""es"",null,null]",text,76,"""Carta Puente V""",1
+852567,translation,"[""item"",""578"",""name"",""es-419"",null,null]",text,73,"""Carta Puente V""",1
+852568,translation,"[""item"",""578"",""name"",""es-419"",null,null]",text,76,"""Carta Puente V""",1
+852569,translation,"[""item"",""578"",""name"",""fr"",null,null]",text,73,"""Lettre Pont H""",1
+852570,translation,"[""item"",""578"",""name"",""fr"",null,null]",text,76,"""Lettre Pont H""",1
+852571,translation,"[""item"",""578"",""name"",""it"",null,null]",text,73,"""Messaggio Ponte V""",1
+852572,translation,"[""item"",""578"",""name"",""it"",null,null]",text,76,"""Mess. Vill.""",0
+852573,translation,"[""item"",""578"",""name"",""ja"",null,null]",text,73,"""ブリッジメールＶ""",1
+852574,translation,"[""item"",""578"",""name"",""ja"",null,null]",text,76,"""ブリッジメールＶ""",1
+852575,translation,"[""item"",""578"",""name"",""ko"",null,null]",text,73,"""브리지메일V""",1
+852576,translation,"[""item"",""578"",""name"",""ko"",null,null]",text,76,"""브리지메일V""",1
+852577,translation,"[""item"",""578"",""name"",""zh-Hans"",null,null]",text,73,"""桥梁邮件Ｖ""",1
+852578,translation,"[""item"",""578"",""name"",""zh-Hans"",null,null]",text,76,"""桥梁邮件Ｖ""",1
+852579,translation,"[""item"",""578"",""name"",""zh-Hant"",null,null]",text,73,"""橋梁郵件Ｖ""",1
+852580,translation,"[""item"",""578"",""name"",""zh-Hant"",null,null]",text,76,"""橋梁郵件Ｖ""",1
+852581,translation,"[""item"",""579"",""name"",""de"",null,null]",text,73,"""Brückbrief W""",1
+852582,translation,"[""item"",""579"",""name"",""de"",null,null]",text,76,"""Brückbrief W""",1
+852583,translation,"[""item"",""579"",""name"",""en"",null,null]",text,73,"""Bridge Mail M""",1
+852584,translation,"[""item"",""579"",""name"",""en"",null,null]",text,76,"""Bridge Mail M""",1
+852585,translation,"[""item"",""579"",""name"",""es"",null,null]",text,73,"""Carta Puente P""",1
+852586,translation,"[""item"",""579"",""name"",""es"",null,null]",text,76,"""Carta Puente P""",1
+852587,translation,"[""item"",""579"",""name"",""es-419"",null,null]",text,73,"""Carta Puente P""",1
+852588,translation,"[""item"",""579"",""name"",""es-419"",null,null]",text,76,"""Carta Puente P""",1
+852589,translation,"[""item"",""579"",""name"",""fr"",null,null]",text,73,"""Lettre Pont I""",1
+852590,translation,"[""item"",""579"",""name"",""fr"",null,null]",text,76,"""Lettre Pont I""",1
+852591,translation,"[""item"",""579"",""name"",""it"",null,null]",text,73,"""Messaggio Ponte M""",1
+852592,translation,"[""item"",""579"",""name"",""it"",null,null]",text,76,"""Mess. Merav.""",0
+852593,translation,"[""item"",""579"",""name"",""ja"",null,null]",text,73,"""ブリッジメールＷ""",1
+852594,translation,"[""item"",""579"",""name"",""ja"",null,null]",text,76,"""ブリッジメールＷ""",1
+852595,translation,"[""item"",""579"",""name"",""ko"",null,null]",text,73,"""브리지메일W""",1
+852596,translation,"[""item"",""579"",""name"",""ko"",null,null]",text,76,"""브리지메일W""",1
+852597,translation,"[""item"",""579"",""name"",""zh-Hans"",null,null]",text,73,"""桥梁邮件Ｗ""",1
+852598,translation,"[""item"",""579"",""name"",""zh-Hans"",null,null]",text,76,"""桥梁邮件Ｗ""",1
+852599,translation,"[""item"",""579"",""name"",""zh-Hant"",null,null]",text,73,"""橋梁郵件Ｗ""",1
+852600,translation,"[""item"",""579"",""name"",""zh-Hant"",null,null]",text,76,"""橋梁郵件Ｗ""",1
+852601,translation,"[""item"",""615"",""name"",""de"",null,null]",text,73,"""Gartenpass""",1
+852602,translation,"[""item"",""615"",""name"",""de"",null,null]",text,76,"""Gartenpass""",1
+852603,translation,"[""item"",""615"",""name"",""en"",null,null]",text,73,"""Liberty Pass""",1
+852604,translation,"[""item"",""615"",""name"",""en"",null,null]",text,76,"""Liberty Pass""",1
+852605,translation,"[""item"",""615"",""name"",""es"",null,null]",text,73,"""Tarjeta Libertad""",1
+852606,translation,"[""item"",""615"",""name"",""es"",null,null]",text,76,"""Tarjeta Libertad""",1
+852607,translation,"[""item"",""615"",""name"",""es-419"",null,null]",text,73,"""Tarjeta Libertad""",1
+852608,translation,"[""item"",""615"",""name"",""es-419"",null,null]",text,76,"""Tarjeta Libertad""",1
+852609,translation,"[""item"",""615"",""name"",""fr"",null,null]",text,73,"""Passe Liberté""",1
+852610,translation,"[""item"",""615"",""name"",""fr"",null,null]",text,76,"""Passe Liberté""",1
+852611,translation,"[""item"",""615"",""name"",""it"",null,null]",text,73,"""Liberticket""",1
+852612,translation,"[""item"",""615"",""name"",""it"",null,null]",text,76,"""Liberticket""",1
+852613,translation,"[""item"",""615"",""name"",""ja"",null,null]",text,73,"""リバティチケット""",1
+852614,translation,"[""item"",""615"",""name"",""ja"",null,null]",text,76,"""リバティチケット""",1
+852615,translation,"[""item"",""615"",""name"",""ko"",null,null]",text,73,"""리버티티켓""",1
+852616,translation,"[""item"",""615"",""name"",""ko"",null,null]",text,76,"""리버티티켓""",1
+852617,translation,"[""item"",""615"",""name"",""zh-Hans"",null,null]",text,73,"""自由船票""",1
+852618,translation,"[""item"",""615"",""name"",""zh-Hans"",null,null]",text,76,"""自由船票""",1
+852619,translation,"[""item"",""615"",""name"",""zh-Hant"",null,null]",text,73,"""自由船票""",1
+852620,translation,"[""item"",""615"",""name"",""zh-Hant"",null,null]",text,76,"""自由船票""",1
+852621,translation,"[""item"",""616"",""name"",""de"",null,null]",text,73,"""Transfer-Orb""",1
+852622,translation,"[""item"",""616"",""name"",""de"",null,null]",text,76,"""Transfer-Orb""",1
+852623,translation,"[""item"",""616"",""name"",""en"",null,null]",text,73,"""Pass Orb""",1
+852624,translation,"[""item"",""616"",""name"",""en"",null,null]",text,76,"""Pass Orb""",1
+852625,translation,"[""item"",""616"",""name"",""es"",null,null]",text,73,"""Regalosfera""",1
+852626,translation,"[""item"",""616"",""name"",""es"",null,null]",text,76,"""Regalosfera""",1
+852627,translation,"[""item"",""616"",""name"",""es-419"",null,null]",text,73,"""Regaloesfera""",1
+852628,translation,"[""item"",""616"",""name"",""es-419"",null,null]",text,76,"""Regalosfera""",0
+852629,translation,"[""item"",""616"",""name"",""fr"",null,null]",text,73,"""Offrisphère""",1
+852630,translation,"[""item"",""616"",""name"",""fr"",null,null]",text,76,"""Offrisphère""",1
+852631,translation,"[""item"",""616"",""name"",""it"",null,null]",text,73,"""Passabilia""",1
+852632,translation,"[""item"",""616"",""name"",""it"",null,null]",text,76,"""Passabilia""",1
+852633,translation,"[""item"",""616"",""name"",""ja"",null,null]",text,73,"""デルダマ""",1
+852634,translation,"[""item"",""616"",""name"",""ja"",null,null]",text,76,"""デルダマ""",1
+852635,translation,"[""item"",""616"",""name"",""ko"",null,null]",text,73,"""딜구슬""",1
+852636,translation,"[""item"",""616"",""name"",""ko"",null,null]",text,76,"""딜구슬""",1
+852637,translation,"[""item"",""616"",""name"",""zh-Hans"",null,null]",text,73,"""释出之玉""",1
+852638,translation,"[""item"",""616"",""name"",""zh-Hans"",null,null]",text,76,"""释出之玉""",1
+852639,translation,"[""item"",""616"",""name"",""zh-Hant"",null,null]",text,73,"""釋出之玉""",1
+852640,translation,"[""item"",""616"",""name"",""zh-Hant"",null,null]",text,76,"""釋出之玉""",1
+852641,translation,"[""item"",""619"",""name"",""de"",null,null]",text,73,"""Deko-Box""",1
+852642,translation,"[""item"",""619"",""name"",""de"",null,null]",text,76,"""Deko-Box""",1
+852643,translation,"[""item"",""619"",""name"",""en"",null,null]",text,73,"""Prop Case""",1
+852644,translation,"[""item"",""619"",""name"",""en"",null,null]",text,76,"""Prop Case""",1
+852645,translation,"[""item"",""619"",""name"",""es"",null,null]",text,73,"""Neceser""",1
+852646,translation,"[""item"",""619"",""name"",""es"",null,null]",text,76,"""Neceser""",1
+852647,translation,"[""item"",""619"",""name"",""es-419"",null,null]",text,73,"""Neceser""",1
+852648,translation,"[""item"",""619"",""name"",""es-419"",null,null]",text,76,"""Neceser""",1
+852649,translation,"[""item"",""619"",""name"",""fr"",null,null]",text,73,"""Boîte Parure""",1
+852650,translation,"[""item"",""619"",""name"",""fr"",null,null]",text,76,"""Boîte Parure""",1
+852651,translation,"[""item"",""619"",""name"",""it"",null,null]",text,73,"""Portagadget""",1
+852652,translation,"[""item"",""619"",""name"",""it"",null,null]",text,76,"""Portagadget""",1
+852653,translation,"[""item"",""619"",""name"",""ja"",null,null]",text,73,"""グッズケース""",1
+852654,translation,"[""item"",""619"",""name"",""ja"",null,null]",text,76,"""グッズケース""",1
+852655,translation,"[""item"",""619"",""name"",""ko"",null,null]",text,73,"""굿즈케이스""",1
+852656,translation,"[""item"",""619"",""name"",""ko"",null,null]",text,76,"""굿즈케이스""",1
+852657,translation,"[""item"",""619"",""name"",""zh-Hans"",null,null]",text,73,"""物品箱""",1
+852658,translation,"[""item"",""619"",""name"",""zh-Hans"",null,null]",text,76,"""物品箱""",1
+852659,translation,"[""item"",""619"",""name"",""zh-Hant"",null,null]",text,73,"""物品箱""",1
+852660,translation,"[""item"",""619"",""name"",""zh-Hant"",null,null]",text,76,"""物品箱""",1
+852661,translation,"[""item"",""620"",""name"",""de"",null,null]",text,73,"""Drakoschädel""",1
+852662,translation,"[""item"",""620"",""name"",""de"",null,null]",text,76,"""Drakoschädel""",1
+852663,translation,"[""item"",""620"",""name"",""en"",null,null]",text,73,"""Dragon Skull""",1
+852664,translation,"[""item"",""620"",""name"",""en"",null,null]",text,76,"""Dragon Skull""",1
+852665,translation,"[""item"",""620"",""name"",""es"",null,null]",text,73,"""Cráneo de Dragón""",1
+852666,translation,"[""item"",""620"",""name"",""es"",null,null]",text,76,"""Cráneo Dragón""",0
+852667,translation,"[""item"",""620"",""name"",""es-419"",null,null]",text,73,"""Cráneo de Dragón""",1
+852668,translation,"[""item"",""620"",""name"",""es-419"",null,null]",text,76,"""Cráneo Dragón""",0
+852669,translation,"[""item"",""620"",""name"",""fr"",null,null]",text,73,"""Crâne Dragon""",1
+852670,translation,"[""item"",""620"",""name"",""fr"",null,null]",text,76,"""Crâne Dragon""",1
+852671,translation,"[""item"",""620"",""name"",""it"",null,null]",text,73,"""Teschio""",1
+852672,translation,"[""item"",""620"",""name"",""it"",null,null]",text,76,"""Teschio""",1
+852673,translation,"[""item"",""620"",""name"",""ja"",null,null]",text,73,"""ドラゴンのホネ""",1
+852674,translation,"[""item"",""620"",""name"",""ja"",null,null]",text,76,"""ドラゴンのホネ""",1
+852675,translation,"[""item"",""620"",""name"",""ko"",null,null]",text,73,"""드래곤의뼈""",1
+852676,translation,"[""item"",""620"",""name"",""ko"",null,null]",text,76,"""드래곤의뼈""",1
+852677,translation,"[""item"",""620"",""name"",""zh-Hans"",null,null]",text,73,"""龙之骨""",1
+852678,translation,"[""item"",""620"",""name"",""zh-Hans"",null,null]",text,76,"""龙之骨""",1
+852679,translation,"[""item"",""620"",""name"",""zh-Hant"",null,null]",text,73,"""龍之骨""",1
+852680,translation,"[""item"",""620"",""name"",""zh-Hant"",null,null]",text,76,"""龍之骨""",1
+852681,translation,"[""item"",""657"",""name"",""de"",null,null]",text,73,"""Lichtstein""",1
+852682,translation,"[""item"",""657"",""name"",""de"",null,null]",text,76,"""Lichtstein""",1
+852683,translation,"[""item"",""657"",""name"",""en"",null,null]",text,73,"""Light Stone""",1
+852684,translation,"[""item"",""657"",""name"",""en"",null,null]",text,76,"""Light Stone""",1
+852685,translation,"[""item"",""657"",""name"",""es"",null,null]",text,73,"""Orbe Claro""",1
+852686,translation,"[""item"",""657"",""name"",""es"",null,null]",text,76,"""Orbe Claro""",1
+852687,translation,"[""item"",""657"",""name"",""es-419"",null,null]",text,73,"""Orbe Claro""",1
+852688,translation,"[""item"",""657"",""name"",""es-419"",null,null]",text,76,"""Orbe Claro""",1
+852689,translation,"[""item"",""657"",""name"",""fr"",null,null]",text,73,"""Galet Blanc""",1
+852690,translation,"[""item"",""657"",""name"",""fr"",null,null]",text,76,"""Galet Blanc""",1
+852691,translation,"[""item"",""657"",""name"",""it"",null,null]",text,73,"""Chiarolite""",1
+852692,translation,"[""item"",""657"",""name"",""it"",null,null]",text,76,"""Chiarolite""",1
+852693,translation,"[""item"",""657"",""name"",""ja"",null,null]",text,73,"""ライトストーン""",1
+852694,translation,"[""item"",""657"",""name"",""ja"",null,null]",text,76,"""ライトストーン""",1
+852695,translation,"[""item"",""657"",""name"",""ko"",null,null]",text,73,"""라이트스톤""",1
+852696,translation,"[""item"",""657"",""name"",""ko"",null,null]",text,76,"""라이트스톤""",1
+852697,translation,"[""item"",""657"",""name"",""zh-Hans"",null,null]",text,73,"""光明石""",1
+852698,translation,"[""item"",""657"",""name"",""zh-Hans"",null,null]",text,76,"""光明石""",1
+852699,translation,"[""item"",""657"",""name"",""zh-Hant"",null,null]",text,73,"""光明石""",1
+852700,translation,"[""item"",""657"",""name"",""zh-Hant"",null,null]",text,76,"""光明石""",1
+852701,translation,"[""item"",""658"",""name"",""de"",null,null]",text,73,"""Dunkelstein""",1
+852702,translation,"[""item"",""658"",""name"",""de"",null,null]",text,76,"""Dunkelstein""",1
+852703,translation,"[""item"",""658"",""name"",""en"",null,null]",text,73,"""Dark Stone""",1
+852704,translation,"[""item"",""658"",""name"",""en"",null,null]",text,76,"""Dark Stone""",1
+852705,translation,"[""item"",""658"",""name"",""es"",null,null]",text,73,"""Orbe Oscuro""",1
+852706,translation,"[""item"",""658"",""name"",""es"",null,null]",text,76,"""Orbe Oscuro""",1
+852707,translation,"[""item"",""658"",""name"",""es-419"",null,null]",text,73,"""Orbe Oscuro""",1
+852708,translation,"[""item"",""658"",""name"",""es-419"",null,null]",text,76,"""Orbe Oscuro""",1
+852709,translation,"[""item"",""658"",""name"",""fr"",null,null]",text,73,"""Galet Noir""",1
+852710,translation,"[""item"",""658"",""name"",""fr"",null,null]",text,76,"""Galet Noir""",1
+852711,translation,"[""item"",""658"",""name"",""it"",null,null]",text,73,"""Scurolite""",1
+852712,translation,"[""item"",""658"",""name"",""it"",null,null]",text,76,"""Scurolite""",1
+852713,translation,"[""item"",""658"",""name"",""ja"",null,null]",text,73,"""ダークストーン""",1
+852714,translation,"[""item"",""658"",""name"",""ja"",null,null]",text,76,"""ダークストーン""",1
+852715,translation,"[""item"",""658"",""name"",""ko"",null,null]",text,73,"""다크스톤""",1
+852716,translation,"[""item"",""658"",""name"",""ko"",null,null]",text,76,"""다크스톤""",1
+852717,translation,"[""item"",""658"",""name"",""zh-Hans"",null,null]",text,73,"""黑暗石""",1
+852718,translation,"[""item"",""658"",""name"",""zh-Hans"",null,null]",text,76,"""黑暗石""",1
+852719,translation,"[""item"",""658"",""name"",""zh-Hant"",null,null]",text,73,"""黑闇石""",1
+852720,translation,"[""item"",""658"",""name"",""zh-Hant"",null,null]",text,76,"""黑闇石""",1
+852721,translation,"[""item"",""662"",""name"",""de"",null,null]",text,73,"""Viso-Caster""",1
+852722,translation,"[""item"",""662"",""name"",""de"",null,null]",text,76,"""Viso-Caster""",1
+852723,translation,"[""item"",""662"",""name"",""en"",null,null]",text,73,"""Xtransceiver""",1
+852724,translation,"[""item"",""662"",""name"",""en"",null,null]",text,76,"""Xtransceiver""",1
+852725,translation,"[""item"",""662"",""name"",""es"",null,null]",text,73,"""Videomisor""",1
+852726,translation,"[""item"",""662"",""name"",""es"",null,null]",text,76,"""Videomisor""",1
+852727,translation,"[""item"",""662"",""name"",""es-419"",null,null]",text,73,"""Videomisor""",1
+852728,translation,"[""item"",""662"",""name"",""es-419"",null,null]",text,76,"""Videomisor""",1
+852729,translation,"[""item"",""662"",""name"",""fr"",null,null]",text,73,"""Vokit""",1
+852730,translation,"[""item"",""662"",""name"",""fr"",null,null]",text,76,"""Vokit""",1
+852731,translation,"[""item"",""662"",""name"",""it"",null,null]",text,73,"""Interpoké""",1
+852732,translation,"[""item"",""662"",""name"",""it"",null,null]",text,76,"""Interpoké""",1
+852733,translation,"[""item"",""662"",""name"",""ja"",null,null]",text,73,"""ライブキャスター""",1
+852734,translation,"[""item"",""662"",""name"",""ja"",null,null]",text,76,"""ライブキャスター""",1
+852735,translation,"[""item"",""662"",""name"",""ko"",null,null]",text,73,"""라이브캐스터""",1
+852736,translation,"[""item"",""662"",""name"",""ko"",null,null]",text,76,"""라이브캐스터""",1
+852737,translation,"[""item"",""662"",""name"",""zh-Hans"",null,null]",text,73,"""即时通讯器""",1
+852738,translation,"[""item"",""662"",""name"",""zh-Hans"",null,null]",text,76,"""即时通讯器""",1
+852739,translation,"[""item"",""662"",""name"",""zh-Hant"",null,null]",text,73,"""即時通訊器""",1
+852740,translation,"[""item"",""662"",""name"",""zh-Hant"",null,null]",text,76,"""即時通訊器""",1
+852741,translation,"[""item"",""664"",""name"",""de"",null,null]",text,73,"""Briefpost 1""",1
+852742,translation,"[""item"",""664"",""name"",""de"",null,null]",text,76,"""Briefpost 1""",1
+852743,translation,"[""item"",""664"",""name"",""en"",null,null]",text,73,"""Gram 1""",1
+852744,translation,"[""item"",""664"",""name"",""en"",null,null]",text,76,"""Gram 1""",1
+852745,translation,"[""item"",""664"",""name"",""es"",null,null]",text,73,"""Envío 1""",1
+852746,translation,"[""item"",""664"",""name"",""es"",null,null]",text,76,"""Envío 1""",1
+852747,translation,"[""item"",""664"",""name"",""es-419"",null,null]",text,73,"""Envío 1""",1
+852748,translation,"[""item"",""664"",""name"",""es-419"",null,null]",text,76,"""Envío 1""",1
+852749,translation,"[""item"",""664"",""name"",""fr"",null,null]",text,73,"""Courrier 1""",1
+852750,translation,"[""item"",""664"",""name"",""fr"",null,null]",text,76,"""Courrier 1""",1
+852751,translation,"[""item"",""664"",""name"",""it"",null,null]",text,73,"""Missiva 1""",1
+852752,translation,"[""item"",""664"",""name"",""it"",null,null]",text,76,"""Missiva 1""",1
+852753,translation,"[""item"",""664"",""name"",""ja"",null,null]",text,73,"""はいたつぶつ１""",1
+852754,translation,"[""item"",""664"",""name"",""ja"",null,null]",text,76,"""はいたつぶつ１""",1
+852755,translation,"[""item"",""664"",""name"",""ko"",null,null]",text,73,"""배달물1""",1
+852756,translation,"[""item"",""664"",""name"",""ko"",null,null]",text,76,"""배달물1""",1
+852757,translation,"[""item"",""664"",""name"",""zh-Hans"",null,null]",text,73,"""配送物品１""",1
+852758,translation,"[""item"",""664"",""name"",""zh-Hans"",null,null]",text,76,"""配送物品１""",1
+852759,translation,"[""item"",""664"",""name"",""zh-Hant"",null,null]",text,73,"""配送物品１""",1
+852760,translation,"[""item"",""664"",""name"",""zh-Hant"",null,null]",text,76,"""配送物品１""",1
+852761,translation,"[""item"",""665"",""name"",""de"",null,null]",text,73,"""Briefpost 2""",1
+852762,translation,"[""item"",""665"",""name"",""de"",null,null]",text,76,"""Briefpost 2""",1
+852763,translation,"[""item"",""665"",""name"",""en"",null,null]",text,73,"""Gram 2""",1
+852764,translation,"[""item"",""665"",""name"",""en"",null,null]",text,76,"""Gram 2""",1
+852765,translation,"[""item"",""665"",""name"",""es"",null,null]",text,73,"""Envío 2""",1
+852766,translation,"[""item"",""665"",""name"",""es"",null,null]",text,76,"""Envío 2""",1
+852767,translation,"[""item"",""665"",""name"",""es-419"",null,null]",text,73,"""Envío 2""",1
+852768,translation,"[""item"",""665"",""name"",""es-419"",null,null]",text,76,"""Envío 2""",1
+852769,translation,"[""item"",""665"",""name"",""fr"",null,null]",text,73,"""Courrier 2""",1
+852770,translation,"[""item"",""665"",""name"",""fr"",null,null]",text,76,"""Courrier 2""",1
+852771,translation,"[""item"",""665"",""name"",""it"",null,null]",text,73,"""Missiva 2""",1
+852772,translation,"[""item"",""665"",""name"",""it"",null,null]",text,76,"""Missiva 2""",1
+852773,translation,"[""item"",""665"",""name"",""ja"",null,null]",text,73,"""はいたつぶつ２""",1
+852774,translation,"[""item"",""665"",""name"",""ja"",null,null]",text,76,"""はいたつぶつ２""",1
+852775,translation,"[""item"",""665"",""name"",""ko"",null,null]",text,73,"""배달물2""",1
+852776,translation,"[""item"",""665"",""name"",""ko"",null,null]",text,76,"""배달물2""",1
+852777,translation,"[""item"",""665"",""name"",""zh-Hans"",null,null]",text,73,"""配送物品２""",1
+852778,translation,"[""item"",""665"",""name"",""zh-Hans"",null,null]",text,76,"""配送物品２""",1
+852779,translation,"[""item"",""665"",""name"",""zh-Hant"",null,null]",text,73,"""配送物品２""",1
+852780,translation,"[""item"",""665"",""name"",""zh-Hant"",null,null]",text,76,"""配送物品２""",1
+852781,translation,"[""item"",""666"",""name"",""de"",null,null]",text,73,"""Briefpost 3""",1
+852782,translation,"[""item"",""666"",""name"",""de"",null,null]",text,76,"""Briefpost 3""",1
+852783,translation,"[""item"",""666"",""name"",""en"",null,null]",text,73,"""Gram 3""",1
+852784,translation,"[""item"",""666"",""name"",""en"",null,null]",text,76,"""Gram 3""",1
+852785,translation,"[""item"",""666"",""name"",""es"",null,null]",text,73,"""Envío 3""",1
+852786,translation,"[""item"",""666"",""name"",""es"",null,null]",text,76,"""Envío 3""",1
+852787,translation,"[""item"",""666"",""name"",""es-419"",null,null]",text,73,"""Envío 3""",1
+852788,translation,"[""item"",""666"",""name"",""es-419"",null,null]",text,76,"""Envío 3""",1
+852789,translation,"[""item"",""666"",""name"",""fr"",null,null]",text,73,"""Courrier 3""",1
+852790,translation,"[""item"",""666"",""name"",""fr"",null,null]",text,76,"""Courrier 3""",1
+852791,translation,"[""item"",""666"",""name"",""it"",null,null]",text,73,"""Missiva 3""",1
+852792,translation,"[""item"",""666"",""name"",""it"",null,null]",text,76,"""Missiva 3""",1
+852793,translation,"[""item"",""666"",""name"",""ja"",null,null]",text,73,"""はいたつぶつ３""",1
+852794,translation,"[""item"",""666"",""name"",""ja"",null,null]",text,76,"""はいたつぶつ３""",1
+852795,translation,"[""item"",""666"",""name"",""ko"",null,null]",text,73,"""배달물3""",1
+852796,translation,"[""item"",""666"",""name"",""ko"",null,null]",text,76,"""배달물3""",1
+852797,translation,"[""item"",""666"",""name"",""zh-Hans"",null,null]",text,73,"""配送物品３""",1
+852798,translation,"[""item"",""666"",""name"",""zh-Hans"",null,null]",text,76,"""配送物品３""",1
+852799,translation,"[""item"",""666"",""name"",""zh-Hant"",null,null]",text,73,"""配送物品３""",1
+852800,translation,"[""item"",""666"",""name"",""zh-Hant"",null,null]",text,76,"""配送物品３""",1
+852801,translation,"[""item"",""95"",""name"",""de"",null,null]",text,73,"""Wachsmulch""",1
+852802,translation,"[""item"",""95"",""name"",""de"",null,null]",text,76,"""Wachsmulch""",1
+852803,translation,"[""item"",""95"",""name"",""en"",null,null]",text,73,"""Growth Mulch""",1
+852804,translation,"[""item"",""95"",""name"",""en"",null,null]",text,76,"""Growth Mulch""",1
+852805,translation,"[""item"",""95"",""name"",""es"",null,null]",text,73,"""Abono Rápido""",1
+852806,translation,"[""item"",""95"",""name"",""es"",null,null]",text,76,"""Abono Rápido""",1
+852807,translation,"[""item"",""95"",""name"",""es-419"",null,null]",text,73,"""Abono Rápido""",1
+852808,translation,"[""item"",""95"",""name"",""es-419"",null,null]",text,76,"""Abono Rápido""",1
+852809,translation,"[""item"",""95"",""name"",""fr"",null,null]",text,73,"""Fertipousse""",1
+852810,translation,"[""item"",""95"",""name"",""fr"",null,null]",text,76,"""Fertipousse""",1
+852811,translation,"[""item"",""95"",""name"",""it"",null,null]",text,73,"""Fertilrapido""",1
+852812,translation,"[""item"",""95"",""name"",""it"",null,null]",text,76,"""Fertilrapido""",1
+852813,translation,"[""item"",""95"",""name"",""ja"",null,null]",text,73,"""すくすくこやし""",1
+852814,translation,"[""item"",""95"",""name"",""ja"",null,null]",text,76,"""すくすくこやし""",1
+852815,translation,"[""item"",""95"",""name"",""ko"",null,null]",text,73,"""무럭무럭비료""",1
+852816,translation,"[""item"",""95"",""name"",""ko"",null,null]",text,76,"""무럭무럭비료""",1
+852817,translation,"[""item"",""95"",""name"",""zh-Hans"",null,null]",text,73,"""速速肥""",1
+852818,translation,"[""item"",""95"",""name"",""zh-Hans"",null,null]",text,76,"""速速肥""",1
+852819,translation,"[""item"",""95"",""name"",""zh-Hant"",null,null]",text,73,"""速速肥""",1
+852820,translation,"[""item"",""95"",""name"",""zh-Hant"",null,null]",text,76,"""速速肥""",1
+852821,translation,"[""item"",""96"",""name"",""de"",null,null]",text,73,"""Feuchtmulch""",1
+852822,translation,"[""item"",""96"",""name"",""de"",null,null]",text,76,"""Feuchtmulch""",1
+852823,translation,"[""item"",""96"",""name"",""en"",null,null]",text,73,"""Damp Mulch""",1
+852824,translation,"[""item"",""96"",""name"",""en"",null,null]",text,76,"""Damp Mulch""",1
+852825,translation,"[""item"",""96"",""name"",""es"",null,null]",text,73,"""Abono Lento""",1
+852826,translation,"[""item"",""96"",""name"",""es"",null,null]",text,76,"""Abono Lento""",1
+852827,translation,"[""item"",""96"",""name"",""es-419"",null,null]",text,73,"""Abono Lento""",1
+852828,translation,"[""item"",""96"",""name"",""es-419"",null,null]",text,76,"""Abono Lento""",1
+852829,translation,"[""item"",""96"",""name"",""fr"",null,null]",text,73,"""Fertihumide""",1
+852830,translation,"[""item"",""96"",""name"",""fr"",null,null]",text,76,"""Fertihumide""",1
+852831,translation,"[""item"",""96"",""name"",""it"",null,null]",text,73,"""Fertilidro""",1
+852832,translation,"[""item"",""96"",""name"",""it"",null,null]",text,76,"""Fertilidro""",1
+852833,translation,"[""item"",""96"",""name"",""ja"",null,null]",text,73,"""じめじめこやし""",1
+852834,translation,"[""item"",""96"",""name"",""ja"",null,null]",text,76,"""じめじめこやし""",1
+852835,translation,"[""item"",""96"",""name"",""ko"",null,null]",text,73,"""축축이비료""",1
+852836,translation,"[""item"",""96"",""name"",""ko"",null,null]",text,76,"""축축이비료""",1
+852837,translation,"[""item"",""96"",""name"",""zh-Hans"",null,null]",text,73,"""湿湿肥""",1
+852838,translation,"[""item"",""96"",""name"",""zh-Hans"",null,null]",text,76,"""湿湿肥""",1
+852839,translation,"[""item"",""96"",""name"",""zh-Hant"",null,null]",text,73,"""濕濕肥""",1
+852840,translation,"[""item"",""96"",""name"",""zh-Hant"",null,null]",text,76,"""濕濕肥""",1
+852841,translation,"[""item"",""97"",""name"",""de"",null,null]",text,73,"""Stabilmulch""",1
+852842,translation,"[""item"",""97"",""name"",""de"",null,null]",text,76,"""Stabilmulch""",1
+852843,translation,"[""item"",""97"",""name"",""en"",null,null]",text,73,"""Stable Mulch""",1
+852844,translation,"[""item"",""97"",""name"",""en"",null,null]",text,76,"""Stable Mulch""",1
+852845,translation,"[""item"",""97"",""name"",""es"",null,null]",text,73,"""Abono Fijador""",1
+852846,translation,"[""item"",""97"",""name"",""es"",null,null]",text,76,"""Abono Fijador""",1
+852847,translation,"[""item"",""97"",""name"",""es-419"",null,null]",text,73,"""Abono Fijador""",1
+852848,translation,"[""item"",""97"",""name"",""es-419"",null,null]",text,76,"""Abono Fijador""",1
+852849,translation,"[""item"",""97"",""name"",""fr"",null,null]",text,73,"""Fertistable""",1
+852850,translation,"[""item"",""97"",""name"",""fr"",null,null]",text,76,"""Fertistable""",1
+852851,translation,"[""item"",""97"",""name"",""it"",null,null]",text,73,"""Fertilsaldo""",1
+852852,translation,"[""item"",""97"",""name"",""it"",null,null]",text,76,"""Fertilsaldo""",1
+852853,translation,"[""item"",""97"",""name"",""ja"",null,null]",text,73,"""ながながこやし""",1
+852854,translation,"[""item"",""97"",""name"",""ja"",null,null]",text,76,"""ながながこやし""",1
+852855,translation,"[""item"",""97"",""name"",""ko"",null,null]",text,73,"""오래오래비료""",1
+852856,translation,"[""item"",""97"",""name"",""ko"",null,null]",text,76,"""오래오래비료""",1
+852857,translation,"[""item"",""97"",""name"",""zh-Hans"",null,null]",text,73,"""久久肥""",1
+852858,translation,"[""item"",""97"",""name"",""zh-Hans"",null,null]",text,76,"""久久肥""",1
+852859,translation,"[""item"",""97"",""name"",""zh-Hant"",null,null]",text,73,"""久久肥""",1
+852860,translation,"[""item"",""97"",""name"",""zh-Hant"",null,null]",text,76,"""久久肥""",1
+852861,translation,"[""item"",""98"",""name"",""de"",null,null]",text,73,"""Neumulch""",1
+852862,translation,"[""item"",""98"",""name"",""de"",null,null]",text,76,"""Neumulch""",1
+852863,translation,"[""item"",""98"",""name"",""en"",null,null]",text,73,"""Gooey Mulch""",1
+852864,translation,"[""item"",""98"",""name"",""en"",null,null]",text,76,"""Gooey Mulch""",1
+852865,translation,"[""item"",""98"",""name"",""es"",null,null]",text,73,"""Abono Brote""",1
+852866,translation,"[""item"",""98"",""name"",""es"",null,null]",text,76,"""Abono Brote""",1
+852867,translation,"[""item"",""98"",""name"",""es-419"",null,null]",text,73,"""Abono Germinador""",1
+852868,translation,"[""item"",""98"",""name"",""es-419"",null,null]",text,76,"""Abono Brote""",0
+852869,translation,"[""item"",""98"",""name"",""fr"",null,null]",text,73,"""Fertiglu""",1
+852870,translation,"[""item"",""98"",""name"",""fr"",null,null]",text,76,"""Fertiglu""",1
+852871,translation,"[""item"",""98"",""name"",""it"",null,null]",text,73,"""Fertilcolla""",1
+852872,translation,"[""item"",""98"",""name"",""it"",null,null]",text,76,"""Fertilcolla""",1
+852873,translation,"[""item"",""98"",""name"",""ja"",null,null]",text,73,"""ねばねばこやし""",1
+852874,translation,"[""item"",""98"",""name"",""ja"",null,null]",text,76,"""ねばねばこやし""",1
+852875,translation,"[""item"",""98"",""name"",""ko"",null,null]",text,73,"""끈적끈적비료""",1
+852876,translation,"[""item"",""98"",""name"",""ko"",null,null]",text,76,"""끈적끈적비료""",1
+852877,translation,"[""item"",""98"",""name"",""zh-Hans"",null,null]",text,73,"""粘粘肥""",1
+852878,translation,"[""item"",""98"",""name"",""zh-Hans"",null,null]",text,76,"""粘粘肥""",1
+852879,translation,"[""item"",""98"",""name"",""zh-Hant"",null,null]",text,73,"""黏黏肥""",1
+852880,translation,"[""item"",""98"",""name"",""zh-Hant"",null,null]",text,76,"""黏黏肥""",1
