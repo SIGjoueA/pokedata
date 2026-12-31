@@ -11576,6 +11576,16 @@ item,434,name,ja,,,コンテストパス,1
 item,434,name,ko,,,콘테스트패스,1
 item,434,name,zh-Hans,,,华丽大赛参加证,1
 item,434,name,zh-Hant,,,華麗大賽參加證,1
+item,435,name,de,,,Magmastein,1
+item,435,name,en,,,Magma Stone,1
+item,435,name,es,,,Piedra Magma,1
+item,435,name,es-419,,,Piedra Magma,1
+item,435,name,fr,,,Pierre Magma,1
+item,435,name,it,,,Magmapietra,1
+item,435,name,ja,,,かざんのおきいし,1
+item,435,name,ko,,,화산의돌,1
+item,435,name,zh-Hans,,,火山镇石,1
+item,435,name,zh-Hant,,,火山鎮石,1
 item,436,name,de,,,Paket,1
 item,436,name,en,,,Parcel,1
 item,436,name,es,,,Paquete,1
@@ -12826,6 +12836,16 @@ item,669,name,ja,,,ノーマルジュエル,1
 item,669,name,ko,,,노말주얼,1
 item,669,name,zh-Hans,,,一般宝石,1
 item,669,name,zh-Hant,,,一般寶石,1
+item,670,name,de,,,Medaillenbox,1
+item,670,name,en,,,Medal Box,1
+item,670,name,es,,,Caja de Insignias,1
+item,670,name,es-419,,,Caja de Insignias,1
+item,670,name,fr,,,Boîte Médailles,1
+item,670,name,it,,,Box premi,1
+item,670,name,ja,,,メダルボックス,1
+item,670,name,ko,,,메달박스,1
+item,670,name,zh-Hans,,,奖牌盒,1
+item,670,name,zh-Hant,,,獎牌盒,1
 item,671,name,de,,,DNS-Keil,1
 item,671,name,en,,,DNA Splicers,1
 item,671,name,es,,,Punta ADN,1
@@ -12836,6 +12856,16 @@ item,671,name,ja,,,いでんしのくさび,1
 item,671,name,ko,,,유전자쐐기,1
 item,671,name,zh-Hans,,,基因之楔,1
 item,671,name,zh-Hant,,,基因之楔,1
+item,673,name,de,,,Genehmigung,1
+item,673,name,en,,,Permit,1
+item,673,name,es,,,Pase,1
+item,673,name,es-419,,,Pase,1
+item,673,name,fr,,,Permis,1
+item,673,name,it,,,Permesso,1
+item,673,name,ja,,,きょかしょう,1
+item,673,name,ko,,,허가증,1
+item,673,name,zh-Hans,,,许可证,1
+item,673,name,zh-Hant,,,許可證,1
 item,674,name,de,,,Ovalpin,1
 item,674,name,en,,,Oval Charm,1
 item,674,name,es,,,Amuleto Oval,1
@@ -12856,6 +12886,46 @@ item,675,name,ja,,,ひかるおまもり,1
 item,675,name,ko,,,빛나는부적,1
 item,675,name,zh-Hans,,,闪耀护符,1
 item,675,name,zh-Hant,,,閃耀護符,1
+item,676,name,de,,,Plasmakarte,1
+item,676,name,en,,,Plasma Card,1
+item,676,name,es,,,Tarjeta Plasma,1
+item,676,name,es-419,,,Tarjeta Plasma,1
+item,676,name,fr,,,Carte Plasma,1
+item,676,name,it,,,Carta Plasma,1
+item,676,name,ja,,,プラズマカード,1
+item,676,name,ko,,,플라스마카드,1
+item,676,name,zh-Hans,,,等离子卡,1
+item,676,name,zh-Hant,,,等離子卡,1
+item,677,name,de,,,Schnäuztuch,1
+item,677,name,en,,,Grubby Hanky,1
+item,677,name,es,,,Pañuelo Sucio,1
+item,677,name,es-419,,,Pañuelo Sucio,1
+item,677,name,fr,,,Mouchoir Sale,1
+item,677,name,it,,,Pezza sporca,1
+item,677,name,ja,,,よごれたハンカチ,1
+item,677,name,ko,,,더러운손수건,1
+item,677,name,zh-Hans,,,脏手帕,1
+item,677,name,zh-Hant,,,髒手帕,1
+item,678,name,de,,,Achromat,1
+item,678,name,en,,,Colress Machine,1
+item,678,name,es,,,Acromáquina,1
+item,678,name,es-419,,,Máquina de Colress,1
+item,678,name,fr,,,Nikodule,1
+item,678,name,it,,,Acrocongegno,1
+item,678,name,ja,,,アクロママシーン,1
+item,678,name,ko,,,아크로마머신,1
+item,678,name,zh-Hans,,,阿克罗玛机器,1
+item,678,name,zh-Hant,,,阿克羅瑪機器,1
+item,679,name,de,,,Fundsache,1
+item,679,name,en,,,Dropped Item,1
+item,679,name,es,,,Objeto Perdido,1
+item,679,name,es-419,,,Objeto Perdido,1
+item,679,name,fr,,,Objet Trouvé,1
+item,679,name,it,,,Oggetto perso,1
+item,679,name,ja,,,わすれもの,1
+item,679,name,ko,,,잊은물건,1
+item,679,name,zh-Hans,,,遗忘物,1
+item,679,name,zh-Hant,,,遺忘物,1
 item,681,name,de,,,Wahrspiegel,1
 item,681,name,en,,,Reveal Glass,1
 item,681,name,es,,,Espejo Veraz,1

@@ -4006,3 +4006,17 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 851837,item,[97],*,75,"""stablemulch""",1
 851838,item,[98],*,73,"""gooeymulch""",1
 851839,item,[98],*,75,"""gooeymulch""",1
+852881,item,[435],*,73,"""magmastone""",1
+852882,item,[435],*,75,"""magmastone""",1
+852883,item,[670],*,73,"""medalbox""",1
+852884,item,[670],*,75,"""medalbox""",1
+852885,item,[673],*,73,"""permit""",1
+852886,item,[673],*,75,"""permit""",1
+852887,item,[676],*,73,"""plasmacard""",1
+852888,item,[676],*,75,"""plasmacard""",1
+852889,item,[677],*,73,"""grubbyhanky""",1
+852890,item,[677],*,75,"""grubbyhanky""",1
+852891,item,[678],*,73,"""colressmachine""",1
+852892,item,[678],*,75,"""colressmachine""",1
+852893,item,[679],*,73,"""droppeditem""",1
+852894,item,[679],*,75,"""droppeditem""",1

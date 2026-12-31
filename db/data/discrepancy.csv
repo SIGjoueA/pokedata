@@ -8226,3 +8226,8 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10285,translation,"[""item"",""620"",""name"",""es"",null,null]",text,"""Cráneo de Dragón""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cráneo Dragón""}]",,94,94
 10286,translation,"[""item"",""620"",""name"",""es-419"",null,null]",text,"""Cráneo de Dragón""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cráneo Dragón""}]",,94,94
 10287,translation,"[""item"",""98"",""name"",""es-419"",null,null]",text,"""Abono Germinador""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Abono Brote""}]",,94,94
+10288,translation,"[""item"",""670"",""name"",""es"",null,null]",text,"""Caja de Insignias""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caja Insignias""}]",,95,95
+10289,translation,"[""item"",""670"",""name"",""es-419"",null,null]",text,"""Caja de Insignias""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caja Insignias""}]",,95,95
+10290,translation,"[""item"",""670"",""name"",""it"",null,null]",text,"""Box premi""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Box Premi""}]",,95,95
+10291,translation,"[""item"",""677"",""name"",""it"",null,null]",text,"""Pezza sporca""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pezza Sporca""}]",,95,95
+10292,translation,"[""item"",""678"",""name"",""es-419"",null,null]",text,"""Máquina de Colress""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Acromáquina""}]",,95,95

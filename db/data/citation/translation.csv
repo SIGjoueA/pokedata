@@ -166292,3 +166292,143 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 852878,translation,"[""item"",""98"",""name"",""zh-Hans"",null,null]",text,76,"""粘粘肥""",1
 852879,translation,"[""item"",""98"",""name"",""zh-Hant"",null,null]",text,73,"""黏黏肥""",1
 852880,translation,"[""item"",""98"",""name"",""zh-Hant"",null,null]",text,76,"""黏黏肥""",1
+853402,translation,"[""item"",""435"",""name"",""de"",null,null]",text,73,"""Magmastein""",1
+853403,translation,"[""item"",""435"",""name"",""de"",null,null]",text,76,"""Magmastein""",1
+853404,translation,"[""item"",""435"",""name"",""en"",null,null]",text,73,"""Magma Stone""",1
+853405,translation,"[""item"",""435"",""name"",""en"",null,null]",text,76,"""Magma Stone""",1
+853406,translation,"[""item"",""435"",""name"",""es"",null,null]",text,73,"""Piedra Magma""",1
+853407,translation,"[""item"",""435"",""name"",""es"",null,null]",text,76,"""Piedra Magma""",1
+853408,translation,"[""item"",""435"",""name"",""es-419"",null,null]",text,73,"""Piedra Magma""",1
+853409,translation,"[""item"",""435"",""name"",""es-419"",null,null]",text,76,"""Piedra Magma""",1
+853410,translation,"[""item"",""435"",""name"",""fr"",null,null]",text,73,"""Pierre Magma""",1
+853411,translation,"[""item"",""435"",""name"",""fr"",null,null]",text,76,"""Pierre Magma""",1
+853412,translation,"[""item"",""435"",""name"",""it"",null,null]",text,73,"""Magmapietra""",1
+853413,translation,"[""item"",""435"",""name"",""it"",null,null]",text,76,"""Magmapietra""",1
+853414,translation,"[""item"",""435"",""name"",""ja"",null,null]",text,73,"""かざんのおきいし""",1
+853415,translation,"[""item"",""435"",""name"",""ja"",null,null]",text,76,"""かざんのおきいし""",1
+853416,translation,"[""item"",""435"",""name"",""ko"",null,null]",text,73,"""화산의돌""",1
+853417,translation,"[""item"",""435"",""name"",""ko"",null,null]",text,76,"""화산의돌""",1
+853418,translation,"[""item"",""435"",""name"",""zh-Hans"",null,null]",text,73,"""火山镇石""",1
+853419,translation,"[""item"",""435"",""name"",""zh-Hans"",null,null]",text,76,"""火山镇石""",1
+853420,translation,"[""item"",""435"",""name"",""zh-Hant"",null,null]",text,73,"""火山鎮石""",1
+853421,translation,"[""item"",""435"",""name"",""zh-Hant"",null,null]",text,76,"""火山鎮石""",1
+853422,translation,"[""item"",""670"",""name"",""de"",null,null]",text,73,"""Medaillenbox""",1
+853423,translation,"[""item"",""670"",""name"",""de"",null,null]",text,76,"""Medaillenbox""",1
+853424,translation,"[""item"",""670"",""name"",""en"",null,null]",text,73,"""Medal Box""",1
+853425,translation,"[""item"",""670"",""name"",""en"",null,null]",text,76,"""Medal Box""",1
+853426,translation,"[""item"",""670"",""name"",""es"",null,null]",text,73,"""Caja de Insignias""",1
+853427,translation,"[""item"",""670"",""name"",""es"",null,null]",text,76,"""Caja Insignias""",0
+853428,translation,"[""item"",""670"",""name"",""es-419"",null,null]",text,73,"""Caja de Insignias""",1
+853429,translation,"[""item"",""670"",""name"",""es-419"",null,null]",text,76,"""Caja Insignias""",0
+853430,translation,"[""item"",""670"",""name"",""fr"",null,null]",text,73,"""Boîte Médailles""",1
+853431,translation,"[""item"",""670"",""name"",""fr"",null,null]",text,76,"""Boîte Médailles""",1
+853432,translation,"[""item"",""670"",""name"",""it"",null,null]",text,73,"""Box premi""",1
+853433,translation,"[""item"",""670"",""name"",""it"",null,null]",text,76,"""Box Premi""",0
+853434,translation,"[""item"",""670"",""name"",""ja"",null,null]",text,73,"""メダルボックス""",1
+853435,translation,"[""item"",""670"",""name"",""ja"",null,null]",text,76,"""メダルボックス""",1
+853436,translation,"[""item"",""670"",""name"",""ko"",null,null]",text,73,"""메달박스""",1
+853437,translation,"[""item"",""670"",""name"",""ko"",null,null]",text,76,"""메달박스""",1
+853438,translation,"[""item"",""670"",""name"",""zh-Hans"",null,null]",text,73,"""奖牌盒""",1
+853439,translation,"[""item"",""670"",""name"",""zh-Hans"",null,null]",text,76,"""奖牌盒""",1
+853440,translation,"[""item"",""670"",""name"",""zh-Hant"",null,null]",text,73,"""獎牌盒""",1
+853441,translation,"[""item"",""670"",""name"",""zh-Hant"",null,null]",text,76,"""獎牌盒""",1
+853442,translation,"[""item"",""673"",""name"",""de"",null,null]",text,73,"""Genehmigung""",1
+853443,translation,"[""item"",""673"",""name"",""de"",null,null]",text,76,"""Genehmigung""",1
+853444,translation,"[""item"",""673"",""name"",""en"",null,null]",text,73,"""Permit""",1
+853445,translation,"[""item"",""673"",""name"",""en"",null,null]",text,76,"""Permit""",1
+853446,translation,"[""item"",""673"",""name"",""es"",null,null]",text,73,"""Pase""",1
+853447,translation,"[""item"",""673"",""name"",""es"",null,null]",text,76,"""Pase""",1
+853448,translation,"[""item"",""673"",""name"",""es-419"",null,null]",text,73,"""Pase""",1
+853449,translation,"[""item"",""673"",""name"",""es-419"",null,null]",text,76,"""Pase""",1
+853450,translation,"[""item"",""673"",""name"",""fr"",null,null]",text,73,"""Permis""",1
+853451,translation,"[""item"",""673"",""name"",""fr"",null,null]",text,76,"""Permis""",1
+853452,translation,"[""item"",""673"",""name"",""it"",null,null]",text,73,"""Permesso""",1
+853453,translation,"[""item"",""673"",""name"",""it"",null,null]",text,76,"""Permesso""",1
+853454,translation,"[""item"",""673"",""name"",""ja"",null,null]",text,73,"""きょかしょう""",1
+853455,translation,"[""item"",""673"",""name"",""ja"",null,null]",text,76,"""きょかしょう""",1
+853456,translation,"[""item"",""673"",""name"",""ko"",null,null]",text,73,"""허가증""",1
+853457,translation,"[""item"",""673"",""name"",""ko"",null,null]",text,76,"""허가증""",1
+853458,translation,"[""item"",""673"",""name"",""zh-Hans"",null,null]",text,73,"""许可证""",1
+853459,translation,"[""item"",""673"",""name"",""zh-Hans"",null,null]",text,76,"""许可证""",1
+853460,translation,"[""item"",""673"",""name"",""zh-Hant"",null,null]",text,73,"""許可證""",1
+853461,translation,"[""item"",""673"",""name"",""zh-Hant"",null,null]",text,76,"""許可證""",1
+853462,translation,"[""item"",""676"",""name"",""de"",null,null]",text,73,"""Plasmakarte""",1
+853463,translation,"[""item"",""676"",""name"",""de"",null,null]",text,76,"""Plasmakarte""",1
+853464,translation,"[""item"",""676"",""name"",""en"",null,null]",text,73,"""Plasma Card""",1
+853465,translation,"[""item"",""676"",""name"",""en"",null,null]",text,76,"""Plasma Card""",1
+853466,translation,"[""item"",""676"",""name"",""es"",null,null]",text,73,"""Tarjeta Plasma""",1
+853467,translation,"[""item"",""676"",""name"",""es"",null,null]",text,76,"""Tarjeta Plasma""",1
+853468,translation,"[""item"",""676"",""name"",""es-419"",null,null]",text,73,"""Tarjeta Plasma""",1
+853469,translation,"[""item"",""676"",""name"",""es-419"",null,null]",text,76,"""Tarjeta Plasma""",1
+853470,translation,"[""item"",""676"",""name"",""fr"",null,null]",text,73,"""Carte Plasma""",1
+853471,translation,"[""item"",""676"",""name"",""fr"",null,null]",text,76,"""Carte Plasma""",1
+853472,translation,"[""item"",""676"",""name"",""it"",null,null]",text,73,"""Carta Plasma""",1
+853473,translation,"[""item"",""676"",""name"",""it"",null,null]",text,76,"""Carta Plasma""",1
+853474,translation,"[""item"",""676"",""name"",""ja"",null,null]",text,73,"""プラズマカード""",1
+853475,translation,"[""item"",""676"",""name"",""ja"",null,null]",text,76,"""プラズマカード""",1
+853476,translation,"[""item"",""676"",""name"",""ko"",null,null]",text,73,"""플라스마카드""",1
+853477,translation,"[""item"",""676"",""name"",""ko"",null,null]",text,76,"""플라스마카드""",1
+853478,translation,"[""item"",""676"",""name"",""zh-Hans"",null,null]",text,73,"""等离子卡""",1
+853479,translation,"[""item"",""676"",""name"",""zh-Hans"",null,null]",text,76,"""等离子卡""",1
+853480,translation,"[""item"",""676"",""name"",""zh-Hant"",null,null]",text,73,"""等離子卡""",1
+853481,translation,"[""item"",""676"",""name"",""zh-Hant"",null,null]",text,76,"""等離子卡""",1
+853482,translation,"[""item"",""677"",""name"",""de"",null,null]",text,73,"""Schnäuztuch""",1
+853483,translation,"[""item"",""677"",""name"",""de"",null,null]",text,76,"""Schnäuztuch""",1
+853484,translation,"[""item"",""677"",""name"",""en"",null,null]",text,73,"""Grubby Hanky""",1
+853485,translation,"[""item"",""677"",""name"",""en"",null,null]",text,76,"""Grubby Hanky""",1
+853486,translation,"[""item"",""677"",""name"",""es"",null,null]",text,73,"""Pañuelo Sucio""",1
+853487,translation,"[""item"",""677"",""name"",""es"",null,null]",text,76,"""Pañuelo Sucio""",1
+853488,translation,"[""item"",""677"",""name"",""es-419"",null,null]",text,73,"""Pañuelo Sucio""",1
+853489,translation,"[""item"",""677"",""name"",""es-419"",null,null]",text,76,"""Pañuelo Sucio""",1
+853490,translation,"[""item"",""677"",""name"",""fr"",null,null]",text,73,"""Mouchoir Sale""",1
+853491,translation,"[""item"",""677"",""name"",""fr"",null,null]",text,76,"""Mouchoir Sale""",1
+853492,translation,"[""item"",""677"",""name"",""it"",null,null]",text,73,"""Pezza sporca""",1
+853493,translation,"[""item"",""677"",""name"",""it"",null,null]",text,76,"""Pezza Sporca""",0
+853494,translation,"[""item"",""677"",""name"",""ja"",null,null]",text,73,"""よごれたハンカチ""",1
+853495,translation,"[""item"",""677"",""name"",""ja"",null,null]",text,76,"""よごれたハンカチ""",1
+853496,translation,"[""item"",""677"",""name"",""ko"",null,null]",text,73,"""더러운손수건""",1
+853497,translation,"[""item"",""677"",""name"",""ko"",null,null]",text,76,"""더러운손수건""",1
+853498,translation,"[""item"",""677"",""name"",""zh-Hans"",null,null]",text,73,"""脏手帕""",1
+853499,translation,"[""item"",""677"",""name"",""zh-Hans"",null,null]",text,76,"""脏手帕""",1
+853500,translation,"[""item"",""677"",""name"",""zh-Hant"",null,null]",text,73,"""髒手帕""",1
+853501,translation,"[""item"",""677"",""name"",""zh-Hant"",null,null]",text,76,"""髒手帕""",1
+853502,translation,"[""item"",""678"",""name"",""de"",null,null]",text,73,"""Achromat""",1
+853503,translation,"[""item"",""678"",""name"",""de"",null,null]",text,76,"""Achromat""",1
+853504,translation,"[""item"",""678"",""name"",""en"",null,null]",text,73,"""Colress Machine""",1
+853505,translation,"[""item"",""678"",""name"",""en"",null,null]",text,76,"""Colress Machine""",1
+853506,translation,"[""item"",""678"",""name"",""es"",null,null]",text,73,"""Acromáquina""",1
+853507,translation,"[""item"",""678"",""name"",""es"",null,null]",text,76,"""Acromáquina""",1
+853508,translation,"[""item"",""678"",""name"",""es-419"",null,null]",text,73,"""Máquina de Colress""",1
+853509,translation,"[""item"",""678"",""name"",""es-419"",null,null]",text,76,"""Acromáquina""",0
+853510,translation,"[""item"",""678"",""name"",""fr"",null,null]",text,73,"""Nikodule""",1
+853511,translation,"[""item"",""678"",""name"",""fr"",null,null]",text,76,"""Nikodule""",1
+853512,translation,"[""item"",""678"",""name"",""it"",null,null]",text,73,"""Acrocongegno""",1
+853513,translation,"[""item"",""678"",""name"",""it"",null,null]",text,76,"""Acrocongegno""",1
+853514,translation,"[""item"",""678"",""name"",""ja"",null,null]",text,73,"""アクロママシーン""",1
+853515,translation,"[""item"",""678"",""name"",""ja"",null,null]",text,76,"""アクロママシーン""",1
+853516,translation,"[""item"",""678"",""name"",""ko"",null,null]",text,73,"""아크로마머신""",1
+853517,translation,"[""item"",""678"",""name"",""ko"",null,null]",text,76,"""아크로마머신""",1
+853518,translation,"[""item"",""678"",""name"",""zh-Hans"",null,null]",text,73,"""阿克罗玛机器""",1
+853519,translation,"[""item"",""678"",""name"",""zh-Hans"",null,null]",text,76,"""阿克罗玛机器""",1
+853520,translation,"[""item"",""678"",""name"",""zh-Hant"",null,null]",text,73,"""阿克羅瑪機器""",1
+853521,translation,"[""item"",""678"",""name"",""zh-Hant"",null,null]",text,76,"""阿克羅瑪機器""",1
+853522,translation,"[""item"",""679"",""name"",""de"",null,null]",text,73,"""Fundsache""",1
+853523,translation,"[""item"",""679"",""name"",""de"",null,null]",text,76,"""Fundsache""",1
+853524,translation,"[""item"",""679"",""name"",""en"",null,null]",text,73,"""Dropped Item""",1
+853525,translation,"[""item"",""679"",""name"",""en"",null,null]",text,76,"""Dropped Item""",1
+853526,translation,"[""item"",""679"",""name"",""es"",null,null]",text,73,"""Objeto Perdido""",1
+853527,translation,"[""item"",""679"",""name"",""es"",null,null]",text,76,"""Objeto Perdido""",1
+853528,translation,"[""item"",""679"",""name"",""es-419"",null,null]",text,73,"""Objeto Perdido""",1
+853529,translation,"[""item"",""679"",""name"",""es-419"",null,null]",text,76,"""Objeto Perdido""",1
+853530,translation,"[""item"",""679"",""name"",""fr"",null,null]",text,73,"""Objet Trouvé""",1
+853531,translation,"[""item"",""679"",""name"",""fr"",null,null]",text,76,"""Objet Trouvé""",1
+853532,translation,"[""item"",""679"",""name"",""it"",null,null]",text,73,"""Oggetto perso""",1
+853533,translation,"[""item"",""679"",""name"",""it"",null,null]",text,76,"""Oggetto perso""",1
+853534,translation,"[""item"",""679"",""name"",""ja"",null,null]",text,73,"""わすれもの""",1
+853535,translation,"[""item"",""679"",""name"",""ja"",null,null]",text,76,"""わすれもの""",1
+853536,translation,"[""item"",""679"",""name"",""ko"",null,null]",text,73,"""잊은물건""",1
+853537,translation,"[""item"",""679"",""name"",""ko"",null,null]",text,76,"""잊은물건""",1
+853538,translation,"[""item"",""679"",""name"",""zh-Hans"",null,null]",text,73,"""遗忘物""",1
+853539,translation,"[""item"",""679"",""name"",""zh-Hans"",null,null]",text,76,"""遗忘物""",1
+853540,translation,"[""item"",""679"",""name"",""zh-Hant"",null,null]",text,73,"""遺忘物""",1
+853541,translation,"[""item"",""679"",""name"",""zh-Hant"",null,null]",text,76,"""遺忘物""",1
