@@ -11246,6 +11246,16 @@ item,396,name,ja,,,わざマシン９２,1
 item,396,name,ko,,,기술머신92,1
 item,396,name,zh-Hans,,,招式学习器９２,1
 item,396,name,zh-Hant,,,招式學習器９２,1
+item,417,name,de,,,G-Schlüssel,1
+item,417,name,en,,,Galactic Key,1
+item,417,name,es,,,Llave Galaxia,1
+item,417,name,es-419,,,Llave Galaxia,1
+item,417,name,fr,,,Clé Galaxie,1
+item,417,name,it,,,Chiave Galassia,1
+item,417,name,ja,,,ギンガだんのカギ,1
+item,417,name,ko,,,갤럭시단의열쇠,1
+item,417,name,zh-Hans,,,银河队钥匙,1
+item,417,name,zh-Hant,,,銀河隊鑰匙,1
 item,442,name,de,,,Platinum-Orb,1
 item,442,name,en,,,Griseous Orb,1
 item,442,name,es,,,Griseosfera,1
@@ -13606,6 +13616,166 @@ item,918,name,ja,,,フェアリーメモリ,1
 item,918,name,ko,,,페어리메모리,1
 item,918,name,zh-Hans,,,妖精存储碟,1
 item,918,name,zh-Hant,,,妖精記憶碟,1
+item,967,name,de,,,Solgalium Z,1
+item,967,name,en,,,Solganium Z,1
+item,967,name,es,,,Solgaleostal Z,1
+item,967,name,es-419,,,Solgaleostal Z,1
+item,967,name,fr,,,Solgazélite,1
+item,967,name,it,,,Solgaleium Z,1
+item,967,name,ja,,,ソルガレオＺ,1
+item,967,name,ko,,,솔가레오Z,1
+item,967,name,zh-Hans,,,索尔迦雷欧Ｚ,1
+item,967,name,zh-Hant,,,索爾迦雷歐Ｚ,1
+item,968,name,de,,,Lunalium Z,1
+item,968,name,en,,,Lunalium Z,1
+item,968,name,es,,,Lunalastal Z,1
+item,968,name,es-419,,,Lunalastal Z,1
+item,968,name,fr,,,Lunazélite,1
+item,968,name,it,,,Lunalium Z,1
+item,968,name,ja,,,ルナアーラＺ,1
+item,968,name,ko,,,루나아라Z,1
+item,968,name,zh-Hans,,,露奈雅拉Ｚ,1
+item,968,name,zh-Hant,,,露奈雅拉Ｚ,1
+item,969,name,de,,,Ultranecronium Z,1
+item,969,name,en,,,Ultranecrozium Z,1
+item,969,name,es,,,Ultranecrostal Z,1
+item,969,name,es-419,,,Ultranecrostal Z,1
+item,969,name,fr,,,Ultranécrozélite,1
+item,969,name,it,,,Ultranecrozium Z,1
+item,969,name,ja,,,ウルトラネクロＺ,1
+item,969,name,ko,,,울트라네크로Z,1
+item,969,name,zh-Hans,,,究极奈克洛Ｚ,1
+item,969,name,zh-Hant,,,究極奈克洛Ｚ,1
+item,970,name,de,,,Mimigmium Z,1
+item,970,name,en,,,Mimikium Z,1
+item,970,name,es,,,Mimikyustal Z,1
+item,970,name,es-419,,,Mimikyustal Z,1
+item,970,name,fr,,,Mimiquizélite,1
+item,970,name,it,,,Mimikyum Z,1
+item,970,name,ja,,,ミミッキュＺ,1
+item,970,name,ko,,,따라큐Z,1
+item,970,name,zh-Hans,,,谜拟丘Ｚ,1
+item,970,name,zh-Hant,,,謎擬ＱＺ,1
+item,971,name,de,,,Wolwerockium Z,1
+item,971,name,en,,,Lycanium Z,1
+item,971,name,es,,,Lycanrostal Z,1
+item,971,name,es-419,,,Lycanrostal Z,1
+item,971,name,fr,,,Lougarozélite,1
+item,971,name,it,,,Lycanrochium Z,1
+item,971,name,ja,,,ルガルガンＺ,1
+item,971,name,ko,,,루가루암Z,1
+item,971,name,zh-Hans,,,鬃岩狼人Ｚ,1
+item,971,name,zh-Hant,,,鬃岩狼人Ｚ,1
+item,972,name,de,,,Grandirasium Z,1
+item,972,name,en,,,Kommonium Z,1
+item,972,name,es,,,Kommostal Z,1
+item,972,name,es-419,,,Kommostal Z,1
+item,972,name,fr,,,Ékaïzélite,1
+item,972,name,it,,,Kommonium Z,1
+item,972,name,ja,,,ジャラランガＺ,1
+item,972,name,ko,,,짜랑고우거Z,1
+item,972,name,zh-Hans,,,杖尾鳞甲龙Ｚ,1
+item,972,name,zh-Hant,,,杖尾鱗甲龍Ｚ,1
+item,979,name,de,,,Z-Kraftring,1
+item,979,name,en,,,Z-Power Ring,1
+item,979,name,es,,,Superpulsera Z,1
+item,979,name,es-419,,,Superpulsera Z,1
+item,979,name,fr,,,Super Bracelet Z,1
+item,979,name,it,,,Supercerchio Z,1
+item,979,name,ja,,,Ｚパワーリング,1
+item,979,name,ko,,,Z파워링,1
+item,979,name,zh-Hans,,,Ｚ强力手环,1
+item,979,name,zh-Hant,,,Ｚ強力手環,1
+item,980,name,de,,,Rosa Blatt,1
+item,980,name,en,,,Pink Petal,1
+item,980,name,es,,,Pétalo Rosa,1
+item,980,name,es-419,,,Pétalo Rosa,1
+item,980,name,fr,,,Pétale Rose,1
+item,980,name,it,,,Petalo rosa,1
+item,980,name,ja,,,ももいろはなびら,1
+item,980,name,ko,,,담홍꽃잎,1
+item,980,name,zh-Hans,,,粉红花瓣,1
+item,980,name,zh-Hant,,,粉紅花瓣,1
+item,981,name,de,,,Oranges Blatt,1
+item,981,name,en,,,Orange Petal,1
+item,981,name,es,,,Pétalo Naranja,1
+item,981,name,es-419,,,Pétalo Naranja,1
+item,981,name,fr,,,Pétale Orange,1
+item,981,name,it,,,Petalo arancione,1
+item,981,name,ja,,,だいだいはなびら,1
+item,981,name,ko,,,주황꽃잎,1
+item,981,name,zh-Hans,,,橙色花瓣,1
+item,981,name,zh-Hant,,,橙色花瓣,1
+item,982,name,de,,,Blaues Blatt,1
+item,982,name,en,,,Blue Petal,1
+item,982,name,es,,,Pétalo Azul,1
+item,982,name,es-419,,,Pétalo Azul,1
+item,982,name,fr,,,Pétale Bleu,1
+item,982,name,it,,,Petalo azzurro,1
+item,982,name,ja,,,あおのはなびら,1
+item,982,name,ko,,,파랑꽃잎,1
+item,982,name,zh-Hans,,,蓝色花瓣,1
+item,982,name,zh-Hant,,,藍色花瓣,1
+item,983,name,de,,,Rotes Blatt,1
+item,983,name,en,,,Red Petal,1
+item,983,name,es,,,Pétalo Rojo,1
+item,983,name,es-419,,,Pétalo Rojo,1
+item,983,name,fr,,,Pétale Rouge,1
+item,983,name,it,,,Petalo rosso,1
+item,983,name,ja,,,あかのはなびら,1
+item,983,name,ko,,,빨강꽃잎,1
+item,983,name,zh-Hans,,,红色花瓣,1
+item,983,name,zh-Hant,,,紅色花瓣,1
+item,984,name,de,,,Grünes Blatt,1
+item,984,name,en,,,Green Petal,1
+item,984,name,es,,,Pétalo Verde,1
+item,984,name,es-419,,,Pétalo Verde,1
+item,984,name,fr,,,Pétale Vert,1
+item,984,name,it,,,Petalo verde,1
+item,984,name,ja,,,みどりのはなびら,1
+item,984,name,ko,,,초록꽃잎,1
+item,984,name,zh-Hans,,,绿色花瓣,1
+item,984,name,zh-Hant,,,綠色花瓣,1
+item,985,name,de,,,Gelbes Blatt,1
+item,985,name,en,,,Yellow Petal,1
+item,985,name,es,,,Pétalo Amarillo,1
+item,985,name,es-419,,,Pétalo Amarillo,1
+item,985,name,fr,,,Pétale Jaune,1
+item,985,name,it,,,Petalo giallo,1
+item,985,name,ja,,,きいろのはなびら,1
+item,985,name,ko,,,노랑꽃잎,1
+item,985,name,zh-Hans,,,黄色花瓣,1
+item,985,name,zh-Hant,,,黃色花瓣,1
+item,986,name,de,,,Violettes Blatt,1
+item,986,name,en,,,Purple Petal,1
+item,986,name,es,,,Pétalo Violeta,1
+item,986,name,es-419,,,Pétalo Violeta,1
+item,986,name,fr,,,Pétale Violet,1
+item,986,name,it,,,Petalo violetto,1
+item,986,name,ja,,,むらさきはなびら,1
+item,986,name,ko,,,보라꽃잎,1
+item,986,name,zh-Hans,,,紫色花瓣,1
+item,986,name,zh-Hant,,,紫色花瓣,1
+item,987,name,de,,,Regenbogenblüte,1
+item,987,name,en,,,Rainbow Flower,1
+item,987,name,es,,,Flor Irisada,1
+item,987,name,es-419,,,Flor Irisada,1
+item,987,name,fr,,,Fleur 7 Couleurs,1
+item,987,name,it,,,Fiore arcobaleno,1
+item,987,name,ja,,,にじいろのはな,1
+item,987,name,ko,,,무지개꽃,1
+item,987,name,zh-Hans,,,虹色之花,1
+item,987,name,zh-Hant,,,虹色之花,1
+item,988,name,de,,,Gewitterorden,1
+item,988,name,en,,,Surge Badge,1
+item,988,name,es,,,Medalla Fulgor,1
+item,988,name,es-419,,,Medalla Fulgor,1
+item,988,name,fr,,,Fulguro-Badge,1
+item,988,name,it,,,Medaglia Tonante,1
+item,988,name,ja,,,だいだいバッジ,1
+item,988,name,ko,,,주황배지,1
+item,988,name,zh-Hans,,,桔色徽章,1
+item,988,name,zh-Hant,,,橘色徽章,1
 item,989,name,de,,,Necrosol,1
 item,989,name,en,,,N-Solarizer,1
 item,989,name,es,,,Necrosol,1
@@ -13626,6 +13796,136 @@ item,990,name,ja,,,ネクロプラスルナ,1
 item,990,name,ko,,,네크로플러스루나,1
 item,990,name,zh-Hans,,,奈克洛露奈合体器,1
 item,990,name,zh-Hant,,,奈克洛露奈合體器,1
+item,993,name,de,,,Elimas Normium Z,1
+item,993,name,en,,,Ilima’s Normalium Z,1
+item,993,name,es,,,Cristal Z (Liam),1
+item,993,name,es-419,,,Cristal Z (Ilima),1
+item,993,name,fr,,,Cristal Z Althéo,1
+item,993,name,it,,,Normium Z Liam,1
+item,993,name,ja,,,イリマノーマルＺ,1
+item,993,name,ko,,,일리마의 노말Z,1
+item,993,name,zh-Hans,,,伊利马一般Ｚ,1
+item,993,name,zh-Hant,,,伊利馬一般Ｚ,1
+item,994,name,de,,,Nachlassball,1
+item,994,name,en,,,Left Poké Ball,1
+item,994,name,es,,,Poké Ball Ajena,1
+item,994,name,es-419,,,Pokébola Ajena,1
+item,994,name,fr,,,Poké Ball donnée,1
+item,994,name,it,,,Poké Ball altrui,1
+item,994,name,ja,,,のこされたボール,1
+item,994,name,ko,,,남겨진 볼,1
+item,994,name,zh-Hans,,,留下的精灵球,1
+item,994,name,zh-Hant,,,留下的精靈球,1
+item,995,name,de,,,Brutbon,1
+item,995,name,en,,,Roto Hatch,1
+item,995,name,es,,,Cupón Eclosión,1
+item,995,name,es-419,,,Cupón Eclosión,1
+item,995,name,fr,,,Moti-Couveuse,1
+item,995,name,it,,,Cova’n’roll,1
+item,995,name,ja,,,タマゴふかポン,1
+item,995,name,ko,,,알부화캡슐토이,1
+item,995,name,zh-Hans,,,孵蛋碰碰,1
+item,995,name,zh-Hant,,,孵蛋碰碰,1
+item,996,name,de,,,Schnäppchenbon,1
+item,996,name,en,,,Roto Bargain,1
+item,996,name,es,,,Cupón Rebaja,1
+item,996,name,es-419,,,Cupón Rebaja,1
+item,996,name,fr,,,Moti-Promo,1
+item,996,name,it,,,Sconto’n’roll,1
+item,996,name,ja,,,やすうりポン,1
+item,996,name,ko,,,할인캡슐토이,1
+item,996,name,zh-Hans,,,优惠碰碰,1
+item,996,name,zh-Hant,,,優惠碰碰,1
+item,997,name,de,,,Preisgeldbon,1
+item,997,name,en,,,Roto Prize Money,1
+item,997,name,es,,,Cupón Botín,1
+item,997,name,es-419,,,Cupón Botín,1
+item,997,name,fr,,,Moti-Magot,1
+item,997,name,it,,,Soldi’n’roll,1
+item,997,name,ja,,,おこづかいポン,1
+item,997,name,ko,,,용돈캡슐토이,1
+item,997,name,zh-Hans,,,零花钱碰碰,1
+item,997,name,zh-Hant,,,零用錢碰碰,1
+item,998,name,de,,,EP-Bon,1
+item,998,name,en,,,Roto Exp. Points,1
+item,998,name,es,,,Cupón Experiencia,1
+item,998,name,es-419,,,Cupón Experiencia,1
+item,998,name,fr,,,Moti-Exp,1
+item,998,name,it,,,Esp’n’roll,1
+item,998,name,ja,,,けいけんポン,1
+item,998,name,ko,,,경험캡슐토이,1
+item,998,name,zh-Hans,,,经验碰碰,1
+item,998,name,zh-Hant,,,經驗碰碰,1
+item,999,name,de,,,Freundschaftsbon,1
+item,999,name,en,,,Roto Friendship,1
+item,999,name,es,,,Cupón Amistad,1
+item,999,name,es-419,,,Cupón Amistad,1
+item,999,name,fr,,,Moti-Cœur,1
+item,999,name,it,,,Affetto’n’roll,1
+item,999,name,ja,,,なつきポン,1
+item,999,name,ko,,,친밀도캡슐토이,1
+item,999,name,zh-Hans,,,亲密碰碰,1
+item,999,name,zh-Hant,,,親密碰碰,1
+item,1000,name,de,,,Lockbon,1
+item,1000,name,en,,,Roto Encounter,1
+item,1000,name,es,,,Cupón Reclamo,1
+item,1000,name,es-419,,,Cupón Reclamo,1
+item,1000,name,fr,,,Moti-Appât,1
+item,1000,name,it,,,Incontra’n’roll,1
+item,1000,name,ja,,,みっけポン,1
+item,1000,name,ko,,,발견캡슐토이,1
+item,1000,name,zh-Hans,,,相遇碰碰,1
+item,1000,name,zh-Hant,,,相遇碰碰,1
+item,1001,name,de,,,Schutzbon,1
+item,1001,name,en,,,Roto Stealth,1
+item,1001,name,es,,,Cupón Sigilo,1
+item,1001,name,es-419,,,Cupón Sigilo,1
+item,1001,name,fr,,,Moti-Camouflage,1
+item,1001,name,it,,,Repelle’n’roll,1
+item,1001,name,ja,,,かくれポン,1
+item,1001,name,ko,,,숨기캡슐토이,1
+item,1001,name,zh-Hans,,,隐身碰碰,1
+item,1001,name,zh-Hant,,,隱身碰碰,1
+item,1002,name,de,,,KP-Bon,1
+item,1002,name,en,,,Roto HP Restore,1
+item,1002,name,es,,,Cupón PS,1
+item,1002,name,es-419,,,Cupón PS,1
+item,1002,name,fr,,,Moti-Récup’ PV,1
+item,1002,name,it,,,PS’n’roll,1
+item,1002,name,ja,,,ＨＰかいふくポン,1
+item,1002,name,ko,,,HP회복캡슐토이,1
+item,1002,name,zh-Hans,,,ＨＰ回复碰碰,1
+item,1002,name,zh-Hant,,,ＨＰ回復碰碰,1
+item,1003,name,de,,,AP-Bon,1
+item,1003,name,en,,,Roto PP Restore,1
+item,1003,name,es,,,Cupón PP,1
+item,1003,name,es-419,,,Cupón PP,1
+item,1003,name,fr,,,Moti-Récup’ PP,1
+item,1003,name,it,,,PP’n’roll,1
+item,1003,name,ja,,,ＰＰかいふくポン,1
+item,1003,name,ko,,,PP회복캡슐토이,1
+item,1003,name,zh-Hans,,,ＰＰ回复碰碰,1
+item,1003,name,zh-Hant,,,ＰＰ回復碰碰,1
+item,1004,name,de,,,Statuswertebon,1
+item,1004,name,en,,,Roto Boost,1
+item,1004,name,es,,,Cupón Refuerzo,1
+item,1004,name,es-419,,,Cupón Refuerzo,1
+item,1004,name,fr,,,Moti-Soutien,1
+item,1004,name,it,,,Stat’n’roll,1
+item,1004,name,ja,,,おうえんポン,1
+item,1004,name,ko,,,응원캡슐토이,1
+item,1004,name,zh-Hans,,,加油碰碰,1
+item,1004,name,zh-Hant,,,加油碰碰,1
+item,1005,name,de,,,Fangbon,1
+item,1005,name,en,,,Roto Catch,1
+item,1005,name,es,,,Cupón Captura,1
+item,1005,name,es-419,,,Cupón Captura,1
+item,1005,name,fr,,,Moti-Capture,1
+item,1005,name,it,,,Acchiappa’n’roll,1
+item,1005,name,ja,,,つかまえポン,1
+item,1005,name,ko,,,잡기캡슐토이,1
+item,1005,name,zh-Hans,,,捕捉碰碰,1
+item,1005,name,zh-Hant,,,捕捉碰碰,1
 item,1039,name,de,,,Marmoria-Kräcker,1
 item,1039,name,en,,,Pewter Crunchies,1
 item,1039,name,es,,,Rokikos,1
