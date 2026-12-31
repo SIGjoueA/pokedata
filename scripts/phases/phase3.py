@@ -1398,6 +1398,27 @@ if "la" in P3_GAMES:
                    {"form_in_game_data": True, "from": ["487-origin"], "item": "griseous-core"})
             LOT9J["giratina_la_added"].append(("487", v, ["487-origin"]))
 
+# (5c) Lot 9n: Incarnate Forme (641, 642, 645, default forms) in Black 2 / White 2. The Therian Formes obtained from the
+#      Pokémon Dream Radar (event) switch back to the Incarnate Forme with the Reveal Glass (Miroir Sacré, index 638 of
+#      ItemStorage5B2W2) and keep their Hidden Ability (Serebii B2W2 form changes, Bulbapedia Reveal Glass). The default form
+#      never receives form-change under §22, so this is a targeted exception modelled on (5b). The trade-version-exclusive
+#      rows (from Black / White) are kept.
+LOT9N_AVATAR = []
+if "b2w2" in P3_GAMES:
+    _n_glass = CACHE / "pkhex-src" / "ItemStorage5B2W2.cs"   # PKHeX.Core 26.10.18 (copie de la décompilation pok18)
+    _n_glass_txt = "\n".join(re.sub(r"//.*$", "", l) for l in _n_glass.read_text(encoding="utf-8").splitlines())
+    _n_has_glass = re.search(r"\b638\b", _n_glass_txt) is not None
+    for _sp in (641, 642, 645):
+        for v in VERSIONS_OF["b2w2"]:
+            _th = f"{_sp}-therian"
+            if (_n_has_glass and _j_status.get((_th, v), set()) - {"unobtainable", "transfer", "trade-version-exclusive"}
+                    and "form-change" not in _j_status.get((str(_sp), v), set())):
+                dex = _j_dex.get((str(_sp), v), 0)
+                if _j_status.get((str(_sp), v)) == {"unobtainable"}: _j_drop_unobtainable(str(_sp), v)
+                _j_add(str(_sp), v, "form-change", "item-or-action", dex, d_pkxenc[DKEY["b2w2"]],
+                       {"form_in_game_data": True, "from": [_th], "item": "reveal-glass"})
+                LOT9N_AVATAR.append((str(_sp), v, [_th]))
+
 # (7) Lot 9l: the former lot 9j exclusions are now produced by the general Mega / Primal rule above.
 # Record why each previously possible Mega / Primal row is unpublished, with the sources used.
 LOT9J_MEGA_DLC_ONLY = {"26-mega-x", "26-mega-y", "359-mega-z", "445-mega-z", "448-mega-z", "678-male-mega"}
@@ -1453,7 +1474,7 @@ if "b2w2" in P3_GAMES:
                                          "document_id": _doc},
                                         {"source": "pkhex", "value": "Encounters5DR: Dream Radar gives the Therian Forme",
                                          "document_id": d_pkxenc[DKEY["b2w2"]]}]),
-                                 "lot 9l: no form-change added to the Incarnate Forme; already obtainable by trade-version-exclusive from Black / White"))
+                                 "lot 9l: no form-change added to the Incarnate Forme, because it was already obtainable by trade-version-exclusive from Black / White; corrected in lot 9n: form-change added, since the Reveal Glass switches the Dream Radar Therian Forme back to the Incarnate Forme"))
 
 # ----------------------------------------------------------------------------- Shiny rules and locks
 text_shiny, d_bshiny = bulba("Shiny Pokémon")

@@ -59084,3 +59084,9 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 846916,availability,"[""809"",""the-isle-of-armor-shield"",""transfer""]",*,1032,"{""detail"":""home:lgpe,sw,swcrown,zadlc"",""status"":""transfer""}",1
 846917,availability,"[""809"",""the-isle-of-armor-sword"",""transfer""]",*,1032,"{""detail"":""home:lgpe,sw,swcrown,zadlc"",""status"":""transfer""}",1
 846918,availability,"[""999"",""legends-za"",""transfer""]",*,1036,"{""detail"":""home:sv,svmask,svdisk,zadlc"",""status"":""transfer""}",1
+848229,availability,"[""641"",""black-2"",""form-change""]",*,1028,"{""form_in_game_data"":true,""from"":[""641-therian""],""item"":""reveal-glass""}",1
+848230,availability,"[""641"",""white-2"",""form-change""]",*,1028,"{""form_in_game_data"":true,""from"":[""641-therian""],""item"":""reveal-glass""}",1
+848231,availability,"[""642"",""black-2"",""form-change""]",*,1028,"{""form_in_game_data"":true,""from"":[""642-therian""],""item"":""reveal-glass""}",1
+848232,availability,"[""642"",""white-2"",""form-change""]",*,1028,"{""form_in_game_data"":true,""from"":[""642-therian""],""item"":""reveal-glass""}",1
+848233,availability,"[""645"",""black-2"",""form-change""]",*,1028,"{""form_in_game_data"":true,""from"":[""645-therian""],""item"":""reveal-glass""}",1
+848234,availability,"[""645"",""white-2"",""form-change""]",*,1028,"{""form_in_game_data"":true,""from"":[""645-therian""],""item"":""reveal-glass""}",1

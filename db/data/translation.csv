@@ -11246,6 +11246,66 @@ item,396,name,ja,,,わざマシン９２,1
 item,396,name,ko,,,기술머신92,1
 item,396,name,zh-Hans,,,招式学习器９２,1
 item,396,name,zh-Hant,,,招式學習器９２,1
+item,397,name,de,,,VM01,1
+item,397,name,en,,,HM01,1
+item,397,name,es,,,MO01,1
+item,397,name,es-419,,,MO01,1
+item,397,name,fr,,,CS01,1
+item,397,name,it,,,MN01,1
+item,397,name,ja,,,ひでんマシン０１,1
+item,397,name,ko,,,비전머신01,1
+item,397,name,zh-Hans,,,秘传学习器０１,1
+item,397,name,zh-Hant,,,秘傳學習器０１,1
+item,398,name,de,,,VM02,1
+item,398,name,en,,,HM02,1
+item,398,name,es,,,MO02,1
+item,398,name,es-419,,,MO02,1
+item,398,name,fr,,,CS02,1
+item,398,name,it,,,MN02,1
+item,398,name,ja,,,ひでんマシン０２,1
+item,398,name,ko,,,비전머신02,1
+item,398,name,zh-Hans,,,秘传学习器０２,1
+item,398,name,zh-Hant,,,秘傳學習器０２,1
+item,399,name,de,,,VM03,1
+item,399,name,en,,,HM03,1
+item,399,name,es,,,MO03,1
+item,399,name,es-419,,,MO03,1
+item,399,name,fr,,,CS03,1
+item,399,name,it,,,MN03,1
+item,399,name,ja,,,ひでんマシン０３,1
+item,399,name,ko,,,비전머신03,1
+item,399,name,zh-Hans,,,秘传学习器０３,1
+item,399,name,zh-Hant,,,秘傳學習器０３,1
+item,400,name,de,,,VM04,1
+item,400,name,en,,,HM04,1
+item,400,name,es,,,MO04,1
+item,400,name,es-419,,,MO04,1
+item,400,name,fr,,,CS04,1
+item,400,name,it,,,MN04,1
+item,400,name,ja,,,ひでんマシン０４,1
+item,400,name,ko,,,비전머신04,1
+item,400,name,zh-Hans,,,秘传学习器０４,1
+item,400,name,zh-Hant,,,秘傳學習器０４,1
+item,401,name,de,,,VM05,1
+item,401,name,en,,,HM05,1
+item,401,name,es,,,MO05,1
+item,401,name,es-419,,,MO05,1
+item,401,name,fr,,,CS05,1
+item,401,name,it,,,MN05,1
+item,401,name,ja,,,ひでんマシン０５,1
+item,401,name,ko,,,비전머신05,1
+item,401,name,zh-Hans,,,秘传学习器０５,1
+item,401,name,zh-Hant,,,秘傳學習器０５,1
+item,408,name,de,,,Pokéradar,1
+item,408,name,en,,,Poké Radar,1
+item,408,name,es,,,Poké Radar,1
+item,408,name,es-419,,,Poké Radar,1
+item,408,name,fr,,,Poké Radar,1
+item,408,name,it,,,Poké Radar,1
+item,408,name,ja,,,ポケトレ,1
+item,408,name,ko,,,포켓트레,1
+item,408,name,zh-Hans,,,宝可追踪,1
+item,408,name,zh-Hant,,,寶可追蹤,1
 item,417,name,de,,,G-Schlüssel,1
 item,417,name,en,,,Galactic Key,1
 item,417,name,es,,,Llave Galaxia,1
@@ -11256,6 +11316,46 @@ item,417,name,ja,,,ギンガだんのカギ,1
 item,417,name,ko,,,갤럭시단의열쇠,1
 item,417,name,zh-Hans,,,银河队钥匙,1
 item,417,name,zh-Hant,,,銀河隊鑰匙,1
+item,419,name,de,,,Karte,1
+item,419,name,en,,,Town Map,1
+item,419,name,es,,,Mapa,1
+item,419,name,es-419,,,Mapa,1
+item,419,name,fr,,,Carte,1
+item,419,name,it,,,Mappa città,1
+item,419,name,ja,,,タウンマップ,1
+item,419,name,ko,,,타운맵,1
+item,419,name,zh-Hans,,,城镇地图,1
+item,419,name,zh-Hant,,,城鎮地圖,1
+item,422,name,de,,,Angel,1
+item,422,name,en,,,Old Rod,1
+item,422,name,es,,,Caña Vieja,1
+item,422,name,es-419,,,Caña Vieja,1
+item,422,name,fr,,,Canne,1
+item,422,name,it,,,Canna da pesca usata,1
+item,422,name,ja,,,ボロのつりざお,1
+item,422,name,ko,,,낡은낚싯대,1
+item,422,name,zh-Hans,,,破旧钓竿,1
+item,422,name,zh-Hant,,,破舊釣竿,1
+item,423,name,de,,,Profiangel,1
+item,423,name,en,,,Good Rod,1
+item,423,name,es,,,Caña Buena,1
+item,423,name,es-419,,,Caña Buena,1
+item,423,name,fr,,,Super Canne,1
+item,423,name,it,,,Canna da pesca buona,1
+item,423,name,ja,,,いいつりざお,1
+item,423,name,ko,,,좋은낚싯대,1
+item,423,name,zh-Hans,,,好钓竿,1
+item,423,name,zh-Hant,,,好釣竿,1
+item,424,name,de,,,Superangel,1
+item,424,name,en,,,Super Rod,1
+item,424,name,es,,,Supercaña,1
+item,424,name,es-419,,,Supercaña,1
+item,424,name,fr,,,Méga Canne,1
+item,424,name,it,,,Canna da pesca super,1
+item,424,name,ja,,,すごいつりざお,1
+item,424,name,ko,,,대단한낚싯대,1
+item,424,name,zh-Hans,,,厉害钓竿,1
+item,424,name,zh-Hant,,,厲害釣竿,1
 item,442,name,de,,,Platinum-Orb,1
 item,442,name,en,,,Griseous Orb,1
 item,442,name,es,,,Griseosfera,1
@@ -11446,6 +11546,16 @@ item,464,name,ja,,,くろぼんぐり,1
 item,464,name,ko,,,검은규토리,1
 item,464,name,zh-Hans,,,黑球果,1
 item,464,name,zh-Hant,,,黑球果,1
+item,465,name,de,,,Itemradar,1
+item,465,name,en,,,Dowsing Machine,1
+item,465,name,es,,,Zahorí,1
+item,465,name,es-419,,,Detector,1
+item,465,name,fr,,,Cherch’Objet,1
+item,465,name,it,,,Ricerca strumenti,1
+item,465,name,ja,,,ダウジングマシン,1
+item,465,name,ko,,,다우징머신,1
+item,465,name,zh-Hans,,,探宝器,1
+item,465,name,zh-Hant,,,探寶器,1
 item,466,name,de,,,Wutkeks,1
 item,466,name,en,,,Rage Candy Bar,1
 item,466,name,es,,,Caramelo Furia,1
@@ -11486,6 +11596,16 @@ item,537,name,ja,,,いんせき,1
 item,537,name,ko,,,운석,1
 item,537,name,zh-Hans,,,陨石,1
 item,537,name,zh-Hant,,,隕石,1
+item,544,name,de,,,Pokéflöte,1
+item,544,name,en,,,Poké Flute,1
+item,544,name,es,,,Pokéflauta,1
+item,544,name,es-419,,,Pokéflauta,1
+item,544,name,fr,,,Poké Flûte,1
+item,544,name,it,,,Pokéflauto,1
+item,544,name,ja,,,ポケモンのふえ,1
+item,544,name,ko,,,포켓몬피리,1
+item,544,name,zh-Hans,,,宝可梦之笛,1
+item,544,name,zh-Hant,,,寶可夢之笛,1
 item,563,name,de,,,Aquamodul,1
 item,563,name,en,,,Douse Drive,1
 item,563,name,es,,,HidroROM,1
@@ -12216,6 +12336,46 @@ item,690,name,ja,,,ぼうじんゴーグル,1
 item,690,name,ko,,,방진고글,1
 item,690,name,zh-Hans,,,防尘护目镜,1
 item,690,name,zh-Hant,,,防塵護目鏡,1
+item,691,name,de,,,Sprießmulch,1
+item,691,name,en,,,Rich Mulch,1
+item,691,name,es,,,Abono Fértil,1
+item,691,name,es-419,,,Abono Fértil,1
+item,691,name,fr,,,Fertibondance,1
+item,691,name,it,,,Fertilflorido,1
+item,691,name,ja,,,たわわこやし,1
+item,691,name,ko,,,주렁주렁비료,1
+item,691,name,zh-Hans,,,硕果肥,1
+item,691,name,zh-Hant,,,碩果肥,1
+item,692,name,de,,,Wundermulch,1
+item,692,name,en,,,Surprise Mulch,1
+item,692,name,es,,,Abono Sorpresa,1
+item,692,name,es-419,,,Abono Sorpresa,1
+item,692,name,fr,,,Fertistantané,1
+item,692,name,it,,,Fertilsorpresa,1
+item,692,name,ja,,,びっくりこやし,1
+item,692,name,ko,,,깜놀비료,1
+item,692,name,zh-Hans,,,吃惊肥,1
+item,692,name,zh-Hant,,,吃驚肥,1
+item,693,name,de,,,Wuchermulch,1
+item,693,name,en,,,Boost Mulch,1
+item,693,name,es,,,Abono Fructífero,1
+item,693,name,es-419,,,Abono Fructífero,1
+item,693,name,fr,,,Fertibérance,1
+item,693,name,it,,,Fertilcopioso,1
+item,693,name,ja,,,ぐんぐんこやし,1
+item,693,name,ko,,,부쩍부쩍비료,1
+item,693,name,zh-Hans,,,劲劲肥,1
+item,693,name,zh-Hant,,,勁勁肥,1
+item,694,name,de,,,Ultramulch,1
+item,694,name,en,,,Amaze Mulch,1
+item,694,name,es,,,Abono Insólito,1
+item,694,name,es-419,,,Abono Insólito,1
+item,694,name,fr,,,Fertiprodige,1
+item,694,name,it,,,Fertilprodigio,1
+item,694,name,ja,,,とんでもこやし,1
+item,694,name,ko,,,기절초풍비료,1
+item,694,name,zh-Hans,,,超效肥,1
+item,694,name,zh-Hant,,,超效肥,1
 item,695,name,de,,,Gengarnit,1
 item,695,name,en,,,Gengarite,1
 item,695,name,es,,,Gengarita,1
@@ -12596,6 +12756,36 @@ item,733,name,ja,,,エレベータのキー,1
 item,733,name,ko,,,엘리베이터키,1
 item,733,name,zh-Hans,,,电梯钥匙,1
 item,733,name,zh-Hant,,,電梯鑰匙,1
+item,734,name,de,,,Holo-Log,1
+item,734,name,en,,,Holo Caster,1
+item,734,name,es,,,Holomisor,1
+item,734,name,es-419,,,Holomisor,1
+item,734,name,fr,,,Holokit,1
+item,734,name,it,,,Holovox,1
+item,734,name,ja,,,ホロキャスター,1
+item,734,name,ko,,,홀로캐스터,1
+item,734,name,zh-Hans,,,全息影像通讯器,1
+item,734,name,zh-Hant,,,全像投影通訊器,1
+item,735,name,de,,,Kalos-Emblem,1
+item,735,name,en,,,Honor of Kalos,1
+item,735,name,es,,,Emblema de Kalos,1
+item,735,name,es-419,,,Emblema de Kalos,1
+item,735,name,fr,,,Insigne de Kalos,1
+item,735,name,it,,,Emblema di Kalos,1
+item,735,name,ja,,,カロスエンブレム,1
+item,735,name,ko,,,칼로스엠블럼,1
+item,735,name,zh-Hans,,,卡洛斯勋章,1
+item,735,name,zh-Hant,,,卡洛斯勳章,1
+item,736,name,de,,,Kurioser Stein,1
+item,736,name,en,,,Intriguing Stone,1
+item,736,name,es,,,Piedra Insólita,1
+item,736,name,es-419,,,Piedra Insólita,1
+item,736,name,fr,,,Pierre Insolite,1
+item,736,name,it,,,Sasso suggestivo,1
+item,736,name,ja,,,すごそうないし,1
+item,736,name,ko,,,대단할듯한돌,1
+item,736,name,zh-Hans,,,似珍石,1
+item,736,name,zh-Hant,,,似珍石,1
 item,737,name,de,,,Linsenetui,1
 item,737,name,en,,,Lens Case,1
 item,737,name,es,,,Portalentillas,1
@@ -12606,6 +12796,76 @@ item,737,name,ja,,,レンズケース,1
 item,737,name,ko,,,렌즈케이스,1
 item,737,name,zh-Hans,,,隐形眼镜盒,1
 item,737,name,zh-Hant,,,隱形眼鏡盒,1
+item,738,name,de,,,LeBelle-Ticket,1
+item,738,name,en,,,Looker Ticket,1
+item,738,name,es,,,Boleto Handsome,1
+item,738,name,es-419,,,Boleto Looker,1
+item,738,name,fr,,,Ticket Beladonis,1
+item,738,name,it,,,Carta Bellocchio,1
+item,738,name,ja,,,ハンサムチケット,1
+item,738,name,ko,,,핸섬티켓,1
+item,738,name,zh-Hans,,,帅哥券,1
+item,738,name,zh-Hant,,,帥哥券,1
+item,739,name,de,,,Mega-Ring,1
+item,739,name,en,,,Mega Ring,1
+item,739,name,es,,,Megaaro,1
+item,739,name,es-419,,,Megaaro,1
+item,739,name,fr,,,Méga-Anneau,1
+item,739,name,it,,,Megacerchio,1
+item,739,name,ja,,,メガリング,1
+item,739,name,ko,,,메가링,1
+item,739,name,zh-Hans,,,超级环,1
+item,739,name,zh-Hant,,,超級環,1
+item,740,name,de,,,Kraftwerks-Pass,1
+item,740,name,en,,,Power Plant Pass,1
+item,740,name,es,,,Pase de la Central,1
+item,740,name,es-419,,,Pase de la Central,1
+item,740,name,fr,,,Passe Centrale,1
+item,740,name,it,,,Pass centrale,1
+item,740,name,ja,,,はつでんしょパス,1
+item,740,name,ko,,,발전소패스,1
+item,740,name,zh-Hans,,,发电厂通行证,1
+item,740,name,zh-Hant,,,發電廠通行證,1
+item,741,name,de,,,Brief vom Prof,1
+item,741,name,en,,,Prof’s Letter,1
+item,741,name,es,,,Carta del Profesor,1
+item,741,name,es-419,,,Carta del Profesor,1
+item,741,name,fr,,,Lettre du Prof,1
+item,741,name,it,,,Lettera del Prof,1
+item,741,name,ja,,,はかせのてがみ,1
+item,741,name,ko,,,박사의편지,1
+item,741,name,zh-Hans,,,博士的信,1
+item,741,name,zh-Hant,,,博士的信,1
+item,742,name,de,,,Rollerskates,1
+item,742,name,en,,,Roller Skates,1
+item,742,name,es,,,Patines,1
+item,742,name,es-419,,,Patines,1
+item,742,name,fr,,,Rollers,1
+item,742,name,it,,,Pattini,1
+item,742,name,ja,,,ローラースケート,1
+item,742,name,ko,,,롤러스케이트,1
+item,742,name,zh-Hans,,,轮滑鞋,1
+item,742,name,zh-Hant,,,溜冰鞋,1
+item,743,name,de,,,Loturzelkanne,1
+item,743,name,en,,,Sprinklotad,1
+item,743,name,es,,,Lotadgadera,1
+item,743,name,es-419,,,Lotarregadera,1
+item,743,name,fr,,,Nénurrosoir,1
+item,743,name,it,,,Irrigalotad,1
+item,743,name,ja,,,ハスボーじょうろ,1
+item,743,name,ko,,,연꽃몬물뿌리개,1
+item,743,name,zh-Hans,,,莲叶童子喷壶,1
+item,743,name,zh-Hant,,,蓮葉童子噴壺,1
+item,744,name,de,,,TMV-Pass,1
+item,744,name,en,,,TMV Pass,1
+item,744,name,es,,,Abono del TMV,1
+item,744,name,es-419,,,Pase del TMV,1
+item,744,name,fr,,,Passe TMV,1
+item,744,name,it,,,Pass TMV,1
+item,744,name,ja,,,ＴＭＶパス,1
+item,744,name,ko,,,TMV패스,1
+item,744,name,zh-Hans,,,ＴＭＶ自由票,1
+item,744,name,zh-Hant,,,ＴＭＶ自由票,1
 item,745,name,de,,,TM96,1
 item,745,name,en,,,TM96,1
 item,745,name,es,,,MT96,1
@@ -12676,6 +12936,16 @@ item,761,name,ja,,,ラティオスナイト,1
 item,761,name,ko,,,라티오스나이트,1
 item,761,name,zh-Hans,,,拉帝欧斯进化石,1
 item,761,name,zh-Hant,,,拉帝歐斯進化石,1
+item,762,name,de,,,Normaler Stein,1
+item,762,name,en,,,Common Stone,1
+item,762,name,es,,,Piedra Común,1
+item,762,name,es-419,,,Piedra Común,1
+item,762,name,fr,,,Pierre Ordinaire,1
+item,762,name,it,,,Sasso qualsiasi,1
+item,762,name,ja,,,ありふれたいし,1
+item,762,name,ko,,,흔해빠진돌,1
+item,762,name,zh-Hans,,,常见石,1
+item,762,name,zh-Hant,,,常見石,1
 item,763,name,de,,,Kosmetiketui,1
 item,763,name,en,,,Makeup Bag,1
 item,763,name,es,,,Kit de Maquillaje,1
@@ -13616,6 +13886,16 @@ item,918,name,ja,,,フェアリーメモリ,1
 item,918,name,ko,,,페어리메모리,1
 item,918,name,zh-Hans,,,妖精存储碟,1
 item,918,name,zh-Hant,,,妖精記憶碟,1
+item,919,name,de,,,Fahrrad,1
+item,919,name,en,,,Bike,1
+item,919,name,es,,,Bici,1
+item,919,name,es-419,,,Bici,1
+item,919,name,fr,,,Bicyclette,1
+item,919,name,it,,,Bicicletta,1
+item,919,name,ja,,,じてんしゃ,1
+item,919,name,ko,,,자전거,1
+item,919,name,zh-Hans,,,自行车,1
+item,919,name,zh-Hant,,,自行車,1
 item,967,name,de,,,Solgalium Z,1
 item,967,name,en,,,Solganium Z,1
 item,967,name,es,,,Solgaleostal Z,1

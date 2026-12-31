@@ -38253,6 +38253,7 @@ form_id,version_id,status,detail,in_regional_dex
 641,alpha-sapphire,trade-version-exclusive,,0
 641,alpha-sapphire,transfer,"poke-bank:bw,b2w2,xy",0
 641,black,wild,roaming,1
+641,black-2,form-change,item-or-action,1
 641,black-2,trade-version-exclusive,from:bw,1
 641,legends-arceus,wild,,1
 641,moon,event,,0
@@ -38279,6 +38280,7 @@ form_id,version_id,status,detail,in_regional_dex
 641,violet,transfer,"home:sm,usum,sw,swisle,swcrown,la",0
 641,white,event,,1
 641,white,trade-version-exclusive,,1
+641,white-2,form-change,item-or-action,1
 641,white-2,trade-version-exclusive,from:bw,1
 641,x,trade-version-exclusive,from:oras,0
 641,x,transfer,"poke-bank:bw,b2w2,oras",0
@@ -38287,6 +38289,7 @@ form_id,version_id,status,detail,in_regional_dex
 642,alpha-sapphire,wild,,0
 642,black,event,,1
 642,black,trade-version-exclusive,,1
+642,black-2,form-change,item-or-action,1
 642,black-2,trade-version-exclusive,from:bw,1
 642,legends-arceus,wild,,1
 642,moon,trade-version-exclusive,from:usum,0
@@ -38313,6 +38316,7 @@ form_id,version_id,status,detail,in_regional_dex
 642,ultra-sun,transfer,"poke-bank:bw,b2w2,xy,oras,sm",0
 642,violet,transfer,"home:sm,usum,sw,swisle,swcrown,la",0
 642,white,wild,roaming,1
+642,white-2,form-change,item-or-action,1
 642,white-2,trade-version-exclusive,from:bw,1
 642,x,trade-version-exclusive,from:oras,0
 642,x,transfer,"poke-bank:bw,b2w2,oras",0
@@ -38387,6 +38391,7 @@ form_id,version_id,status,detail,in_regional_dex
 645,alpha-sapphire,event,,0
 645,alpha-sapphire,wild,,0
 645,black,wild,,1
+645,black-2,form-change,item-or-action,1
 645,black-2,trade-version-exclusive,from:bw,1
 645,legends-arceus,wild,,1
 645,moon,trade-version-exclusive,from:usum,0
@@ -38410,6 +38415,7 @@ form_id,version_id,status,detail,in_regional_dex
 645,ultra-sun,wild,,0
 645,violet,transfer,"home:sm,usum,sw,swisle,swcrown,la",0
 645,white,wild,,1
+645,white-2,form-change,item-or-action,1
 645,white-2,trade-version-exclusive,from:bw,1
 645,x,trade-version-exclusive,from:oras,0
 645,x,transfer,"poke-bank:bw,b2w2,oras",0
