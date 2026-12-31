@@ -11316,6 +11316,26 @@ item,403,name,ja,,,ひでんマシン０７,1
 item,403,name,ko,,,비전머신07,1
 item,403,name,zh-Hans,,,秘传学习器０７,1
 item,403,name,zh-Hant,,,秘傳學習器０７,1
+item,404,name,de,,,VM08,1
+item,404,name,en,,,HM08,1
+item,404,name,es,,,MO08,1
+item,404,name,es-419,,,MO08,1
+item,404,name,fr,,,CS08,1
+item,404,name,it,,,MN08,1
+item,404,name,ja,,,ひでんマシン０8,1
+item,404,name,ko,,,비전머신08,1
+item,404,name,zh-Hans,,,秘传学习器０8,1
+item,404,name,zh-Hant,,,秘傳學習器０8,1
+item,405,name,de,,,Erkundungs-Set,1
+item,405,name,en,,,Explorer Kit,1
+item,405,name,es,,,Kit de Explorador,1
+item,405,name,es-419,,,Kit de Explorador,1
+item,405,name,fr,,,Explorakit,1
+item,405,name,it,,,Esplorokit,1
+item,405,name,ja,,,たんけんセット,1
+item,405,name,ko,,,탐험세트,1
+item,405,name,zh-Hans,,,探险套装,1
+item,405,name,zh-Hant,,,探險組合,1
 item,408,name,de,,,Pokéradar,1
 item,408,name,en,,,Poké Radar,1
 item,408,name,es,,,Poké Radar,1
@@ -11326,6 +11346,46 @@ item,408,name,ja,,,ポケトレ,1
 item,408,name,ko,,,포켓트레,1
 item,408,name,zh-Hans,,,宝可追踪,1
 item,408,name,zh-Hant,,,寶可追蹤,1
+item,409,name,de,,,Punktekarte,1
+item,409,name,en,,,Point Card,1
+item,409,name,es,,,Tarjeta de Puntos,1
+item,409,name,es-419,,,Tarjeta de Puntos,1
+item,409,name,fr,,,Carte à Points,1
+item,409,name,it,,,Scheda punti,1
+item,409,name,ja,,,ポイントカード,1
+item,409,name,ko,,,포인트카드,1
+item,409,name,zh-Hans,,,点数卡,1
+item,409,name,zh-Hant,,,點數卡,1
+item,410,name,de,,,Abenteuernotizen,1
+item,410,name,en,,,Guidebook,1
+item,410,name,es,,,Guía de Viaje,1
+item,410,name,es-419,,,Guía de Viaje,1
+item,410,name,fr,,,Notes d’Aventure,1
+item,410,name,it,,,Note di viaggio,1
+item,410,name,ja,,,ぼうけんノート,1
+item,410,name,ko,,,모험노트,1
+item,410,name,zh-Hans,,,冒险笔记,1
+item,410,name,zh-Hant,,,冒險筆記,1
+item,415,name,de,,,K-Schlüssel,1
+item,415,name,en,,,Works Key,1
+item,415,name,es,,,Llave de la Central,1
+item,415,name,es-419,,,Llave de la Central,1
+item,415,name,fr,,,Clé Parc Éolien,1
+item,415,name,it,,,Chiave impianto,1
+item,415,name,ja,,,はつでんしょキー,1
+item,415,name,ko,,,발전소키,1
+item,415,name,zh-Hans,,,发电厂钥匙,1
+item,415,name,zh-Hant,,,發電廠鑰匙,1
+item,416,name,de,,,Talisman,1
+item,416,name,en,,,Old Charm,1
+item,416,name,es,,,Talismán,1
+item,416,name,es-419,,,Talismán,1
+item,416,name,fr,,,Vieux Grigri,1
+item,416,name,it,,,Amuleto antico,1
+item,416,name,ja,,,こだいのおまもり,1
+item,416,name,ko,,,고대의부적,1
+item,416,name,zh-Hans,,,古代护符,1
+item,416,name,zh-Hant,,,古代護符,1
 item,417,name,de,,,G-Schlüssel,1
 item,417,name,en,,,Galactic Key,1
 item,417,name,es,,,Llave Galaxia,1
@@ -11346,6 +11406,16 @@ item,419,name,ja,,,タウンマップ,1
 item,419,name,ko,,,타운맵,1
 item,419,name,zh-Hans,,,城镇地图,1
 item,419,name,zh-Hant,,,城鎮地圖,1
+item,420,name,de,,,Kampffahnder,1
+item,420,name,en,,,Vs. Seeker,1
+item,420,name,es,,,Buscapelea,1
+item,420,name,es-419,,,Buscapelea,1
+item,420,name,fr,,,Cherch’Combat,1
+item,420,name,it,,,Cercasfide,1
+item,420,name,ja,,,バトルサーチャー,1
+item,420,name,ko,,,배틀서처,1
+item,420,name,zh-Hans,,,对战搜寻器,1
+item,420,name,zh-Hant,,,對戰搜尋器,1
 item,422,name,de,,,Angel,1
 item,422,name,en,,,Old Rod,1
 item,422,name,es,,,Caña Vieja,1
@@ -11376,6 +11446,76 @@ item,424,name,ja,,,すごいつりざお,1
 item,424,name,ko,,,대단한낚싯대,1
 item,424,name,zh-Hans,,,厉害钓竿,1
 item,424,name,zh-Hant,,,厲害釣竿,1
+item,425,name,de,,,Enton-Kanne,1
+item,425,name,en,,,Sprayduck,1
+item,425,name,es,,,Psydugadera,1
+item,425,name,es-419,,,Psyrregadera,1
+item,425,name,fr,,,Kwakarrosoir,1
+item,425,name,it,,,Sprayduck,1
+item,425,name,ja,,,コダックじょうろ,1
+item,425,name,ko,,,고라파덕물뿌리개,1
+item,425,name,zh-Hans,,,可达鸭喷壶,1
+item,425,name,zh-Hant,,,可達鴨噴壺,1
+item,426,name,de,,,Knurspbox,1
+item,426,name,en,,,Poffin Case,1
+item,426,name,es,,,Pokochera,1
+item,426,name,es-419,,,Pokochera,1
+item,426,name,fr,,,Boîte à Poffins,1
+item,426,name,it,,,Portapoffin,1
+item,426,name,ja,,,ポフィンケース,1
+item,426,name,ko,,,포핀케이스,1
+item,426,name,zh-Hans,,,宝芬盒,1
+item,426,name,zh-Hant,,,寶芬盒,1
+item,428,name,de,,,Hotelschlüssel,1
+item,428,name,en,,,Suite Key,1
+item,428,name,es,,,Llave de la Suite,1
+item,428,name,es-419,,,Llave de la Suite,1
+item,428,name,fr,,,Clé de Chambre,1
+item,428,name,it,,,Chiave suite,1
+item,428,name,ja,,,ルームキー,1
+item,428,name,ko,,,룸키,1
+item,428,name,zh-Hans,,,房间钥匙,1
+item,428,name,zh-Hant,,,房間鑰匙,1
+item,429,name,de,,,Eichs Brief,1
+item,429,name,en,,,Oak’s Letter,1
+item,429,name,es,,,Carta del Prof. Oak,1
+item,429,name,es-419,,,Carta del Prof. Oak,1
+item,429,name,fr,,,Lettre Chen,1
+item,429,name,it,,,Lettera Oak,1
+item,429,name,ja,,,オーキドのてがみ,1
+item,429,name,ko,,,오박사의편지,1
+item,429,name,zh-Hans,,,大木的信,1
+item,429,name,zh-Hant,,,大木的信,1
+item,430,name,de,,,Lunarfeder,1
+item,430,name,en,,,Lunar Feather,1
+item,430,name,es,,,Pluma Lunar,1
+item,430,name,es-419,,,Pluma Lunar,1
+item,430,name,fr,,,Plume Lune,1
+item,430,name,it,,,Piumalunare,1
+item,430,name,ja,,,みかづきのはね,1
+item,430,name,ko,,,초승달깃털,1
+item,430,name,zh-Hans,,,新月之羽,1
+item,430,name,zh-Hant,,,新月之羽,1
+item,431,name,de,,,Mitgliedskarte,1
+item,431,name,en,,,Member Card,1
+item,431,name,es,,,Carné de Socio,1
+item,431,name,es-419,,,Tarjeta de Socio,1
+item,431,name,fr,,,Carte Membre,1
+item,431,name,it,,,Scheda soci,1
+item,431,name,ja,,,メンバーズカード,1
+item,431,name,ko,,,멤버스카드,1
+item,431,name,zh-Hans,,,会员卡,1
+item,431,name,zh-Hant,,,會員卡,1
+item,432,name,de,,,Azurflöte,1
+item,432,name,en,,,Azure Flute,1
+item,432,name,es,,,Flauta Azur,1
+item,432,name,es-419,,,Flauta Azur,1
+item,432,name,fr,,,Flûte Azur,1
+item,432,name,it,,,Flauto cielo,1
+item,432,name,ja,,,てんかいのふえ,1
+item,432,name,ko,,,천계의피리,1
+item,432,name,zh-Hans,,,天界之笛,1
+item,432,name,zh-Hant,,,天界之笛,1
 item,434,name,de,,,Wettbewerbskarte,1
 item,434,name,en,,,Contest Pass,1
 item,434,name,es,,,Pase de Concurso,1
@@ -11386,6 +11526,66 @@ item,434,name,ja,,,コンテストパス,1
 item,434,name,ko,,,콘테스트패스,1
 item,434,name,zh-Hans,,,华丽大赛参加证,1
 item,434,name,zh-Hant,,,華麗大賽參加證,1
+item,436,name,de,,,Paket,1
+item,436,name,en,,,Parcel,1
+item,436,name,es,,,Paquete,1
+item,436,name,es-419,,,Paquete,1
+item,436,name,fr,,,Colis,1
+item,436,name,it,,,Pacco,1
+item,436,name,ja,,,おとどけもの,1
+item,436,name,ko,,,전해줄물건,1
+item,436,name,zh-Hans,,,包裹,1
+item,436,name,zh-Hant,,,包裹,1
+item,437,name,de,,,Coupon 1,1
+item,437,name,en,,,Coupon 1,1
+item,437,name,es,,,Cupón 1,1
+item,437,name,es-419,,,Cupón 1,1
+item,437,name,fr,,,Bon 1,1
+item,437,name,it,,,Coupon 1,1
+item,437,name,ja,,,ひきかえけん１,1
+item,437,name,ko,,,교환권1,1
+item,437,name,zh-Hans,,,兑换券１,1
+item,437,name,zh-Hant,,,兌換券１,1
+item,438,name,de,,,Coupon 2,1
+item,438,name,en,,,Coupon 2,1
+item,438,name,es,,,Cupón 2,1
+item,438,name,es-419,,,Cupón 2,1
+item,438,name,fr,,,Bon 2,1
+item,438,name,it,,,Coupon 2,1
+item,438,name,ja,,,ひきかえけん２,1
+item,438,name,ko,,,교환권2,1
+item,438,name,zh-Hans,,,兑换券２,1
+item,438,name,zh-Hant,,,兌換券２,1
+item,439,name,de,,,Coupon 3,1
+item,439,name,en,,,Coupon 3,1
+item,439,name,es,,,Cupón 3,1
+item,439,name,es-419,,,Cupón 3,1
+item,439,name,fr,,,Bon 3,1
+item,439,name,it,,,Coupon 3,1
+item,439,name,ja,,,ひきかえけん３,1
+item,439,name,ko,,,교환권3,1
+item,439,name,zh-Hans,,,兑换券３,1
+item,439,name,zh-Hant,,,兌換券３,1
+item,440,name,de,,,Lagerschlüssel,1
+item,440,name,en,,,Storage Key,1
+item,440,name,es,,,Llave del Almacén,1
+item,440,name,es-419,,,Llave del Almacén,1
+item,440,name,fr,,,Clé du Hangar,1
+item,440,name,it,,,Chiave magazzino,1
+item,440,name,ja,,,そうこのカギ,1
+item,440,name,ko,,,창고열쇠,1
+item,440,name,zh-Hans,,,仓库钥匙,1
+item,440,name,zh-Hant,,,倉庫鑰匙,1
+item,441,name,de,,,Geheimmedizin,1
+item,441,name,en,,,Secret Medicine,1
+item,441,name,es,,,Medicina Secreta,1
+item,441,name,es-419,,,Medicamento Secreto,1
+item,441,name,fr,,,Remède Secret,1
+item,441,name,it,,,Rimedio segreto,1
+item,441,name,ja,,,ひでんのくすり,1
+item,441,name,ko,,,비전신약,1
+item,441,name,zh-Hans,,,秘传之药,1
+item,441,name,zh-Hant,,,秘傳之藥,1
 item,442,name,de,,,Platinum-Orb,1
 item,442,name,en,,,Griseous Orb,1
 item,442,name,es,,,Griseosfera,1
@@ -11416,6 +11616,16 @@ item,444,name,ja,,,グラシデアのはな,1
 item,444,name,ko,,,그라시데아꽃,1
 item,444,name,zh-Hans,,,葛拉西蒂亚花,1
 item,444,name,zh-Hant,,,葛拉西蒂亞花,1
+item,445,name,de,,,Geheimschlüssel,1
+item,445,name,en,,,Secret Key,1
+item,445,name,es,,,Llave Secreta,1
+item,445,name,es-419,,,Llave Secreta,1
+item,445,name,fr,,,Clé Secrète,1
+item,445,name,it,,,Chiave segreta,1
+item,445,name,ja,,,ひみつのカギ,1
+item,445,name,ko,,,비밀의열쇠,1
+item,445,name,zh-Hans,,,秘密钥匙,1
+item,445,name,zh-Hant,,,秘密鑰匙,1
 item,449,name,de,,,Köderball,1
 item,449,name,en,,,Lure Ball,1
 item,449,name,es,,,Cebo Ball,1
@@ -25696,6 +25906,156 @@ item,2279,name,ja,,,ロゼルのみ,1
 item,2279,name,ko,,,로셀열매,1
 item,2279,name,zh-Hans,,,洛玫果,1
 item,2279,name,zh-Hant,,,洛玫果,1
+item,11808,name,de,,,Enigmafragment S,1
+item,11808,name,en,,,Mysterious Shard S,1
+item,11808,name,es,,,Esquirla Extraña S,1
+item,11808,name,es-419,,,Fragmento Extraño S,1
+item,11808,name,fr,,,Éclat Étrange S,1
+item,11808,name,it,,,Frammento insolito S,1
+item,11808,name,ja,,,なぞのかけらＳ,1
+item,11808,name,ko,,,수수께끼의조각S,1
+item,11808,name,zh-Hans,,,谜之碎片Ｓ,1
+item,11808,name,zh-Hant,,,謎之碎片Ｓ,1
+item,11809,name,de,,,Enigmafragment L,1
+item,11809,name,en,,,Mysterious Shard L,1
+item,11809,name,es,,,Esquirla Extraña L,1
+item,11809,name,es-419,,,Fragmento Extraño L,1
+item,11809,name,fr,,,Éclat Étrange L,1
+item,11809,name,it,,,Frammento insolito L,1
+item,11809,name,ja,,,なぞのかけらＬ,1
+item,11809,name,ko,,,수수께끼의조각L,1
+item,11809,name,zh-Hans,,,谜之碎片Ｌ,1
+item,11809,name,zh-Hant,,,謎之碎片Ｌ,1
+item,11810,name,de,,,Einwegbohrer,1
+item,11810,name,en,,,Digger Drill,1
+item,11810,name,es,,,Taladro,1
+item,11810,name,es-419,,,Taladro,1
+item,11810,name,fr,,,Foreuse,1
+item,11810,name,it,,,Trivella,1
+item,11810,name,ja,,,あなほりドリル,1
+item,11810,name,ko,,,구멍파기드릴,1
+item,11810,name,zh-Hans,,,挖洞钻,1
+item,11810,name,zh-Hant,,,挖洞鑽,1
+item,11811,name,de,,,Kanto-Platte,1
+item,11811,name,en,,,Kanto Slate,1
+item,11811,name,es,,,Losa Kanto,1
+item,11811,name,es-419,,,Tablilla Kanto,1
+item,11811,name,fr,,,Tablette Kanto,1
+item,11811,name,it,,,Piastra di Kanto,1
+item,11811,name,ja,,,カントーのせきばん,1
+item,11811,name,ko,,,관동의석판,1
+item,11811,name,zh-Hans,,,关都石板,1
+item,11811,name,zh-Hant,,,關都石板,1
+item,11812,name,de,,,Johto-Platte,1
+item,11812,name,en,,,Johto Slate,1
+item,11812,name,es,,,Losa Johto,1
+item,11812,name,es-419,,,Tablilla Johto,1
+item,11812,name,fr,,,Tablette Johto,1
+item,11812,name,it,,,Piastra di Johto,1
+item,11812,name,ja,,,ジョウトのせきばん,1
+item,11812,name,ko,,,성도의석판,1
+item,11812,name,zh-Hans,,,城都石板,1
+item,11812,name,zh-Hant,,,城都石板,1
+item,11813,name,de,,,Gefühlsplatte,1
+item,11813,name,en,,,Soul Slate,1
+item,11813,name,es,,,Losa Empatía,1
+item,11813,name,es-419,,,Tablilla Empatía,1
+item,11813,name,fr,,,Tablette Cœur,1
+item,11813,name,it,,,Piastra del cuore,1
+item,11813,name,ja,,,こころのせきばん,1
+item,11813,name,ko,,,마음의석판,1
+item,11813,name,zh-Hans,,,心之石板,1
+item,11813,name,zh-Hant,,,心之石板,1
+item,11814,name,de,,,Regenbogenplatte,1
+item,11814,name,en,,,Rainbow Slate,1
+item,11814,name,es,,,Losa Arcoíris,1
+item,11814,name,es-419,,,Tablilla Arcoíris,1
+item,11814,name,fr,,,Tablette Arc-en-ciel,1
+item,11814,name,it,,,Piastra arcobaleno,1
+item,11814,name,ja,,,にじのせきばん,1
+item,11814,name,ko,,,무지개의석판,1
+item,11814,name,zh-Hans,,,彩虹石板,1
+item,11814,name,zh-Hant,,,彩虹石板,1
+item,11815,name,de,,,Sturmplatte,1
+item,11815,name,en,,,Squall Slate,1
+item,11815,name,es,,,Losa Tormenta,1
+item,11815,name,es-419,,,Tablilla Tormenta,1
+item,11815,name,fr,,,Tablette Tempête,1
+item,11815,name,it,,,Piastra dei venti,1
+item,11815,name,ja,,,あらしのせきばん,1
+item,11815,name,ko,,,폭풍의석판,1
+item,11815,name,zh-Hans,,,暴风石板,1
+item,11815,name,zh-Hant,,,暴風石板,1
+item,11816,name,de,,,Meeresplatte,1
+item,11816,name,en,,,Oceanic Slate,1
+item,11816,name,es,,,Losa Mar,1
+item,11816,name,es-419,,,Tablilla Mar,1
+item,11816,name,fr,,,Tablette Océans,1
+item,11816,name,it,,,Piastra dei mari,1
+item,11816,name,ja,,,たいかいのせきばん,1
+item,11816,name,ko,,,대해의석판,1
+item,11816,name,zh-Hans,,,大海石板,1
+item,11816,name,zh-Hant,,,大海石板,1
+item,11817,name,de,,,Kontinentplatte,1
+item,11817,name,en,,,Tectonic Slate,1
+item,11817,name,es,,,Losa Tierra,1
+item,11817,name,es-419,,,Tablilla Tierra,1
+item,11817,name,fr,,,Tablette Continents,1
+item,11817,name,it,,,Piastra delle terre,1
+item,11817,name,ja,,,たいりくのせきばん,1
+item,11817,name,ko,,,대륙의석판,1
+item,11817,name,zh-Hans,,,大陆石板,1
+item,11817,name,zh-Hant,,,大陸石板,1
+item,11818,name,de,,,Himmelsplatte,1
+item,11818,name,en,,,Stratospheric Slate,1
+item,11818,name,es,,,Losa Cielo,1
+item,11818,name,es-419,,,Tablilla Cielo,1
+item,11818,name,fr,,,Tablette Cieux,1
+item,11818,name,it,,,Piastra dei cieli,1
+item,11818,name,ja,,,てんくうのせきばん,1
+item,11818,name,ko,,,천공의석판,1
+item,11818,name,zh-Hans,,,天空石板,1
+item,11818,name,zh-Hant,,,天空石板,1
+item,11819,name,de,,,Genplatte,1
+item,11819,name,en,,,Genome Slate,1
+item,11819,name,es,,,Losa Genética,1
+item,11819,name,es-419,,,Tablilla Genética,1
+item,11819,name,fr,,,Tablette Génétique,1
+item,11819,name,it,,,Piastra del gene,1
+item,11819,name,ja,,,いでんしのせきばん,1
+item,11819,name,ko,,,유전자의석판,1
+item,11819,name,zh-Hans,,,基因石板,1
+item,11819,name,zh-Hant,,,基因石板,1
+item,11820,name,de,,,Weisungsplatte,1
+item,11820,name,en,,,Discovery Slate,1
+item,11820,name,es,,,Losa Inicio,1
+item,11820,name,es-419,,,Tablilla Inicio,1
+item,11820,name,fr,,,Tablette Guides,1
+item,11820,name,it,,,Piastra degli esordi,1
+item,11820,name,ja,,,みちびきのせきばん,1
+item,11820,name,ko,,,인도의석판,1
+item,11820,name,zh-Hans,,,引导石板,1
+item,11820,name,zh-Hant,,,引導石板,1
+item,11821,name,de,,,Zerrplatte,1
+item,11821,name,en,,,Distortion Slate,1
+item,11821,name,es,,,Losa Distorsión,1
+item,11821,name,es-419,,,Tablilla Distorsión,1
+item,11821,name,fr,,,Tablette Distorsion,1
+item,11821,name,it,,,Piastra distorta,1
+item,11821,name,ja,,,やぶれたせきばん,1
+item,11821,name,ko,,,깨어진석판,1
+item,11821,name,zh-Hans,,,毁坏石板,1
+item,11821,name,zh-Hant,,,毀壞石板,1
+item,11822,name,de,,,DS-Player,1
+item,11822,name,en,,,DS Sounds,1
+item,11822,name,es,,,Reproductor DS,1
+item,11822,name,es-419,,,Reproductor DS,1
+item,11822,name,fr,,,Lecteur DS,1
+item,11822,name,it,,,Lettore DS,1
+item,11822,name,ja,,,ＤＳプレイヤー,1
+item,11822,name,ko,,,DS플레이어,1
+item,11822,name,zh-Hans,,,ＤＳ播放器,1
+item,11822,name,zh-Hant,,,ＤＳ播放器,1
 item,12417,name,de,,,Standard-Stühle,1
 item,12417,name,en,,,Simple Chairs,1
 item,12417,name,es,,,Sillas Simples,1

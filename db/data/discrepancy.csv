@@ -8165,3 +8165,48 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10224,translation,"[""item"",""933"",""name"",""es"",null,null]",text,"""Ticket del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,92,92
 10225,translation,"[""item"",""933"",""name"",""es-419"",null,null]",text,"""Boleto del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,92,92
 10226,translation,"[""item"",""934"",""name"",""es-419"",null,null]",text,"""Vestido de Concurso""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Vestido de Gala""}]",,92,92
+10227,item,[410],*,"""guidebook""",game-data,"[{""document_id"":75,""source"":""pokeapi"",""value"":""journal""}]",,93,93
+10228,item,[430],*,"""lunarfeather""",game-data,"[{""document_id"":75,""source"":""pokeapi"",""value"":""lunarwing""}]",,93,93
+10229,item,[441],*,"""secretmedicine""",game-data,"[{""document_id"":75,""source"":""pokeapi"",""value"":""secretpotion""}]",,93,93
+10230,translation,"[""item"",""405"",""name"",""es"",null,null]",text,"""Kit de Explorador""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Kit Explorador""}]",,93,93
+10231,translation,"[""item"",""405"",""name"",""es-419"",null,null]",text,"""Kit de Explorador""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Kit Explorador""}]",,93,93
+10232,translation,"[""item"",""409"",""name"",""es"",null,null]",text,"""Tarjeta de Puntos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Tarjeta Puntos""}]",,93,93
+10233,translation,"[""item"",""409"",""name"",""es-419"",null,null]",text,"""Tarjeta de Puntos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Tarjeta Puntos""}]",,93,93
+10234,translation,"[""item"",""409"",""name"",""fr"",null,null]",text,"""Carte à Points""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carte Points""}]",,93,93
+10235,translation,"[""item"",""409"",""name"",""it"",null,null]",text,"""Scheda punti""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Scheda Punti""}]",,93,93
+10236,translation,"[""item"",""410"",""name"",""de"",null,null]",text,"""Abenteuernotizen""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Tagebuch""}]",,93,93
+10237,translation,"[""item"",""410"",""name"",""en"",null,null]",text,"""Guidebook""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Journal""}]",,93,93
+10238,translation,"[""item"",""410"",""name"",""es"",null,null]",text,"""Guía de Viaje""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Diario""}]",,93,93
+10239,translation,"[""item"",""410"",""name"",""es-419"",null,null]",text,"""Guía de Viaje""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Diario""}]",,93,93
+10240,translation,"[""item"",""410"",""name"",""fr"",null,null]",text,"""Notes d’Aventure""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Journal""}]",,93,93
+10241,translation,"[""item"",""410"",""name"",""it"",null,null]",text,"""Note di viaggio""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Agenda""}]",,93,93
+10242,translation,"[""item"",""415"",""name"",""es"",null,null]",text,"""Llave de la Central""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Central""}]",,93,93
+10243,translation,"[""item"",""415"",""name"",""es-419"",null,null]",text,"""Llave de la Central""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Central""}]",,93,93
+10244,translation,"[""item"",""415"",""name"",""fr"",null,null]",text,"""Clé Parc Éolien""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Clé Centrale""}]",,93,93
+10245,translation,"[""item"",""415"",""name"",""it"",null,null]",text,"""Chiave impianto""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Turbinchiave""}]",,93,93
+10246,translation,"[""item"",""416"",""name"",""it"",null,null]",text,"""Amuleto antico""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Arcamuleto""}]",,93,93
+10247,translation,"[""item"",""425"",""name"",""es-419"",null,null]",text,"""Psyrregadera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Psydugadera""}]",,93,93
+10248,translation,"[""item"",""426"",""name"",""fr"",null,null]",text,"""Boîte à Poffins""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Boîte Poffin""}]",,93,93
+10249,translation,"[""item"",""428"",""name"",""es"",null,null]",text,"""Llave de la Suite""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Suite""}]",,93,93
+10250,translation,"[""item"",""428"",""name"",""es-419"",null,null]",text,"""Llave de la Suite""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Suite""}]",,93,93
+10251,translation,"[""item"",""428"",""name"",""fr"",null,null]",text,"""Clé de Chambre""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Clé Chambre""}]",,93,93
+10252,translation,"[""item"",""428"",""name"",""it"",null,null]",text,"""Chiave suite""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Chiave Suite""}]",,93,93
+10253,translation,"[""item"",""429"",""name"",""es"",null,null]",text,"""Carta del Prof. Oak""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carta Prof. Oak""}]",,93,93
+10254,translation,"[""item"",""429"",""name"",""es-419"",null,null]",text,"""Carta del Prof. Oak""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carta Prof. Oak""}]",,93,93
+10255,translation,"[""item"",""430"",""name"",""en"",null,null]",text,"""Lunar Feather""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lunar Wing""}]",,93,93
+10256,translation,"[""item"",""430"",""name"",""fr"",null,null]",text,"""Plume Lune""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lun’Aile""}]",,93,93
+10257,translation,"[""item"",""430"",""name"",""it"",null,null]",text,"""Piumalunare""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Alalunare""}]",,93,93
+10258,translation,"[""item"",""431"",""name"",""es"",null,null]",text,"""Carné de Socio""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carné Socio""}]",,93,93
+10259,translation,"[""item"",""431"",""name"",""es-419"",null,null]",text,"""Tarjeta de Socio""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carné Socio""}]",,93,93
+10260,translation,"[""item"",""431"",""name"",""it"",null,null]",text,"""Scheda soci""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Scheda Soci""}]",,93,93
+10261,translation,"[""item"",""432"",""name"",""it"",null,null]",text,"""Flauto cielo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Flauto Cielo""}]",,93,93
+10262,translation,"[""item"",""440"",""name"",""es"",null,null]",text,"""Llave del Almacén""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Almacén""}]",,93,93
+10263,translation,"[""item"",""440"",""name"",""es-419"",null,null]",text,"""Llave del Almacén""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Almacén""}]",,93,93
+10264,translation,"[""item"",""440"",""name"",""fr"",null,null]",text,"""Clé du Hangar""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Clé Stockage""}]",,93,93
+10265,translation,"[""item"",""440"",""name"",""it"",null,null]",text,"""Chiave magazzino""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Depochiave""}]",,93,93
+10266,translation,"[""item"",""441"",""name"",""de"",null,null]",text,"""Geheimmedizin""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Geheimtrank""}]",,93,93
+10267,translation,"[""item"",""441"",""name"",""en"",null,null]",text,"""Secret Medicine""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Secret Potion""}]",,93,93
+10268,translation,"[""item"",""441"",""name"",""es"",null,null]",text,"""Medicina Secreta""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Poción Secreta""}]",,93,93
+10269,translation,"[""item"",""441"",""name"",""es-419"",null,null]",text,"""Medicamento Secreto""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Poción Secreta""}]",,93,93
+10270,translation,"[""item"",""441"",""name"",""fr"",null,null]",text,"""Remède Secret""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Potion Secrète""}]",,93,93
+10271,translation,"[""item"",""441"",""name"",""it"",null,null]",text,"""Rimedio segreto""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pozione Segreta""}]",,93,93

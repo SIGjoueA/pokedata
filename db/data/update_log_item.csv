@@ -1407,3 +1407,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 92,item,*,*,verify,,31,
 92,item_game,*,*,verify,,587,
 92,translation,*,*,verify,,310,
+93,item,*,*,verify,,36,
+93,item_game,*,*,verify,,490,
+93,translation,*,*,verify,,360,

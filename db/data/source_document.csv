@@ -8724,3 +8724,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8739,serebii,https://www.serebii.net/pokedex-bw/645.shtml,2026-12-31,2026-12-30T23:33:36Z,a542dac27c4d8105868a312141904efaa6726abc2720598d498e3ae973b4a042
 8740,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage7USUM.cs,26.10.18,2026-11-25T19:57:08Z,3560d3ddc0ee3942aaf414a5ecfa68b773b567d7302865b163ec49e4a28d58cf
 8741,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage6AO.cs,26.10.18,2026-11-25T19:57:08Z,d024fe3c867a23c985bc0843ebf13f576644ed3384a1fd83ec78b21473701fa6
+8742,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage8BDSP.cs,26.10.18,2026-11-25T19:57:08Z,873005974906748bc559cd1e8bcfc2d318eea27a7143a3f24a173440215af65a
