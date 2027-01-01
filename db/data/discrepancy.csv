@@ -8307,3 +8307,31 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10366,translation,"[""item"",""558"",""name"",""es-419"",null,null]",text,"""Bote polvos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bote Polvos""}]",,100,100
 10367,translation,"[""item"",""562"",""name"",""es"",null,null]",text,"""Mapa viejo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mapa Viejo""}]",,100,100
 10368,translation,"[""item"",""562"",""name"",""es-419"",null,null]",text,"""Mapa viejo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mapa Viejo""}]",,100,100
+10369,translation,"[""item"",""427"",""name"",""es"",null,null]",text,"""Bicicleta""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bici""}]",,101,101
+10370,translation,"[""item"",""427"",""name"",""es-419"",null,null]",text,"""Bicicleta""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bici""}]",,101,101
+10371,translation,"[""item"",""543"",""name"",""es"",null,null]",text,"""Correo Oak""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Correo-Oak""}]",,101,101
+10372,translation,"[""item"",""543"",""name"",""es-419"",null,null]",text,"""Correo Oak""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Correo-Oak""}]",,101,101
+10373,translation,"[""item"",""545"",""name"",""es"",null,null]",text,"""Bono bici""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bono Bici""}]",,101,101
+10374,translation,"[""item"",""545"",""name"",""es-419"",null,null]",text,"""Bono bici""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bono Bici""}]",,101,101
+10375,translation,"[""item"",""546"",""name"",""de"",null,null]",text,"""Goldzähne""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Goldenes Gebiss""}]",,101,101
+10376,translation,"[""item"",""546"",""name"",""es"",null,null]",text,"""Dientes oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Dentadura de Oro""}]",,101,101
+10377,translation,"[""item"",""546"",""name"",""es-419"",null,null]",text,"""Dientes oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Dentadura de Oro""}]",,101,101
+10378,translation,"[""item"",""546"",""name"",""fr"",null,null]",text,"""Dent d'Or""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Dentier en Or""}]",,101,101
+10379,translation,"[""item"",""546"",""name"",""zh-Hant"",null,null]",text,"""金子做的假牙""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""金假牙""}]",,101,101
+10380,translation,"[""item"",""547"",""name"",""de"",null,null]",text,"""Liftöffner""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Aufzugsschlüssel""}]",,101,101
+10381,translation,"[""item"",""547"",""name"",""es"",null,null]",text,"""Llave ascensor""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Ascensor""}]",,101,101
+10382,translation,"[""item"",""547"",""name"",""es-419"",null,null]",text,"""Llave ascensor""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Ascensor""}]",,101,101
+10383,translation,"[""item"",""547"",""name"",""fr"",null,null]",text,"""Clé Asc.""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Clé Ascenseur""}]",,101,101
+10384,translation,"[""item"",""547"",""name"",""it"",null,null]",text,"""Chiave Asc.""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Chiave ascensore""}]",,101,101
+10385,translation,"[""item"",""547"",""name"",""zh-Hant"",null,null]",text,"""電梯的鑰匙""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""電梯鑰匙""}]",,101,101
+10386,translation,"[""item"",""548"",""name"",""de"",null,null]",text,"""Silph-Scope""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Silph Scope""}]",,101,101
+10387,translation,"[""item"",""548"",""name"",""es"",null,null]",text,"""Scope Silph""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Visor Silph""}]",,101,101
+10388,translation,"[""item"",""548"",""name"",""es-419"",null,null]",text,"""Scope Silph""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Visor Silph""}]",,101,101
+10389,translation,"[""item"",""548"",""name"",""zh-Hant"",null,null]",text,"""幻影透視鏡""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""西爾佛檢視鏡""}]",,101,101
+10390,translation,"[""item"",""549"",""name"",""it"",null,null]",text,"""Pokévip""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""PokéVIP""}]",,101,101
+10391,translation,"[""item"",""550"",""name"",""de"",null,null]",text,"""VM/TM-Box""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""TM-Box""}]",,101,101
+10392,translation,"[""item"",""550"",""name"",""es"",null,null]",text,"""Tubo MT/MO""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Estuche de MT""}]",,101,101
+10393,translation,"[""item"",""550"",""name"",""es-419"",null,null]",text,"""Tubo MT/MO""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Estuche de MT""}]",,101,101
+10394,translation,"[""item"",""550"",""name"",""it"",null,null]",text,"""Porta-MT""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Porta MT""}]",,101,101
+10395,translation,"[""item"",""551"",""name"",""es"",null,null]",text,"""Saco bayas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Saco Bayas""}]",,101,101
+10396,translation,"[""item"",""551"",""name"",""es-419"",null,null]",text,"""Saco bayas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Saco Bayas""}]",,101,101

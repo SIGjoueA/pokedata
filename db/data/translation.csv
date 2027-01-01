@@ -11706,6 +11706,16 @@ item,426,name,ja,,,ポフィンケース,1
 item,426,name,ko,,,포핀케이스,1
 item,426,name,zh-Hans,,,宝芬盒,1
 item,426,name,zh-Hant,,,寶芬盒,1
+item,427,name,de,,,Fahrrad,1
+item,427,name,en,,,Bicycle,1
+item,427,name,es,,,Bicicleta,1
+item,427,name,es-419,,,Bicicleta,1
+item,427,name,fr,,,Bicyclette,1
+item,427,name,it,,,Bicicletta,1
+item,427,name,ja,,,じてんしゃ,1
+item,427,name,ko,,,자전거,1
+item,427,name,zh-Hans,,,自行车,1
+item,427,name,zh-Hant,,,自行車,1
 item,428,name,de,,,Hotelschlüssel,1
 item,428,name,en,,,Suite Key,1
 item,428,name,es,,,Llave de la Suite,1
@@ -12586,6 +12596,16 @@ item,542,name,ja,,,デボンスコープ,1
 item,542,name,ko,,,데봉스코프,1
 item,542,name,zh-Hans,,,得文侦测镜,1
 item,542,name,zh-Hant,,,得文偵測鏡,1
+item,543,name,de,,,Eichs Paket,1
+item,543,name,en,,,Oak's Parcel,1
+item,543,name,es,,,Correo Oak,1
+item,543,name,es-419,,,Correo Oak,1
+item,543,name,fr,,,Colis Chen,1
+item,543,name,it,,,Pacco di Oak,1
+item,543,name,ja,,,おとどけもの,1
+item,543,name,ko,,,전해줄물건,1
+item,543,name,zh-Hans,,,包裹,1
+item,543,name,zh-Hant,,,包裹,1
 item,544,name,de,,,Pokéflöte,1
 item,544,name,en,,,Poké Flute,1
 item,544,name,es,,,Pokéflauta,1
@@ -12596,6 +12616,116 @@ item,544,name,ja,,,ポケモンのふえ,1
 item,544,name,ko,,,포켓몬피리,1
 item,544,name,zh-Hans,,,宝可梦之笛,1
 item,544,name,zh-Hant,,,寶可夢之笛,1
+item,545,name,de,,,Rad-Coupon,1
+item,545,name,en,,,Bike Voucher,1
+item,545,name,es,,,Bono bici,1
+item,545,name,es-419,,,Bono bici,1
+item,545,name,fr,,,Bon Commande,1
+item,545,name,it,,,Buono Bici,1
+item,545,name,ja,,,ひきかえけん,1
+item,545,name,ko,,,교환권,1
+item,545,name,zh-Hans,,,兑换券,1
+item,545,name,zh-Hant,,,兌換券,1
+item,546,name,de,,,Goldzähne,1
+item,546,name,en,,,Gold Teeth,1
+item,546,name,es,,,Dientes oro,1
+item,546,name,es-419,,,Dientes oro,1
+item,546,name,fr,,,Dent d'Or,1
+item,546,name,it,,,Denti d'oro,1
+item,546,name,ja,,,きんのいれば,1
+item,546,name,ko,,,금틀니,1
+item,546,name,zh-Hans,,,金假牙,1
+item,546,name,zh-Hant,,,金子做的假牙,1
+item,547,name,de,,,Liftöffner,1
+item,547,name,en,,,Lift Key,1
+item,547,name,es,,,Llave ascensor,1
+item,547,name,es-419,,,Llave ascensor,1
+item,547,name,fr,,,Clé Asc.,1
+item,547,name,it,,,Chiave Asc.,1
+item,547,name,ja,,,エレベータのカギ,1
+item,547,name,ko,,,엘리베이터열쇠,1
+item,547,name,zh-Hans,,,电梯钥匙,1
+item,547,name,zh-Hant,,,電梯的鑰匙,1
+item,548,name,de,,,Silph-Scope,1
+item,548,name,en,,,Silph Scope,1
+item,548,name,es,,,Scope Silph,1
+item,548,name,es-419,,,Scope Silph,1
+item,548,name,fr,,,Scope Sylphe,1
+item,548,name,it,,,Spettrosonda,1
+item,548,name,ja,,,シルフスコープ,1
+item,548,name,ko,,,실프스코프,1
+item,548,name,zh-Hans,,,西尔佛检视镜,1
+item,548,name,zh-Hant,,,幻影透視鏡,1
+item,549,name,de,,,Ruhmesdatei,1
+item,549,name,en,,,Fame Checker,1
+item,549,name,es,,,Memorín,1
+item,549,name,es-419,,,Memorín,1
+item,549,name,fr,,,Memorydex,1
+item,549,name,it,,,Pokévip,1
+item,549,name,ja,,,ボイスチェッカー,1
+item,549,name,ko,,,보이스체커,1
+item,549,name,zh-Hans,,,声音记录器,1
+item,549,name,zh-Hant,,,聲音記錄器,1
+item,550,name,de,,,VM/TM-Box,1
+item,550,name,en,,,TM Case,1
+item,550,name,es,,,Tubo MT/MO,1
+item,550,name,es-419,,,Tubo MT/MO,1
+item,550,name,fr,,,Boîte CT,1
+item,550,name,it,,,Porta-MT,1
+item,550,name,ja,,,わざマシンケース,1
+item,550,name,ko,,,기술머신케이스,1
+item,550,name,zh-Hans,,,招式学习器盒,1
+item,550,name,zh-Hant,,,招式學習器盒,1
+item,551,name,de,,,Beerentüte,1
+item,551,name,en,,,Berry Pouch,1
+item,551,name,es,,,Saco bayas,1
+item,551,name,es-419,,,Saco bayas,1
+item,551,name,fr,,,Sac à Baies,1
+item,551,name,it,,,Portabacche,1
+item,551,name,ja,,,きのみぶくろ,1
+item,551,name,ko,,,열매주머니,1
+item,551,name,zh-Hans,,,树果袋,1
+item,551,name,zh-Hant,,,果實袋,1
+item,552,name,de,,,Lehrkanal,1
+item,552,name,en,,,Teachy TV,1
+item,552,name,es,,,Poké Tele,1
+item,552,name,es-419,,,Poké Tele,1
+item,552,name,fr,,,TV ABC,1
+item,552,name,it,,,Pokétivù,1
+item,552,name,ja,,,おしえテレビ,1
+item,552,name,ko,,,가르침TV,1
+item,552,name,zh-Hans,,,教学电视,1
+item,552,name,zh-Hant,,,教學電視,1
+item,553,name,de,,,Tri-Pass,1
+item,553,name,en,,,Tri-Pass,1
+item,553,name,es,,,Tri-Ticket,1
+item,553,name,es-419,,,Tri-Ticket,1
+item,553,name,fr,,,Tri-Passe,1
+item,553,name,it,,,Tris Pass,1
+item,553,name,ja,,,トライパス,1
+item,553,name,ko,,,트라이패스,1
+item,553,name,zh-Hans,,,三岛通行船券,1
+item,553,name,zh-Hant,,,三島通行證,1
+item,554,name,de,,,Bunt-Pass,1
+item,554,name,en,,,Rainbow Pass,1
+item,554,name,es,,,Iris-Ticket,1
+item,554,name,es-419,,,Iris-Ticket,1
+item,554,name,fr,,,Passe Prisme,1
+item,554,name,it,,,Sette Pass,1
+item,554,name,ja,,,レインボーパス,1
+item,554,name,ko,,,레인보우패스,1
+item,554,name,zh-Hans,,,七彩通行船券,1
+item,554,name,zh-Hant,,,七島通行證,1
+item,555,name,de,,,Tee,1
+item,555,name,en,,,Tea,1
+item,555,name,es,,,Té,1
+item,555,name,es-419,,,Té,1
+item,555,name,fr,,,Thé,1
+item,555,name,it,,,Tè,1
+item,555,name,ja,,,おちゃ,1
+item,555,name,ko,,,차,1
+item,555,name,zh-Hans,,,茶,1
+item,555,name,zh-Hant,,,茶,1
 item,556,name,de,,,Geheimticket,1
 item,556,name,en,,,MysticTicket,1
 item,556,name,es,,,Misti-Ticket,1
@@ -12626,6 +12756,26 @@ item,558,name,ja,,,こないれ,1
 item,558,name,ko,,,가루상자,1
 item,558,name,zh-Hans,,,粉末收集瓶,1
 item,558,name,zh-Hant,,,粉末收集瓶,1
+item,559,name,de,,,Rubin,1
+item,559,name,en,,,Ruby,1
+item,559,name,es,,,Rubí,1
+item,559,name,es-419,,,Rubí,1
+item,559,name,fr,,,Rubis,1
+item,559,name,it,,,Rubino,1
+item,559,name,ja,,,ルビー,1
+item,559,name,ko,,,루비,1
+item,559,name,zh-Hans,,,红宝石,1
+item,559,name,zh-Hant,,,紅寶石,1
+item,560,name,de,,,Saphir,1
+item,560,name,en,,,Sapphire,1
+item,560,name,es,,,Zafiro,1
+item,560,name,es-419,,,Zafiro,1
+item,560,name,fr,,,Saphir,1
+item,560,name,it,,,Zaffiro,1
+item,560,name,ja,,,サファイア,1
+item,560,name,ko,,,사파이어,1
+item,560,name,zh-Hans,,,蓝宝石,1
+item,560,name,zh-Hant,,,藍寶石,1
 item,561,name,de,,,Magmaemblem,1
 item,561,name,en,,,Magma Emblem,1
 item,561,name,es,,,Signo Magma,1

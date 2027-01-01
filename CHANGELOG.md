@@ -3,6 +3,13 @@
 Généré depuis `db/data/update_log.csv` par `scripts/changelog.py`. Le détail ligne à ligne est dans `update_log_item` (base SQLite) et `api/v1/meta/changelog.json`.
 
 
+## 2027.01.01.6 — Lot 9x (objets jeu par jeu, lot #16) : tous les objets du sac de Pokémon Rouge Feu / Vert Feuille
+
+- Type : release · schéma 1.12.0 · 2027-01-01T11:16:39Z → 2027-01-01T11:16:39Z (UTC)
+- Import et vérification : 1025 espèces, 1706 formes, 17497 lignes forme×jeu, 651 évolutions, 7460 entrées de Pokédex régionaux, 953 capacités, 10521 lignes capacité×jeu, 2061 CT/CS/DT, 644543 lignes de movesets, 904 lieux, 73415 rencontres, 55304 lignes de disponibilité, 1515 formes GO, 435 attaques GO, 10112 lignes de movesets GO, 24 coûts d'échange GO, 16 planchers d'IV GO, 56 paliers de raid, 7142 boss de raid, 432 multiplicateurs de types, 367 constantes de combat, 166 modificateurs de terrain, 192 effets d'altération, 25 natures, 4174 sorties GO, 88102 traductions ; 8336 écarts notés ; 456 données (re)vérifiées.
+- Statuts de vérification : disputed 86, game-data 313304, majority 5019, manual 1908, single-source 12750, unanimous 95631
+- Lignes : species 1025, form 1706, form_game 17497, form_ability 31019, ability 314, evolution 651, evolution_method 8432, pokedex_entry 7460, item 2131, move 953, move_game 10521, machine 2061, learnset 644543, location 904, encounter 73415, availability 55304, shiny_rule 23, translation 88102, discrepancy 8336, type_efficacy 432, battle_constant 367, field_effect_modifier 166, status_condition_effect 192, nature 25, move_effect_stat 1123, move_variant_link 5068, raid_tier 56, raid_boss 7142
+
 ## 2027.01.01.5 — Lot 9w (objets jeu par jeu, lot #15) : tous les objets du sac de Pokémon Émeraude
 
 - Type : release · schéma 1.12.0 · 2027-01-01T09:57:35Z → 2027-01-01T09:57:35Z (UTC)
