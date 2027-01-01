@@ -28406,6 +28406,15 @@ item,2279,name,ja,,,ロゼルのみ,1
 item,2279,name,ko,,,로셀열매,1
 item,2279,name,zh-Hans,,,洛玫果,1
 item,2279,name,zh-Hant,,,洛玫果,1
+item,10007,name,de,,,GO-Safariball,1
+item,10007,name,en,,,GO Safari Ball,1
+item,10007,name,es,,,Safari GO Ball,1
+item,10007,name,es-419,,,Safaribola GO,1
+item,10007,name,fr,,,Safari GO Ball,1
+item,10007,name,it,,,Safari GO Ball,1
+item,10007,name,ja,,,GOサファリボール,1
+item,10007,name,ko,,,GO사파리볼,1
+item,10007,name,zh-Hant,,,GO狩獵球,1
 item,10115,name,de,,,GS-Ball,1
 item,10115,name,en,,,GS Ball,1
 item,10115,name,es,,,GS Ball,1
@@ -28576,6 +28585,323 @@ item,10189,name,ja,,,まぼろしメール,1
 item,10189,name,ko,,,환상의 메일,1
 item,10189,name,zh-Hans,,,梦幻邮件,1
 item,10189,name,zh-Hant,,,夢幻郵件,1
+item,10302,name,de,,,Dyna-Pilz,1
+item,10302,name,en,,,Max Mushroom,1
+item,10302,name,es,,,Maxiseta,1
+item,10302,name,es-419,,,Maxihongo,1
+item,10302,name,fr,,,Maxi Champi,1
+item,10302,name,it,,,Fungomax,1
+item,10302,name,ja,,,ダイキノコ,1
+item,10302,name,ko,,,다이버섯,1
+item,10302,name,zh-Hant,,,極巨菇菇,1
+item,10303,name,de,,,Glücks-Klimbim,1
+item,10303,name,en,,,Lucky Trinket,1
+item,10303,name,es,,,Recuerdo Suerte,1
+item,10303,name,es-419,,,Adorno Suerte,1
+item,10303,name,fr,,,Bibelot Chance,1
+item,10303,name,it,,,Portafortuna,1
+item,10303,name,ja,,,キラチャーム,1
+item,10303,name,ko,,,반짝이 참,1
+item,10303,name,zh-Hant,,,亮晶晶首飾,1
+item,10401,name,de,,,Rauch,1
+item,10401,name,en,,,Incense,1
+item,10401,name,es,,,Incienso,1
+item,10401,name,es-419,,,Incienso,1
+item,10401,name,fr,,,Encens,1
+item,10401,name,it,,,Aroma,1
+item,10401,name,ja,,,おこう,1
+item,10401,name,ko,,,향로,1
+item,10401,name,zh-Hant,,,薰香,1
+item,10405,name,de,,,Wunderbox,1
+item,10405,name,en,,,Mystery Box,1
+item,10405,name,es,,,Caja Misteriosa,1
+item,10405,name,es-419,,,Caja Misteriosa,1
+item,10405,name,fr,,,Boîte Mystère,1
+item,10405,name,it,,,Pacco sorpresa,1
+item,10405,name,ja,,,ふしぎなはこ,1
+item,10405,name,ko,,,이상한 상자,1
+item,10405,name,zh-Hant,,,神秘盒子,1
+item,10406,name,de,,,Täglicher Abenteuerrauch,1
+item,10406,name,en,,,Daily Adventure Incense,1
+item,10406,name,es,,,Incienso de aventura diario,1
+item,10406,name,es-419,,,Incienso de Aventura Diario,1
+item,10406,name,fr,,,Encens d’aventure quotidienne,1
+item,10406,name,it,,,Aroma avventura giornaliera,1
+item,10406,name,ja,,,おさんぽおこう,1
+item,10406,name,ko,,,산책향로,1
+item,10406,name,zh-Hant,,,散步小薰香,1
+item,10407,name,de,,,Münztasche,1
+item,10407,name,en,,,Coin Bag,1
+item,10407,name,es,,,Cofre de Monedas,1
+item,10407,name,es-419,,,Cofre de Monedas,1
+item,10407,name,fr,,,Sac de pièces,1
+item,10407,name,it,,,Portamonete,1
+item,10407,name,ja,,,だいじなたからばこ,1
+item,10407,name,ko,,,소중한 보물 상자,1
+item,10407,name,zh-Hant,,,重要的寶箱,1
+item,10501,name,de,,,Lockmodul,1
+item,10501,name,en,,,Lure Module,1
+item,10501,name,es,,,Módulo Cebo,1
+item,10501,name,es-419,,,Módulo Señuelo,1
+item,10501,name,fr,,,Module Leurre,1
+item,10501,name,it,,,Modulo esca,1
+item,10501,name,ja,,,ルアーモジュール,1
+item,10501,name,ko,,,루어모듈,1
+item,10501,name,zh-Hant,,,誘餌模組,1
+item,10502,name,de,,,Gletscher-Lockmodul,1
+item,10502,name,en,,,Glacial Lure Module,1
+item,10502,name,es,,,Módulo Cebo Glaciar,1
+item,10502,name,es-419,,,Módulo Señuelo Glaciar,1
+item,10502,name,fr,,,Leurre Glacial,1
+item,10502,name,it,,,Modulo esca glaciale,1
+item,10502,name,ja,,,アイスルアー,1
+item,10502,name,ko,,,아이스 루어모듈,1
+item,10502,name,zh-Hant,,,冰寒誘餌模組,1
+item,10503,name,de,,,Moos-Lockmodul,1
+item,10503,name,en,,,Mossy Lure Module,1
+item,10503,name,es,,,Módulo Cebo Musgoso,1
+item,10503,name,es-419,,,Módulo Señuelo Musgoso,1
+item,10503,name,fr,,,Leurre Moussu,1
+item,10503,name,it,,,Modulo esca silvestre,1
+item,10503,name,ja,,,ハーブルアー,1
+item,10503,name,ko,,,허브 루어모듈,1
+item,10503,name,zh-Hant,,,藥草誘餌模組,1
+item,10504,name,de,,,Magnet-Lockmodul,1
+item,10504,name,en,,,Magnetic Lure Module,1
+item,10504,name,es,,,Módulo Cebo Magnético,1
+item,10504,name,es-419,,,Módulo Señuelo Magnético,1
+item,10504,name,fr,,,Leurre Magnétique,1
+item,10504,name,it,,,Modulo esca magnetico,1
+item,10504,name,ja,,,マグネットルアー,1
+item,10504,name,ko,,,마그네틱 루어모듈,1
+item,10504,name,zh-Hant,,,磁鐵誘餌模組,1
+item,10505,name,de,,,Regen-Lockmodul,1
+item,10505,name,en,,,Rainy Lure Module,1
+item,10505,name,es,,,Módulo Cebo Lluvioso,1
+item,10505,name,es-419,,,Módulo Señuelo Lluvioso,1
+item,10505,name,fr,,,Leurre Pluvieux,1
+item,10505,name,it,,,Modulo esca pluviale,1
+item,10505,name,ja,,,レイニールアー,1
+item,10505,name,ko,,,레이니 루어모듈,1
+item,10505,name,zh-Hant,,,雨露誘餌模組,1
+item,10506,name,de,,,Gold-Lockmodul,1
+item,10506,name,en,,,Golden Lure Module,1
+item,10506,name,es,,,Módulo Cebo Dorado,1
+item,10506,name,es-419,,,Módulo Señuelo Dorado,1
+item,10506,name,fr,,,Module Leurre Doré,1
+item,10506,name,it,,,Modulo esca dorato,1
+item,10506,name,ja,,,おうごんルアー,1
+item,10506,name,ko,,,황금 루어모듈,1
+item,10506,name,zh-Hant,,,黃金誘餌模組,1
+item,10709,name,de,,,Knursp,1
+item,10709,name,en,,,Poffin,1
+item,10709,name,es,,,Pokocho,1
+item,10709,name,es-419,,,Pokocho,1
+item,10709,name,fr,,,Poffin,1
+item,10709,name,it,,,Poffin,1
+item,10709,name,ja,,,ポフィン,1
+item,10709,name,ko,,,포핀,1
+item,10709,name,zh-Hant,,,寶芬,1
+item,10802,name,de,,,Sticker,1
+item,10802,name,en,,,Stickers,1
+item,10802,name,es,,,Pegatinas,1
+item,10802,name,es-419,,,Calcomanías,1
+item,10802,name,fr,,,Stickers,1
+item,10802,name,it,,,Adesivi,1
+item,10802,name,ja,,,ステッカー,1
+item,10802,name,ko,,,스티커,1
+item,10802,name,zh-Hant,,,貼圖,1
+item,10803,name,de,,,Postkartenbuch,1
+item,10803,name,en,,,Postcard Book,1
+item,10803,name,es,,,Álbum de postales,1
+item,10803,name,es-419,,,Álbum de postales,1
+item,10803,name,fr,,,Album de Cartes postales,1
+item,10803,name,it,,,Album delle cartoline,1
+item,10803,name,ja,,,ポストカードブック,1
+item,10803,name,ko,,,엽서 앨범,1
+item,10803,name,zh-Hant,,,明信片收納冊,1
+item,10901,name,de,,,Brutmaschine ∞,1
+item,10901,name,en,,,Incubator ∞,1
+item,10901,name,es,,,Incubadora ∞,1
+item,10901,name,es-419,,,Incubadora ∞,1
+item,10901,name,fr,,,Incubateur ∞,1
+item,10901,name,it,,,Incubatrice ∞,1
+item,10901,name,ja,,,ムゲンふかそうち,1
+item,10901,name,ko,,,무한 부화장치,1
+item,10901,name,zh-Hant,,,無限孵化器,1
+item,10902,name,de,,,Ei-Brutmaschine,1
+item,10902,name,en,,,Egg Incubator,1
+item,10902,name,es,,,Incubadora,1
+item,10902,name,es-419,,,Incubadora,1
+item,10902,name,fr,,,Incubateur,1
+item,10902,name,it,,,Incubatrice Uova,1
+item,10902,name,ja,,,ふかそうち,1
+item,10902,name,ko,,,부화장치,1
+item,10902,name,zh-Hant,,,孵化器,1
+item,10903,name,de,,,Super-Brutmaschine,1
+item,10903,name,en,,,Super Incubator,1
+item,10903,name,es,,,Superincubadora,1
+item,10903,name,es-419,,,Superincubadora,1
+item,10903,name,fr,,,Super-Incubateur,1
+item,10903,name,it,,,Superincubatrice,1
+item,10903,name,ja,,,スーパーふかそうち,1
+item,10903,name,ko,,,슈퍼 부화장치,1
+item,10903,name,zh-Hant,,,超級孵化器,1
+item,10904,name,en,,,Timed Incubator,1
+item,10904,name,ja,,,ジゲンふかそうち,1
+item,11106,name,de,,,Sinnoh-Stein,1
+item,11106,name,en,,,Sinnoh Stone,1
+item,11106,name,es,,,Piedra Sinnoh,1
+item,11106,name,es-419,,,Piedra Sinnoh,1
+item,11106,name,fr,,,Pierre Sinnoh,1
+item,11106,name,it,,,Pietra Sinnoh,1
+item,11106,name,ja,,,シンオウのいし,1
+item,11106,name,ko,,,신오의 돌,1
+item,11106,name,zh-Hant,,,神奧之石,1
+item,11107,name,de,,,Einall-Stein,1
+item,11107,name,en,,,Unova Stone,1
+item,11107,name,es,,,Piedra Teselia,1
+item,11107,name,es-419,,,Piedra Unova,1
+item,11107,name,fr,,,Pierre Unys,1
+item,11107,name,it,,,Pietra Unima,1
+item,11107,name,ja,,,イッシュのいし,1
+item,11107,name,ko,,,하나의 돌,1
+item,11107,name,zh-Hant,,,合眾之石,1
+item,11201,name,de,,,Sofort-TM,1
+item,11201,name,en,,,Fast TM,1
+item,11201,name,es,,,MT de ataque rápido,1
+item,11201,name,es-419,,,MT de ataque rápido,1
+item,11201,name,fr,,,CT Attaque Immédiate,1
+item,11201,name,it,,,MT attacco veloce,1
+item,11201,name,ja,,,わざマシン ノーマル,1
+item,11201,name,ko,,,기술머신노말,1
+item,11201,name,zh-Hant,,,一般招式學習器,1
+item,11202,name,de,,,Lade-TM,1
+item,11202,name,en,,,Charged TM,1
+item,11202,name,es,,,MT de ataque cargado,1
+item,11202,name,es-419,,,MT de ataque cargado,1
+item,11202,name,fr,,,CT Attaque Chargée,1
+item,11202,name,it,,,MT attacco caricato,1
+item,11202,name,ja,,,わざマシン スペシャル,1
+item,11202,name,ko,,,기술머신스페셜,1
+item,11202,name,zh-Hant,,,特殊招式學習器,1
+item,11203,name,de,,,Top-Sofort-TM,1
+item,11203,name,en,,,Elite Fast TM,1
+item,11203,name,es,,,MT élite de ataque rápido,1
+item,11203,name,es-419,,,MT élite de ataque rápido,1
+item,11203,name,fr,,,CT Attaque Immédiate d’élite,1
+item,11203,name,it,,,MT attacco veloce fuoriclasse,1
+item,11203,name,ja,,,すごいわざマシン  ノーマル,1
+item,11203,name,ko,,,대단한 기술머신노말,1
+item,11203,name,zh-Hant,,,厲害一般招式學習器,1
+item,11204,name,de,,,Top-Lade-TM,1
+item,11204,name,en,,,Elite Charged TM,1
+item,11204,name,es,,,MT élite de ataque cargado,1
+item,11204,name,es-419,,,MT élite de ataque cargado,1
+item,11204,name,fr,,,CT Attaque Chargée d’élite,1
+item,11204,name,it,,,MT attacco caricato fuoriclasse,1
+item,11204,name,ja,,,すごいわざマシン スペシャル,1
+item,11204,name,ko,,,대단한 기술머신스페셜,1
+item,11204,name,zh-Hant,,,厲害特殊招式學習器,1
+item,11302,name,de,,,Sonderbonbon XL,1
+item,11302,name,en,,,Rare Candy XL,1
+item,11302,name,es,,,Caramelo Raro ++,1
+item,11302,name,es-419,,,Caramelo Raro XL,1
+item,11302,name,fr,,,Super Bonbon L,1
+item,11302,name,it,,,Caramella Rara L,1
+item,11302,name,ja,,,ふしぎなアメXL,1
+item,11302,name,ko,,,이상한사탕XL,1
+item,11302,name,zh-Hant,,,神奇糖果XL,1
+item,11401,name,de,,,Raid-Pass,1
+item,11401,name,en,,,Raid Pass,1
+item,11401,name,es,,,Pase de incursión,1
+item,11401,name,es-419,,,Pase de Incursión,1
+item,11401,name,fr,,,Passe de Raid,1
+item,11401,name,it,,,Biglietto raid,1
+item,11401,name,ja,,,レイドパス,1
+item,11401,name,ko,,,레이드패스,1
+item,11401,name,zh-Hant,,,團體戰入場券,1
+item,11402,name,de,,,Premium-Kampf-Pass,1
+item,11402,name,en,,,Premium Battle Pass,1
+item,11402,name,es,,,Pase de combate prémium,1
+item,11402,name,es-419,,,Pase de Combate Prémium,1
+item,11402,name,fr,,,Passe de combat premium,1
+item,11402,name,it,,,Biglietto lotta premium,1
+item,11402,name,ja,,,プレミアムバトルパス,1
+item,11402,name,ko,,,프리미엄 배틀패스,1
+item,11402,name,zh-Hant,,,特級對戰入場券,1
+item,11405,name,de,,,Geschenk,1
+item,11405,name,en,,,Gift,1
+item,11405,name,es,,,Regalo,1
+item,11405,name,es-419,,,Regalo,1
+item,11405,name,fr,,,Cadeau,1
+item,11405,name,it,,,Pacco amicizia,1
+item,11405,name,ja,,,ギフト,1
+item,11405,name,ko,,,선물,1
+item,11405,name,zh-Hant,,,友情禮物,1
+item,11406,name,de,,,Team-Medaillon,1
+item,11406,name,en,,,Team Medallion,1
+item,11406,name,es,,,Medallón de Equipos,1
+item,11406,name,es-419,,,Medallón de Equipos,1
+item,11406,name,fr,,,Médaillon d’équipe,1
+item,11406,name,it,,,Medaglione delle squadre,1
+item,11406,name,ja,,,チームへんこう メダリオン,1
+item,11406,name,ko,,,팀변경 메달리온,1
+item,11406,name,zh-Hant,,,轉隊獎章,1
+item,11408,name,de,,,Fern-Raid-Pass,1
+item,11408,name,en,,,Remote Raid Pass,1
+item,11408,name,es,,,Pase de incursión remota,1
+item,11408,name,es-419,,,Pase de Incursión Remota,1
+item,11408,name,fr,,,Passe de Raid à distance,1
+item,11408,name,it,,,Biglietto raid da remoto,1
+item,11408,name,ja,,,リモートレイドパス,1
+item,11408,name,ko,,,리모트 레이드패스,1
+item,11408,name,zh-Hant,,,遠距團體戰入場券,1
+item,11501,name,de,,,Mysteriöses Teil,1
+item,11501,name,en,,,Mysterious Component,1
+item,11501,name,es,,,Componente misterioso,1
+item,11501,name,es-419,,,Componente Misterioso,1
+item,11501,name,fr,,,Élément mystérieux,1
+item,11501,name,it,,,Componente misterioso,1
+item,11501,name,ja,,,ふしぎなパーツ,1
+item,11501,name,ko,,,이상한파츠,1
+item,11501,name,zh-Hant,,,神秘零件,1
+item,11502,name,de,,,Rocket-Radar,1
+item,11502,name,en,,,Rocket Radar,1
+item,11502,name,es,,,Radar Rocket,1
+item,11502,name,es-419,,,Radar Rocket,1
+item,11502,name,fr,,,Radar Rocket,1
+item,11502,name,it,,,Radar Rocket,1
+item,11502,name,ja,,,ロケットレーダー,1
+item,11502,name,ko,,,로켓레이더,1
+item,11502,name,zh-Hant,,,火箭隊雷達,1
+item,11503,name,de,,,Super-Rocket-Radar,1
+item,11503,name,en,,,Super Rocket Radar,1
+item,11503,name,es,,,Superradar Rocket,1
+item,11503,name,es-419,,,Superradar Rocket,1
+item,11503,name,fr,,,Super Radar Rocket,1
+item,11503,name,it,,,Super radar Rocket,1
+item,11503,name,ja,,,スーパーロケットレーダー,1
+item,11503,name,ko,,,슈퍼 로켓레이더,1
+item,11503,name,zh-Hant,,,超級火箭隊雷達,1
+item,11504,name,de,,,Crypto-Scherbe,1
+item,11504,name,en,,,Shadow Shard,1
+item,11504,name,es,,,Esquirla Oscura,1
+item,11504,name,es-419,,,Esquirla Oscura,1
+item,11504,name,fr,,,Fragment obscur,1
+item,11504,name,it,,,Frammento Ombra,1
+item,11504,name,ja,,,シャドウのかけら,1
+item,11504,name,ko,,,그림자의 조각,1
+item,11504,name,zh-Hant,,,暗影碎片,1
+item,11505,name,de,,,Erlöster Edelstein,1
+item,11505,name,en,,,Purified Gem,1
+item,11505,name,es,,,Gema Purificada,1
+item,11505,name,es-419,,,Gema Purificada,1
+item,11505,name,fr,,,Gemme purifiée,1
+item,11505,name,it,,,Gemma purificata,1
+item,11505,name,ja,,,ライトクリスタル,1
+item,11505,name,ko,,,정화 크리스탈,1
+item,11505,name,zh-Hant,,,淨化結晶,1
 item,11608,name,de,,,Zeitruhegabe,1
 item,11608,name,en,,,Time Balm,1
 item,11608,name,es,,,Calmasfera Tiempo,1

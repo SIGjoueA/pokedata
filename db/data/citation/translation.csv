@@ -171906,3 +171906,329 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 864871,translation,"[""item"",""2229"",""name"",""zh-Hans"",null,null]",text,76,"""起源球""",1
 864872,translation,"[""item"",""2229"",""name"",""zh-Hant"",null,null]",text,73,"""起源球""",1
 864873,translation,"[""item"",""2229"",""name"",""zh-Hant"",null,null]",text,76,"""起源球""",1
+864974,translation,"[""item"",""10007"",""name"",""de"",null,null]",text,8793,"""GO-Safariball""",1
+864975,translation,"[""item"",""10007"",""name"",""en"",null,null]",text,8791,"""GO Safari Ball""",1
+864976,translation,"[""item"",""10007"",""name"",""es"",null,null]",text,8798,"""Safari GO Ball""",1
+864977,translation,"[""item"",""10007"",""name"",""es-419"",null,null]",text,8797,"""Safaribola GO""",1
+864978,translation,"[""item"",""10007"",""name"",""fr"",null,null]",text,8792,"""Safari GO Ball""",1
+864979,translation,"[""item"",""10007"",""name"",""it"",null,null]",text,8794,"""Safari GO Ball""",1
+864980,translation,"[""item"",""10007"",""name"",""ja"",null,null]",text,8795,"""GOサファリボール""",1
+864981,translation,"[""item"",""10007"",""name"",""ko"",null,null]",text,8796,"""GO사파리볼""",1
+864982,translation,"[""item"",""10007"",""name"",""zh-Hant"",null,null]",text,8799,"""GO狩獵球""",1
+864983,translation,"[""item"",""10302"",""name"",""de"",null,null]",text,8793,"""Dyna-Pilz""",1
+864984,translation,"[""item"",""10302"",""name"",""en"",null,null]",text,8791,"""Max Mushroom""",1
+864985,translation,"[""item"",""10302"",""name"",""es"",null,null]",text,8798,"""Maxiseta""",1
+864986,translation,"[""item"",""10302"",""name"",""es-419"",null,null]",text,8797,"""Maxihongo""",1
+864987,translation,"[""item"",""10302"",""name"",""fr"",null,null]",text,8792,"""Maxi Champi""",1
+864988,translation,"[""item"",""10302"",""name"",""it"",null,null]",text,8794,"""Fungomax""",1
+864989,translation,"[""item"",""10302"",""name"",""ja"",null,null]",text,8795,"""ダイキノコ""",1
+864990,translation,"[""item"",""10302"",""name"",""ko"",null,null]",text,8796,"""다이버섯""",1
+864991,translation,"[""item"",""10302"",""name"",""zh-Hant"",null,null]",text,8799,"""極巨菇菇""",1
+864992,translation,"[""item"",""10303"",""name"",""de"",null,null]",text,8793,"""Glücks-Klimbim""",1
+864993,translation,"[""item"",""10303"",""name"",""en"",null,null]",text,8791,"""Lucky Trinket""",1
+864994,translation,"[""item"",""10303"",""name"",""es"",null,null]",text,8798,"""Recuerdo Suerte""",1
+864995,translation,"[""item"",""10303"",""name"",""es-419"",null,null]",text,8797,"""Adorno Suerte""",1
+864996,translation,"[""item"",""10303"",""name"",""fr"",null,null]",text,8792,"""Bibelot Chance""",1
+864997,translation,"[""item"",""10303"",""name"",""it"",null,null]",text,8794,"""Portafortuna""",1
+864998,translation,"[""item"",""10303"",""name"",""ja"",null,null]",text,8795,"""キラチャーム""",1
+864999,translation,"[""item"",""10303"",""name"",""ko"",null,null]",text,8796,"""반짝이 참""",1
+865000,translation,"[""item"",""10303"",""name"",""zh-Hant"",null,null]",text,8799,"""亮晶晶首飾""",1
+865001,translation,"[""item"",""10401"",""name"",""de"",null,null]",text,8793,"""Rauch""",1
+865002,translation,"[""item"",""10401"",""name"",""en"",null,null]",text,8791,"""Incense""",1
+865003,translation,"[""item"",""10401"",""name"",""es"",null,null]",text,8798,"""Incienso""",1
+865004,translation,"[""item"",""10401"",""name"",""es-419"",null,null]",text,8797,"""Incienso""",1
+865005,translation,"[""item"",""10401"",""name"",""fr"",null,null]",text,8792,"""Encens""",1
+865006,translation,"[""item"",""10401"",""name"",""it"",null,null]",text,8794,"""Aroma""",1
+865007,translation,"[""item"",""10401"",""name"",""ja"",null,null]",text,8795,"""おこう""",1
+865008,translation,"[""item"",""10401"",""name"",""ko"",null,null]",text,8796,"""향로""",1
+865009,translation,"[""item"",""10401"",""name"",""zh-Hant"",null,null]",text,8799,"""薰香""",1
+865010,translation,"[""item"",""10405"",""name"",""de"",null,null]",text,8793,"""Wunderbox""",1
+865011,translation,"[""item"",""10405"",""name"",""en"",null,null]",text,8791,"""Mystery Box""",1
+865012,translation,"[""item"",""10405"",""name"",""es"",null,null]",text,8798,"""Caja Misteriosa""",1
+865013,translation,"[""item"",""10405"",""name"",""es-419"",null,null]",text,8797,"""Caja Misteriosa""",1
+865014,translation,"[""item"",""10405"",""name"",""fr"",null,null]",text,8792,"""Boîte Mystère""",1
+865015,translation,"[""item"",""10405"",""name"",""it"",null,null]",text,8794,"""Pacco sorpresa""",1
+865016,translation,"[""item"",""10405"",""name"",""ja"",null,null]",text,8795,"""ふしぎなはこ""",1
+865017,translation,"[""item"",""10405"",""name"",""ko"",null,null]",text,8796,"""이상한 상자""",1
+865018,translation,"[""item"",""10405"",""name"",""zh-Hant"",null,null]",text,8799,"""神秘盒子""",1
+865019,translation,"[""item"",""10406"",""name"",""de"",null,null]",text,8793,"""Täglicher Abenteuerrauch""",1
+865020,translation,"[""item"",""10406"",""name"",""en"",null,null]",text,8791,"""Daily Adventure Incense""",1
+865021,translation,"[""item"",""10406"",""name"",""es"",null,null]",text,8798,"""Incienso de aventura diario""",1
+865022,translation,"[""item"",""10406"",""name"",""es-419"",null,null]",text,8797,"""Incienso de Aventura Diario""",1
+865023,translation,"[""item"",""10406"",""name"",""fr"",null,null]",text,8792,"""Encens d’aventure quotidienne""",1
+865024,translation,"[""item"",""10406"",""name"",""it"",null,null]",text,8794,"""Aroma avventura giornaliera""",1
+865025,translation,"[""item"",""10406"",""name"",""ja"",null,null]",text,8795,"""おさんぽおこう""",1
+865026,translation,"[""item"",""10406"",""name"",""ko"",null,null]",text,8796,"""산책향로""",1
+865027,translation,"[""item"",""10406"",""name"",""zh-Hant"",null,null]",text,8799,"""散步小薰香""",1
+865028,translation,"[""item"",""10407"",""name"",""de"",null,null]",text,8793,"""Münztasche""",1
+865029,translation,"[""item"",""10407"",""name"",""en"",null,null]",text,8791,"""Coin Bag""",1
+865030,translation,"[""item"",""10407"",""name"",""es"",null,null]",text,8798,"""Cofre de Monedas""",1
+865031,translation,"[""item"",""10407"",""name"",""es-419"",null,null]",text,8797,"""Cofre de Monedas""",1
+865032,translation,"[""item"",""10407"",""name"",""fr"",null,null]",text,8792,"""Sac de pièces""",1
+865033,translation,"[""item"",""10407"",""name"",""it"",null,null]",text,8794,"""Portamonete""",1
+865034,translation,"[""item"",""10407"",""name"",""ja"",null,null]",text,8795,"""だいじなたからばこ""",1
+865035,translation,"[""item"",""10407"",""name"",""ko"",null,null]",text,8796,"""소중한 보물 상자""",1
+865036,translation,"[""item"",""10407"",""name"",""zh-Hant"",null,null]",text,8799,"""重要的寶箱""",1
+865037,translation,"[""item"",""10501"",""name"",""de"",null,null]",text,8793,"""Lockmodul""",1
+865038,translation,"[""item"",""10501"",""name"",""en"",null,null]",text,8791,"""Lure Module""",1
+865039,translation,"[""item"",""10501"",""name"",""es"",null,null]",text,8798,"""Módulo Cebo""",1
+865040,translation,"[""item"",""10501"",""name"",""es-419"",null,null]",text,8797,"""Módulo Señuelo""",1
+865041,translation,"[""item"",""10501"",""name"",""fr"",null,null]",text,8792,"""Module Leurre""",1
+865042,translation,"[""item"",""10501"",""name"",""it"",null,null]",text,8794,"""Modulo esca""",1
+865043,translation,"[""item"",""10501"",""name"",""ja"",null,null]",text,8795,"""ルアーモジュール""",1
+865044,translation,"[""item"",""10501"",""name"",""ko"",null,null]",text,8796,"""루어모듈""",1
+865045,translation,"[""item"",""10501"",""name"",""zh-Hant"",null,null]",text,8799,"""誘餌模組""",1
+865046,translation,"[""item"",""10502"",""name"",""de"",null,null]",text,8793,"""Gletscher-Lockmodul""",1
+865047,translation,"[""item"",""10502"",""name"",""en"",null,null]",text,8791,"""Glacial Lure Module""",1
+865048,translation,"[""item"",""10502"",""name"",""es"",null,null]",text,8798,"""Módulo Cebo Glaciar""",1
+865049,translation,"[""item"",""10502"",""name"",""es-419"",null,null]",text,8797,"""Módulo Señuelo Glaciar""",1
+865050,translation,"[""item"",""10502"",""name"",""fr"",null,null]",text,8792,"""Leurre Glacial""",1
+865051,translation,"[""item"",""10502"",""name"",""it"",null,null]",text,8794,"""Modulo esca glaciale""",1
+865052,translation,"[""item"",""10502"",""name"",""ja"",null,null]",text,8795,"""アイスルアー""",1
+865053,translation,"[""item"",""10502"",""name"",""ko"",null,null]",text,8796,"""아이스 루어모듈""",1
+865054,translation,"[""item"",""10502"",""name"",""zh-Hant"",null,null]",text,8799,"""冰寒誘餌模組""",1
+865055,translation,"[""item"",""10503"",""name"",""de"",null,null]",text,8793,"""Moos-Lockmodul""",1
+865056,translation,"[""item"",""10503"",""name"",""en"",null,null]",text,8791,"""Mossy Lure Module""",1
+865057,translation,"[""item"",""10503"",""name"",""es"",null,null]",text,8798,"""Módulo Cebo Musgoso""",1
+865058,translation,"[""item"",""10503"",""name"",""es-419"",null,null]",text,8797,"""Módulo Señuelo Musgoso""",1
+865059,translation,"[""item"",""10503"",""name"",""fr"",null,null]",text,8792,"""Leurre Moussu""",1
+865060,translation,"[""item"",""10503"",""name"",""it"",null,null]",text,8794,"""Modulo esca silvestre""",1
+865061,translation,"[""item"",""10503"",""name"",""ja"",null,null]",text,8795,"""ハーブルアー""",1
+865062,translation,"[""item"",""10503"",""name"",""ko"",null,null]",text,8796,"""허브 루어모듈""",1
+865063,translation,"[""item"",""10503"",""name"",""zh-Hant"",null,null]",text,8799,"""藥草誘餌模組""",1
+865064,translation,"[""item"",""10504"",""name"",""de"",null,null]",text,8793,"""Magnet-Lockmodul""",1
+865065,translation,"[""item"",""10504"",""name"",""en"",null,null]",text,8791,"""Magnetic Lure Module""",1
+865066,translation,"[""item"",""10504"",""name"",""es"",null,null]",text,8798,"""Módulo Cebo Magnético""",1
+865067,translation,"[""item"",""10504"",""name"",""es-419"",null,null]",text,8797,"""Módulo Señuelo Magnético""",1
+865068,translation,"[""item"",""10504"",""name"",""fr"",null,null]",text,8792,"""Leurre Magnétique""",1
+865069,translation,"[""item"",""10504"",""name"",""it"",null,null]",text,8794,"""Modulo esca magnetico""",1
+865070,translation,"[""item"",""10504"",""name"",""ja"",null,null]",text,8795,"""マグネットルアー""",1
+865071,translation,"[""item"",""10504"",""name"",""ko"",null,null]",text,8796,"""마그네틱 루어모듈""",1
+865072,translation,"[""item"",""10504"",""name"",""zh-Hant"",null,null]",text,8799,"""磁鐵誘餌模組""",1
+865073,translation,"[""item"",""10505"",""name"",""de"",null,null]",text,8793,"""Regen-Lockmodul""",1
+865074,translation,"[""item"",""10505"",""name"",""en"",null,null]",text,8791,"""Rainy Lure Module""",1
+865075,translation,"[""item"",""10505"",""name"",""es"",null,null]",text,8798,"""Módulo Cebo Lluvioso""",1
+865076,translation,"[""item"",""10505"",""name"",""es-419"",null,null]",text,8797,"""Módulo Señuelo Lluvioso""",1
+865077,translation,"[""item"",""10505"",""name"",""fr"",null,null]",text,8792,"""Leurre Pluvieux""",1
+865078,translation,"[""item"",""10505"",""name"",""it"",null,null]",text,8794,"""Modulo esca pluviale""",1
+865079,translation,"[""item"",""10505"",""name"",""ja"",null,null]",text,8795,"""レイニールアー""",1
+865080,translation,"[""item"",""10505"",""name"",""ko"",null,null]",text,8796,"""레이니 루어모듈""",1
+865081,translation,"[""item"",""10505"",""name"",""zh-Hant"",null,null]",text,8799,"""雨露誘餌模組""",1
+865082,translation,"[""item"",""10506"",""name"",""de"",null,null]",text,8793,"""Gold-Lockmodul""",1
+865083,translation,"[""item"",""10506"",""name"",""en"",null,null]",text,8791,"""Golden Lure Module""",1
+865084,translation,"[""item"",""10506"",""name"",""es"",null,null]",text,8798,"""Módulo Cebo Dorado""",1
+865085,translation,"[""item"",""10506"",""name"",""es-419"",null,null]",text,8797,"""Módulo Señuelo Dorado""",1
+865086,translation,"[""item"",""10506"",""name"",""fr"",null,null]",text,8792,"""Module Leurre Doré""",1
+865087,translation,"[""item"",""10506"",""name"",""it"",null,null]",text,8794,"""Modulo esca dorato""",1
+865088,translation,"[""item"",""10506"",""name"",""ja"",null,null]",text,8795,"""おうごんルアー""",1
+865089,translation,"[""item"",""10506"",""name"",""ko"",null,null]",text,8796,"""황금 루어모듈""",1
+865090,translation,"[""item"",""10506"",""name"",""zh-Hant"",null,null]",text,8799,"""黃金誘餌模組""",1
+865091,translation,"[""item"",""10709"",""name"",""de"",null,null]",text,8793,"""Knursp""",1
+865092,translation,"[""item"",""10709"",""name"",""en"",null,null]",text,8791,"""Poffin""",1
+865093,translation,"[""item"",""10709"",""name"",""es"",null,null]",text,8798,"""Pokocho""",1
+865094,translation,"[""item"",""10709"",""name"",""es-419"",null,null]",text,8797,"""Pokocho""",1
+865095,translation,"[""item"",""10709"",""name"",""fr"",null,null]",text,8792,"""Poffin""",1
+865096,translation,"[""item"",""10709"",""name"",""it"",null,null]",text,8794,"""Poffin""",1
+865097,translation,"[""item"",""10709"",""name"",""ja"",null,null]",text,8795,"""ポフィン""",1
+865098,translation,"[""item"",""10709"",""name"",""ko"",null,null]",text,8796,"""포핀""",1
+865099,translation,"[""item"",""10709"",""name"",""zh-Hant"",null,null]",text,8799,"""寶芬""",1
+865100,translation,"[""item"",""10802"",""name"",""de"",null,null]",text,8793,"""Sticker""",1
+865101,translation,"[""item"",""10802"",""name"",""en"",null,null]",text,8791,"""Stickers""",1
+865102,translation,"[""item"",""10802"",""name"",""es"",null,null]",text,8798,"""Pegatinas""",1
+865103,translation,"[""item"",""10802"",""name"",""es-419"",null,null]",text,8797,"""Calcomanías""",1
+865104,translation,"[""item"",""10802"",""name"",""fr"",null,null]",text,8792,"""Stickers""",1
+865105,translation,"[""item"",""10802"",""name"",""it"",null,null]",text,8794,"""Adesivi""",1
+865106,translation,"[""item"",""10802"",""name"",""ja"",null,null]",text,8795,"""ステッカー""",1
+865107,translation,"[""item"",""10802"",""name"",""ko"",null,null]",text,8796,"""스티커""",1
+865108,translation,"[""item"",""10802"",""name"",""zh-Hant"",null,null]",text,8799,"""貼圖""",1
+865109,translation,"[""item"",""10803"",""name"",""de"",null,null]",text,8793,"""Postkartenbuch""",1
+865110,translation,"[""item"",""10803"",""name"",""en"",null,null]",text,8791,"""Postcard Book""",1
+865111,translation,"[""item"",""10803"",""name"",""es"",null,null]",text,8798,"""Álbum de postales""",1
+865112,translation,"[""item"",""10803"",""name"",""es-419"",null,null]",text,8797,"""Álbum de postales""",1
+865113,translation,"[""item"",""10803"",""name"",""fr"",null,null]",text,8792,"""Album de Cartes postales""",1
+865114,translation,"[""item"",""10803"",""name"",""it"",null,null]",text,8794,"""Album delle cartoline""",1
+865115,translation,"[""item"",""10803"",""name"",""ja"",null,null]",text,8795,"""ポストカードブック""",1
+865116,translation,"[""item"",""10803"",""name"",""ko"",null,null]",text,8796,"""엽서 앨범""",1
+865117,translation,"[""item"",""10803"",""name"",""zh-Hant"",null,null]",text,8799,"""明信片收納冊""",1
+865118,translation,"[""item"",""10901"",""name"",""de"",null,null]",text,8793,"""Brutmaschine ∞""",1
+865119,translation,"[""item"",""10901"",""name"",""en"",null,null]",text,8791,"""Incubator ∞""",1
+865120,translation,"[""item"",""10901"",""name"",""es"",null,null]",text,8798,"""Incubadora ∞""",1
+865121,translation,"[""item"",""10901"",""name"",""es-419"",null,null]",text,8797,"""Incubadora ∞""",1
+865122,translation,"[""item"",""10901"",""name"",""fr"",null,null]",text,8792,"""Incubateur ∞""",1
+865123,translation,"[""item"",""10901"",""name"",""it"",null,null]",text,8794,"""Incubatrice ∞""",1
+865124,translation,"[""item"",""10901"",""name"",""ja"",null,null]",text,8795,"""ムゲンふかそうち""",1
+865125,translation,"[""item"",""10901"",""name"",""ko"",null,null]",text,8796,"""무한 부화장치""",1
+865126,translation,"[""item"",""10901"",""name"",""zh-Hant"",null,null]",text,8799,"""無限孵化器""",1
+865127,translation,"[""item"",""10902"",""name"",""de"",null,null]",text,8793,"""Ei-Brutmaschine""",1
+865128,translation,"[""item"",""10902"",""name"",""en"",null,null]",text,8791,"""Egg Incubator""",1
+865129,translation,"[""item"",""10902"",""name"",""es"",null,null]",text,8798,"""Incubadora""",1
+865130,translation,"[""item"",""10902"",""name"",""es-419"",null,null]",text,8797,"""Incubadora""",1
+865131,translation,"[""item"",""10902"",""name"",""fr"",null,null]",text,8792,"""Incubateur""",1
+865132,translation,"[""item"",""10902"",""name"",""it"",null,null]",text,8794,"""Incubatrice Uova""",1
+865133,translation,"[""item"",""10902"",""name"",""ja"",null,null]",text,8795,"""ふかそうち""",1
+865134,translation,"[""item"",""10902"",""name"",""ko"",null,null]",text,8796,"""부화장치""",1
+865135,translation,"[""item"",""10902"",""name"",""zh-Hant"",null,null]",text,8799,"""孵化器""",1
+865136,translation,"[""item"",""10903"",""name"",""de"",null,null]",text,8793,"""Super-Brutmaschine""",1
+865137,translation,"[""item"",""10903"",""name"",""en"",null,null]",text,8791,"""Super Incubator""",1
+865138,translation,"[""item"",""10903"",""name"",""es"",null,null]",text,8798,"""Superincubadora""",1
+865139,translation,"[""item"",""10903"",""name"",""es-419"",null,null]",text,8797,"""Superincubadora""",1
+865140,translation,"[""item"",""10903"",""name"",""fr"",null,null]",text,8792,"""Super-Incubateur""",1
+865141,translation,"[""item"",""10903"",""name"",""it"",null,null]",text,8794,"""Superincubatrice""",1
+865142,translation,"[""item"",""10903"",""name"",""ja"",null,null]",text,8795,"""スーパーふかそうち""",1
+865143,translation,"[""item"",""10903"",""name"",""ko"",null,null]",text,8796,"""슈퍼 부화장치""",1
+865144,translation,"[""item"",""10903"",""name"",""zh-Hant"",null,null]",text,8799,"""超級孵化器""",1
+865145,translation,"[""item"",""10904"",""name"",""en"",null,null]",text,8790,"""Timed Incubator""",1
+865146,translation,"[""item"",""10904"",""name"",""ja"",null,null]",text,8790,"""ジゲンふかそうち""",1
+865147,translation,"[""item"",""11106"",""name"",""de"",null,null]",text,8793,"""Sinnoh-Stein""",1
+865148,translation,"[""item"",""11106"",""name"",""en"",null,null]",text,8791,"""Sinnoh Stone""",1
+865149,translation,"[""item"",""11106"",""name"",""es"",null,null]",text,8798,"""Piedra Sinnoh""",1
+865150,translation,"[""item"",""11106"",""name"",""es-419"",null,null]",text,8797,"""Piedra Sinnoh""",1
+865151,translation,"[""item"",""11106"",""name"",""fr"",null,null]",text,8792,"""Pierre Sinnoh""",1
+865152,translation,"[""item"",""11106"",""name"",""it"",null,null]",text,8794,"""Pietra Sinnoh""",1
+865153,translation,"[""item"",""11106"",""name"",""ja"",null,null]",text,8795,"""シンオウのいし""",1
+865154,translation,"[""item"",""11106"",""name"",""ko"",null,null]",text,8796,"""신오의 돌""",1
+865155,translation,"[""item"",""11106"",""name"",""zh-Hant"",null,null]",text,8799,"""神奧之石""",1
+865156,translation,"[""item"",""11107"",""name"",""de"",null,null]",text,8793,"""Einall-Stein""",1
+865157,translation,"[""item"",""11107"",""name"",""en"",null,null]",text,8791,"""Unova Stone""",1
+865158,translation,"[""item"",""11107"",""name"",""es"",null,null]",text,8798,"""Piedra Teselia""",1
+865159,translation,"[""item"",""11107"",""name"",""es-419"",null,null]",text,8797,"""Piedra Unova""",1
+865160,translation,"[""item"",""11107"",""name"",""fr"",null,null]",text,8792,"""Pierre Unys""",1
+865161,translation,"[""item"",""11107"",""name"",""it"",null,null]",text,8794,"""Pietra Unima""",1
+865162,translation,"[""item"",""11107"",""name"",""ja"",null,null]",text,8795,"""イッシュのいし""",1
+865163,translation,"[""item"",""11107"",""name"",""ko"",null,null]",text,8796,"""하나의 돌""",1
+865164,translation,"[""item"",""11107"",""name"",""zh-Hant"",null,null]",text,8799,"""合眾之石""",1
+865165,translation,"[""item"",""11201"",""name"",""de"",null,null]",text,8793,"""Sofort-TM""",1
+865166,translation,"[""item"",""11201"",""name"",""en"",null,null]",text,8791,"""Fast TM""",1
+865167,translation,"[""item"",""11201"",""name"",""es"",null,null]",text,8798,"""MT de ataque rápido""",1
+865168,translation,"[""item"",""11201"",""name"",""es-419"",null,null]",text,8797,"""MT de ataque rápido""",1
+865169,translation,"[""item"",""11201"",""name"",""fr"",null,null]",text,8792,"""CT Attaque Immédiate""",1
+865170,translation,"[""item"",""11201"",""name"",""it"",null,null]",text,8794,"""MT attacco veloce""",1
+865171,translation,"[""item"",""11201"",""name"",""ja"",null,null]",text,8795,"""わざマシン ノーマル""",1
+865172,translation,"[""item"",""11201"",""name"",""ko"",null,null]",text,8796,"""기술머신노말""",1
+865173,translation,"[""item"",""11201"",""name"",""zh-Hant"",null,null]",text,8799,"""一般招式學習器""",1
+865174,translation,"[""item"",""11202"",""name"",""de"",null,null]",text,8793,"""Lade-TM""",1
+865175,translation,"[""item"",""11202"",""name"",""en"",null,null]",text,8791,"""Charged TM""",1
+865176,translation,"[""item"",""11202"",""name"",""es"",null,null]",text,8798,"""MT de ataque cargado""",1
+865177,translation,"[""item"",""11202"",""name"",""es-419"",null,null]",text,8797,"""MT de ataque cargado""",1
+865178,translation,"[""item"",""11202"",""name"",""fr"",null,null]",text,8792,"""CT Attaque Chargée""",1
+865179,translation,"[""item"",""11202"",""name"",""it"",null,null]",text,8794,"""MT attacco caricato""",1
+865180,translation,"[""item"",""11202"",""name"",""ja"",null,null]",text,8795,"""わざマシン スペシャル""",1
+865181,translation,"[""item"",""11202"",""name"",""ko"",null,null]",text,8796,"""기술머신스페셜""",1
+865182,translation,"[""item"",""11202"",""name"",""zh-Hant"",null,null]",text,8799,"""特殊招式學習器""",1
+865183,translation,"[""item"",""11203"",""name"",""de"",null,null]",text,8793,"""Top-Sofort-TM""",1
+865184,translation,"[""item"",""11203"",""name"",""en"",null,null]",text,8791,"""Elite Fast TM""",1
+865185,translation,"[""item"",""11203"",""name"",""es"",null,null]",text,8798,"""MT élite de ataque rápido""",1
+865186,translation,"[""item"",""11203"",""name"",""es-419"",null,null]",text,8797,"""MT élite de ataque rápido""",1
+865187,translation,"[""item"",""11203"",""name"",""fr"",null,null]",text,8792,"""CT Attaque Immédiate d’élite""",1
+865188,translation,"[""item"",""11203"",""name"",""it"",null,null]",text,8794,"""MT attacco veloce fuoriclasse""",1
+865189,translation,"[""item"",""11203"",""name"",""ja"",null,null]",text,8795,"""すごいわざマシン  ノーマル""",1
+865190,translation,"[""item"",""11203"",""name"",""ko"",null,null]",text,8796,"""대단한 기술머신노말""",1
+865191,translation,"[""item"",""11203"",""name"",""zh-Hant"",null,null]",text,8799,"""厲害一般招式學習器""",1
+865192,translation,"[""item"",""11204"",""name"",""de"",null,null]",text,8793,"""Top-Lade-TM""",1
+865193,translation,"[""item"",""11204"",""name"",""en"",null,null]",text,8791,"""Elite Charged TM""",1
+865194,translation,"[""item"",""11204"",""name"",""es"",null,null]",text,8798,"""MT élite de ataque cargado""",1
+865195,translation,"[""item"",""11204"",""name"",""es-419"",null,null]",text,8797,"""MT élite de ataque cargado""",1
+865196,translation,"[""item"",""11204"",""name"",""fr"",null,null]",text,8792,"""CT Attaque Chargée d’élite""",1
+865197,translation,"[""item"",""11204"",""name"",""it"",null,null]",text,8794,"""MT attacco caricato fuoriclasse""",1
+865198,translation,"[""item"",""11204"",""name"",""ja"",null,null]",text,8795,"""すごいわざマシン スペシャル""",1
+865199,translation,"[""item"",""11204"",""name"",""ko"",null,null]",text,8796,"""대단한 기술머신스페셜""",1
+865200,translation,"[""item"",""11204"",""name"",""zh-Hant"",null,null]",text,8799,"""厲害特殊招式學習器""",1
+865201,translation,"[""item"",""11302"",""name"",""de"",null,null]",text,8793,"""Sonderbonbon XL""",1
+865202,translation,"[""item"",""11302"",""name"",""en"",null,null]",text,8791,"""Rare Candy XL""",1
+865203,translation,"[""item"",""11302"",""name"",""es"",null,null]",text,8798,"""Caramelo Raro ++""",1
+865204,translation,"[""item"",""11302"",""name"",""es-419"",null,null]",text,8797,"""Caramelo Raro XL""",1
+865205,translation,"[""item"",""11302"",""name"",""fr"",null,null]",text,8792,"""Super Bonbon L""",1
+865206,translation,"[""item"",""11302"",""name"",""it"",null,null]",text,8794,"""Caramella Rara L""",1
+865207,translation,"[""item"",""11302"",""name"",""ja"",null,null]",text,8795,"""ふしぎなアメXL""",1
+865208,translation,"[""item"",""11302"",""name"",""ko"",null,null]",text,8796,"""이상한사탕XL""",1
+865209,translation,"[""item"",""11302"",""name"",""zh-Hant"",null,null]",text,8799,"""神奇糖果XL""",1
+865210,translation,"[""item"",""11401"",""name"",""de"",null,null]",text,8793,"""Raid-Pass""",1
+865211,translation,"[""item"",""11401"",""name"",""en"",null,null]",text,8791,"""Raid Pass""",1
+865212,translation,"[""item"",""11401"",""name"",""es"",null,null]",text,8798,"""Pase de incursión""",1
+865213,translation,"[""item"",""11401"",""name"",""es-419"",null,null]",text,8797,"""Pase de Incursión""",1
+865214,translation,"[""item"",""11401"",""name"",""fr"",null,null]",text,8792,"""Passe de Raid""",1
+865215,translation,"[""item"",""11401"",""name"",""it"",null,null]",text,8794,"""Biglietto raid""",1
+865216,translation,"[""item"",""11401"",""name"",""ja"",null,null]",text,8795,"""レイドパス""",1
+865217,translation,"[""item"",""11401"",""name"",""ko"",null,null]",text,8796,"""레이드패스""",1
+865218,translation,"[""item"",""11401"",""name"",""zh-Hant"",null,null]",text,8799,"""團體戰入場券""",1
+865219,translation,"[""item"",""11402"",""name"",""de"",null,null]",text,8793,"""Premium-Kampf-Pass""",1
+865220,translation,"[""item"",""11402"",""name"",""en"",null,null]",text,8791,"""Premium Battle Pass""",1
+865221,translation,"[""item"",""11402"",""name"",""es"",null,null]",text,8798,"""Pase de combate prémium""",1
+865222,translation,"[""item"",""11402"",""name"",""es-419"",null,null]",text,8797,"""Pase de Combate Prémium""",1
+865223,translation,"[""item"",""11402"",""name"",""fr"",null,null]",text,8792,"""Passe de combat premium""",1
+865224,translation,"[""item"",""11402"",""name"",""it"",null,null]",text,8794,"""Biglietto lotta premium""",1
+865225,translation,"[""item"",""11402"",""name"",""ja"",null,null]",text,8795,"""プレミアムバトルパス""",1
+865226,translation,"[""item"",""11402"",""name"",""ko"",null,null]",text,8796,"""프리미엄 배틀패스""",1
+865227,translation,"[""item"",""11402"",""name"",""zh-Hant"",null,null]",text,8799,"""特級對戰入場券""",1
+865228,translation,"[""item"",""11405"",""name"",""de"",null,null]",text,8793,"""Geschenk""",1
+865229,translation,"[""item"",""11405"",""name"",""en"",null,null]",text,8791,"""Gift""",1
+865230,translation,"[""item"",""11405"",""name"",""es"",null,null]",text,8798,"""Regalo""",1
+865231,translation,"[""item"",""11405"",""name"",""es-419"",null,null]",text,8797,"""Regalo""",1
+865232,translation,"[""item"",""11405"",""name"",""fr"",null,null]",text,8792,"""Cadeau""",1
+865233,translation,"[""item"",""11405"",""name"",""it"",null,null]",text,8794,"""Pacco amicizia""",1
+865234,translation,"[""item"",""11405"",""name"",""ja"",null,null]",text,8795,"""ギフト""",1
+865235,translation,"[""item"",""11405"",""name"",""ko"",null,null]",text,8796,"""선물""",1
+865236,translation,"[""item"",""11405"",""name"",""zh-Hant"",null,null]",text,8799,"""友情禮物""",1
+865237,translation,"[""item"",""11406"",""name"",""de"",null,null]",text,8793,"""Team-Medaillon""",1
+865238,translation,"[""item"",""11406"",""name"",""en"",null,null]",text,8791,"""Team Medallion""",1
+865239,translation,"[""item"",""11406"",""name"",""es"",null,null]",text,8798,"""Medallón de Equipos""",1
+865240,translation,"[""item"",""11406"",""name"",""es-419"",null,null]",text,8797,"""Medallón de Equipos""",1
+865241,translation,"[""item"",""11406"",""name"",""fr"",null,null]",text,8792,"""Médaillon d’équipe""",1
+865242,translation,"[""item"",""11406"",""name"",""it"",null,null]",text,8794,"""Medaglione delle squadre""",1
+865243,translation,"[""item"",""11406"",""name"",""ja"",null,null]",text,8795,"""チームへんこう メダリオン""",1
+865244,translation,"[""item"",""11406"",""name"",""ko"",null,null]",text,8796,"""팀변경 메달리온""",1
+865245,translation,"[""item"",""11406"",""name"",""zh-Hant"",null,null]",text,8799,"""轉隊獎章""",1
+865246,translation,"[""item"",""11408"",""name"",""de"",null,null]",text,8793,"""Fern-Raid-Pass""",1
+865247,translation,"[""item"",""11408"",""name"",""en"",null,null]",text,8791,"""Remote Raid Pass""",1
+865248,translation,"[""item"",""11408"",""name"",""es"",null,null]",text,8798,"""Pase de incursión remota""",1
+865249,translation,"[""item"",""11408"",""name"",""es-419"",null,null]",text,8797,"""Pase de Incursión Remota""",1
+865250,translation,"[""item"",""11408"",""name"",""fr"",null,null]",text,8792,"""Passe de Raid à distance""",1
+865251,translation,"[""item"",""11408"",""name"",""it"",null,null]",text,8794,"""Biglietto raid da remoto""",1
+865252,translation,"[""item"",""11408"",""name"",""ja"",null,null]",text,8795,"""リモートレイドパス""",1
+865253,translation,"[""item"",""11408"",""name"",""ko"",null,null]",text,8796,"""리모트 레이드패스""",1
+865254,translation,"[""item"",""11408"",""name"",""zh-Hant"",null,null]",text,8799,"""遠距團體戰入場券""",1
+865255,translation,"[""item"",""11501"",""name"",""de"",null,null]",text,8793,"""Mysteriöses Teil""",1
+865256,translation,"[""item"",""11501"",""name"",""en"",null,null]",text,8791,"""Mysterious Component""",1
+865257,translation,"[""item"",""11501"",""name"",""es"",null,null]",text,8798,"""Componente misterioso""",1
+865258,translation,"[""item"",""11501"",""name"",""es-419"",null,null]",text,8797,"""Componente Misterioso""",1
+865259,translation,"[""item"",""11501"",""name"",""fr"",null,null]",text,8792,"""Élément mystérieux""",1
+865260,translation,"[""item"",""11501"",""name"",""it"",null,null]",text,8794,"""Componente misterioso""",1
+865261,translation,"[""item"",""11501"",""name"",""ja"",null,null]",text,8795,"""ふしぎなパーツ""",1
+865262,translation,"[""item"",""11501"",""name"",""ko"",null,null]",text,8796,"""이상한파츠""",1
+865263,translation,"[""item"",""11501"",""name"",""zh-Hant"",null,null]",text,8799,"""神秘零件""",1
+865264,translation,"[""item"",""11502"",""name"",""de"",null,null]",text,8793,"""Rocket-Radar""",1
+865265,translation,"[""item"",""11502"",""name"",""en"",null,null]",text,8791,"""Rocket Radar""",1
+865266,translation,"[""item"",""11502"",""name"",""es"",null,null]",text,8798,"""Radar Rocket""",1
+865267,translation,"[""item"",""11502"",""name"",""es-419"",null,null]",text,8797,"""Radar Rocket""",1
+865268,translation,"[""item"",""11502"",""name"",""fr"",null,null]",text,8792,"""Radar Rocket""",1
+865269,translation,"[""item"",""11502"",""name"",""it"",null,null]",text,8794,"""Radar Rocket""",1
+865270,translation,"[""item"",""11502"",""name"",""ja"",null,null]",text,8795,"""ロケットレーダー""",1
+865271,translation,"[""item"",""11502"",""name"",""ko"",null,null]",text,8796,"""로켓레이더""",1
+865272,translation,"[""item"",""11502"",""name"",""zh-Hant"",null,null]",text,8799,"""火箭隊雷達""",1
+865273,translation,"[""item"",""11503"",""name"",""de"",null,null]",text,8793,"""Super-Rocket-Radar""",1
+865274,translation,"[""item"",""11503"",""name"",""en"",null,null]",text,8791,"""Super Rocket Radar""",1
+865275,translation,"[""item"",""11503"",""name"",""es"",null,null]",text,8798,"""Superradar Rocket""",1
+865276,translation,"[""item"",""11503"",""name"",""es-419"",null,null]",text,8797,"""Superradar Rocket""",1
+865277,translation,"[""item"",""11503"",""name"",""fr"",null,null]",text,8792,"""Super Radar Rocket""",1
+865278,translation,"[""item"",""11503"",""name"",""it"",null,null]",text,8794,"""Super radar Rocket""",1
+865279,translation,"[""item"",""11503"",""name"",""ja"",null,null]",text,8795,"""スーパーロケットレーダー""",1
+865280,translation,"[""item"",""11503"",""name"",""ko"",null,null]",text,8796,"""슈퍼 로켓레이더""",1
+865281,translation,"[""item"",""11503"",""name"",""zh-Hant"",null,null]",text,8799,"""超級火箭隊雷達""",1
+865282,translation,"[""item"",""11504"",""name"",""de"",null,null]",text,8793,"""Crypto-Scherbe""",1
+865283,translation,"[""item"",""11504"",""name"",""en"",null,null]",text,8791,"""Shadow Shard""",1
+865284,translation,"[""item"",""11504"",""name"",""es"",null,null]",text,8798,"""Esquirla Oscura""",1
+865285,translation,"[""item"",""11504"",""name"",""es-419"",null,null]",text,8797,"""Esquirla Oscura""",1
+865286,translation,"[""item"",""11504"",""name"",""fr"",null,null]",text,8792,"""Fragment obscur""",1
+865287,translation,"[""item"",""11504"",""name"",""it"",null,null]",text,8794,"""Frammento Ombra""",1
+865288,translation,"[""item"",""11504"",""name"",""ja"",null,null]",text,8795,"""シャドウのかけら""",1
+865289,translation,"[""item"",""11504"",""name"",""ko"",null,null]",text,8796,"""그림자의 조각""",1
+865290,translation,"[""item"",""11504"",""name"",""zh-Hant"",null,null]",text,8799,"""暗影碎片""",1
+865291,translation,"[""item"",""11505"",""name"",""de"",null,null]",text,8793,"""Erlöster Edelstein""",1
+865292,translation,"[""item"",""11505"",""name"",""en"",null,null]",text,8791,"""Purified Gem""",1
+865293,translation,"[""item"",""11505"",""name"",""es"",null,null]",text,8798,"""Gema Purificada""",1
+865294,translation,"[""item"",""11505"",""name"",""es-419"",null,null]",text,8797,"""Gema Purificada""",1
+865295,translation,"[""item"",""11505"",""name"",""fr"",null,null]",text,8792,"""Gemme purifiée""",1
+865296,translation,"[""item"",""11505"",""name"",""it"",null,null]",text,8794,"""Gemma purificata""",1
+865297,translation,"[""item"",""11505"",""name"",""ja"",null,null]",text,8795,"""ライトクリスタル""",1
+865298,translation,"[""item"",""11505"",""name"",""ko"",null,null]",text,8796,"""정화 크리스탈""",1
+865299,translation,"[""item"",""11505"",""name"",""zh-Hant"",null,null]",text,8799,"""淨化結晶""",1
