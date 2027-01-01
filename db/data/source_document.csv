@@ -8766,3 +8766,6 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8781,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_ko.txt,26.10.18,2026-11-25T19:57:08Z,51029a6b36f8c928bd71b99c515e9decfd016cda416da90c50870615c419a6b3
 8782,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_zh-Hans.txt,26.10.18,2026-11-25T19:57:08Z,82a63b92eb62d7f3074fc4f879e6f533263eb556b729115eefe1394cfb431046
 8783,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,309061be09829f7de43c0d15ab8f31121437d9b1662ef968cce4d50753c15d82
+8784,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage1.cs,26.10.18,2026-11-25T19:57:08Z,048adff6b5ad5482566ae53ad3e36f2091feab0a81b04ac45ebd7a6c7691e401
+8785,pokeapi,data/v2/csv/item_game_indices.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,ad7576a23dea4e136ea887f5f04b680abc4f72131812fa011bdddeb54760c653
+8786,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen1/text_ItemsG1_en.txt,26.10.18,2026-11-25T19:57:08Z,ad68656133f7a14db9659c4ac4a82a1c8b3b24b109ad2b9d98116b6183e5ee4f
