@@ -15846,6 +15846,26 @@ item,1005,name,ja,,,つかまえポン,1
 item,1005,name,ko,,,잡기캡슐토이,1
 item,1005,name,zh-Hans,,,捕捉碰碰,1
 item,1005,name,zh-Hant,,,捕捉碰碰,1
+item,1029,name,de,,,Goldblatt,1
+item,1029,name,en,,,Gold Leaf,1
+item,1029,name,es,,,Hoja oro,1
+item,1029,name,es-419,,,Hoja oro,1
+item,1029,name,fr,,,Feuille d'Or,1
+item,1029,name,it,,,Fogliadoro,1
+item,1029,name,ja,,,きんのはっぱ,1
+item,1029,name,ko,,,금빛 나뭇잎,1
+item,1029,name,zh-Hans,,,金色叶子,1
+item,1029,name,zh-Hant,,,金葉,1
+item,1030,name,de,,,Silberblatt,1
+item,1030,name,en,,,Silver Leaf,1
+item,1030,name,es,,,Hoja plata,1
+item,1030,name,es-419,,,Hoja plata,1
+item,1030,name,fr,,,Feuille Arg.,1
+item,1030,name,it,,,Fogliargento,1
+item,1030,name,ja,,,ぎんのはっぱ,1
+item,1030,name,ko,,,은빛 나뭇잎,1
+item,1030,name,zh-Hans,,,银色叶子,1
+item,1030,name,zh-Hant,,,銀葉,1
 item,1039,name,de,,,Marmoria-Kräcker,1
 item,1039,name,en,,,Pewter Crunchies,1
 item,1039,name,es,,,Rokikos,1
@@ -27026,6 +27046,156 @@ item,2279,name,ja,,,ロゼルのみ,1
 item,2279,name,ko,,,로셀열매,1
 item,2279,name,zh-Hans,,,洛玫果,1
 item,2279,name,zh-Hant,,,洛玫果,1
+item,10152,name,de,,,Berserk-Gen,1
+item,10152,name,en,,,Berserk Gene,1
+item,10152,name,es,,,Gen loco,1
+item,10152,name,es-419,,,Gen loco,1
+item,10152,name,fr,,,ADN Berzerk,1
+item,10152,name,it,,,Genefurioso,1
+item,10152,name,ja,,,はかいのいでんし,1
+item,10152,name,ko,,,파괴의 유전자,1
+item,10152,name,zh-Hans,,,破坏基因,1
+item,10152,name,zh-Hant,,,破壞性的遺傳因子,1
+item,10158,name,de,,,Blumenbrief,1
+item,10158,name,en,,,Flower Mail,1
+item,10158,name,es,,,Carta flor,1
+item,10158,name,es-419,,,Carta flor,1
+item,10158,name,fr,,,Letr Fleur,1
+item,10158,name,it,,,Messaggio Fiore,1
+item,10158,name,ja,,,はながらメール,1
+item,10158,name,ko,,,꽃무늬 메일,1
+item,10158,name,zh-Hans,,,花案邮件,1
+item,10158,name,zh-Hant,,,花案郵件,1
+item,10167,name,de,,,Schachtel,1
+item,10167,name,en,,,Normal Box,1
+item,10167,name,es,,,Caja Normal,1
+item,10167,name,es-419,,,Caja Normal,1
+item,10167,name,fr,,,Coffre Nml,1
+item,10167,name,it,,,Scat. Normale,1
+item,10167,name,ja,,,きのはこ,1
+item,10167,name,ko,,,나무상자,1
+item,10167,name,zh-Hans,,,木箱,1
+item,10167,name,zh-Hant,,,木箱,1
+item,10168,name,de,,,Schatulle,1
+item,10168,name,en,,,Gorgeous Box,1
+item,10168,name,es,,,Caja Grande,1
+item,10168,name,es-419,,,Caja Grande,1
+item,10168,name,fr,,,Coffre Luxe,1
+item,10168,name,it,,,Scat. Lusso,1
+item,10168,name,ja,,,きりのはこ,1
+item,10168,name,ko,,,오동나무상자,1
+item,10168,name,zh-Hans,,,桐木箱,1
+item,10168,name,zh-Hant,,,桐木箱,1
+item,10170,name,de,,,Punkt-Band,1
+item,10170,name,en,,,Polkadot Bow,1
+item,10170,name,es,,,Cinta lunares,1
+item,10170,name,es-419,,,Cinta lunares,1
+item,10170,name,fr,,,Ruban à Pois,1
+item,10170,name,it,,,Fiocco Pois,1
+item,10170,name,ja,,,みずたまリボン,1
+item,10170,name,ko,,,물방울 리본,1
+item,10170,name,zh-Hans,,,水玉色之带,1
+item,10170,name,zh-Hant,,,水玉色之帶,1
+item,10180,name,de,,,Ziegelstein,1
+item,10180,name,en,,,Brick Piece,1
+item,10180,name,es,,,Ladrillo,1
+item,10180,name,es-419,,,Ladrillo,1
+item,10180,name,fr,,,Morc. Brique,1
+item,10180,name,it,,,Mattoncino,1
+item,10180,name,ja,,,かわらのかけら,1
+item,10180,name,ko,,,기와조각,1
+item,10180,name,zh-Hans,,,砖瓦碎片,1
+item,10180,name,zh-Hant,,,磚瓦碎片,1
+item,10181,name,de,,,Surferbrief,1
+item,10181,name,en,,,Surf Mail,1
+item,10181,name,es,,,Carta surf,1
+item,10181,name,es-419,,,Carta surf,1
+item,10181,name,fr,,,Letr Surf,1
+item,10181,name,it,,,Messaggio Surf,1
+item,10181,name,ja,,,なみのりメール,1
+item,10181,name,ko,,,파도타기 메일,1
+item,10181,name,zh-Hans,,,冲浪邮件,1
+item,10181,name,zh-Hant,,,衝浪郵件,1
+item,10182,name,de,,,Cyanbrief,1
+item,10182,name,en,,,Litebluemail,1
+item,10182,name,es,,,Carta azul,1
+item,10182,name,es-419,,,Carta azul,1
+item,10182,name,fr,,,Letrbleuciel,1
+item,10182,name,it,,,Messaggio Azzurro,1
+item,10182,name,ja,,,みずいろメール,1
+item,10182,name,ko,,,옥빛 메일,1
+item,10182,name,zh-Hans,,,海洋邮件,1
+item,10182,name,zh-Hant,,,海洋郵件,1
+item,10183,name,de,,,Abbildbrief,1
+item,10183,name,en,,,Portraitmail,1
+item,10183,name,es,,,Carta retrato,1
+item,10183,name,es-419,,,Carta retrato,1
+item,10183,name,fr,,,Letrportrait,1
+item,10183,name,it,,,Messaggio Ritratto,1
+item,10183,name,ja,,,にがおえメール,1
+item,10183,name,ko,,,초상화 메일,1
+item,10183,name,zh-Hans,,,肖像邮件,1
+item,10183,name,zh-Hant,,,肖像郵件,1
+item,10184,name,de,,,Herzbrief,1
+item,10184,name,en,,,Lovely Mail,1
+item,10184,name,es,,,Carta amor,1
+item,10184,name,es-419,,,Carta amor,1
+item,10184,name,fr,,,Letrcharm.,1
+item,10184,name,it,,,Messaggio Dolce,1
+item,10184,name,ja,,,ラブリーメール,1
+item,10184,name,ko,,,러브리 메일,1
+item,10184,name,zh-Hans,,,可爱邮件,1
+item,10184,name,zh-Hant,,,可愛郵件,1
+item,10185,name,de,,,Anara-Brief,1
+item,10185,name,en,,,Eon Mail,1
+item,10185,name,es,,,Carta eón,1
+item,10185,name,es-419,,,Carta eón,1
+item,10185,name,fr,,,Letr Évoli,1
+item,10185,name,it,,,Messaggio Eon,1
+item,10185,name,ja,,,ブイブイメール,1
+item,10185,name,ko,,,브이브이 메일,1
+item,10185,name,zh-Hans,,,伊布邮件,1
+item,10185,name,zh-Hant,,,伊布郵件,1
+item,10186,name,de,,,Morph-Brief,1
+item,10186,name,en,,,Morph Mail,1
+item,10186,name,es,,,Carta morfosis,1
+item,10186,name,es-419,,,Carta morfosis,1
+item,10186,name,fr,,,Letr Morph,1
+item,10186,name,it,,,Messaggio Morph,1
+item,10186,name,ja,,,へんしんメール,1
+item,10186,name,ko,,,변신 메일,1
+item,10186,name,zh-Hans,,,变身邮件,1
+item,10186,name,zh-Hant,,,變身郵件,1
+item,10187,name,de,,,Kobaltbrief,1
+item,10187,name,en,,,Bluesky Mail,1
+item,10187,name,es,,,Carta celeste,1
+item,10187,name,es-419,,,Carta celeste,1
+item,10187,name,fr,,,Letrcielbleu,1
+item,10187,name,it,,,Messaggio Cielo,1
+item,10187,name,ja,,,あおぞらメール,1
+item,10187,name,ko,,,푸른하늘 메일,1
+item,10187,name,zh-Hans,,,蓝天邮件,1
+item,10187,name,zh-Hant,,,藍天郵件,1
+item,10188,name,de,,,Melodiebrief,1
+item,10188,name,en,,,Music Mail,1
+item,10188,name,es,,,Carta música,1
+item,10188,name,es-419,,,Carta música,1
+item,10188,name,fr,,,Letr Musique,1
+item,10188,name,it,,,Messaggio Musica,1
+item,10188,name,ja,,,おんぷメール,1
+item,10188,name,ko,,,음표 메일,1
+item,10188,name,zh-Hans,,,音符邮件,1
+item,10188,name,zh-Hant,,,音符郵件,1
+item,10189,name,de,,,Trugbrief,1
+item,10189,name,en,,,Mirage Mail,1
+item,10189,name,es,,,Carta espejismo,1
+item,10189,name,es-419,,,Carta espejismo,1
+item,10189,name,fr,,,Letr Mirage,1
+item,10189,name,it,,,Messaggio Visione,1
+item,10189,name,ja,,,まぼろしメール,1
+item,10189,name,ko,,,환상의 메일,1
+item,10189,name,zh-Hans,,,梦幻邮件,1
+item,10189,name,zh-Hant,,,夢幻郵件,1
 item,11808,name,de,,,Enigmafragment S,1
 item,11808,name,en,,,Mysterious Shard S,1
 item,11808,name,es,,,Esquirla Extraña S,1

@@ -8335,3 +8335,13 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10394,translation,"[""item"",""550"",""name"",""it"",null,null]",text,"""Porta-MT""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Porta MT""}]",,101,101
 10395,translation,"[""item"",""551"",""name"",""es"",null,null]",text,"""Saco bayas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Saco Bayas""}]",,101,101
 10396,translation,"[""item"",""551"",""name"",""es-419"",null,null]",text,"""Saco bayas""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Saco Bayas""}]",,101,101
+10397,translation,"[""item"",""1029"",""name"",""es"",null,null]",text,"""Hoja oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Hoja de Oro""}]",,102,102
+10398,translation,"[""item"",""1029"",""name"",""es-419"",null,null]",text,"""Hoja oro""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Hoja de Oro""}]",,102,102
+10399,translation,"[""item"",""1029"",""name"",""fr"",null,null]",text,"""Feuille d'Or""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Feuille Dorée""}]",,102,102
+10400,translation,"[""item"",""1029"",""name"",""ko"",null,null]",text,"""금빛 나뭇잎""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""금빛잎사귀""}]",,102,102
+10401,translation,"[""item"",""1029"",""name"",""zh-Hant"",null,null]",text,"""金葉""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""金色葉子""}]",,102,102
+10402,translation,"[""item"",""1030"",""name"",""es"",null,null]",text,"""Hoja plata""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Hoja de Plata""}]",,102,102
+10403,translation,"[""item"",""1030"",""name"",""es-419"",null,null]",text,"""Hoja plata""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Hoja de Plata""}]",,102,102
+10404,translation,"[""item"",""1030"",""name"",""fr"",null,null]",text,"""Feuille Arg.""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Feuille Argentée""}]",,102,102
+10405,translation,"[""item"",""1030"",""name"",""ko"",null,null]",text,"""은빛 나뭇잎""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""은빛잎사귀""}]",,102,102
+10406,translation,"[""item"",""1030"",""name"",""zh-Hant"",null,null]",text,"""銀葉""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""銀色葉子""}]",,102,102

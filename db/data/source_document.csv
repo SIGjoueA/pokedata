@@ -8755,3 +8755,14 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8770,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen3/text_ItemsG3_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,686bcbf5473671d7204b6a114ebdca5bffd6c450635743d46101ef90c6081ba1
 8771,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage3E.cs,26.10.18,2026-11-25T19:57:08Z,3d957605f17b4e26e55bcbaeb50c566dc497daab33d2dc82bf41d3fe376f7ce6
 8772,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage3FRLG.cs,26.10.18,2026-11-25T19:57:08Z,7104b3a7ebbdd8796205844c0174458807e83a256da713926980925072b64c90
+8773,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage2.cs,26.10.18,2026-11-25T19:57:08Z,f520a087d9e9ad634dd501ea14cb430b6b67ba9f7e1cdecae702a4e598f85aa8
+8774,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_ja.txt,26.10.18,2026-11-25T19:57:08Z,24f2725544cd2f330935a034dd0d51001ea26d8cb5d4a5eb6f1ba335a1ca6259
+8775,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_en.txt,26.10.18,2026-11-25T19:57:08Z,4738756661bd7fb0c1a5727db00c08046d0b63f81d5e22a9bb0f5d146e367fc8
+8776,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_fr.txt,26.10.18,2026-11-25T19:57:08Z,239577725edf944c21012ba3fe2d9f7474f2bb524ed7a86dfa31ae52e8abd677
+8777,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_de.txt,26.10.18,2026-11-25T19:57:08Z,5d7ece76680690d2e9066263fb72a0676aea61248102c557a59ad08fa314b643
+8778,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_it.txt,26.10.18,2026-11-25T19:57:08Z,8861fa9dd575f8aa0ec86450aef6f3cf4d1e777f31262d34f5f621ef4802a382
+8779,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_es.txt,26.10.18,2026-11-25T19:57:08Z,8e2aae169d07301e2c51657a88d19af80784800d2b99fcc4dcaf6273fdcfa936
+8780,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_es-419.txt,26.10.18,2026-11-25T19:57:08Z,8e2aae169d07301e2c51657a88d19af80784800d2b99fcc4dcaf6273fdcfa936
+8781,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_ko.txt,26.10.18,2026-11-25T19:57:08Z,51029a6b36f8c928bd71b99c515e9decfd016cda416da90c50870615c419a6b3
+8782,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_zh-Hans.txt,26.10.18,2026-11-25T19:57:08Z,82a63b92eb62d7f3074fc4f879e6f533263eb556b729115eefe1394cfb431046
+8783,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen2/text_ItemsG2_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,309061be09829f7de43c0d15ab8f31121437d9b1662ef968cce4d50753c15d82

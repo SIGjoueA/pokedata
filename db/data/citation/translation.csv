@@ -167858,3 +167858,193 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 859198,translation,"[""item"",""560"",""name"",""ko"",null,null]",text,8768,"""사파이어""",1
 859199,translation,"[""item"",""560"",""name"",""zh-Hans"",null,null]",text,8769,"""蓝宝石""",1
 859200,translation,"[""item"",""560"",""name"",""zh-Hant"",null,null]",text,8770,"""藍寶石""",1
+859440,translation,"[""item"",""10152"",""name"",""de"",null,null]",text,8777,"""Berserk-Gen""",1
+859441,translation,"[""item"",""10152"",""name"",""en"",null,null]",text,8775,"""Berserk Gene""",1
+859442,translation,"[""item"",""10152"",""name"",""es"",null,null]",text,8779,"""Gen loco""",1
+859443,translation,"[""item"",""10152"",""name"",""es-419"",null,null]",text,8780,"""Gen loco""",1
+859444,translation,"[""item"",""10152"",""name"",""fr"",null,null]",text,8776,"""ADN Berzerk""",1
+859445,translation,"[""item"",""10152"",""name"",""it"",null,null]",text,8778,"""Genefurioso""",1
+859446,translation,"[""item"",""10152"",""name"",""ja"",null,null]",text,8774,"""はかいのいでんし""",1
+859447,translation,"[""item"",""10152"",""name"",""ko"",null,null]",text,8781,"""파괴의 유전자""",1
+859448,translation,"[""item"",""10152"",""name"",""zh-Hans"",null,null]",text,8782,"""破坏基因""",1
+859449,translation,"[""item"",""10152"",""name"",""zh-Hant"",null,null]",text,8783,"""破壞性的遺傳因子""",1
+859450,translation,"[""item"",""10158"",""name"",""de"",null,null]",text,8777,"""Blumenbrief""",1
+859451,translation,"[""item"",""10158"",""name"",""en"",null,null]",text,8775,"""Flower Mail""",1
+859452,translation,"[""item"",""10158"",""name"",""es"",null,null]",text,8779,"""Carta flor""",1
+859453,translation,"[""item"",""10158"",""name"",""es-419"",null,null]",text,8780,"""Carta flor""",1
+859454,translation,"[""item"",""10158"",""name"",""fr"",null,null]",text,8776,"""Letr Fleur""",1
+859455,translation,"[""item"",""10158"",""name"",""it"",null,null]",text,8778,"""Messaggio Fiore""",1
+859456,translation,"[""item"",""10158"",""name"",""ja"",null,null]",text,8774,"""はながらメール""",1
+859457,translation,"[""item"",""10158"",""name"",""ko"",null,null]",text,8781,"""꽃무늬 메일""",1
+859458,translation,"[""item"",""10158"",""name"",""zh-Hans"",null,null]",text,8782,"""花案邮件""",1
+859459,translation,"[""item"",""10158"",""name"",""zh-Hant"",null,null]",text,8783,"""花案郵件""",1
+859460,translation,"[""item"",""10167"",""name"",""de"",null,null]",text,8777,"""Schachtel""",1
+859461,translation,"[""item"",""10167"",""name"",""en"",null,null]",text,8775,"""Normal Box""",1
+859462,translation,"[""item"",""10167"",""name"",""es"",null,null]",text,8779,"""Caja Normal""",1
+859463,translation,"[""item"",""10167"",""name"",""es-419"",null,null]",text,8780,"""Caja Normal""",1
+859464,translation,"[""item"",""10167"",""name"",""fr"",null,null]",text,8776,"""Coffre Nml""",1
+859465,translation,"[""item"",""10167"",""name"",""it"",null,null]",text,8778,"""Scat. Normale""",1
+859466,translation,"[""item"",""10167"",""name"",""ja"",null,null]",text,8774,"""きのはこ""",1
+859467,translation,"[""item"",""10167"",""name"",""ko"",null,null]",text,8781,"""나무상자""",1
+859468,translation,"[""item"",""10167"",""name"",""zh-Hans"",null,null]",text,8782,"""木箱""",1
+859469,translation,"[""item"",""10167"",""name"",""zh-Hant"",null,null]",text,8783,"""木箱""",1
+859470,translation,"[""item"",""10168"",""name"",""de"",null,null]",text,8777,"""Schatulle""",1
+859471,translation,"[""item"",""10168"",""name"",""en"",null,null]",text,8775,"""Gorgeous Box""",1
+859472,translation,"[""item"",""10168"",""name"",""es"",null,null]",text,8779,"""Caja Grande""",1
+859473,translation,"[""item"",""10168"",""name"",""es-419"",null,null]",text,8780,"""Caja Grande""",1
+859474,translation,"[""item"",""10168"",""name"",""fr"",null,null]",text,8776,"""Coffre Luxe""",1
+859475,translation,"[""item"",""10168"",""name"",""it"",null,null]",text,8778,"""Scat. Lusso""",1
+859476,translation,"[""item"",""10168"",""name"",""ja"",null,null]",text,8774,"""きりのはこ""",1
+859477,translation,"[""item"",""10168"",""name"",""ko"",null,null]",text,8781,"""오동나무상자""",1
+859478,translation,"[""item"",""10168"",""name"",""zh-Hans"",null,null]",text,8782,"""桐木箱""",1
+859479,translation,"[""item"",""10168"",""name"",""zh-Hant"",null,null]",text,8783,"""桐木箱""",1
+859480,translation,"[""item"",""10170"",""name"",""de"",null,null]",text,8777,"""Punkt-Band""",1
+859481,translation,"[""item"",""10170"",""name"",""en"",null,null]",text,8775,"""Polkadot Bow""",1
+859482,translation,"[""item"",""10170"",""name"",""es"",null,null]",text,8779,"""Cinta lunares""",1
+859483,translation,"[""item"",""10170"",""name"",""es-419"",null,null]",text,8780,"""Cinta lunares""",1
+859484,translation,"[""item"",""10170"",""name"",""fr"",null,null]",text,8776,"""Ruban à Pois""",1
+859485,translation,"[""item"",""10170"",""name"",""it"",null,null]",text,8778,"""Fiocco Pois""",1
+859486,translation,"[""item"",""10170"",""name"",""ja"",null,null]",text,8774,"""みずたまリボン""",1
+859487,translation,"[""item"",""10170"",""name"",""ko"",null,null]",text,8781,"""물방울 리본""",1
+859488,translation,"[""item"",""10170"",""name"",""zh-Hans"",null,null]",text,8782,"""水玉色之带""",1
+859489,translation,"[""item"",""10170"",""name"",""zh-Hant"",null,null]",text,8783,"""水玉色之帶""",1
+859490,translation,"[""item"",""10180"",""name"",""de"",null,null]",text,8777,"""Ziegelstein""",1
+859491,translation,"[""item"",""10180"",""name"",""en"",null,null]",text,8775,"""Brick Piece""",1
+859492,translation,"[""item"",""10180"",""name"",""es"",null,null]",text,8779,"""Ladrillo""",1
+859493,translation,"[""item"",""10180"",""name"",""es-419"",null,null]",text,8780,"""Ladrillo""",1
+859494,translation,"[""item"",""10180"",""name"",""fr"",null,null]",text,8776,"""Morc. Brique""",1
+859495,translation,"[""item"",""10180"",""name"",""it"",null,null]",text,8778,"""Mattoncino""",1
+859496,translation,"[""item"",""10180"",""name"",""ja"",null,null]",text,8774,"""かわらのかけら""",1
+859497,translation,"[""item"",""10180"",""name"",""ko"",null,null]",text,8781,"""기와조각""",1
+859498,translation,"[""item"",""10180"",""name"",""zh-Hans"",null,null]",text,8782,"""砖瓦碎片""",1
+859499,translation,"[""item"",""10180"",""name"",""zh-Hant"",null,null]",text,8783,"""磚瓦碎片""",1
+859500,translation,"[""item"",""10181"",""name"",""de"",null,null]",text,8777,"""Surferbrief""",1
+859501,translation,"[""item"",""10181"",""name"",""en"",null,null]",text,8775,"""Surf Mail""",1
+859502,translation,"[""item"",""10181"",""name"",""es"",null,null]",text,8779,"""Carta surf""",1
+859503,translation,"[""item"",""10181"",""name"",""es-419"",null,null]",text,8780,"""Carta surf""",1
+859504,translation,"[""item"",""10181"",""name"",""fr"",null,null]",text,8776,"""Letr Surf""",1
+859505,translation,"[""item"",""10181"",""name"",""it"",null,null]",text,8778,"""Messaggio Surf""",1
+859506,translation,"[""item"",""10181"",""name"",""ja"",null,null]",text,8774,"""なみのりメール""",1
+859507,translation,"[""item"",""10181"",""name"",""ko"",null,null]",text,8781,"""파도타기 메일""",1
+859508,translation,"[""item"",""10181"",""name"",""zh-Hans"",null,null]",text,8782,"""冲浪邮件""",1
+859509,translation,"[""item"",""10181"",""name"",""zh-Hant"",null,null]",text,8783,"""衝浪郵件""",1
+859510,translation,"[""item"",""10182"",""name"",""de"",null,null]",text,8777,"""Cyanbrief""",1
+859511,translation,"[""item"",""10182"",""name"",""en"",null,null]",text,8775,"""Litebluemail""",1
+859512,translation,"[""item"",""10182"",""name"",""es"",null,null]",text,8779,"""Carta azul""",1
+859513,translation,"[""item"",""10182"",""name"",""es-419"",null,null]",text,8780,"""Carta azul""",1
+859514,translation,"[""item"",""10182"",""name"",""fr"",null,null]",text,8776,"""Letrbleuciel""",1
+859515,translation,"[""item"",""10182"",""name"",""it"",null,null]",text,8778,"""Messaggio Azzurro""",1
+859516,translation,"[""item"",""10182"",""name"",""ja"",null,null]",text,8774,"""みずいろメール""",1
+859517,translation,"[""item"",""10182"",""name"",""ko"",null,null]",text,8781,"""옥빛 메일""",1
+859518,translation,"[""item"",""10182"",""name"",""zh-Hans"",null,null]",text,8782,"""海洋邮件""",1
+859519,translation,"[""item"",""10182"",""name"",""zh-Hant"",null,null]",text,8783,"""海洋郵件""",1
+859520,translation,"[""item"",""10183"",""name"",""de"",null,null]",text,8777,"""Abbildbrief""",1
+859521,translation,"[""item"",""10183"",""name"",""en"",null,null]",text,8775,"""Portraitmail""",1
+859522,translation,"[""item"",""10183"",""name"",""es"",null,null]",text,8779,"""Carta retrato""",1
+859523,translation,"[""item"",""10183"",""name"",""es-419"",null,null]",text,8780,"""Carta retrato""",1
+859524,translation,"[""item"",""10183"",""name"",""fr"",null,null]",text,8776,"""Letrportrait""",1
+859525,translation,"[""item"",""10183"",""name"",""it"",null,null]",text,8778,"""Messaggio Ritratto""",1
+859526,translation,"[""item"",""10183"",""name"",""ja"",null,null]",text,8774,"""にがおえメール""",1
+859527,translation,"[""item"",""10183"",""name"",""ko"",null,null]",text,8781,"""초상화 메일""",1
+859528,translation,"[""item"",""10183"",""name"",""zh-Hans"",null,null]",text,8782,"""肖像邮件""",1
+859529,translation,"[""item"",""10183"",""name"",""zh-Hant"",null,null]",text,8783,"""肖像郵件""",1
+859530,translation,"[""item"",""10184"",""name"",""de"",null,null]",text,8777,"""Herzbrief""",1
+859531,translation,"[""item"",""10184"",""name"",""en"",null,null]",text,8775,"""Lovely Mail""",1
+859532,translation,"[""item"",""10184"",""name"",""es"",null,null]",text,8779,"""Carta amor""",1
+859533,translation,"[""item"",""10184"",""name"",""es-419"",null,null]",text,8780,"""Carta amor""",1
+859534,translation,"[""item"",""10184"",""name"",""fr"",null,null]",text,8776,"""Letrcharm.""",1
+859535,translation,"[""item"",""10184"",""name"",""it"",null,null]",text,8778,"""Messaggio Dolce""",1
+859536,translation,"[""item"",""10184"",""name"",""ja"",null,null]",text,8774,"""ラブリーメール""",1
+859537,translation,"[""item"",""10184"",""name"",""ko"",null,null]",text,8781,"""러브리 메일""",1
+859538,translation,"[""item"",""10184"",""name"",""zh-Hans"",null,null]",text,8782,"""可爱邮件""",1
+859539,translation,"[""item"",""10184"",""name"",""zh-Hant"",null,null]",text,8783,"""可愛郵件""",1
+859540,translation,"[""item"",""10185"",""name"",""de"",null,null]",text,8777,"""Anara-Brief""",1
+859541,translation,"[""item"",""10185"",""name"",""en"",null,null]",text,8775,"""Eon Mail""",1
+859542,translation,"[""item"",""10185"",""name"",""es"",null,null]",text,8779,"""Carta eón""",1
+859543,translation,"[""item"",""10185"",""name"",""es-419"",null,null]",text,8780,"""Carta eón""",1
+859544,translation,"[""item"",""10185"",""name"",""fr"",null,null]",text,8776,"""Letr Évoli""",1
+859545,translation,"[""item"",""10185"",""name"",""it"",null,null]",text,8778,"""Messaggio Eon""",1
+859546,translation,"[""item"",""10185"",""name"",""ja"",null,null]",text,8774,"""ブイブイメール""",1
+859547,translation,"[""item"",""10185"",""name"",""ko"",null,null]",text,8781,"""브이브이 메일""",1
+859548,translation,"[""item"",""10185"",""name"",""zh-Hans"",null,null]",text,8782,"""伊布邮件""",1
+859549,translation,"[""item"",""10185"",""name"",""zh-Hant"",null,null]",text,8783,"""伊布郵件""",1
+859550,translation,"[""item"",""10186"",""name"",""de"",null,null]",text,8777,"""Morph-Brief""",1
+859551,translation,"[""item"",""10186"",""name"",""en"",null,null]",text,8775,"""Morph Mail""",1
+859552,translation,"[""item"",""10186"",""name"",""es"",null,null]",text,8779,"""Carta morfosis""",1
+859553,translation,"[""item"",""10186"",""name"",""es-419"",null,null]",text,8780,"""Carta morfosis""",1
+859554,translation,"[""item"",""10186"",""name"",""fr"",null,null]",text,8776,"""Letr Morph""",1
+859555,translation,"[""item"",""10186"",""name"",""it"",null,null]",text,8778,"""Messaggio Morph""",1
+859556,translation,"[""item"",""10186"",""name"",""ja"",null,null]",text,8774,"""へんしんメール""",1
+859557,translation,"[""item"",""10186"",""name"",""ko"",null,null]",text,8781,"""변신 메일""",1
+859558,translation,"[""item"",""10186"",""name"",""zh-Hans"",null,null]",text,8782,"""变身邮件""",1
+859559,translation,"[""item"",""10186"",""name"",""zh-Hant"",null,null]",text,8783,"""變身郵件""",1
+859560,translation,"[""item"",""10187"",""name"",""de"",null,null]",text,8777,"""Kobaltbrief""",1
+859561,translation,"[""item"",""10187"",""name"",""en"",null,null]",text,8775,"""Bluesky Mail""",1
+859562,translation,"[""item"",""10187"",""name"",""es"",null,null]",text,8779,"""Carta celeste""",1
+859563,translation,"[""item"",""10187"",""name"",""es-419"",null,null]",text,8780,"""Carta celeste""",1
+859564,translation,"[""item"",""10187"",""name"",""fr"",null,null]",text,8776,"""Letrcielbleu""",1
+859565,translation,"[""item"",""10187"",""name"",""it"",null,null]",text,8778,"""Messaggio Cielo""",1
+859566,translation,"[""item"",""10187"",""name"",""ja"",null,null]",text,8774,"""あおぞらメール""",1
+859567,translation,"[""item"",""10187"",""name"",""ko"",null,null]",text,8781,"""푸른하늘 메일""",1
+859568,translation,"[""item"",""10187"",""name"",""zh-Hans"",null,null]",text,8782,"""蓝天邮件""",1
+859569,translation,"[""item"",""10187"",""name"",""zh-Hant"",null,null]",text,8783,"""藍天郵件""",1
+859570,translation,"[""item"",""10188"",""name"",""de"",null,null]",text,8777,"""Melodiebrief""",1
+859571,translation,"[""item"",""10188"",""name"",""en"",null,null]",text,8775,"""Music Mail""",1
+859572,translation,"[""item"",""10188"",""name"",""es"",null,null]",text,8779,"""Carta música""",1
+859573,translation,"[""item"",""10188"",""name"",""es-419"",null,null]",text,8780,"""Carta música""",1
+859574,translation,"[""item"",""10188"",""name"",""fr"",null,null]",text,8776,"""Letr Musique""",1
+859575,translation,"[""item"",""10188"",""name"",""it"",null,null]",text,8778,"""Messaggio Musica""",1
+859576,translation,"[""item"",""10188"",""name"",""ja"",null,null]",text,8774,"""おんぷメール""",1
+859577,translation,"[""item"",""10188"",""name"",""ko"",null,null]",text,8781,"""음표 메일""",1
+859578,translation,"[""item"",""10188"",""name"",""zh-Hans"",null,null]",text,8782,"""音符邮件""",1
+859579,translation,"[""item"",""10188"",""name"",""zh-Hant"",null,null]",text,8783,"""音符郵件""",1
+859580,translation,"[""item"",""10189"",""name"",""de"",null,null]",text,8777,"""Trugbrief""",1
+859581,translation,"[""item"",""10189"",""name"",""en"",null,null]",text,8775,"""Mirage Mail""",1
+859582,translation,"[""item"",""10189"",""name"",""es"",null,null]",text,8779,"""Carta espejismo""",1
+859583,translation,"[""item"",""10189"",""name"",""es-419"",null,null]",text,8780,"""Carta espejismo""",1
+859584,translation,"[""item"",""10189"",""name"",""fr"",null,null]",text,8776,"""Letr Mirage""",1
+859585,translation,"[""item"",""10189"",""name"",""it"",null,null]",text,8778,"""Messaggio Visione""",1
+859586,translation,"[""item"",""10189"",""name"",""ja"",null,null]",text,8774,"""まぼろしメール""",1
+859587,translation,"[""item"",""10189"",""name"",""ko"",null,null]",text,8781,"""환상의 메일""",1
+859588,translation,"[""item"",""10189"",""name"",""zh-Hans"",null,null]",text,8782,"""梦幻邮件""",1
+859589,translation,"[""item"",""10189"",""name"",""zh-Hant"",null,null]",text,8783,"""夢幻郵件""",1
+859590,translation,"[""item"",""1029"",""name"",""de"",null,null]",text,76,"""Goldblatt""",1
+859591,translation,"[""item"",""1029"",""name"",""de"",null,null]",text,8777,"""Goldblatt""",1
+859592,translation,"[""item"",""1029"",""name"",""en"",null,null]",text,76,"""Gold Leaf""",1
+859593,translation,"[""item"",""1029"",""name"",""en"",null,null]",text,8775,"""Gold Leaf""",1
+859594,translation,"[""item"",""1029"",""name"",""es"",null,null]",text,76,"""Hoja de Oro""",0
+859595,translation,"[""item"",""1029"",""name"",""es"",null,null]",text,8779,"""Hoja oro""",1
+859596,translation,"[""item"",""1029"",""name"",""es-419"",null,null]",text,76,"""Hoja de Oro""",0
+859597,translation,"[""item"",""1029"",""name"",""es-419"",null,null]",text,8780,"""Hoja oro""",1
+859598,translation,"[""item"",""1029"",""name"",""fr"",null,null]",text,76,"""Feuille Dorée""",0
+859599,translation,"[""item"",""1029"",""name"",""fr"",null,null]",text,8776,"""Feuille d'Or""",1
+859600,translation,"[""item"",""1029"",""name"",""it"",null,null]",text,76,"""Fogliadoro""",1
+859601,translation,"[""item"",""1029"",""name"",""it"",null,null]",text,8778,"""Fogliadoro""",1
+859602,translation,"[""item"",""1029"",""name"",""ja"",null,null]",text,76,"""きんのはっぱ""",1
+859603,translation,"[""item"",""1029"",""name"",""ja"",null,null]",text,8774,"""きんのはっぱ""",1
+859604,translation,"[""item"",""1029"",""name"",""ko"",null,null]",text,76,"""금빛잎사귀""",0
+859605,translation,"[""item"",""1029"",""name"",""ko"",null,null]",text,8781,"""금빛 나뭇잎""",1
+859606,translation,"[""item"",""1029"",""name"",""zh-Hans"",null,null]",text,76,"""金色叶子""",1
+859607,translation,"[""item"",""1029"",""name"",""zh-Hans"",null,null]",text,8782,"""金色叶子""",1
+859608,translation,"[""item"",""1029"",""name"",""zh-Hant"",null,null]",text,76,"""金色葉子""",0
+859609,translation,"[""item"",""1029"",""name"",""zh-Hant"",null,null]",text,8783,"""金葉""",1
+859610,translation,"[""item"",""1030"",""name"",""de"",null,null]",text,76,"""Silberblatt""",1
+859611,translation,"[""item"",""1030"",""name"",""de"",null,null]",text,8777,"""Silberblatt""",1
+859612,translation,"[""item"",""1030"",""name"",""en"",null,null]",text,76,"""Silver Leaf""",1
+859613,translation,"[""item"",""1030"",""name"",""en"",null,null]",text,8775,"""Silver Leaf""",1
+859614,translation,"[""item"",""1030"",""name"",""es"",null,null]",text,76,"""Hoja de Plata""",0
+859615,translation,"[""item"",""1030"",""name"",""es"",null,null]",text,8779,"""Hoja plata""",1
+859616,translation,"[""item"",""1030"",""name"",""es-419"",null,null]",text,76,"""Hoja de Plata""",0
+859617,translation,"[""item"",""1030"",""name"",""es-419"",null,null]",text,8780,"""Hoja plata""",1
+859618,translation,"[""item"",""1030"",""name"",""fr"",null,null]",text,76,"""Feuille Argentée""",0
+859619,translation,"[""item"",""1030"",""name"",""fr"",null,null]",text,8776,"""Feuille Arg.""",1
+859620,translation,"[""item"",""1030"",""name"",""it"",null,null]",text,76,"""Fogliargento""",1
+859621,translation,"[""item"",""1030"",""name"",""it"",null,null]",text,8778,"""Fogliargento""",1
+859622,translation,"[""item"",""1030"",""name"",""ja"",null,null]",text,76,"""ぎんのはっぱ""",1
+859623,translation,"[""item"",""1030"",""name"",""ja"",null,null]",text,8774,"""ぎんのはっぱ""",1
+859624,translation,"[""item"",""1030"",""name"",""ko"",null,null]",text,76,"""은빛잎사귀""",0
+859625,translation,"[""item"",""1030"",""name"",""ko"",null,null]",text,8781,"""은빛 나뭇잎""",1
+859626,translation,"[""item"",""1030"",""name"",""zh-Hans"",null,null]",text,76,"""银色叶子""",1
+859627,translation,"[""item"",""1030"",""name"",""zh-Hans"",null,null]",text,8782,"""银色叶子""",1
+859628,translation,"[""item"",""1030"",""name"",""zh-Hant"",null,null]",text,76,"""銀色葉子""",0
+859629,translation,"[""item"",""1030"",""name"",""zh-Hant"",null,null]",text,8783,"""銀葉""",1
