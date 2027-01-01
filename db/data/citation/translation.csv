@@ -166432,3 +166432,367 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 853539,translation,"[""item"",""679"",""name"",""zh-Hans"",null,null]",text,76,"""遗忘物""",1
 853540,translation,"[""item"",""679"",""name"",""zh-Hant"",null,null]",text,73,"""遺忘物""",1
 853541,translation,"[""item"",""679"",""name"",""zh-Hant"",null,null]",text,76,"""遺忘物""",1
+854472,translation,"[""item"",""114"",""name"",""de"",null,null]",text,76,"""Wiesenbrief""",1
+854473,translation,"[""item"",""114"",""name"",""de"",null,null]",text,8751,"""Wiesenbrief""",1
+854474,translation,"[""item"",""114"",""name"",""en"",null,null]",text,76,"""Grass Mail""",1
+854475,translation,"[""item"",""114"",""name"",""en"",null,null]",text,8749,"""Grass Mail""",1
+854476,translation,"[""item"",""114"",""name"",""es"",null,null]",text,76,"""Carta Hierba""",1
+854477,translation,"[""item"",""114"",""name"",""es"",null,null]",text,8753,"""Carta Hierba""",1
+854478,translation,"[""item"",""114"",""name"",""es-419"",null,null]",text,76,"""Carta Hierba""",1
+854479,translation,"[""item"",""114"",""name"",""es-419"",null,null]",text,8754,"""Carta Hierba""",1
+854480,translation,"[""item"",""114"",""name"",""fr"",null,null]",text,76,"""Lettre Herbe""",1
+854481,translation,"[""item"",""114"",""name"",""fr"",null,null]",text,8750,"""Lettre Herbe""",1
+854482,translation,"[""item"",""114"",""name"",""it"",null,null]",text,76,"""Mess. Erba""",1
+854483,translation,"[""item"",""114"",""name"",""it"",null,null]",text,8752,"""Mess. Erba""",1
+854484,translation,"[""item"",""114"",""name"",""ja"",null,null]",text,76,"""グラスメール""",1
+854485,translation,"[""item"",""114"",""name"",""ja"",null,null]",text,8748,"""グラスメール""",1
+854486,translation,"[""item"",""114"",""name"",""ko"",null,null]",text,8755,"""잔디메일""",1
+854487,translation,"[""item"",""114"",""name"",""zh-Hans"",null,null]",text,8756,"""青草邮件""",1
+854488,translation,"[""item"",""114"",""name"",""zh-Hant"",null,null]",text,8757,"""青草郵件""",1
+854489,translation,"[""item"",""115"",""name"",""de"",null,null]",text,76,"""Feuerbrief""",1
+854490,translation,"[""item"",""115"",""name"",""de"",null,null]",text,8751,"""Feuerbrief""",1
+854491,translation,"[""item"",""115"",""name"",""en"",null,null]",text,76,"""Flame Mail""",1
+854492,translation,"[""item"",""115"",""name"",""en"",null,null]",text,8749,"""Flame Mail""",1
+854493,translation,"[""item"",""115"",""name"",""es"",null,null]",text,76,"""Carta Fuego""",1
+854494,translation,"[""item"",""115"",""name"",""es"",null,null]",text,8753,"""Carta Fuego""",1
+854495,translation,"[""item"",""115"",""name"",""es-419"",null,null]",text,76,"""Carta Fuego""",1
+854496,translation,"[""item"",""115"",""name"",""es-419"",null,null]",text,8754,"""Carta Fuego""",1
+854497,translation,"[""item"",""115"",""name"",""fr"",null,null]",text,76,"""Lettre Feu""",1
+854498,translation,"[""item"",""115"",""name"",""fr"",null,null]",text,8750,"""Lettre Feu""",1
+854499,translation,"[""item"",""115"",""name"",""it"",null,null]",text,76,"""Mess. Fiamma""",1
+854500,translation,"[""item"",""115"",""name"",""it"",null,null]",text,8752,"""Mess. Fiamma""",1
+854501,translation,"[""item"",""115"",""name"",""ja"",null,null]",text,76,"""フレイムメール""",1
+854502,translation,"[""item"",""115"",""name"",""ja"",null,null]",text,8748,"""フレイムメール""",1
+854503,translation,"[""item"",""115"",""name"",""ko"",null,null]",text,8755,"""플레임메일""",1
+854504,translation,"[""item"",""115"",""name"",""zh-Hans"",null,null]",text,8756,"""火焰邮件""",1
+854505,translation,"[""item"",""115"",""name"",""zh-Hant"",null,null]",text,8757,"""火焰郵件""",1
+854506,translation,"[""item"",""116"",""name"",""de"",null,null]",text,76,"""Wasserbrief""",1
+854507,translation,"[""item"",""116"",""name"",""de"",null,null]",text,8751,"""Wasserbrief""",1
+854508,translation,"[""item"",""116"",""name"",""en"",null,null]",text,76,"""Bubble Mail""",1
+854509,translation,"[""item"",""116"",""name"",""en"",null,null]",text,8749,"""Bubble Mail""",1
+854510,translation,"[""item"",""116"",""name"",""es"",null,null]",text,76,"""Carta Pompas""",1
+854511,translation,"[""item"",""116"",""name"",""es"",null,null]",text,8753,"""Carta Pompas""",1
+854512,translation,"[""item"",""116"",""name"",""es-419"",null,null]",text,76,"""Carta Pompas""",1
+854513,translation,"[""item"",""116"",""name"",""es-419"",null,null]",text,8754,"""Carta Pompas""",1
+854514,translation,"[""item"",""116"",""name"",""fr"",null,null]",text,76,"""Lettre Mer""",1
+854515,translation,"[""item"",""116"",""name"",""fr"",null,null]",text,8750,"""Lettre Mer""",1
+854516,translation,"[""item"",""116"",""name"",""it"",null,null]",text,76,"""Mess. Bolla""",1
+854517,translation,"[""item"",""116"",""name"",""it"",null,null]",text,8752,"""Mess. Bolla""",1
+854518,translation,"[""item"",""116"",""name"",""ja"",null,null]",text,76,"""ブルーメール""",1
+854519,translation,"[""item"",""116"",""name"",""ja"",null,null]",text,8748,"""ブルーメール""",1
+854520,translation,"[""item"",""116"",""name"",""ko"",null,null]",text,8755,"""블루메일""",1
+854521,translation,"[""item"",""116"",""name"",""zh-Hans"",null,null]",text,8756,"""水蓝邮件""",1
+854522,translation,"[""item"",""116"",""name"",""zh-Hant"",null,null]",text,8757,"""水藍郵件""",1
+854523,translation,"[""item"",""117"",""name"",""de"",null,null]",text,76,"""Blütenbrief""",1
+854524,translation,"[""item"",""117"",""name"",""de"",null,null]",text,8751,"""Blütenbrief""",1
+854525,translation,"[""item"",""117"",""name"",""en"",null,null]",text,76,"""Bloom Mail""",1
+854526,translation,"[""item"",""117"",""name"",""en"",null,null]",text,8749,"""Bloom Mail""",1
+854527,translation,"[""item"",""117"",""name"",""es"",null,null]",text,76,"""Carta Flores""",1
+854528,translation,"[""item"",""117"",""name"",""es"",null,null]",text,8753,"""Carta Flores""",1
+854529,translation,"[""item"",""117"",""name"",""es-419"",null,null]",text,76,"""Carta Flores""",1
+854530,translation,"[""item"",""117"",""name"",""es-419"",null,null]",text,8754,"""Carta Flores""",1
+854531,translation,"[""item"",""117"",""name"",""fr"",null,null]",text,76,"""Lett. Pétale""",1
+854532,translation,"[""item"",""117"",""name"",""fr"",null,null]",text,8750,"""Lett. Pétale""",1
+854533,translation,"[""item"",""117"",""name"",""it"",null,null]",text,76,"""Mess. Petalo""",1
+854534,translation,"[""item"",""117"",""name"",""it"",null,null]",text,8752,"""Mess. Petalo""",1
+854535,translation,"[""item"",""117"",""name"",""ja"",null,null]",text,76,"""ブルームメール""",1
+854536,translation,"[""item"",""117"",""name"",""ja"",null,null]",text,8748,"""ブルームメール""",1
+854537,translation,"[""item"",""117"",""name"",""ko"",null,null]",text,8755,"""블룸메일""",1
+854538,translation,"[""item"",""117"",""name"",""zh-Hans"",null,null]",text,8756,"""绽放邮件""",1
+854539,translation,"[""item"",""117"",""name"",""zh-Hant"",null,null]",text,8757,"""綻放郵件""",1
+854540,translation,"[""item"",""118"",""name"",""de"",null,null]",text,76,"""Minenbrief""",1
+854541,translation,"[""item"",""118"",""name"",""de"",null,null]",text,8751,"""Minenbrief""",1
+854542,translation,"[""item"",""118"",""name"",""en"",null,null]",text,76,"""Tunnel Mail""",1
+854543,translation,"[""item"",""118"",""name"",""en"",null,null]",text,8749,"""Tunnel Mail""",1
+854544,translation,"[""item"",""118"",""name"",""es"",null,null]",text,76,"""Carta Mina""",1
+854545,translation,"[""item"",""118"",""name"",""es"",null,null]",text,8753,"""Carta Mina""",1
+854546,translation,"[""item"",""118"",""name"",""es-419"",null,null]",text,76,"""Carta Mina""",1
+854547,translation,"[""item"",""118"",""name"",""es-419"",null,null]",text,8754,"""Carta Mina""",1
+854548,translation,"[""item"",""118"",""name"",""fr"",null,null]",text,76,"""Lettre Mine""",1
+854549,translation,"[""item"",""118"",""name"",""fr"",null,null]",text,8750,"""Lettre Mine""",1
+854550,translation,"[""item"",""118"",""name"",""it"",null,null]",text,76,"""Mess. Tunnel""",1
+854551,translation,"[""item"",""118"",""name"",""it"",null,null]",text,8752,"""Mess. Tunnel""",1
+854552,translation,"[""item"",""118"",""name"",""ja"",null,null]",text,76,"""トンネルメール""",1
+854553,translation,"[""item"",""118"",""name"",""ja"",null,null]",text,8748,"""トンネルメール""",1
+854554,translation,"[""item"",""118"",""name"",""ko"",null,null]",text,8755,"""터널메일""",1
+854555,translation,"[""item"",""118"",""name"",""zh-Hans"",null,null]",text,8756,"""隧道邮件""",1
+854556,translation,"[""item"",""118"",""name"",""zh-Hant"",null,null]",text,8757,"""隧道郵件""",1
+854557,translation,"[""item"",""119"",""name"",""de"",null,null]",text,76,"""Stahlbrief""",1
+854558,translation,"[""item"",""119"",""name"",""de"",null,null]",text,8751,"""Stahlbrief""",1
+854559,translation,"[""item"",""119"",""name"",""en"",null,null]",text,76,"""Steel Mail""",1
+854560,translation,"[""item"",""119"",""name"",""en"",null,null]",text,8749,"""Steel Mail""",1
+854561,translation,"[""item"",""119"",""name"",""es"",null,null]",text,76,"""Carta Acero""",1
+854562,translation,"[""item"",""119"",""name"",""es"",null,null]",text,8753,"""Carta Acero""",1
+854563,translation,"[""item"",""119"",""name"",""es-419"",null,null]",text,76,"""Carta Acero""",1
+854564,translation,"[""item"",""119"",""name"",""es-419"",null,null]",text,8754,"""Carta Acero""",1
+854565,translation,"[""item"",""119"",""name"",""fr"",null,null]",text,76,"""Lettre Acier""",1
+854566,translation,"[""item"",""119"",""name"",""fr"",null,null]",text,8750,"""Lettre Acier""",1
+854567,translation,"[""item"",""119"",""name"",""it"",null,null]",text,76,"""Mess. Lega""",1
+854568,translation,"[""item"",""119"",""name"",""it"",null,null]",text,8752,"""Mess. Lega""",1
+854569,translation,"[""item"",""119"",""name"",""ja"",null,null]",text,76,"""スチールメール""",1
+854570,translation,"[""item"",""119"",""name"",""ja"",null,null]",text,8748,"""スチールメール""",1
+854571,translation,"[""item"",""119"",""name"",""ko"",null,null]",text,8755,"""스틸메일""",1
+854572,translation,"[""item"",""119"",""name"",""zh-Hans"",null,null]",text,8756,"""钢铁邮件""",1
+854573,translation,"[""item"",""119"",""name"",""zh-Hant"",null,null]",text,8757,"""鋼鐵郵件""",1
+854574,translation,"[""item"",""120"",""name"",""de"",null,null]",text,76,"""Rosabrief""",1
+854575,translation,"[""item"",""120"",""name"",""de"",null,null]",text,8751,"""Rosabrief""",1
+854576,translation,"[""item"",""120"",""name"",""en"",null,null]",text,76,"""Heart Mail""",1
+854577,translation,"[""item"",""120"",""name"",""en"",null,null]",text,8749,"""Heart Mail""",1
+854578,translation,"[""item"",""120"",""name"",""es"",null,null]",text,76,"""Car. Corazón""",0
+854579,translation,"[""item"",""120"",""name"",""es"",null,null]",text,8753,"""Carta Corazón""",1
+854580,translation,"[""item"",""120"",""name"",""es-419"",null,null]",text,76,"""Car. Corazón""",0
+854581,translation,"[""item"",""120"",""name"",""es-419"",null,null]",text,8754,"""Carta Corazón""",1
+854582,translation,"[""item"",""120"",""name"",""fr"",null,null]",text,76,"""Lettre Coeur""",1
+854583,translation,"[""item"",""120"",""name"",""fr"",null,null]",text,8750,"""Lettre Coeur""",1
+854584,translation,"[""item"",""120"",""name"",""it"",null,null]",text,76,"""Mess. Cuore""",1
+854585,translation,"[""item"",""120"",""name"",""it"",null,null]",text,8752,"""Mess. Cuore""",1
+854586,translation,"[""item"",""120"",""name"",""ja"",null,null]",text,76,"""ラブラブメール""",1
+854587,translation,"[""item"",""120"",""name"",""ja"",null,null]",text,8748,"""ラブラブメール""",1
+854588,translation,"[""item"",""120"",""name"",""ko"",null,null]",text,8755,"""러브러브메일""",1
+854589,translation,"[""item"",""120"",""name"",""zh-Hans"",null,null]",text,8756,"""甜蜜邮件""",1
+854590,translation,"[""item"",""120"",""name"",""zh-Hant"",null,null]",text,8757,"""甜蜜郵件""",1
+854591,translation,"[""item"",""121"",""name"",""de"",null,null]",text,76,"""Schneebrief""",1
+854592,translation,"[""item"",""121"",""name"",""de"",null,null]",text,8751,"""Schneebrief""",1
+854593,translation,"[""item"",""121"",""name"",""en"",null,null]",text,76,"""Snow Mail""",1
+854594,translation,"[""item"",""121"",""name"",""en"",null,null]",text,8749,"""Snow Mail""",1
+854595,translation,"[""item"",""121"",""name"",""es"",null,null]",text,76,"""Carta Nieve""",1
+854596,translation,"[""item"",""121"",""name"",""es"",null,null]",text,8753,"""Carta Nieve""",1
+854597,translation,"[""item"",""121"",""name"",""es-419"",null,null]",text,76,"""Carta Nieve""",1
+854598,translation,"[""item"",""121"",""name"",""es-419"",null,null]",text,8754,"""Carta Nieve""",1
+854599,translation,"[""item"",""121"",""name"",""fr"",null,null]",text,76,"""Lettre Neige""",1
+854600,translation,"[""item"",""121"",""name"",""fr"",null,null]",text,8750,"""Lettre Neige""",1
+854601,translation,"[""item"",""121"",""name"",""it"",null,null]",text,76,"""Mess. Neve""",1
+854602,translation,"[""item"",""121"",""name"",""it"",null,null]",text,8752,"""Mess. Neve""",1
+854603,translation,"[""item"",""121"",""name"",""ja"",null,null]",text,76,"""ブリザードメール""",1
+854604,translation,"[""item"",""121"",""name"",""ja"",null,null]",text,8748,"""ブリザードメール""",1
+854605,translation,"[""item"",""121"",""name"",""ko"",null,null]",text,8755,"""블리자드메일""",1
+854606,translation,"[""item"",""121"",""name"",""zh-Hans"",null,null]",text,8756,"""暴雪邮件""",1
+854607,translation,"[""item"",""121"",""name"",""zh-Hant"",null,null]",text,8757,"""暴雪郵件""",1
+854608,translation,"[""item"",""122"",""name"",""de"",null,null]",text,76,"""Sternbrief""",1
+854609,translation,"[""item"",""122"",""name"",""de"",null,null]",text,8751,"""Sternbrief""",1
+854610,translation,"[""item"",""122"",""name"",""en"",null,null]",text,76,"""Space Mail""",1
+854611,translation,"[""item"",""122"",""name"",""en"",null,null]",text,8749,"""Space Mail""",1
+854612,translation,"[""item"",""122"",""name"",""es"",null,null]",text,76,"""Car. Sideral""",0
+854613,translation,"[""item"",""122"",""name"",""es"",null,null]",text,8753,"""Carta Sideral""",1
+854614,translation,"[""item"",""122"",""name"",""es-419"",null,null]",text,76,"""Car. Sideral""",0
+854615,translation,"[""item"",""122"",""name"",""es-419"",null,null]",text,8754,"""Carta Sideral""",1
+854616,translation,"[""item"",""122"",""name"",""fr"",null,null]",text,76,"""Lettre Cosmo""",1
+854617,translation,"[""item"",""122"",""name"",""fr"",null,null]",text,8750,"""Lettre Cosmo""",1
+854618,translation,"[""item"",""122"",""name"",""it"",null,null]",text,76,"""Mess. Spazio""",1
+854619,translation,"[""item"",""122"",""name"",""it"",null,null]",text,8752,"""Mess. Spazio""",1
+854620,translation,"[""item"",""122"",""name"",""ja"",null,null]",text,76,"""スペースメール""",1
+854621,translation,"[""item"",""122"",""name"",""ja"",null,null]",text,8748,"""スペースメール""",1
+854622,translation,"[""item"",""122"",""name"",""ko"",null,null]",text,8755,"""스페이스메일""",1
+854623,translation,"[""item"",""122"",""name"",""zh-Hans"",null,null]",text,8756,"""空间邮件""",1
+854624,translation,"[""item"",""122"",""name"",""zh-Hant"",null,null]",text,8757,"""空間郵件""",1
+854625,translation,"[""item"",""123"",""name"",""de"",null,null]",text,76,"""Luftbrief""",1
+854626,translation,"[""item"",""123"",""name"",""de"",null,null]",text,8751,"""Luftbrief""",1
+854627,translation,"[""item"",""123"",""name"",""en"",null,null]",text,76,"""Air Mail""",1
+854628,translation,"[""item"",""123"",""name"",""en"",null,null]",text,8749,"""Air Mail""",1
+854629,translation,"[""item"",""123"",""name"",""es"",null,null]",text,76,"""Carta Aérea""",1
+854630,translation,"[""item"",""123"",""name"",""es"",null,null]",text,8753,"""Carta Aérea""",1
+854631,translation,"[""item"",""123"",""name"",""es-419"",null,null]",text,76,"""Carta Aérea""",1
+854632,translation,"[""item"",""123"",""name"",""es-419"",null,null]",text,8754,"""Carta Aérea""",1
+854633,translation,"[""item"",""123"",""name"",""fr"",null,null]",text,76,"""Lettre Avion""",1
+854634,translation,"[""item"",""123"",""name"",""fr"",null,null]",text,8750,"""Lettre Avion""",1
+854635,translation,"[""item"",""123"",""name"",""it"",null,null]",text,76,"""Mess. Aereo""",1
+854636,translation,"[""item"",""123"",""name"",""it"",null,null]",text,8752,"""Mess. Aereo""",1
+854637,translation,"[""item"",""123"",""name"",""ja"",null,null]",text,76,"""エアメール""",1
+854638,translation,"[""item"",""123"",""name"",""ja"",null,null]",text,8748,"""エアメール""",1
+854639,translation,"[""item"",""123"",""name"",""ko"",null,null]",text,8755,"""에어메일""",1
+854640,translation,"[""item"",""123"",""name"",""zh-Hans"",null,null]",text,8756,"""天空邮件""",1
+854641,translation,"[""item"",""123"",""name"",""zh-Hant"",null,null]",text,8757,"""天空郵件""",1
+854642,translation,"[""item"",""124"",""name"",""de"",null,null]",text,76,"""Mosaikbrief""",1
+854643,translation,"[""item"",""124"",""name"",""de"",null,null]",text,8751,"""Mosaikbrief""",1
+854644,translation,"[""item"",""124"",""name"",""en"",null,null]",text,76,"""Mosaic Mail""",1
+854645,translation,"[""item"",""124"",""name"",""en"",null,null]",text,8749,"""Mosaic Mail""",1
+854646,translation,"[""item"",""124"",""name"",""es"",null,null]",text,76,"""Car. Mosaico""",0
+854647,translation,"[""item"",""124"",""name"",""es"",null,null]",text,8753,"""Carta Mosaico""",1
+854648,translation,"[""item"",""124"",""name"",""es-419"",null,null]",text,76,"""Car. Mosaico""",0
+854649,translation,"[""item"",""124"",""name"",""es-419"",null,null]",text,8754,"""Carta Mosaico""",1
+854650,translation,"[""item"",""124"",""name"",""fr"",null,null]",text,76,"""Lettremosaïk""",0
+854651,translation,"[""item"",""124"",""name"",""fr"",null,null]",text,8750,"""Lettremosaik""",1
+854652,translation,"[""item"",""124"",""name"",""it"",null,null]",text,76,"""Mess. Iride""",1
+854653,translation,"[""item"",""124"",""name"",""it"",null,null]",text,8752,"""Mess. Iride""",1
+854654,translation,"[""item"",""124"",""name"",""ja"",null,null]",text,76,"""モザイクメール""",1
+854655,translation,"[""item"",""124"",""name"",""ja"",null,null]",text,8748,"""モザイクメール""",1
+854656,translation,"[""item"",""124"",""name"",""ko"",null,null]",text,8755,"""모자이크메일""",1
+854657,translation,"[""item"",""124"",""name"",""zh-Hans"",null,null]",text,8756,"""彩嵌邮件""",1
+854658,translation,"[""item"",""124"",""name"",""zh-Hant"",null,null]",text,8757,"""彩嵌郵件""",1
+854659,translation,"[""item"",""125"",""name"",""de"",null,null]",text,76,"""Ziegelbrief""",1
+854660,translation,"[""item"",""125"",""name"",""de"",null,null]",text,8751,"""Ziegelbrief""",1
+854661,translation,"[""item"",""125"",""name"",""en"",null,null]",text,76,"""Brick Mail""",1
+854662,translation,"[""item"",""125"",""name"",""en"",null,null]",text,8749,"""Brick Mail""",1
+854663,translation,"[""item"",""125"",""name"",""es"",null,null]",text,76,"""Carta Pared""",1
+854664,translation,"[""item"",""125"",""name"",""es"",null,null]",text,8753,"""Carta Pared""",1
+854665,translation,"[""item"",""125"",""name"",""es-419"",null,null]",text,76,"""Carta Pared""",1
+854666,translation,"[""item"",""125"",""name"",""es-419"",null,null]",text,8754,"""Carta Pared""",1
+854667,translation,"[""item"",""125"",""name"",""fr"",null,null]",text,76,"""Lettre Brik""",1
+854668,translation,"[""item"",""125"",""name"",""fr"",null,null]",text,8750,"""Lettre Brik""",1
+854669,translation,"[""item"",""125"",""name"",""it"",null,null]",text,76,"""Mess. Muro""",1
+854670,translation,"[""item"",""125"",""name"",""it"",null,null]",text,8752,"""Mess. Muro""",1
+854671,translation,"[""item"",""125"",""name"",""ja"",null,null]",text,76,"""ブリックメール""",1
+854672,translation,"[""item"",""125"",""name"",""ja"",null,null]",text,8748,"""ブリックメール""",1
+854673,translation,"[""item"",""125"",""name"",""ko"",null,null]",text,8755,"""브릭메일""",1
+854674,translation,"[""item"",""125"",""name"",""zh-Hans"",null,null]",text,8756,"""砖块邮件""",1
+854675,translation,"[""item"",""125"",""name"",""zh-Hant"",null,null]",text,8757,"""磚塊郵件""",1
+854676,translation,"[""item"",""406"",""name"",""de"",null,null]",text,73,"""Beutesack""",1
+854677,translation,"[""item"",""406"",""name"",""de"",null,null]",text,76,"""Beutesack""",1
+854678,translation,"[""item"",""406"",""name"",""en"",null,null]",text,73,"""Loot Sack""",1
+854679,translation,"[""item"",""406"",""name"",""en"",null,null]",text,76,"""Loot Sack""",1
+854680,translation,"[""item"",""406"",""name"",""es"",null,null]",text,73,"""Saca Botín""",1
+854681,translation,"[""item"",""406"",""name"",""es"",null,null]",text,76,"""Saca Botín""",1
+854682,translation,"[""item"",""406"",""name"",""es-419"",null,null]",text,73,"""Saco de Botín""",1
+854683,translation,"[""item"",""406"",""name"",""es-419"",null,null]",text,76,"""Saca Botín""",0
+854684,translation,"[""item"",""406"",""name"",""fr"",null,null]",text,73,"""Sac Butin""",1
+854685,translation,"[""item"",""406"",""name"",""fr"",null,null]",text,76,"""Sac Butin""",1
+854686,translation,"[""item"",""406"",""name"",""it"",null,null]",text,73,"""Bottinosacca""",1
+854687,translation,"[""item"",""406"",""name"",""it"",null,null]",text,76,"""Bottinosacca""",1
+854688,translation,"[""item"",""406"",""name"",""ja"",null,null]",text,73,"""たからぶくろ""",1
+854689,translation,"[""item"",""406"",""name"",""ja"",null,null]",text,76,"""たからぶくろ""",1
+854690,translation,"[""item"",""406"",""name"",""ko"",null,null]",text,73,"""보물주머니""",1
+854691,translation,"[""item"",""406"",""name"",""ko"",null,null]",text,76,"""보물주머니""",1
+854692,translation,"[""item"",""406"",""name"",""zh-Hans"",null,null]",text,73,"""宝物袋""",1
+854693,translation,"[""item"",""406"",""name"",""zh-Hans"",null,null]",text,76,"""宝物袋""",1
+854694,translation,"[""item"",""406"",""name"",""zh-Hant"",null,null]",text,73,"""寶物袋""",1
+854695,translation,"[""item"",""406"",""name"",""zh-Hant"",null,null]",text,76,"""寶物袋""",1
+854696,translation,"[""item"",""407"",""name"",""de"",null,null]",text,73,"""Regelbuch""",1
+854697,translation,"[""item"",""407"",""name"",""de"",null,null]",text,76,"""Regelbuch""",1
+854698,translation,"[""item"",""407"",""name"",""en"",null,null]",text,73,"""Rule Book""",1
+854699,translation,"[""item"",""407"",""name"",""en"",null,null]",text,76,"""Rule Book""",1
+854700,translation,"[""item"",""407"",""name"",""es"",null,null]",text,73,"""Reglamento""",1
+854701,translation,"[""item"",""407"",""name"",""es"",null,null]",text,76,"""Reglamento""",1
+854702,translation,"[""item"",""407"",""name"",""es-419"",null,null]",text,73,"""Reglamento""",1
+854703,translation,"[""item"",""407"",""name"",""es-419"",null,null]",text,76,"""Reglamento""",1
+854704,translation,"[""item"",""407"",""name"",""fr"",null,null]",text,73,"""Livre Règles""",1
+854705,translation,"[""item"",""407"",""name"",""fr"",null,null]",text,76,"""Livre Règles""",1
+854706,translation,"[""item"",""407"",""name"",""it"",null,null]",text,73,"""Libro regole""",1
+854707,translation,"[""item"",""407"",""name"",""it"",null,null]",text,76,"""Libro Regole""",0
+854708,translation,"[""item"",""407"",""name"",""ja"",null,null]",text,73,"""ルールブック""",1
+854709,translation,"[""item"",""407"",""name"",""ja"",null,null]",text,76,"""ルールブック""",1
+854710,translation,"[""item"",""407"",""name"",""ko"",null,null]",text,73,"""룰북""",1
+854711,translation,"[""item"",""407"",""name"",""ko"",null,null]",text,76,"""룰북""",1
+854712,translation,"[""item"",""407"",""name"",""zh-Hans"",null,null]",text,73,"""规则书""",1
+854713,translation,"[""item"",""407"",""name"",""zh-Hans"",null,null]",text,76,"""规则书""",1
+854714,translation,"[""item"",""407"",""name"",""zh-Hant"",null,null]",text,73,"""規則書""",1
+854715,translation,"[""item"",""407"",""name"",""zh-Hant"",null,null]",text,76,"""規則書""",1
+854716,translation,"[""item"",""411"",""name"",""de"",null,null]",text,73,"""Stickerkoffer""",1
+854717,translation,"[""item"",""411"",""name"",""de"",null,null]",text,76,"""Stickerkoffer""",1
+854718,translation,"[""item"",""411"",""name"",""en"",null,null]",text,73,"""Sticker Case""",1
+854719,translation,"[""item"",""411"",""name"",""en"",null,null]",text,76,"""Seal Case""",0
+854720,translation,"[""item"",""411"",""name"",""es"",null,null]",text,73,"""Caja de Sellos""",1
+854721,translation,"[""item"",""411"",""name"",""es"",null,null]",text,76,"""Caja Sellos""",0
+854722,translation,"[""item"",""411"",""name"",""es-419"",null,null]",text,73,"""Caja de Stickers""",1
+854723,translation,"[""item"",""411"",""name"",""es-419"",null,null]",text,76,"""Caja Sellos""",0
+854724,translation,"[""item"",""411"",""name"",""fr"",null,null]",text,73,"""Boîte à Sceaux""",1
+854725,translation,"[""item"",""411"",""name"",""fr"",null,null]",text,76,"""Boîte Sceaux""",0
+854726,translation,"[""item"",""411"",""name"",""it"",null,null]",text,73,"""Portabolli""",1
+854727,translation,"[""item"",""411"",""name"",""it"",null,null]",text,76,"""Portabolli""",1
+854728,translation,"[""item"",""411"",""name"",""ja"",null,null]",text,73,"""シールいれ""",1
+854729,translation,"[""item"",""411"",""name"",""ja"",null,null]",text,76,"""シールいれ""",1
+854730,translation,"[""item"",""411"",""name"",""ko"",null,null]",text,73,"""실상자""",1
+854731,translation,"[""item"",""411"",""name"",""ko"",null,null]",text,76,"""실상자""",1
+854732,translation,"[""item"",""411"",""name"",""zh-Hans"",null,null]",text,73,"""贴纸盒""",1
+854733,translation,"[""item"",""411"",""name"",""zh-Hans"",null,null]",text,76,"""贴纸盒""",1
+854734,translation,"[""item"",""411"",""name"",""zh-Hant"",null,null]",text,73,"""貼紙盒""",1
+854735,translation,"[""item"",""411"",""name"",""zh-Hant"",null,null]",text,76,"""貼紙盒""",1
+854736,translation,"[""item"",""412"",""name"",""de"",null,null]",text,73,"""Modekoffer""",1
+854737,translation,"[""item"",""412"",""name"",""de"",null,null]",text,76,"""Modekoffer""",1
+854738,translation,"[""item"",""412"",""name"",""en"",null,null]",text,73,"""Fashion Case""",1
+854739,translation,"[""item"",""412"",""name"",""en"",null,null]",text,76,"""Fashion Case""",1
+854740,translation,"[""item"",""412"",""name"",""es"",null,null]",text,73,"""Caja Corazón""",1
+854741,translation,"[""item"",""412"",""name"",""es"",null,null]",text,76,"""Caja Corazón""",1
+854742,translation,"[""item"",""412"",""name"",""es-419"",null,null]",text,73,"""Caja Corazón""",1
+854743,translation,"[""item"",""412"",""name"",""es-419"",null,null]",text,76,"""Caja Corazón""",1
+854744,translation,"[""item"",""412"",""name"",""fr"",null,null]",text,73,"""Coffret Mode""",1
+854745,translation,"[""item"",""412"",""name"",""fr"",null,null]",text,76,"""Coffret Mode""",1
+854746,translation,"[""item"",""412"",""name"",""it"",null,null]",text,73,"""Scatola chic""",1
+854747,translation,"[""item"",""412"",""name"",""it"",null,null]",text,76,"""Scatola Chic""",0
+854748,translation,"[""item"",""412"",""name"",""ja"",null,null]",text,73,"""アクセサリーいれ""",1
+854749,translation,"[""item"",""412"",""name"",""ja"",null,null]",text,76,"""アクセサリーいれ""",1
+854750,translation,"[""item"",""412"",""name"",""ko"",null,null]",text,73,"""액세서리상자""",1
+854751,translation,"[""item"",""412"",""name"",""ko"",null,null]",text,76,"""액세서리상자""",1
+854752,translation,"[""item"",""412"",""name"",""zh-Hans"",null,null]",text,73,"""饰品盒""",1
+854753,translation,"[""item"",""412"",""name"",""zh-Hans"",null,null]",text,76,"""饰品盒""",1
+854754,translation,"[""item"",""412"",""name"",""zh-Hant"",null,null]",text,73,"""飾品盒""",1
+854755,translation,"[""item"",""412"",""name"",""zh-Hant"",null,null]",text,76,"""飾品盒""",1
+854756,translation,"[""item"",""413"",""name"",""de"",null,null]",text,73,"""Stickertüte""",1
+854757,translation,"[""item"",""413"",""name"",""de"",null,null]",text,76,"""Stickertüte""",1
+854758,translation,"[""item"",""413"",""name"",""en"",null,null]",text,73,"""Sticker Bag""",1
+854759,translation,"[""item"",""413"",""name"",""en"",null,null]",text,76,"""Seal Bag""",0
+854760,translation,"[""item"",""413"",""name"",""es"",null,null]",text,73,"""Bolsa de Sellos""",1
+854761,translation,"[""item"",""413"",""name"",""es"",null,null]",text,76,"""Bolsa Sellos""",0
+854762,translation,"[""item"",""413"",""name"",""es-419"",null,null]",text,73,"""Bolsa de Stickers""",1
+854763,translation,"[""item"",""413"",""name"",""es-419"",null,null]",text,76,"""Bolsa Sellos""",0
+854764,translation,"[""item"",""413"",""name"",""fr"",null,null]",text,73,"""Sac Sceaux""",1
+854765,translation,"[""item"",""413"",""name"",""fr"",null,null]",text,76,"""Sac Sceaux""",1
+854766,translation,"[""item"",""413"",""name"",""it"",null,null]",text,73,"""Bollosacca""",1
+854767,translation,"[""item"",""413"",""name"",""it"",null,null]",text,76,"""Bollosacca""",1
+854768,translation,"[""item"",""413"",""name"",""ja"",null,null]",text,73,"""シールぶくろ""",1
+854769,translation,"[""item"",""413"",""name"",""ja"",null,null]",text,76,"""シールぶくろ""",1
+854770,translation,"[""item"",""413"",""name"",""ko"",null,null]",text,73,"""실주머니""",1
+854771,translation,"[""item"",""413"",""name"",""ko"",null,null]",text,76,"""실주머니""",1
+854772,translation,"[""item"",""413"",""name"",""zh-Hans"",null,null]",text,73,"""贴纸袋""",1
+854773,translation,"[""item"",""413"",""name"",""zh-Hans"",null,null]",text,76,"""贴纸袋""",1
+854774,translation,"[""item"",""413"",""name"",""zh-Hant"",null,null]",text,73,"""貼紙袋""",1
+854775,translation,"[""item"",""413"",""name"",""zh-Hant"",null,null]",text,76,"""貼紙袋""",1
+854776,translation,"[""item"",""418"",""name"",""de"",null,null]",text,73,"""Rote Kette""",1
+854777,translation,"[""item"",""418"",""name"",""de"",null,null]",text,76,"""Rote Kette""",1
+854778,translation,"[""item"",""418"",""name"",""en"",null,null]",text,73,"""Red Chain""",1
+854779,translation,"[""item"",""418"",""name"",""en"",null,null]",text,76,"""Red Chain""",1
+854780,translation,"[""item"",""418"",""name"",""es"",null,null]",text,73,"""Cadena Roja""",1
+854781,translation,"[""item"",""418"",""name"",""es"",null,null]",text,76,"""Cadena Roja""",1
+854782,translation,"[""item"",""418"",""name"",""es-419"",null,null]",text,73,"""Cadena Roja""",1
+854783,translation,"[""item"",""418"",""name"",""es-419"",null,null]",text,76,"""Cadena Roja""",1
+854784,translation,"[""item"",""418"",""name"",""fr"",null,null]",text,73,"""Chaîne Rouge""",1
+854785,translation,"[""item"",""418"",""name"",""fr"",null,null]",text,76,"""Chaîne Rouge""",1
+854786,translation,"[""item"",""418"",""name"",""it"",null,null]",text,73,"""Catena rossa""",1
+854787,translation,"[""item"",""418"",""name"",""it"",null,null]",text,76,"""Rossocatena""",0
+854788,translation,"[""item"",""418"",""name"",""ja"",null,null]",text,73,"""あかいくさり""",1
+854789,translation,"[""item"",""418"",""name"",""ja"",null,null]",text,76,"""あかいくさり""",1
+854790,translation,"[""item"",""418"",""name"",""ko"",null,null]",text,73,"""빨강사슬""",1
+854791,translation,"[""item"",""418"",""name"",""ko"",null,null]",text,76,"""빨강쇠사슬""",0
+854792,translation,"[""item"",""418"",""name"",""zh-Hans"",null,null]",text,73,"""红色锁链""",1
+854793,translation,"[""item"",""418"",""name"",""zh-Hans"",null,null]",text,76,"""红色锁链""",1
+854794,translation,"[""item"",""418"",""name"",""zh-Hant"",null,null]",text,73,"""紅色鎖鏈""",1
+854795,translation,"[""item"",""418"",""name"",""zh-Hant"",null,null]",text,76,"""紅色鎖鏈""",1
+854796,translation,"[""item"",""421"",""name"",""de"",null,null]",text,73,"""Münzkorb""",1
+854797,translation,"[""item"",""421"",""name"",""de"",null,null]",text,76,"""Münzkorb""",1
+854798,translation,"[""item"",""421"",""name"",""en"",null,null]",text,73,"""Coin Case""",1
+854799,translation,"[""item"",""421"",""name"",""en"",null,null]",text,76,"""Coin Case""",1
+854800,translation,"[""item"",""421"",""name"",""es"",null,null]",text,73,"""Monedero""",1
+854801,translation,"[""item"",""421"",""name"",""es"",null,null]",text,76,"""Monedero""",1
+854802,translation,"[""item"",""421"",""name"",""es-419"",null,null]",text,73,"""Monedero""",1
+854803,translation,"[""item"",""421"",""name"",""es-419"",null,null]",text,76,"""Monedero""",1
+854804,translation,"[""item"",""421"",""name"",""fr"",null,null]",text,73,"""Boîte Jetons""",1
+854805,translation,"[""item"",""421"",""name"",""fr"",null,null]",text,76,"""Boîte Jetons""",1
+854806,translation,"[""item"",""421"",""name"",""it"",null,null]",text,73,"""Salvadanaio""",1
+854807,translation,"[""item"",""421"",""name"",""it"",null,null]",text,76,"""Salvadanaio""",1
+854808,translation,"[""item"",""421"",""name"",""ja"",null,null]",text,73,"""コインケース""",1
+854809,translation,"[""item"",""421"",""name"",""ja"",null,null]",text,76,"""コインケース""",1
+854810,translation,"[""item"",""421"",""name"",""ko"",null,null]",text,73,"""동전케이스""",1
+854811,translation,"[""item"",""421"",""name"",""ko"",null,null]",text,76,"""동전케이스""",1
+854812,translation,"[""item"",""421"",""name"",""zh-Hans"",null,null]",text,73,"""代币盒""",1
+854813,translation,"[""item"",""421"",""name"",""zh-Hans"",null,null]",text,76,"""代币盒""",1
+854814,translation,"[""item"",""421"",""name"",""zh-Hant"",null,null]",text,73,"""代幣盒""",1
+854815,translation,"[""item"",""421"",""name"",""zh-Hant"",null,null]",text,76,"""代幣盒""",1
+854816,translation,"[""item"",""433"",""name"",""de"",null,null]",text,73,"""Bootsticket""",1
+854817,translation,"[""item"",""433"",""name"",""de"",null,null]",text,76,"""Bootsticket""",1
+854818,translation,"[""item"",""433"",""name"",""en"",null,null]",text,73,"""S.S. Ticket""",1
+854819,translation,"[""item"",""433"",""name"",""en"",null,null]",text,76,"""S.S. Ticket""",1
+854820,translation,"[""item"",""433"",""name"",""es"",null,null]",text,73,"""Ticket del Barco""",1
+854821,translation,"[""item"",""433"",""name"",""es"",null,null]",text,76,"""Ticket Barco""",0
+854822,translation,"[""item"",""433"",""name"",""es-419"",null,null]",text,73,"""Boleto del Barco""",1
+854823,translation,"[""item"",""433"",""name"",""es-419"",null,null]",text,76,"""Ticket Barco""",0
+854824,translation,"[""item"",""433"",""name"",""fr"",null,null]",text,73,"""Passe Bateau""",1
+854825,translation,"[""item"",""433"",""name"",""fr"",null,null]",text,76,"""Passe Bateau""",1
+854826,translation,"[""item"",""433"",""name"",""it"",null,null]",text,73,"""Biglietto nave""",1
+854827,translation,"[""item"",""433"",""name"",""it"",null,null]",text,76,"""Biglietto nave""",1
+854828,translation,"[""item"",""433"",""name"",""ja"",null,null]",text,73,"""ふねのチケット""",1
+854829,translation,"[""item"",""433"",""name"",""ja"",null,null]",text,76,"""ふねのチケット""",1
+854830,translation,"[""item"",""433"",""name"",""ko"",null,null]",text,73,"""승선티켓""",1
+854831,translation,"[""item"",""433"",""name"",""ko"",null,null]",text,76,"""승선티켓""",1
+854832,translation,"[""item"",""433"",""name"",""zh-Hans"",null,null]",text,73,"""船票""",1
+854833,translation,"[""item"",""433"",""name"",""zh-Hans"",null,null]",text,76,"""船票""",1
+854834,translation,"[""item"",""433"",""name"",""zh-Hant"",null,null]",text,73,"""船票""",1
+854835,translation,"[""item"",""433"",""name"",""zh-Hant"",null,null]",text,76,"""船票""",1

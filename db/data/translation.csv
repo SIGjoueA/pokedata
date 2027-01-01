@@ -8576,6 +8576,126 @@ item,113,name,ja,,,しらたま,1
 item,113,name,ko,,,백옥,1
 item,113,name,zh-Hans,,,白玉宝珠,1
 item,113,name,zh-Hant,,,白玉寶珠,1
+item,114,name,de,,,Wiesenbrief,1
+item,114,name,en,,,Grass Mail,1
+item,114,name,es,,,Carta Hierba,1
+item,114,name,es-419,,,Carta Hierba,1
+item,114,name,fr,,,Lettre Herbe,1
+item,114,name,it,,,Mess. Erba,1
+item,114,name,ja,,,グラスメール,1
+item,114,name,ko,,,잔디메일,1
+item,114,name,zh-Hans,,,青草邮件,1
+item,114,name,zh-Hant,,,青草郵件,1
+item,115,name,de,,,Feuerbrief,1
+item,115,name,en,,,Flame Mail,1
+item,115,name,es,,,Carta Fuego,1
+item,115,name,es-419,,,Carta Fuego,1
+item,115,name,fr,,,Lettre Feu,1
+item,115,name,it,,,Mess. Fiamma,1
+item,115,name,ja,,,フレイムメール,1
+item,115,name,ko,,,플레임메일,1
+item,115,name,zh-Hans,,,火焰邮件,1
+item,115,name,zh-Hant,,,火焰郵件,1
+item,116,name,de,,,Wasserbrief,1
+item,116,name,en,,,Bubble Mail,1
+item,116,name,es,,,Carta Pompas,1
+item,116,name,es-419,,,Carta Pompas,1
+item,116,name,fr,,,Lettre Mer,1
+item,116,name,it,,,Mess. Bolla,1
+item,116,name,ja,,,ブルーメール,1
+item,116,name,ko,,,블루메일,1
+item,116,name,zh-Hans,,,水蓝邮件,1
+item,116,name,zh-Hant,,,水藍郵件,1
+item,117,name,de,,,Blütenbrief,1
+item,117,name,en,,,Bloom Mail,1
+item,117,name,es,,,Carta Flores,1
+item,117,name,es-419,,,Carta Flores,1
+item,117,name,fr,,,Lett. Pétale,1
+item,117,name,it,,,Mess. Petalo,1
+item,117,name,ja,,,ブルームメール,1
+item,117,name,ko,,,블룸메일,1
+item,117,name,zh-Hans,,,绽放邮件,1
+item,117,name,zh-Hant,,,綻放郵件,1
+item,118,name,de,,,Minenbrief,1
+item,118,name,en,,,Tunnel Mail,1
+item,118,name,es,,,Carta Mina,1
+item,118,name,es-419,,,Carta Mina,1
+item,118,name,fr,,,Lettre Mine,1
+item,118,name,it,,,Mess. Tunnel,1
+item,118,name,ja,,,トンネルメール,1
+item,118,name,ko,,,터널메일,1
+item,118,name,zh-Hans,,,隧道邮件,1
+item,118,name,zh-Hant,,,隧道郵件,1
+item,119,name,de,,,Stahlbrief,1
+item,119,name,en,,,Steel Mail,1
+item,119,name,es,,,Carta Acero,1
+item,119,name,es-419,,,Carta Acero,1
+item,119,name,fr,,,Lettre Acier,1
+item,119,name,it,,,Mess. Lega,1
+item,119,name,ja,,,スチールメール,1
+item,119,name,ko,,,스틸메일,1
+item,119,name,zh-Hans,,,钢铁邮件,1
+item,119,name,zh-Hant,,,鋼鐵郵件,1
+item,120,name,de,,,Rosabrief,1
+item,120,name,en,,,Heart Mail,1
+item,120,name,es,,,Carta Corazón,1
+item,120,name,es-419,,,Carta Corazón,1
+item,120,name,fr,,,Lettre Coeur,1
+item,120,name,it,,,Mess. Cuore,1
+item,120,name,ja,,,ラブラブメール,1
+item,120,name,ko,,,러브러브메일,1
+item,120,name,zh-Hans,,,甜蜜邮件,1
+item,120,name,zh-Hant,,,甜蜜郵件,1
+item,121,name,de,,,Schneebrief,1
+item,121,name,en,,,Snow Mail,1
+item,121,name,es,,,Carta Nieve,1
+item,121,name,es-419,,,Carta Nieve,1
+item,121,name,fr,,,Lettre Neige,1
+item,121,name,it,,,Mess. Neve,1
+item,121,name,ja,,,ブリザードメール,1
+item,121,name,ko,,,블리자드메일,1
+item,121,name,zh-Hans,,,暴雪邮件,1
+item,121,name,zh-Hant,,,暴雪郵件,1
+item,122,name,de,,,Sternbrief,1
+item,122,name,en,,,Space Mail,1
+item,122,name,es,,,Carta Sideral,1
+item,122,name,es-419,,,Carta Sideral,1
+item,122,name,fr,,,Lettre Cosmo,1
+item,122,name,it,,,Mess. Spazio,1
+item,122,name,ja,,,スペースメール,1
+item,122,name,ko,,,스페이스메일,1
+item,122,name,zh-Hans,,,空间邮件,1
+item,122,name,zh-Hant,,,空間郵件,1
+item,123,name,de,,,Luftbrief,1
+item,123,name,en,,,Air Mail,1
+item,123,name,es,,,Carta Aérea,1
+item,123,name,es-419,,,Carta Aérea,1
+item,123,name,fr,,,Lettre Avion,1
+item,123,name,it,,,Mess. Aereo,1
+item,123,name,ja,,,エアメール,1
+item,123,name,ko,,,에어메일,1
+item,123,name,zh-Hans,,,天空邮件,1
+item,123,name,zh-Hant,,,天空郵件,1
+item,124,name,de,,,Mosaikbrief,1
+item,124,name,en,,,Mosaic Mail,1
+item,124,name,es,,,Carta Mosaico,1
+item,124,name,es-419,,,Carta Mosaico,1
+item,124,name,fr,,,Lettremosaik,1
+item,124,name,it,,,Mess. Iride,1
+item,124,name,ja,,,モザイクメール,1
+item,124,name,ko,,,모자이크메일,1
+item,124,name,zh-Hans,,,彩嵌邮件,1
+item,124,name,zh-Hant,,,彩嵌郵件,1
+item,125,name,de,,,Ziegelbrief,1
+item,125,name,en,,,Brick Mail,1
+item,125,name,es,,,Carta Pared,1
+item,125,name,es-419,,,Carta Pared,1
+item,125,name,fr,,,Lettre Brik,1
+item,125,name,it,,,Mess. Muro,1
+item,125,name,ja,,,ブリックメール,1
+item,125,name,ko,,,브릭메일,1
+item,125,name,zh-Hans,,,砖块邮件,1
+item,125,name,zh-Hant,,,磚塊郵件,1
 item,126,name,de,,,Amrenabeere,1
 item,126,name,en,,,Cheri Berry,1
 item,126,name,es,,,Baya Zreza,1
@@ -11376,6 +11496,26 @@ item,405,name,ja,,,たんけんセット,1
 item,405,name,ko,,,탐험세트,1
 item,405,name,zh-Hans,,,探险套装,1
 item,405,name,zh-Hant,,,探險組合,1
+item,406,name,de,,,Beutesack,1
+item,406,name,en,,,Loot Sack,1
+item,406,name,es,,,Saca Botín,1
+item,406,name,es-419,,,Saco de Botín,1
+item,406,name,fr,,,Sac Butin,1
+item,406,name,it,,,Bottinosacca,1
+item,406,name,ja,,,たからぶくろ,1
+item,406,name,ko,,,보물주머니,1
+item,406,name,zh-Hans,,,宝物袋,1
+item,406,name,zh-Hant,,,寶物袋,1
+item,407,name,de,,,Regelbuch,1
+item,407,name,en,,,Rule Book,1
+item,407,name,es,,,Reglamento,1
+item,407,name,es-419,,,Reglamento,1
+item,407,name,fr,,,Livre Règles,1
+item,407,name,it,,,Libro regole,1
+item,407,name,ja,,,ルールブック,1
+item,407,name,ko,,,룰북,1
+item,407,name,zh-Hans,,,规则书,1
+item,407,name,zh-Hant,,,規則書,1
 item,408,name,de,,,Pokéradar,1
 item,408,name,en,,,Poké Radar,1
 item,408,name,es,,,Poké Radar,1
@@ -11406,6 +11546,36 @@ item,410,name,ja,,,ぼうけんノート,1
 item,410,name,ko,,,모험노트,1
 item,410,name,zh-Hans,,,冒险笔记,1
 item,410,name,zh-Hant,,,冒險筆記,1
+item,411,name,de,,,Stickerkoffer,1
+item,411,name,en,,,Sticker Case,1
+item,411,name,es,,,Caja de Sellos,1
+item,411,name,es-419,,,Caja de Stickers,1
+item,411,name,fr,,,Boîte à Sceaux,1
+item,411,name,it,,,Portabolli,1
+item,411,name,ja,,,シールいれ,1
+item,411,name,ko,,,실상자,1
+item,411,name,zh-Hans,,,贴纸盒,1
+item,411,name,zh-Hant,,,貼紙盒,1
+item,412,name,de,,,Modekoffer,1
+item,412,name,en,,,Fashion Case,1
+item,412,name,es,,,Caja Corazón,1
+item,412,name,es-419,,,Caja Corazón,1
+item,412,name,fr,,,Coffret Mode,1
+item,412,name,it,,,Scatola chic,1
+item,412,name,ja,,,アクセサリーいれ,1
+item,412,name,ko,,,액세서리상자,1
+item,412,name,zh-Hans,,,饰品盒,1
+item,412,name,zh-Hant,,,飾品盒,1
+item,413,name,de,,,Stickertüte,1
+item,413,name,en,,,Sticker Bag,1
+item,413,name,es,,,Bolsa de Sellos,1
+item,413,name,es-419,,,Bolsa de Stickers,1
+item,413,name,fr,,,Sac Sceaux,1
+item,413,name,it,,,Bollosacca,1
+item,413,name,ja,,,シールぶくろ,1
+item,413,name,ko,,,실주머니,1
+item,413,name,zh-Hans,,,贴纸袋,1
+item,413,name,zh-Hant,,,貼紙袋,1
 item,414,name,de,,,Adressbuch,1
 item,414,name,en,,,Pal Pad,1
 item,414,name,es,,,Bloc de Amigos,1
@@ -11446,6 +11616,16 @@ item,417,name,ja,,,ギンガだんのカギ,1
 item,417,name,ko,,,갤럭시단의열쇠,1
 item,417,name,zh-Hans,,,银河队钥匙,1
 item,417,name,zh-Hant,,,銀河隊鑰匙,1
+item,418,name,de,,,Rote Kette,1
+item,418,name,en,,,Red Chain,1
+item,418,name,es,,,Cadena Roja,1
+item,418,name,es-419,,,Cadena Roja,1
+item,418,name,fr,,,Chaîne Rouge,1
+item,418,name,it,,,Catena rossa,1
+item,418,name,ja,,,あかいくさり,1
+item,418,name,ko,,,빨강사슬,1
+item,418,name,zh-Hans,,,红色锁链,1
+item,418,name,zh-Hant,,,紅色鎖鏈,1
 item,419,name,de,,,Karte,1
 item,419,name,en,,,Town Map,1
 item,419,name,es,,,Mapa,1
@@ -11466,6 +11646,16 @@ item,420,name,ja,,,バトルサーチャー,1
 item,420,name,ko,,,배틀서처,1
 item,420,name,zh-Hans,,,对战搜寻器,1
 item,420,name,zh-Hant,,,對戰搜尋器,1
+item,421,name,de,,,Münzkorb,1
+item,421,name,en,,,Coin Case,1
+item,421,name,es,,,Monedero,1
+item,421,name,es-419,,,Monedero,1
+item,421,name,fr,,,Boîte Jetons,1
+item,421,name,it,,,Salvadanaio,1
+item,421,name,ja,,,コインケース,1
+item,421,name,ko,,,동전케이스,1
+item,421,name,zh-Hans,,,代币盒,1
+item,421,name,zh-Hant,,,代幣盒,1
 item,422,name,de,,,Angel,1
 item,422,name,en,,,Old Rod,1
 item,422,name,es,,,Caña Vieja,1
@@ -11566,6 +11756,16 @@ item,432,name,ja,,,てんかいのふえ,1
 item,432,name,ko,,,천계의피리,1
 item,432,name,zh-Hans,,,天界之笛,1
 item,432,name,zh-Hant,,,天界之笛,1
+item,433,name,de,,,Bootsticket,1
+item,433,name,en,,,S.S. Ticket,1
+item,433,name,es,,,Ticket del Barco,1
+item,433,name,es-419,,,Boleto del Barco,1
+item,433,name,fr,,,Passe Bateau,1
+item,433,name,it,,,Biglietto nave,1
+item,433,name,ja,,,ふねのチケット,1
+item,433,name,ko,,,승선티켓,1
+item,433,name,zh-Hans,,,船票,1
+item,433,name,zh-Hant,,,船票,1
 item,434,name,de,,,Wettbewerbskarte,1
 item,434,name,en,,,Contest Pass,1
 item,434,name,es,,,Pase de Concurso,1

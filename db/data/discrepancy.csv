@@ -8231,3 +8231,26 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10290,translation,"[""item"",""670"",""name"",""it"",null,null]",text,"""Box premi""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Box Premi""}]",,95,95
 10291,translation,"[""item"",""677"",""name"",""it"",null,null]",text,"""Pezza sporca""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pezza Sporca""}]",,95,95
 10292,translation,"[""item"",""678"",""name"",""es-419"",null,null]",text,"""Máquina de Colress""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Acromáquina""}]",,95,95
+10293,item,[411],*,"""stickercase""",game-data,"[{""document_id"":75,""source"":""pokeapi"",""value"":""sealcase""}]",,96,96
+10294,item,[413],*,"""stickerbag""",game-data,"[{""document_id"":75,""source"":""pokeapi"",""value"":""sealbag""}]",,96,96
+10295,translation,"[""item"",""120"",""name"",""es"",null,null]",text,"""Carta Corazón""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Car. Corazón""}]",,96,96
+10296,translation,"[""item"",""120"",""name"",""es-419"",null,null]",text,"""Carta Corazón""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Car. Corazón""}]",,96,96
+10297,translation,"[""item"",""122"",""name"",""es"",null,null]",text,"""Carta Sideral""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Car. Sideral""}]",,96,96
+10298,translation,"[""item"",""122"",""name"",""es-419"",null,null]",text,"""Carta Sideral""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Car. Sideral""}]",,96,96
+10299,translation,"[""item"",""124"",""name"",""es"",null,null]",text,"""Carta Mosaico""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Car. Mosaico""}]",,96,96
+10300,translation,"[""item"",""124"",""name"",""es-419"",null,null]",text,"""Carta Mosaico""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Car. Mosaico""}]",,96,96
+10301,translation,"[""item"",""124"",""name"",""fr"",null,null]",text,"""Lettremosaik""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lettremosaïk""}]",,96,96
+10302,translation,"[""item"",""406"",""name"",""es-419"",null,null]",text,"""Saco de Botín""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Saca Botín""}]",,96,96
+10303,translation,"[""item"",""407"",""name"",""it"",null,null]",text,"""Libro regole""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Libro Regole""}]",,96,96
+10304,translation,"[""item"",""411"",""name"",""en"",null,null]",text,"""Sticker Case""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Seal Case""}]",,96,96
+10305,translation,"[""item"",""411"",""name"",""es"",null,null]",text,"""Caja de Sellos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caja Sellos""}]",,96,96
+10306,translation,"[""item"",""411"",""name"",""es-419"",null,null]",text,"""Caja de Stickers""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Caja Sellos""}]",,96,96
+10307,translation,"[""item"",""411"",""name"",""fr"",null,null]",text,"""Boîte à Sceaux""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Boîte Sceaux""}]",,96,96
+10308,translation,"[""item"",""412"",""name"",""it"",null,null]",text,"""Scatola chic""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Scatola Chic""}]",,96,96
+10309,translation,"[""item"",""413"",""name"",""en"",null,null]",text,"""Sticker Bag""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Seal Bag""}]",,96,96
+10310,translation,"[""item"",""413"",""name"",""es"",null,null]",text,"""Bolsa de Sellos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bolsa Sellos""}]",,96,96
+10311,translation,"[""item"",""413"",""name"",""es-419"",null,null]",text,"""Bolsa de Stickers""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bolsa Sellos""}]",,96,96
+10312,translation,"[""item"",""418"",""name"",""it"",null,null]",text,"""Catena rossa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Rossocatena""}]",,96,96
+10313,translation,"[""item"",""418"",""name"",""ko"",null,null]",text,"""빨강사슬""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""빨강쇠사슬""}]",,96,96
+10314,translation,"[""item"",""433"",""name"",""es"",null,null]",text,"""Ticket del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,96,96
+10315,translation,"[""item"",""433"",""name"",""es-419"",null,null]",text,"""Boleto del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,96,96
