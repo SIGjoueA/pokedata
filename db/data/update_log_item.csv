@@ -1423,3 +1423,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 98,item,*,*,verify,,19,
 98,item_game,*,*,verify,,462,
 98,translation,*,*,verify,,190,
+99,item,*,*,verify,,19,
+99,item_game,*,*,verify,,289,
+99,translation,*,*,verify,,190,

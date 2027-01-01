@@ -12306,6 +12306,126 @@ item,514,name,ja,,,フォトアルバム,1
 item,514,name,ko,,,포토앨범,1
 item,514,name,zh-Hans,,,相册,1
 item,514,name,zh-Hant,,,相簿,1
+item,515,name,de,,,Zigzagbrief,1
+item,515,name,en,,,Orange Mail,1
+item,515,name,es,,,Carta Naranja,1
+item,515,name,es-419,,,Carta Naranja,1
+item,515,name,fr,,,Lettre Oranj,1
+item,515,name,it,,,Mess. Agrume,1
+item,515,name,ja,,,オレンジメール,1
+item,515,name,ko,,,오렌지메일,1
+item,515,name,zh-Hans,,,橙色邮件,1
+item,515,name,zh-Hant,,,橙色郵件,1
+item,516,name,de,,,Hafenbrief,1
+item,516,name,en,,,Harbor Mail,1
+item,516,name,es,,,Carta Puerto,1
+item,516,name,es-419,,,Carta Puerto,1
+item,516,name,fr,,,Lettre Port,1
+item,516,name,it,,,Mess. Porto,1
+item,516,name,ja,,,ハーバーメール,1
+item,516,name,ko,,,항구메일,1
+item,516,name,zh-Hans,,,港口邮件,1
+item,516,name,zh-Hant,,,港口郵件,1
+item,517,name,de,,,Glitzerbrief,1
+item,517,name,en,,,Glitter Mail,1
+item,517,name,es,,,Carta Brillo,1
+item,517,name,es-419,,,Carta Brillo,1
+item,517,name,fr,,,Lettre Brill,1
+item,517,name,it,,,Mess. Luci,1
+item,517,name,ja,,,キラキラメール,1
+item,517,name,ko,,,반짝반짝메일,1
+item,517,name,zh-Hans,,,闪亮邮件,1
+item,517,name,zh-Hant,,,閃亮郵件,1
+item,518,name,de,,,Eilbrief,1
+item,518,name,en,,,Mech Mail,1
+item,518,name,es,,,Carta Imán,1
+item,518,name,es-419,,,Carta Imán,1
+item,518,name,fr,,,Lettre Meca,1
+item,518,name,it,,,Mess. Tecno,1
+item,518,name,ja,,,メカニカルメール,1
+item,518,name,ko,,,메카니컬메일,1
+item,518,name,zh-Hans,,,机械邮件,1
+item,518,name,zh-Hant,,,機械郵件,1
+item,519,name,de,,,Waldbrief,1
+item,519,name,en,,,Wood Mail,1
+item,519,name,es,,,Carta Madera,1
+item,519,name,es-419,,,Carta Madera,1
+item,519,name,fr,,,Lettre Bois,1
+item,519,name,it,,,Mess. Bosco,1
+item,519,name,ja,,,ウッディメール,1
+item,519,name,ko,,,나무메일,1
+item,519,name,zh-Hans,,,木纹邮件,1
+item,519,name,zh-Hant,,,木紋郵件,1
+item,520,name,de,,,Wellenbrief,1
+item,520,name,en,,,Wave Mail,1
+item,520,name,es,,,Carta Ola,1
+item,520,name,es-419,,,Carta Ola,1
+item,520,name,fr,,,Lettre Vague,1
+item,520,name,it,,,Mess. Onda,1
+item,520,name,ja,,,クロスメール,1
+item,520,name,ko,,,파도메일,1
+item,520,name,zh-Hans,,,波涛邮件,1
+item,520,name,zh-Hant,,,波濤郵件,1
+item,521,name,de,,,Perlenbrief,1
+item,521,name,en,,,Bead Mail,1
+item,521,name,es,,,Carta Imagen,1
+item,521,name,es-419,,,Carta Imagen,1
+item,521,name,fr,,,Lettre Bulle,1
+item,521,name,it,,,Mess. Perle,1
+item,521,name,ja,,,トレジャーメール,1
+item,521,name,ko,,,보배메일,1
+item,521,name,zh-Hans,,,珠宝邮件,1
+item,521,name,zh-Hant,,,珠寶郵件,1
+item,522,name,de,,,Dunkelbrief,1
+item,522,name,en,,,Shadow Mail,1
+item,522,name,es,,,Carta Sombra,1
+item,522,name,es-419,,,Carta Sombra,1
+item,522,name,fr,,,Lettre Ombre,1
+item,522,name,it,,,Mess. Ombra,1
+item,522,name,ja,,,シャドーメール,1
+item,522,name,ko,,,그림자메일,1
+item,522,name,zh-Hans,,,影子邮件,1
+item,522,name,zh-Hant,,,影子郵件,1
+item,523,name,de,,,Tropenbrief,1
+item,523,name,en,,,Tropic Mail,1
+item,523,name,es,,,Carta Tropical,1
+item,523,name,es-419,,,Carta Tropical,1
+item,523,name,fr,,,Lettre Tropi,1
+item,523,name,it,,,Mess. Tropic,1
+item,523,name,ja,,,トロピカルメール,1
+item,523,name,ko,,,열대메일,1
+item,523,name,zh-Hans,,,热带邮件,1
+item,523,name,zh-Hant,,,熱帶郵件,1
+item,524,name,de,,,Traumbrief,1
+item,524,name,en,,,Dream Mail,1
+item,524,name,es,,,Carta Sueño,1
+item,524,name,es-419,,,Carta Sueño,1
+item,524,name,fr,,,Lettre Songe,1
+item,524,name,it,,,Mess. Sogno,1
+item,524,name,ja,,,ドリームメール,1
+item,524,name,ko,,,꿈의메일,1
+item,524,name,zh-Hans,,,梦境邮件,1
+item,524,name,zh-Hant,,,夢境郵件,1
+item,525,name,de,,,Edelbrief,1
+item,525,name,en,,,Fab Mail,1
+item,525,name,es,,,Carta Fabulosa,1
+item,525,name,es-419,,,Carta Fabulosa,1
+item,525,name,fr,,,Lettre Cool,1
+item,525,name,it,,,Mess. Lusso,1
+item,525,name,ja,,,ミラクルメール,1
+item,525,name,ko,,,미라클메일,1
+item,525,name,zh-Hans,,,奇迹邮件,1
+item,525,name,zh-Hant,,,奇跡郵件,1
+item,526,name,de,,,Retrobrief,1
+item,526,name,en,,,Retro Mail,1
+item,526,name,es,,,Carta Retro,1
+item,526,name,es-419,,,Carta Retro,1
+item,526,name,fr,,,Lettre Retro,1
+item,526,name,it,,,Mess. Rétro,1
+item,526,name,ja,,,レトロメール,1
+item,526,name,ko,,,복고풍메일,1
+item,526,name,zh-Hans,,,复古邮件,1
+item,526,name,zh-Hant,,,復古郵件,1
 item,527,name,de,,,Eilrad,1
 item,527,name,en,,,Mach Bike,1
 item,527,name,es,,,Bici de Carreras,1
@@ -12336,6 +12456,16 @@ item,529,name,ja,,,ホエルコじょうろ,1
 item,529,name,ko,,,고래왕자물뿌리개,1
 item,529,name,zh-Hans,,,吼吼鲸喷壶,1
 item,529,name,zh-Hant,,,吼吼鯨噴壺,1
+item,530,name,de,,,Devon-Waren,1
+item,530,name,en,,,Devon Goods,1
+item,530,name,es,,,Piezas Devon,1
+item,530,name,es-419,,,Piezas Devon,1
+item,530,name,fr,,,Pack Devon,1
+item,530,name,it,,,Merce Devon,1
+item,530,name,ja,,,デボンのにもつ,1
+item,530,name,ko,,,데봉화물,1
+item,530,name,zh-Hans,,,得文的物品,1
+item,530,name,zh-Hant,,,得文公司的貨物,1
 item,531,name,de,,,Aschetasche,1
 item,531,name,en,,,Soot Sack,1
 item,531,name,es,,,Saco de Hollín,1
@@ -12346,6 +12476,16 @@ item,531,name,ja,,,はいぶくろ,1
 item,531,name,ko,,,재주머니,1
 item,531,name,zh-Hans,,,集灰袋,1
 item,531,name,zh-Hant,,,集灰袋,1
+item,532,name,de,,,Pokériegelbox,1
+item,532,name,en,,,Pokéblock Case,1
+item,532,name,es,,,Tubo pokécubos,1
+item,532,name,es-419,,,Tubo pokécubos,1
+item,532,name,fr,,,Boîte Pokéblocs,1
+item,532,name,it,,,Portapokémelle,1
+item,532,name,ja,,,ポロックケース,1
+item,532,name,ko,,,포켓몬스넥케이스,1
+item,532,name,zh-Hans,,,宝可方块盒,1
+item,532,name,zh-Hant,,,寶可方塊盒,1
 item,533,name,de,,,Brief an Troy,1
 item,533,name,en,,,Letter,1
 item,533,name,es,,,Carta a Máximo,1
@@ -12396,6 +12536,46 @@ item,537,name,ja,,,いんせき,1
 item,537,name,ko,,,운석,1
 item,537,name,zh-Hans,,,陨石,1
 item,537,name,zh-Hant,,,隕石,1
+item,538,name,de,,,K1-Schlüssel,1
+item,538,name,en,,,Rm. 1 Key,1
+item,538,name,es,,,Llave cabina 1,1
+item,538,name,es-419,,,Llave cabina 1,1
+item,538,name,fr,,,Clé Salle 1,1
+item,538,name,it,,,Chiave Cab.1,1
+item,538,name,ja,,,１ごうしつのカギ,1
+item,538,name,ko,,,1호실열쇠,1
+item,538,name,zh-Hans,,,１号客房的钥匙,1
+item,538,name,zh-Hant,,,１號客房的鑰匙,1
+item,539,name,de,,,K2-Schlüssel,1
+item,539,name,en,,,Rm. 2 Key,1
+item,539,name,es,,,Llave cabina 2,1
+item,539,name,es-419,,,Llave cabina 2,1
+item,539,name,fr,,,Clé Salle 2,1
+item,539,name,it,,,Chiave Cab.2,1
+item,539,name,ja,,,２ごうしつのカギ,1
+item,539,name,ko,,,2호실열쇠,1
+item,539,name,zh-Hans,,,２号客房的钥匙,1
+item,539,name,zh-Hant,,,２號客房的鑰匙,1
+item,540,name,de,,,K4-Schlüssel,1
+item,540,name,en,,,Rm. 4 Key,1
+item,540,name,es,,,Llave cabina 4,1
+item,540,name,es-419,,,Llave cabina 4,1
+item,540,name,fr,,,Clé Salle 4,1
+item,540,name,it,,,Chiave Cab.4,1
+item,540,name,ja,,,４ごうしつのカギ,1
+item,540,name,ko,,,4호실열쇠,1
+item,540,name,zh-Hans,,,４号客房的钥匙,1
+item,540,name,zh-Hant,,,４號客房的鑰匙,1
+item,541,name,de,,,K6-Schlüssel,1
+item,541,name,en,,,Rm. 6 Key,1
+item,541,name,es,,,Llave cabina 6,1
+item,541,name,es-419,,,Llave cabina 6,1
+item,541,name,fr,,,Clé Salle 6,1
+item,541,name,it,,,Chiave Cab.6,1
+item,541,name,ja,,,６ごうしつのカギ,1
+item,541,name,ko,,,6호실열쇠,1
+item,541,name,zh-Hans,,,６号客房的钥匙,1
+item,541,name,zh-Hant,,,６號客房的鑰匙,1
 item,542,name,de,,,Devon-Scope,1
 item,542,name,en,,,Devon Scope,1
 item,542,name,es,,,Detector Devon,1
@@ -15116,6 +15296,16 @@ item,919,name,ja,,,じてんしゃ,1
 item,919,name,ko,,,자전거,1
 item,919,name,zh-Hans,,,自行车,1
 item,919,name,zh-Hant,,,自行車,1
+item,931,name,de,,,Kelleröffner,1
+item,931,name,en,,,Basement Key,1
+item,931,name,es,,,Llave sótano,1
+item,931,name,es-419,,,Llave sótano,1
+item,931,name,fr,,,Clé Sous-Sol,1
+item,931,name,it,,,Chiave Sott.,1
+item,931,name,ja,,,ちかのカギ,1
+item,931,name,ko,,,지하열쇠,1
+item,931,name,zh-Hans,,,地下钥匙,1
+item,931,name,zh-Hant,,,地下鑰匙,1
 item,932,name,de,,,Lagerschlüssel,1
 item,932,name,en,,,Storage Key,1
 item,932,name,es,,,Llave del Almacén,1
