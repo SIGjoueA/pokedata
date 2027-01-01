@@ -4136,3 +4136,13 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 857100,item,[541],*,8762,"""rm6key""",1
 857101,item,[931],*,75,"""basementkey""",1
 857102,item,[931],*,8762,"""basementkey""",1
+857718,item,[556],*,75,"""mysticticket""",1
+857719,item,[556],*,8762,"""mysticticket""",1
+857720,item,[557],*,75,"""auroraticket""",1
+857721,item,[557],*,8762,"""auroraticket""",1
+857722,item,[558],*,75,"""powderjar""",1
+857723,item,[558],*,8762,"""powderjar""",1
+857724,item,[561],*,75,"""magmaemblem""",1
+857725,item,[561],*,8762,"""magmaemblem""",1
+857726,item,[562],*,75,"""oldseamap""",1
+857727,item,[562],*,8762,"""oldseamap""",1

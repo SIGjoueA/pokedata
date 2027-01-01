@@ -8303,3 +8303,7 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10362,translation,"[""item"",""931"",""name"",""es"",null,null]",text,"""Llave sótano""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave del Sótano""}]",,99,99
 10363,translation,"[""item"",""931"",""name"",""es-419"",null,null]",text,"""Llave sótano""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave del Sótano""}]",,99,99
 10364,translation,"[""item"",""931"",""name"",""it"",null,null]",text,"""Chiave Sott.""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Chiave sotterr.""}]",,99,99
+10365,translation,"[""item"",""558"",""name"",""es"",null,null]",text,"""Bote polvos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bote Polvos""}]",,100,100
+10366,translation,"[""item"",""558"",""name"",""es-419"",null,null]",text,"""Bote polvos""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bote Polvos""}]",,100,100
+10367,translation,"[""item"",""562"",""name"",""es"",null,null]",text,"""Mapa viejo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mapa Viejo""}]",,100,100
+10368,translation,"[""item"",""562"",""name"",""es-419"",null,null]",text,"""Mapa viejo""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Mapa Viejo""}]",,100,100

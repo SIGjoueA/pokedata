@@ -12596,6 +12596,56 @@ item,544,name,ja,,,ポケモンのふえ,1
 item,544,name,ko,,,포켓몬피리,1
 item,544,name,zh-Hans,,,宝可梦之笛,1
 item,544,name,zh-Hant,,,寶可夢之笛,1
+item,556,name,de,,,Geheimticket,1
+item,556,name,en,,,MysticTicket,1
+item,556,name,es,,,Misti-Ticket,1
+item,556,name,es-419,,,Misti-Ticket,1
+item,556,name,fr,,,Ticketmystik,1
+item,556,name,it,,,Bigl. Magico,1
+item,556,name,ja,,,しんぴのチケット,1
+item,556,name,ko,,,신비의티켓,1
+item,556,name,zh-Hans,,,神秘船票,1
+item,556,name,zh-Hant,,,神秘船票,1
+item,557,name,de,,,Auroraticket,1
+item,557,name,en,,,AuroraTicket,1
+item,557,name,es,,,Ori-Ticket,1
+item,557,name,es-419,,,Ori-Ticket,1
+item,557,name,fr,,,Ticketaurora,1
+item,557,name,it,,,Bigl. Aurora,1
+item,557,name,ja,,,オーロラチケット,1
+item,557,name,ko,,,오로라티켓,1
+item,557,name,zh-Hans,,,极光船票,1
+item,557,name,zh-Hant,,,極光船票,1
+item,558,name,de,,,Puderdöschen,1
+item,558,name,en,,,Powder Jar,1
+item,558,name,es,,,Bote polvos,1
+item,558,name,es-419,,,Bote polvos,1
+item,558,name,fr,,,Pot Poudre,1
+item,558,name,it,,,Portafarina,1
+item,558,name,ja,,,こないれ,1
+item,558,name,ko,,,가루상자,1
+item,558,name,zh-Hans,,,粉末收集瓶,1
+item,558,name,zh-Hant,,,粉末收集瓶,1
+item,561,name,de,,,Magmaemblem,1
+item,561,name,en,,,Magma Emblem,1
+item,561,name,es,,,Signo Magma,1
+item,561,name,es-419,,,Signo Magma,1
+item,561,name,fr,,,Sceau Magma,1
+item,561,name,it,,,Stemma Magma,1
+item,561,name,ja,,,マグマのしるし,1
+item,561,name,ko,,,마그마의증표,1
+item,561,name,zh-Hans,,,熔岩标志,1
+item,561,name,zh-Hant,,,火岩標誌,1
+item,562,name,de,,,Alte Karte,1
+item,562,name,en,,,Old Sea Map,1
+item,562,name,es,,,Mapa viejo,1
+item,562,name,es-419,,,Mapa viejo,1
+item,562,name,fr,,,Vieillecarte,1
+item,562,name,it,,,Mappa Stinta,1
+item,562,name,ja,,,ふるびたかいず,1
+item,562,name,ko,,,오래된해도,1
+item,562,name,zh-Hans,,,古航海图,1
+item,562,name,zh-Hant,,,古航海圖,1
 item,563,name,de,,,Aquamodul,1
 item,563,name,en,,,Douse Drive,1
 item,563,name,es,,,HidroROM,1

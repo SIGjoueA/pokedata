@@ -167502,3 +167502,88 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 857715,translation,"[""item"",""931"",""name"",""zh-Hans"",null,null]",text,8769,"""地下钥匙""",1
 857716,translation,"[""item"",""931"",""name"",""zh-Hant"",null,null]",text,76,"""地下鑰匙""",1
 857717,translation,"[""item"",""931"",""name"",""zh-Hant"",null,null]",text,8770,"""地下鑰匙""",1
+858272,translation,"[""item"",""556"",""name"",""de"",null,null]",text,76,"""Geheimticket""",1
+858273,translation,"[""item"",""556"",""name"",""de"",null,null]",text,8764,"""Geheimticket""",1
+858274,translation,"[""item"",""556"",""name"",""en"",null,null]",text,76,"""MysticTicket""",1
+858275,translation,"[""item"",""556"",""name"",""en"",null,null]",text,8762,"""MysticTicket""",1
+858276,translation,"[""item"",""556"",""name"",""es"",null,null]",text,76,"""Misti-Ticket""",1
+858277,translation,"[""item"",""556"",""name"",""es"",null,null]",text,8766,"""Misti-Ticket""",1
+858278,translation,"[""item"",""556"",""name"",""es-419"",null,null]",text,76,"""Misti-Ticket""",1
+858279,translation,"[""item"",""556"",""name"",""es-419"",null,null]",text,8767,"""Misti-Ticket""",1
+858280,translation,"[""item"",""556"",""name"",""fr"",null,null]",text,76,"""Ticketmystik""",1
+858281,translation,"[""item"",""556"",""name"",""fr"",null,null]",text,8763,"""Ticketmystik""",1
+858282,translation,"[""item"",""556"",""name"",""it"",null,null]",text,76,"""Bigl. Magico""",1
+858283,translation,"[""item"",""556"",""name"",""it"",null,null]",text,8765,"""Bigl. Magico""",1
+858284,translation,"[""item"",""556"",""name"",""ja"",null,null]",text,76,"""しんぴのチケット""",1
+858285,translation,"[""item"",""556"",""name"",""ja"",null,null]",text,8761,"""しんぴのチケット""",1
+858286,translation,"[""item"",""556"",""name"",""ko"",null,null]",text,8768,"""신비의티켓""",1
+858287,translation,"[""item"",""556"",""name"",""zh-Hans"",null,null]",text,8769,"""神秘船票""",1
+858288,translation,"[""item"",""556"",""name"",""zh-Hant"",null,null]",text,8770,"""神秘船票""",1
+858289,translation,"[""item"",""557"",""name"",""de"",null,null]",text,76,"""Auroraticket""",1
+858290,translation,"[""item"",""557"",""name"",""de"",null,null]",text,8764,"""Auroraticket""",1
+858291,translation,"[""item"",""557"",""name"",""en"",null,null]",text,76,"""AuroraTicket""",1
+858292,translation,"[""item"",""557"",""name"",""en"",null,null]",text,8762,"""AuroraTicket""",1
+858293,translation,"[""item"",""557"",""name"",""es"",null,null]",text,76,"""Ori-Ticket""",1
+858294,translation,"[""item"",""557"",""name"",""es"",null,null]",text,8766,"""Ori-Ticket""",1
+858295,translation,"[""item"",""557"",""name"",""es-419"",null,null]",text,76,"""Ori-Ticket""",1
+858296,translation,"[""item"",""557"",""name"",""es-419"",null,null]",text,8767,"""Ori-Ticket""",1
+858297,translation,"[""item"",""557"",""name"",""fr"",null,null]",text,76,"""Ticketaurora""",1
+858298,translation,"[""item"",""557"",""name"",""fr"",null,null]",text,8763,"""Ticketaurora""",1
+858299,translation,"[""item"",""557"",""name"",""it"",null,null]",text,76,"""Bigl. Aurora""",1
+858300,translation,"[""item"",""557"",""name"",""it"",null,null]",text,8765,"""Bigl. Aurora""",1
+858301,translation,"[""item"",""557"",""name"",""ja"",null,null]",text,76,"""オーロラチケット""",1
+858302,translation,"[""item"",""557"",""name"",""ja"",null,null]",text,8761,"""オーロラチケット""",1
+858303,translation,"[""item"",""557"",""name"",""ko"",null,null]",text,8768,"""오로라티켓""",1
+858304,translation,"[""item"",""557"",""name"",""zh-Hans"",null,null]",text,8769,"""极光船票""",1
+858305,translation,"[""item"",""557"",""name"",""zh-Hant"",null,null]",text,8770,"""極光船票""",1
+858306,translation,"[""item"",""558"",""name"",""de"",null,null]",text,76,"""Puderdöschen""",1
+858307,translation,"[""item"",""558"",""name"",""de"",null,null]",text,8764,"""Puderdöschen""",1
+858308,translation,"[""item"",""558"",""name"",""en"",null,null]",text,76,"""Powder Jar""",1
+858309,translation,"[""item"",""558"",""name"",""en"",null,null]",text,8762,"""Powder Jar""",1
+858310,translation,"[""item"",""558"",""name"",""es"",null,null]",text,76,"""Bote Polvos""",0
+858311,translation,"[""item"",""558"",""name"",""es"",null,null]",text,8766,"""Bote polvos""",1
+858312,translation,"[""item"",""558"",""name"",""es-419"",null,null]",text,76,"""Bote Polvos""",0
+858313,translation,"[""item"",""558"",""name"",""es-419"",null,null]",text,8767,"""Bote polvos""",1
+858314,translation,"[""item"",""558"",""name"",""fr"",null,null]",text,76,"""Pot Poudre""",1
+858315,translation,"[""item"",""558"",""name"",""fr"",null,null]",text,8763,"""Pot Poudre""",1
+858316,translation,"[""item"",""558"",""name"",""it"",null,null]",text,76,"""Portafarina""",1
+858317,translation,"[""item"",""558"",""name"",""it"",null,null]",text,8765,"""Portafarina""",1
+858318,translation,"[""item"",""558"",""name"",""ja"",null,null]",text,76,"""こないれ""",1
+858319,translation,"[""item"",""558"",""name"",""ja"",null,null]",text,8761,"""こないれ""",1
+858320,translation,"[""item"",""558"",""name"",""ko"",null,null]",text,8768,"""가루상자""",1
+858321,translation,"[""item"",""558"",""name"",""zh-Hans"",null,null]",text,8769,"""粉末收集瓶""",1
+858322,translation,"[""item"",""558"",""name"",""zh-Hant"",null,null]",text,8770,"""粉末收集瓶""",1
+858323,translation,"[""item"",""561"",""name"",""de"",null,null]",text,76,"""Magmaemblem""",1
+858324,translation,"[""item"",""561"",""name"",""de"",null,null]",text,8764,"""Magmaemblem""",1
+858325,translation,"[""item"",""561"",""name"",""en"",null,null]",text,76,"""Magma Emblem""",1
+858326,translation,"[""item"",""561"",""name"",""en"",null,null]",text,8762,"""Magma Emblem""",1
+858327,translation,"[""item"",""561"",""name"",""es"",null,null]",text,76,"""Signo Magma""",1
+858328,translation,"[""item"",""561"",""name"",""es"",null,null]",text,8766,"""Signo Magma""",1
+858329,translation,"[""item"",""561"",""name"",""es-419"",null,null]",text,76,"""Signo Magma""",1
+858330,translation,"[""item"",""561"",""name"",""es-419"",null,null]",text,8767,"""Signo Magma""",1
+858331,translation,"[""item"",""561"",""name"",""fr"",null,null]",text,76,"""Sceau Magma""",1
+858332,translation,"[""item"",""561"",""name"",""fr"",null,null]",text,8763,"""Sceau Magma""",1
+858333,translation,"[""item"",""561"",""name"",""it"",null,null]",text,76,"""Stemma Magma""",1
+858334,translation,"[""item"",""561"",""name"",""it"",null,null]",text,8765,"""Stemma Magma""",1
+858335,translation,"[""item"",""561"",""name"",""ja"",null,null]",text,76,"""マグマのしるし""",1
+858336,translation,"[""item"",""561"",""name"",""ja"",null,null]",text,8761,"""マグマのしるし""",1
+858337,translation,"[""item"",""561"",""name"",""ko"",null,null]",text,8768,"""마그마의증표""",1
+858338,translation,"[""item"",""561"",""name"",""zh-Hans"",null,null]",text,8769,"""熔岩标志""",1
+858339,translation,"[""item"",""561"",""name"",""zh-Hant"",null,null]",text,8770,"""火岩標誌""",1
+858340,translation,"[""item"",""562"",""name"",""de"",null,null]",text,76,"""Alte Karte""",1
+858341,translation,"[""item"",""562"",""name"",""de"",null,null]",text,8764,"""Alte Karte""",1
+858342,translation,"[""item"",""562"",""name"",""en"",null,null]",text,76,"""Old Sea Map""",1
+858343,translation,"[""item"",""562"",""name"",""en"",null,null]",text,8762,"""Old Sea Map""",1
+858344,translation,"[""item"",""562"",""name"",""es"",null,null]",text,76,"""Mapa Viejo""",0
+858345,translation,"[""item"",""562"",""name"",""es"",null,null]",text,8766,"""Mapa viejo""",1
+858346,translation,"[""item"",""562"",""name"",""es-419"",null,null]",text,76,"""Mapa Viejo""",0
+858347,translation,"[""item"",""562"",""name"",""es-419"",null,null]",text,8767,"""Mapa viejo""",1
+858348,translation,"[""item"",""562"",""name"",""fr"",null,null]",text,76,"""Vieillecarte""",1
+858349,translation,"[""item"",""562"",""name"",""fr"",null,null]",text,8763,"""Vieillecarte""",1
+858350,translation,"[""item"",""562"",""name"",""it"",null,null]",text,76,"""Mappa Stinta""",1
+858351,translation,"[""item"",""562"",""name"",""it"",null,null]",text,8765,"""Mappa Stinta""",1
+858352,translation,"[""item"",""562"",""name"",""ja"",null,null]",text,76,"""ふるびたかいず""",1
+858353,translation,"[""item"",""562"",""name"",""ja"",null,null]",text,8761,"""ふるびたかいず""",1
+858354,translation,"[""item"",""562"",""name"",""ko"",null,null]",text,8768,"""오래된해도""",1
+858355,translation,"[""item"",""562"",""name"",""zh-Hans"",null,null]",text,8769,"""古航海图""",1
+858356,translation,"[""item"",""562"",""name"",""zh-Hant"",null,null]",text,8770,"""古航海圖""",1

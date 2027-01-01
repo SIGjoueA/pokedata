@@ -8753,3 +8753,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8768,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen3/text_ItemsG3_ko.txt,26.10.18,2026-11-25T19:57:08Z,00aa099fd49870de0c832836fc3137fe3a8ed5730e614d3ca109f6be3f52e7ff
 8769,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen3/text_ItemsG3_zh-Hans.txt,26.10.18,2026-11-25T19:57:08Z,bb651031e4f755ef22e758c5fbd7162ac4468df292847bf9ddf69cfd0b57868d
 8770,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen3/text_ItemsG3_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,686bcbf5473671d7204b6a114ebdca5bffd6c450635743d46101ef90c6081ba1
+8771,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage3E.cs,26.10.18,2026-11-25T19:57:08Z,3d957605f17b4e26e55bcbaeb50c566dc497daab33d2dc82bf41d3fe376f7ce6
