@@ -8740,3 +8740,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8755,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen4/text_Mail4_ko.txt,26.10.18,2026-11-25T19:57:08Z,5653abefaebf399166d5ace474c55c653e968940045b7e5b9e43357df06da02d
 8756,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen4/text_Mail4_zh-Hans.txt,26.10.18,2026-11-25T19:57:08Z,938cf77b4c07cd3be677a735b534c69728a3d51d2fa62d9c54635438d168c32e
 8757,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen4/text_Mail4_zh-Hant.txt,26.10.18,2026-11-25T19:57:08Z,929edd4cc5652672fd3449eecdf781145f99c5713409ba835111bdcd5fba0be5
+8758,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage4Pt.cs,26.10.18,2026-11-25T19:57:08Z,a4e4bcac91e25f2a0b79c3748ea8b17041485f7426b2ac8813892863c04bac54

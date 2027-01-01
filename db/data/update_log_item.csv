@@ -1419,3 +1419,4 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 96,item,*,*,verify,,20,
 96,item_game,*,*,verify,,450,
 96,translation,*,*,verify,,200,
+97,item_game,*,*,verify,,454,
