@@ -8346,3 +8346,4 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10405,translation,"[""item"",""1030"",""name"",""ko"",null,null]",text,"""은빛 나뭇잎""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""은빛잎사귀""}]",,102,102
 10406,translation,"[""item"",""1030"",""name"",""zh-Hant"",null,null]",text,"""銀葉""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""銀色葉子""}]",,102,102
 10407,item_game,"[543,""rb""]",item_id,543,game-data,"[{""document_id"":8785,""source"":""pokeapi"",""value"":436}]","Rouge / Bleu, index gén. 1 : 70 = Oak's Parcel (PKHeX) → 543 (oaks-parcel), comme en frlg ; PokeAPI l'associe à 436 (parcel, Colis de Sinnoh).",104,104
+10408,item_game,"[543,""y""]",item_id,543,game-data,"[{""document_id"":8785,""source"":""pokeapi"",""value"":436}]","Jaune, index gén. 1 : 70 = Oak's Parcel (PKHeX) → 543 (oaks-parcel), comme en rb et frlg ; PokeAPI l'associe à 436 (parcel, Colis de Sinnoh).",105,105

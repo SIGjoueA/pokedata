@@ -864,7 +864,7 @@ class Phase9iItemsSwordShield(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_sw(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sw'"), 956)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sw' AND item_id >= 10000"), 0)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='sw'"), 956)
@@ -899,21 +899,21 @@ class Phase9iItemsSwordShield(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sv'"), 1103)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='za'"), 524)
         self.assertEqual(self.q("SELECT column_name, status, COUNT(*) FROM verification WHERE table_name='item_game' AND status='game-data' GROUP BY 1, 2"),
-                         [("*", "game-data", 9146), ("extra", "game-data", 8)])
+                         [("*", "game-data", 9270), ("extra", "game-data", 8)])
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=86"), 22)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=86 AND table_name='translation' AND rule='game-data' AND closed_update_id=86"), 22)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.9", "1.12.0", 104)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=86").startswith("Lot 9i"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         bike = json.loads((API / "item" / "1143.json").read_text("utf-8"))
@@ -967,7 +967,7 @@ class Phase9kItemsSunMoon(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_sm(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sm'"), 606)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='usum'"), 638)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sm' AND item_id >= 10000"), 0)
@@ -1010,20 +1010,20 @@ class Phase9kItemsSunMoon(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='za'"), 524)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sw'"), 956)
         self.assertEqual(self.q("SELECT column_name, status, COUNT(*) FROM verification WHERE table_name='item_game' AND status='game-data' GROUP BY 1, 2"),
-                         [("*", "game-data", 9146), ("extra", "game-data", 8)])
+                         [("*", "game-data", 9270), ("extra", "game-data", 8)])
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=88"), 42)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=88 AND table_name='translation' AND rule='game-data' AND closed_update_id=88"), 42)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.9", "1.12.0", 104)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=88").startswith("Lot 9k"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         pik = json.loads((API / "item" / "877.json").read_text("utf-8"))
@@ -1101,11 +1101,11 @@ class Phase9lMegaDlcAvailability(unittest.TestCase):
 
     def test_counts_version(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
 
 
 if __name__ == "__main__":
@@ -3452,7 +3452,7 @@ class Phase8pMoveGameLgpeBdsp(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 38)
         self.assertEqual(self.q("SELECT column_name, COUNT(*) FROM discrepancy WHERE table_name='move_game' AND opened_update_id=65 GROUP BY column_name ORDER BY column_name"),
                          [("power", 24), ("priority", 4), ("type_pp", 10)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419), 7798 since lot 8s, 7829 since lot 8t (+31), 7849 since lot 8u (+20)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)  # 7941 at lot 8p, 7944 since lot 8q, 7951 since lot 8r (+7 es-419), 7798 since lot 8s, 7829 since lot 8t (+31), 7849 since lot 8u (+20)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM verification WHERE table_name='move_game' AND update_id=65 AND (row_key LIKE '%\"lgpe\"]' OR row_key LIKE '%\"bdsp\"]')"), 2956)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.5'"), [("2026.12.24.5", "1.12.0", 65)])
@@ -3510,7 +3510,7 @@ class Phase8qChampionsMovesAndItems(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 2150)  # 318 until lot 8v (+908 SV)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item WHERE category='mega-stones'"), 92)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='item' AND field='name'"), 21500)  # 3180 until lot 8v (+9080)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)  # 173 until lot 8v (+1103 sv)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)  # 173 until lot 8v (+1103 sv)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='champions'"), 173)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='champions' AND price IS NOT NULL"), 154)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='champions' AND price IS NULL"), 19)
@@ -3520,14 +3520,14 @@ class Phase8qChampionsMovesAndItems(unittest.TestCase):
 
     def test_verifications_discrepancies_and_api(self):
         self.assertEqual(self.q("SELECT column_name, status, COUNT(*) FROM verification WHERE table_name='item_game' GROUP BY 1,2 ORDER BY 1,2"),
-                         [("*", "game-data", 9146), ("*", "single-source", 19), ("*", "unanimous", 154), ("extra", "game-data", 8), ("price", "single-source", 187), ("price", "unanimous", 145)])  # +1103 "*" game-data and +11 price single-source (sv) since lot 8v
+                         [("*", "game-data", 9270), ("*", "single-source", 19), ("*", "unanimous", 154), ("extra", "game-data", 8), ("price", "single-source", 191), ("price", "unanimous", 145)])  # +1103 "*" game-data and +11 price single-source (sv) since lot 8v
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=66 AND table_name='move_game'"), 2)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE data_version='2026.12.24.6'"), [("2026.12.24.6", "1.12.0", 66)])
         idx = json.loads((API / "index.json").read_text("utf-8"))
         self.assertGreaterEqual(idx["data_version"], "2026.12.24.6")
         self.assertEqual(idx["counts"]["move_game"], 10521)
         self.assertEqual(idx["counts"]["items"], 2150)  # 318 until lot 8v
-        self.assertEqual(idx["counts"]["item_game"], 9319)  # 173 until lot 8v
+        self.assertEqual(idx["counts"]["item_game"], 9443)  # 173 until lot 8v
         m74 = json.loads((API / "move" / "74.json").read_text("utf-8"))["games"]["champions"]
         self.assertEqual((m74["type"], m74["pp"]), ("grass", 20))
         m157 = json.loads((API / "move" / "157.json").read_text("utf-8"))["games"]["champions"]
@@ -3593,7 +3593,7 @@ class Phase8rAlcremieSweets(unittest.TestCase):
             self.assertEqual(json.loads(rk)[:4], ["item", str(iid), "name", "es-419"])
             self.assertEqual((json.loads(chosen), rule), (es419, "game-data"))
             self.assertEqual([(a["source"], a["value"]) for a in json.loads(alt)], [("pokeapi", poke)])
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)
 
     def test_alcremie_evolutions(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM evolution"), 651)
@@ -3816,7 +3816,7 @@ class Phase8tGoMaxReleases(unittest.TestCase):
         prev = dict(self.q("SELECT variant, COUNT(*) FROM go_release WHERE variant NOT IN ('dynamax','dynamax-shiny','gigantamax','gigantamax-shiny') GROUP BY variant"))
         self.assertEqual(prev, {"mega": 64, "normal": 1220, "purified": 486, "shadow": 486, "shadow-shiny": 356, "shiny": 1198})  # lot 9g : +4 normal, +7 shiny
         self.assertEqual(self.one("SELECT COUNT(*) FROM go_release"), 4174)  # lot 9g : +11
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=69"), [("2026.12.25.4", "1.12.0", 69)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=69").startswith("Lot 8t"))
@@ -3911,7 +3911,7 @@ class Phase8uNpcTutors(unittest.TestCase):
             for s_ in ("pokeapi", "bulbapedia", "serebii", "pokepedia"):
                 self.assertEqual(srcs.get(s_), 1, (rk, s_))
         # écarts : 7 829 → 7 849 (+20 nouveaux ensembles), 20 écarts PokeAPI « extra » réécrits en écart PKHeX, ouverts inchangés
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)  # 7849 until lot 8v (+74 noms d'objets PKHeX/PokeAPI)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE note LIKE 'lot 8u : PKHeX (EnhancedTutor) autorise%'"), 2)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE table_name='learnset' AND alternatives LIKE '%\"pokeapi\"%' AND alternatives LIKE '%[[344,0]%'"), 0)
@@ -3971,7 +3971,7 @@ class Phase8vSvItems(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)  # 10 741 + 2 × 908
 
     def test_item_game_sv(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sv'"), 1103)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sv' AND item_id >= 10000"), 93)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='sv'"), 1103)
@@ -3995,10 +3995,10 @@ class Phase8vSvItems(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='champions' AND price IS NOT NULL"), 154)
         self.assertEqual(self.q("SELECT price, extra FROM item_game WHERE item_id=1699 AND game_id='champions'"), [(700, '{"currency":"VP"}')])
         self.assertEqual(self.q("SELECT column_name, status, COUNT(*) FROM verification WHERE table_name='item_game' AND status='game-data' GROUP BY 1, 2"),
-                         [("*", "game-data", 9146), ("extra", "game-data", 8)])
+                         [("*", "game-data", 9270), ("extra", "game-data", 8)])
 
     def test_discrepancies_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=71"), 74)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=71 AND table_name='translation' AND rule='game-data'"), 74)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
@@ -4007,7 +4007,7 @@ class Phase8vSvItems(unittest.TestCase):
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=71"), [("2026.12.25.6", "1.12.0", 71)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=71").startswith("Lot 8v"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         self.assertEqual(sum(1 for e in ilist if e["id"] >= 10000), 190)
@@ -4113,13 +4113,13 @@ class Phase8wLocationsAndGifts(unittest.TestCase):
         self.assertEqual(self.q("SELECT area_id, min_level, shiny_locked FROM encounter WHERE version_id='mega-dimension' AND method_id='gift' AND form_id='801'"), [("quasartico-inc", 80, 1)])
 
     def test_version_discrepancies_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=72"), [("2026.12.25.7", "1.12.0", 72)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=72").startswith("Lot 8w"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 73415, 88292))
         eevee = json.loads((API / "pokemon" / "133" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "celadon-city" and e["method"] == "gift" and e["min_level"] == 25 for e in eevee["forms"]["133"]["red"]["encounters"]))
@@ -4210,14 +4210,14 @@ class Phase8xNpcTrades(unittest.TestCase):
                           ("the-indigo-disk-violet", 20, 0, '{"placement":"pkhex+wikis","shiny":"always","sub_location":"league-club-room"}')])
 
     def test_version_discrepancies_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=73"), 4)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=73"), [("2026.12.25.8", "1.12.0", 73)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=73").startswith("Lot 8x"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 73415, 88292))
         raichu = json.loads((API / "pokemon" / "26" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "quasartico-inc" and e["method"] == "npc-trade" and e["min_level"] == 64 for e in raichu["forms"]["26-alola"]["legends-za"]["encounters"]))
@@ -4304,14 +4304,14 @@ class Phase8yRoamersAndGiftEggs(unittest.TestCase):
                          [("387", "revelers-road", 1, 1), ("390", "revelers-road", 1, 1), ("393", "revelers-road", 1, 1)])
 
     def test_version_discrepancies_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=74"), 2)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=74"), [("2026.12.25.9", "1.12.0", 74)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=74").startswith("Lot 8y"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 73415, 88292))
         raikou = json.loads((API / "pokemon" / "243" / "locations.json").read_text("utf-8"))
         self.assertTrue(any(e["location"] == "roaming-johto" and e["method"] == "roaming" and e["min_level"] == 40 for e in raikou["forms"]["243"]["gold"]["encounters"]))
@@ -4378,7 +4378,7 @@ class Phase8zGen12Floors(unittest.TestCase):
         self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log WHERE id=75'), [('2026.12.26.1', '1.12.0', 75)])
         self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=75').startswith('Lot 8z'))
         idx = json.loads((API / 'index.json').read_text('utf-8'))
-        self.assertEqual(idx['data_version'], '2027.01.01.9')
+        self.assertEqual(idx['data_version'], '2027.01.01.10')
         self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (904, 73415, 88292))
         rb = json.loads((API / 'location' / 'rb.json').read_text('utf-8'))
         mm = next(x for x in rb['locations'] if x['id'] == 'mt-moon')
@@ -4453,10 +4453,10 @@ class Phase9aGen34Floors(unittest.TestCase):
 
     def test_version_and_api_gen34(self):
         self.assertEqual(self.one('SELECT COUNT(*) FROM translation'), 88292)
-        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2027.01.01.9', '1.12.0', 104)])
+        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2027.01.01.10', '1.12.0', 105)])
         self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=76').startswith('Lot 9a'))
         idx = json.loads((API / 'index.json').read_text('utf-8'))
-        self.assertEqual(idx['data_version'], '2027.01.01.9')
+        self.assertEqual(idx['data_version'], '2027.01.01.10')
         self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (904, 73415, 88292))
         # Exemple API Gen 3 (e.json -> shoal-cave)
         em = json.loads((API / 'location' / 'e.json').read_text('utf-8'))
@@ -4611,7 +4611,7 @@ class Phase9bEncountersFixes(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM location_game"), 1658)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id WHERE system='pokedex-legacy'"), 546)
@@ -4620,14 +4620,14 @@ class Phase9bEncountersFixes(unittest.TestCase):
                 SELECT 1 FROM translation t WHERE t.entity_type='location' AND t.entity_id=l.id
                   AND t.field='name' AND t.language_id=? AND t.game_id IS NULL)""", lang)
             self.assertEqual(missing, [], lang)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.9", "1.12.0", 104)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=77").startswith("Lot 9b"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
         self.assertEqual((idx["counts"]["locations"], idx["counts"]["encounters"], idx["counts"]["translations"]), (904, 73415, 88292))
         dl = json.loads((API / "download.json").read_text("utf-8"))
-        self.assertEqual(dl["data_version"], "2027.01.01.9")
-        self.assertTrue(dl["url"].endswith("/data-2027.01.01.9/pokedata-2027.01.01.9.sqlite.gz"))
+        self.assertEqual(dl["data_version"], "2027.01.01.10")
+        self.assertTrue(dl["url"].endswith("/data-2027.01.01.10/pokedata-2027.01.01.10.sqlite.gz"))
 
 
 class Phase9cFloorsGen56(unittest.TestCase):
@@ -4710,14 +4710,14 @@ class Phase9cFloorsGen56(unittest.TestCase):
 
     def test_version_and_api_gen56(self):
         self.assertEqual(self.one('SELECT COUNT(*) FROM translation'), 88292)
-        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2027.01.01.9', '1.12.0', 104)])
+        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2027.01.01.10', '1.12.0', 105)])
         self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=79').startswith('Lot 9c'))
         idx = json.loads((API / 'index.json').read_text('utf-8'))
-        self.assertEqual(idx['data_version'], '2027.01.01.9')
+        self.assertEqual(idx['data_version'], '2027.01.01.10')
         self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (904, 73415, 88292))
         dl = json.loads((API / 'download.json').read_text('utf-8'))
-        self.assertEqual(dl['data_version'], '2027.01.01.9')
-        self.assertTrue(dl['url'].endswith('/data-2027.01.01.9/pokedata-2027.01.01.9.sqlite.gz'))
+        self.assertEqual(dl['data_version'], '2027.01.01.10')
+        self.assertTrue(dl['url'].endswith('/data-2027.01.01.10/pokedata-2027.01.01.10.sqlite.gz'))
         # API location/{bw,b2w2,xy,oras}.json
         bw = json.loads((API / 'location' / 'bw.json').read_text('utf-8'))
         ct = next(x for x in bw['locations'] if x['id'] == 'celestial-tower')
@@ -4845,14 +4845,14 @@ class Phase9dFloorsGen78(unittest.TestCase):
 
     def test_version_and_api_gen78(self):
         self.assertEqual(self.one('SELECT COUNT(*) FROM translation'), 88292)
-        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2027.01.01.9', '1.12.0', 104)])
+        self.assertEqual(self.q('SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1'), [('2027.01.01.10', '1.12.0', 105)])
         self.assertTrue(self.one('SELECT trigger FROM update_log WHERE id=80').startswith('Lot 9d'))
         idx = json.loads((API / 'index.json').read_text('utf-8'))
-        self.assertEqual(idx['data_version'], '2027.01.01.9')
+        self.assertEqual(idx['data_version'], '2027.01.01.10')
         self.assertEqual((idx['counts']['locations'], idx['counts']['encounters'], idx['counts']['translations']), (904, 73415, 88292))
         dl = json.loads((API / 'download.json').read_text('utf-8'))
-        self.assertEqual(dl['data_version'], '2027.01.01.9')
-        self.assertTrue(dl['url'].endswith('/data-2027.01.01.9/pokedata-2027.01.01.9.sqlite.gz'))
+        self.assertEqual(dl['data_version'], '2027.01.01.10')
+        self.assertTrue(dl['url'].endswith('/data-2027.01.01.10/pokedata-2027.01.01.10.sqlite.gz'))
         # API location/{sm,usum,lgpe,bdsp}.json
         sm = json.loads((API / 'location' / 'sm.json').read_text('utf-8'))
         ml_sm = next(x for x in sm['locations'] if x['id'] == 'mount-lanakila')
@@ -4928,7 +4928,7 @@ class Phase9eItemsLegendsZA(unittest.TestCase):
         self.assertEqual(self.one("SELECT text FROM translation WHERE entity_type='item' AND entity_id='2276' AND field='name' AND language_id='fr'"), "Nigirigonite")
 
     def test_item_game_za(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='za'"), 524)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='za' AND item_id >= 10000"), 65)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='za' AND item_id < 10000"), 459)
@@ -4951,7 +4951,7 @@ class Phase9eItemsLegendsZA(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sv'"), 1103)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=82"), 3)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
@@ -4960,7 +4960,7 @@ class Phase9eItemsLegendsZA(unittest.TestCase):
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log WHERE id=82"), [("2026.12.27.1", "1.12.0", 82)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=82").startswith("Lot 9e"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         self.assertEqual(sum(1 for e in ilist if e["id"] >= 10000), 190)
@@ -5020,14 +5020,14 @@ class Phase9fAlolaCircuitReleases(unittest.TestCase):
         # rencontres non touchées par le lot
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter_condition_link"), 24778)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
 
     def test_update_log_and_api(self):
         self.assertEqual(self.q("SELECT data_version, schema_version, id, kind, trigger FROM update_log WHERE id=83"),
                          [("2026.12.28.1", "1.12.0", 83, "release", self.LABEL)])
         self.assertEqual(self.one("SELECT COUNT(*) FROM update_log_item WHERE update_id=83 AND table_name='go_release' AND action='insert'"), 4)
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
         self.assertEqual((idx["counts"]["go_releases"], idx["counts"]["encounters"]), (4174, 73415))
         rel = json.loads((API / "go" / "releases.json").read_text("utf-8"))
         self.assertEqual((rel["counts"]["normal"], rel["counts"]["shiny"]), (1220, 1198))
@@ -5093,15 +5093,15 @@ class Phase9gWinterHolidayReleases(unittest.TestCase):
                          self.one("SELECT COUNT(*) FROM verification WHERE table_name='go_release' AND status IN ('game-data','majority','unanimous','manual')"))
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter_condition_link"), 24778)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.q("SELECT data_version, schema_version, id, kind, trigger FROM update_log WHERE id=84"),
                          [("2026.12.29.1", "1.12.0", 84, "release", self.LABEL)])
         self.assertEqual(self.q("SELECT data_version, schema_version, id, kind FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104, "release")])
+                         [("2027.01.01.10", "1.12.0", 105, "release")])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
         self.assertEqual((idx["counts"]["go_releases"], idx["counts"]["encounters"]), (4174, 73415))
         rel = json.loads((API / "go" / "releases.json").read_text("utf-8"))
         self.assertEqual((rel["counts"]["normal"], rel["counts"]["shiny"]), (1220, 1198))
@@ -5206,12 +5206,12 @@ class Phase9jFormAvailabilityFixes(unittest.TestCase):
 
     def test_counts_version_and_api(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE rule='open'"), 1907)
         self.assertEqual(self.q("SELECT data_version, schema_version, id, kind FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104, "release")])
+                         [("2027.01.01.10", "1.12.0", 105, "release")])
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
         self.assertEqual(idx["counts"]["availability_rows"], 55304)
         p413 = json.loads((API / "pokemon" / "413.json").read_text("utf-8"))
         sandy = next(fm for fm in p413["forms"] if fm["id"] == "413-sandy")
@@ -5272,7 +5272,7 @@ class Phase9mItemsUltraSunMoon(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_usum(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='usum'"), 638)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='usum' AND item_id >= 10000"), 0)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='usum'"), 638)
@@ -5319,17 +5319,17 @@ class Phase9mItemsUltraSunMoon(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='sm'"), 606)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=90"), 7)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=90 AND rule='game-data' AND closed_update_id=90"), 7)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.9", "1.12.0", 104)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=90").startswith("Lot 9m"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         sol = json.loads((API / "item" / "967.json").read_text("utf-8"))
@@ -5388,7 +5388,7 @@ class Phase9nItemsXY(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_xy(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='xy'"), 540)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='xy' AND item_id >= 10000"), 0)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='xy'"), 540)
@@ -5439,17 +5439,17 @@ class Phase9nItemsXY(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=91"), 22)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=91 AND rule='game-data' AND closed_update_id=91"), 22)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.9", "1.12.0", 104)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=91").startswith("Lot 9n"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         bike = json.loads((API / "item" / "919.json").read_text("utf-8"))
@@ -5527,13 +5527,13 @@ class Phase9oItemsORAS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_oras(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='oras'"), 575)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='oras' AND item_id >= 10000"), 0)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='oras'"), 575)
         # aucun autre jeu traité
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         self.assertEqual(self.q("SELECT item_id, price FROM item_game WHERE game_id='oras' AND price IS NOT NULL ORDER BY item_id"),
                          [(2, 1200), (3, 600), (6, 1000), (7, 1000), (8, 1000), (9, 1000), (10, 1000), (11, 1000),
                           (13, 1000), (14, 300), (15, 1000), (305, 5000)])
@@ -5570,17 +5570,17 @@ class Phase9oItemsORAS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=92"), 30)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=92 AND rule='game-data' AND closed_update_id=92"), 30)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
-        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.9", "1.12.0", 104)])
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"), [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=92").startswith("Lot 9o"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -5649,6 +5649,9 @@ class Phase9pItemsBDSP(unittest.TestCase):
             if iid == 445:  # Clé Secrète aussi dans rb depuis le lot 10a
                 expected.append(("rb",))
                 expected.sort()
+            if iid == 445:  # Clé Secrète aussi dans y depuis le lot 10b
+                expected.append(("y",))
+                expected.sort()
             self.assertEqual(sorted(self.q("SELECT game_id FROM item_game WHERE item_id=?", iid)), expected, iid)
         rows = self.q("SELECT i.id, i.slug, i.category, g.game_index FROM item i JOIN item_game g ON g.item_id=i.id "
                       "WHERE g.game_id='bdsp' AND i.id >= 10000 ORDER BY i.id")
@@ -5682,11 +5685,11 @@ class Phase9pItemsBDSP(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_bdsp(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='bdsp'"), 472)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='bdsp'"), 472)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         pockets = dict(self.q("SELECT json_extract(extra, '$.pocket'), COUNT(*) FROM item_game WHERE game_id='bdsp' GROUP BY 1"))
         self.assertEqual(pockets, {"general": 179, "machine": 100, "berry": 65, "key": 32, "treasure": 31,
                                    "medicine": 29, "balls": 27, "battle": 9})
@@ -5713,18 +5716,18 @@ class Phase9pItemsBDSP(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=93"), 45)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=93 AND rule='game-data' AND closed_update_id=93"), 45)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=93").startswith("Lot 9p"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -5794,11 +5797,11 @@ class Phase9qItemsBW(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_bw(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='bw'"), 490)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='bw'"), 490)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         # les objets clé propres à Noir 2 / Blanc 2 restent absents de bw (b2w2 traité au lot 9r)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='b2w2'"), 496)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='bw' AND (game_index >= 627 OR game_index IN (453, 458))"), 0)
@@ -5829,18 +5832,18 @@ class Phase9qItemsBW(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=94"), 16)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=94 AND rule='game-data' AND closed_update_id=94"), 16)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=94").startswith("Lot 9q"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -5905,11 +5908,11 @@ class Phase9rItemsB2W2(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_b2w2(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='b2w2'"), 496)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='b2w2'"), 496)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         # objets clé propres à Noir / Blanc absents de b2w2 ; Miroir Sacré présent
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='b2w2' AND game_index IN (533, 574, 579, 623, 624, 625)"), 0)
         self.assertEqual(self.q("SELECT g.item_id, i.slug, json_extract(g.extra, '$.pocket') FROM item_game g JOIN item i ON i.id=g.item_id "
@@ -5950,18 +5953,18 @@ class Phase9rItemsB2W2(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=95"), 5)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=95 AND rule='game-data' AND closed_update_id=95"), 5)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=95").startswith("Lot 9r"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6014,6 +6017,8 @@ class Phase9sItemsDP(unittest.TestCase):
                 expected = sorted(expected + [("c",)])
             if iid in (421, 433):  # Boîte Jetons et Passe Bateau aussi dans rb depuis le lot 10a
                 expected = sorted(expected + [("rb",)])
+            if iid in (421, 433):  # Boîte Jetons et Passe Bateau aussi dans y depuis le lot 10b
+                expected = sorted(expected + [("y",)])
             self.assertEqual(sorted(self.q("SELECT game_id FROM item_game WHERE item_id=?", iid)), expected, iid)
             index, slug = self.q("SELECT g.game_index, i.slug FROM item_game g JOIN item i ON i.id=g.item_id WHERE g.item_id=? AND g.game_id='dp'", iid)[0]
             self.assertEqual(self.q("SELECT system, value FROM external_id WHERE entity_type='item' AND entity_id=? ORDER BY system", str(iid)),
@@ -6040,11 +6045,11 @@ class Phase9sItemsDP(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_dp(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='dp'"), 440)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='dp'"), 440)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id = 'hgss'"), 451)
         # ni Orbe Platine, ni objets propres aux jeux suivants
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='dp' AND game_index IN (5, 112, 499, 500, 504, 618)"), 0)
@@ -6078,18 +6083,18 @@ class Phase9sItemsDP(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=96"), 23)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=96 AND rule='game-data' AND closed_update_id=96"), 23)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=96").startswith("Lot 9s"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6159,11 +6164,11 @@ class Phase9tItemsPt(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_pt(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='pt'"), 444)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='pt'"), 444)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id = 'hgss'"), 451)
         # ni Safari Ball, ni objets propres aux jeux suivants
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='pt' AND game_index IN (5, 499, 500, 504, 618)"), 0)
@@ -6205,18 +6210,18 @@ class Phase9tItemsPt(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=97"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=97 AND rule='game-data' AND closed_update_id=97"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=97").startswith("Lot 9t"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6272,6 +6277,8 @@ class Phase9uItemsHGSS(unittest.TestCase):
                 want = sorted(want + [("c", crystal[iid])])
             if iid == 475:  # Carte Magnétique aussi dans rb depuis le lot 10a
                 want = sorted(want + [("rb", 48)])
+            if iid == 475:  # Carte Magnétique aussi dans y depuis le lot 10b
+                want = sorted(want + [("y", 48)])
             self.assertEqual(self.q("SELECT game_id, game_index FROM item_game WHERE item_id=? ORDER BY game_id", iid), want, iid)
             self.assertEqual(self.q("SELECT value FROM external_id WHERE entity_type='item' AND entity_id=? AND system='game-index'", str(iid)),
                              [(str(expected[iid]),)])
@@ -6300,12 +6307,12 @@ class Phase9uItemsHGSS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_hgss(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='hgss'"), 451)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='hgss'"), 451)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='y'"), 0)
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='y'"), 124)
         # ni Safari Ball, ni Noigrumes (rangées dans la Boîte Noigrume), ni Cartes Données, ni objet des jeux suivants
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='hgss' AND "
                                   "(game_index IN (5, 618) OR game_index BETWEEN 485 AND 491 OR game_index BETWEEN 505 AND 531)"), 0)
@@ -6352,18 +6359,18 @@ class Phase9uItemsHGSS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=98"), 26)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=98 AND rule='game-data' AND closed_update_id=98"), 26)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=98").startswith("Lot 9u"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6438,11 +6445,11 @@ class Phase9vItemsRS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
 
     def test_item_game_rs(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='rs'"), 281)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='rs'"), 281)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlgsw'"), 0)
         # index gén. 3 absents du sac RS
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='rs' AND "
@@ -6480,18 +6487,18 @@ class Phase9vItemsRS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=99"), 23)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=99 AND rule='game-data' AND closed_update_id=99"), 23)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=99").startswith("Lot 9v"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6565,11 +6572,11 @@ class Phase9wItemsE(unittest.TestCase):
                          [("*", "game-data", 2150)])
 
     def test_item_game_e(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='e'"), 284)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='e'"), 284)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlgsw'"), 0)
         # index gén. 3 absents du sac Émeraude
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='e' AND "
@@ -6614,18 +6621,18 @@ class Phase9wItemsE(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=100"), 4)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=100 AND rule='game-data' AND closed_update_id=100"), 4)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=100").startswith("Lot 9w"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6679,6 +6686,7 @@ class Phase9xItemsFRLG(unittest.TestCase):
             rb = {543: 70, 545: 45, 546: 64, 547: 74, 548: 72, 427: 6}   # aussi dans rb depuis le lot 10a
             if iid in rb:
                 want.append(("rb", rb[iid]))
+                want.append(("y", rb[iid]))  # aussi dans y depuis le lot 10b
             self.assertEqual(self.q("SELECT game_id, game_index FROM item_game WHERE item_id=? ORDER BY game_id", iid), sorted(want), iid)
             self.assertEqual(self.q("SELECT value FROM external_id WHERE entity_type='item' AND entity_id=? AND system='game-index'", str(iid)),
                              [(str(index),)])
@@ -6706,11 +6714,11 @@ class Phase9xItemsFRLG(unittest.TestCase):
                          [("*", "game-data", 2150)])
 
     def test_item_game_frlg(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlg'"), 284)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='frlg'"), 284)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlgsw'"), 0)
         # index gén. 3 absents du sac Rouge Feu / Vert Feuille
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlg' AND "
@@ -6765,18 +6773,18 @@ class Phase9xItemsFRLG(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=101"), 28)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=101 AND rule='game-data' AND closed_update_id=101"), 28)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=101").startswith("Lot 9x"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6857,12 +6865,12 @@ class Phase9yItemsGS(unittest.TestCase):
                          [("*", "game-data", 2150)])
 
     def test_item_game_gs(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='gs'"), 217)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='gs'"), 217)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id IN ('frlgsw', 'y')"), 0)
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlgsw'"), 0)
         # objets propres à Cristal, Park Ball et emplacements inutilisés absents du sac Or / Argent
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='gs' AND "
                                   "(game_index IN (0, 6, 70, 115, 116, 129, 177, 195, 220) OR game_index >= 250)"), 0)
@@ -6904,7 +6912,7 @@ class Phase9yItemsGS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=102"), 10)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=102 AND rule='game-data' AND closed_update_id=102"), 10)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
@@ -6912,11 +6920,11 @@ class Phase9yItemsGS(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=102").startswith("Lot 9y"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -6984,12 +6992,12 @@ class Phase9zItemsC(unittest.TestCase):
                          [("*", "game-data", 2150)])
 
     def test_item_game_c(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='c'"), 221)
         self.assertEqual(self.one("SELECT COUNT(DISTINCT game_index) FROM item_game WHERE game_id='c'"), 221)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id IN ('frlgsw', 'y')"), 0)
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlgsw'"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='c' AND "
                                   "(game_index IN (0, 6, 177, 195, 220) OR game_index >= 250)"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='c' AND item_id IN (404, 456, 919, 921, 931, 933)"), 0)
@@ -7015,18 +7023,18 @@ class Phase9zItemsC(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE opened_update_id=103"), 0)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=103").startswith("Lot 9z"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         ilist = json.loads((API / "item" / "index.json").read_text("utf-8"))
         self.assertEqual(len(ilist), 2150)
         for iid, slug, fr, index, pocket in (
@@ -7081,14 +7089,14 @@ class Phase10aItemsRB(unittest.TestCase):
 
     def test_item_game_rb(self):
         self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 2150)
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9319)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
         rb = {r[0]: r[1:] for r in self.q("SELECT game_index, item_id, price, extra FROM item_game WHERE game_id='rb'")}
         self.assertEqual(len(rb), 124)
         self.assertEqual({i: v[0] for i, v in rb.items()}, self.MAPPING)
         self.assertEqual(len({v[0] for v in rb.values()}), 124)
         self.assertEqual({r[0] for r in self.q("SELECT DISTINCT game_id FROM item_game")},
-                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb"})
-        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id IN ('frlgsw', 'y')"), 0)
+                         {"champions", "sv", "za", "sw", "sm", "usum", "xy", "oras", "bdsp", "bw", "b2w2", "dp", "pt", "hgss", "rs", "e", "frlg", "gs", "c", "rb", "y"})
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='frlgsw'"), 0)
         excluded = {0, 7, 8, 9, 44, 50, 59, *range(21, 29), *range(84, 196), *range(251, 256)}
         self.assertFalse(excluded & set(rb))
         self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='rb' AND item_id IN (5, 355, 356, 357, 358, 359, 402, 403, 436, 919, 931, 933)"), 0)
@@ -7104,17 +7112,17 @@ class Phase10aItemsRB(unittest.TestCase):
         self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
 
     def test_counts_version_and_api(self):
-        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8347)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
         self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
         self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
         self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
         self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
         self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
-                         [("2027.01.01.9", "1.12.0", 104)])
+                         [("2027.01.01.10", "1.12.0", 105)])
         self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=104").startswith("Lot 10a"))
         idx = json.loads((API / "index.json").read_text("utf-8"))
-        self.assertEqual(idx["data_version"], "2027.01.01.9")
-        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9319, 88292))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
         for iid, slug, fr, index in (
                 (543, "oaks-parcel", "Colis Chen", 70),
                 (427, "bicycle", "Bicyclette", 6),
@@ -7131,3 +7139,78 @@ class Phase10aItemsRB(unittest.TestCase):
             g = it["games"]["rb"]
             self.assertEqual((it["slug"], it["names"]["fr"], g["game_index"]), (slug, fr, index))
             self.assertNotIn("extra", g)
+
+
+class Phase10bItemsY(unittest.TestCase):
+    """Lot 10b (Objets Lot #20) : tous les objets du sac de Pokémon Jaune (y).
+    ItemStorage1.cs : mêmes 124 objets existants que Rouge / Bleu ; aucun nouvel objet.
+    La gén. 1 n'a pas de poches : extra est vide.
+    item 2 150 inchangé ; item_game 9 319 → 9 443 (+124 y) ;
+    discrepancy 8 347 → 8 348 (Colis Chen, clos game-data).
+    availability inchangée (55 304).
+    Données 2027.01.01.10, update_log 105."""
+    MAPPING = Phase10aItemsRB.MAPPING
+
+    def setUp(self):
+        self.db = sqlite3.connect(BUILD / "pokedata.sqlite")
+        self.q = lambda s, *a: self.db.execute(s, a).fetchall()
+        self.one = lambda s, *a: self.q(s, *a)[0][0]
+
+    def tearDown(self):
+        self.db.close()
+
+    def test_item_game_y(self):
+        self.assertEqual(self.q("SELECT id, generation_id, pokeapi_version_group FROM game WHERE id='y'"), [("y", 1, "yellow")])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM game WHERE id='yellow'"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item"), 2150)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game"), 9443)
+        y = {r[0]: r[1:] for r in self.q("SELECT game_index, item_id, price, extra FROM item_game WHERE game_id='y'")}
+        rb = {r[0]: r[1:] for r in self.q("SELECT game_index, item_id, price, extra FROM item_game WHERE game_id='rb'")}
+        self.assertEqual(len(y), 124)
+        self.assertEqual({i: v[0] for i, v in y.items()}, self.MAPPING)
+        self.assertEqual(len({v[0] for v in y.values()}), 124)
+        self.assertEqual(y, rb)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id IN ('frlgsw', 'lgpe', 'yellow')"), 0)
+        excluded = {0, 7, 8, 9, 44, 50, 59, *range(21, 29), *range(84, 196), *range(251, 256)}
+        self.assertFalse(excluded & set(y))
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='y' AND item_id IN (5, 355, 356, 357, 358, 359, 402, 403, 436, 919, 931, 933)"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='y' AND item_id >= 10000"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM item_game WHERE game_id='y' AND extra IS NOT NULL"), 0)
+        self.assertEqual(self.q("SELECT item_id, price FROM item_game WHERE game_id='y' AND price IS NOT NULL ORDER BY item_id"),
+                         [(2, 1200), (3, 600), (305, 3000), (306, 2000)])
+        self.assertEqual(self.q("SELECT table_name, row_key, column_name, chosen_value, rule, closed_update_id FROM discrepancy WHERE opened_update_id=105"),
+                         [("item_game", '[543,"y"]', "item_id", "543", "game-data", 105)])
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation WHERE entity_type='item' AND game_id IS NOT NULL"), 0)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM availability"), 55304)
+
+    def test_counts_version_and_api(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy"), 8348)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM discrepancy WHERE closed_update_id IS NULL"), 1907)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM translation"), 88292)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM external_id"), 14405)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM encounter"), 73415)
+        self.assertEqual(self.q("SELECT data_version, schema_version, id FROM update_log ORDER BY id DESC LIMIT 1"),
+                         [("2027.01.01.10", "1.12.0", 105)])
+        self.assertTrue(self.one("SELECT trigger FROM update_log WHERE id=105").startswith("Lot 10b"))
+        idx = json.loads((API / "index.json").read_text("utf-8"))
+        self.assertEqual(idx["data_version"], "2027.01.01.10")
+        self.assertEqual((idx["counts"]["items"], idx["counts"]["item_game"], idx["counts"]["translations"]), (2150, 9443, 88292))
+        for iid, slug, fr, index in (
+                (543, "oaks-parcel", "Colis Chen", 70),
+                (427, "bicycle", "Bicyclette", 6),
+                (397, "hm01", "CS01", 196),
+                (305, "tm01", "CT01", 201),
+                (354, "tm50", "CT50", 250),
+                (193, "exp-share", "Multi Exp", 75),
+                (465, "dowsing-machine", "Cherch’Objet", 71),
+                (61, "x-sp-atk", "Atq. Spé. +", 68),
+                (433, "ss-ticket", "Passe Bateau", 63),
+                (475, "card-key", "Carte Magnétique", 48),
+                ):
+            it = json.loads((API / "item" / f"{iid}.json").read_text("utf-8"))
+            g = it["games"]["y"]
+            self.assertEqual((it["slug"], it["names"]["fr"], g["game_index"]), (slug, fr, index))
+            self.assertNotIn("extra", g)
+        for iid in (5, 436):
+            it = json.loads((API / "item" / f"{iid}.json").read_text("utf-8"))
+            self.assertNotIn("y", it["games"])

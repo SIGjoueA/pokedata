@@ -17,6 +17,7 @@ item_id,game_id,game_index,price,extra
 1,sw,1,,"{""pocket"":""balls""}"
 1,usum,1,,"{""pocket"":""general""}"
 1,xy,1,,"{""pocket"":""general""}"
+1,y,1,,
 1,za,1,,"{""pocket"":""balls""}"
 2,b2w2,2,1200,"{""pocket"":""general""}"
 2,bdsp,2,1200,"{""pocket"":""balls""}"
@@ -36,6 +37,7 @@ item_id,game_id,game_index,price,extra
 2,sw,2,800,"{""pocket"":""balls""}"
 2,usum,2,800,"{""pocket"":""general""}"
 2,xy,2,1200,"{""pocket"":""general""}"
+2,y,2,1200,
 2,za,2,600,"{""pocket"":""balls""}"
 3,b2w2,3,600,"{""pocket"":""general""}"
 3,bdsp,3,600,"{""pocket"":""balls""}"
@@ -55,6 +57,7 @@ item_id,game_id,game_index,price,extra
 3,sw,3,600,"{""pocket"":""balls""}"
 3,usum,3,600,"{""pocket"":""general""}"
 3,xy,3,600,"{""pocket"":""general""}"
+3,y,3,600,
 3,za,3,300,"{""pocket"":""balls""}"
 4,b2w2,4,,"{""pocket"":""general""}"
 4,bdsp,4,,"{""pocket"":""balls""}"
@@ -74,6 +77,7 @@ item_id,game_id,game_index,price,extra
 4,sw,4,,"{""pocket"":""balls""}"
 4,usum,4,,"{""pocket"":""general""}"
 4,xy,4,,"{""pocket"":""general""}"
+4,y,4,,
 4,za,4,,"{""pocket"":""balls""}"
 5,b2w2,5,,"{""pocket"":""general"",""unreleased"":true}"
 5,bdsp,5,,"{""pocket"":""balls"",""unreleased"":true}"
@@ -270,6 +274,7 @@ item_id,game_id,game_index,price,extra
 17,sw,17,,"{""pocket"":""medicine""}"
 17,usum,17,,"{""pocket"":""medicine""}"
 17,xy,17,,"{""pocket"":""medicine""}"
+17,y,20,,
 17,za,17,,"{""pocket"":""medicine""}"
 18,b2w2,18,,"{""pocket"":""medicine""}"
 18,bdsp,18,,"{""pocket"":""medicine""}"
@@ -289,6 +294,7 @@ item_id,game_id,game_index,price,extra
 18,sw,18,,"{""pocket"":""medicine""}"
 18,usum,18,,"{""pocket"":""medicine""}"
 18,xy,18,,"{""pocket"":""medicine""}"
+18,y,11,,
 18,za,18,,"{""pocket"":""medicine""}"
 19,b2w2,19,,"{""pocket"":""medicine""}"
 19,bdsp,19,,"{""pocket"":""medicine""}"
@@ -308,6 +314,7 @@ item_id,game_id,game_index,price,extra
 19,sw,19,,"{""pocket"":""medicine""}"
 19,usum,19,,"{""pocket"":""medicine""}"
 19,xy,19,,"{""pocket"":""medicine""}"
+19,y,12,,
 19,za,19,,"{""pocket"":""medicine""}"
 20,b2w2,20,,"{""pocket"":""medicine""}"
 20,bdsp,20,,"{""pocket"":""medicine""}"
@@ -327,6 +334,7 @@ item_id,game_id,game_index,price,extra
 20,sw,20,,"{""pocket"":""medicine""}"
 20,usum,20,,"{""pocket"":""medicine""}"
 20,xy,20,,"{""pocket"":""medicine""}"
+20,y,13,,
 20,za,20,,"{""pocket"":""medicine""}"
 21,b2w2,21,,"{""pocket"":""medicine""}"
 21,bdsp,21,,"{""pocket"":""medicine""}"
@@ -346,6 +354,7 @@ item_id,game_id,game_index,price,extra
 21,sw,21,,"{""pocket"":""medicine""}"
 21,usum,21,,"{""pocket"":""medicine""}"
 21,xy,21,,"{""pocket"":""medicine""}"
+21,y,14,,
 21,za,21,,"{""pocket"":""medicine""}"
 22,b2w2,22,,"{""pocket"":""medicine""}"
 22,bdsp,22,,"{""pocket"":""medicine""}"
@@ -365,6 +374,7 @@ item_id,game_id,game_index,price,extra
 22,sw,22,,"{""pocket"":""medicine""}"
 22,usum,22,,"{""pocket"":""medicine""}"
 22,xy,22,,"{""pocket"":""medicine""}"
+22,y,15,,
 22,za,22,,"{""pocket"":""medicine""}"
 23,b2w2,23,,"{""pocket"":""medicine""}"
 23,bdsp,23,,"{""pocket"":""medicine""}"
@@ -384,6 +394,7 @@ item_id,game_id,game_index,price,extra
 23,sw,23,,"{""pocket"":""medicine""}"
 23,usum,23,,"{""pocket"":""medicine""}"
 23,xy,23,,"{""pocket"":""medicine""}"
+23,y,16,,
 23,za,23,,"{""pocket"":""medicine""}"
 24,b2w2,24,,"{""pocket"":""medicine""}"
 24,bdsp,24,,"{""pocket"":""medicine""}"
@@ -403,6 +414,7 @@ item_id,game_id,game_index,price,extra
 24,sw,24,,"{""pocket"":""medicine""}"
 24,usum,24,,"{""pocket"":""medicine""}"
 24,xy,24,,"{""pocket"":""medicine""}"
+24,y,17,,
 24,za,24,,"{""pocket"":""medicine""}"
 25,b2w2,25,,"{""pocket"":""medicine""}"
 25,bdsp,25,,"{""pocket"":""medicine""}"
@@ -422,6 +434,7 @@ item_id,game_id,game_index,price,extra
 25,sw,25,,"{""pocket"":""medicine""}"
 25,usum,25,,"{""pocket"":""medicine""}"
 25,xy,25,,"{""pocket"":""medicine""}"
+25,y,18,,
 25,za,25,,"{""pocket"":""medicine""}"
 26,b2w2,26,,"{""pocket"":""medicine""}"
 26,bdsp,26,,"{""pocket"":""medicine""}"
@@ -441,6 +454,7 @@ item_id,game_id,game_index,price,extra
 26,sw,26,,"{""pocket"":""medicine""}"
 26,usum,26,,"{""pocket"":""medicine""}"
 26,xy,26,,"{""pocket"":""medicine""}"
+26,y,19,,
 26,za,26,,"{""pocket"":""medicine""}"
 27,b2w2,27,,"{""pocket"":""medicine""}"
 27,bdsp,27,,"{""pocket"":""medicine""}"
@@ -460,6 +474,7 @@ item_id,game_id,game_index,price,extra
 27,sw,27,,"{""pocket"":""medicine""}"
 27,usum,27,,"{""pocket"":""medicine""}"
 27,xy,27,,"{""pocket"":""medicine""}"
+27,y,52,,
 27,za,27,,"{""pocket"":""medicine""}"
 28,b2w2,28,,"{""pocket"":""medicine""}"
 28,bdsp,28,,"{""pocket"":""medicine""}"
@@ -479,6 +494,7 @@ item_id,game_id,game_index,price,extra
 28,sw,28,,"{""pocket"":""medicine""}"
 28,usum,28,,"{""pocket"":""medicine""}"
 28,xy,28,,"{""pocket"":""medicine""}"
+28,y,53,,
 28,za,28,,"{""pocket"":""medicine""}"
 29,b2w2,29,,"{""pocket"":""medicine""}"
 29,bdsp,29,,"{""pocket"":""medicine""}"
@@ -498,6 +514,7 @@ item_id,game_id,game_index,price,extra
 29,sw,29,,"{""pocket"":""medicine""}"
 29,usum,29,,"{""pocket"":""medicine""}"
 29,xy,29,,"{""pocket"":""medicine""}"
+29,y,54,,
 29,za,29,,"{""pocket"":""medicine""}"
 30,b2w2,30,,"{""pocket"":""medicine""}"
 30,bdsp,30,,"{""pocket"":""medicine""}"
@@ -517,6 +534,7 @@ item_id,game_id,game_index,price,extra
 30,sw,30,,"{""pocket"":""medicine""}"
 30,usum,30,,"{""pocket"":""medicine""}"
 30,xy,30,,"{""pocket"":""medicine""}"
+30,y,60,,
 30,za,30,,"{""pocket"":""medicine""}"
 31,b2w2,31,,"{""pocket"":""medicine""}"
 31,bdsp,31,,"{""pocket"":""medicine""}"
@@ -536,6 +554,7 @@ item_id,game_id,game_index,price,extra
 31,sw,31,,"{""pocket"":""medicine""}"
 31,usum,31,,"{""pocket"":""medicine""}"
 31,xy,31,,"{""pocket"":""medicine""}"
+31,y,61,,
 31,za,31,,"{""pocket"":""medicine""}"
 32,b2w2,32,,"{""pocket"":""medicine""}"
 32,bdsp,32,,"{""pocket"":""medicine""}"
@@ -555,6 +574,7 @@ item_id,game_id,game_index,price,extra
 32,sw,32,,"{""pocket"":""medicine""}"
 32,usum,32,,"{""pocket"":""medicine""}"
 32,xy,32,,"{""pocket"":""medicine""}"
+32,y,62,,
 32,za,32,,"{""pocket"":""medicine""}"
 33,b2w2,33,,"{""pocket"":""medicine""}"
 33,bdsp,33,,"{""pocket"":""medicine""}"
@@ -660,6 +680,7 @@ item_id,game_id,game_index,price,extra
 38,sw,38,,"{""pocket"":""medicine""}"
 38,usum,38,,"{""pocket"":""medicine""}"
 38,xy,38,,"{""pocket"":""medicine""}"
+38,y,80,,
 39,b2w2,39,,"{""pocket"":""medicine""}"
 39,bdsp,39,,"{""pocket"":""medicine""}"
 39,bw,39,,"{""pocket"":""medicine""}"
@@ -678,6 +699,7 @@ item_id,game_id,game_index,price,extra
 39,sw,39,,"{""pocket"":""medicine""}"
 39,usum,39,,"{""pocket"":""medicine""}"
 39,xy,39,,"{""pocket"":""medicine""}"
+39,y,81,,
 40,b2w2,40,,"{""pocket"":""medicine""}"
 40,bdsp,40,,"{""pocket"":""medicine""}"
 40,bw,40,,"{""pocket"":""medicine""}"
@@ -696,6 +718,7 @@ item_id,game_id,game_index,price,extra
 40,sw,40,,"{""pocket"":""medicine""}"
 40,usum,40,,"{""pocket"":""medicine""}"
 40,xy,40,,"{""pocket"":""medicine""}"
+40,y,82,,
 41,b2w2,41,,"{""pocket"":""medicine""}"
 41,bdsp,41,,"{""pocket"":""medicine""}"
 41,bw,41,,"{""pocket"":""medicine""}"
@@ -714,6 +737,7 @@ item_id,game_id,game_index,price,extra
 41,sw,41,,"{""pocket"":""medicine""}"
 41,usum,41,,"{""pocket"":""medicine""}"
 41,xy,41,,"{""pocket"":""medicine""}"
+41,y,83,,
 42,b2w2,42,,"{""pocket"":""medicine""}"
 42,bdsp,42,,"{""pocket"":""medicine""}"
 42,bw,42,,"{""pocket"":""medicine""}"
@@ -777,6 +801,7 @@ item_id,game_id,game_index,price,extra
 45,sw,45,,"{""pocket"":""general""}"
 45,usum,45,,"{""pocket"":""medicine""}"
 45,xy,45,,"{""pocket"":""medicine""}"
+45,y,35,,
 45,za,45,,"{""pocket"":""other""}"
 46,b2w2,46,,"{""pocket"":""medicine""}"
 46,bdsp,46,,"{""pocket"":""general""}"
@@ -796,6 +821,7 @@ item_id,game_id,game_index,price,extra
 46,sw,46,,"{""pocket"":""general""}"
 46,usum,46,,"{""pocket"":""medicine""}"
 46,xy,46,,"{""pocket"":""medicine""}"
+46,y,36,,
 46,za,46,,"{""pocket"":""other""}"
 47,b2w2,47,,"{""pocket"":""medicine""}"
 47,bdsp,47,,"{""pocket"":""general""}"
@@ -815,6 +841,7 @@ item_id,game_id,game_index,price,extra
 47,sw,47,,"{""pocket"":""general""}"
 47,usum,47,,"{""pocket"":""medicine""}"
 47,xy,47,,"{""pocket"":""medicine""}"
+47,y,37,,
 47,za,47,,"{""pocket"":""other""}"
 48,b2w2,48,,"{""pocket"":""medicine""}"
 48,bdsp,48,,"{""pocket"":""general""}"
@@ -834,6 +861,7 @@ item_id,game_id,game_index,price,extra
 48,sw,48,,"{""pocket"":""general""}"
 48,usum,48,,"{""pocket"":""medicine""}"
 48,xy,48,,"{""pocket"":""medicine""}"
+48,y,38,,
 48,za,48,,"{""pocket"":""other""}"
 49,b2w2,49,,"{""pocket"":""medicine""}"
 49,bdsp,49,,"{""pocket"":""general""}"
@@ -853,6 +881,7 @@ item_id,game_id,game_index,price,extra
 49,sw,49,,"{""pocket"":""general""}"
 49,usum,49,,"{""pocket"":""medicine""}"
 49,xy,49,,"{""pocket"":""medicine""}"
+49,y,39,,
 49,za,49,,"{""pocket"":""other""}"
 50,b2w2,50,,"{""pocket"":""medicine""}"
 50,bdsp,50,,"{""pocket"":""general""}"
@@ -872,6 +901,7 @@ item_id,game_id,game_index,price,extra
 50,sw,50,,"{""pocket"":""general""}"
 50,usum,50,,"{""pocket"":""medicine""}"
 50,xy,50,,"{""pocket"":""medicine""}"
+50,y,40,,
 50,za,50,,"{""pocket"":""other""}"
 51,b2w2,51,,"{""pocket"":""medicine""}"
 51,bdsp,51,,"{""pocket"":""general""}"
@@ -891,6 +921,7 @@ item_id,game_id,game_index,price,extra
 51,sw,51,,"{""pocket"":""general""}"
 51,usum,51,,"{""pocket"":""medicine""}"
 51,xy,51,,"{""pocket"":""medicine""}"
+51,y,79,,
 52,b2w2,52,,"{""pocket"":""medicine""}"
 52,bdsp,52,,"{""pocket"":""general""}"
 52,bw,52,,"{""pocket"":""medicine""}"
@@ -951,6 +982,7 @@ item_id,game_id,game_index,price,extra
 55,sw,55,,"{""pocket"":""battle""}"
 55,usum,55,,"{""pocket"":""general""}"
 55,xy,55,,"{""pocket"":""general""}"
+55,y,55,,
 56,b2w2,56,,"{""pocket"":""general""}"
 56,bdsp,56,,"{""pocket"":""battle""}"
 56,bw,56,,"{""pocket"":""general""}"
@@ -969,6 +1001,7 @@ item_id,game_id,game_index,price,extra
 56,sw,56,,"{""pocket"":""battle""}"
 56,usum,56,,"{""pocket"":""general""}"
 56,xy,56,,"{""pocket"":""general""}"
+56,y,58,,
 57,b2w2,57,,"{""pocket"":""general""}"
 57,bdsp,57,,"{""pocket"":""battle""}"
 57,bw,57,,"{""pocket"":""general""}"
@@ -987,6 +1020,7 @@ item_id,game_id,game_index,price,extra
 57,sw,57,,"{""pocket"":""battle""}"
 57,usum,57,,"{""pocket"":""general""}"
 57,xy,57,,"{""pocket"":""general""}"
+57,y,65,,
 58,b2w2,58,,"{""pocket"":""general""}"
 58,bdsp,58,,"{""pocket"":""battle""}"
 58,bw,58,,"{""pocket"":""general""}"
@@ -1005,6 +1039,7 @@ item_id,game_id,game_index,price,extra
 58,sw,58,,"{""pocket"":""battle""}"
 58,usum,58,,"{""pocket"":""general""}"
 58,xy,58,,"{""pocket"":""general""}"
+58,y,66,,
 59,b2w2,59,,"{""pocket"":""general""}"
 59,bdsp,59,,"{""pocket"":""battle""}"
 59,bw,59,,"{""pocket"":""general""}"
@@ -1023,6 +1058,7 @@ item_id,game_id,game_index,price,extra
 59,sw,59,,"{""pocket"":""battle""}"
 59,usum,59,,"{""pocket"":""general""}"
 59,xy,59,,"{""pocket"":""general""}"
+59,y,67,,
 60,b2w2,60,,"{""pocket"":""general""}"
 60,bdsp,60,,"{""pocket"":""battle""}"
 60,bw,60,,"{""pocket"":""general""}"
@@ -1041,6 +1077,7 @@ item_id,game_id,game_index,price,extra
 60,sw,60,,"{""pocket"":""battle""}"
 60,usum,60,,"{""pocket"":""general""}"
 60,xy,60,,"{""pocket"":""general""}"
+60,y,46,,
 61,b2w2,61,,"{""pocket"":""general""}"
 61,bdsp,61,,"{""pocket"":""battle""}"
 61,bw,61,,"{""pocket"":""general""}"
@@ -1059,6 +1096,7 @@ item_id,game_id,game_index,price,extra
 61,sw,61,,"{""pocket"":""battle""}"
 61,usum,61,,"{""pocket"":""general""}"
 61,xy,61,,"{""pocket"":""general""}"
+61,y,68,,
 62,b2w2,62,,"{""pocket"":""general""}"
 62,bdsp,62,,"{""pocket"":""battle""}"
 62,bw,62,,"{""pocket"":""general""}"
@@ -1089,6 +1127,7 @@ item_id,game_id,game_index,price,extra
 63,sw,63,,"{""pocket"":""battle""}"
 63,usum,63,,"{""pocket"":""general""}"
 63,xy,63,,"{""pocket"":""general""}"
+63,y,51,,
 64,b2w2,64,,"{""pocket"":""general""}"
 64,bw,64,,"{""pocket"":""general""}"
 64,dp,64,,"{""pocket"":""battle""}"
@@ -1254,6 +1293,7 @@ item_id,game_id,game_index,price,extra
 76,sw,76,,"{""pocket"":""general""}"
 76,usum,76,,"{""pocket"":""general""}"
 76,xy,76,,"{""pocket"":""general""}"
+76,y,56,,
 77,b2w2,77,,"{""pocket"":""general""}"
 77,bdsp,77,,"{""pocket"":""general""}"
 77,bw,77,,"{""pocket"":""general""}"
@@ -1271,6 +1311,7 @@ item_id,game_id,game_index,price,extra
 77,sw,77,,"{""pocket"":""general""}"
 77,usum,77,,"{""pocket"":""general""}"
 77,xy,77,,"{""pocket"":""general""}"
+77,y,57,,
 78,b2w2,78,,"{""pocket"":""general""}"
 78,bdsp,78,,"{""pocket"":""general""}"
 78,bw,78,,"{""pocket"":""general""}"
@@ -1289,6 +1330,7 @@ item_id,game_id,game_index,price,extra
 78,sw,78,,"{""pocket"":""key""}"
 78,usum,78,,"{""pocket"":""general""}"
 78,xy,78,,"{""pocket"":""general""}"
+78,y,29,,
 79,b2w2,79,,"{""pocket"":""general""}"
 79,bdsp,79,,"{""pocket"":""general""}"
 79,bw,79,,"{""pocket"":""general""}"
@@ -1306,6 +1348,7 @@ item_id,game_id,game_index,price,extra
 79,sw,79,,"{""pocket"":""general""}"
 79,usum,79,,"{""pocket"":""general""}"
 79,xy,79,,"{""pocket"":""general""}"
+79,y,30,,
 80,b2w2,80,,"{""pocket"":""general""}"
 80,bdsp,80,,"{""pocket"":""general""}"
 80,bw,80,,"{""pocket"":""general""}"
@@ -1342,6 +1385,7 @@ item_id,game_id,game_index,price,extra
 81,sw,81,,"{""pocket"":""general""}"
 81,usum,81,,"{""pocket"":""general""}"
 81,xy,81,,"{""pocket"":""general""}"
+81,y,10,,
 81,za,81,,"{""pocket"":""other""}"
 82,b2w2,82,,"{""pocket"":""general""}"
 82,bdsp,82,,"{""pocket"":""general""}"
@@ -1361,6 +1405,7 @@ item_id,game_id,game_index,price,extra
 82,sw,82,,"{""pocket"":""general""}"
 82,usum,82,,"{""pocket"":""general""}"
 82,xy,82,,"{""pocket"":""general""}"
+82,y,32,,
 82,za,82,,"{""pocket"":""other""}"
 83,b2w2,83,,"{""pocket"":""general""}"
 83,bdsp,83,,"{""pocket"":""general""}"
@@ -1380,6 +1425,7 @@ item_id,game_id,game_index,price,extra
 83,sw,83,,"{""pocket"":""general""}"
 83,usum,83,,"{""pocket"":""general""}"
 83,xy,83,,"{""pocket"":""general""}"
+83,y,33,,
 83,za,83,,"{""pocket"":""other""}"
 84,b2w2,84,,"{""pocket"":""general""}"
 84,bdsp,84,,"{""pocket"":""general""}"
@@ -1399,6 +1445,7 @@ item_id,game_id,game_index,price,extra
 84,sw,84,,"{""pocket"":""general""}"
 84,usum,84,,"{""pocket"":""general""}"
 84,xy,84,,"{""pocket"":""general""}"
+84,y,34,,
 84,za,84,,"{""pocket"":""other""}"
 85,b2w2,85,,"{""pocket"":""general""}"
 85,bdsp,85,,"{""pocket"":""general""}"
@@ -1418,6 +1465,7 @@ item_id,game_id,game_index,price,extra
 85,sw,85,,"{""pocket"":""general""}"
 85,usum,85,,"{""pocket"":""general""}"
 85,xy,85,,"{""pocket"":""general""}"
+85,y,47,,
 85,za,85,,"{""pocket"":""other""}"
 86,b2w2,86,,"{""pocket"":""general""}"
 86,bdsp,86,,"{""pocket"":""treasure""}"
@@ -1542,6 +1590,7 @@ item_id,game_id,game_index,price,extra
 92,sw,92,,"{""pocket"":""treasure""}"
 92,usum,92,,"{""pocket"":""general""}"
 92,xy,92,,"{""pocket"":""general""}"
+92,y,49,,
 92,za,92,,"{""pocket"":""treasure""}"
 93,b2w2,93,,"{""pocket"":""general""}"
 93,bdsp,93,,"{""pocket"":""general""}"
@@ -1624,6 +1673,7 @@ item_id,game_id,game_index,price,extra
 101,sm,101,,"{""pocket"":""general""}"
 101,usum,101,,"{""pocket"":""general""}"
 101,xy,101,,"{""pocket"":""general""}"
+101,y,42,,
 102,b2w2,102,,"{""pocket"":""general""}"
 102,bdsp,102,,"{""pocket"":""treasure""}"
 102,bw,102,,"{""pocket"":""general""}"
@@ -1636,6 +1686,7 @@ item_id,game_id,game_index,price,extra
 102,sm,102,,"{""pocket"":""general""}"
 102,usum,102,,"{""pocket"":""general""}"
 102,xy,102,,"{""pocket"":""general""}"
+102,y,41,,
 103,b2w2,103,,"{""pocket"":""general""}"
 103,bdsp,103,,"{""pocket"":""treasure""}"
 103,bw,103,,"{""pocket"":""general""}"
@@ -1648,6 +1699,7 @@ item_id,game_id,game_index,price,extra
 103,sm,103,,"{""pocket"":""general"",""unreleased"":true}"
 103,usum,103,,"{""pocket"":""general"",""unreleased"":true}"
 103,xy,103,,"{""pocket"":""general""}"
+103,y,31,,
 103,za,103,,"{""pocket"":""other""}"
 104,b2w2,104,,"{""pocket"":""general""}"
 104,bdsp,104,,"{""pocket"":""treasure""}"
@@ -2813,6 +2865,7 @@ item_id,game_id,game_index,price,extra
 193,sm,216,,"{""pocket"":""key""}"
 193,usum,216,,"{""pocket"":""key""}"
 193,xy,216,,"{""pocket"":""key""}"
+193,y,75,,
 194,b2w2,217,,"{""pocket"":""general""}"
 194,bdsp,217,,"{""pocket"":""general""}"
 194,bw,217,,"{""pocket"":""general""}"
@@ -4434,6 +4487,7 @@ item_id,game_id,game_index,price,extra
 305,sw,328,40000,"{""pocket"":""machinerecord""}"
 305,usum,328,,"{""pocket"":""machine""}"
 305,xy,328,,"{""pocket"":""machine""}"
+305,y,201,3000,
 305,za,328,,"{""pocket"":""tm""}"
 306,b2w2,329,,"{""pocket"":""machine""}"
 306,bdsp,329,,"{""pocket"":""machine""}"
@@ -4453,6 +4507,7 @@ item_id,game_id,game_index,price,extra
 306,sw,329,,"{""pocket"":""machinerecord""}"
 306,usum,329,,"{""pocket"":""machine""}"
 306,xy,329,,"{""pocket"":""machine""}"
+306,y,202,2000,
 306,za,329,,"{""pocket"":""tm""}"
 307,b2w2,330,,"{""pocket"":""machine""}"
 307,bdsp,330,,"{""pocket"":""machine""}"
@@ -4472,6 +4527,7 @@ item_id,game_id,game_index,price,extra
 307,sw,330,,"{""pocket"":""machinerecord""}"
 307,usum,330,,"{""pocket"":""machine""}"
 307,xy,330,,"{""pocket"":""machine""}"
+307,y,203,,
 307,za,330,,"{""pocket"":""tm""}"
 308,b2w2,331,,"{""pocket"":""machine""}"
 308,bdsp,331,,"{""pocket"":""machine""}"
@@ -4491,6 +4547,7 @@ item_id,game_id,game_index,price,extra
 308,sw,331,,"{""pocket"":""machinerecord""}"
 308,usum,331,,"{""pocket"":""machine""}"
 308,xy,331,,"{""pocket"":""machine""}"
+308,y,204,,
 308,za,331,,"{""pocket"":""tm""}"
 309,b2w2,332,,"{""pocket"":""machine""}"
 309,bdsp,332,,"{""pocket"":""machine""}"
@@ -4510,6 +4567,7 @@ item_id,game_id,game_index,price,extra
 309,sw,332,,"{""pocket"":""machinerecord""}"
 309,usum,332,,"{""pocket"":""machine""}"
 309,xy,332,,"{""pocket"":""machine""}"
+309,y,205,,
 309,za,332,,"{""pocket"":""tm""}"
 310,b2w2,333,,"{""pocket"":""machine""}"
 310,bdsp,333,,"{""pocket"":""machine""}"
@@ -4529,6 +4587,7 @@ item_id,game_id,game_index,price,extra
 310,sw,333,,"{""pocket"":""machinerecord""}"
 310,usum,333,,"{""pocket"":""machine""}"
 310,xy,333,,"{""pocket"":""machine""}"
+310,y,206,,
 310,za,333,,"{""pocket"":""tm""}"
 311,b2w2,334,,"{""pocket"":""machine""}"
 311,bdsp,334,,"{""pocket"":""machine""}"
@@ -4548,6 +4607,7 @@ item_id,game_id,game_index,price,extra
 311,sw,334,,"{""pocket"":""machinerecord""}"
 311,usum,334,,"{""pocket"":""machine""}"
 311,xy,334,,"{""pocket"":""machine""}"
+311,y,207,,
 311,za,334,,"{""pocket"":""tm""}"
 312,b2w2,335,,"{""pocket"":""machine""}"
 312,bdsp,335,,"{""pocket"":""machine""}"
@@ -4567,6 +4627,7 @@ item_id,game_id,game_index,price,extra
 312,sw,335,,"{""pocket"":""machinerecord""}"
 312,usum,335,,"{""pocket"":""machine""}"
 312,xy,335,,"{""pocket"":""machine""}"
+312,y,208,,
 312,za,335,,"{""pocket"":""tm""}"
 313,b2w2,336,,"{""pocket"":""machine""}"
 313,bdsp,336,,"{""pocket"":""machine""}"
@@ -4586,6 +4647,7 @@ item_id,game_id,game_index,price,extra
 313,sw,336,,"{""pocket"":""machinerecord""}"
 313,usum,336,,"{""pocket"":""machine""}"
 313,xy,336,,"{""pocket"":""machine""}"
+313,y,209,,
 313,za,336,,"{""pocket"":""tm""}"
 314,b2w2,337,,"{""pocket"":""machine""}"
 314,bdsp,337,,"{""pocket"":""machine""}"
@@ -4605,6 +4667,7 @@ item_id,game_id,game_index,price,extra
 314,sw,337,,"{""pocket"":""machinerecord""}"
 314,usum,337,,"{""pocket"":""machine""}"
 314,xy,337,,"{""pocket"":""machine""}"
+314,y,210,,
 314,za,337,,"{""pocket"":""tm""}"
 315,b2w2,338,,"{""pocket"":""machine""}"
 315,bdsp,338,,"{""pocket"":""machine""}"
@@ -4624,6 +4687,7 @@ item_id,game_id,game_index,price,extra
 315,sw,338,,"{""pocket"":""machinerecord""}"
 315,usum,338,,"{""pocket"":""machine""}"
 315,xy,338,,"{""pocket"":""machine""}"
+315,y,211,,
 315,za,338,,"{""pocket"":""tm""}"
 316,b2w2,339,,"{""pocket"":""machine""}"
 316,bdsp,339,,"{""pocket"":""machine""}"
@@ -4643,6 +4707,7 @@ item_id,game_id,game_index,price,extra
 316,sw,339,,"{""pocket"":""machinerecord""}"
 316,usum,339,,"{""pocket"":""machine""}"
 316,xy,339,,"{""pocket"":""machine""}"
+316,y,212,,
 316,za,339,,"{""pocket"":""tm""}"
 317,b2w2,340,,"{""pocket"":""machine""}"
 317,bdsp,340,,"{""pocket"":""machine""}"
@@ -4662,6 +4727,7 @@ item_id,game_id,game_index,price,extra
 317,sw,340,,"{""pocket"":""machinerecord""}"
 317,usum,340,,"{""pocket"":""machine""}"
 317,xy,340,,"{""pocket"":""machine""}"
+317,y,213,,
 317,za,340,,"{""pocket"":""tm""}"
 318,b2w2,341,,"{""pocket"":""machine""}"
 318,bdsp,341,,"{""pocket"":""machine""}"
@@ -4681,6 +4747,7 @@ item_id,game_id,game_index,price,extra
 318,sw,341,,"{""pocket"":""machinerecord""}"
 318,usum,341,,"{""pocket"":""machine""}"
 318,xy,341,,"{""pocket"":""machine""}"
+318,y,214,,
 318,za,341,,"{""pocket"":""tm""}"
 319,b2w2,342,,"{""pocket"":""machine""}"
 319,bdsp,342,,"{""pocket"":""machine""}"
@@ -4700,6 +4767,7 @@ item_id,game_id,game_index,price,extra
 319,sw,342,,"{""pocket"":""machinerecord""}"
 319,usum,342,,"{""pocket"":""machine""}"
 319,xy,342,,"{""pocket"":""machine""}"
+319,y,215,,
 319,za,342,,"{""pocket"":""tm""}"
 320,b2w2,343,,"{""pocket"":""machine""}"
 320,bdsp,343,,"{""pocket"":""machine""}"
@@ -4719,6 +4787,7 @@ item_id,game_id,game_index,price,extra
 320,sw,343,,"{""pocket"":""machinerecord""}"
 320,usum,343,,"{""pocket"":""machine""}"
 320,xy,343,,"{""pocket"":""machine""}"
+320,y,216,,
 320,za,343,,"{""pocket"":""tm""}"
 321,b2w2,344,,"{""pocket"":""machine""}"
 321,bdsp,344,,"{""pocket"":""machine""}"
@@ -4738,6 +4807,7 @@ item_id,game_id,game_index,price,extra
 321,sw,344,,"{""pocket"":""machinerecord""}"
 321,usum,344,,"{""pocket"":""machine""}"
 321,xy,344,,"{""pocket"":""machine""}"
+321,y,217,,
 321,za,344,,"{""pocket"":""tm""}"
 322,b2w2,345,,"{""pocket"":""machine""}"
 322,bdsp,345,,"{""pocket"":""machine""}"
@@ -4757,6 +4827,7 @@ item_id,game_id,game_index,price,extra
 322,sw,345,,"{""pocket"":""machinerecord""}"
 322,usum,345,,"{""pocket"":""machine""}"
 322,xy,345,,"{""pocket"":""machine""}"
+322,y,218,,
 322,za,345,,"{""pocket"":""tm""}"
 323,b2w2,346,,"{""pocket"":""machine""}"
 323,bdsp,346,,"{""pocket"":""machine""}"
@@ -4776,6 +4847,7 @@ item_id,game_id,game_index,price,extra
 323,sw,346,,"{""pocket"":""machinerecord""}"
 323,usum,346,,"{""pocket"":""machine""}"
 323,xy,346,,"{""pocket"":""machine""}"
+323,y,219,,
 323,za,346,,"{""pocket"":""tm""}"
 324,b2w2,347,,"{""pocket"":""machine""}"
 324,bdsp,347,,"{""pocket"":""machine""}"
@@ -4795,6 +4867,7 @@ item_id,game_id,game_index,price,extra
 324,sw,347,,"{""pocket"":""machinerecord""}"
 324,usum,347,,"{""pocket"":""machine""}"
 324,xy,347,,"{""pocket"":""machine""}"
+324,y,220,,
 324,za,347,,"{""pocket"":""tm""}"
 325,b2w2,348,,"{""pocket"":""machine""}"
 325,bdsp,348,,"{""pocket"":""machine""}"
@@ -4814,6 +4887,7 @@ item_id,game_id,game_index,price,extra
 325,sw,348,,"{""pocket"":""machinerecord""}"
 325,usum,348,,"{""pocket"":""machine""}"
 325,xy,348,,"{""pocket"":""machine""}"
+325,y,221,,
 325,za,348,,"{""pocket"":""tm""}"
 326,b2w2,349,,"{""pocket"":""machine""}"
 326,bdsp,349,,"{""pocket"":""machine""}"
@@ -4833,6 +4907,7 @@ item_id,game_id,game_index,price,extra
 326,sw,349,,"{""pocket"":""machinerecord""}"
 326,usum,349,,"{""pocket"":""machine""}"
 326,xy,349,,"{""pocket"":""machine""}"
+326,y,222,,
 326,za,349,,"{""pocket"":""tm""}"
 327,b2w2,350,,"{""pocket"":""machine""}"
 327,bdsp,350,,"{""pocket"":""machine""}"
@@ -4852,6 +4927,7 @@ item_id,game_id,game_index,price,extra
 327,sw,350,,"{""pocket"":""machinerecord""}"
 327,usum,350,,"{""pocket"":""machine""}"
 327,xy,350,,"{""pocket"":""machine""}"
+327,y,223,,
 327,za,350,,"{""pocket"":""tm""}"
 328,b2w2,351,,"{""pocket"":""machine""}"
 328,bdsp,351,,"{""pocket"":""machine""}"
@@ -4871,6 +4947,7 @@ item_id,game_id,game_index,price,extra
 328,sw,351,,"{""pocket"":""machinerecord""}"
 328,usum,351,,"{""pocket"":""machine""}"
 328,xy,351,,"{""pocket"":""machine""}"
+328,y,224,,
 328,za,351,,"{""pocket"":""tm""}"
 329,b2w2,352,,"{""pocket"":""machine""}"
 329,bdsp,352,,"{""pocket"":""machine""}"
@@ -4890,6 +4967,7 @@ item_id,game_id,game_index,price,extra
 329,sw,352,,"{""pocket"":""machinerecord""}"
 329,usum,352,,"{""pocket"":""machine""}"
 329,xy,352,,"{""pocket"":""machine""}"
+329,y,225,,
 329,za,352,,"{""pocket"":""tm""}"
 330,b2w2,353,,"{""pocket"":""machine""}"
 330,bdsp,353,,"{""pocket"":""machine""}"
@@ -4909,6 +4987,7 @@ item_id,game_id,game_index,price,extra
 330,sw,353,,"{""pocket"":""machinerecord""}"
 330,usum,353,,"{""pocket"":""machine""}"
 330,xy,353,,"{""pocket"":""machine""}"
+330,y,226,,
 330,za,353,,"{""pocket"":""tm""}"
 331,b2w2,354,,"{""pocket"":""machine""}"
 331,bdsp,354,,"{""pocket"":""machine""}"
@@ -4928,6 +5007,7 @@ item_id,game_id,game_index,price,extra
 331,sw,354,,"{""pocket"":""machinerecord""}"
 331,usum,354,,"{""pocket"":""machine""}"
 331,xy,354,,"{""pocket"":""machine""}"
+331,y,227,,
 331,za,354,,"{""pocket"":""tm""}"
 332,b2w2,355,,"{""pocket"":""machine""}"
 332,bdsp,355,,"{""pocket"":""machine""}"
@@ -4947,6 +5027,7 @@ item_id,game_id,game_index,price,extra
 332,sw,355,,"{""pocket"":""machinerecord""}"
 332,usum,355,,"{""pocket"":""machine""}"
 332,xy,355,,"{""pocket"":""machine""}"
+332,y,228,,
 332,za,355,,"{""pocket"":""tm""}"
 333,b2w2,356,,"{""pocket"":""machine""}"
 333,bdsp,356,,"{""pocket"":""machine""}"
@@ -4966,6 +5047,7 @@ item_id,game_id,game_index,price,extra
 333,sw,356,,"{""pocket"":""machinerecord""}"
 333,usum,356,,"{""pocket"":""machine""}"
 333,xy,356,,"{""pocket"":""machine""}"
+333,y,229,,
 333,za,356,,"{""pocket"":""tm""}"
 334,b2w2,357,,"{""pocket"":""machine""}"
 334,bdsp,357,,"{""pocket"":""machine""}"
@@ -4985,6 +5067,7 @@ item_id,game_id,game_index,price,extra
 334,sw,357,,"{""pocket"":""machinerecord""}"
 334,usum,357,,"{""pocket"":""machine""}"
 334,xy,357,,"{""pocket"":""machine""}"
+334,y,230,,
 334,za,357,,"{""pocket"":""tm""}"
 335,b2w2,358,,"{""pocket"":""machine""}"
 335,bdsp,358,,"{""pocket"":""machine""}"
@@ -5004,6 +5087,7 @@ item_id,game_id,game_index,price,extra
 335,sw,358,,"{""pocket"":""machinerecord""}"
 335,usum,358,,"{""pocket"":""machine""}"
 335,xy,358,,"{""pocket"":""machine""}"
+335,y,231,,
 335,za,358,,"{""pocket"":""tm""}"
 336,b2w2,359,,"{""pocket"":""machine""}"
 336,bdsp,359,,"{""pocket"":""machine""}"
@@ -5023,6 +5107,7 @@ item_id,game_id,game_index,price,extra
 336,sw,359,,"{""pocket"":""machinerecord""}"
 336,usum,359,,"{""pocket"":""machine""}"
 336,xy,359,,"{""pocket"":""machine""}"
+336,y,232,,
 336,za,359,,"{""pocket"":""tm""}"
 337,b2w2,360,,"{""pocket"":""machine""}"
 337,bdsp,360,,"{""pocket"":""machine""}"
@@ -5042,6 +5127,7 @@ item_id,game_id,game_index,price,extra
 337,sw,360,,"{""pocket"":""machinerecord""}"
 337,usum,360,,"{""pocket"":""machine""}"
 337,xy,360,,"{""pocket"":""machine""}"
+337,y,233,,
 337,za,360,,"{""pocket"":""tm""}"
 338,b2w2,361,,"{""pocket"":""machine""}"
 338,bdsp,361,,"{""pocket"":""machine""}"
@@ -5061,6 +5147,7 @@ item_id,game_id,game_index,price,extra
 338,sw,361,,"{""pocket"":""machinerecord""}"
 338,usum,361,,"{""pocket"":""machine""}"
 338,xy,361,,"{""pocket"":""machine""}"
+338,y,234,,
 338,za,361,,"{""pocket"":""tm""}"
 339,b2w2,362,,"{""pocket"":""machine""}"
 339,bdsp,362,,"{""pocket"":""machine""}"
@@ -5080,6 +5167,7 @@ item_id,game_id,game_index,price,extra
 339,sw,362,,"{""pocket"":""machinerecord""}"
 339,usum,362,,"{""pocket"":""machine""}"
 339,xy,362,,"{""pocket"":""machine""}"
+339,y,235,,
 339,za,362,,"{""pocket"":""tm""}"
 340,b2w2,363,,"{""pocket"":""machine""}"
 340,bdsp,363,,"{""pocket"":""machine""}"
@@ -5099,6 +5187,7 @@ item_id,game_id,game_index,price,extra
 340,sw,363,,"{""pocket"":""machinerecord""}"
 340,usum,363,,"{""pocket"":""machine""}"
 340,xy,363,,"{""pocket"":""machine""}"
+340,y,236,,
 340,za,363,,"{""pocket"":""tm""}"
 341,b2w2,364,,"{""pocket"":""machine""}"
 341,bdsp,364,,"{""pocket"":""machine""}"
@@ -5118,6 +5207,7 @@ item_id,game_id,game_index,price,extra
 341,sw,364,,"{""pocket"":""machinerecord""}"
 341,usum,364,,"{""pocket"":""machine""}"
 341,xy,364,,"{""pocket"":""machine""}"
+341,y,237,,
 341,za,364,,"{""pocket"":""tm""}"
 342,b2w2,365,,"{""pocket"":""machine""}"
 342,bdsp,365,,"{""pocket"":""machine""}"
@@ -5137,6 +5227,7 @@ item_id,game_id,game_index,price,extra
 342,sw,365,,"{""pocket"":""machinerecord""}"
 342,usum,365,,"{""pocket"":""machine""}"
 342,xy,365,,"{""pocket"":""machine""}"
+342,y,238,,
 342,za,365,,"{""pocket"":""tm""}"
 343,b2w2,366,,"{""pocket"":""machine""}"
 343,bdsp,366,,"{""pocket"":""machine""}"
@@ -5156,6 +5247,7 @@ item_id,game_id,game_index,price,extra
 343,sw,366,,"{""pocket"":""machinerecord""}"
 343,usum,366,,"{""pocket"":""machine""}"
 343,xy,366,,"{""pocket"":""machine""}"
+343,y,239,,
 343,za,366,,"{""pocket"":""tm""}"
 344,b2w2,367,,"{""pocket"":""machine""}"
 344,bdsp,367,,"{""pocket"":""machine""}"
@@ -5175,6 +5267,7 @@ item_id,game_id,game_index,price,extra
 344,sw,367,,"{""pocket"":""machinerecord""}"
 344,usum,367,,"{""pocket"":""machine""}"
 344,xy,367,,"{""pocket"":""machine""}"
+344,y,240,,
 344,za,367,,"{""pocket"":""tm""}"
 345,b2w2,368,,"{""pocket"":""machine""}"
 345,bdsp,368,,"{""pocket"":""machine""}"
@@ -5194,6 +5287,7 @@ item_id,game_id,game_index,price,extra
 345,sw,368,,"{""pocket"":""machinerecord""}"
 345,usum,368,,"{""pocket"":""machine""}"
 345,xy,368,,"{""pocket"":""machine""}"
+345,y,241,,
 345,za,368,,"{""pocket"":""tm""}"
 346,b2w2,369,,"{""pocket"":""machine""}"
 346,bdsp,369,,"{""pocket"":""machine""}"
@@ -5213,6 +5307,7 @@ item_id,game_id,game_index,price,extra
 346,sw,369,,"{""pocket"":""machinerecord""}"
 346,usum,369,,"{""pocket"":""machine""}"
 346,xy,369,,"{""pocket"":""machine""}"
+346,y,242,,
 346,za,369,,"{""pocket"":""tm""}"
 347,b2w2,370,,"{""pocket"":""machine""}"
 347,bdsp,370,,"{""pocket"":""machine""}"
@@ -5232,6 +5327,7 @@ item_id,game_id,game_index,price,extra
 347,sw,370,,"{""pocket"":""machinerecord""}"
 347,usum,370,,"{""pocket"":""machine""}"
 347,xy,370,,"{""pocket"":""machine""}"
+347,y,243,,
 347,za,370,,"{""pocket"":""tm""}"
 348,b2w2,371,,"{""pocket"":""machine""}"
 348,bdsp,371,,"{""pocket"":""machine""}"
@@ -5251,6 +5347,7 @@ item_id,game_id,game_index,price,extra
 348,sw,371,,"{""pocket"":""machinerecord""}"
 348,usum,371,,"{""pocket"":""machine""}"
 348,xy,371,,"{""pocket"":""machine""}"
+348,y,244,,
 348,za,371,,"{""pocket"":""tm""}"
 349,b2w2,372,,"{""pocket"":""machine""}"
 349,bdsp,372,,"{""pocket"":""machine""}"
@@ -5270,6 +5367,7 @@ item_id,game_id,game_index,price,extra
 349,sw,372,,"{""pocket"":""machinerecord""}"
 349,usum,372,,"{""pocket"":""machine""}"
 349,xy,372,,"{""pocket"":""machine""}"
+349,y,245,,
 349,za,372,,"{""pocket"":""tm""}"
 350,b2w2,373,,"{""pocket"":""machine""}"
 350,bdsp,373,,"{""pocket"":""machine""}"
@@ -5289,6 +5387,7 @@ item_id,game_id,game_index,price,extra
 350,sw,373,,"{""pocket"":""machinerecord""}"
 350,usum,373,,"{""pocket"":""machine""}"
 350,xy,373,,"{""pocket"":""machine""}"
+350,y,246,,
 350,za,373,,"{""pocket"":""tm""}"
 351,b2w2,374,,"{""pocket"":""machine""}"
 351,bdsp,374,,"{""pocket"":""machine""}"
@@ -5308,6 +5407,7 @@ item_id,game_id,game_index,price,extra
 351,sw,374,,"{""pocket"":""machinerecord""}"
 351,usum,374,,"{""pocket"":""machine""}"
 351,xy,374,,"{""pocket"":""machine""}"
+351,y,247,,
 351,za,374,,"{""pocket"":""tm""}"
 352,b2w2,375,,"{""pocket"":""machine""}"
 352,bdsp,375,,"{""pocket"":""machine""}"
@@ -5327,6 +5427,7 @@ item_id,game_id,game_index,price,extra
 352,sw,375,,"{""pocket"":""machinerecord""}"
 352,usum,375,,"{""pocket"":""machine""}"
 352,xy,375,,"{""pocket"":""machine""}"
+352,y,248,,
 352,za,375,,"{""pocket"":""tm""}"
 353,b2w2,376,,"{""pocket"":""machine""}"
 353,bdsp,376,,"{""pocket"":""machine""}"
@@ -5346,6 +5447,7 @@ item_id,game_id,game_index,price,extra
 353,sw,376,,"{""pocket"":""machinerecord""}"
 353,usum,376,,"{""pocket"":""machine""}"
 353,xy,376,,"{""pocket"":""machine""}"
+353,y,249,,
 353,za,376,,"{""pocket"":""tm""}"
 354,b2w2,377,,"{""pocket"":""machine""}"
 354,bdsp,377,,"{""pocket"":""machine""}"
@@ -5365,6 +5467,7 @@ item_id,game_id,game_index,price,extra
 354,sw,377,,"{""pocket"":""machinerecord""}"
 354,usum,377,,"{""pocket"":""machine""}"
 354,xy,377,,"{""pocket"":""machine""}"
+354,y,250,,
 354,za,377,,"{""pocket"":""tm""}"
 355,b2w2,378,,"{""pocket"":""machine""}"
 355,bdsp,378,,"{""pocket"":""machine""}"
@@ -5926,6 +6029,7 @@ item_id,game_id,game_index,price,extra
 397,rb,196,,
 397,rs,339,,"{""pocket"":""machine""}"
 397,xy,420,,"{""pocket"":""machine""}"
+397,y,196,,
 398,b2w2,421,,"{""pocket"":""machine""}"
 398,bdsp,421,,"{""note"":""Ancienne CS02 (HM02), appel\u00e9e CT94 (TM94) dans Diamant \u00c9tincelant / Perle Scintillante ; distincte de la CT94 des jeux suivants."",""pocket"":""machine""}"
 398,bw,421,,"{""pocket"":""machine""}"
@@ -5940,6 +6044,7 @@ item_id,game_id,game_index,price,extra
 398,rb,197,,
 398,rs,340,,"{""pocket"":""machine""}"
 398,xy,421,,"{""pocket"":""machine""}"
+398,y,197,,
 399,b2w2,422,,"{""pocket"":""machine""}"
 399,bdsp,422,,"{""note"":""Ancienne CS03 (HM03), appel\u00e9e CT95 (TM95) dans Diamant \u00c9tincelant / Perle Scintillante ; distincte de la CT95 des jeux suivants."",""pocket"":""machine""}"
 399,bw,422,,"{""pocket"":""machine""}"
@@ -5954,6 +6059,7 @@ item_id,game_id,game_index,price,extra
 399,rb,198,,
 399,rs,341,,"{""pocket"":""machine""}"
 399,xy,422,,"{""pocket"":""machine""}"
+399,y,198,,
 400,b2w2,423,,"{""pocket"":""machine""}"
 400,bdsp,423,,"{""note"":""Ancienne CS04 (HM04), appel\u00e9e CT96 (TM96) dans Diamant \u00c9tincelant / Perle Scintillante ; distincte de la CT96 des jeux suivants."",""pocket"":""machine""}"
 400,bw,423,,"{""pocket"":""machine""}"
@@ -5968,6 +6074,7 @@ item_id,game_id,game_index,price,extra
 400,rb,199,,
 400,rs,342,,"{""pocket"":""machine""}"
 400,xy,423,,"{""pocket"":""machine""}"
+400,y,199,,
 401,b2w2,424,,"{""pocket"":""machine""}"
 401,bdsp,424,,"{""note"":""Ancienne CS05 (HM05), appel\u00e9e CT97 (TM97) dans Diamant \u00c9tincelant / Perle Scintillante ; distincte de la CT97 des jeux suivants."",""pocket"":""machine""}"
 401,bw,424,,"{""pocket"":""machine""}"
@@ -5982,6 +6089,7 @@ item_id,game_id,game_index,price,extra
 401,rb,200,,
 401,rs,343,,"{""pocket"":""machine""}"
 401,xy,424,,"{""pocket"":""machine""}"
+401,y,200,,
 402,b2w2,425,,"{""pocket"":""machine""}"
 402,bdsp,425,,"{""note"":""Ancienne CS06 (HM06), appel\u00e9e CT98 (TM98) dans Diamant \u00c9tincelant / Perle Scintillante ; distincte de la CT98 des jeux suivants."",""pocket"":""machine""}"
 402,bw,425,,"{""pocket"":""machine""}"
@@ -6060,6 +6168,7 @@ item_id,game_id,game_index,price,extra
 419,pt,442,,"{""pocket"":""key""}"
 419,rb,5,,
 419,xy,442,,"{""pocket"":""key""}"
+419,y,5,,
 420,bdsp,443,,"{""pocket"":""key""}"
 420,dp,443,,"{""pocket"":""key""}"
 420,frlg,362,,"{""pocket"":""key""}"
@@ -6073,6 +6182,7 @@ item_id,game_id,game_index,price,extra
 421,pt,444,,"{""pocket"":""key""}"
 421,rb,69,,
 421,rs,260,,"{""pocket"":""key""}"
+421,y,69,,
 422,bdsp,445,,"{""pocket"":""key""}"
 422,c,58,,"{""pocket"":""key""}"
 422,dp,445,,"{""pocket"":""key""}"
@@ -6085,6 +6195,7 @@ item_id,game_id,game_index,price,extra
 422,rb,76,,
 422,rs,262,,"{""pocket"":""key""}"
 422,xy,445,,"{""pocket"":""key""}"
+422,y,76,,
 423,bdsp,446,,"{""pocket"":""key""}"
 423,c,59,,"{""pocket"":""key""}"
 423,dp,446,,"{""pocket"":""key""}"
@@ -6097,6 +6208,7 @@ item_id,game_id,game_index,price,extra
 423,rb,77,,
 423,rs,263,,"{""pocket"":""key""}"
 423,xy,446,,"{""pocket"":""key""}"
+423,y,77,,
 424,b2w2,447,,"{""pocket"":""key""}"
 424,bdsp,447,,"{""pocket"":""key""}"
 424,bw,447,,"{""pocket"":""key""}"
@@ -6111,6 +6223,7 @@ item_id,game_id,game_index,price,extra
 424,rb,78,,
 424,rs,264,,"{""pocket"":""key""}"
 424,xy,447,,"{""pocket"":""key""}"
+424,y,78,,
 425,bdsp,448,,"{""pocket"":""key""}"
 425,dp,448,,"{""pocket"":""key""}"
 425,pt,448,,"{""pocket"":""key""}"
@@ -6121,6 +6234,7 @@ item_id,game_id,game_index,price,extra
 427,frlg,360,,"{""pocket"":""key""}"
 427,gs,7,,"{""pocket"":""key""}"
 427,rb,6,,
+427,y,6,,
 428,bdsp,451,,"{""pocket"":""key""}"
 428,dp,451,,"{""pocket"":""key""}"
 428,pt,451,,"{""pocket"":""key""}"
@@ -6146,6 +6260,7 @@ item_id,game_id,game_index,price,extra
 433,pt,456,,"{""pocket"":""key""}"
 433,rb,63,,
 433,rs,265,,"{""pocket"":""key""}"
+433,y,63,,
 434,dp,457,,"{""pocket"":""key""}"
 434,e,266,,"{""pocket"":""key""}"
 434,oras,457,,"{""pocket"":""key""}"
@@ -6210,6 +6325,7 @@ item_id,game_id,game_index,price,extra
 445,frlg,351,,"{""pocket"":""key""}"
 445,pt,467,,"{""pocket"":""key""}"
 445,rb,43,,
+445,y,43,,
 446,hgss,468,,"{""pocket"":""key""}"
 447,hgss,470,,"{""pocket"":""key""}"
 448,c,175,,"{""pocket"":""key""}"
@@ -6364,6 +6480,7 @@ item_id,game_id,game_index,price,extra
 465,rb,71,,
 465,rs,261,,"{""pocket"":""key""}"
 465,xy,471,,"{""pocket"":""key""}"
+465,y,71,,
 466,b2w2,504,,"{""pocket"":""medicine""}"
 466,bw,504,,"{""pocket"":""medicine""}"
 466,c,114,,"{""pocket"":""general""}"
@@ -6402,6 +6519,7 @@ item_id,game_id,game_index,price,extra
 475,gs,127,,"{""pocket"":""key""}"
 475,hgss,475,,"{""pocket"":""key""}"
 475,rb,48,,
+475,y,48,,
 476,c,133,,"{""pocket"":""key""}"
 476,gs,133,,"{""pocket"":""key""}"
 476,hgss,476,,"{""pocket"":""key""}"
@@ -6513,17 +6631,23 @@ item_id,game_id,game_index,price,extra
 542,rs,288,,"{""pocket"":""key""}"
 543,frlg,349,,"{""pocket"":""key""}"
 543,rb,70,,
+543,y,70,,
 544,frlg,350,,"{""pocket"":""key""}"
 544,rb,73,,
 544,xy,651,,"{""pocket"":""key""}"
+544,y,73,,
 545,frlg,352,,"{""pocket"":""key""}"
 545,rb,45,,
+545,y,45,,
 546,frlg,353,,"{""pocket"":""key""}"
 546,rb,64,,
+546,y,64,,
 547,frlg,356,,"{""pocket"":""key""}"
 547,rb,74,,
+547,y,74,,
 548,frlg,359,,"{""pocket"":""key""}"
 548,rb,72,,
+548,y,72,,
 549,frlg,363,,"{""pocket"":""key""}"
 550,frlg,364,,"{""pocket"":""key""}"
 551,frlg,365,,"{""pocket"":""key""}"
