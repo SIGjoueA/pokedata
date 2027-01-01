@@ -8254,3 +8254,29 @@ id,table_name,row_key,column_name,chosen_value,rule,alternatives,note,opened_upd
 10313,translation,"[""item"",""418"",""name"",""ko"",null,null]",text,"""빨강사슬""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""빨강쇠사슬""}]",,96,96
 10314,translation,"[""item"",""433"",""name"",""es"",null,null]",text,"""Ticket del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,96,96
 10315,translation,"[""item"",""433"",""name"",""es-419"",null,null]",text,"""Boleto del Barco""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ticket Barco""}]",,96,96
+10316,item,[481],*,"""silverfeather""",game-data,"[{""document_id"":75,""source"":""pokeapi"",""value"":""silverwing""}]",,98,98
+10317,item,[482],*,"""rainbowfeather""",game-data,"[{""document_id"":75,""source"":""pokeapi"",""value"":""rainbowwing""}]",,98,98
+10318,translation,"[""item"",""448"",""name"",""es"",null,null]",text,"""Squirgadera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Regadera""}]",,98,98
+10319,translation,"[""item"",""448"",""name"",""es-419"",null,null]",text,"""Squirregadera""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Regadera""}]",,98,98
+10320,translation,"[""item"",""469"",""name"",""it"",null,null]",text,"""Sfera verde""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Sfera Verde""}]",,98,98
+10321,translation,"[""item"",""471"",""name"",""es-419"",null,null]",text,"""Tableta Unown""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Bloc Unown""}]",,98,98
+10322,translation,"[""item"",""471"",""name"",""it"",null,null]",text,"""Registro Unown""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""UnownBloc""}]",,98,98
+10323,translation,"[""item"",""472"",""name"",""it"",null,null]",text,"""Carta blu""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Carta Blu""}]",,98,98
+10324,translation,"[""item"",""473"",""name"",""es"",null,null]",text,"""Cola de Slowpoke""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cola Slowpoke""}]",,98,98
+10325,translation,"[""item"",""473"",""name"",""es-419"",null,null]",text,"""Cola de Slowpoke""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Cola Slowpoke""}]",,98,98
+10326,translation,"[""item"",""476"",""name"",""es"",null,null]",text,"""Llave del Sótano""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Sótano""}]",,98,98
+10327,translation,"[""item"",""476"",""name"",""es-419"",null,null]",text,"""Llave del Sótano""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Llave Sótano""}]",,98,98
+10328,translation,"[""item"",""477"",""name"",""it"",null,null]",text,"""Squama rossa""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Squama Rossa""}]",,98,98
+10329,translation,"[""item"",""479"",""name"",""es-419"",null,null]",text,"""Pase del Tren""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Magnetopase""}]",,98,98
+10330,translation,"[""item"",""480"",""name"",""it"",null,null]",text,"""Pezzo di macchinario""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Pezzo macch.""}]",,98,98
+10331,translation,"[""item"",""481"",""name"",""en"",null,null]",text,"""Silver Feather""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Silver Wing""}]",,98,98
+10332,translation,"[""item"",""481"",""name"",""es"",null,null]",text,"""Pluma Plateada""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ala Plateada""}]",,98,98
+10333,translation,"[""item"",""481"",""name"",""es-419"",null,null]",text,"""Pluma Plateada""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ala Plateada""}]",,98,98
+10334,translation,"[""item"",""481"",""name"",""it"",null,null]",text,"""Ala d’argento""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Aladargento""}]",,98,98
+10335,translation,"[""item"",""482"",""name"",""en"",null,null]",text,"""Rainbow Feather""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Rainbow Wing""}]",,98,98
+10336,translation,"[""item"",""482"",""name"",""es"",null,null]",text,"""Pluma Arcoíris""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ala Arcoíris""}]",,98,98
+10337,translation,"[""item"",""482"",""name"",""es-419"",null,null]",text,"""Pluma Arcoíris""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ala Arcoíris""}]",,98,98
+10338,translation,"[""item"",""482"",""name"",""it"",null,null]",text,"""Ala d’iride""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Ala d’Iride""}]",,98,98
+10339,translation,"[""item"",""483"",""name"",""it"",null,null]",text,"""Uovo mistero""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Uovo Mistero""}]",,98,98
+10340,translation,"[""item"",""484"",""name"",""es"",null,null]",text,"""Reproductor GB""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lector GB""}]",,98,98
+10341,translation,"[""item"",""484"",""name"",""es-419"",null,null]",text,"""Reproductor GB""",game-data,"[{""document_id"":76,""source"":""pokeapi"",""value"":""Lector GB""}]",,98,98

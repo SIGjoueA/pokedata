@@ -11886,6 +11886,36 @@ item,445,name,ja,,,ひみつのカギ,1
 item,445,name,ko,,,비밀의열쇠,1
 item,445,name,zh-Hans,,,秘密钥匙,1
 item,445,name,zh-Hant,,,秘密鑰匙,1
+item,446,name,de,,,Aprikokobox,1
+item,446,name,en,,,Apricorn Box,1
+item,446,name,es,,,Caja Bonguri,1
+item,446,name,es-419,,,Caja Bonguri,1
+item,446,name,fr,,,Boîte Noigrume,1
+item,446,name,it,,,Ghicobox,1
+item,446,name,ja,,,ぼんぐりケース,1
+item,446,name,ko,,,규토리케이스,1
+item,446,name,zh-Hans,,,球果盒,1
+item,446,name,zh-Hant,,,球果盒,1
+item,447,name,de,,,Pflanzset,1
+item,447,name,en,,,Berry Pots,1
+item,447,name,es,,,Plantabayas,1
+item,447,name,es-419,,,Plantabayas,1
+item,447,name,fr,,,Plante-Baies,1
+item,447,name,it,,,Piantabacche,1
+item,447,name,ja,,,きのみプランター,1
+item,447,name,ko,,,나무열매플랜터,1
+item,447,name,zh-Hans,,,树果种植盆,1
+item,447,name,zh-Hant,,,樹果種植盆,1
+item,448,name,de,,,Schiggykanne,1
+item,448,name,en,,,Squirt Bottle,1
+item,448,name,es,,,Squirgadera,1
+item,448,name,es-419,,,Squirregadera,1
+item,448,name,fr,,,Carapuce à O,1
+item,448,name,it,,,Annaffiatoio,1
+item,448,name,ja,,,ゼニガメじょうろ,1
+item,448,name,ko,,,꼬부기물뿌리개,1
+item,448,name,zh-Hans,,,杰尼龟喷壶,1
+item,448,name,zh-Hant,,,傑尼龜噴壺,1
 item,449,name,de,,,Köderball,1
 item,449,name,en,,,Lure Ball,1
 item,449,name,es,,,Cebo Ball,1
@@ -12086,6 +12116,56 @@ item,468,name,ja,,,あいいろのたま,1
 item,468,name,ko,,,쪽빛구슬,1
 item,468,name,zh-Hans,,,靛蓝色宝珠,1
 item,468,name,zh-Hant,,,靛藍色寶珠,1
+item,469,name,de,,,Grüne Kugel,1
+item,469,name,en,,,Jade Orb,1
+item,469,name,es,,,Esfera Verde,1
+item,469,name,es-419,,,Esfera Verde,1
+item,469,name,fr,,,Orbe Vert,1
+item,469,name,it,,,Sfera verde,1
+item,469,name,ja,,,もえぎいろのたま,1
+item,469,name,ko,,,연둣빛구슬,1
+item,469,name,zh-Hans,,,草绿色宝珠,1
+item,469,name,zh-Hant,,,草綠色寶珠,1
+item,470,name,de,,,Mytokristall,1
+item,470,name,en,,,Enigma Stone,1
+item,470,name,es,,,Misticristal,1
+item,470,name,es-419,,,Misticristal,1
+item,470,name,fr,,,Mystécristal,1
+item,470,name,it,,,Misticristal,1
+item,470,name,ja,,,なぞのすいしょう,1
+item,470,name,ko,,,수수께끼의수정,1
+item,470,name,zh-Hans,,,谜之水晶,1
+item,470,name,zh-Hant,,,謎之水晶,1
+item,471,name,de,,,Icognitoheft,1
+item,471,name,en,,,Unown Report,1
+item,471,name,es,,,Bloc Unown,1
+item,471,name,es-419,,,Tableta Unown,1
+item,471,name,fr,,,Carnet Zarbi,1
+item,471,name,it,,,Registro Unown,1
+item,471,name,ja,,,アンノーンノート,1
+item,471,name,ko,,,안농노트,1
+item,471,name,zh-Hans,,,未知图腾笔记,1
+item,471,name,zh-Hant,,,未知圖騰筆記,1
+item,472,name,de,,,Blaue Karte,1
+item,472,name,en,,,Blue Card,1
+item,472,name,es,,,Tarjeta Azul,1
+item,472,name,es-419,,,Tarjeta Azul,1
+item,472,name,fr,,,Carte Bleue,1
+item,472,name,it,,,Carta blu,1
+item,472,name,ja,,,ブルーカード,1
+item,472,name,ko,,,블루카드,1
+item,472,name,zh-Hans,,,蓝卡,1
+item,472,name,zh-Hant,,,藍卡,1
+item,473,name,de,,,Flegmon-Rute,1
+item,473,name,en,,,Slowpoke Tail,1
+item,473,name,es,,,Cola de Slowpoke,1
+item,473,name,es-419,,,Cola de Slowpoke,1
+item,473,name,fr,,,Queue Ramoloss,1
+item,473,name,it,,,Coda Slowpoke,1
+item,473,name,ja,,,おいしいシッポ,1
+item,473,name,ko,,,맛있는꼬리,1
+item,473,name,zh-Hans,,,美味尾巴,1
+item,473,name,zh-Hant,,,美味尾巴,1
 item,474,name,de,,,Klarglocke,1
 item,474,name,en,,,Clear Bell,1
 item,474,name,es,,,Cascabel Claro,1
@@ -12096,6 +12176,106 @@ item,474,name,ja,,,とうめいなスズ,1
 item,474,name,ko,,,크리스탈방울,1
 item,474,name,zh-Hans,,,透明铃铛,1
 item,474,name,zh-Hant,,,透明鈴鐺,1
+item,475,name,de,,,Schlüsselkarte,1
+item,475,name,en,,,Card Key,1
+item,475,name,es,,,Llave Magnética,1
+item,475,name,es-419,,,Llave Magnética,1
+item,475,name,fr,,,Carte Magnétique,1
+item,475,name,it,,,Apriporta,1
+item,475,name,ja,,,カードキー,1
+item,475,name,ko,,,카드키,1
+item,475,name,zh-Hans,,,钥匙卡,1
+item,475,name,zh-Hant,,,鑰匙卡,1
+item,476,name,de,,,Kelleröffner,1
+item,476,name,en,,,Basement Key,1
+item,476,name,es,,,Llave del Sótano,1
+item,476,name,es-419,,,Llave del Sótano,1
+item,476,name,fr,,,Clé Sous-Sol,1
+item,476,name,it,,,Chiave sotterr.,1
+item,476,name,ja,,,ちかのかぎ,1
+item,476,name,ko,,,지하의열쇠,1
+item,476,name,zh-Hans,,,地下钥匙,1
+item,476,name,zh-Hant,,,地下鑰匙,1
+item,477,name,de,,,Rote Schuppe,1
+item,477,name,en,,,Red Scale,1
+item,477,name,es,,,Escama Roja,1
+item,477,name,es-419,,,Escama Roja,1
+item,477,name,fr,,,Écaille Rouge,1
+item,477,name,it,,,Squama rossa,1
+item,477,name,ja,,,あかいウロコ,1
+item,477,name,ko,,,빨간비늘,1
+item,477,name,zh-Hans,,,红色鳞片,1
+item,477,name,zh-Hant,,,紅色鱗片,1
+item,478,name,de,,,Fundsache,1
+item,478,name,en,,,Lost Item,1
+item,478,name,es,,,Objeto Perdido,1
+item,478,name,es-419,,,Objeto Perdido,1
+item,478,name,fr,,,Objet perdu,1
+item,478,name,it,,,Strumento perso,1
+item,478,name,ja,,,おとしもの,1
+item,478,name,ko,,,분실물,1
+item,478,name,zh-Hans,,,遗失物,1
+item,478,name,zh-Hant,,,遺失物,1
+item,479,name,de,,,Fahrschein,1
+item,479,name,en,,,Pass,1
+item,479,name,es,,,Magnetopase,1
+item,479,name,es-419,,,Pase del Tren,1
+item,479,name,fr,,,Passe Train,1
+item,479,name,it,,,Superpass,1
+item,479,name,ja,,,リニアパス,1
+item,479,name,ko,,,리니어패스,1
+item,479,name,zh-Hans,,,磁浮列车自由票,1
+item,479,name,zh-Hant,,,磁浮列車自由票,1
+item,480,name,de,,,Spule,1
+item,480,name,en,,,Machine Part,1
+item,480,name,es,,,Maquinaria,1
+item,480,name,es-419,,,Maquinaria,1
+item,480,name,fr,,,Partie Machine,1
+item,480,name,it,,,Pezzo di macchinario,1
+item,480,name,ja,,,きかいのぶひん,1
+item,480,name,ko,,,기계부품,1
+item,480,name,zh-Hans,,,机械零件,1
+item,480,name,zh-Hant,,,機械零件,1
+item,481,name,de,,,Silberflügel,1
+item,481,name,en,,,Silver Feather,1
+item,481,name,es,,,Pluma Plateada,1
+item,481,name,es-419,,,Pluma Plateada,1
+item,481,name,fr,,,Argent’Aile,1
+item,481,name,it,,,Ala d’argento,1
+item,481,name,ja,,,ぎんいろのはね,1
+item,481,name,ko,,,은빛깃털,1
+item,481,name,zh-Hans,,,银色之羽,1
+item,481,name,zh-Hant,,,銀色之羽,1
+item,482,name,de,,,Buntschwinge,1
+item,482,name,en,,,Rainbow Feather,1
+item,482,name,es,,,Pluma Arcoíris,1
+item,482,name,es-419,,,Pluma Arcoíris,1
+item,482,name,fr,,,Arc-en-Ci’Aile,1
+item,482,name,it,,,Ala d’iride,1
+item,482,name,ja,,,にじいろのはね,1
+item,482,name,ko,,,무지갯빛깃털,1
+item,482,name,zh-Hans,,,虹色之羽,1
+item,482,name,zh-Hant,,,虹色之羽,1
+item,483,name,de,,,Rätsel-Ei,1
+item,483,name,en,,,Mystery Egg,1
+item,483,name,es,,,Huevo Misterioso,1
+item,483,name,es-419,,,Huevo Misterioso,1
+item,483,name,fr,,,Œuf Mystère,1
+item,483,name,it,,,Uovo mistero,1
+item,483,name,ja,,,ふしぎなタマゴ,1
+item,483,name,ko,,,이상한알,1
+item,483,name,zh-Hans,,,神奇蛋,1
+item,483,name,zh-Hant,,,神奇蛋,1
+item,484,name,de,,,GB-Player,1
+item,484,name,en,,,GB Sounds,1
+item,484,name,es,,,Reproductor GB,1
+item,484,name,es-419,,,Reproductor GB,1
+item,484,name,fr,,,Lecteur GB,1
+item,484,name,it,,,Lettore GB,1
+item,484,name,ja,,,ＧＢプレイヤー,1
+item,484,name,ko,,,GB플레이어,1
+item,484,name,zh-Hans,,,ＧＢ播放器,1
+item,484,name,zh-Hant,,,ＧＢ播放器,1
 item,485,name,de,,,Gischtglocke,1
 item,485,name,en,,,Tidal Bell,1
 item,485,name,es,,,Cascabel Oleaje,1
@@ -12116,6 +12296,16 @@ item,513,name,ja,,,ロックカプセル,1
 item,513,name,ko,,,록캡슐,1
 item,513,name,zh-Hans,,,上锁的容器,1
 item,513,name,zh-Hant,,,上鎖的容器,1
+item,514,name,de,,,Fotoalbum,1
+item,514,name,en,,,Photo Album,1
+item,514,name,es,,,Álbum,1
+item,514,name,es-419,,,Álbum,1
+item,514,name,fr,,,Album Photo,1
+item,514,name,it,,,Album,1
+item,514,name,ja,,,フォトアルバム,1
+item,514,name,ko,,,포토앨범,1
+item,514,name,zh-Hans,,,相册,1
+item,514,name,zh-Hant,,,相簿,1
 item,527,name,de,,,Eilrad,1
 item,527,name,en,,,Mach Bike,1
 item,527,name,es,,,Bici de Carreras,1
