@@ -22296,6 +22296,26 @@ item,1661,name,ja,,,だいはっきんだま,1
 item,1661,name,ko,,,큰백금옥,1
 item,1661,name,zh-Hans,,,大白金宝玉,1
 item,1661,name,zh-Hant,,,大白金寶玉,1
+item,1662,name,de,,,Neutraltafel,1
+item,1662,name,en,,,Blank Plate,1
+item,1662,name,es,,,Tabla Neutra,1
+item,1662,name,es-419,,,Placa Neutral,1
+item,1662,name,fr,,,Plaque Renouveau,1
+item,1662,name,it,,,Lastraripristino,1
+item,1662,name,ja,,,まっさらプレート,1
+item,1662,name,ko,,,순백플레이트,1
+item,1662,name,zh-Hans,,,净空石板,1
+item,1662,name,zh-Hant,,,淨空石板,1
+item,1664,name,de,,,Legendentafel,1
+item,1664,name,en,,,Legend Plate,1
+item,1664,name,es,,,Tabla Legendaria,1
+item,1664,name,es-419,,,Placa Legendaria,1
+item,1664,name,fr,,,Plaque Légende,1
+item,1664,name,it,,,Lastraleggenda,1
+item,1664,name,ja,,,レジェンドプレート,1
+item,1664,name,ko,,,레전드플레이트,1
+item,1664,name,zh-Hans,,,传说石板,1
+item,1664,name,zh-Hant,,,傳說石板,1
 item,1665,name,de,,,Smart-Rotom,1
 item,1665,name,en,,,Rotom Phone,1
 item,1665,name,es,,,SmartRotom,1
@@ -27796,6 +27816,106 @@ item,2219,name,ja,,,ストレンジボール,1
 item,2219,name,ko,,,스트레인지볼,1
 item,2219,name,zh-Hans,,,奇异球,1
 item,2219,name,zh-Hant,,,奇異球,1
+item,2220,name,de,,,Pokéball,1
+item,2220,name,en,,,Poké Ball,1
+item,2220,name,es,,,Poké Ball,1
+item,2220,name,es-419,,,Pokébola,1
+item,2220,name,fr,,,Poké Ball,1
+item,2220,name,it,,,Poké Ball,1
+item,2220,name,ja,,,モンスターボール,1
+item,2220,name,ko,,,몬스터볼,1
+item,2220,name,zh-Hans,,,精灵球,1
+item,2220,name,zh-Hant,,,精靈球,1
+item,2221,name,de,,,Superball,1
+item,2221,name,en,,,Great Ball,1
+item,2221,name,es,,,Super Ball,1
+item,2221,name,es-419,,,Superbola,1
+item,2221,name,fr,,,Super Ball,1
+item,2221,name,it,,,Mega Ball,1
+item,2221,name,ja,,,スーパーボール,1
+item,2221,name,ko,,,슈퍼볼,1
+item,2221,name,zh-Hans,,,超级球,1
+item,2221,name,zh-Hant,,,超級球,1
+item,2222,name,de,,,Hyperball,1
+item,2222,name,en,,,Ultra Ball,1
+item,2222,name,es,,,Ultra Ball,1
+item,2222,name,es-419,,,Ultrabola,1
+item,2222,name,fr,,,Hyper Ball,1
+item,2222,name,it,,,Ultra Ball,1
+item,2222,name,ja,,,ハイパーボール,1
+item,2222,name,ko,,,하이퍼볼,1
+item,2222,name,zh-Hans,,,高级球,1
+item,2222,name,zh-Hant,,,高級球,1
+item,2223,name,de,,,Schwerball,1
+item,2223,name,en,,,Heavy Ball,1
+item,2223,name,es,,,Peso Ball,1
+item,2223,name,es-419,,,Pesabola,1
+item,2223,name,fr,,,Masse Ball,1
+item,2223,name,it,,,Peso Ball,1
+item,2223,name,ja,,,ヘビーボール,1
+item,2223,name,ko,,,헤비볼,1
+item,2223,name,zh-Hans,,,沉重球,1
+item,2223,name,zh-Hant,,,沉重球,1
+item,2224,name,de,,,Zentnerball,1
+item,2224,name,en,,,Leaden Ball,1
+item,2224,name,es,,,Kilo Ball,1
+item,2224,name,es-419,,,Kilobola,1
+item,2224,name,fr,,,Mégamasse Ball,1
+item,2224,name,it,,,Megaton Ball,1
+item,2224,name,ja,,,メガトンボール,1
+item,2224,name,ko,,,메가톤볼,1
+item,2224,name,zh-Hans,,,超重球,1
+item,2224,name,zh-Hant,,,超重球,1
+item,2225,name,de,,,Tonnenball,1
+item,2225,name,en,,,Gigaton Ball,1
+item,2225,name,es,,,Quintal Ball,1
+item,2225,name,es-419,,,Quintalbola,1
+item,2225,name,fr,,,Gigamasse Ball,1
+item,2225,name,it,,,Gigaton Ball,1
+item,2225,name,ja,,,ギガトンボール,1
+item,2225,name,ko,,,기가톤볼,1
+item,2225,name,zh-Hans,,,巨重球,1
+item,2225,name,zh-Hant,,,巨重球,1
+item,2226,name,de,,,Federball,1
+item,2226,name,en,,,Feather Ball,1
+item,2226,name,es,,,Pluma Ball,1
+item,2226,name,es-419,,,Plumabola,1
+item,2226,name,fr,,,Plume Ball,1
+item,2226,name,it,,,Piuma Ball,1
+item,2226,name,ja,,,フェザーボール,1
+item,2226,name,ko,,,페더볼,1
+item,2226,name,zh-Hans,,,飞羽球,1
+item,2226,name,zh-Hant,,,飛羽球,1
+item,2227,name,de,,,Flügelball,1
+item,2227,name,en,,,Wing Ball,1
+item,2227,name,es,,,Ala Ball,1
+item,2227,name,es-419,,,Alabola,1
+item,2227,name,fr,,,Envol Ball,1
+item,2227,name,it,,,Wing Ball,1
+item,2227,name,ja,,,ウイングボール,1
+item,2227,name,ko,,,윙볼,1
+item,2227,name,zh-Hans,,,飞翼球,1
+item,2227,name,zh-Hant,,,飛翼球,1
+item,2228,name,de,,,Düsenball,1
+item,2228,name,en,,,Jet Ball,1
+item,2228,name,es,,,Aero Ball,1
+item,2228,name,es-419,,,Aerobola,1
+item,2228,name,fr,,,Propulse Ball,1
+item,2228,name,it,,,Jet Ball,1
+item,2228,name,ja,,,ジェットボール,1
+item,2228,name,ko,,,제트볼,1
+item,2228,name,zh-Hans,,,飞梭球,1
+item,2228,name,zh-Hant,,,飛梭球,1
+item,2229,name,de,,,Urball,1
+item,2229,name,en,,,Origin Ball,1
+item,2229,name,es,,,Origen Ball,1
+item,2229,name,es-419,,,Origenbola,1
+item,2229,name,fr,,,Origine Ball,1
+item,2229,name,it,,,Origin Ball,1
+item,2229,name,ja,,,オリジンボール,1
+item,2229,name,ko,,,오리진볼,1
+item,2229,name,zh-Hans,,,起源球,1
+item,2229,name,zh-Hant,,,起源球,1
 item,2230,name,de,,,Schwarzaugit,1
 item,2230,name,en,,,Black Augurite,1
 item,2230,name,es,,,Mineral Negro,1
@@ -28456,6 +28576,1136 @@ item,10189,name,ja,,,まぼろしメール,1
 item,10189,name,ko,,,환상의 메일,1
 item,10189,name,zh-Hans,,,梦幻邮件,1
 item,10189,name,zh-Hant,,,夢幻郵件,1
+item,11608,name,de,,,Zeitruhegabe,1
+item,11608,name,en,,,Time Balm,1
+item,11608,name,es,,,Calmasfera Tiempo,1
+item,11608,name,es-419,,,Calmaesfera Tiempo,1
+item,11608,name,fr,,,Pacifi-Temps,1
+item,11608,name,it,,,Sferazen tempo,1
+item,11608,name,ja,,,ときのシズメダマ,1
+item,11608,name,ko,,,시간의진정환,1
+item,11608,name,zh-Hans,,,时之镇宝,1
+item,11608,name,zh-Hant,,,時之鎮寶,1
+item,11609,name,de,,,Raumruhegabe,1
+item,11609,name,en,,,Space Balm,1
+item,11609,name,es,,,Calmasfera Espacio,1
+item,11609,name,es-419,,,Calmaesfera Espacio,1
+item,11609,name,fr,,,Pacifi-Espace,1
+item,11609,name,it,,,Sferazen spazio,1
+item,11609,name,ja,,,そらのシズメダマ,1
+item,11609,name,ko,,,공간의진정환,1
+item,11609,name,zh-Hans,,,空之镇宝,1
+item,11609,name,zh-Hant,,,空之鎮寶,1
+item,11610,name,de,,,Ruhegabe,1
+item,11610,name,en,,,Mysterious Balm,1
+item,11610,name,es,,,Calmasfera,1
+item,11610,name,es-419,,,Calmaesfera,1
+item,11610,name,fr,,,Pacifisphère,1
+item,11610,name,it,,,Sferazen,1
+item,11610,name,ja,,,しずめだま,1
+item,11610,name,ko,,,진정환,1
+item,11610,name,zh-Hans,,,镇宝,1
+item,11610,name,zh-Hant,,,鎮寶,1
+item,11612,name,de,,,Heimatmuffin,1
+item,11612,name,en,,,Hometown Muffin,1
+item,11612,name,es,,,Bizcocho Clásico,1
+item,11612,name,es-419,,,Panqué Clásico,1
+item,11612,name,fr,,,Muffin Tradition,1
+item,11612,name,it,,,Muffin classico,1
+item,11612,name,ja,,,ふるさとマフィン,1
+item,11612,name,ko,,,고향머핀,1
+item,11612,name,zh-Hans,,,家乡玛芬,1
+item,11612,name,zh-Hant,,,家鄉瑪芬,1
+item,11613,name,de,,,Aprikoko,1
+item,11613,name,en,,,Apricorn,1
+item,11613,name,es,,,Bonguri,1
+item,11613,name,es-419,,,Bonguri,1
+item,11613,name,fr,,,Noigrume,1
+item,11613,name,it,,,Bacca ghicocca,1
+item,11613,name,ja,,,ぼんぐりのみ,1
+item,11613,name,ko,,,규토리열매,1
+item,11613,name,zh-Hans,,,球果果,1
+item,11613,name,zh-Hant,,,球果果,1
+item,11614,name,de,,,Jubelmuffin,1
+item,11614,name,en,,,Jubilife Muffin,1
+item,11614,name,es,,,Bizcocho Jubileo,1
+item,11614,name,es-419,,,Panqué Júbilo,1
+item,11614,name,fr,,,Rusti-Muffin,1
+item,11614,name,it,,,Muffin Giubilo,1
+item,11614,name,ja,,,コトブキマフィン,1
+item,11614,name,ko,,,축복머핀,1
+item,11614,name,zh-Hans,,,祝庆玛芬,1
+item,11614,name,zh-Hant,,,祝慶瑪芬,1
+item,11615,name,de,,,Kombivitamine,1
+item,11615,name,en,,,Aux Powerguard,1
+item,11615,name,es,,,Gragea Multi,1
+item,11615,name,es-419,,,Vitamina Múltiple,1
+item,11615,name,fr,,,Double Extra,1
+item,11615,name,it,,,Multi extra,1
+item,11615,name,ja,,,マルチアップ,1
+item,11615,name,ko,,,멀티업,1
+item,11615,name,zh-Hans,,,多重强化,1
+item,11615,name,zh-Hant,,,多重強化,1
+item,11617,name,de,,,Wahlreishappen,1
+item,11617,name,en,,,Choice Dumpling,1
+item,11617,name,es,,,Aperitivo Elección,1
+item,11617,name,es-419,,,Aperitivo Elección,1
+item,11617,name,fr,,,Papillote Choix,1
+item,11617,name,it,,,Involtoscelta,1
+item,11617,name,ja,,,こだわりちまき,1
+item,11617,name,ko,,,구애잎사귀떡,1
+item,11617,name,zh-Hans,,,讲究粽,1
+item,11617,name,zh-Hant,,,講究粽,1
+item,11618,name,de,,,Doppelrettich,1
+item,11618,name,en,,,Twice-Spiced Radish,1
+item,11618,name,es,,,Encurtidoble,1
+item,11618,name,es-419,,,Encurtidoble,1
+item,11618,name,fr,,,Bouchée Double,1
+item,11618,name,it,,,Doppiaceto,1
+item,11618,name,ja,,,にばいづけ,1
+item,11618,name,ko,,,두배절임,1
+item,11618,name,zh-Hans,,,双倍腌菜,1
+item,11618,name,zh-Hant,,,雙倍醃菜,1
+item,11619,name,de,,,Umkehrbratling,1
+item,11619,name,en,,,Swap Snack,1
+item,11619,name,es,,,Bocadito Inversión,1
+item,11619,name,es-419,,,Refrigerio Inversión,1
+item,11619,name,fr,,,En-cas Contraire,1
+item,11619,name,it,,,Invertigratin,1
+item,11619,name,ja,,,あべこべやき,1
+item,11619,name,ko,,,뒤바뀜구이,1
+item,11619,name,zh-Hans,,,颠倒烧,1
+item,11619,name,zh-Hant,,,顛倒燒,1
+item,11620,name,de,,,Rundblatt,1
+item,11620,name,en,,,Caster Fern,1
+item,11620,name,es,,,Helecho Rizado,1
+item,11620,name,es-419,,,Helecho Rizado,1
+item,11620,name,fr,,,Feuille Ronde,1
+item,11620,name,it,,,Felcetonda,1
+item,11620,name,ja,,,タマゼンマイ,1
+item,11620,name,ko,,,둥근고비,1
+item,11620,name,zh-Hans,,,弹子萁,1
+item,11620,name,zh-Hant,,,彈子萁,1
+item,11621,name,de,,,Meistersamen,1
+item,11621,name,en,,,Seed of Mastery,1
+item,11621,name,es,,,Semilla Dominio,1
+item,11621,name,es-419,,,Semilla Dominio,1
+item,11621,name,fr,,,Graine Maîtrise,1
+item,11621,name,it,,,Seme padronanza,1
+item,11621,name,ja,,,かいでんのタネ,1
+item,11621,name,ko,,,숙달의씨,1
+item,11621,name,zh-Hans,,,精通种子,1
+item,11621,name,zh-Hant,,,精通種子,1
+item,11624,name,de,,,Perma-Eis,1
+item,11624,name,en,,,Eternal Ice,1
+item,11624,name,es,,,Hielo Eterno,1
+item,11624,name,es-419,,,Hielo Eterno,1
+item,11624,name,fr,,,Glaçon Éternel,1
+item,11624,name,it,,,Ghiaccio perenne,1
+item,11624,name,ja,,,えいえんのこおり,1
+item,11624,name,ko,,,영원한얼음,1
+item,11624,name,zh-Hans,,,永恒之冰,1
+item,11624,name,zh-Hant,,,永恆之冰,1
+item,11625,name,de,,,Selfe-Kralle,1
+item,11625,name,en,,,Uxie’s Claw,1
+item,11625,name,es,,,Garra de Uxie,1
+item,11625,name,es-419,,,Garra de Uxie,1
+item,11625,name,fr,,,Griffe de Créhelf,1
+item,11625,name,it,,,Artiglio di Uxie,1
+item,11625,name,ja,,,ユクシーのつめ,1
+item,11625,name,ko,,,유크시의손톱,1
+item,11625,name,zh-Hans,,,由克希之爪,1
+item,11625,name,zh-Hant,,,由克希之爪,1
+item,11626,name,de,,,Tobutz-Fangzahn,1
+item,11626,name,en,,,Azelf’s Fang,1
+item,11626,name,es,,,Diente de Azelf,1
+item,11626,name,es-419,,,Colmillo de Azelf,1
+item,11626,name,fr,,,Croc de Créfadet,1
+item,11626,name,it,,,Zanna di Azelf,1
+item,11626,name,ja,,,アグノムのきば,1
+item,11626,name,ko,,,아그놈의이빨,1
+item,11626,name,zh-Hans,,,亚克诺姆之牙,1
+item,11626,name,zh-Hant,,,亞克諾姆之牙,1
+item,11627,name,de,,,Vesprit-Feder,1
+item,11627,name,en,,,Mesprit’s Plume,1
+item,11627,name,es,,,Pluma de Mesprit,1
+item,11627,name,es-419,,,Pluma de Mesprit,1
+item,11627,name,fr,,,Aile de Créfollet,1
+item,11627,name,it,,,Piuma di Mesprit,1
+item,11627,name,ja,,,エムリットのはね,1
+item,11627,name,ko,,,엠라이트의깃털,1
+item,11627,name,zh-Hans,,,艾姆利多之翅,1
+item,11627,name,zh-Hant,,,艾姆利多之翅,1
+item,11628,name,de,,,Glanzstein,1
+item,11628,name,en,,,Tumblestone,1
+item,11628,name,es,,,Guijarro Rojo,1
+item,11628,name,es-419,,,Piedra Roja,1
+item,11628,name,fr,,,Galet,1
+item,11628,name,it,,,Ciottolo,1
+item,11628,name,ja,,,たまいし,1
+item,11628,name,ko,,,옥돌,1
+item,11628,name,zh-Hans,,,玉石,1
+item,11628,name,zh-Hant,,,玉石,1
+item,11629,name,de,,,Elysien-Flöte,1
+item,11629,name,en,,,Celestica Flute,1
+item,11629,name,es,,,Flauta Celestial,1
+item,11629,name,es-419,,,Flauta Celestial,1
+item,11629,name,fr,,,Flûte Céleste,1
+item,11629,name,it,,,Flauto memordei,1
+item,11629,name,ja,,,カミナギのふえ,1
+item,11629,name,ko,,,공신의피리,1
+item,11629,name,zh-Hans,,,神阖之笛,1
+item,11629,name,zh-Hant,,,神闔之笛,1
+item,11630,name,de,,,Arznei,1
+item,11630,name,en,,,Remedy,1
+item,11630,name,es,,,Remedio,1
+item,11630,name,es-419,,,Remedio,1
+item,11630,name,fr,,,Remède,1
+item,11630,name,it,,,Preparato,1
+item,11630,name,ja,,,カンポーやく,1
+item,11630,name,ko,,,한방약,1
+item,11630,name,zh-Hans,,,中药,1
+item,11630,name,zh-Hant,,,中藥,1
+item,11631,name,de,,,Superarznei,1
+item,11631,name,en,,,Fine Remedy,1
+item,11631,name,es,,,Superremedio,1
+item,11631,name,es-419,,,Superremedio,1
+item,11631,name,fr,,,Super Remède,1
+item,11631,name,it,,,Preparato buono,1
+item,11631,name,ja,,,いいカンポーやく,1
+item,11631,name,ko,,,좋은한방약,1
+item,11631,name,zh-Hans,,,好中药,1
+item,11631,name,zh-Hant,,,好中藥,1
+item,11632,name,de,,,Funkelhonig,1
+item,11632,name,en,,,Dazzling Honey,1
+item,11632,name,es,,,Miel Brillante,1
+item,11632,name,es-419,,,Miel Brillante,1
+item,11632,name,fr,,,Miel Kibrille,1
+item,11632,name,it,,,Miele luccicante,1
+item,11632,name,ja,,,きらきらミツ,1
+item,11632,name,ko,,,반짝반짝꿀,1
+item,11632,name,zh-Hans,,,晶晶蜜,1
+item,11632,name,zh-Hant,,,晶晶蜜,1
+item,11633,name,de,,,Munterreis,1
+item,11633,name,en,,,Hearty Grains,1
+item,11633,name,es,,,Espiga Vivaz,1
+item,11633,name,es-419,,,Espiga Vivaz,1
+item,11633,name,fr,,,Riz Zélé,1
+item,11633,name,it,,,Spiga rigogliosa,1
+item,11633,name,ja,,,いきいきイナホ,1
+item,11633,name,ko,,,싱싱이삭,1
+item,11633,name,zh-Hans,,,旺旺谷,1
+item,11633,name,zh-Hant,,,旺旺穀,1
+item,11634,name,de,,,Kullerbohne,1
+item,11634,name,en,,,Plump Beans,1
+item,11634,name,es,,,Haba Suculenta,1
+item,11634,name,es-419,,,Haba Suculenta,1
+item,11634,name,fr,,,Fève Dodue,1
+item,11634,name,it,,,Fagiolo paffuto,1
+item,11634,name,ja,,,ころころマメ,1
+item,11634,name,ko,,,통통콩,1
+item,11634,name,zh-Hans,,,滚滚豆,1
+item,11634,name,zh-Hant,,,滾滾豆,1
+item,11635,name,de,,,Zähpilz,1
+item,11635,name,en,,,Springy Mushroom,1
+item,11635,name,es,,,Seta Esponjosa,1
+item,11635,name,es-419,,,Hongo Esponjoso,1
+item,11635,name,fr,,,Champi Toumou,1
+item,11635,name,it,,,Fungo gommoso,1
+item,11635,name,ja,,,もちもちキノコ,1
+item,11635,name,ko,,,쫄깃쫄깃버섯,1
+item,11635,name,zh-Hans,,,糯糯菇,1
+item,11635,name,zh-Hant,,,糯糯菇,1
+item,11636,name,de,,,Knirschmineral,1
+item,11636,name,en,,,Crunchy Salt,1
+item,11636,name,es,,,Mineral Crocante,1
+item,11636,name,es-419,,,Mineral Crocante,1
+item,11636,name,fr,,,Sel Rochedur,1
+item,11636,name,it,,,Minerale duro,1
+item,11636,name,ja,,,ごりごりミネラル,1
+item,11636,name,ko,,,단단미네랄,1
+item,11636,name,zh-Hans,,,坚坚矿,1
+item,11636,name,zh-Hant,,,堅堅礦,1
+item,11637,name,de,,,Holz,1
+item,11637,name,en,,,Wood,1
+item,11637,name,es,,,Madera,1
+item,11637,name,es-419,,,Madera,1
+item,11637,name,fr,,,Bois,1
+item,11637,name,it,,,Legno,1
+item,11637,name,ja,,,もくざい,1
+item,11637,name,ko,,,목재,1
+item,11637,name,zh-Hans,,,木材,1
+item,11637,name,zh-Hant,,,木材,1
+item,11638,name,de,,,Königsblatt,1
+item,11638,name,en,,,King’s Leaf,1
+item,11638,name,es,,,Hierba Regia,1
+item,11638,name,es-419,,,Hierba Regia,1
+item,11638,name,fr,,,Herbe Souveraine,1
+item,11638,name,it,,,Foglia regina,1
+item,11638,name,ja,,,キングリーフ,1
+item,11638,name,ko,,,킹리프,1
+item,11638,name,zh-Hans,,,皇叶,1
+item,11638,name,zh-Hant,,,皇葉,1
+item,11639,name,de,,,Moorruhegabe,1
+item,11639,name,en,,,Marsh Balm,1
+item,11639,name,es,,,Calmasfera Pantano,1
+item,11639,name,es-419,,,Calmaesfera Pantano,1
+item,11639,name,fr,,,Pacifi-Marais,1
+item,11639,name,it,,,Sferazen palude,1
+item,11639,name,ja,,,ぬまのシズメダマ,1
+item,11639,name,ko,,,늪의진정환,1
+item,11639,name,zh-Hans,,,沼之镇宝,1
+item,11639,name,zh-Hant,,,沼之鎮寶,1
+item,11651,name,de,,,Schutzblume,1
+item,11651,name,en,,,Bugwort,1
+item,11651,name,es,,,Hierba Repelente,1
+item,11651,name,es-419,,,Hierba Repelente,1
+item,11651,name,fr,,,Plante Répulsive,1
+item,11651,name,it,,,Erba repellente,1
+item,11651,name,ja,,,ムシヨケソウ,1
+item,11651,name,ko,,,벌레회피풀,1
+item,11651,name,zh-Hans,,,除虫草,1
+item,11651,name,zh-Hant,,,除蟲草,1
+item,11678,name,de,,,Waldruhegabe,1
+item,11678,name,en,,,Forest Balm,1
+item,11678,name,es,,,Calmasfera Bosque,1
+item,11678,name,es-419,,,Calmaesfera Bosque,1
+item,11678,name,fr,,,Pacifi-Forêt,1
+item,11678,name,it,,,Sferazen foresta,1
+item,11678,name,ja,,,もりのシズメダマ,1
+item,11678,name,ko,,,숲의진정환,1
+item,11678,name,zh-Hans,,,森之镇宝,1
+item,11678,name,zh-Hant,,,森之鎮寶,1
+item,11679,name,de,,,Eisenbrocken,1
+item,11679,name,en,,,Iron Chunk,1
+item,11679,name,es,,,Pepita de Hierro,1
+item,11679,name,es-419,,,Pepita de Hierro,1
+item,11679,name,fr,,,Fragment de Fer,1
+item,11679,name,it,,,Pezzo di ferro,1
+item,11679,name,ja,,,てつのかけら,1
+item,11679,name,ko,,,철조각,1
+item,11679,name,zh-Hans,,,碎铁,1
+item,11679,name,zh-Hant,,,碎鐵,1
+item,11681,name,de,,,Schwarzglanzstein,1
+item,11681,name,en,,,Black Tumblestone,1
+item,11681,name,es,,,Guijarro Negro,1
+item,11681,name,es-419,,,Piedra Negra,1
+item,11681,name,fr,,,Galet Noir,1
+item,11681,name,it,,,Ciottolo nero,1
+item,11681,name,ja,,,くろいろたまいし,1
+item,11681,name,ko,,,검은옥돌,1
+item,11681,name,zh-Hans,,,黑玉石,1
+item,11681,name,zh-Hant,,,黑玉石,1
+item,11682,name,de,,,Azurglanzstein,1
+item,11682,name,en,,,Sky Tumblestone,1
+item,11682,name,es,,,Guijarro Celeste,1
+item,11682,name,es-419,,,Piedra Celeste,1
+item,11682,name,fr,,,Galet Azur,1
+item,11682,name,it,,,Ciottolo celeste,1
+item,11682,name,ja,,,そらいろたまいし,1
+item,11682,name,ko,,,하늘색옥돌,1
+item,11682,name,zh-Hans,,,天蓝玉石,1
+item,11682,name,zh-Hant,,,天藍玉石,1
+item,11684,name,de,,,Lehmball,1
+item,11684,name,en,,,Ball of Mud,1
+item,11684,name,es,,,Bola de Lodo,1
+item,11684,name,es-419,,,Bola de Lodo,1
+item,11684,name,fr,,,Boule de Boue,1
+item,11684,name,it,,,Palla di fango,1
+item,11684,name,ja,,,どろだんご,1
+item,11684,name,ko,,,진흙경단,1
+item,11684,name,zh-Hans,,,泥丸,1
+item,11684,name,zh-Hant,,,泥丸,1
+item,11686,name,de,,,Knallmoos,1
+item,11686,name,en,,,Pop Pod,1
+item,11686,name,es,,,Marimo Ruidoso,1
+item,11686,name,es-419,,,Petaloalga Ruidosa,1
+item,11686,name,fr,,,Pétaralgue,1
+item,11686,name,it,,,Scoppiettalga,1
+item,11686,name,ja,,,バリバリモ,1
+item,11686,name,ko,,,팡팡마리모,1
+item,11686,name,zh-Hans,,,惊声藻,1
+item,11686,name,zh-Hant,,,驚聲藻,1
+item,11687,name,de,,,Rauchknolle,1
+item,11687,name,en,,,Sootfoot Root,1
+item,11687,name,es,,,Fumibulbo,1
+item,11687,name,es-419,,,Fumibulbo,1
+item,11687,name,fr,,,Rutabagaz,1
+item,11687,name,it,,,Patata fumosa,1
+item,11687,name,ja,,,ケムリイモ,1
+item,11687,name,ko,,,연기토란,1
+item,11687,name,zh-Hans,,,烟芋,1
+item,11687,name,zh-Hant,,,煙芋,1
+item,11688,name,de,,,Löchrige Aprikoko,1
+item,11688,name,en,,,Spoiled Apricorn,1
+item,11688,name,es,,,Bonguri Pocho,1
+item,11688,name,es-419,,,Bonguri Podrido,1
+item,11688,name,fr,,,Noigrume Rongé,1
+item,11688,name,it,,,Ghicocca bacata,1
+item,11688,name,ja,,,むしくいぼんぐり,1
+item,11688,name,ko,,,벌레먹은규토리,1
+item,11688,name,zh-Hans,,,蛀球果,1
+item,11688,name,zh-Hant,,,蛀球果,1
+item,11689,name,de,,,Schneeball,1
+item,11689,name,en,,,Snowball,1
+item,11689,name,es,,,Bola de Nieve,1
+item,11689,name,es-419,,,Bola de Nieve,1
+item,11689,name,fr,,,Boule de Neige,1
+item,11689,name,it,,,Palla di neve,1
+item,11689,name,ja,,,ゆきだま,1
+item,11689,name,ko,,,눈덩이,1
+item,11689,name,zh-Hans,,,雪丸,1
+item,11689,name,zh-Hant,,,雪丸,1
+item,11690,name,de,,,Klebkugel,1
+item,11690,name,en,,,Sticky Glob,1
+item,11690,name,es,,,Bola Pegajosa,1
+item,11690,name,es-419,,,Bola Pegajosa,1
+item,11690,name,fr,,,Boule Gluante,1
+item,11690,name,it,,,Sfera viscosa,1
+item,11690,name,ja,,,ねばりだま,1
+item,11690,name,ko,,,끈끈환,1
+item,11690,name,zh-Hans,,,黏丸,1
+item,11690,name,zh-Hant,,,黏丸,1
+item,11693,name,de,,,Schleichspray,1
+item,11693,name,en,,,Stealth Spray,1
+item,11693,name,es,,,Aerosol Sigilo,1
+item,11693,name,es-419,,,Aerosol Sigilo,1
+item,11693,name,fr,,,Solution Furtive,1
+item,11693,name,it,,,Furtivizzante,1
+item,11693,name,ja,,,ひそやかスプレー,1
+item,11693,name,ko,,,살금살금스프레이,1
+item,11693,name,zh-Hans,,,匿声喷雾,1
+item,11693,name,zh-Hant,,,匿聲噴霧,1
+item,11694,name,de,,,Fitlauch,1
+item,11694,name,en,,,Medicinal Leek,1
+item,11694,name,es,,,Puerro Medicinal,1
+item,11694,name,es-419,,,Puerro Medicinal,1
+item,11694,name,fr,,,Soignon,1
+item,11694,name,it,,,Porro officinale,1
+item,11694,name,ja,,,クスリソウ,1
+item,11694,name,ko,,,약초,1
+item,11694,name,zh-Hans,,,疗草,1
+item,11694,name,zh-Hant,,,療草,1
+item,11695,name,de,,,Vitalknospe,1
+item,11695,name,en,,,Vivichoke,1
+item,11695,name,es,,,Revibrote,1
+item,11695,name,es-419,,,Revivebrote,1
+item,11695,name,fr,,,Bourgeon Vivace,1
+item,11695,name,it,,,Revitalboccio,1
+item,11695,name,ja,,,ゲンキノツボミ,1
+item,11695,name,ko,,,기력의봉오리,1
+item,11695,name,zh-Hans,,,活力蕾,1
+item,11695,name,zh-Hant,,,活力蕾,1
+item,11696,name,de,,,Ätherkraut,1
+item,11696,name,en,,,Pep-Up Plant,1
+item,11696,name,es,,,Hierba Éter,1
+item,11696,name,es-419,,,Hierba Éter,1
+item,11696,name,fr,,,Plante PP,1
+item,11696,name,it,,,Erba PP,1
+item,11696,name,ja,,,ピーピーグサ,1
+item,11696,name,ko,,,PP풀,1
+item,11696,name,zh-Hans,,,ＰＰ草,1
+item,11696,name,zh-Hant,,,ＰＰ草,1
+item,11699,name,de,,,Wahrungstalisman 2,1
+item,11699,name,en,,,Tempting Charm B,1
+item,11699,name,es,,,Amuleto Sustituto 2,1
+item,11699,name,es-419,,,Amuleto Sustituto 2,1
+item,11699,name,fr,,,Remplamulette 2,1
+item,11699,name,it,,,Amuleto Sostituto 2,1
+item,11699,name,ja,,,みがわりおまもり２,1
+item,11699,name,ko,,,대타부적2,1
+item,11699,name,zh-Hans,,,替身护符２,1
+item,11699,name,zh-Hant,,,替身護符２,1
+item,11700,name,de,,,Wahrungstalisman 3,1
+item,11700,name,en,,,Tempting Charm P,1
+item,11700,name,es,,,Amuleto Sustituto 3,1
+item,11700,name,es-419,,,Amuleto Sustituto 3,1
+item,11700,name,fr,,,Remplamulette 3,1
+item,11700,name,it,,,Amuleto Sostituto 3,1
+item,11700,name,ja,,,みがわりおまもり３,1
+item,11700,name,ko,,,대타부적3,1
+item,11700,name,zh-Hans,,,替身护符３,1
+item,11700,name,zh-Hant,,,替身護符３,1
+item,11701,name,de,,,Schwertling,1
+item,11701,name,en,,,Swordcap,1
+item,11701,name,es,,,Seta Espada,1
+item,11701,name,es-419,,,Hongo Espada,1
+item,11701,name,fr,,,Fortichampi,1
+item,11701,name,it,,,Danzaspaditola,1
+item,11701,name,ja,,,ツルギマイタケ,1
+item,11701,name,ko,,,칼춤버섯,1
+item,11701,name,zh-Hans,,,剑舞菇,1
+item,11701,name,zh-Hant,,,劍舞菇,1
+item,11702,name,de,,,Schildling,1
+item,11702,name,en,,,Iron Barktongue,1
+item,11702,name,es,,,Seta Férrea,1
+item,11702,name,es-419,,,Hongo Férreo,1
+item,11702,name,fr,,,Carapachampi,1
+item,11702,name,it,,,Ferroscudino,1
+item,11702,name,ja,,,テッペキクラゲ,1
+item,11702,name,ko,,,철벽버섯,1
+item,11702,name,zh-Hans,,,铁壁木耳,1
+item,11702,name,zh-Hant,,,鐵壁木耳,1
+item,11703,name,de,,,Flinkling,1
+item,11703,name,en,,,Doppel Bonnets,1
+item,11703,name,es,,,Seta Evasiva,1
+item,11703,name,es-419,,,Hongo Evasivo,1
+item,11703,name,fr,,,Champinja,1
+item,11703,name,it,,,Doppioteamillo,1
+item,11703,name,ja,,,カゲブンシメジ,1
+item,11703,name,ko,,,그림자분신버섯,1
+item,11703,name,zh-Hans,,,影分菇,1
+item,11703,name,zh-Hant,,,影分菇,1
+item,11704,name,de,,,Volltrefferling,1
+item,11704,name,en,,,Direshroom,1
+item,11704,name,es,,,Seta Crítica,1
+item,11704,name,es-419,,,Hongo Crítico,1
+item,11704,name,fr,,,Champiscoto,1
+item,11704,name,it,,,Colpogone,1
+item,11704,name,ja,,,キュウショウロ,1
+item,11704,name,ko,,,급소버섯,1
+item,11704,name,zh-Hans,,,要害松露,1
+item,11704,name,zh-Hant,,,要害松露,1
+item,11705,name,de,,,Strandrettich,1
+item,11705,name,en,,,Sand Radish,1
+item,11705,name,es,,,Rábano Arenero,1
+item,11705,name,es-419,,,Rábano Arenero,1
+item,11705,name,fr,,,Radis des Plages,1
+item,11705,name,it,,,Rafano costiero,1
+item,11705,name,ja,,,スナハマダイコン,1
+item,11705,name,ko,,,모래해변무,1
+item,11705,name,zh-Hans,,,沙滩萝卜,1
+item,11705,name,zh-Hant,,,沙灘蘿蔔,1
+item,11706,name,de,,,Wahrungstalisman 4,1
+item,11706,name,en,,,Tempting Charm T,1
+item,11706,name,es,,,Amuleto Sustituto 4,1
+item,11706,name,es-419,,,Amuleto Sustituto 4,1
+item,11706,name,fr,,,Remplamulette 4,1
+item,11706,name,it,,,Amuleto Sostituto 4,1
+item,11706,name,ja,,,みがわりおまもり４,1
+item,11706,name,ko,,,대타부적4,1
+item,11706,name,zh-Hans,,,替身护符４,1
+item,11706,name,zh-Hant,,,替身護符４,1
+item,11707,name,de,,,Wahrungstalisman 5,1
+item,11707,name,en,,,Tempting Charm Y,1
+item,11707,name,es,,,Amuleto Sustituto 5,1
+item,11707,name,es-419,,,Amuleto Sustituto 5,1
+item,11707,name,fr,,,Remplamulette 5,1
+item,11707,name,it,,,Amuleto Sostituto 5,1
+item,11707,name,ja,,,みがわりおまもり５,1
+item,11707,name,ko,,,대타부적5,1
+item,11707,name,zh-Hans,,,替身护符５,1
+item,11707,name,zh-Hant,,,替身護符５,1
+item,11708,name,de,,,Süßtrüffel,1
+item,11708,name,en,,,Candy Truffle,1
+item,11708,name,es,,,Trufa Dulce,1
+item,11708,name,es-419,,,Trufa Dulce,1
+item,11708,name,fr,,,Truffe Sucrée,1
+item,11708,name,it,,,Tartufo dolce,1
+item,11708,name,ja,,,スイートトリュフ,1
+item,11708,name,ko,,,스위트러플,1
+item,11708,name,zh-Hans,,,甜松露,1
+item,11708,name,zh-Hant,,,甜松露,1
+item,11709,name,de,,,Köderteig,1
+item,11709,name,en,,,Cake-Lure Base,1
+item,11709,name,es,,,Masa para Cebo,1
+item,11709,name,es-419,,,Masa para Cebo,1
+item,11709,name,fr,,,Appâte,1
+item,11709,name,it,,,Polpetta base,1
+item,11709,name,ja,,,よせだまのもと,1
+item,11709,name,ko,,,유인환반죽,1
+item,11709,name,zh-Hans,,,诱团原料,1
+item,11709,name,zh-Hant,,,誘糰原料,1
+item,11716,name,de,,,Knallkugel,1
+item,11716,name,en,,,Scatter Bang,1
+item,11716,name,es,,,Bola Ruidosa,1
+item,11716,name,es-419,,,Bola Ruidosa,1
+item,11716,name,fr,,,Sachet Pétarade,1
+item,11716,name,it,,,Scoppiosfera,1
+item,11716,name,ja,,,ばりばりだま,1
+item,11716,name,ko,,,팡팡환,1
+item,11716,name,zh-Hans,,,声弹,1
+item,11716,name,zh-Hant,,,聲彈,1
+item,11717,name,de,,,Rauchkugel,1
+item,11717,name,en,,,Smoke Bomb,1
+item,11717,name,es,,,Bola Humareda,1
+item,11717,name,es-419,,,Bola Humareda,1
+item,11717,name,fr,,,Bombe Aveuglante,1
+item,11717,name,it,,,Palla orba,1
+item,11717,name,ja,,,めかくしだま,1
+item,11717,name,ko,,,눈속임환,1
+item,11717,name,zh-Hans,,,烟弹,1
+item,11717,name,zh-Hant,,,煙彈,1
+item,11720,name,de,,,Pokémon-Kokeshi,1
+item,11720,name,en,,,Pokéshi Doll,1
+item,11720,name,es,,,Pokémuñeca,1
+item,11720,name,es-419,,,Pokémuñeca,1
+item,11720,name,fr,,,Poupée Pokéshi,1
+item,11720,name,it,,,Pokékokeshi,1
+item,11720,name,ja,,,ポケモンこけし,1
+item,11720,name,ko,,,포켓몬목각인형,1
+item,11720,name,zh-Hans,,,宝可梦木娃娃,1
+item,11720,name,zh-Hant,,,寶可夢木娃娃,1
+item,11721,name,de,,,Vulkanruhegabe,1
+item,11721,name,en,,,Volcano Balm,1
+item,11721,name,es,,,Calmasfera Volcán,1
+item,11721,name,es-419,,,Calmaesfera Volcán,1
+item,11721,name,fr,,,Pacifi-Volcan,1
+item,11721,name,it,,,Sferazen vulcano,1
+item,11721,name,ja,,,かざんのシズメダマ,1
+item,11721,name,ko,,,화산의진정환,1
+item,11721,name,zh-Hans,,,火山镇宝,1
+item,11721,name,zh-Hant,,,火山鎮寶,1
+item,11722,name,de,,,Bergruhegabe,1
+item,11722,name,en,,,Mountain Balm,1
+item,11722,name,es,,,Calmasfera Montaña,1
+item,11722,name,es-419,,,Calmaesfera Montaña,1
+item,11722,name,fr,,,Pacifi-Montagne,1
+item,11722,name,it,,,Sferazen monte,1
+item,11722,name,ja,,,やまのシズメダマ,1
+item,11722,name,ko,,,산의진정환,1
+item,11722,name,zh-Hans,,,山之镇宝,1
+item,11722,name,zh-Hant,,,山之鎮寶,1
+item,11723,name,de,,,Schneeruhegabe,1
+item,11723,name,en,,,Snow Balm,1
+item,11723,name,es,,,Calmasfera Nieve,1
+item,11723,name,es-419,,,Calmaesfera Nieve,1
+item,11723,name,fr,,,Pacifi-Neige,1
+item,11723,name,it,,,Sferazen neve,1
+item,11723,name,ja,,,ゆきのシズメダマ,1
+item,11723,name,ko,,,눈의진정환,1
+item,11723,name,zh-Hans,,,雪之镇宝,1
+item,11723,name,zh-Hant,,,雪之鎮寶,1
+item,11724,name,de,,,Honigköder,1
+item,11724,name,en,,,Honey Cake,1
+item,11724,name,es,,,Cebo Meloso,1
+item,11724,name,es-419,,,Cebo Meloso,1
+item,11724,name,fr,,,Appât Kibrille,1
+item,11724,name,it,,,Polpetta miele,1
+item,11724,name,ja,,,ミツよせだま,1
+item,11724,name,ko,,,꿀유인환,1
+item,11724,name,zh-Hans,,,蜜诱团,1
+item,11724,name,zh-Hant,,,蜜誘糰,1
+item,11725,name,de,,,Reisköder,1
+item,11725,name,en,,,Grain Cake,1
+item,11725,name,es,,,Cebo de Grano,1
+item,11725,name,es-419,,,Cebo de Grano,1
+item,11725,name,fr,,,Appât Zélé,1
+item,11725,name,it,,,Polpetta spighe,1
+item,11725,name,ja,,,イナホよせだま,1
+item,11725,name,ko,,,이삭유인환,1
+item,11725,name,zh-Hans,,,谷诱团,1
+item,11725,name,zh-Hant,,,穀誘糰,1
+item,11726,name,de,,,Bohnenköder,1
+item,11726,name,en,,,Bean Cake,1
+item,11726,name,es,,,Cebo de Habas,1
+item,11726,name,es-419,,,Cebo de Habas,1
+item,11726,name,fr,,,Appât Dodu,1
+item,11726,name,it,,,Polpetta fagioli,1
+item,11726,name,ja,,,マメよせだま,1
+item,11726,name,ko,,,콩유인환,1
+item,11726,name,zh-Hans,,,豆诱团,1
+item,11726,name,zh-Hant,,,豆誘糰,1
+item,11727,name,de,,,Pilzköder,1
+item,11727,name,en,,,Mushroom Cake,1
+item,11727,name,es,,,Cebo de Setas,1
+item,11727,name,es-419,,,Cebo de Hongos,1
+item,11727,name,fr,,,Appât Toumou,1
+item,11727,name,it,,,Polpetta funghi,1
+item,11727,name,ja,,,キノコよせだま,1
+item,11727,name,ko,,,버섯유인환,1
+item,11727,name,zh-Hans,,,菇诱团,1
+item,11727,name,zh-Hant,,,菇誘糰,1
+item,11728,name,de,,,Mineralköder,1
+item,11728,name,en,,,Salt Cake,1
+item,11728,name,es,,,Cebo Mineral,1
+item,11728,name,es-419,,,Cebo Mineral,1
+item,11728,name,fr,,,Appât Rochedur,1
+item,11728,name,it,,,Polpetta minerale,1
+item,11728,name,ja,,,ミネラルよせだま,1
+item,11728,name,ko,,,미네랄유인환,1
+item,11728,name,zh-Hans,,,矿诱团,1
+item,11728,name,zh-Hant,,,礦誘糰,1
+item,11732,name,de,,,Schutztalisman 1,1
+item,11732,name,en,,,Survival Charm R,1
+item,11732,name,es,,,Amuleto Protector 1,1
+item,11732,name,es-419,,,Amuleto Protector 1,1
+item,11732,name,fr,,,Enduramulette 1,1
+item,11732,name,it,,,Amuleto tutela 1,1
+item,11732,name,ja,,,あんぜんおまもり１,1
+item,11732,name,ko,,,안전부적1,1
+item,11732,name,zh-Hans,,,安全护符１,1
+item,11732,name,zh-Hant,,,安全護符１,1
+item,11733,name,de,,,Schutztalisman 2,1
+item,11733,name,en,,,Survival Charm B,1
+item,11733,name,es,,,Amuleto Protector 2,1
+item,11733,name,es-419,,,Amuleto Protector 2,1
+item,11733,name,fr,,,Enduramulette 2,1
+item,11733,name,it,,,Amuleto tutela 2,1
+item,11733,name,ja,,,あんぜんおまもり２,1
+item,11733,name,ko,,,안전부적2,1
+item,11733,name,zh-Hans,,,安全护符２,1
+item,11733,name,zh-Hant,,,安全護符２,1
+item,11734,name,de,,,Schutztalisman 3,1
+item,11734,name,en,,,Survival Charm P,1
+item,11734,name,es,,,Amuleto Protector 3,1
+item,11734,name,es-419,,,Amuleto Protector 3,1
+item,11734,name,fr,,,Enduramulette 3,1
+item,11734,name,it,,,Amuleto tutela 3,1
+item,11734,name,ja,,,あんぜんおまもり３,1
+item,11734,name,ko,,,안전부적3,1
+item,11734,name,zh-Hans,,,安全护符３,1
+item,11734,name,zh-Hant,,,安全護符３,1
+item,11735,name,de,,,Schutztalisman 4,1
+item,11735,name,en,,,Survival Charm T,1
+item,11735,name,es,,,Amuleto Protector 4,1
+item,11735,name,es-419,,,Amuleto Protector 4,1
+item,11735,name,fr,,,Enduramulette 4,1
+item,11735,name,it,,,Amuleto tutela 4,1
+item,11735,name,ja,,,あんぜんおまもり４,1
+item,11735,name,ko,,,안전부적4,1
+item,11735,name,zh-Hans,,,安全护符４,1
+item,11735,name,zh-Hant,,,安全護符４,1
+item,11736,name,de,,,Schutztalisman 5,1
+item,11736,name,en,,,Survival Charm Y,1
+item,11736,name,es,,,Amuleto Protector 5,1
+item,11736,name,es-419,,,Amuleto Protector 5,1
+item,11736,name,fr,,,Enduramulette 5,1
+item,11736,name,it,,,Amuleto tutela 5,1
+item,11736,name,ja,,,あんぜんおまもり５,1
+item,11736,name,ko,,,안전부적5,1
+item,11736,name,zh-Hans,,,安全护符５,1
+item,11736,name,zh-Hant,,,安全護符５,1
+item,11737,name,de,,,Kaputtes Journal,1
+item,11737,name,en,,,Torn Journal,1
+item,11737,name,es,,,Diario Rasgado,1
+item,11737,name,es-419,,,Diario Rasgado,1
+item,11737,name,fr,,,Journal Déchiré,1
+item,11737,name,it,,,Diario rovinato,1
+item,11737,name,ja,,,やぶれたにっき,1
+item,11737,name,ko,,,찢어진일기,1
+item,11737,name,zh-Hans,,,破损日记,1
+item,11737,name,zh-Hant,,,破損日記,1
+item,11738,name,de,,,Statustalisman 1,1
+item,11738,name,en,,,Warding Charm R,1
+item,11738,name,es,,,Amuleto Salud 1,1
+item,11738,name,es-419,,,Amuleto Salud 1,1
+item,11738,name,fr,,,Zenamulette 1,1
+item,11738,name,it,,,Amuleto salute 1,1
+item,11738,name,ja,,,けんこうおまもり１,1
+item,11738,name,ko,,,건강부적1,1
+item,11738,name,zh-Hans,,,健康护符１,1
+item,11738,name,zh-Hant,,,健康護符１,1
+item,11739,name,de,,,Statustalisman 2,1
+item,11739,name,en,,,Warding Charm B,1
+item,11739,name,es,,,Amuleto Salud 2,1
+item,11739,name,es-419,,,Amuleto Salud 2,1
+item,11739,name,fr,,,Zenamulette 2,1
+item,11739,name,it,,,Amuleto salute 2,1
+item,11739,name,ja,,,けんこうおまもり２,1
+item,11739,name,ko,,,건강부적2,1
+item,11739,name,zh-Hans,,,健康护符２,1
+item,11739,name,zh-Hant,,,健康護符２,1
+item,11740,name,de,,,Statustalisman 3,1
+item,11740,name,en,,,Warding Charm P,1
+item,11740,name,es,,,Amuleto Salud 3,1
+item,11740,name,es-419,,,Amuleto Salud 3,1
+item,11740,name,fr,,,Zenamulette 3,1
+item,11740,name,it,,,Amuleto salute 3,1
+item,11740,name,ja,,,けんこうおまもり３,1
+item,11740,name,ko,,,건강부적3,1
+item,11740,name,zh-Hans,,,健康护符３,1
+item,11740,name,zh-Hant,,,健康護符３,1
+item,11741,name,de,,,Statustalisman 4,1
+item,11741,name,en,,,Warding Charm T,1
+item,11741,name,es,,,Amuleto Salud 4,1
+item,11741,name,es-419,,,Amuleto Salud 4,1
+item,11741,name,fr,,,Zenamulette 4,1
+item,11741,name,it,,,Amuleto salute 4,1
+item,11741,name,ja,,,けんこうおまもり４,1
+item,11741,name,ko,,,건강부적4,1
+item,11741,name,zh-Hans,,,健康护符４,1
+item,11741,name,zh-Hant,,,健康護符４,1
+item,11742,name,de,,,Statustalisman 5,1
+item,11742,name,en,,,Warding Charm Y,1
+item,11742,name,es,,,Amuleto Salud 5,1
+item,11742,name,es-419,,,Amuleto Salud 5,1
+item,11742,name,fr,,,Zenamulette 5,1
+item,11742,name,it,,,Amuleto salute 5,1
+item,11742,name,ja,,,けんこうおまもり５,1
+item,11742,name,ko,,,건강부적5,1
+item,11742,name,zh-Hans,,,健康护符５,1
+item,11742,name,zh-Hant,,,健康護符５,1
+item,11743,name,de,,,Plattenfragment,1
+item,11743,name,en,,,Wall Fragment,1
+item,11743,name,es,,,Trozo de Losa,1
+item,11743,name,es-419,,,Fragmento Losa,1
+item,11743,name,fr,,,Fragment de Mur,1
+item,11743,name,it,,,Pezzo di lastra,1
+item,11743,name,ja,,,せきばんのかけら,1
+item,11743,name,ko,,,석판조각,1
+item,11743,name,zh-Hans,,,石板碎块,1
+item,11743,name,zh-Hant,,,石板碎塊,1
+item,11744,name,de,,,Salmagnis-Kloß,1
+item,11744,name,en,,,Basculegion Food,1
+item,11744,name,es,,,Cebo Basculegion,1
+item,11744,name,es-419,,,Cebo Basculegion,1
+item,11744,name,fr,,,Appâragruel,1
+item,11744,name,it,,,Esca Basculegion,1
+item,11744,name,ja,,,イダイトウだんご,1
+item,11744,name,ko,,,대쓰여너경단,1
+item,11744,name,zh-Hans,,,幽尾玄鱼丸,1
+item,11744,name,zh-Hant,,,幽尾玄魚丸,1
+item,11745,name,de,,,Altes Journal,1
+item,11745,name,en,,,Old Journal,1
+item,11745,name,es,,,Diario Antiguo,1
+item,11745,name,es-419,,,Diario Antiguo,1
+item,11745,name,fr,,,Vieux Journal,1
+item,11745,name,it,,,Vecchio diario,1
+item,11745,name,ja,,,ふるいにっき,1
+item,11745,name,ko,,,낡은일기,1
+item,11745,name,zh-Hans,,,古老日记,1
+item,11745,name,zh-Hant,,,古老日記,1
+item,11754,name,de,,,Pfohbeere,1
+item,11754,name,en,,,Hopo Berry,1
+item,11754,name,es,,,Baya Lupu,1
+item,11754,name,es-419,,,Baya Lupu,1
+item,11754,name,fr,,,Baie Bouhlon,1
+item,11754,name,it,,,Baccaluppo,1
+item,11754,name,ja,,,ポフのみ,1
+item,11754,name,ko,,,포흐열매,1
+item,11754,name,zh-Hans,,,花啤果,1
+item,11754,name,zh-Hant,,,花啤果,1
+item,11755,name,de,,,Hyperarznei,1
+item,11755,name,en,,,Superb Remedy,1
+item,11755,name,es,,,Hiperremedio,1
+item,11755,name,es-419,,,Hiperremedio,1
+item,11755,name,fr,,,Hyper Remède,1
+item,11755,name,it,,,Preparato ottimo,1
+item,11755,name,ja,,,すごいカンポーやく,1
+item,11755,name,ko,,,고급한방약,1
+item,11755,name,zh-Hans,,,厉害中药,1
+item,11755,name,zh-Hant,,,厲害中藥,1
+item,11756,name,de,,,Offensivvitamine,1
+item,11756,name,en,,,Aux Power,1
+item,11756,name,es,,,Gragea Ofensiva,1
+item,11756,name,es-419,,,Vitamina Ofensiva,1
+item,11756,name,fr,,,Offensive Extra,1
+item,11756,name,it,,,Offensiva extra,1
+item,11756,name,ja,,,せめのがんやく,1
+item,11756,name,ko,,,공격의환약,1
+item,11756,name,zh-Hans,,,进攻药丸,1
+item,11756,name,zh-Hant,,,進攻藥丸,1
+item,11757,name,de,,,Defensivvitamine,1
+item,11757,name,en,,,Aux Guard,1
+item,11757,name,es,,,Gragea Defensiva,1
+item,11757,name,es-419,,,Vitamina Defensiva,1
+item,11757,name,fr,,,Défense Extra,1
+item,11757,name,it,,,Difensiva extra,1
+item,11757,name,ja,,,まもりのがんやく,1
+item,11757,name,ko,,,방어의환약,1
+item,11757,name,zh-Hans,,,防守药丸,1
+item,11757,name,zh-Hant,,,防守藥丸,1
+item,11758,name,de,,,Ausweichvitamine,1
+item,11758,name,en,,,Aux Evasion,1
+item,11758,name,es,,,Gragea Evasiva,1
+item,11758,name,es-419,,,Vitamina Evasiva,1
+item,11758,name,fr,,,Esquive Extra,1
+item,11758,name,it,,,Elusione X,1
+item,11758,name,ja,,,ヨクアタラーヌ,1
+item,11758,name,ko,,,잘-안맞기,1
+item,11758,name,zh-Hans,,,闪避强化,1
+item,11758,name,zh-Hant,,,閃避強化,1
+item,11759,name,de,,,Leistungssand,1
+item,11759,name,en,,,Grit Dust,1
+item,11759,name,es,,,Polvo Esfuerzo,1
+item,11759,name,es-419,,,Polvo Esfuerzo,1
+item,11759,name,fr,,,Sable Effort,1
+item,11759,name,it,,,Sabbia impegno,1
+item,11759,name,ja,,,ガンバリのすな,1
+item,11759,name,ko,,,노력의모래,1
+item,11759,name,zh-Hans,,,奋斗沙,1
+item,11759,name,zh-Hant,,,奮鬥沙,1
+item,11760,name,de,,,Leistungskies,1
+item,11760,name,en,,,Grit Gravel,1
+item,11760,name,es,,,Grava Esfuerzo,1
+item,11760,name,es-419,,,Grava Esfuerzo,1
+item,11760,name,fr,,,Cailloux Effort,1
+item,11760,name,it,,,Ghiaia impegno,1
+item,11760,name,ja,,,ガンバリのじゃり,1
+item,11760,name,ko,,,노력의자갈,1
+item,11760,name,zh-Hans,,,奋斗砾,1
+item,11760,name,zh-Hant,,,奮鬥礫,1
+item,11761,name,de,,,Leistungsstein,1
+item,11761,name,en,,,Grit Pebble,1
+item,11761,name,es,,,Piedra Esfuerzo,1
+item,11761,name,es-419,,,Piedra Esfuerzo,1
+item,11761,name,fr,,,Pierre Effort,1
+item,11761,name,it,,,Pietra impegno,1
+item,11761,name,ja,,,ガンバリのいし,1
+item,11761,name,ko,,,노력의돌,1
+item,11761,name,zh-Hans,,,奋斗石,1
+item,11761,name,zh-Hant,,,奮鬥石,1
+item,11762,name,de,,,Leistungsfels,1
+item,11762,name,en,,,Grit Rock,1
+item,11762,name,es,,,Roca Esfuerzo,1
+item,11762,name,es-419,,,Roca Esfuerzo,1
+item,11762,name,fr,,,Rocher Effort,1
+item,11762,name,it,,,Roccia impegno,1
+item,11762,name,ja,,,ガンバリのいわ,1
+item,11762,name,ko,,,노력의바위,1
+item,11762,name,zh-Hans,,,奋斗岩,1
+item,11762,name,zh-Hant,,,奮鬥岩,1
+item,11764,name,de,,,Wahrungstalisman 1,1
+item,11764,name,en,,,Tempting Charm R,1
+item,11764,name,es,,,Amuleto Sustituto 1,1
+item,11764,name,es-419,,,Amuleto Sustituto 1,1
+item,11764,name,fr,,,Remplamulette 1,1
+item,11764,name,it,,,Amuleto Sostituto 1,1
+item,11764,name,ja,,,みがわりおまもり１,1
+item,11764,name,ko,,,대타부적1,1
+item,11764,name,zh-Hans,,,替身护符１,1
+item,11764,name,zh-Hant,,,替身護符１,1
+item,11765,name,de,,,Verlorene Items,1
+item,11765,name,en,,,Lost Satchel,1
+item,11765,name,es,,,Objeto perdido,1
+item,11765,name,es-419,,,Objeto Perdido,1
+item,11765,name,fr,,,Objet Perdu,1
+item,11765,name,it,,,Oggetto smarrito,1
+item,11765,name,ja,,,だれかのおとしもの,1
+item,11765,name,ko,,,누군가의분실물,1
+item,11765,name,zh-Hans,,,他人的遗失物,1
+item,11765,name,zh-Hant,,,某人的遺失物,1
+item,11776,name,de,,,Urerz,1
+item,11776,name,en,,,Origin Ore,1
+item,11776,name,es,,,Mena Origen,1
+item,11776,name,es-419,,,Mena Origen,1
+item,11776,name,fr,,,Minerai Origine,1
+item,11776,name,it,,,Rocciorigine,1
+item,11776,name,ja,,,オリジンこうせき,1
+item,11776,name,ko,,,오리진광석,1
+item,11776,name,zh-Hans,,,起源矿石,1
+item,11776,name,zh-Hant,,,起源礦石,1
+item,11782,name,de,,,Handwerkskiste,1
+item,11782,name,en,,,Crafting Kit,1
+item,11782,name,es,,,Kit de Artesanía,1
+item,11782,name,es-419,,,Kit de Artesanía,1
+item,11782,name,fr,,,Boîte à Outils,1
+item,11782,name,it,,,Kit faidaté,1
+item,11782,name,ja,,,クラフトキット,1
+item,11782,name,ko,,,공작키트,1
+item,11782,name,zh-Hans,,,工艺套组,1
+item,11782,name,zh-Hant,,,工藝套組,1
+item,11786,name,de,,,Pokédex,1
+item,11786,name,en,,,Pokédex,1
+item,11786,name,es,,,Pokédex,1
+item,11786,name,es-419,,,Pokédex,1
+item,11786,name,fr,,,Pokédex,1
+item,11786,name,it,,,Pokédex,1
+item,11786,name,ja,,,ポケモンずかん,1
+item,11786,name,ko,,,포켓몬 도감,1
+item,11786,name,zh-Hans,,,宝可梦图鉴,1
+item,11786,name,zh-Hant,,,寶可夢圖鑑,1
+item,11787,name,de,,,Altes Gedicht 1,1
+item,11787,name,en,,,Old Verse 1,1
+item,11787,name,es,,,Poema Antiguo 1,1
+item,11787,name,es-419,,,Poema Antiguo 1,1
+item,11787,name,fr,,,Vieux Poème (1),1
+item,11787,name,it,,,Antica poesia 1,1
+item,11787,name,ja,,,ふるいポエム１,1
+item,11787,name,ko,,,오래된 시1,1
+item,11787,name,zh-Hans,,,古老诗文１,1
+item,11787,name,zh-Hant,,,古老詩文１,1
+item,11788,name,de,,,Altes Gedicht 2,1
+item,11788,name,en,,,Old Verse 2,1
+item,11788,name,es,,,Poema Antiguo 2,1
+item,11788,name,es-419,,,Poema Antiguo 2,1
+item,11788,name,fr,,,Vieux Poème (2),1
+item,11788,name,it,,,Antica poesia 2,1
+item,11788,name,ja,,,ふるいポエム２,1
+item,11788,name,ko,,,오래된 시2,1
+item,11788,name,zh-Hans,,,古老诗文２,1
+item,11788,name,zh-Hant,,,古老詩文２,1
+item,11789,name,de,,,Altes Gedicht 3,1
+item,11789,name,en,,,Old Verse 3,1
+item,11789,name,es,,,Poema Antiguo 3,1
+item,11789,name,es-419,,,Poema Antiguo 3,1
+item,11789,name,fr,,,Vieux Poème (3),1
+item,11789,name,it,,,Antica poesia 3,1
+item,11789,name,ja,,,ふるいポエム３,1
+item,11789,name,ko,,,오래된 시3,1
+item,11789,name,zh-Hans,,,古老诗文３,1
+item,11789,name,zh-Hant,,,古老詩文３,1
+item,11790,name,de,,,Altes Gedicht 4,1
+item,11790,name,en,,,Old Verse 4,1
+item,11790,name,es,,,Poema Antiguo 4,1
+item,11790,name,es-419,,,Poema Antiguo 4,1
+item,11790,name,fr,,,Vieux Poème (4),1
+item,11790,name,it,,,Antica poesia 4,1
+item,11790,name,ja,,,ふるいポエム４,1
+item,11790,name,ko,,,오래된 시4,1
+item,11790,name,zh-Hans,,,古老诗文４,1
+item,11790,name,zh-Hant,,,古老詩文４,1
+item,11792,name,de,,,Altes Gedicht 5,1
+item,11792,name,en,,,Old Verse 5,1
+item,11792,name,es,,,Poema Antiguo 5,1
+item,11792,name,es-419,,,Poema Antiguo 5,1
+item,11792,name,fr,,,Vieux Poème (5),1
+item,11792,name,it,,,Antica poesia 5,1
+item,11792,name,ja,,,ふるいポエム５,1
+item,11792,name,ko,,,오래된 시5,1
+item,11792,name,zh-Hans,,,古老诗文５,1
+item,11792,name,zh-Hant,,,古老詩文５,1
+item,11793,name,de,,,Altes Gedicht 6,1
+item,11793,name,en,,,Old Verse 6,1
+item,11793,name,es,,,Poema Antiguo 6,1
+item,11793,name,es-419,,,Poema Antiguo 6,1
+item,11793,name,fr,,,Vieux Poème (6),1
+item,11793,name,it,,,Antica poesia 6,1
+item,11793,name,ja,,,ふるいポエム６,1
+item,11793,name,ko,,,오래된 시6,1
+item,11793,name,zh-Hans,,,古老诗文６,1
+item,11793,name,zh-Hant,,,古老詩文６,1
+item,11794,name,de,,,Altes Gedicht 7,1
+item,11794,name,en,,,Old Verse 7,1
+item,11794,name,es,,,Poema Antiguo 7,1
+item,11794,name,es-419,,,Poema Antiguo 7,1
+item,11794,name,fr,,,Vieux Poème (7),1
+item,11794,name,it,,,Antica poesia 7,1
+item,11794,name,ja,,,ふるいポエム７,1
+item,11794,name,ko,,,오래된 시7,1
+item,11794,name,zh-Hans,,,古老诗文７,1
+item,11794,name,zh-Hant,,,古老詩文７,1
+item,11795,name,de,,,Altes Gedicht 8,1
+item,11795,name,en,,,Old Verse 8,1
+item,11795,name,es,,,Poema Antiguo 8,1
+item,11795,name,es-419,,,Poema Antiguo 8,1
+item,11795,name,fr,,,Vieux Poème (8),1
+item,11795,name,it,,,Antica poesia 8,1
+item,11795,name,ja,,,ふるいポエム８,1
+item,11795,name,ko,,,오래된 시8,1
+item,11795,name,zh-Hans,,,古老诗文８,1
+item,11795,name,zh-Hant,,,古老詩文８,1
+item,11796,name,de,,,Altes Gedicht 9,1
+item,11796,name,en,,,Old Verse 9,1
+item,11796,name,es,,,Poema Antiguo 9,1
+item,11796,name,es-419,,,Poema Antiguo 9,1
+item,11796,name,fr,,,Vieux Poème (9),1
+item,11796,name,it,,,Antica poesia 9,1
+item,11796,name,ja,,,ふるいポエム９,1
+item,11796,name,ko,,,오래된 시9,1
+item,11796,name,zh-Hans,,,古老诗文９,1
+item,11796,name,zh-Hant,,,古老詩文９,1
+item,11797,name,de,,,Altes Gedicht 10,1
+item,11797,name,en,,,Old Verse 10,1
+item,11797,name,es,,,Poema Antiguo 10,1
+item,11797,name,es-419,,,Poema Antiguo 10,1
+item,11797,name,fr,,,Vieux Poème (10),1
+item,11797,name,it,,,Antica poesia 10,1
+item,11797,name,ja,,,ふるいポエム１０,1
+item,11797,name,ko,,,오래된 시10,1
+item,11797,name,zh-Hans,,,古老诗文１０,1
+item,11797,name,zh-Hant,,,古老詩文１０,1
+item,11798,name,de,,,Altes Gedicht 11,1
+item,11798,name,en,,,Old Verse 11,1
+item,11798,name,es,,,Poema Antiguo 11,1
+item,11798,name,es-419,,,Poema Antiguo 11,1
+item,11798,name,fr,,,Vieux Poème (11),1
+item,11798,name,it,,,Antica poesia 11,1
+item,11798,name,ja,,,ふるいポエム１１,1
+item,11798,name,ko,,,오래된 시11,1
+item,11798,name,zh-Hans,,,古老诗文１１,1
+item,11798,name,zh-Hant,,,古老詩文１１,1
+item,11799,name,de,,,Altes Gedicht 12,1
+item,11799,name,en,,,Old Verse 12,1
+item,11799,name,es,,,Poema Antiguo 12,1
+item,11799,name,es-419,,,Poema Antiguo 12,1
+item,11799,name,fr,,,Vieux Poème (12),1
+item,11799,name,it,,,Antica poesia 12,1
+item,11799,name,ja,,,ふるいポエム１２,1
+item,11799,name,ko,,,오래된 시12,1
+item,11799,name,zh-Hans,,,古老诗文１２,1
+item,11799,name,zh-Hant,,,古老詩文１２,1
+item,11800,name,de,,,Altes Gedicht 13,1
+item,11800,name,en,,,Old Verse 13,1
+item,11800,name,es,,,Poema Antiguo 13,1
+item,11800,name,es-419,,,Poema Antiguo 13,1
+item,11800,name,fr,,,Vieux Poème (13),1
+item,11800,name,it,,,Antica poesia 13,1
+item,11800,name,ja,,,ふるいポエム１３,1
+item,11800,name,ko,,,오래된 시13,1
+item,11800,name,zh-Hans,,,古老诗文１３,1
+item,11800,name,zh-Hant,,,古老詩文１３,1
+item,11801,name,de,,,Altes Gedicht 14,1
+item,11801,name,en,,,Old Verse 14,1
+item,11801,name,es,,,Poema Antiguo 14,1
+item,11801,name,es-419,,,Poema Antiguo 14,1
+item,11801,name,fr,,,Vieux Poème (14),1
+item,11801,name,it,,,Antica poesia 14,1
+item,11801,name,ja,,,ふるいポエム１４,1
+item,11801,name,ko,,,오래된 시14,1
+item,11801,name,zh-Hans,,,古老诗文１４,1
+item,11801,name,zh-Hant,,,古老詩文１４,1
+item,11802,name,de,,,Altes Gedicht 15,1
+item,11802,name,en,,,Old Verse 15,1
+item,11802,name,es,,,Poema Antiguo 15,1
+item,11802,name,es-419,,,Poema Antiguo 15,1
+item,11802,name,fr,,,Vieux Poème (15),1
+item,11802,name,it,,,Antica poesia 15,1
+item,11802,name,ja,,,ふるいポエム１５,1
+item,11802,name,ko,,,오래된 시15,1
+item,11802,name,zh-Hans,,,古老诗文１５,1
+item,11802,name,zh-Hant,,,古老詩文１５,1
+item,11803,name,de,,,Altes Gedicht 16,1
+item,11803,name,en,,,Old Verse 16,1
+item,11803,name,es,,,Poema Antiguo 16,1
+item,11803,name,es-419,,,Poema Antiguo 16,1
+item,11803,name,fr,,,Vieux Poème (16),1
+item,11803,name,it,,,Antica poesia 16,1
+item,11803,name,ja,,,ふるいポエム１６,1
+item,11803,name,ko,,,오래된 시16,1
+item,11803,name,zh-Hans,,,古老诗文１６,1
+item,11803,name,zh-Hant,,,古老詩文１６,1
+item,11804,name,de,,,Altes Gedicht 17,1
+item,11804,name,en,,,Old Verse 17,1
+item,11804,name,es,,,Poema Antiguo 17,1
+item,11804,name,es-419,,,Poema Antiguo 17,1
+item,11804,name,fr,,,Vieux Poème (17),1
+item,11804,name,it,,,Antica poesia 17,1
+item,11804,name,ja,,,ふるいポエム１７,1
+item,11804,name,ko,,,오래된 시17,1
+item,11804,name,zh-Hans,,,古老诗文１７,1
+item,11804,name,zh-Hant,,,古老詩文１７,1
+item,11805,name,de,,,Altes Gedicht 18,1
+item,11805,name,en,,,Old Verse 18,1
+item,11805,name,es,,,Poema Antiguo 18,1
+item,11805,name,es-419,,,Poema Antiguo 18,1
+item,11805,name,fr,,,Vieux Poème (18),1
+item,11805,name,it,,,Antica poesia 18,1
+item,11805,name,ja,,,ふるいポエム１８,1
+item,11805,name,ko,,,오래된 시18,1
+item,11805,name,zh-Hans,,,古老诗文１８,1
+item,11805,name,zh-Hant,,,古老詩文１８,1
+item,11806,name,de,,,Altes Gedicht 19,1
+item,11806,name,en,,,Old Verse 19,1
+item,11806,name,es,,,Poema Antiguo 19,1
+item,11806,name,es-419,,,Poema Antiguo 19,1
+item,11806,name,fr,,,Vieux Poème (19),1
+item,11806,name,it,,,Antica poesia 19,1
+item,11806,name,ja,,,ふるいポエム１９,1
+item,11806,name,ko,,,오래된 시19,1
+item,11806,name,zh-Hans,,,古老诗文１９,1
+item,11806,name,zh-Hant,,,古老詩文１９,1
+item,11807,name,de,,,Altes Gedicht 20,1
+item,11807,name,en,,,Old Verse 20,1
+item,11807,name,es,,,Poema Antiguo 20,1
+item,11807,name,es-419,,,Poema Antiguo 20,1
+item,11807,name,fr,,,Vieux Poème (20),1
+item,11807,name,it,,,Antica poesia 20,1
+item,11807,name,ja,,,ふるいポエム２０,1
+item,11807,name,ko,,,오래된 시20,1
+item,11807,name,zh-Hans,,,古老诗文２０,1
+item,11807,name,zh-Hant,,,古老詩文２０,1
 item,11808,name,de,,,Enigmafragment S,1
 item,11808,name,en,,,Mysterious Shard S,1
 item,11808,name,es,,,Esquirla Extraña S,1

@@ -1443,3 +1443,6 @@ update_id,table_name,row_key,column_name,action,old_value,new_value,document_ids
 106,item,*,*,verify,,124,
 106,item_game,*,*,verify,,281,
 106,translation,*,*,verify,,1240,
+107,item,*,*,verify,,125,
+107,item_game,*,*,verify,,238,
+107,translation,*,*,verify,,1250,

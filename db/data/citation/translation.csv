@@ -170548,3 +170548,1361 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 863138,translation,"[""item"",""1137"",""name"",""zh-Hans"",null,null]",text,76,"""鸭嘴火兽的糖果""",1
 863139,translation,"[""item"",""1137"",""name"",""zh-Hant"",null,null]",text,73,"""鴨嘴火獸的糖果""",1
 863140,translation,"[""item"",""1137"",""name"",""zh-Hant"",null,null]",text,76,"""鴨嘴火獸的糖果""",1
+863516,translation,"[""item"",""11608"",""name"",""de"",null,null]",text,73,"""Zeitruhegabe""",1
+863517,translation,"[""item"",""11608"",""name"",""en"",null,null]",text,73,"""Time Balm""",1
+863518,translation,"[""item"",""11608"",""name"",""es"",null,null]",text,73,"""Calmasfera Tiempo""",1
+863519,translation,"[""item"",""11608"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera Tiempo""",1
+863520,translation,"[""item"",""11608"",""name"",""fr"",null,null]",text,73,"""Pacifi-Temps""",1
+863521,translation,"[""item"",""11608"",""name"",""it"",null,null]",text,73,"""Sferazen tempo""",1
+863522,translation,"[""item"",""11608"",""name"",""ja"",null,null]",text,73,"""ときのシズメダマ""",1
+863523,translation,"[""item"",""11608"",""name"",""ko"",null,null]",text,73,"""시간의진정환""",1
+863524,translation,"[""item"",""11608"",""name"",""zh-Hans"",null,null]",text,73,"""时之镇宝""",1
+863525,translation,"[""item"",""11608"",""name"",""zh-Hant"",null,null]",text,73,"""時之鎮寶""",1
+863526,translation,"[""item"",""11609"",""name"",""de"",null,null]",text,73,"""Raumruhegabe""",1
+863527,translation,"[""item"",""11609"",""name"",""en"",null,null]",text,73,"""Space Balm""",1
+863528,translation,"[""item"",""11609"",""name"",""es"",null,null]",text,73,"""Calmasfera Espacio""",1
+863529,translation,"[""item"",""11609"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera Espacio""",1
+863530,translation,"[""item"",""11609"",""name"",""fr"",null,null]",text,73,"""Pacifi-Espace""",1
+863531,translation,"[""item"",""11609"",""name"",""it"",null,null]",text,73,"""Sferazen spazio""",1
+863532,translation,"[""item"",""11609"",""name"",""ja"",null,null]",text,73,"""そらのシズメダマ""",1
+863533,translation,"[""item"",""11609"",""name"",""ko"",null,null]",text,73,"""공간의진정환""",1
+863534,translation,"[""item"",""11609"",""name"",""zh-Hans"",null,null]",text,73,"""空之镇宝""",1
+863535,translation,"[""item"",""11609"",""name"",""zh-Hant"",null,null]",text,73,"""空之鎮寶""",1
+863536,translation,"[""item"",""11610"",""name"",""de"",null,null]",text,73,"""Ruhegabe""",1
+863537,translation,"[""item"",""11610"",""name"",""en"",null,null]",text,73,"""Mysterious Balm""",1
+863538,translation,"[""item"",""11610"",""name"",""es"",null,null]",text,73,"""Calmasfera""",1
+863539,translation,"[""item"",""11610"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera""",1
+863540,translation,"[""item"",""11610"",""name"",""fr"",null,null]",text,73,"""Pacifisphère""",1
+863541,translation,"[""item"",""11610"",""name"",""it"",null,null]",text,73,"""Sferazen""",1
+863542,translation,"[""item"",""11610"",""name"",""ja"",null,null]",text,73,"""しずめだま""",1
+863543,translation,"[""item"",""11610"",""name"",""ko"",null,null]",text,73,"""진정환""",1
+863544,translation,"[""item"",""11610"",""name"",""zh-Hans"",null,null]",text,73,"""镇宝""",1
+863545,translation,"[""item"",""11610"",""name"",""zh-Hant"",null,null]",text,73,"""鎮寶""",1
+863546,translation,"[""item"",""11612"",""name"",""de"",null,null]",text,73,"""Heimatmuffin""",1
+863547,translation,"[""item"",""11612"",""name"",""en"",null,null]",text,73,"""Hometown Muffin""",1
+863548,translation,"[""item"",""11612"",""name"",""es"",null,null]",text,73,"""Bizcocho Clásico""",1
+863549,translation,"[""item"",""11612"",""name"",""es-419"",null,null]",text,73,"""Panqué Clásico""",1
+863550,translation,"[""item"",""11612"",""name"",""fr"",null,null]",text,73,"""Muffin Tradition""",1
+863551,translation,"[""item"",""11612"",""name"",""it"",null,null]",text,73,"""Muffin classico""",1
+863552,translation,"[""item"",""11612"",""name"",""ja"",null,null]",text,73,"""ふるさとマフィン""",1
+863553,translation,"[""item"",""11612"",""name"",""ko"",null,null]",text,73,"""고향머핀""",1
+863554,translation,"[""item"",""11612"",""name"",""zh-Hans"",null,null]",text,73,"""家乡玛芬""",1
+863555,translation,"[""item"",""11612"",""name"",""zh-Hant"",null,null]",text,73,"""家鄉瑪芬""",1
+863556,translation,"[""item"",""11613"",""name"",""de"",null,null]",text,73,"""Aprikoko""",1
+863557,translation,"[""item"",""11613"",""name"",""en"",null,null]",text,73,"""Apricorn""",1
+863558,translation,"[""item"",""11613"",""name"",""es"",null,null]",text,73,"""Bonguri""",1
+863559,translation,"[""item"",""11613"",""name"",""es-419"",null,null]",text,73,"""Bonguri""",1
+863560,translation,"[""item"",""11613"",""name"",""fr"",null,null]",text,73,"""Noigrume""",1
+863561,translation,"[""item"",""11613"",""name"",""it"",null,null]",text,73,"""Bacca ghicocca""",1
+863562,translation,"[""item"",""11613"",""name"",""ja"",null,null]",text,73,"""ぼんぐりのみ""",1
+863563,translation,"[""item"",""11613"",""name"",""ko"",null,null]",text,73,"""규토리열매""",1
+863564,translation,"[""item"",""11613"",""name"",""zh-Hans"",null,null]",text,73,"""球果果""",1
+863565,translation,"[""item"",""11613"",""name"",""zh-Hant"",null,null]",text,73,"""球果果""",1
+863566,translation,"[""item"",""11614"",""name"",""de"",null,null]",text,73,"""Jubelmuffin""",1
+863567,translation,"[""item"",""11614"",""name"",""en"",null,null]",text,73,"""Jubilife Muffin""",1
+863568,translation,"[""item"",""11614"",""name"",""es"",null,null]",text,73,"""Bizcocho Jubileo""",1
+863569,translation,"[""item"",""11614"",""name"",""es-419"",null,null]",text,73,"""Panqué Júbilo""",1
+863570,translation,"[""item"",""11614"",""name"",""fr"",null,null]",text,73,"""Rusti-Muffin""",1
+863571,translation,"[""item"",""11614"",""name"",""it"",null,null]",text,73,"""Muffin Giubilo""",1
+863572,translation,"[""item"",""11614"",""name"",""ja"",null,null]",text,73,"""コトブキマフィン""",1
+863573,translation,"[""item"",""11614"",""name"",""ko"",null,null]",text,73,"""축복머핀""",1
+863574,translation,"[""item"",""11614"",""name"",""zh-Hans"",null,null]",text,73,"""祝庆玛芬""",1
+863575,translation,"[""item"",""11614"",""name"",""zh-Hant"",null,null]",text,73,"""祝慶瑪芬""",1
+863576,translation,"[""item"",""11615"",""name"",""de"",null,null]",text,73,"""Kombivitamine""",1
+863577,translation,"[""item"",""11615"",""name"",""en"",null,null]",text,73,"""Aux Powerguard""",1
+863578,translation,"[""item"",""11615"",""name"",""es"",null,null]",text,73,"""Gragea Multi""",1
+863579,translation,"[""item"",""11615"",""name"",""es-419"",null,null]",text,73,"""Vitamina Múltiple""",1
+863580,translation,"[""item"",""11615"",""name"",""fr"",null,null]",text,73,"""Double Extra""",1
+863581,translation,"[""item"",""11615"",""name"",""it"",null,null]",text,73,"""Multi extra""",1
+863582,translation,"[""item"",""11615"",""name"",""ja"",null,null]",text,73,"""マルチアップ""",1
+863583,translation,"[""item"",""11615"",""name"",""ko"",null,null]",text,73,"""멀티업""",1
+863584,translation,"[""item"",""11615"",""name"",""zh-Hans"",null,null]",text,73,"""多重强化""",1
+863585,translation,"[""item"",""11615"",""name"",""zh-Hant"",null,null]",text,73,"""多重強化""",1
+863586,translation,"[""item"",""11617"",""name"",""de"",null,null]",text,73,"""Wahlreishappen""",1
+863587,translation,"[""item"",""11617"",""name"",""en"",null,null]",text,73,"""Choice Dumpling""",1
+863588,translation,"[""item"",""11617"",""name"",""es"",null,null]",text,73,"""Aperitivo Elección""",1
+863589,translation,"[""item"",""11617"",""name"",""es-419"",null,null]",text,73,"""Aperitivo Elección""",1
+863590,translation,"[""item"",""11617"",""name"",""fr"",null,null]",text,73,"""Papillote Choix""",1
+863591,translation,"[""item"",""11617"",""name"",""it"",null,null]",text,73,"""Involtoscelta""",1
+863592,translation,"[""item"",""11617"",""name"",""ja"",null,null]",text,73,"""こだわりちまき""",1
+863593,translation,"[""item"",""11617"",""name"",""ko"",null,null]",text,73,"""구애잎사귀떡""",1
+863594,translation,"[""item"",""11617"",""name"",""zh-Hans"",null,null]",text,73,"""讲究粽""",1
+863595,translation,"[""item"",""11617"",""name"",""zh-Hant"",null,null]",text,73,"""講究粽""",1
+863596,translation,"[""item"",""11618"",""name"",""de"",null,null]",text,73,"""Doppelrettich""",1
+863597,translation,"[""item"",""11618"",""name"",""en"",null,null]",text,73,"""Twice-Spiced Radish""",1
+863598,translation,"[""item"",""11618"",""name"",""es"",null,null]",text,73,"""Encurtidoble""",1
+863599,translation,"[""item"",""11618"",""name"",""es-419"",null,null]",text,73,"""Encurtidoble""",1
+863600,translation,"[""item"",""11618"",""name"",""fr"",null,null]",text,73,"""Bouchée Double""",1
+863601,translation,"[""item"",""11618"",""name"",""it"",null,null]",text,73,"""Doppiaceto""",1
+863602,translation,"[""item"",""11618"",""name"",""ja"",null,null]",text,73,"""にばいづけ""",1
+863603,translation,"[""item"",""11618"",""name"",""ko"",null,null]",text,73,"""두배절임""",1
+863604,translation,"[""item"",""11618"",""name"",""zh-Hans"",null,null]",text,73,"""双倍腌菜""",1
+863605,translation,"[""item"",""11618"",""name"",""zh-Hant"",null,null]",text,73,"""雙倍醃菜""",1
+863606,translation,"[""item"",""11619"",""name"",""de"",null,null]",text,73,"""Umkehrbratling""",1
+863607,translation,"[""item"",""11619"",""name"",""en"",null,null]",text,73,"""Swap Snack""",1
+863608,translation,"[""item"",""11619"",""name"",""es"",null,null]",text,73,"""Bocadito Inversión""",1
+863609,translation,"[""item"",""11619"",""name"",""es-419"",null,null]",text,73,"""Refrigerio Inversión""",1
+863610,translation,"[""item"",""11619"",""name"",""fr"",null,null]",text,73,"""En-cas Contraire""",1
+863611,translation,"[""item"",""11619"",""name"",""it"",null,null]",text,73,"""Invertigratin""",1
+863612,translation,"[""item"",""11619"",""name"",""ja"",null,null]",text,73,"""あべこべやき""",1
+863613,translation,"[""item"",""11619"",""name"",""ko"",null,null]",text,73,"""뒤바뀜구이""",1
+863614,translation,"[""item"",""11619"",""name"",""zh-Hans"",null,null]",text,73,"""颠倒烧""",1
+863615,translation,"[""item"",""11619"",""name"",""zh-Hant"",null,null]",text,73,"""顛倒燒""",1
+863616,translation,"[""item"",""11620"",""name"",""de"",null,null]",text,73,"""Rundblatt""",1
+863617,translation,"[""item"",""11620"",""name"",""en"",null,null]",text,73,"""Caster Fern""",1
+863618,translation,"[""item"",""11620"",""name"",""es"",null,null]",text,73,"""Helecho Rizado""",1
+863619,translation,"[""item"",""11620"",""name"",""es-419"",null,null]",text,73,"""Helecho Rizado""",1
+863620,translation,"[""item"",""11620"",""name"",""fr"",null,null]",text,73,"""Feuille Ronde""",1
+863621,translation,"[""item"",""11620"",""name"",""it"",null,null]",text,73,"""Felcetonda""",1
+863622,translation,"[""item"",""11620"",""name"",""ja"",null,null]",text,73,"""タマゼンマイ""",1
+863623,translation,"[""item"",""11620"",""name"",""ko"",null,null]",text,73,"""둥근고비""",1
+863624,translation,"[""item"",""11620"",""name"",""zh-Hans"",null,null]",text,73,"""弹子萁""",1
+863625,translation,"[""item"",""11620"",""name"",""zh-Hant"",null,null]",text,73,"""彈子萁""",1
+863626,translation,"[""item"",""11621"",""name"",""de"",null,null]",text,73,"""Meistersamen""",1
+863627,translation,"[""item"",""11621"",""name"",""en"",null,null]",text,73,"""Seed of Mastery""",1
+863628,translation,"[""item"",""11621"",""name"",""es"",null,null]",text,73,"""Semilla Dominio""",1
+863629,translation,"[""item"",""11621"",""name"",""es-419"",null,null]",text,73,"""Semilla Dominio""",1
+863630,translation,"[""item"",""11621"",""name"",""fr"",null,null]",text,73,"""Graine Maîtrise""",1
+863631,translation,"[""item"",""11621"",""name"",""it"",null,null]",text,73,"""Seme padronanza""",1
+863632,translation,"[""item"",""11621"",""name"",""ja"",null,null]",text,73,"""かいでんのタネ""",1
+863633,translation,"[""item"",""11621"",""name"",""ko"",null,null]",text,73,"""숙달의씨""",1
+863634,translation,"[""item"",""11621"",""name"",""zh-Hans"",null,null]",text,73,"""精通种子""",1
+863635,translation,"[""item"",""11621"",""name"",""zh-Hant"",null,null]",text,73,"""精通種子""",1
+863636,translation,"[""item"",""11624"",""name"",""de"",null,null]",text,73,"""Perma-Eis""",1
+863637,translation,"[""item"",""11624"",""name"",""en"",null,null]",text,73,"""Eternal Ice""",1
+863638,translation,"[""item"",""11624"",""name"",""es"",null,null]",text,73,"""Hielo Eterno""",1
+863639,translation,"[""item"",""11624"",""name"",""es-419"",null,null]",text,73,"""Hielo Eterno""",1
+863640,translation,"[""item"",""11624"",""name"",""fr"",null,null]",text,73,"""Glaçon Éternel""",1
+863641,translation,"[""item"",""11624"",""name"",""it"",null,null]",text,73,"""Ghiaccio perenne""",1
+863642,translation,"[""item"",""11624"",""name"",""ja"",null,null]",text,73,"""えいえんのこおり""",1
+863643,translation,"[""item"",""11624"",""name"",""ko"",null,null]",text,73,"""영원한얼음""",1
+863644,translation,"[""item"",""11624"",""name"",""zh-Hans"",null,null]",text,73,"""永恒之冰""",1
+863645,translation,"[""item"",""11624"",""name"",""zh-Hant"",null,null]",text,73,"""永恆之冰""",1
+863646,translation,"[""item"",""11625"",""name"",""de"",null,null]",text,73,"""Selfe-Kralle""",1
+863647,translation,"[""item"",""11625"",""name"",""en"",null,null]",text,73,"""Uxie’s Claw""",1
+863648,translation,"[""item"",""11625"",""name"",""es"",null,null]",text,73,"""Garra de Uxie""",1
+863649,translation,"[""item"",""11625"",""name"",""es-419"",null,null]",text,73,"""Garra de Uxie""",1
+863650,translation,"[""item"",""11625"",""name"",""fr"",null,null]",text,73,"""Griffe de Créhelf""",1
+863651,translation,"[""item"",""11625"",""name"",""it"",null,null]",text,73,"""Artiglio di Uxie""",1
+863652,translation,"[""item"",""11625"",""name"",""ja"",null,null]",text,73,"""ユクシーのつめ""",1
+863653,translation,"[""item"",""11625"",""name"",""ko"",null,null]",text,73,"""유크시의손톱""",1
+863654,translation,"[""item"",""11625"",""name"",""zh-Hans"",null,null]",text,73,"""由克希之爪""",1
+863655,translation,"[""item"",""11625"",""name"",""zh-Hant"",null,null]",text,73,"""由克希之爪""",1
+863656,translation,"[""item"",""11626"",""name"",""de"",null,null]",text,73,"""Tobutz-Fangzahn""",1
+863657,translation,"[""item"",""11626"",""name"",""en"",null,null]",text,73,"""Azelf’s Fang""",1
+863658,translation,"[""item"",""11626"",""name"",""es"",null,null]",text,73,"""Diente de Azelf""",1
+863659,translation,"[""item"",""11626"",""name"",""es-419"",null,null]",text,73,"""Colmillo de Azelf""",1
+863660,translation,"[""item"",""11626"",""name"",""fr"",null,null]",text,73,"""Croc de Créfadet""",1
+863661,translation,"[""item"",""11626"",""name"",""it"",null,null]",text,73,"""Zanna di Azelf""",1
+863662,translation,"[""item"",""11626"",""name"",""ja"",null,null]",text,73,"""アグノムのきば""",1
+863663,translation,"[""item"",""11626"",""name"",""ko"",null,null]",text,73,"""아그놈의이빨""",1
+863664,translation,"[""item"",""11626"",""name"",""zh-Hans"",null,null]",text,73,"""亚克诺姆之牙""",1
+863665,translation,"[""item"",""11626"",""name"",""zh-Hant"",null,null]",text,73,"""亞克諾姆之牙""",1
+863666,translation,"[""item"",""11627"",""name"",""de"",null,null]",text,73,"""Vesprit-Feder""",1
+863667,translation,"[""item"",""11627"",""name"",""en"",null,null]",text,73,"""Mesprit’s Plume""",1
+863668,translation,"[""item"",""11627"",""name"",""es"",null,null]",text,73,"""Pluma de Mesprit""",1
+863669,translation,"[""item"",""11627"",""name"",""es-419"",null,null]",text,73,"""Pluma de Mesprit""",1
+863670,translation,"[""item"",""11627"",""name"",""fr"",null,null]",text,73,"""Aile de Créfollet""",1
+863671,translation,"[""item"",""11627"",""name"",""it"",null,null]",text,73,"""Piuma di Mesprit""",1
+863672,translation,"[""item"",""11627"",""name"",""ja"",null,null]",text,73,"""エムリットのはね""",1
+863673,translation,"[""item"",""11627"",""name"",""ko"",null,null]",text,73,"""엠라이트의깃털""",1
+863674,translation,"[""item"",""11627"",""name"",""zh-Hans"",null,null]",text,73,"""艾姆利多之翅""",1
+863675,translation,"[""item"",""11627"",""name"",""zh-Hant"",null,null]",text,73,"""艾姆利多之翅""",1
+863676,translation,"[""item"",""11628"",""name"",""de"",null,null]",text,73,"""Glanzstein""",1
+863677,translation,"[""item"",""11628"",""name"",""en"",null,null]",text,73,"""Tumblestone""",1
+863678,translation,"[""item"",""11628"",""name"",""es"",null,null]",text,73,"""Guijarro Rojo""",1
+863679,translation,"[""item"",""11628"",""name"",""es-419"",null,null]",text,73,"""Piedra Roja""",1
+863680,translation,"[""item"",""11628"",""name"",""fr"",null,null]",text,73,"""Galet""",1
+863681,translation,"[""item"",""11628"",""name"",""it"",null,null]",text,73,"""Ciottolo""",1
+863682,translation,"[""item"",""11628"",""name"",""ja"",null,null]",text,73,"""たまいし""",1
+863683,translation,"[""item"",""11628"",""name"",""ko"",null,null]",text,73,"""옥돌""",1
+863684,translation,"[""item"",""11628"",""name"",""zh-Hans"",null,null]",text,73,"""玉石""",1
+863685,translation,"[""item"",""11628"",""name"",""zh-Hant"",null,null]",text,73,"""玉石""",1
+863686,translation,"[""item"",""11629"",""name"",""de"",null,null]",text,73,"""Elysien-Flöte""",1
+863687,translation,"[""item"",""11629"",""name"",""en"",null,null]",text,73,"""Celestica Flute""",1
+863688,translation,"[""item"",""11629"",""name"",""es"",null,null]",text,73,"""Flauta Celestial""",1
+863689,translation,"[""item"",""11629"",""name"",""es-419"",null,null]",text,73,"""Flauta Celestial""",1
+863690,translation,"[""item"",""11629"",""name"",""fr"",null,null]",text,73,"""Flûte Céleste""",1
+863691,translation,"[""item"",""11629"",""name"",""it"",null,null]",text,73,"""Flauto memordei""",1
+863692,translation,"[""item"",""11629"",""name"",""ja"",null,null]",text,73,"""カミナギのふえ""",1
+863693,translation,"[""item"",""11629"",""name"",""ko"",null,null]",text,73,"""공신의피리""",1
+863694,translation,"[""item"",""11629"",""name"",""zh-Hans"",null,null]",text,73,"""神阖之笛""",1
+863695,translation,"[""item"",""11629"",""name"",""zh-Hant"",null,null]",text,73,"""神闔之笛""",1
+863696,translation,"[""item"",""11630"",""name"",""de"",null,null]",text,73,"""Arznei""",1
+863697,translation,"[""item"",""11630"",""name"",""en"",null,null]",text,73,"""Remedy""",1
+863698,translation,"[""item"",""11630"",""name"",""es"",null,null]",text,73,"""Remedio""",1
+863699,translation,"[""item"",""11630"",""name"",""es-419"",null,null]",text,73,"""Remedio""",1
+863700,translation,"[""item"",""11630"",""name"",""fr"",null,null]",text,73,"""Remède""",1
+863701,translation,"[""item"",""11630"",""name"",""it"",null,null]",text,73,"""Preparato""",1
+863702,translation,"[""item"",""11630"",""name"",""ja"",null,null]",text,73,"""カンポーやく""",1
+863703,translation,"[""item"",""11630"",""name"",""ko"",null,null]",text,73,"""한방약""",1
+863704,translation,"[""item"",""11630"",""name"",""zh-Hans"",null,null]",text,73,"""中药""",1
+863705,translation,"[""item"",""11630"",""name"",""zh-Hant"",null,null]",text,73,"""中藥""",1
+863706,translation,"[""item"",""11631"",""name"",""de"",null,null]",text,73,"""Superarznei""",1
+863707,translation,"[""item"",""11631"",""name"",""en"",null,null]",text,73,"""Fine Remedy""",1
+863708,translation,"[""item"",""11631"",""name"",""es"",null,null]",text,73,"""Superremedio""",1
+863709,translation,"[""item"",""11631"",""name"",""es-419"",null,null]",text,73,"""Superremedio""",1
+863710,translation,"[""item"",""11631"",""name"",""fr"",null,null]",text,73,"""Super Remède""",1
+863711,translation,"[""item"",""11631"",""name"",""it"",null,null]",text,73,"""Preparato buono""",1
+863712,translation,"[""item"",""11631"",""name"",""ja"",null,null]",text,73,"""いいカンポーやく""",1
+863713,translation,"[""item"",""11631"",""name"",""ko"",null,null]",text,73,"""좋은한방약""",1
+863714,translation,"[""item"",""11631"",""name"",""zh-Hans"",null,null]",text,73,"""好中药""",1
+863715,translation,"[""item"",""11631"",""name"",""zh-Hant"",null,null]",text,73,"""好中藥""",1
+863716,translation,"[""item"",""11632"",""name"",""de"",null,null]",text,73,"""Funkelhonig""",1
+863717,translation,"[""item"",""11632"",""name"",""en"",null,null]",text,73,"""Dazzling Honey""",1
+863718,translation,"[""item"",""11632"",""name"",""es"",null,null]",text,73,"""Miel Brillante""",1
+863719,translation,"[""item"",""11632"",""name"",""es-419"",null,null]",text,73,"""Miel Brillante""",1
+863720,translation,"[""item"",""11632"",""name"",""fr"",null,null]",text,73,"""Miel Kibrille""",1
+863721,translation,"[""item"",""11632"",""name"",""it"",null,null]",text,73,"""Miele luccicante""",1
+863722,translation,"[""item"",""11632"",""name"",""ja"",null,null]",text,73,"""きらきらミツ""",1
+863723,translation,"[""item"",""11632"",""name"",""ko"",null,null]",text,73,"""반짝반짝꿀""",1
+863724,translation,"[""item"",""11632"",""name"",""zh-Hans"",null,null]",text,73,"""晶晶蜜""",1
+863725,translation,"[""item"",""11632"",""name"",""zh-Hant"",null,null]",text,73,"""晶晶蜜""",1
+863726,translation,"[""item"",""11633"",""name"",""de"",null,null]",text,73,"""Munterreis""",1
+863727,translation,"[""item"",""11633"",""name"",""en"",null,null]",text,73,"""Hearty Grains""",1
+863728,translation,"[""item"",""11633"",""name"",""es"",null,null]",text,73,"""Espiga Vivaz""",1
+863729,translation,"[""item"",""11633"",""name"",""es-419"",null,null]",text,73,"""Espiga Vivaz""",1
+863730,translation,"[""item"",""11633"",""name"",""fr"",null,null]",text,73,"""Riz Zélé""",1
+863731,translation,"[""item"",""11633"",""name"",""it"",null,null]",text,73,"""Spiga rigogliosa""",1
+863732,translation,"[""item"",""11633"",""name"",""ja"",null,null]",text,73,"""いきいきイナホ""",1
+863733,translation,"[""item"",""11633"",""name"",""ko"",null,null]",text,73,"""싱싱이삭""",1
+863734,translation,"[""item"",""11633"",""name"",""zh-Hans"",null,null]",text,73,"""旺旺谷""",1
+863735,translation,"[""item"",""11633"",""name"",""zh-Hant"",null,null]",text,73,"""旺旺穀""",1
+863736,translation,"[""item"",""11634"",""name"",""de"",null,null]",text,73,"""Kullerbohne""",1
+863737,translation,"[""item"",""11634"",""name"",""en"",null,null]",text,73,"""Plump Beans""",1
+863738,translation,"[""item"",""11634"",""name"",""es"",null,null]",text,73,"""Haba Suculenta""",1
+863739,translation,"[""item"",""11634"",""name"",""es-419"",null,null]",text,73,"""Haba Suculenta""",1
+863740,translation,"[""item"",""11634"",""name"",""fr"",null,null]",text,73,"""Fève Dodue""",1
+863741,translation,"[""item"",""11634"",""name"",""it"",null,null]",text,73,"""Fagiolo paffuto""",1
+863742,translation,"[""item"",""11634"",""name"",""ja"",null,null]",text,73,"""ころころマメ""",1
+863743,translation,"[""item"",""11634"",""name"",""ko"",null,null]",text,73,"""통통콩""",1
+863744,translation,"[""item"",""11634"",""name"",""zh-Hans"",null,null]",text,73,"""滚滚豆""",1
+863745,translation,"[""item"",""11634"",""name"",""zh-Hant"",null,null]",text,73,"""滾滾豆""",1
+863746,translation,"[""item"",""11635"",""name"",""de"",null,null]",text,73,"""Zähpilz""",1
+863747,translation,"[""item"",""11635"",""name"",""en"",null,null]",text,73,"""Springy Mushroom""",1
+863748,translation,"[""item"",""11635"",""name"",""es"",null,null]",text,73,"""Seta Esponjosa""",1
+863749,translation,"[""item"",""11635"",""name"",""es-419"",null,null]",text,73,"""Hongo Esponjoso""",1
+863750,translation,"[""item"",""11635"",""name"",""fr"",null,null]",text,73,"""Champi Toumou""",1
+863751,translation,"[""item"",""11635"",""name"",""it"",null,null]",text,73,"""Fungo gommoso""",1
+863752,translation,"[""item"",""11635"",""name"",""ja"",null,null]",text,73,"""もちもちキノコ""",1
+863753,translation,"[""item"",""11635"",""name"",""ko"",null,null]",text,73,"""쫄깃쫄깃버섯""",1
+863754,translation,"[""item"",""11635"",""name"",""zh-Hans"",null,null]",text,73,"""糯糯菇""",1
+863755,translation,"[""item"",""11635"",""name"",""zh-Hant"",null,null]",text,73,"""糯糯菇""",1
+863756,translation,"[""item"",""11636"",""name"",""de"",null,null]",text,73,"""Knirschmineral""",1
+863757,translation,"[""item"",""11636"",""name"",""en"",null,null]",text,73,"""Crunchy Salt""",1
+863758,translation,"[""item"",""11636"",""name"",""es"",null,null]",text,73,"""Mineral Crocante""",1
+863759,translation,"[""item"",""11636"",""name"",""es-419"",null,null]",text,73,"""Mineral Crocante""",1
+863760,translation,"[""item"",""11636"",""name"",""fr"",null,null]",text,73,"""Sel Rochedur""",1
+863761,translation,"[""item"",""11636"",""name"",""it"",null,null]",text,73,"""Minerale duro""",1
+863762,translation,"[""item"",""11636"",""name"",""ja"",null,null]",text,73,"""ごりごりミネラル""",1
+863763,translation,"[""item"",""11636"",""name"",""ko"",null,null]",text,73,"""단단미네랄""",1
+863764,translation,"[""item"",""11636"",""name"",""zh-Hans"",null,null]",text,73,"""坚坚矿""",1
+863765,translation,"[""item"",""11636"",""name"",""zh-Hant"",null,null]",text,73,"""堅堅礦""",1
+863766,translation,"[""item"",""11637"",""name"",""de"",null,null]",text,73,"""Holz""",1
+863767,translation,"[""item"",""11637"",""name"",""en"",null,null]",text,73,"""Wood""",1
+863768,translation,"[""item"",""11637"",""name"",""es"",null,null]",text,73,"""Madera""",1
+863769,translation,"[""item"",""11637"",""name"",""es-419"",null,null]",text,73,"""Madera""",1
+863770,translation,"[""item"",""11637"",""name"",""fr"",null,null]",text,73,"""Bois""",1
+863771,translation,"[""item"",""11637"",""name"",""it"",null,null]",text,73,"""Legno""",1
+863772,translation,"[""item"",""11637"",""name"",""ja"",null,null]",text,73,"""もくざい""",1
+863773,translation,"[""item"",""11637"",""name"",""ko"",null,null]",text,73,"""목재""",1
+863774,translation,"[""item"",""11637"",""name"",""zh-Hans"",null,null]",text,73,"""木材""",1
+863775,translation,"[""item"",""11637"",""name"",""zh-Hant"",null,null]",text,73,"""木材""",1
+863776,translation,"[""item"",""11638"",""name"",""de"",null,null]",text,73,"""Königsblatt""",1
+863777,translation,"[""item"",""11638"",""name"",""en"",null,null]",text,73,"""King’s Leaf""",1
+863778,translation,"[""item"",""11638"",""name"",""es"",null,null]",text,73,"""Hierba Regia""",1
+863779,translation,"[""item"",""11638"",""name"",""es-419"",null,null]",text,73,"""Hierba Regia""",1
+863780,translation,"[""item"",""11638"",""name"",""fr"",null,null]",text,73,"""Herbe Souveraine""",1
+863781,translation,"[""item"",""11638"",""name"",""it"",null,null]",text,73,"""Foglia regina""",1
+863782,translation,"[""item"",""11638"",""name"",""ja"",null,null]",text,73,"""キングリーフ""",1
+863783,translation,"[""item"",""11638"",""name"",""ko"",null,null]",text,73,"""킹리프""",1
+863784,translation,"[""item"",""11638"",""name"",""zh-Hans"",null,null]",text,73,"""皇叶""",1
+863785,translation,"[""item"",""11638"",""name"",""zh-Hant"",null,null]",text,73,"""皇葉""",1
+863786,translation,"[""item"",""11639"",""name"",""de"",null,null]",text,73,"""Moorruhegabe""",1
+863787,translation,"[""item"",""11639"",""name"",""en"",null,null]",text,73,"""Marsh Balm""",1
+863788,translation,"[""item"",""11639"",""name"",""es"",null,null]",text,73,"""Calmasfera Pantano""",1
+863789,translation,"[""item"",""11639"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera Pantano""",1
+863790,translation,"[""item"",""11639"",""name"",""fr"",null,null]",text,73,"""Pacifi-Marais""",1
+863791,translation,"[""item"",""11639"",""name"",""it"",null,null]",text,73,"""Sferazen palude""",1
+863792,translation,"[""item"",""11639"",""name"",""ja"",null,null]",text,73,"""ぬまのシズメダマ""",1
+863793,translation,"[""item"",""11639"",""name"",""ko"",null,null]",text,73,"""늪의진정환""",1
+863794,translation,"[""item"",""11639"",""name"",""zh-Hans"",null,null]",text,73,"""沼之镇宝""",1
+863795,translation,"[""item"",""11639"",""name"",""zh-Hant"",null,null]",text,73,"""沼之鎮寶""",1
+863796,translation,"[""item"",""11651"",""name"",""de"",null,null]",text,73,"""Schutzblume""",1
+863797,translation,"[""item"",""11651"",""name"",""en"",null,null]",text,73,"""Bugwort""",1
+863798,translation,"[""item"",""11651"",""name"",""es"",null,null]",text,73,"""Hierba Repelente""",1
+863799,translation,"[""item"",""11651"",""name"",""es-419"",null,null]",text,73,"""Hierba Repelente""",1
+863800,translation,"[""item"",""11651"",""name"",""fr"",null,null]",text,73,"""Plante Répulsive""",1
+863801,translation,"[""item"",""11651"",""name"",""it"",null,null]",text,73,"""Erba repellente""",1
+863802,translation,"[""item"",""11651"",""name"",""ja"",null,null]",text,73,"""ムシヨケソウ""",1
+863803,translation,"[""item"",""11651"",""name"",""ko"",null,null]",text,73,"""벌레회피풀""",1
+863804,translation,"[""item"",""11651"",""name"",""zh-Hans"",null,null]",text,73,"""除虫草""",1
+863805,translation,"[""item"",""11651"",""name"",""zh-Hant"",null,null]",text,73,"""除蟲草""",1
+863806,translation,"[""item"",""11678"",""name"",""de"",null,null]",text,73,"""Waldruhegabe""",1
+863807,translation,"[""item"",""11678"",""name"",""en"",null,null]",text,73,"""Forest Balm""",1
+863808,translation,"[""item"",""11678"",""name"",""es"",null,null]",text,73,"""Calmasfera Bosque""",1
+863809,translation,"[""item"",""11678"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera Bosque""",1
+863810,translation,"[""item"",""11678"",""name"",""fr"",null,null]",text,73,"""Pacifi-Forêt""",1
+863811,translation,"[""item"",""11678"",""name"",""it"",null,null]",text,73,"""Sferazen foresta""",1
+863812,translation,"[""item"",""11678"",""name"",""ja"",null,null]",text,73,"""もりのシズメダマ""",1
+863813,translation,"[""item"",""11678"",""name"",""ko"",null,null]",text,73,"""숲의진정환""",1
+863814,translation,"[""item"",""11678"",""name"",""zh-Hans"",null,null]",text,73,"""森之镇宝""",1
+863815,translation,"[""item"",""11678"",""name"",""zh-Hant"",null,null]",text,73,"""森之鎮寶""",1
+863816,translation,"[""item"",""11679"",""name"",""de"",null,null]",text,73,"""Eisenbrocken""",1
+863817,translation,"[""item"",""11679"",""name"",""en"",null,null]",text,73,"""Iron Chunk""",1
+863818,translation,"[""item"",""11679"",""name"",""es"",null,null]",text,73,"""Pepita de Hierro""",1
+863819,translation,"[""item"",""11679"",""name"",""es-419"",null,null]",text,73,"""Pepita de Hierro""",1
+863820,translation,"[""item"",""11679"",""name"",""fr"",null,null]",text,73,"""Fragment de Fer""",1
+863821,translation,"[""item"",""11679"",""name"",""it"",null,null]",text,73,"""Pezzo di ferro""",1
+863822,translation,"[""item"",""11679"",""name"",""ja"",null,null]",text,73,"""てつのかけら""",1
+863823,translation,"[""item"",""11679"",""name"",""ko"",null,null]",text,73,"""철조각""",1
+863824,translation,"[""item"",""11679"",""name"",""zh-Hans"",null,null]",text,73,"""碎铁""",1
+863825,translation,"[""item"",""11679"",""name"",""zh-Hant"",null,null]",text,73,"""碎鐵""",1
+863826,translation,"[""item"",""11681"",""name"",""de"",null,null]",text,73,"""Schwarzglanzstein""",1
+863827,translation,"[""item"",""11681"",""name"",""en"",null,null]",text,73,"""Black Tumblestone""",1
+863828,translation,"[""item"",""11681"",""name"",""es"",null,null]",text,73,"""Guijarro Negro""",1
+863829,translation,"[""item"",""11681"",""name"",""es-419"",null,null]",text,73,"""Piedra Negra""",1
+863830,translation,"[""item"",""11681"",""name"",""fr"",null,null]",text,73,"""Galet Noir""",1
+863831,translation,"[""item"",""11681"",""name"",""it"",null,null]",text,73,"""Ciottolo nero""",1
+863832,translation,"[""item"",""11681"",""name"",""ja"",null,null]",text,73,"""くろいろたまいし""",1
+863833,translation,"[""item"",""11681"",""name"",""ko"",null,null]",text,73,"""검은옥돌""",1
+863834,translation,"[""item"",""11681"",""name"",""zh-Hans"",null,null]",text,73,"""黑玉石""",1
+863835,translation,"[""item"",""11681"",""name"",""zh-Hant"",null,null]",text,73,"""黑玉石""",1
+863836,translation,"[""item"",""11682"",""name"",""de"",null,null]",text,73,"""Azurglanzstein""",1
+863837,translation,"[""item"",""11682"",""name"",""en"",null,null]",text,73,"""Sky Tumblestone""",1
+863838,translation,"[""item"",""11682"",""name"",""es"",null,null]",text,73,"""Guijarro Celeste""",1
+863839,translation,"[""item"",""11682"",""name"",""es-419"",null,null]",text,73,"""Piedra Celeste""",1
+863840,translation,"[""item"",""11682"",""name"",""fr"",null,null]",text,73,"""Galet Azur""",1
+863841,translation,"[""item"",""11682"",""name"",""it"",null,null]",text,73,"""Ciottolo celeste""",1
+863842,translation,"[""item"",""11682"",""name"",""ja"",null,null]",text,73,"""そらいろたまいし""",1
+863843,translation,"[""item"",""11682"",""name"",""ko"",null,null]",text,73,"""하늘색옥돌""",1
+863844,translation,"[""item"",""11682"",""name"",""zh-Hans"",null,null]",text,73,"""天蓝玉石""",1
+863845,translation,"[""item"",""11682"",""name"",""zh-Hant"",null,null]",text,73,"""天藍玉石""",1
+863846,translation,"[""item"",""11684"",""name"",""de"",null,null]",text,73,"""Lehmball""",1
+863847,translation,"[""item"",""11684"",""name"",""en"",null,null]",text,73,"""Ball of Mud""",1
+863848,translation,"[""item"",""11684"",""name"",""es"",null,null]",text,73,"""Bola de Lodo""",1
+863849,translation,"[""item"",""11684"",""name"",""es-419"",null,null]",text,73,"""Bola de Lodo""",1
+863850,translation,"[""item"",""11684"",""name"",""fr"",null,null]",text,73,"""Boule de Boue""",1
+863851,translation,"[""item"",""11684"",""name"",""it"",null,null]",text,73,"""Palla di fango""",1
+863852,translation,"[""item"",""11684"",""name"",""ja"",null,null]",text,73,"""どろだんご""",1
+863853,translation,"[""item"",""11684"",""name"",""ko"",null,null]",text,73,"""진흙경단""",1
+863854,translation,"[""item"",""11684"",""name"",""zh-Hans"",null,null]",text,73,"""泥丸""",1
+863855,translation,"[""item"",""11684"",""name"",""zh-Hant"",null,null]",text,73,"""泥丸""",1
+863856,translation,"[""item"",""11686"",""name"",""de"",null,null]",text,73,"""Knallmoos""",1
+863857,translation,"[""item"",""11686"",""name"",""en"",null,null]",text,73,"""Pop Pod""",1
+863858,translation,"[""item"",""11686"",""name"",""es"",null,null]",text,73,"""Marimo Ruidoso""",1
+863859,translation,"[""item"",""11686"",""name"",""es-419"",null,null]",text,73,"""Petaloalga Ruidosa""",1
+863860,translation,"[""item"",""11686"",""name"",""fr"",null,null]",text,73,"""Pétaralgue""",1
+863861,translation,"[""item"",""11686"",""name"",""it"",null,null]",text,73,"""Scoppiettalga""",1
+863862,translation,"[""item"",""11686"",""name"",""ja"",null,null]",text,73,"""バリバリモ""",1
+863863,translation,"[""item"",""11686"",""name"",""ko"",null,null]",text,73,"""팡팡마리모""",1
+863864,translation,"[""item"",""11686"",""name"",""zh-Hans"",null,null]",text,73,"""惊声藻""",1
+863865,translation,"[""item"",""11686"",""name"",""zh-Hant"",null,null]",text,73,"""驚聲藻""",1
+863866,translation,"[""item"",""11687"",""name"",""de"",null,null]",text,73,"""Rauchknolle""",1
+863867,translation,"[""item"",""11687"",""name"",""en"",null,null]",text,73,"""Sootfoot Root""",1
+863868,translation,"[""item"",""11687"",""name"",""es"",null,null]",text,73,"""Fumibulbo""",1
+863869,translation,"[""item"",""11687"",""name"",""es-419"",null,null]",text,73,"""Fumibulbo""",1
+863870,translation,"[""item"",""11687"",""name"",""fr"",null,null]",text,73,"""Rutabagaz""",1
+863871,translation,"[""item"",""11687"",""name"",""it"",null,null]",text,73,"""Patata fumosa""",1
+863872,translation,"[""item"",""11687"",""name"",""ja"",null,null]",text,73,"""ケムリイモ""",1
+863873,translation,"[""item"",""11687"",""name"",""ko"",null,null]",text,73,"""연기토란""",1
+863874,translation,"[""item"",""11687"",""name"",""zh-Hans"",null,null]",text,73,"""烟芋""",1
+863875,translation,"[""item"",""11687"",""name"",""zh-Hant"",null,null]",text,73,"""煙芋""",1
+863876,translation,"[""item"",""11688"",""name"",""de"",null,null]",text,73,"""Löchrige Aprikoko""",1
+863877,translation,"[""item"",""11688"",""name"",""en"",null,null]",text,73,"""Spoiled Apricorn""",1
+863878,translation,"[""item"",""11688"",""name"",""es"",null,null]",text,73,"""Bonguri Pocho""",1
+863879,translation,"[""item"",""11688"",""name"",""es-419"",null,null]",text,73,"""Bonguri Podrido""",1
+863880,translation,"[""item"",""11688"",""name"",""fr"",null,null]",text,73,"""Noigrume Rongé""",1
+863881,translation,"[""item"",""11688"",""name"",""it"",null,null]",text,73,"""Ghicocca bacata""",1
+863882,translation,"[""item"",""11688"",""name"",""ja"",null,null]",text,73,"""むしくいぼんぐり""",1
+863883,translation,"[""item"",""11688"",""name"",""ko"",null,null]",text,73,"""벌레먹은규토리""",1
+863884,translation,"[""item"",""11688"",""name"",""zh-Hans"",null,null]",text,73,"""蛀球果""",1
+863885,translation,"[""item"",""11688"",""name"",""zh-Hant"",null,null]",text,73,"""蛀球果""",1
+863886,translation,"[""item"",""11689"",""name"",""de"",null,null]",text,73,"""Schneeball""",1
+863887,translation,"[""item"",""11689"",""name"",""en"",null,null]",text,73,"""Snowball""",1
+863888,translation,"[""item"",""11689"",""name"",""es"",null,null]",text,73,"""Bola de Nieve""",1
+863889,translation,"[""item"",""11689"",""name"",""es-419"",null,null]",text,73,"""Bola de Nieve""",1
+863890,translation,"[""item"",""11689"",""name"",""fr"",null,null]",text,73,"""Boule de Neige""",1
+863891,translation,"[""item"",""11689"",""name"",""it"",null,null]",text,73,"""Palla di neve""",1
+863892,translation,"[""item"",""11689"",""name"",""ja"",null,null]",text,73,"""ゆきだま""",1
+863893,translation,"[""item"",""11689"",""name"",""ko"",null,null]",text,73,"""눈덩이""",1
+863894,translation,"[""item"",""11689"",""name"",""zh-Hans"",null,null]",text,73,"""雪丸""",1
+863895,translation,"[""item"",""11689"",""name"",""zh-Hant"",null,null]",text,73,"""雪丸""",1
+863896,translation,"[""item"",""11690"",""name"",""de"",null,null]",text,73,"""Klebkugel""",1
+863897,translation,"[""item"",""11690"",""name"",""en"",null,null]",text,73,"""Sticky Glob""",1
+863898,translation,"[""item"",""11690"",""name"",""es"",null,null]",text,73,"""Bola Pegajosa""",1
+863899,translation,"[""item"",""11690"",""name"",""es-419"",null,null]",text,73,"""Bola Pegajosa""",1
+863900,translation,"[""item"",""11690"",""name"",""fr"",null,null]",text,73,"""Boule Gluante""",1
+863901,translation,"[""item"",""11690"",""name"",""it"",null,null]",text,73,"""Sfera viscosa""",1
+863902,translation,"[""item"",""11690"",""name"",""ja"",null,null]",text,73,"""ねばりだま""",1
+863903,translation,"[""item"",""11690"",""name"",""ko"",null,null]",text,73,"""끈끈환""",1
+863904,translation,"[""item"",""11690"",""name"",""zh-Hans"",null,null]",text,73,"""黏丸""",1
+863905,translation,"[""item"",""11690"",""name"",""zh-Hant"",null,null]",text,73,"""黏丸""",1
+863906,translation,"[""item"",""11693"",""name"",""de"",null,null]",text,73,"""Schleichspray""",1
+863907,translation,"[""item"",""11693"",""name"",""en"",null,null]",text,73,"""Stealth Spray""",1
+863908,translation,"[""item"",""11693"",""name"",""es"",null,null]",text,73,"""Aerosol Sigilo""",1
+863909,translation,"[""item"",""11693"",""name"",""es-419"",null,null]",text,73,"""Aerosol Sigilo""",1
+863910,translation,"[""item"",""11693"",""name"",""fr"",null,null]",text,73,"""Solution Furtive""",1
+863911,translation,"[""item"",""11693"",""name"",""it"",null,null]",text,73,"""Furtivizzante""",1
+863912,translation,"[""item"",""11693"",""name"",""ja"",null,null]",text,73,"""ひそやかスプレー""",1
+863913,translation,"[""item"",""11693"",""name"",""ko"",null,null]",text,73,"""살금살금스프레이""",1
+863914,translation,"[""item"",""11693"",""name"",""zh-Hans"",null,null]",text,73,"""匿声喷雾""",1
+863915,translation,"[""item"",""11693"",""name"",""zh-Hant"",null,null]",text,73,"""匿聲噴霧""",1
+863916,translation,"[""item"",""11694"",""name"",""de"",null,null]",text,73,"""Fitlauch""",1
+863917,translation,"[""item"",""11694"",""name"",""en"",null,null]",text,73,"""Medicinal Leek""",1
+863918,translation,"[""item"",""11694"",""name"",""es"",null,null]",text,73,"""Puerro Medicinal""",1
+863919,translation,"[""item"",""11694"",""name"",""es-419"",null,null]",text,73,"""Puerro Medicinal""",1
+863920,translation,"[""item"",""11694"",""name"",""fr"",null,null]",text,73,"""Soignon""",1
+863921,translation,"[""item"",""11694"",""name"",""it"",null,null]",text,73,"""Porro officinale""",1
+863922,translation,"[""item"",""11694"",""name"",""ja"",null,null]",text,73,"""クスリソウ""",1
+863923,translation,"[""item"",""11694"",""name"",""ko"",null,null]",text,73,"""약초""",1
+863924,translation,"[""item"",""11694"",""name"",""zh-Hans"",null,null]",text,73,"""疗草""",1
+863925,translation,"[""item"",""11694"",""name"",""zh-Hant"",null,null]",text,73,"""療草""",1
+863926,translation,"[""item"",""11695"",""name"",""de"",null,null]",text,73,"""Vitalknospe""",1
+863927,translation,"[""item"",""11695"",""name"",""en"",null,null]",text,73,"""Vivichoke""",1
+863928,translation,"[""item"",""11695"",""name"",""es"",null,null]",text,73,"""Revibrote""",1
+863929,translation,"[""item"",""11695"",""name"",""es-419"",null,null]",text,73,"""Revivebrote""",1
+863930,translation,"[""item"",""11695"",""name"",""fr"",null,null]",text,73,"""Bourgeon Vivace""",1
+863931,translation,"[""item"",""11695"",""name"",""it"",null,null]",text,73,"""Revitalboccio""",1
+863932,translation,"[""item"",""11695"",""name"",""ja"",null,null]",text,73,"""ゲンキノツボミ""",1
+863933,translation,"[""item"",""11695"",""name"",""ko"",null,null]",text,73,"""기력의봉오리""",1
+863934,translation,"[""item"",""11695"",""name"",""zh-Hans"",null,null]",text,73,"""活力蕾""",1
+863935,translation,"[""item"",""11695"",""name"",""zh-Hant"",null,null]",text,73,"""活力蕾""",1
+863936,translation,"[""item"",""11696"",""name"",""de"",null,null]",text,73,"""Ätherkraut""",1
+863937,translation,"[""item"",""11696"",""name"",""en"",null,null]",text,73,"""Pep-Up Plant""",1
+863938,translation,"[""item"",""11696"",""name"",""es"",null,null]",text,73,"""Hierba Éter""",1
+863939,translation,"[""item"",""11696"",""name"",""es-419"",null,null]",text,73,"""Hierba Éter""",1
+863940,translation,"[""item"",""11696"",""name"",""fr"",null,null]",text,73,"""Plante PP""",1
+863941,translation,"[""item"",""11696"",""name"",""it"",null,null]",text,73,"""Erba PP""",1
+863942,translation,"[""item"",""11696"",""name"",""ja"",null,null]",text,73,"""ピーピーグサ""",1
+863943,translation,"[""item"",""11696"",""name"",""ko"",null,null]",text,73,"""PP풀""",1
+863944,translation,"[""item"",""11696"",""name"",""zh-Hans"",null,null]",text,73,"""ＰＰ草""",1
+863945,translation,"[""item"",""11696"",""name"",""zh-Hant"",null,null]",text,73,"""ＰＰ草""",1
+863946,translation,"[""item"",""11699"",""name"",""de"",null,null]",text,73,"""Wahrungstalisman 2""",1
+863947,translation,"[""item"",""11699"",""name"",""en"",null,null]",text,73,"""Tempting Charm B""",1
+863948,translation,"[""item"",""11699"",""name"",""es"",null,null]",text,73,"""Amuleto Sustituto 2""",1
+863949,translation,"[""item"",""11699"",""name"",""es-419"",null,null]",text,73,"""Amuleto Sustituto 2""",1
+863950,translation,"[""item"",""11699"",""name"",""fr"",null,null]",text,73,"""Remplamulette 2""",1
+863951,translation,"[""item"",""11699"",""name"",""it"",null,null]",text,73,"""Amuleto Sostituto 2""",1
+863952,translation,"[""item"",""11699"",""name"",""ja"",null,null]",text,73,"""みがわりおまもり２""",1
+863953,translation,"[""item"",""11699"",""name"",""ko"",null,null]",text,73,"""대타부적2""",1
+863954,translation,"[""item"",""11699"",""name"",""zh-Hans"",null,null]",text,73,"""替身护符２""",1
+863955,translation,"[""item"",""11699"",""name"",""zh-Hant"",null,null]",text,73,"""替身護符２""",1
+863956,translation,"[""item"",""11700"",""name"",""de"",null,null]",text,73,"""Wahrungstalisman 3""",1
+863957,translation,"[""item"",""11700"",""name"",""en"",null,null]",text,73,"""Tempting Charm P""",1
+863958,translation,"[""item"",""11700"",""name"",""es"",null,null]",text,73,"""Amuleto Sustituto 3""",1
+863959,translation,"[""item"",""11700"",""name"",""es-419"",null,null]",text,73,"""Amuleto Sustituto 3""",1
+863960,translation,"[""item"",""11700"",""name"",""fr"",null,null]",text,73,"""Remplamulette 3""",1
+863961,translation,"[""item"",""11700"",""name"",""it"",null,null]",text,73,"""Amuleto Sostituto 3""",1
+863962,translation,"[""item"",""11700"",""name"",""ja"",null,null]",text,73,"""みがわりおまもり３""",1
+863963,translation,"[""item"",""11700"",""name"",""ko"",null,null]",text,73,"""대타부적3""",1
+863964,translation,"[""item"",""11700"",""name"",""zh-Hans"",null,null]",text,73,"""替身护符３""",1
+863965,translation,"[""item"",""11700"",""name"",""zh-Hant"",null,null]",text,73,"""替身護符３""",1
+863966,translation,"[""item"",""11701"",""name"",""de"",null,null]",text,73,"""Schwertling""",1
+863967,translation,"[""item"",""11701"",""name"",""en"",null,null]",text,73,"""Swordcap""",1
+863968,translation,"[""item"",""11701"",""name"",""es"",null,null]",text,73,"""Seta Espada""",1
+863969,translation,"[""item"",""11701"",""name"",""es-419"",null,null]",text,73,"""Hongo Espada""",1
+863970,translation,"[""item"",""11701"",""name"",""fr"",null,null]",text,73,"""Fortichampi""",1
+863971,translation,"[""item"",""11701"",""name"",""it"",null,null]",text,73,"""Danzaspaditola""",1
+863972,translation,"[""item"",""11701"",""name"",""ja"",null,null]",text,73,"""ツルギマイタケ""",1
+863973,translation,"[""item"",""11701"",""name"",""ko"",null,null]",text,73,"""칼춤버섯""",1
+863974,translation,"[""item"",""11701"",""name"",""zh-Hans"",null,null]",text,73,"""剑舞菇""",1
+863975,translation,"[""item"",""11701"",""name"",""zh-Hant"",null,null]",text,73,"""劍舞菇""",1
+863976,translation,"[""item"",""11702"",""name"",""de"",null,null]",text,73,"""Schildling""",1
+863977,translation,"[""item"",""11702"",""name"",""en"",null,null]",text,73,"""Iron Barktongue""",1
+863978,translation,"[""item"",""11702"",""name"",""es"",null,null]",text,73,"""Seta Férrea""",1
+863979,translation,"[""item"",""11702"",""name"",""es-419"",null,null]",text,73,"""Hongo Férreo""",1
+863980,translation,"[""item"",""11702"",""name"",""fr"",null,null]",text,73,"""Carapachampi""",1
+863981,translation,"[""item"",""11702"",""name"",""it"",null,null]",text,73,"""Ferroscudino""",1
+863982,translation,"[""item"",""11702"",""name"",""ja"",null,null]",text,73,"""テッペキクラゲ""",1
+863983,translation,"[""item"",""11702"",""name"",""ko"",null,null]",text,73,"""철벽버섯""",1
+863984,translation,"[""item"",""11702"",""name"",""zh-Hans"",null,null]",text,73,"""铁壁木耳""",1
+863985,translation,"[""item"",""11702"",""name"",""zh-Hant"",null,null]",text,73,"""鐵壁木耳""",1
+863986,translation,"[""item"",""11703"",""name"",""de"",null,null]",text,73,"""Flinkling""",1
+863987,translation,"[""item"",""11703"",""name"",""en"",null,null]",text,73,"""Doppel Bonnets""",1
+863988,translation,"[""item"",""11703"",""name"",""es"",null,null]",text,73,"""Seta Evasiva""",1
+863989,translation,"[""item"",""11703"",""name"",""es-419"",null,null]",text,73,"""Hongo Evasivo""",1
+863990,translation,"[""item"",""11703"",""name"",""fr"",null,null]",text,73,"""Champinja""",1
+863991,translation,"[""item"",""11703"",""name"",""it"",null,null]",text,73,"""Doppioteamillo""",1
+863992,translation,"[""item"",""11703"",""name"",""ja"",null,null]",text,73,"""カゲブンシメジ""",1
+863993,translation,"[""item"",""11703"",""name"",""ko"",null,null]",text,73,"""그림자분신버섯""",1
+863994,translation,"[""item"",""11703"",""name"",""zh-Hans"",null,null]",text,73,"""影分菇""",1
+863995,translation,"[""item"",""11703"",""name"",""zh-Hant"",null,null]",text,73,"""影分菇""",1
+863996,translation,"[""item"",""11704"",""name"",""de"",null,null]",text,73,"""Volltrefferling""",1
+863997,translation,"[""item"",""11704"",""name"",""en"",null,null]",text,73,"""Direshroom""",1
+863998,translation,"[""item"",""11704"",""name"",""es"",null,null]",text,73,"""Seta Crítica""",1
+863999,translation,"[""item"",""11704"",""name"",""es-419"",null,null]",text,73,"""Hongo Crítico""",1
+864000,translation,"[""item"",""11704"",""name"",""fr"",null,null]",text,73,"""Champiscoto""",1
+864001,translation,"[""item"",""11704"",""name"",""it"",null,null]",text,73,"""Colpogone""",1
+864002,translation,"[""item"",""11704"",""name"",""ja"",null,null]",text,73,"""キュウショウロ""",1
+864003,translation,"[""item"",""11704"",""name"",""ko"",null,null]",text,73,"""급소버섯""",1
+864004,translation,"[""item"",""11704"",""name"",""zh-Hans"",null,null]",text,73,"""要害松露""",1
+864005,translation,"[""item"",""11704"",""name"",""zh-Hant"",null,null]",text,73,"""要害松露""",1
+864006,translation,"[""item"",""11705"",""name"",""de"",null,null]",text,73,"""Strandrettich""",1
+864007,translation,"[""item"",""11705"",""name"",""en"",null,null]",text,73,"""Sand Radish""",1
+864008,translation,"[""item"",""11705"",""name"",""es"",null,null]",text,73,"""Rábano Arenero""",1
+864009,translation,"[""item"",""11705"",""name"",""es-419"",null,null]",text,73,"""Rábano Arenero""",1
+864010,translation,"[""item"",""11705"",""name"",""fr"",null,null]",text,73,"""Radis des Plages""",1
+864011,translation,"[""item"",""11705"",""name"",""it"",null,null]",text,73,"""Rafano costiero""",1
+864012,translation,"[""item"",""11705"",""name"",""ja"",null,null]",text,73,"""スナハマダイコン""",1
+864013,translation,"[""item"",""11705"",""name"",""ko"",null,null]",text,73,"""모래해변무""",1
+864014,translation,"[""item"",""11705"",""name"",""zh-Hans"",null,null]",text,73,"""沙滩萝卜""",1
+864015,translation,"[""item"",""11705"",""name"",""zh-Hant"",null,null]",text,73,"""沙灘蘿蔔""",1
+864016,translation,"[""item"",""11706"",""name"",""de"",null,null]",text,73,"""Wahrungstalisman 4""",1
+864017,translation,"[""item"",""11706"",""name"",""en"",null,null]",text,73,"""Tempting Charm T""",1
+864018,translation,"[""item"",""11706"",""name"",""es"",null,null]",text,73,"""Amuleto Sustituto 4""",1
+864019,translation,"[""item"",""11706"",""name"",""es-419"",null,null]",text,73,"""Amuleto Sustituto 4""",1
+864020,translation,"[""item"",""11706"",""name"",""fr"",null,null]",text,73,"""Remplamulette 4""",1
+864021,translation,"[""item"",""11706"",""name"",""it"",null,null]",text,73,"""Amuleto Sostituto 4""",1
+864022,translation,"[""item"",""11706"",""name"",""ja"",null,null]",text,73,"""みがわりおまもり４""",1
+864023,translation,"[""item"",""11706"",""name"",""ko"",null,null]",text,73,"""대타부적4""",1
+864024,translation,"[""item"",""11706"",""name"",""zh-Hans"",null,null]",text,73,"""替身护符４""",1
+864025,translation,"[""item"",""11706"",""name"",""zh-Hant"",null,null]",text,73,"""替身護符４""",1
+864026,translation,"[""item"",""11707"",""name"",""de"",null,null]",text,73,"""Wahrungstalisman 5""",1
+864027,translation,"[""item"",""11707"",""name"",""en"",null,null]",text,73,"""Tempting Charm Y""",1
+864028,translation,"[""item"",""11707"",""name"",""es"",null,null]",text,73,"""Amuleto Sustituto 5""",1
+864029,translation,"[""item"",""11707"",""name"",""es-419"",null,null]",text,73,"""Amuleto Sustituto 5""",1
+864030,translation,"[""item"",""11707"",""name"",""fr"",null,null]",text,73,"""Remplamulette 5""",1
+864031,translation,"[""item"",""11707"",""name"",""it"",null,null]",text,73,"""Amuleto Sostituto 5""",1
+864032,translation,"[""item"",""11707"",""name"",""ja"",null,null]",text,73,"""みがわりおまもり５""",1
+864033,translation,"[""item"",""11707"",""name"",""ko"",null,null]",text,73,"""대타부적5""",1
+864034,translation,"[""item"",""11707"",""name"",""zh-Hans"",null,null]",text,73,"""替身护符５""",1
+864035,translation,"[""item"",""11707"",""name"",""zh-Hant"",null,null]",text,73,"""替身護符５""",1
+864036,translation,"[""item"",""11708"",""name"",""de"",null,null]",text,73,"""Süßtrüffel""",1
+864037,translation,"[""item"",""11708"",""name"",""en"",null,null]",text,73,"""Candy Truffle""",1
+864038,translation,"[""item"",""11708"",""name"",""es"",null,null]",text,73,"""Trufa Dulce""",1
+864039,translation,"[""item"",""11708"",""name"",""es-419"",null,null]",text,73,"""Trufa Dulce""",1
+864040,translation,"[""item"",""11708"",""name"",""fr"",null,null]",text,73,"""Truffe Sucrée""",1
+864041,translation,"[""item"",""11708"",""name"",""it"",null,null]",text,73,"""Tartufo dolce""",1
+864042,translation,"[""item"",""11708"",""name"",""ja"",null,null]",text,73,"""スイートトリュフ""",1
+864043,translation,"[""item"",""11708"",""name"",""ko"",null,null]",text,73,"""스위트러플""",1
+864044,translation,"[""item"",""11708"",""name"",""zh-Hans"",null,null]",text,73,"""甜松露""",1
+864045,translation,"[""item"",""11708"",""name"",""zh-Hant"",null,null]",text,73,"""甜松露""",1
+864046,translation,"[""item"",""11709"",""name"",""de"",null,null]",text,73,"""Köderteig""",1
+864047,translation,"[""item"",""11709"",""name"",""en"",null,null]",text,73,"""Cake-Lure Base""",1
+864048,translation,"[""item"",""11709"",""name"",""es"",null,null]",text,73,"""Masa para Cebo""",1
+864049,translation,"[""item"",""11709"",""name"",""es-419"",null,null]",text,73,"""Masa para Cebo""",1
+864050,translation,"[""item"",""11709"",""name"",""fr"",null,null]",text,73,"""Appâte""",1
+864051,translation,"[""item"",""11709"",""name"",""it"",null,null]",text,73,"""Polpetta base""",1
+864052,translation,"[""item"",""11709"",""name"",""ja"",null,null]",text,73,"""よせだまのもと""",1
+864053,translation,"[""item"",""11709"",""name"",""ko"",null,null]",text,73,"""유인환반죽""",1
+864054,translation,"[""item"",""11709"",""name"",""zh-Hans"",null,null]",text,73,"""诱团原料""",1
+864055,translation,"[""item"",""11709"",""name"",""zh-Hant"",null,null]",text,73,"""誘糰原料""",1
+864056,translation,"[""item"",""11716"",""name"",""de"",null,null]",text,73,"""Knallkugel""",1
+864057,translation,"[""item"",""11716"",""name"",""en"",null,null]",text,73,"""Scatter Bang""",1
+864058,translation,"[""item"",""11716"",""name"",""es"",null,null]",text,73,"""Bola Ruidosa""",1
+864059,translation,"[""item"",""11716"",""name"",""es-419"",null,null]",text,73,"""Bola Ruidosa""",1
+864060,translation,"[""item"",""11716"",""name"",""fr"",null,null]",text,73,"""Sachet Pétarade""",1
+864061,translation,"[""item"",""11716"",""name"",""it"",null,null]",text,73,"""Scoppiosfera""",1
+864062,translation,"[""item"",""11716"",""name"",""ja"",null,null]",text,73,"""ばりばりだま""",1
+864063,translation,"[""item"",""11716"",""name"",""ko"",null,null]",text,73,"""팡팡환""",1
+864064,translation,"[""item"",""11716"",""name"",""zh-Hans"",null,null]",text,73,"""声弹""",1
+864065,translation,"[""item"",""11716"",""name"",""zh-Hant"",null,null]",text,73,"""聲彈""",1
+864066,translation,"[""item"",""11717"",""name"",""de"",null,null]",text,73,"""Rauchkugel""",1
+864067,translation,"[""item"",""11717"",""name"",""en"",null,null]",text,73,"""Smoke Bomb""",1
+864068,translation,"[""item"",""11717"",""name"",""es"",null,null]",text,73,"""Bola Humareda""",1
+864069,translation,"[""item"",""11717"",""name"",""es-419"",null,null]",text,73,"""Bola Humareda""",1
+864070,translation,"[""item"",""11717"",""name"",""fr"",null,null]",text,73,"""Bombe Aveuglante""",1
+864071,translation,"[""item"",""11717"",""name"",""it"",null,null]",text,73,"""Palla orba""",1
+864072,translation,"[""item"",""11717"",""name"",""ja"",null,null]",text,73,"""めかくしだま""",1
+864073,translation,"[""item"",""11717"",""name"",""ko"",null,null]",text,73,"""눈속임환""",1
+864074,translation,"[""item"",""11717"",""name"",""zh-Hans"",null,null]",text,73,"""烟弹""",1
+864075,translation,"[""item"",""11717"",""name"",""zh-Hant"",null,null]",text,73,"""煙彈""",1
+864076,translation,"[""item"",""11720"",""name"",""de"",null,null]",text,73,"""Pokémon-Kokeshi""",1
+864077,translation,"[""item"",""11720"",""name"",""en"",null,null]",text,73,"""Pokéshi Doll""",1
+864078,translation,"[""item"",""11720"",""name"",""es"",null,null]",text,73,"""Pokémuñeca""",1
+864079,translation,"[""item"",""11720"",""name"",""es-419"",null,null]",text,73,"""Pokémuñeca""",1
+864080,translation,"[""item"",""11720"",""name"",""fr"",null,null]",text,73,"""Poupée Pokéshi""",1
+864081,translation,"[""item"",""11720"",""name"",""it"",null,null]",text,73,"""Pokékokeshi""",1
+864082,translation,"[""item"",""11720"",""name"",""ja"",null,null]",text,73,"""ポケモンこけし""",1
+864083,translation,"[""item"",""11720"",""name"",""ko"",null,null]",text,73,"""포켓몬목각인형""",1
+864084,translation,"[""item"",""11720"",""name"",""zh-Hans"",null,null]",text,73,"""宝可梦木娃娃""",1
+864085,translation,"[""item"",""11720"",""name"",""zh-Hant"",null,null]",text,73,"""寶可夢木娃娃""",1
+864086,translation,"[""item"",""11721"",""name"",""de"",null,null]",text,73,"""Vulkanruhegabe""",1
+864087,translation,"[""item"",""11721"",""name"",""en"",null,null]",text,73,"""Volcano Balm""",1
+864088,translation,"[""item"",""11721"",""name"",""es"",null,null]",text,73,"""Calmasfera Volcán""",1
+864089,translation,"[""item"",""11721"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera Volcán""",1
+864090,translation,"[""item"",""11721"",""name"",""fr"",null,null]",text,73,"""Pacifi-Volcan""",1
+864091,translation,"[""item"",""11721"",""name"",""it"",null,null]",text,73,"""Sferazen vulcano""",1
+864092,translation,"[""item"",""11721"",""name"",""ja"",null,null]",text,73,"""かざんのシズメダマ""",1
+864093,translation,"[""item"",""11721"",""name"",""ko"",null,null]",text,73,"""화산의진정환""",1
+864094,translation,"[""item"",""11721"",""name"",""zh-Hans"",null,null]",text,73,"""火山镇宝""",1
+864095,translation,"[""item"",""11721"",""name"",""zh-Hant"",null,null]",text,73,"""火山鎮寶""",1
+864096,translation,"[""item"",""11722"",""name"",""de"",null,null]",text,73,"""Bergruhegabe""",1
+864097,translation,"[""item"",""11722"",""name"",""en"",null,null]",text,73,"""Mountain Balm""",1
+864098,translation,"[""item"",""11722"",""name"",""es"",null,null]",text,73,"""Calmasfera Montaña""",1
+864099,translation,"[""item"",""11722"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera Montaña""",1
+864100,translation,"[""item"",""11722"",""name"",""fr"",null,null]",text,73,"""Pacifi-Montagne""",1
+864101,translation,"[""item"",""11722"",""name"",""it"",null,null]",text,73,"""Sferazen monte""",1
+864102,translation,"[""item"",""11722"",""name"",""ja"",null,null]",text,73,"""やまのシズメダマ""",1
+864103,translation,"[""item"",""11722"",""name"",""ko"",null,null]",text,73,"""산의진정환""",1
+864104,translation,"[""item"",""11722"",""name"",""zh-Hans"",null,null]",text,73,"""山之镇宝""",1
+864105,translation,"[""item"",""11722"",""name"",""zh-Hant"",null,null]",text,73,"""山之鎮寶""",1
+864106,translation,"[""item"",""11723"",""name"",""de"",null,null]",text,73,"""Schneeruhegabe""",1
+864107,translation,"[""item"",""11723"",""name"",""en"",null,null]",text,73,"""Snow Balm""",1
+864108,translation,"[""item"",""11723"",""name"",""es"",null,null]",text,73,"""Calmasfera Nieve""",1
+864109,translation,"[""item"",""11723"",""name"",""es-419"",null,null]",text,73,"""Calmaesfera Nieve""",1
+864110,translation,"[""item"",""11723"",""name"",""fr"",null,null]",text,73,"""Pacifi-Neige""",1
+864111,translation,"[""item"",""11723"",""name"",""it"",null,null]",text,73,"""Sferazen neve""",1
+864112,translation,"[""item"",""11723"",""name"",""ja"",null,null]",text,73,"""ゆきのシズメダマ""",1
+864113,translation,"[""item"",""11723"",""name"",""ko"",null,null]",text,73,"""눈의진정환""",1
+864114,translation,"[""item"",""11723"",""name"",""zh-Hans"",null,null]",text,73,"""雪之镇宝""",1
+864115,translation,"[""item"",""11723"",""name"",""zh-Hant"",null,null]",text,73,"""雪之鎮寶""",1
+864116,translation,"[""item"",""11724"",""name"",""de"",null,null]",text,73,"""Honigköder""",1
+864117,translation,"[""item"",""11724"",""name"",""en"",null,null]",text,73,"""Honey Cake""",1
+864118,translation,"[""item"",""11724"",""name"",""es"",null,null]",text,73,"""Cebo Meloso""",1
+864119,translation,"[""item"",""11724"",""name"",""es-419"",null,null]",text,73,"""Cebo Meloso""",1
+864120,translation,"[""item"",""11724"",""name"",""fr"",null,null]",text,73,"""Appât Kibrille""",1
+864121,translation,"[""item"",""11724"",""name"",""it"",null,null]",text,73,"""Polpetta miele""",1
+864122,translation,"[""item"",""11724"",""name"",""ja"",null,null]",text,73,"""ミツよせだま""",1
+864123,translation,"[""item"",""11724"",""name"",""ko"",null,null]",text,73,"""꿀유인환""",1
+864124,translation,"[""item"",""11724"",""name"",""zh-Hans"",null,null]",text,73,"""蜜诱团""",1
+864125,translation,"[""item"",""11724"",""name"",""zh-Hant"",null,null]",text,73,"""蜜誘糰""",1
+864126,translation,"[""item"",""11725"",""name"",""de"",null,null]",text,73,"""Reisköder""",1
+864127,translation,"[""item"",""11725"",""name"",""en"",null,null]",text,73,"""Grain Cake""",1
+864128,translation,"[""item"",""11725"",""name"",""es"",null,null]",text,73,"""Cebo de Grano""",1
+864129,translation,"[""item"",""11725"",""name"",""es-419"",null,null]",text,73,"""Cebo de Grano""",1
+864130,translation,"[""item"",""11725"",""name"",""fr"",null,null]",text,73,"""Appât Zélé""",1
+864131,translation,"[""item"",""11725"",""name"",""it"",null,null]",text,73,"""Polpetta spighe""",1
+864132,translation,"[""item"",""11725"",""name"",""ja"",null,null]",text,73,"""イナホよせだま""",1
+864133,translation,"[""item"",""11725"",""name"",""ko"",null,null]",text,73,"""이삭유인환""",1
+864134,translation,"[""item"",""11725"",""name"",""zh-Hans"",null,null]",text,73,"""谷诱团""",1
+864135,translation,"[""item"",""11725"",""name"",""zh-Hant"",null,null]",text,73,"""穀誘糰""",1
+864136,translation,"[""item"",""11726"",""name"",""de"",null,null]",text,73,"""Bohnenköder""",1
+864137,translation,"[""item"",""11726"",""name"",""en"",null,null]",text,73,"""Bean Cake""",1
+864138,translation,"[""item"",""11726"",""name"",""es"",null,null]",text,73,"""Cebo de Habas""",1
+864139,translation,"[""item"",""11726"",""name"",""es-419"",null,null]",text,73,"""Cebo de Habas""",1
+864140,translation,"[""item"",""11726"",""name"",""fr"",null,null]",text,73,"""Appât Dodu""",1
+864141,translation,"[""item"",""11726"",""name"",""it"",null,null]",text,73,"""Polpetta fagioli""",1
+864142,translation,"[""item"",""11726"",""name"",""ja"",null,null]",text,73,"""マメよせだま""",1
+864143,translation,"[""item"",""11726"",""name"",""ko"",null,null]",text,73,"""콩유인환""",1
+864144,translation,"[""item"",""11726"",""name"",""zh-Hans"",null,null]",text,73,"""豆诱团""",1
+864145,translation,"[""item"",""11726"",""name"",""zh-Hant"",null,null]",text,73,"""豆誘糰""",1
+864146,translation,"[""item"",""11727"",""name"",""de"",null,null]",text,73,"""Pilzköder""",1
+864147,translation,"[""item"",""11727"",""name"",""en"",null,null]",text,73,"""Mushroom Cake""",1
+864148,translation,"[""item"",""11727"",""name"",""es"",null,null]",text,73,"""Cebo de Setas""",1
+864149,translation,"[""item"",""11727"",""name"",""es-419"",null,null]",text,73,"""Cebo de Hongos""",1
+864150,translation,"[""item"",""11727"",""name"",""fr"",null,null]",text,73,"""Appât Toumou""",1
+864151,translation,"[""item"",""11727"",""name"",""it"",null,null]",text,73,"""Polpetta funghi""",1
+864152,translation,"[""item"",""11727"",""name"",""ja"",null,null]",text,73,"""キノコよせだま""",1
+864153,translation,"[""item"",""11727"",""name"",""ko"",null,null]",text,73,"""버섯유인환""",1
+864154,translation,"[""item"",""11727"",""name"",""zh-Hans"",null,null]",text,73,"""菇诱团""",1
+864155,translation,"[""item"",""11727"",""name"",""zh-Hant"",null,null]",text,73,"""菇誘糰""",1
+864156,translation,"[""item"",""11728"",""name"",""de"",null,null]",text,73,"""Mineralköder""",1
+864157,translation,"[""item"",""11728"",""name"",""en"",null,null]",text,73,"""Salt Cake""",1
+864158,translation,"[""item"",""11728"",""name"",""es"",null,null]",text,73,"""Cebo Mineral""",1
+864159,translation,"[""item"",""11728"",""name"",""es-419"",null,null]",text,73,"""Cebo Mineral""",1
+864160,translation,"[""item"",""11728"",""name"",""fr"",null,null]",text,73,"""Appât Rochedur""",1
+864161,translation,"[""item"",""11728"",""name"",""it"",null,null]",text,73,"""Polpetta minerale""",1
+864162,translation,"[""item"",""11728"",""name"",""ja"",null,null]",text,73,"""ミネラルよせだま""",1
+864163,translation,"[""item"",""11728"",""name"",""ko"",null,null]",text,73,"""미네랄유인환""",1
+864164,translation,"[""item"",""11728"",""name"",""zh-Hans"",null,null]",text,73,"""矿诱团""",1
+864165,translation,"[""item"",""11728"",""name"",""zh-Hant"",null,null]",text,73,"""礦誘糰""",1
+864166,translation,"[""item"",""11732"",""name"",""de"",null,null]",text,73,"""Schutztalisman 1""",1
+864167,translation,"[""item"",""11732"",""name"",""en"",null,null]",text,73,"""Survival Charm R""",1
+864168,translation,"[""item"",""11732"",""name"",""es"",null,null]",text,73,"""Amuleto Protector 1""",1
+864169,translation,"[""item"",""11732"",""name"",""es-419"",null,null]",text,73,"""Amuleto Protector 1""",1
+864170,translation,"[""item"",""11732"",""name"",""fr"",null,null]",text,73,"""Enduramulette 1""",1
+864171,translation,"[""item"",""11732"",""name"",""it"",null,null]",text,73,"""Amuleto tutela 1""",1
+864172,translation,"[""item"",""11732"",""name"",""ja"",null,null]",text,73,"""あんぜんおまもり１""",1
+864173,translation,"[""item"",""11732"",""name"",""ko"",null,null]",text,73,"""안전부적1""",1
+864174,translation,"[""item"",""11732"",""name"",""zh-Hans"",null,null]",text,73,"""安全护符１""",1
+864175,translation,"[""item"",""11732"",""name"",""zh-Hant"",null,null]",text,73,"""安全護符１""",1
+864176,translation,"[""item"",""11733"",""name"",""de"",null,null]",text,73,"""Schutztalisman 2""",1
+864177,translation,"[""item"",""11733"",""name"",""en"",null,null]",text,73,"""Survival Charm B""",1
+864178,translation,"[""item"",""11733"",""name"",""es"",null,null]",text,73,"""Amuleto Protector 2""",1
+864179,translation,"[""item"",""11733"",""name"",""es-419"",null,null]",text,73,"""Amuleto Protector 2""",1
+864180,translation,"[""item"",""11733"",""name"",""fr"",null,null]",text,73,"""Enduramulette 2""",1
+864181,translation,"[""item"",""11733"",""name"",""it"",null,null]",text,73,"""Amuleto tutela 2""",1
+864182,translation,"[""item"",""11733"",""name"",""ja"",null,null]",text,73,"""あんぜんおまもり２""",1
+864183,translation,"[""item"",""11733"",""name"",""ko"",null,null]",text,73,"""안전부적2""",1
+864184,translation,"[""item"",""11733"",""name"",""zh-Hans"",null,null]",text,73,"""安全护符２""",1
+864185,translation,"[""item"",""11733"",""name"",""zh-Hant"",null,null]",text,73,"""安全護符２""",1
+864186,translation,"[""item"",""11734"",""name"",""de"",null,null]",text,73,"""Schutztalisman 3""",1
+864187,translation,"[""item"",""11734"",""name"",""en"",null,null]",text,73,"""Survival Charm P""",1
+864188,translation,"[""item"",""11734"",""name"",""es"",null,null]",text,73,"""Amuleto Protector 3""",1
+864189,translation,"[""item"",""11734"",""name"",""es-419"",null,null]",text,73,"""Amuleto Protector 3""",1
+864190,translation,"[""item"",""11734"",""name"",""fr"",null,null]",text,73,"""Enduramulette 3""",1
+864191,translation,"[""item"",""11734"",""name"",""it"",null,null]",text,73,"""Amuleto tutela 3""",1
+864192,translation,"[""item"",""11734"",""name"",""ja"",null,null]",text,73,"""あんぜんおまもり３""",1
+864193,translation,"[""item"",""11734"",""name"",""ko"",null,null]",text,73,"""안전부적3""",1
+864194,translation,"[""item"",""11734"",""name"",""zh-Hans"",null,null]",text,73,"""安全护符３""",1
+864195,translation,"[""item"",""11734"",""name"",""zh-Hant"",null,null]",text,73,"""安全護符３""",1
+864196,translation,"[""item"",""11735"",""name"",""de"",null,null]",text,73,"""Schutztalisman 4""",1
+864197,translation,"[""item"",""11735"",""name"",""en"",null,null]",text,73,"""Survival Charm T""",1
+864198,translation,"[""item"",""11735"",""name"",""es"",null,null]",text,73,"""Amuleto Protector 4""",1
+864199,translation,"[""item"",""11735"",""name"",""es-419"",null,null]",text,73,"""Amuleto Protector 4""",1
+864200,translation,"[""item"",""11735"",""name"",""fr"",null,null]",text,73,"""Enduramulette 4""",1
+864201,translation,"[""item"",""11735"",""name"",""it"",null,null]",text,73,"""Amuleto tutela 4""",1
+864202,translation,"[""item"",""11735"",""name"",""ja"",null,null]",text,73,"""あんぜんおまもり４""",1
+864203,translation,"[""item"",""11735"",""name"",""ko"",null,null]",text,73,"""안전부적4""",1
+864204,translation,"[""item"",""11735"",""name"",""zh-Hans"",null,null]",text,73,"""安全护符４""",1
+864205,translation,"[""item"",""11735"",""name"",""zh-Hant"",null,null]",text,73,"""安全護符４""",1
+864206,translation,"[""item"",""11736"",""name"",""de"",null,null]",text,73,"""Schutztalisman 5""",1
+864207,translation,"[""item"",""11736"",""name"",""en"",null,null]",text,73,"""Survival Charm Y""",1
+864208,translation,"[""item"",""11736"",""name"",""es"",null,null]",text,73,"""Amuleto Protector 5""",1
+864209,translation,"[""item"",""11736"",""name"",""es-419"",null,null]",text,73,"""Amuleto Protector 5""",1
+864210,translation,"[""item"",""11736"",""name"",""fr"",null,null]",text,73,"""Enduramulette 5""",1
+864211,translation,"[""item"",""11736"",""name"",""it"",null,null]",text,73,"""Amuleto tutela 5""",1
+864212,translation,"[""item"",""11736"",""name"",""ja"",null,null]",text,73,"""あんぜんおまもり５""",1
+864213,translation,"[""item"",""11736"",""name"",""ko"",null,null]",text,73,"""안전부적5""",1
+864214,translation,"[""item"",""11736"",""name"",""zh-Hans"",null,null]",text,73,"""安全护符５""",1
+864215,translation,"[""item"",""11736"",""name"",""zh-Hant"",null,null]",text,73,"""安全護符５""",1
+864216,translation,"[""item"",""11737"",""name"",""de"",null,null]",text,73,"""Kaputtes Journal""",1
+864217,translation,"[""item"",""11737"",""name"",""en"",null,null]",text,73,"""Torn Journal""",1
+864218,translation,"[""item"",""11737"",""name"",""es"",null,null]",text,73,"""Diario Rasgado""",1
+864219,translation,"[""item"",""11737"",""name"",""es-419"",null,null]",text,73,"""Diario Rasgado""",1
+864220,translation,"[""item"",""11737"",""name"",""fr"",null,null]",text,73,"""Journal Déchiré""",1
+864221,translation,"[""item"",""11737"",""name"",""it"",null,null]",text,73,"""Diario rovinato""",1
+864222,translation,"[""item"",""11737"",""name"",""ja"",null,null]",text,73,"""やぶれたにっき""",1
+864223,translation,"[""item"",""11737"",""name"",""ko"",null,null]",text,73,"""찢어진일기""",1
+864224,translation,"[""item"",""11737"",""name"",""zh-Hans"",null,null]",text,73,"""破损日记""",1
+864225,translation,"[""item"",""11737"",""name"",""zh-Hant"",null,null]",text,73,"""破損日記""",1
+864226,translation,"[""item"",""11738"",""name"",""de"",null,null]",text,73,"""Statustalisman 1""",1
+864227,translation,"[""item"",""11738"",""name"",""en"",null,null]",text,73,"""Warding Charm R""",1
+864228,translation,"[""item"",""11738"",""name"",""es"",null,null]",text,73,"""Amuleto Salud 1""",1
+864229,translation,"[""item"",""11738"",""name"",""es-419"",null,null]",text,73,"""Amuleto Salud 1""",1
+864230,translation,"[""item"",""11738"",""name"",""fr"",null,null]",text,73,"""Zenamulette 1""",1
+864231,translation,"[""item"",""11738"",""name"",""it"",null,null]",text,73,"""Amuleto salute 1""",1
+864232,translation,"[""item"",""11738"",""name"",""ja"",null,null]",text,73,"""けんこうおまもり１""",1
+864233,translation,"[""item"",""11738"",""name"",""ko"",null,null]",text,73,"""건강부적1""",1
+864234,translation,"[""item"",""11738"",""name"",""zh-Hans"",null,null]",text,73,"""健康护符１""",1
+864235,translation,"[""item"",""11738"",""name"",""zh-Hant"",null,null]",text,73,"""健康護符１""",1
+864236,translation,"[""item"",""11739"",""name"",""de"",null,null]",text,73,"""Statustalisman 2""",1
+864237,translation,"[""item"",""11739"",""name"",""en"",null,null]",text,73,"""Warding Charm B""",1
+864238,translation,"[""item"",""11739"",""name"",""es"",null,null]",text,73,"""Amuleto Salud 2""",1
+864239,translation,"[""item"",""11739"",""name"",""es-419"",null,null]",text,73,"""Amuleto Salud 2""",1
+864240,translation,"[""item"",""11739"",""name"",""fr"",null,null]",text,73,"""Zenamulette 2""",1
+864241,translation,"[""item"",""11739"",""name"",""it"",null,null]",text,73,"""Amuleto salute 2""",1
+864242,translation,"[""item"",""11739"",""name"",""ja"",null,null]",text,73,"""けんこうおまもり２""",1
+864243,translation,"[""item"",""11739"",""name"",""ko"",null,null]",text,73,"""건강부적2""",1
+864244,translation,"[""item"",""11739"",""name"",""zh-Hans"",null,null]",text,73,"""健康护符２""",1
+864245,translation,"[""item"",""11739"",""name"",""zh-Hant"",null,null]",text,73,"""健康護符２""",1
+864246,translation,"[""item"",""11740"",""name"",""de"",null,null]",text,73,"""Statustalisman 3""",1
+864247,translation,"[""item"",""11740"",""name"",""en"",null,null]",text,73,"""Warding Charm P""",1
+864248,translation,"[""item"",""11740"",""name"",""es"",null,null]",text,73,"""Amuleto Salud 3""",1
+864249,translation,"[""item"",""11740"",""name"",""es-419"",null,null]",text,73,"""Amuleto Salud 3""",1
+864250,translation,"[""item"",""11740"",""name"",""fr"",null,null]",text,73,"""Zenamulette 3""",1
+864251,translation,"[""item"",""11740"",""name"",""it"",null,null]",text,73,"""Amuleto salute 3""",1
+864252,translation,"[""item"",""11740"",""name"",""ja"",null,null]",text,73,"""けんこうおまもり３""",1
+864253,translation,"[""item"",""11740"",""name"",""ko"",null,null]",text,73,"""건강부적3""",1
+864254,translation,"[""item"",""11740"",""name"",""zh-Hans"",null,null]",text,73,"""健康护符３""",1
+864255,translation,"[""item"",""11740"",""name"",""zh-Hant"",null,null]",text,73,"""健康護符３""",1
+864256,translation,"[""item"",""11741"",""name"",""de"",null,null]",text,73,"""Statustalisman 4""",1
+864257,translation,"[""item"",""11741"",""name"",""en"",null,null]",text,73,"""Warding Charm T""",1
+864258,translation,"[""item"",""11741"",""name"",""es"",null,null]",text,73,"""Amuleto Salud 4""",1
+864259,translation,"[""item"",""11741"",""name"",""es-419"",null,null]",text,73,"""Amuleto Salud 4""",1
+864260,translation,"[""item"",""11741"",""name"",""fr"",null,null]",text,73,"""Zenamulette 4""",1
+864261,translation,"[""item"",""11741"",""name"",""it"",null,null]",text,73,"""Amuleto salute 4""",1
+864262,translation,"[""item"",""11741"",""name"",""ja"",null,null]",text,73,"""けんこうおまもり４""",1
+864263,translation,"[""item"",""11741"",""name"",""ko"",null,null]",text,73,"""건강부적4""",1
+864264,translation,"[""item"",""11741"",""name"",""zh-Hans"",null,null]",text,73,"""健康护符４""",1
+864265,translation,"[""item"",""11741"",""name"",""zh-Hant"",null,null]",text,73,"""健康護符４""",1
+864266,translation,"[""item"",""11742"",""name"",""de"",null,null]",text,73,"""Statustalisman 5""",1
+864267,translation,"[""item"",""11742"",""name"",""en"",null,null]",text,73,"""Warding Charm Y""",1
+864268,translation,"[""item"",""11742"",""name"",""es"",null,null]",text,73,"""Amuleto Salud 5""",1
+864269,translation,"[""item"",""11742"",""name"",""es-419"",null,null]",text,73,"""Amuleto Salud 5""",1
+864270,translation,"[""item"",""11742"",""name"",""fr"",null,null]",text,73,"""Zenamulette 5""",1
+864271,translation,"[""item"",""11742"",""name"",""it"",null,null]",text,73,"""Amuleto salute 5""",1
+864272,translation,"[""item"",""11742"",""name"",""ja"",null,null]",text,73,"""けんこうおまもり５""",1
+864273,translation,"[""item"",""11742"",""name"",""ko"",null,null]",text,73,"""건강부적5""",1
+864274,translation,"[""item"",""11742"",""name"",""zh-Hans"",null,null]",text,73,"""健康护符５""",1
+864275,translation,"[""item"",""11742"",""name"",""zh-Hant"",null,null]",text,73,"""健康護符５""",1
+864276,translation,"[""item"",""11743"",""name"",""de"",null,null]",text,73,"""Plattenfragment""",1
+864277,translation,"[""item"",""11743"",""name"",""en"",null,null]",text,73,"""Wall Fragment""",1
+864278,translation,"[""item"",""11743"",""name"",""es"",null,null]",text,73,"""Trozo de Losa""",1
+864279,translation,"[""item"",""11743"",""name"",""es-419"",null,null]",text,73,"""Fragmento Losa""",1
+864280,translation,"[""item"",""11743"",""name"",""fr"",null,null]",text,73,"""Fragment de Mur""",1
+864281,translation,"[""item"",""11743"",""name"",""it"",null,null]",text,73,"""Pezzo di lastra""",1
+864282,translation,"[""item"",""11743"",""name"",""ja"",null,null]",text,73,"""せきばんのかけら""",1
+864283,translation,"[""item"",""11743"",""name"",""ko"",null,null]",text,73,"""석판조각""",1
+864284,translation,"[""item"",""11743"",""name"",""zh-Hans"",null,null]",text,73,"""石板碎块""",1
+864285,translation,"[""item"",""11743"",""name"",""zh-Hant"",null,null]",text,73,"""石板碎塊""",1
+864286,translation,"[""item"",""11744"",""name"",""de"",null,null]",text,73,"""Salmagnis-Kloß""",1
+864287,translation,"[""item"",""11744"",""name"",""en"",null,null]",text,73,"""Basculegion Food""",1
+864288,translation,"[""item"",""11744"",""name"",""es"",null,null]",text,73,"""Cebo Basculegion""",1
+864289,translation,"[""item"",""11744"",""name"",""es-419"",null,null]",text,73,"""Cebo Basculegion""",1
+864290,translation,"[""item"",""11744"",""name"",""fr"",null,null]",text,73,"""Appâragruel""",1
+864291,translation,"[""item"",""11744"",""name"",""it"",null,null]",text,73,"""Esca Basculegion""",1
+864292,translation,"[""item"",""11744"",""name"",""ja"",null,null]",text,73,"""イダイトウだんご""",1
+864293,translation,"[""item"",""11744"",""name"",""ko"",null,null]",text,73,"""대쓰여너경단""",1
+864294,translation,"[""item"",""11744"",""name"",""zh-Hans"",null,null]",text,73,"""幽尾玄鱼丸""",1
+864295,translation,"[""item"",""11744"",""name"",""zh-Hant"",null,null]",text,73,"""幽尾玄魚丸""",1
+864296,translation,"[""item"",""11745"",""name"",""de"",null,null]",text,73,"""Altes Journal""",1
+864297,translation,"[""item"",""11745"",""name"",""en"",null,null]",text,73,"""Old Journal""",1
+864298,translation,"[""item"",""11745"",""name"",""es"",null,null]",text,73,"""Diario Antiguo""",1
+864299,translation,"[""item"",""11745"",""name"",""es-419"",null,null]",text,73,"""Diario Antiguo""",1
+864300,translation,"[""item"",""11745"",""name"",""fr"",null,null]",text,73,"""Vieux Journal""",1
+864301,translation,"[""item"",""11745"",""name"",""it"",null,null]",text,73,"""Vecchio diario""",1
+864302,translation,"[""item"",""11745"",""name"",""ja"",null,null]",text,73,"""ふるいにっき""",1
+864303,translation,"[""item"",""11745"",""name"",""ko"",null,null]",text,73,"""낡은일기""",1
+864304,translation,"[""item"",""11745"",""name"",""zh-Hans"",null,null]",text,73,"""古老日记""",1
+864305,translation,"[""item"",""11745"",""name"",""zh-Hant"",null,null]",text,73,"""古老日記""",1
+864306,translation,"[""item"",""11754"",""name"",""de"",null,null]",text,73,"""Pfohbeere""",1
+864307,translation,"[""item"",""11754"",""name"",""en"",null,null]",text,73,"""Hopo Berry""",1
+864308,translation,"[""item"",""11754"",""name"",""es"",null,null]",text,73,"""Baya Lupu""",1
+864309,translation,"[""item"",""11754"",""name"",""es-419"",null,null]",text,73,"""Baya Lupu""",1
+864310,translation,"[""item"",""11754"",""name"",""fr"",null,null]",text,73,"""Baie Bouhlon""",1
+864311,translation,"[""item"",""11754"",""name"",""it"",null,null]",text,73,"""Baccaluppo""",1
+864312,translation,"[""item"",""11754"",""name"",""ja"",null,null]",text,73,"""ポフのみ""",1
+864313,translation,"[""item"",""11754"",""name"",""ko"",null,null]",text,73,"""포흐열매""",1
+864314,translation,"[""item"",""11754"",""name"",""zh-Hans"",null,null]",text,73,"""花啤果""",1
+864315,translation,"[""item"",""11754"",""name"",""zh-Hant"",null,null]",text,73,"""花啤果""",1
+864316,translation,"[""item"",""11755"",""name"",""de"",null,null]",text,73,"""Hyperarznei""",1
+864317,translation,"[""item"",""11755"",""name"",""en"",null,null]",text,73,"""Superb Remedy""",1
+864318,translation,"[""item"",""11755"",""name"",""es"",null,null]",text,73,"""Hiperremedio""",1
+864319,translation,"[""item"",""11755"",""name"",""es-419"",null,null]",text,73,"""Hiperremedio""",1
+864320,translation,"[""item"",""11755"",""name"",""fr"",null,null]",text,73,"""Hyper Remède""",1
+864321,translation,"[""item"",""11755"",""name"",""it"",null,null]",text,73,"""Preparato ottimo""",1
+864322,translation,"[""item"",""11755"",""name"",""ja"",null,null]",text,73,"""すごいカンポーやく""",1
+864323,translation,"[""item"",""11755"",""name"",""ko"",null,null]",text,73,"""고급한방약""",1
+864324,translation,"[""item"",""11755"",""name"",""zh-Hans"",null,null]",text,73,"""厉害中药""",1
+864325,translation,"[""item"",""11755"",""name"",""zh-Hant"",null,null]",text,73,"""厲害中藥""",1
+864326,translation,"[""item"",""11756"",""name"",""de"",null,null]",text,73,"""Offensivvitamine""",1
+864327,translation,"[""item"",""11756"",""name"",""en"",null,null]",text,73,"""Aux Power""",1
+864328,translation,"[""item"",""11756"",""name"",""es"",null,null]",text,73,"""Gragea Ofensiva""",1
+864329,translation,"[""item"",""11756"",""name"",""es-419"",null,null]",text,73,"""Vitamina Ofensiva""",1
+864330,translation,"[""item"",""11756"",""name"",""fr"",null,null]",text,73,"""Offensive Extra""",1
+864331,translation,"[""item"",""11756"",""name"",""it"",null,null]",text,73,"""Offensiva extra""",1
+864332,translation,"[""item"",""11756"",""name"",""ja"",null,null]",text,73,"""せめのがんやく""",1
+864333,translation,"[""item"",""11756"",""name"",""ko"",null,null]",text,73,"""공격의환약""",1
+864334,translation,"[""item"",""11756"",""name"",""zh-Hans"",null,null]",text,73,"""进攻药丸""",1
+864335,translation,"[""item"",""11756"",""name"",""zh-Hant"",null,null]",text,73,"""進攻藥丸""",1
+864336,translation,"[""item"",""11757"",""name"",""de"",null,null]",text,73,"""Defensivvitamine""",1
+864337,translation,"[""item"",""11757"",""name"",""en"",null,null]",text,73,"""Aux Guard""",1
+864338,translation,"[""item"",""11757"",""name"",""es"",null,null]",text,73,"""Gragea Defensiva""",1
+864339,translation,"[""item"",""11757"",""name"",""es-419"",null,null]",text,73,"""Vitamina Defensiva""",1
+864340,translation,"[""item"",""11757"",""name"",""fr"",null,null]",text,73,"""Défense Extra""",1
+864341,translation,"[""item"",""11757"",""name"",""it"",null,null]",text,73,"""Difensiva extra""",1
+864342,translation,"[""item"",""11757"",""name"",""ja"",null,null]",text,73,"""まもりのがんやく""",1
+864343,translation,"[""item"",""11757"",""name"",""ko"",null,null]",text,73,"""방어의환약""",1
+864344,translation,"[""item"",""11757"",""name"",""zh-Hans"",null,null]",text,73,"""防守药丸""",1
+864345,translation,"[""item"",""11757"",""name"",""zh-Hant"",null,null]",text,73,"""防守藥丸""",1
+864346,translation,"[""item"",""11758"",""name"",""de"",null,null]",text,73,"""Ausweichvitamine""",1
+864347,translation,"[""item"",""11758"",""name"",""en"",null,null]",text,73,"""Aux Evasion""",1
+864348,translation,"[""item"",""11758"",""name"",""es"",null,null]",text,73,"""Gragea Evasiva""",1
+864349,translation,"[""item"",""11758"",""name"",""es-419"",null,null]",text,73,"""Vitamina Evasiva""",1
+864350,translation,"[""item"",""11758"",""name"",""fr"",null,null]",text,73,"""Esquive Extra""",1
+864351,translation,"[""item"",""11758"",""name"",""it"",null,null]",text,73,"""Elusione X""",1
+864352,translation,"[""item"",""11758"",""name"",""ja"",null,null]",text,73,"""ヨクアタラーヌ""",1
+864353,translation,"[""item"",""11758"",""name"",""ko"",null,null]",text,73,"""잘-안맞기""",1
+864354,translation,"[""item"",""11758"",""name"",""zh-Hans"",null,null]",text,73,"""闪避强化""",1
+864355,translation,"[""item"",""11758"",""name"",""zh-Hant"",null,null]",text,73,"""閃避強化""",1
+864356,translation,"[""item"",""11759"",""name"",""de"",null,null]",text,73,"""Leistungssand""",1
+864357,translation,"[""item"",""11759"",""name"",""en"",null,null]",text,73,"""Grit Dust""",1
+864358,translation,"[""item"",""11759"",""name"",""es"",null,null]",text,73,"""Polvo Esfuerzo""",1
+864359,translation,"[""item"",""11759"",""name"",""es-419"",null,null]",text,73,"""Polvo Esfuerzo""",1
+864360,translation,"[""item"",""11759"",""name"",""fr"",null,null]",text,73,"""Sable Effort""",1
+864361,translation,"[""item"",""11759"",""name"",""it"",null,null]",text,73,"""Sabbia impegno""",1
+864362,translation,"[""item"",""11759"",""name"",""ja"",null,null]",text,73,"""ガンバリのすな""",1
+864363,translation,"[""item"",""11759"",""name"",""ko"",null,null]",text,73,"""노력의모래""",1
+864364,translation,"[""item"",""11759"",""name"",""zh-Hans"",null,null]",text,73,"""奋斗沙""",1
+864365,translation,"[""item"",""11759"",""name"",""zh-Hant"",null,null]",text,73,"""奮鬥沙""",1
+864366,translation,"[""item"",""11760"",""name"",""de"",null,null]",text,73,"""Leistungskies""",1
+864367,translation,"[""item"",""11760"",""name"",""en"",null,null]",text,73,"""Grit Gravel""",1
+864368,translation,"[""item"",""11760"",""name"",""es"",null,null]",text,73,"""Grava Esfuerzo""",1
+864369,translation,"[""item"",""11760"",""name"",""es-419"",null,null]",text,73,"""Grava Esfuerzo""",1
+864370,translation,"[""item"",""11760"",""name"",""fr"",null,null]",text,73,"""Cailloux Effort""",1
+864371,translation,"[""item"",""11760"",""name"",""it"",null,null]",text,73,"""Ghiaia impegno""",1
+864372,translation,"[""item"",""11760"",""name"",""ja"",null,null]",text,73,"""ガンバリのじゃり""",1
+864373,translation,"[""item"",""11760"",""name"",""ko"",null,null]",text,73,"""노력의자갈""",1
+864374,translation,"[""item"",""11760"",""name"",""zh-Hans"",null,null]",text,73,"""奋斗砾""",1
+864375,translation,"[""item"",""11760"",""name"",""zh-Hant"",null,null]",text,73,"""奮鬥礫""",1
+864376,translation,"[""item"",""11761"",""name"",""de"",null,null]",text,73,"""Leistungsstein""",1
+864377,translation,"[""item"",""11761"",""name"",""en"",null,null]",text,73,"""Grit Pebble""",1
+864378,translation,"[""item"",""11761"",""name"",""es"",null,null]",text,73,"""Piedra Esfuerzo""",1
+864379,translation,"[""item"",""11761"",""name"",""es-419"",null,null]",text,73,"""Piedra Esfuerzo""",1
+864380,translation,"[""item"",""11761"",""name"",""fr"",null,null]",text,73,"""Pierre Effort""",1
+864381,translation,"[""item"",""11761"",""name"",""it"",null,null]",text,73,"""Pietra impegno""",1
+864382,translation,"[""item"",""11761"",""name"",""ja"",null,null]",text,73,"""ガンバリのいし""",1
+864383,translation,"[""item"",""11761"",""name"",""ko"",null,null]",text,73,"""노력의돌""",1
+864384,translation,"[""item"",""11761"",""name"",""zh-Hans"",null,null]",text,73,"""奋斗石""",1
+864385,translation,"[""item"",""11761"",""name"",""zh-Hant"",null,null]",text,73,"""奮鬥石""",1
+864386,translation,"[""item"",""11762"",""name"",""de"",null,null]",text,73,"""Leistungsfels""",1
+864387,translation,"[""item"",""11762"",""name"",""en"",null,null]",text,73,"""Grit Rock""",1
+864388,translation,"[""item"",""11762"",""name"",""es"",null,null]",text,73,"""Roca Esfuerzo""",1
+864389,translation,"[""item"",""11762"",""name"",""es-419"",null,null]",text,73,"""Roca Esfuerzo""",1
+864390,translation,"[""item"",""11762"",""name"",""fr"",null,null]",text,73,"""Rocher Effort""",1
+864391,translation,"[""item"",""11762"",""name"",""it"",null,null]",text,73,"""Roccia impegno""",1
+864392,translation,"[""item"",""11762"",""name"",""ja"",null,null]",text,73,"""ガンバリのいわ""",1
+864393,translation,"[""item"",""11762"",""name"",""ko"",null,null]",text,73,"""노력의바위""",1
+864394,translation,"[""item"",""11762"",""name"",""zh-Hans"",null,null]",text,73,"""奋斗岩""",1
+864395,translation,"[""item"",""11762"",""name"",""zh-Hant"",null,null]",text,73,"""奮鬥岩""",1
+864396,translation,"[""item"",""11764"",""name"",""de"",null,null]",text,73,"""Wahrungstalisman 1""",1
+864397,translation,"[""item"",""11764"",""name"",""en"",null,null]",text,73,"""Tempting Charm R""",1
+864398,translation,"[""item"",""11764"",""name"",""es"",null,null]",text,73,"""Amuleto Sustituto 1""",1
+864399,translation,"[""item"",""11764"",""name"",""es-419"",null,null]",text,73,"""Amuleto Sustituto 1""",1
+864400,translation,"[""item"",""11764"",""name"",""fr"",null,null]",text,73,"""Remplamulette 1""",1
+864401,translation,"[""item"",""11764"",""name"",""it"",null,null]",text,73,"""Amuleto Sostituto 1""",1
+864402,translation,"[""item"",""11764"",""name"",""ja"",null,null]",text,73,"""みがわりおまもり１""",1
+864403,translation,"[""item"",""11764"",""name"",""ko"",null,null]",text,73,"""대타부적1""",1
+864404,translation,"[""item"",""11764"",""name"",""zh-Hans"",null,null]",text,73,"""替身护符１""",1
+864405,translation,"[""item"",""11764"",""name"",""zh-Hant"",null,null]",text,73,"""替身護符１""",1
+864406,translation,"[""item"",""11765"",""name"",""de"",null,null]",text,73,"""Verlorene Items""",1
+864407,translation,"[""item"",""11765"",""name"",""en"",null,null]",text,73,"""Lost Satchel""",1
+864408,translation,"[""item"",""11765"",""name"",""es"",null,null]",text,73,"""Objeto perdido""",1
+864409,translation,"[""item"",""11765"",""name"",""es-419"",null,null]",text,73,"""Objeto Perdido""",1
+864410,translation,"[""item"",""11765"",""name"",""fr"",null,null]",text,73,"""Objet Perdu""",1
+864411,translation,"[""item"",""11765"",""name"",""it"",null,null]",text,73,"""Oggetto smarrito""",1
+864412,translation,"[""item"",""11765"",""name"",""ja"",null,null]",text,73,"""だれかのおとしもの""",1
+864413,translation,"[""item"",""11765"",""name"",""ko"",null,null]",text,73,"""누군가의분실물""",1
+864414,translation,"[""item"",""11765"",""name"",""zh-Hans"",null,null]",text,73,"""他人的遗失物""",1
+864415,translation,"[""item"",""11765"",""name"",""zh-Hant"",null,null]",text,73,"""某人的遺失物""",1
+864416,translation,"[""item"",""11776"",""name"",""de"",null,null]",text,73,"""Urerz""",1
+864417,translation,"[""item"",""11776"",""name"",""en"",null,null]",text,73,"""Origin Ore""",1
+864418,translation,"[""item"",""11776"",""name"",""es"",null,null]",text,73,"""Mena Origen""",1
+864419,translation,"[""item"",""11776"",""name"",""es-419"",null,null]",text,73,"""Mena Origen""",1
+864420,translation,"[""item"",""11776"",""name"",""fr"",null,null]",text,73,"""Minerai Origine""",1
+864421,translation,"[""item"",""11776"",""name"",""it"",null,null]",text,73,"""Rocciorigine""",1
+864422,translation,"[""item"",""11776"",""name"",""ja"",null,null]",text,73,"""オリジンこうせき""",1
+864423,translation,"[""item"",""11776"",""name"",""ko"",null,null]",text,73,"""오리진광석""",1
+864424,translation,"[""item"",""11776"",""name"",""zh-Hans"",null,null]",text,73,"""起源矿石""",1
+864425,translation,"[""item"",""11776"",""name"",""zh-Hant"",null,null]",text,73,"""起源礦石""",1
+864426,translation,"[""item"",""11782"",""name"",""de"",null,null]",text,73,"""Handwerkskiste""",1
+864427,translation,"[""item"",""11782"",""name"",""en"",null,null]",text,73,"""Crafting Kit""",1
+864428,translation,"[""item"",""11782"",""name"",""es"",null,null]",text,73,"""Kit de Artesanía""",1
+864429,translation,"[""item"",""11782"",""name"",""es-419"",null,null]",text,73,"""Kit de Artesanía""",1
+864430,translation,"[""item"",""11782"",""name"",""fr"",null,null]",text,73,"""Boîte à Outils""",1
+864431,translation,"[""item"",""11782"",""name"",""it"",null,null]",text,73,"""Kit faidaté""",1
+864432,translation,"[""item"",""11782"",""name"",""ja"",null,null]",text,73,"""クラフトキット""",1
+864433,translation,"[""item"",""11782"",""name"",""ko"",null,null]",text,73,"""공작키트""",1
+864434,translation,"[""item"",""11782"",""name"",""zh-Hans"",null,null]",text,73,"""工艺套组""",1
+864435,translation,"[""item"",""11782"",""name"",""zh-Hant"",null,null]",text,73,"""工藝套組""",1
+864436,translation,"[""item"",""11786"",""name"",""de"",null,null]",text,73,"""Pokédex""",1
+864437,translation,"[""item"",""11786"",""name"",""en"",null,null]",text,73,"""Pokédex""",1
+864438,translation,"[""item"",""11786"",""name"",""es"",null,null]",text,73,"""Pokédex""",1
+864439,translation,"[""item"",""11786"",""name"",""es-419"",null,null]",text,73,"""Pokédex""",1
+864440,translation,"[""item"",""11786"",""name"",""fr"",null,null]",text,73,"""Pokédex""",1
+864441,translation,"[""item"",""11786"",""name"",""it"",null,null]",text,73,"""Pokédex""",1
+864442,translation,"[""item"",""11786"",""name"",""ja"",null,null]",text,73,"""ポケモンずかん""",1
+864443,translation,"[""item"",""11786"",""name"",""ko"",null,null]",text,73,"""포켓몬 도감""",1
+864444,translation,"[""item"",""11786"",""name"",""zh-Hans"",null,null]",text,73,"""宝可梦图鉴""",1
+864445,translation,"[""item"",""11786"",""name"",""zh-Hant"",null,null]",text,73,"""寶可夢圖鑑""",1
+864446,translation,"[""item"",""11787"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 1""",1
+864447,translation,"[""item"",""11787"",""name"",""en"",null,null]",text,73,"""Old Verse 1""",1
+864448,translation,"[""item"",""11787"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 1""",1
+864449,translation,"[""item"",""11787"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 1""",1
+864450,translation,"[""item"",""11787"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (1)""",1
+864451,translation,"[""item"",""11787"",""name"",""it"",null,null]",text,73,"""Antica poesia 1""",1
+864452,translation,"[""item"",""11787"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１""",1
+864453,translation,"[""item"",""11787"",""name"",""ko"",null,null]",text,73,"""오래된 시1""",1
+864454,translation,"[""item"",""11787"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１""",1
+864455,translation,"[""item"",""11787"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１""",1
+864456,translation,"[""item"",""11788"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 2""",1
+864457,translation,"[""item"",""11788"",""name"",""en"",null,null]",text,73,"""Old Verse 2""",1
+864458,translation,"[""item"",""11788"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 2""",1
+864459,translation,"[""item"",""11788"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 2""",1
+864460,translation,"[""item"",""11788"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (2)""",1
+864461,translation,"[""item"",""11788"",""name"",""it"",null,null]",text,73,"""Antica poesia 2""",1
+864462,translation,"[""item"",""11788"",""name"",""ja"",null,null]",text,73,"""ふるいポエム２""",1
+864463,translation,"[""item"",""11788"",""name"",""ko"",null,null]",text,73,"""오래된 시2""",1
+864464,translation,"[""item"",""11788"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文２""",1
+864465,translation,"[""item"",""11788"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文２""",1
+864466,translation,"[""item"",""11789"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 3""",1
+864467,translation,"[""item"",""11789"",""name"",""en"",null,null]",text,73,"""Old Verse 3""",1
+864468,translation,"[""item"",""11789"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 3""",1
+864469,translation,"[""item"",""11789"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 3""",1
+864470,translation,"[""item"",""11789"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (3)""",1
+864471,translation,"[""item"",""11789"",""name"",""it"",null,null]",text,73,"""Antica poesia 3""",1
+864472,translation,"[""item"",""11789"",""name"",""ja"",null,null]",text,73,"""ふるいポエム３""",1
+864473,translation,"[""item"",""11789"",""name"",""ko"",null,null]",text,73,"""오래된 시3""",1
+864474,translation,"[""item"",""11789"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文３""",1
+864475,translation,"[""item"",""11789"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文３""",1
+864476,translation,"[""item"",""11790"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 4""",1
+864477,translation,"[""item"",""11790"",""name"",""en"",null,null]",text,73,"""Old Verse 4""",1
+864478,translation,"[""item"",""11790"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 4""",1
+864479,translation,"[""item"",""11790"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 4""",1
+864480,translation,"[""item"",""11790"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (4)""",1
+864481,translation,"[""item"",""11790"",""name"",""it"",null,null]",text,73,"""Antica poesia 4""",1
+864482,translation,"[""item"",""11790"",""name"",""ja"",null,null]",text,73,"""ふるいポエム４""",1
+864483,translation,"[""item"",""11790"",""name"",""ko"",null,null]",text,73,"""오래된 시4""",1
+864484,translation,"[""item"",""11790"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文４""",1
+864485,translation,"[""item"",""11790"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文４""",1
+864486,translation,"[""item"",""11792"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 5""",1
+864487,translation,"[""item"",""11792"",""name"",""en"",null,null]",text,73,"""Old Verse 5""",1
+864488,translation,"[""item"",""11792"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 5""",1
+864489,translation,"[""item"",""11792"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 5""",1
+864490,translation,"[""item"",""11792"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (5)""",1
+864491,translation,"[""item"",""11792"",""name"",""it"",null,null]",text,73,"""Antica poesia 5""",1
+864492,translation,"[""item"",""11792"",""name"",""ja"",null,null]",text,73,"""ふるいポエム５""",1
+864493,translation,"[""item"",""11792"",""name"",""ko"",null,null]",text,73,"""오래된 시5""",1
+864494,translation,"[""item"",""11792"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文５""",1
+864495,translation,"[""item"",""11792"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文５""",1
+864496,translation,"[""item"",""11793"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 6""",1
+864497,translation,"[""item"",""11793"",""name"",""en"",null,null]",text,73,"""Old Verse 6""",1
+864498,translation,"[""item"",""11793"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 6""",1
+864499,translation,"[""item"",""11793"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 6""",1
+864500,translation,"[""item"",""11793"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (6)""",1
+864501,translation,"[""item"",""11793"",""name"",""it"",null,null]",text,73,"""Antica poesia 6""",1
+864502,translation,"[""item"",""11793"",""name"",""ja"",null,null]",text,73,"""ふるいポエム６""",1
+864503,translation,"[""item"",""11793"",""name"",""ko"",null,null]",text,73,"""오래된 시6""",1
+864504,translation,"[""item"",""11793"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文６""",1
+864505,translation,"[""item"",""11793"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文６""",1
+864506,translation,"[""item"",""11794"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 7""",1
+864507,translation,"[""item"",""11794"",""name"",""en"",null,null]",text,73,"""Old Verse 7""",1
+864508,translation,"[""item"",""11794"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 7""",1
+864509,translation,"[""item"",""11794"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 7""",1
+864510,translation,"[""item"",""11794"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (7)""",1
+864511,translation,"[""item"",""11794"",""name"",""it"",null,null]",text,73,"""Antica poesia 7""",1
+864512,translation,"[""item"",""11794"",""name"",""ja"",null,null]",text,73,"""ふるいポエム７""",1
+864513,translation,"[""item"",""11794"",""name"",""ko"",null,null]",text,73,"""오래된 시7""",1
+864514,translation,"[""item"",""11794"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文７""",1
+864515,translation,"[""item"",""11794"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文７""",1
+864516,translation,"[""item"",""11795"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 8""",1
+864517,translation,"[""item"",""11795"",""name"",""en"",null,null]",text,73,"""Old Verse 8""",1
+864518,translation,"[""item"",""11795"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 8""",1
+864519,translation,"[""item"",""11795"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 8""",1
+864520,translation,"[""item"",""11795"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (8)""",1
+864521,translation,"[""item"",""11795"",""name"",""it"",null,null]",text,73,"""Antica poesia 8""",1
+864522,translation,"[""item"",""11795"",""name"",""ja"",null,null]",text,73,"""ふるいポエム８""",1
+864523,translation,"[""item"",""11795"",""name"",""ko"",null,null]",text,73,"""오래된 시8""",1
+864524,translation,"[""item"",""11795"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文８""",1
+864525,translation,"[""item"",""11795"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文８""",1
+864526,translation,"[""item"",""11796"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 9""",1
+864527,translation,"[""item"",""11796"",""name"",""en"",null,null]",text,73,"""Old Verse 9""",1
+864528,translation,"[""item"",""11796"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 9""",1
+864529,translation,"[""item"",""11796"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 9""",1
+864530,translation,"[""item"",""11796"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (9)""",1
+864531,translation,"[""item"",""11796"",""name"",""it"",null,null]",text,73,"""Antica poesia 9""",1
+864532,translation,"[""item"",""11796"",""name"",""ja"",null,null]",text,73,"""ふるいポエム９""",1
+864533,translation,"[""item"",""11796"",""name"",""ko"",null,null]",text,73,"""오래된 시9""",1
+864534,translation,"[""item"",""11796"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文９""",1
+864535,translation,"[""item"",""11796"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文９""",1
+864536,translation,"[""item"",""11797"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 10""",1
+864537,translation,"[""item"",""11797"",""name"",""en"",null,null]",text,73,"""Old Verse 10""",1
+864538,translation,"[""item"",""11797"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 10""",1
+864539,translation,"[""item"",""11797"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 10""",1
+864540,translation,"[""item"",""11797"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (10)""",1
+864541,translation,"[""item"",""11797"",""name"",""it"",null,null]",text,73,"""Antica poesia 10""",1
+864542,translation,"[""item"",""11797"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１０""",1
+864543,translation,"[""item"",""11797"",""name"",""ko"",null,null]",text,73,"""오래된 시10""",1
+864544,translation,"[""item"",""11797"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１０""",1
+864545,translation,"[""item"",""11797"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１０""",1
+864546,translation,"[""item"",""11798"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 11""",1
+864547,translation,"[""item"",""11798"",""name"",""en"",null,null]",text,73,"""Old Verse 11""",1
+864548,translation,"[""item"",""11798"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 11""",1
+864549,translation,"[""item"",""11798"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 11""",1
+864550,translation,"[""item"",""11798"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (11)""",1
+864551,translation,"[""item"",""11798"",""name"",""it"",null,null]",text,73,"""Antica poesia 11""",1
+864552,translation,"[""item"",""11798"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１１""",1
+864553,translation,"[""item"",""11798"",""name"",""ko"",null,null]",text,73,"""오래된 시11""",1
+864554,translation,"[""item"",""11798"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１１""",1
+864555,translation,"[""item"",""11798"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１１""",1
+864556,translation,"[""item"",""11799"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 12""",1
+864557,translation,"[""item"",""11799"",""name"",""en"",null,null]",text,73,"""Old Verse 12""",1
+864558,translation,"[""item"",""11799"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 12""",1
+864559,translation,"[""item"",""11799"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 12""",1
+864560,translation,"[""item"",""11799"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (12)""",1
+864561,translation,"[""item"",""11799"",""name"",""it"",null,null]",text,73,"""Antica poesia 12""",1
+864562,translation,"[""item"",""11799"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１２""",1
+864563,translation,"[""item"",""11799"",""name"",""ko"",null,null]",text,73,"""오래된 시12""",1
+864564,translation,"[""item"",""11799"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１２""",1
+864565,translation,"[""item"",""11799"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１２""",1
+864566,translation,"[""item"",""11800"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 13""",1
+864567,translation,"[""item"",""11800"",""name"",""en"",null,null]",text,73,"""Old Verse 13""",1
+864568,translation,"[""item"",""11800"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 13""",1
+864569,translation,"[""item"",""11800"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 13""",1
+864570,translation,"[""item"",""11800"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (13)""",1
+864571,translation,"[""item"",""11800"",""name"",""it"",null,null]",text,73,"""Antica poesia 13""",1
+864572,translation,"[""item"",""11800"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１３""",1
+864573,translation,"[""item"",""11800"",""name"",""ko"",null,null]",text,73,"""오래된 시13""",1
+864574,translation,"[""item"",""11800"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１３""",1
+864575,translation,"[""item"",""11800"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１３""",1
+864576,translation,"[""item"",""11801"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 14""",1
+864577,translation,"[""item"",""11801"",""name"",""en"",null,null]",text,73,"""Old Verse 14""",1
+864578,translation,"[""item"",""11801"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 14""",1
+864579,translation,"[""item"",""11801"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 14""",1
+864580,translation,"[""item"",""11801"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (14)""",1
+864581,translation,"[""item"",""11801"",""name"",""it"",null,null]",text,73,"""Antica poesia 14""",1
+864582,translation,"[""item"",""11801"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１４""",1
+864583,translation,"[""item"",""11801"",""name"",""ko"",null,null]",text,73,"""오래된 시14""",1
+864584,translation,"[""item"",""11801"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１４""",1
+864585,translation,"[""item"",""11801"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１４""",1
+864586,translation,"[""item"",""11802"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 15""",1
+864587,translation,"[""item"",""11802"",""name"",""en"",null,null]",text,73,"""Old Verse 15""",1
+864588,translation,"[""item"",""11802"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 15""",1
+864589,translation,"[""item"",""11802"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 15""",1
+864590,translation,"[""item"",""11802"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (15)""",1
+864591,translation,"[""item"",""11802"",""name"",""it"",null,null]",text,73,"""Antica poesia 15""",1
+864592,translation,"[""item"",""11802"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１５""",1
+864593,translation,"[""item"",""11802"",""name"",""ko"",null,null]",text,73,"""오래된 시15""",1
+864594,translation,"[""item"",""11802"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１５""",1
+864595,translation,"[""item"",""11802"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１５""",1
+864596,translation,"[""item"",""11803"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 16""",1
+864597,translation,"[""item"",""11803"",""name"",""en"",null,null]",text,73,"""Old Verse 16""",1
+864598,translation,"[""item"",""11803"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 16""",1
+864599,translation,"[""item"",""11803"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 16""",1
+864600,translation,"[""item"",""11803"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (16)""",1
+864601,translation,"[""item"",""11803"",""name"",""it"",null,null]",text,73,"""Antica poesia 16""",1
+864602,translation,"[""item"",""11803"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１６""",1
+864603,translation,"[""item"",""11803"",""name"",""ko"",null,null]",text,73,"""오래된 시16""",1
+864604,translation,"[""item"",""11803"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１６""",1
+864605,translation,"[""item"",""11803"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１６""",1
+864606,translation,"[""item"",""11804"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 17""",1
+864607,translation,"[""item"",""11804"",""name"",""en"",null,null]",text,73,"""Old Verse 17""",1
+864608,translation,"[""item"",""11804"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 17""",1
+864609,translation,"[""item"",""11804"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 17""",1
+864610,translation,"[""item"",""11804"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (17)""",1
+864611,translation,"[""item"",""11804"",""name"",""it"",null,null]",text,73,"""Antica poesia 17""",1
+864612,translation,"[""item"",""11804"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１７""",1
+864613,translation,"[""item"",""11804"",""name"",""ko"",null,null]",text,73,"""오래된 시17""",1
+864614,translation,"[""item"",""11804"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１７""",1
+864615,translation,"[""item"",""11804"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１７""",1
+864616,translation,"[""item"",""11805"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 18""",1
+864617,translation,"[""item"",""11805"",""name"",""en"",null,null]",text,73,"""Old Verse 18""",1
+864618,translation,"[""item"",""11805"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 18""",1
+864619,translation,"[""item"",""11805"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 18""",1
+864620,translation,"[""item"",""11805"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (18)""",1
+864621,translation,"[""item"",""11805"",""name"",""it"",null,null]",text,73,"""Antica poesia 18""",1
+864622,translation,"[""item"",""11805"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１８""",1
+864623,translation,"[""item"",""11805"",""name"",""ko"",null,null]",text,73,"""오래된 시18""",1
+864624,translation,"[""item"",""11805"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１８""",1
+864625,translation,"[""item"",""11805"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１８""",1
+864626,translation,"[""item"",""11806"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 19""",1
+864627,translation,"[""item"",""11806"",""name"",""en"",null,null]",text,73,"""Old Verse 19""",1
+864628,translation,"[""item"",""11806"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 19""",1
+864629,translation,"[""item"",""11806"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 19""",1
+864630,translation,"[""item"",""11806"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (19)""",1
+864631,translation,"[""item"",""11806"",""name"",""it"",null,null]",text,73,"""Antica poesia 19""",1
+864632,translation,"[""item"",""11806"",""name"",""ja"",null,null]",text,73,"""ふるいポエム１９""",1
+864633,translation,"[""item"",""11806"",""name"",""ko"",null,null]",text,73,"""오래된 시19""",1
+864634,translation,"[""item"",""11806"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文１９""",1
+864635,translation,"[""item"",""11806"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文１９""",1
+864636,translation,"[""item"",""11807"",""name"",""de"",null,null]",text,73,"""Altes Gedicht 20""",1
+864637,translation,"[""item"",""11807"",""name"",""en"",null,null]",text,73,"""Old Verse 20""",1
+864638,translation,"[""item"",""11807"",""name"",""es"",null,null]",text,73,"""Poema Antiguo 20""",1
+864639,translation,"[""item"",""11807"",""name"",""es-419"",null,null]",text,73,"""Poema Antiguo 20""",1
+864640,translation,"[""item"",""11807"",""name"",""fr"",null,null]",text,73,"""Vieux Poème (20)""",1
+864641,translation,"[""item"",""11807"",""name"",""it"",null,null]",text,73,"""Antica poesia 20""",1
+864642,translation,"[""item"",""11807"",""name"",""ja"",null,null]",text,73,"""ふるいポエム２０""",1
+864643,translation,"[""item"",""11807"",""name"",""ko"",null,null]",text,73,"""오래된 시20""",1
+864644,translation,"[""item"",""11807"",""name"",""zh-Hans"",null,null]",text,73,"""古老诗文２０""",1
+864645,translation,"[""item"",""11807"",""name"",""zh-Hant"",null,null]",text,73,"""古老詩文２０""",1
+864646,translation,"[""item"",""1662"",""name"",""de"",null,null]",text,73,"""Neutraltafel""",1
+864647,translation,"[""item"",""1662"",""name"",""de"",null,null]",text,76,"""Neutraltafel""",1
+864648,translation,"[""item"",""1662"",""name"",""en"",null,null]",text,73,"""Blank Plate""",1
+864649,translation,"[""item"",""1662"",""name"",""en"",null,null]",text,76,"""Blank Plate""",1
+864650,translation,"[""item"",""1662"",""name"",""es"",null,null]",text,73,"""Tabla Neutra""",1
+864651,translation,"[""item"",""1662"",""name"",""es"",null,null]",text,76,"""Tabla Neutra""",1
+864652,translation,"[""item"",""1662"",""name"",""es-419"",null,null]",text,73,"""Placa Neutral""",1
+864653,translation,"[""item"",""1662"",""name"",""fr"",null,null]",text,73,"""Plaque Renouveau""",1
+864654,translation,"[""item"",""1662"",""name"",""fr"",null,null]",text,76,"""Plaque Renouveau""",1
+864655,translation,"[""item"",""1662"",""name"",""it"",null,null]",text,73,"""Lastraripristino""",1
+864656,translation,"[""item"",""1662"",""name"",""it"",null,null]",text,76,"""Lastraripristino""",1
+864657,translation,"[""item"",""1662"",""name"",""ja"",null,null]",text,73,"""まっさらプレート""",1
+864658,translation,"[""item"",""1662"",""name"",""ja"",null,null]",text,76,"""まっさらプレート""",1
+864659,translation,"[""item"",""1662"",""name"",""ko"",null,null]",text,73,"""순백플레이트""",1
+864660,translation,"[""item"",""1662"",""name"",""ko"",null,null]",text,76,"""순백플레이트""",1
+864661,translation,"[""item"",""1662"",""name"",""zh-Hans"",null,null]",text,73,"""净空石板""",1
+864662,translation,"[""item"",""1662"",""name"",""zh-Hans"",null,null]",text,76,"""净空石板""",1
+864663,translation,"[""item"",""1662"",""name"",""zh-Hant"",null,null]",text,73,"""淨空石板""",1
+864664,translation,"[""item"",""1662"",""name"",""zh-Hant"",null,null]",text,76,"""淨空石板""",1
+864665,translation,"[""item"",""1664"",""name"",""de"",null,null]",text,73,"""Legendentafel""",1
+864666,translation,"[""item"",""1664"",""name"",""de"",null,null]",text,76,"""Legendentafel""",1
+864667,translation,"[""item"",""1664"",""name"",""en"",null,null]",text,73,"""Legend Plate""",1
+864668,translation,"[""item"",""1664"",""name"",""en"",null,null]",text,76,"""Legend Plate""",1
+864669,translation,"[""item"",""1664"",""name"",""es"",null,null]",text,73,"""Tabla Legendaria""",1
+864670,translation,"[""item"",""1664"",""name"",""es"",null,null]",text,76,"""Tabla Legendaria""",1
+864671,translation,"[""item"",""1664"",""name"",""es-419"",null,null]",text,73,"""Placa Legendaria""",1
+864672,translation,"[""item"",""1664"",""name"",""fr"",null,null]",text,73,"""Plaque Légende""",1
+864673,translation,"[""item"",""1664"",""name"",""fr"",null,null]",text,76,"""Plaque Légende""",1
+864674,translation,"[""item"",""1664"",""name"",""it"",null,null]",text,73,"""Lastraleggenda""",1
+864675,translation,"[""item"",""1664"",""name"",""it"",null,null]",text,76,"""Lastraleggenda""",1
+864676,translation,"[""item"",""1664"",""name"",""ja"",null,null]",text,73,"""レジェンドプレート""",1
+864677,translation,"[""item"",""1664"",""name"",""ja"",null,null]",text,76,"""レジェンドプレート""",1
+864678,translation,"[""item"",""1664"",""name"",""ko"",null,null]",text,73,"""레전드플레이트""",1
+864679,translation,"[""item"",""1664"",""name"",""ko"",null,null]",text,76,"""레전드플레이트""",1
+864680,translation,"[""item"",""1664"",""name"",""zh-Hans"",null,null]",text,73,"""传说石板""",1
+864681,translation,"[""item"",""1664"",""name"",""zh-Hans"",null,null]",text,76,"""传说石板""",1
+864682,translation,"[""item"",""1664"",""name"",""zh-Hant"",null,null]",text,73,"""傳說石板""",1
+864683,translation,"[""item"",""1664"",""name"",""zh-Hant"",null,null]",text,76,"""傳說石板""",1
+864684,translation,"[""item"",""2220"",""name"",""de"",null,null]",text,73,"""Pokéball""",1
+864685,translation,"[""item"",""2220"",""name"",""de"",null,null]",text,76,"""Pokéball""",1
+864686,translation,"[""item"",""2220"",""name"",""en"",null,null]",text,73,"""Poké Ball""",1
+864687,translation,"[""item"",""2220"",""name"",""en"",null,null]",text,76,"""Poké Ball""",1
+864688,translation,"[""item"",""2220"",""name"",""es"",null,null]",text,73,"""Poké Ball""",1
+864689,translation,"[""item"",""2220"",""name"",""es"",null,null]",text,76,"""Poké Ball""",1
+864690,translation,"[""item"",""2220"",""name"",""es-419"",null,null]",text,73,"""Pokébola""",1
+864691,translation,"[""item"",""2220"",""name"",""es-419"",null,null]",text,76,"""Pokébola""",1
+864692,translation,"[""item"",""2220"",""name"",""fr"",null,null]",text,73,"""Poké Ball""",1
+864693,translation,"[""item"",""2220"",""name"",""fr"",null,null]",text,76,"""Poké Ball""",1
+864694,translation,"[""item"",""2220"",""name"",""it"",null,null]",text,73,"""Poké Ball""",1
+864695,translation,"[""item"",""2220"",""name"",""it"",null,null]",text,76,"""Poké Ball""",1
+864696,translation,"[""item"",""2220"",""name"",""ja"",null,null]",text,73,"""モンスターボール""",1
+864697,translation,"[""item"",""2220"",""name"",""ko"",null,null]",text,73,"""몬스터볼""",1
+864698,translation,"[""item"",""2220"",""name"",""ko"",null,null]",text,76,"""몬스터볼""",1
+864699,translation,"[""item"",""2220"",""name"",""zh-Hans"",null,null]",text,73,"""精灵球""",1
+864700,translation,"[""item"",""2220"",""name"",""zh-Hans"",null,null]",text,76,"""精灵球""",1
+864701,translation,"[""item"",""2220"",""name"",""zh-Hant"",null,null]",text,73,"""精靈球""",1
+864702,translation,"[""item"",""2220"",""name"",""zh-Hant"",null,null]",text,76,"""精靈球""",1
+864703,translation,"[""item"",""2221"",""name"",""de"",null,null]",text,73,"""Superball""",1
+864704,translation,"[""item"",""2221"",""name"",""de"",null,null]",text,76,"""Superball""",1
+864705,translation,"[""item"",""2221"",""name"",""en"",null,null]",text,73,"""Great Ball""",1
+864706,translation,"[""item"",""2221"",""name"",""en"",null,null]",text,76,"""Great Ball""",1
+864707,translation,"[""item"",""2221"",""name"",""es"",null,null]",text,73,"""Super Ball""",1
+864708,translation,"[""item"",""2221"",""name"",""es"",null,null]",text,76,"""Super Ball""",1
+864709,translation,"[""item"",""2221"",""name"",""es-419"",null,null]",text,73,"""Superbola""",1
+864710,translation,"[""item"",""2221"",""name"",""es-419"",null,null]",text,76,"""Superbola""",1
+864711,translation,"[""item"",""2221"",""name"",""fr"",null,null]",text,73,"""Super Ball""",1
+864712,translation,"[""item"",""2221"",""name"",""fr"",null,null]",text,76,"""Super Ball""",1
+864713,translation,"[""item"",""2221"",""name"",""it"",null,null]",text,73,"""Mega Ball""",1
+864714,translation,"[""item"",""2221"",""name"",""it"",null,null]",text,76,"""Mega Ball""",1
+864715,translation,"[""item"",""2221"",""name"",""ja"",null,null]",text,73,"""スーパーボール""",1
+864716,translation,"[""item"",""2221"",""name"",""ko"",null,null]",text,73,"""슈퍼볼""",1
+864717,translation,"[""item"",""2221"",""name"",""ko"",null,null]",text,76,"""슈퍼볼""",1
+864718,translation,"[""item"",""2221"",""name"",""zh-Hans"",null,null]",text,73,"""超级球""",1
+864719,translation,"[""item"",""2221"",""name"",""zh-Hans"",null,null]",text,76,"""超级球""",1
+864720,translation,"[""item"",""2221"",""name"",""zh-Hant"",null,null]",text,73,"""超級球""",1
+864721,translation,"[""item"",""2221"",""name"",""zh-Hant"",null,null]",text,76,"""超級球""",1
+864722,translation,"[""item"",""2222"",""name"",""de"",null,null]",text,73,"""Hyperball""",1
+864723,translation,"[""item"",""2222"",""name"",""de"",null,null]",text,76,"""Hyperball""",1
+864724,translation,"[""item"",""2222"",""name"",""en"",null,null]",text,73,"""Ultra Ball""",1
+864725,translation,"[""item"",""2222"",""name"",""en"",null,null]",text,76,"""Ultra Ball""",1
+864726,translation,"[""item"",""2222"",""name"",""es"",null,null]",text,73,"""Ultra Ball""",1
+864727,translation,"[""item"",""2222"",""name"",""es"",null,null]",text,76,"""Ultra Ball""",1
+864728,translation,"[""item"",""2222"",""name"",""es-419"",null,null]",text,73,"""Ultrabola""",1
+864729,translation,"[""item"",""2222"",""name"",""es-419"",null,null]",text,76,"""Ultrabola""",1
+864730,translation,"[""item"",""2222"",""name"",""fr"",null,null]",text,73,"""Hyper Ball""",1
+864731,translation,"[""item"",""2222"",""name"",""fr"",null,null]",text,76,"""Hyper Ball""",1
+864732,translation,"[""item"",""2222"",""name"",""it"",null,null]",text,73,"""Ultra Ball""",1
+864733,translation,"[""item"",""2222"",""name"",""it"",null,null]",text,76,"""Ultra Ball""",1
+864734,translation,"[""item"",""2222"",""name"",""ja"",null,null]",text,73,"""ハイパーボール""",1
+864735,translation,"[""item"",""2222"",""name"",""ko"",null,null]",text,73,"""하이퍼볼""",1
+864736,translation,"[""item"",""2222"",""name"",""ko"",null,null]",text,76,"""하이퍼볼""",1
+864737,translation,"[""item"",""2222"",""name"",""zh-Hans"",null,null]",text,73,"""高级球""",1
+864738,translation,"[""item"",""2222"",""name"",""zh-Hans"",null,null]",text,76,"""高级球""",1
+864739,translation,"[""item"",""2222"",""name"",""zh-Hant"",null,null]",text,73,"""高級球""",1
+864740,translation,"[""item"",""2222"",""name"",""zh-Hant"",null,null]",text,76,"""高級球""",1
+864741,translation,"[""item"",""2223"",""name"",""de"",null,null]",text,73,"""Schwerball""",1
+864742,translation,"[""item"",""2223"",""name"",""de"",null,null]",text,76,"""Schwerball""",1
+864743,translation,"[""item"",""2223"",""name"",""en"",null,null]",text,73,"""Heavy Ball""",1
+864744,translation,"[""item"",""2223"",""name"",""en"",null,null]",text,76,"""Heavy Ball""",1
+864745,translation,"[""item"",""2223"",""name"",""es"",null,null]",text,73,"""Peso Ball""",1
+864746,translation,"[""item"",""2223"",""name"",""es"",null,null]",text,76,"""Peso Ball""",1
+864747,translation,"[""item"",""2223"",""name"",""es-419"",null,null]",text,73,"""Pesabola""",1
+864748,translation,"[""item"",""2223"",""name"",""es-419"",null,null]",text,76,"""Pesabola""",1
+864749,translation,"[""item"",""2223"",""name"",""fr"",null,null]",text,73,"""Masse Ball""",1
+864750,translation,"[""item"",""2223"",""name"",""fr"",null,null]",text,76,"""Masse Ball""",1
+864751,translation,"[""item"",""2223"",""name"",""it"",null,null]",text,73,"""Peso Ball""",1
+864752,translation,"[""item"",""2223"",""name"",""it"",null,null]",text,76,"""Peso Ball""",1
+864753,translation,"[""item"",""2223"",""name"",""ja"",null,null]",text,73,"""ヘビーボール""",1
+864754,translation,"[""item"",""2223"",""name"",""ko"",null,null]",text,73,"""헤비볼""",1
+864755,translation,"[""item"",""2223"",""name"",""ko"",null,null]",text,76,"""헤비볼""",1
+864756,translation,"[""item"",""2223"",""name"",""zh-Hans"",null,null]",text,73,"""沉重球""",1
+864757,translation,"[""item"",""2223"",""name"",""zh-Hans"",null,null]",text,76,"""沉重球""",1
+864758,translation,"[""item"",""2223"",""name"",""zh-Hant"",null,null]",text,73,"""沉重球""",1
+864759,translation,"[""item"",""2223"",""name"",""zh-Hant"",null,null]",text,76,"""沉重球""",1
+864760,translation,"[""item"",""2224"",""name"",""de"",null,null]",text,73,"""Zentnerball""",1
+864761,translation,"[""item"",""2224"",""name"",""de"",null,null]",text,76,"""Zentnerball""",1
+864762,translation,"[""item"",""2224"",""name"",""en"",null,null]",text,73,"""Leaden Ball""",1
+864763,translation,"[""item"",""2224"",""name"",""en"",null,null]",text,76,"""Leaden Ball""",1
+864764,translation,"[""item"",""2224"",""name"",""es"",null,null]",text,73,"""Kilo Ball""",1
+864765,translation,"[""item"",""2224"",""name"",""es"",null,null]",text,76,"""Kilo Ball""",1
+864766,translation,"[""item"",""2224"",""name"",""es-419"",null,null]",text,73,"""Kilobola""",1
+864767,translation,"[""item"",""2224"",""name"",""es-419"",null,null]",text,76,"""Kilobola""",1
+864768,translation,"[""item"",""2224"",""name"",""fr"",null,null]",text,73,"""Mégamasse Ball""",1
+864769,translation,"[""item"",""2224"",""name"",""fr"",null,null]",text,76,"""Mégamasse Ball""",1
+864770,translation,"[""item"",""2224"",""name"",""it"",null,null]",text,73,"""Megaton Ball""",1
+864771,translation,"[""item"",""2224"",""name"",""it"",null,null]",text,76,"""Megaton Ball""",1
+864772,translation,"[""item"",""2224"",""name"",""ja"",null,null]",text,73,"""メガトンボール""",1
+864773,translation,"[""item"",""2224"",""name"",""ko"",null,null]",text,73,"""메가톤볼""",1
+864774,translation,"[""item"",""2224"",""name"",""ko"",null,null]",text,76,"""메가톤볼""",1
+864775,translation,"[""item"",""2224"",""name"",""zh-Hans"",null,null]",text,73,"""超重球""",1
+864776,translation,"[""item"",""2224"",""name"",""zh-Hans"",null,null]",text,76,"""超重球""",1
+864777,translation,"[""item"",""2224"",""name"",""zh-Hant"",null,null]",text,73,"""超重球""",1
+864778,translation,"[""item"",""2224"",""name"",""zh-Hant"",null,null]",text,76,"""超重球""",1
+864779,translation,"[""item"",""2225"",""name"",""de"",null,null]",text,73,"""Tonnenball""",1
+864780,translation,"[""item"",""2225"",""name"",""de"",null,null]",text,76,"""Tonnenball""",1
+864781,translation,"[""item"",""2225"",""name"",""en"",null,null]",text,73,"""Gigaton Ball""",1
+864782,translation,"[""item"",""2225"",""name"",""en"",null,null]",text,76,"""Gigaton Ball""",1
+864783,translation,"[""item"",""2225"",""name"",""es"",null,null]",text,73,"""Quintal Ball""",1
+864784,translation,"[""item"",""2225"",""name"",""es"",null,null]",text,76,"""Quintal Ball""",1
+864785,translation,"[""item"",""2225"",""name"",""es-419"",null,null]",text,73,"""Quintalbola""",1
+864786,translation,"[""item"",""2225"",""name"",""es-419"",null,null]",text,76,"""Quintalbola""",1
+864787,translation,"[""item"",""2225"",""name"",""fr"",null,null]",text,73,"""Gigamasse Ball""",1
+864788,translation,"[""item"",""2225"",""name"",""fr"",null,null]",text,76,"""Gigamasse Ball""",1
+864789,translation,"[""item"",""2225"",""name"",""it"",null,null]",text,73,"""Gigaton Ball""",1
+864790,translation,"[""item"",""2225"",""name"",""it"",null,null]",text,76,"""Gigaton Ball""",1
+864791,translation,"[""item"",""2225"",""name"",""ja"",null,null]",text,73,"""ギガトンボール""",1
+864792,translation,"[""item"",""2225"",""name"",""ko"",null,null]",text,73,"""기가톤볼""",1
+864793,translation,"[""item"",""2225"",""name"",""ko"",null,null]",text,76,"""기가톤볼""",1
+864794,translation,"[""item"",""2225"",""name"",""zh-Hans"",null,null]",text,73,"""巨重球""",1
+864795,translation,"[""item"",""2225"",""name"",""zh-Hans"",null,null]",text,76,"""巨重球""",1
+864796,translation,"[""item"",""2225"",""name"",""zh-Hant"",null,null]",text,73,"""巨重球""",1
+864797,translation,"[""item"",""2225"",""name"",""zh-Hant"",null,null]",text,76,"""巨重球""",1
+864798,translation,"[""item"",""2226"",""name"",""de"",null,null]",text,73,"""Federball""",1
+864799,translation,"[""item"",""2226"",""name"",""de"",null,null]",text,76,"""Federball""",1
+864800,translation,"[""item"",""2226"",""name"",""en"",null,null]",text,73,"""Feather Ball""",1
+864801,translation,"[""item"",""2226"",""name"",""en"",null,null]",text,76,"""Feather Ball""",1
+864802,translation,"[""item"",""2226"",""name"",""es"",null,null]",text,73,"""Pluma Ball""",1
+864803,translation,"[""item"",""2226"",""name"",""es"",null,null]",text,76,"""Pluma Ball""",1
+864804,translation,"[""item"",""2226"",""name"",""es-419"",null,null]",text,73,"""Plumabola""",1
+864805,translation,"[""item"",""2226"",""name"",""es-419"",null,null]",text,76,"""Plumabola""",1
+864806,translation,"[""item"",""2226"",""name"",""fr"",null,null]",text,73,"""Plume Ball""",1
+864807,translation,"[""item"",""2226"",""name"",""fr"",null,null]",text,76,"""Plume Ball""",1
+864808,translation,"[""item"",""2226"",""name"",""it"",null,null]",text,73,"""Piuma Ball""",1
+864809,translation,"[""item"",""2226"",""name"",""it"",null,null]",text,76,"""Piuma Ball""",1
+864810,translation,"[""item"",""2226"",""name"",""ja"",null,null]",text,73,"""フェザーボール""",1
+864811,translation,"[""item"",""2226"",""name"",""ko"",null,null]",text,73,"""페더볼""",1
+864812,translation,"[""item"",""2226"",""name"",""ko"",null,null]",text,76,"""페더볼""",1
+864813,translation,"[""item"",""2226"",""name"",""zh-Hans"",null,null]",text,73,"""飞羽球""",1
+864814,translation,"[""item"",""2226"",""name"",""zh-Hans"",null,null]",text,76,"""飞羽球""",1
+864815,translation,"[""item"",""2226"",""name"",""zh-Hant"",null,null]",text,73,"""飛羽球""",1
+864816,translation,"[""item"",""2226"",""name"",""zh-Hant"",null,null]",text,76,"""飛羽球""",1
+864817,translation,"[""item"",""2227"",""name"",""de"",null,null]",text,73,"""Flügelball""",1
+864818,translation,"[""item"",""2227"",""name"",""de"",null,null]",text,76,"""Flügelball""",1
+864819,translation,"[""item"",""2227"",""name"",""en"",null,null]",text,73,"""Wing Ball""",1
+864820,translation,"[""item"",""2227"",""name"",""en"",null,null]",text,76,"""Wing Ball""",1
+864821,translation,"[""item"",""2227"",""name"",""es"",null,null]",text,73,"""Ala Ball""",1
+864822,translation,"[""item"",""2227"",""name"",""es"",null,null]",text,76,"""Ala Ball""",1
+864823,translation,"[""item"",""2227"",""name"",""es-419"",null,null]",text,73,"""Alabola""",1
+864824,translation,"[""item"",""2227"",""name"",""es-419"",null,null]",text,76,"""Alabola""",1
+864825,translation,"[""item"",""2227"",""name"",""fr"",null,null]",text,73,"""Envol Ball""",1
+864826,translation,"[""item"",""2227"",""name"",""fr"",null,null]",text,76,"""Envol Ball""",1
+864827,translation,"[""item"",""2227"",""name"",""it"",null,null]",text,73,"""Wing Ball""",1
+864828,translation,"[""item"",""2227"",""name"",""it"",null,null]",text,76,"""Wing Ball""",1
+864829,translation,"[""item"",""2227"",""name"",""ja"",null,null]",text,73,"""ウイングボール""",1
+864830,translation,"[""item"",""2227"",""name"",""ko"",null,null]",text,73,"""윙볼""",1
+864831,translation,"[""item"",""2227"",""name"",""ko"",null,null]",text,76,"""윙볼""",1
+864832,translation,"[""item"",""2227"",""name"",""zh-Hans"",null,null]",text,73,"""飞翼球""",1
+864833,translation,"[""item"",""2227"",""name"",""zh-Hans"",null,null]",text,76,"""飞翼球""",1
+864834,translation,"[""item"",""2227"",""name"",""zh-Hant"",null,null]",text,73,"""飛翼球""",1
+864835,translation,"[""item"",""2227"",""name"",""zh-Hant"",null,null]",text,76,"""飛翼球""",1
+864836,translation,"[""item"",""2228"",""name"",""de"",null,null]",text,73,"""Düsenball""",1
+864837,translation,"[""item"",""2228"",""name"",""de"",null,null]",text,76,"""Düsenball""",1
+864838,translation,"[""item"",""2228"",""name"",""en"",null,null]",text,73,"""Jet Ball""",1
+864839,translation,"[""item"",""2228"",""name"",""en"",null,null]",text,76,"""Jet Ball""",1
+864840,translation,"[""item"",""2228"",""name"",""es"",null,null]",text,73,"""Aero Ball""",1
+864841,translation,"[""item"",""2228"",""name"",""es"",null,null]",text,76,"""Aero Ball""",1
+864842,translation,"[""item"",""2228"",""name"",""es-419"",null,null]",text,73,"""Aerobola""",1
+864843,translation,"[""item"",""2228"",""name"",""es-419"",null,null]",text,76,"""Areobola""",0
+864844,translation,"[""item"",""2228"",""name"",""fr"",null,null]",text,73,"""Propulse Ball""",1
+864845,translation,"[""item"",""2228"",""name"",""fr"",null,null]",text,76,"""Propulse Ball""",1
+864846,translation,"[""item"",""2228"",""name"",""it"",null,null]",text,73,"""Jet Ball""",1
+864847,translation,"[""item"",""2228"",""name"",""it"",null,null]",text,76,"""Jet Ball""",1
+864848,translation,"[""item"",""2228"",""name"",""ja"",null,null]",text,73,"""ジェットボール""",1
+864849,translation,"[""item"",""2228"",""name"",""ko"",null,null]",text,73,"""제트볼""",1
+864850,translation,"[""item"",""2228"",""name"",""ko"",null,null]",text,76,"""제트볼""",1
+864851,translation,"[""item"",""2228"",""name"",""zh-Hans"",null,null]",text,73,"""飞梭球""",1
+864852,translation,"[""item"",""2228"",""name"",""zh-Hans"",null,null]",text,76,"""飞梭球""",1
+864853,translation,"[""item"",""2228"",""name"",""zh-Hant"",null,null]",text,73,"""飛梭球""",1
+864854,translation,"[""item"",""2228"",""name"",""zh-Hant"",null,null]",text,76,"""飛梭球""",1
+864855,translation,"[""item"",""2229"",""name"",""de"",null,null]",text,73,"""Urball""",1
+864856,translation,"[""item"",""2229"",""name"",""de"",null,null]",text,76,"""Urball""",1
+864857,translation,"[""item"",""2229"",""name"",""en"",null,null]",text,73,"""Origin Ball""",1
+864858,translation,"[""item"",""2229"",""name"",""en"",null,null]",text,76,"""Origin Ball""",1
+864859,translation,"[""item"",""2229"",""name"",""es"",null,null]",text,73,"""Origen Ball""",1
+864860,translation,"[""item"",""2229"",""name"",""es"",null,null]",text,76,"""Origen Ball""",1
+864861,translation,"[""item"",""2229"",""name"",""es-419"",null,null]",text,73,"""Origenbola""",1
+864862,translation,"[""item"",""2229"",""name"",""es-419"",null,null]",text,76,"""Origenbola""",1
+864863,translation,"[""item"",""2229"",""name"",""fr"",null,null]",text,73,"""Origine Ball""",1
+864864,translation,"[""item"",""2229"",""name"",""fr"",null,null]",text,76,"""Origine Ball""",1
+864865,translation,"[""item"",""2229"",""name"",""it"",null,null]",text,73,"""Origin Ball""",1
+864866,translation,"[""item"",""2229"",""name"",""it"",null,null]",text,76,"""Origin Ball""",1
+864867,translation,"[""item"",""2229"",""name"",""ja"",null,null]",text,73,"""オリジンボール""",1
+864868,translation,"[""item"",""2229"",""name"",""ko"",null,null]",text,73,"""오리진볼""",1
+864869,translation,"[""item"",""2229"",""name"",""ko"",null,null]",text,76,"""오리진볼""",1
+864870,translation,"[""item"",""2229"",""name"",""zh-Hans"",null,null]",text,73,"""起源球""",1
+864871,translation,"[""item"",""2229"",""name"",""zh-Hans"",null,null]",text,76,"""起源球""",1
+864872,translation,"[""item"",""2229"",""name"",""zh-Hant"",null,null]",text,73,"""起源球""",1
+864873,translation,"[""item"",""2229"",""name"",""zh-Hant"",null,null]",text,76,"""起源球""",1

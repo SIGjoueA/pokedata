@@ -8770,3 +8770,4 @@ id,source_id,locator,revision,retrieved_at,content_sha256
 8785,pokeapi,data/v2/csv/item_game_indices.csv@de6760be38b6,de6760be38b60a3024f1d9054330ff265f0dc619,2026-11-25T19:57:08Z,ad7576a23dea4e136ea887f5f04b680abc4f72131812fa011bdddeb54760c653
 8786,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Resources/text/items/gen1/text_ItemsG1_en.txt,26.10.18,2026-11-25T19:57:08Z,ad68656133f7a14db9659c4ac4a82a1c8b3b24b109ad2b9d98116b6183e5ee4f
 8787,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage7GG.cs,26.10.18,2026-11-25T19:57:08Z,3353b55d121df6c0118b300493e93e35083ccdd9e257cc7e952bcd5e8a90e425
+8788,pkhex,https://github.com/kwsch/PKHeX/blob/26.10.18/PKHeX.Core/Items/ItemStorage8LA.cs,26.10.18,2026-11-25T19:57:08Z,43a91ef80fffb6a76cbf53d8febe5c9320e48bea560bff3a26a6011e811058ed
