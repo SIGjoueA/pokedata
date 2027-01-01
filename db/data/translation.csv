@@ -15846,6 +15846,196 @@ item,1005,name,ja,,,つかまえポン,1
 item,1005,name,ko,,,잡기캡슐토이,1
 item,1005,name,zh-Hans,,,捕捉碰碰,1
 item,1005,name,zh-Hant,,,捕捉碰碰,1
+item,1006,name,de,,,Autogramm,1
+item,1006,name,en,,,Autograph,1
+item,1006,name,es,,,Autógrafo,1
+item,1006,name,es-419,,,Autógrafo,1
+item,1006,name,fr,,,Dédicace de Bob,1
+item,1006,name,it,,,Autografo,1
+item,1006,name,ja,,,マチスのサイン,1
+item,1006,name,ko,,,마티스의사인,1
+item,1006,name,zh-Hans,,,马志士的签名,1
+item,1006,name,zh-Hant,,,馬志士的簽名,1
+item,1007,name,de,,,Pokémon-Box,1
+item,1007,name,en,,,Pokémon Box Link,1
+item,1007,name,es,,,Caja de Pokémon,1
+item,1007,name,es-419,,,Caja de Pokémon,1
+item,1007,name,fr,,,Boîte Pokémon,1
+item,1007,name,it,,,Box Pokémon,1
+item,1007,name,ja,,,ポケモンボックス,1
+item,1007,name,ko,,,포켓몬 박스,1
+item,1007,name,zh-Hans,,,宝可梦盒,1
+item,1007,name,zh-Hant,,,寶可夢盒,1
+item,1008,name,de,,,Medizintasche,1
+item,1008,name,en,,,Medicine Pocket,1
+item,1008,name,es,,,Botiquín,1
+item,1008,name,es-419,,,Botiquín,1
+item,1008,name,fr,,,Trousse de Soins,1
+item,1008,name,it,,,Tasca rimedi,1
+item,1008,name,ja,,,かいふくポケット,1
+item,1008,name,ko,,,회복포켓,1
+item,1008,name,zh-Hans,,,回复口袋,1
+item,1008,name,zh-Hant,,,回復口袋,1
+item,1009,name,de,,,Bonbonglas,1
+item,1009,name,en,,,Candy Jar,1
+item,1009,name,es,,,Tarro de Caramelos,1
+item,1009,name,es-419,,,Tarro de Caramelos,1
+item,1009,name,fr,,,Bonbonnière,1
+item,1009,name,it,,,Portacaramelle,1
+item,1009,name,ja,,,アメボトル,1
+item,1009,name,ko,,,사탕보틀,1
+item,1009,name,zh-Hans,,,糖果罐,1
+item,1009,name,zh-Hant,,,糖果罐,1
+item,1010,name,de,,,Stärkungstasche,1
+item,1010,name,en,,,Power-Up Pocket,1
+item,1010,name,es,,,Bolsillo de Mejoras,1
+item,1010,name,es-419,,,Bolsillo de Mejoras,1
+item,1010,name,fr,,,Poche à Renforts,1
+item,1010,name,it,,,Tasca potenziam.,1
+item,1010,name,ja,,,きょうかポケット,1
+item,1010,name,ko,,,강화포켓,1
+item,1010,name,zh-Hans,,,强化口袋,1
+item,1010,name,zh-Hant,,,強化口袋,1
+item,1011,name,de,,,Klamottenkoffer,1
+item,1011,name,en,,,Clothing Trunk,1
+item,1011,name,es,,,Maleta,1
+item,1011,name,es-419,,,Maleta,1
+item,1011,name,fr,,,Malle à Costumes,1
+item,1011,name,it,,,Valigia vestiti,1
+item,1011,name,ja,,,おきがえトランク,1
+item,1011,name,ko,,,옷갈아입기트렁크,1
+item,1011,name,zh-Hans,,,换装箱,1
+item,1011,name,zh-Hant,,,換裝箱,1
+item,1012,name,de,,,Fangtasche,1
+item,1012,name,en,,,Catching Pocket,1
+item,1012,name,es,,,Bolsillo de Captura,1
+item,1012,name,es-419,,,Bolsillo de Captura,1
+item,1012,name,fr,,,Poche de Capture,1
+item,1012,name,it,,,Tasca cattura,1
+item,1012,name,ja,,,ほかくポケット,1
+item,1012,name,ko,,,포획포켓,1
+item,1012,name,zh-Hans,,,捕捉口袋,1
+item,1012,name,zh-Hant,,,捕捉口袋,1
+item,1013,name,de,,,Kampftasche,1
+item,1013,name,en,,,Battle Pocket,1
+item,1013,name,es,,,Bolsillo de Combate,1
+item,1013,name,es-419,,,Bolsillo de Combate,1
+item,1013,name,fr,,,Poche de Combat,1
+item,1013,name,it,,,Tasca lotta,1
+item,1013,name,ja,,,バトルポケット,1
+item,1013,name,ko,,,배틀포켓,1
+item,1013,name,zh-Hans,,,对战口袋,1
+item,1013,name,zh-Hant,,,對戰口袋,1
+item,1014,name,de,,,Silberne Himmihbeere,1
+item,1014,name,en,,,Silver Razz Berry,1
+item,1014,name,es,,,Baya Frambu Plateada,1
+item,1014,name,es-419,,,Baya Frambu Plateada,1
+item,1014,name,fr,,,Baie Framby argentée,1
+item,1014,name,it,,,Baccalampon argentata,1
+item,1014,name,ja,,,ぎんのズリのみ,1
+item,1014,name,ko,,,은 라즈열매,1
+item,1014,name,zh-Hans,,,银色蔓莓果,1
+item,1014,name,zh-Hant,,,銀色蔓莓果,1
+item,1015,name,de,,,Goldene Himmihbeere,1
+item,1015,name,en,,,Golden Razz Berry,1
+item,1015,name,es,,,Baya Frambu Dorada,1
+item,1015,name,es-419,,,Baya Frambu Dorada,1
+item,1015,name,fr,,,Baie Framby dorée,1
+item,1015,name,it,,,Baccalampon dorata,1
+item,1015,name,ja,,,きんのズリのみ,1
+item,1015,name,ko,,,황금 라즈열매,1
+item,1015,name,zh-Hans,,,金色蔓莓果,1
+item,1015,name,zh-Hant,,,金色蔓莓果,1
+item,1016,name,de,,,Silberne Nanabbeere,1
+item,1016,name,en,,,Silver Nanab Berry,1
+item,1016,name,es,,,Baya Latano Plateada,1
+item,1016,name,es-419,,,Baya Látano Plateada,1
+item,1016,name,fr,,,Baie Nanab argentée,1
+item,1016,name,it,,,Baccabana argentata,1
+item,1016,name,ja,,,ぎんのナナのみ,1
+item,1016,name,ko,,,은 나나열매,1
+item,1016,name,zh-Hans,,,银色蕉香果,1
+item,1016,name,zh-Hant,,,銀色蕉香果,1
+item,1017,name,de,,,Goldene Nanabbeere,1
+item,1017,name,en,,,Golden Nanab Berry,1
+item,1017,name,es,,,Baya Latano Dorada,1
+item,1017,name,es-419,,,Baya Látano Dorada,1
+item,1017,name,fr,,,Baie Nanab dorée,1
+item,1017,name,it,,,Baccabana dorata,1
+item,1017,name,ja,,,きんのナナのみ,1
+item,1017,name,ko,,,황금 나나열매,1
+item,1017,name,zh-Hans,,,金色蕉香果,1
+item,1017,name,zh-Hant,,,金色蕉香果,1
+item,1018,name,de,,,Silberne Sananabeere,1
+item,1018,name,en,,,Silver Pinap Berry,1
+item,1018,name,es,,,Baya Pinia Plateada,1
+item,1018,name,es-419,,,Baya Pinia Plateada,1
+item,1018,name,fr,,,Baie Nanana argentée,1
+item,1018,name,it,,,Baccananas argentata,1
+item,1018,name,ja,,,ぎんのパイルのみ,1
+item,1018,name,ko,,,은 파인열매,1
+item,1018,name,zh-Hans,,,银色凰梨果,1
+item,1018,name,zh-Hant,,,銀色凰梨果,1
+item,1019,name,de,,,Goldene Sananabeere,1
+item,1019,name,en,,,Golden Pinap Berry,1
+item,1019,name,es,,,Baya Pinia Dorada,1
+item,1019,name,es-419,,,Baya Pinia Dorada,1
+item,1019,name,fr,,,Baie Nanana dorée,1
+item,1019,name,it,,,Baccananas dorata,1
+item,1019,name,ja,,,きんのパイルのみ,1
+item,1019,name,ko,,,황금 파인열매,1
+item,1019,name,zh-Hans,,,金色凰梨果,1
+item,1019,name,zh-Hant,,,金色凰梨果,1
+item,1024,name,de,,,Spiralfeder,1
+item,1024,name,en,,,Stretchy Spring,1
+item,1024,name,es,,,Muelle Estirado,1
+item,1024,name,es-419,,,Resorte Estirado,1
+item,1024,name,fr,,,Ressort Détendu,1
+item,1024,name,it,,,Molla elastica,1
+item,1024,name,ja,,,のびたバネ,1
+item,1024,name,ko,,,늘어난용수철,1
+item,1024,name,zh-Hans,,,松掉的弹簧,1
+item,1024,name,zh-Hant,,,鬆掉的彈簧,1
+item,1025,name,de,,,Kreidestein,1
+item,1025,name,en,,,Chalky Stone,1
+item,1025,name,es,,,Tiza,1
+item,1025,name,es-419,,,Tiza,1
+item,1025,name,fr,,,Craie,1
+item,1025,name,it,,,Gessetto,1
+item,1025,name,ja,,,チョークいし,1
+item,1025,name,ko,,,초크돌,1
+item,1025,name,zh-Hans,,,粉笔石,1
+item,1025,name,zh-Hant,,,粉筆石,1
+item,1026,name,de,,,Glasmurmel,1
+item,1026,name,en,,,Marble,1
+item,1026,name,es,,,Canica,1
+item,1026,name,es-419,,,Canica,1
+item,1026,name,fr,,,Bille,1
+item,1026,name,it,,,Biglia,1
+item,1026,name,ja,,,ビーだま,1
+item,1026,name,ko,,,유리구슬,1
+item,1026,name,zh-Hans,,,弹珠,1
+item,1026,name,zh-Hant,,,彈珠,1
+item,1027,name,de,,,Ohrring,1
+item,1027,name,en,,,Lone Earring,1
+item,1027,name,es,,,Pendiente,1
+item,1027,name,es-419,,,Pendiente,1
+item,1027,name,fr,,,Boucle d’Oreille,1
+item,1027,name,it,,,Orecchino,1
+item,1027,name,ja,,,かたっぽピアス,1
+item,1027,name,ko,,,한쪽귀고리,1
+item,1027,name,zh-Hans,,,一边的耳环,1
+item,1027,name,zh-Hant,,,一邊的耳環,1
+item,1028,name,de,,,Strandscherbe,1
+item,1028,name,en,,,Beach Glass,1
+item,1028,name,es,,,Cristal Marino,1
+item,1028,name,es-419,,,Cristal Marino,1
+item,1028,name,fr,,,Galet de Verre,1
+item,1028,name,it,,,Vetro marino,1
+item,1028,name,ja,,,うみべのガラス,1
+item,1028,name,ko,,,바닷가유리,1
+item,1028,name,zh-Hans,,,海边的玻璃,1
+item,1028,name,zh-Hant,,,海邊的玻璃,1
 item,1029,name,de,,,Goldblatt,1
 item,1029,name,en,,,Gold Leaf,1
 item,1029,name,es,,,Hoja oro,1
@@ -15866,6 +16056,76 @@ item,1030,name,ja,,,ぎんのはっぱ,1
 item,1030,name,ko,,,은빛 나뭇잎,1
 item,1030,name,zh-Hans,,,银色叶子,1
 item,1030,name,zh-Hant,,,銀葉,1
+item,1031,name,de,,,Glanzkugel,1
+item,1031,name,en,,,Polished Mud Ball,1
+item,1031,name,es,,,Bola de Arcilla,1
+item,1031,name,es-419,,,Bola de Arcilla,1
+item,1031,name,fr,,,Boulette de Boue,1
+item,1031,name,it,,,Pallina di fango,1
+item,1031,name,ja,,,ピカピカだんご,1
+item,1031,name,ko,,,반짝반짝경단,1
+item,1031,name,zh-Hans,,,光滑泥球,1
+item,1031,name,zh-Hant,,,光滑泥球,1
+item,1032,name,de,,,Tropenmuschel,1
+item,1032,name,en,,,Tropical Shell,1
+item,1032,name,es,,,Concha Tropical,1
+item,1032,name,es-419,,,Nácar Tropical,1
+item,1032,name,fr,,,Coquille du Sud,1
+item,1032,name,it,,,Tropiconchiglia,1
+item,1032,name,ja,,,なんごくかいがら,1
+item,1032,name,ko,,,트로피컬조개껍질,1
+item,1032,name,zh-Hans,,,南国贝壳,1
+item,1032,name,zh-Hant,,,南國貝殼,1
+item,1033,name,de,,,Blattbrief,1
+item,1033,name,en,,,Leaf Letter,1
+item,1033,name,es,,,Hoja Escrita,1
+item,1033,name,es-419,,,Hoja Escrita,1
+item,1033,name,fr,,,Lettre Végétale,1
+item,1033,name,it,,,Foglialettera,1
+item,1033,name,ja,,,このはのおてがみ,1
+item,1033,name,ko,,,나뭇잎편지,1
+item,1033,name,zh-Hans,,,树叶信,1
+item,1033,name,zh-Hant,,,樹葉信,1
+item,1035,name,de,,,Ministrauß,1
+item,1035,name,en,,,Small Bouquet,1
+item,1035,name,es,,,Ramo Pequeño,1
+item,1035,name,es-419,,,Ramo Pequeño,1
+item,1035,name,fr,,,Petit Bouquet,1
+item,1035,name,it,,,Bouquet,1
+item,1035,name,ja,,,ちいさなはなたば,1
+item,1035,name,ko,,,작은꽃다발,1
+item,1035,name,zh-Hans,,,小小花束,1
+item,1035,name,zh-Hant,,,小小花束,1
+item,1036,name,de,,,Lockparfüm,1
+item,1036,name,en,,,Lure,1
+item,1036,name,es,,,Colonia,1
+item,1036,name,es-419,,,Perfume,1
+item,1036,name,fr,,,Parfum,1
+item,1036,name,it,,,Profumo invito,1
+item,1036,name,ja,,,むしよせコロン,1
+item,1036,name,ko,,,벌레유인코롱,1
+item,1036,name,zh-Hans,,,引虫香水,1
+item,1036,name,zh-Hant,,,引蟲香水,1
+item,1037,name,de,,,Super-Lockparfüm,1
+item,1037,name,en,,,Super Lure,1
+item,1037,name,es,,,Supercolonia,1
+item,1037,name,es-419,,,Superperfume,1
+item,1037,name,fr,,,Super Parfum,1
+item,1037,name,it,,,Superprofumo,1
+item,1037,name,ja,,,シルバーコロン,1
+item,1037,name,ko,,,실버코롱,1
+item,1037,name,zh-Hans,,,白银香水,1
+item,1037,name,zh-Hant,,,白銀香水,1
+item,1038,name,de,,,Top-Lockparfüm,1
+item,1038,name,en,,,Max Lure,1
+item,1038,name,es,,,Colonia Máxima,1
+item,1038,name,es-419,,,Perfume Máximo,1
+item,1038,name,fr,,,Parfum Max,1
+item,1038,name,it,,,Profumo max,1
+item,1038,name,ja,,,ゴールドコロン,1
+item,1038,name,ko,,,골드코롱,1
+item,1038,name,zh-Hans,,,黄金香水,1
+item,1038,name,zh-Hant,,,黃金香水,1
 item,1039,name,de,,,Marmoria-Kräcker,1
 item,1039,name,en,,,Pewter Crunchies,1
 item,1039,name,es,,,Rokikos,1
@@ -15876,6 +16136,986 @@ item,1039,name,ja,,,ニビあられ,1
 item,1039,name,ko,,,회색강정,1
 item,1039,name,zh-Hans,,,深灰米果,1
 item,1039,name,zh-Hant,,,深灰米果,1
+item,1040,name,de,,,Energiebonbon,1
+item,1040,name,en,,,Health Candy,1
+item,1040,name,es,,,Caramelo Vigor,1
+item,1040,name,es-419,,,Caramelo Vigor,1
+item,1040,name,fr,,,Bonbon Santé S,1
+item,1040,name,it,,,Caramella vitalità S,1
+item,1040,name,ja,,,げんきのアメ,1
+item,1040,name,ko,,,기력의사탕,1
+item,1040,name,zh-Hans,,,元气糖果,1
+item,1040,name,zh-Hant,,,元氣糖果,1
+item,1041,name,de,,,Stärkebonbon,1
+item,1041,name,en,,,Mighty Candy,1
+item,1041,name,es,,,Caramelo Músculo,1
+item,1041,name,es-419,,,Caramelo Músculo,1
+item,1041,name,fr,,,Bonbon Force S,1
+item,1041,name,it,,,Caramella potenza S,1
+item,1041,name,ja,,,ちからのアメ,1
+item,1041,name,ko,,,힘의사탕,1
+item,1041,name,zh-Hans,,,力量糖果,1
+item,1041,name,zh-Hant,,,力量糖果,1
+item,1042,name,de,,,Robustbonbon,1
+item,1042,name,en,,,Tough Candy,1
+item,1042,name,es,,,Caramelo Aguante,1
+item,1042,name,es-419,,,Caramelo Aguante,1
+item,1042,name,fr,,,Bonbon Armure S,1
+item,1042,name,it,,,Caramella protezione S,1
+item,1042,name,ja,,,まもりのアメ,1
+item,1042,name,ko,,,수비의사탕,1
+item,1042,name,zh-Hans,,,守护糖果,1
+item,1042,name,zh-Hant,,,守護糖果,1
+item,1043,name,de,,,Gripsbonbon,1
+item,1043,name,en,,,Smart Candy,1
+item,1043,name,es,,,Caramelo Intelecto,1
+item,1043,name,es-419,,,Caramelo Intelecto,1
+item,1043,name,fr,,,Bonbon Esprit S,1
+item,1043,name,it,,,Caramella acume S,1
+item,1043,name,ja,,,ちしきのアメ,1
+item,1043,name,ko,,,지식의사탕,1
+item,1043,name,zh-Hans,,,知识糖果,1
+item,1043,name,zh-Hant,,,知識糖果,1
+item,1044,name,de,,,Mentalbonbon,1
+item,1044,name,en,,,Courage Candy,1
+item,1044,name,es,,,Caramelo Mente,1
+item,1044,name,es-419,,,Caramelo Mente,1
+item,1044,name,fr,,,Bonbon Mental S,1
+item,1044,name,it,,,Caramella intuito S,1
+item,1044,name,ja,,,こころのアメ,1
+item,1044,name,ko,,,마음의사탕,1
+item,1044,name,zh-Hans,,,心灵糖果,1
+item,1044,name,zh-Hant,,,心靈糖果,1
+item,1045,name,de,,,Flottbonbon,1
+item,1045,name,en,,,Quick Candy,1
+item,1045,name,es,,,Caramelo Ímpetu,1
+item,1045,name,es-419,,,Caramelo Ímpetu,1
+item,1045,name,fr,,,Bonbon Sprint S,1
+item,1045,name,it,,,Caramella rapidità S,1
+item,1045,name,ja,,,はやさのアメ,1
+item,1045,name,ko,,,속도의사탕,1
+item,1045,name,zh-Hans,,,敏捷糖果,1
+item,1045,name,zh-Hant,,,敏捷糖果,1
+item,1046,name,de,,,Energiebonbon+,1
+item,1046,name,en,,,Health Candy L,1
+item,1046,name,es,,,Caramelo Vigor +,1
+item,1046,name,es-419,,,Caramelo Vigor L,1
+item,1046,name,fr,,,Bonbon Santé M,1
+item,1046,name,it,,,Caramella vitalità M,1
+item,1046,name,ja,,,げんきのアメＬ,1
+item,1046,name,ko,,,기력의사탕L,1
+item,1046,name,zh-Hans,,,元气糖果Ｌ,1
+item,1046,name,zh-Hant,,,元氣糖果Ｌ,1
+item,1047,name,de,,,Stärkebonbon+,1
+item,1047,name,en,,,Mighty Candy L,1
+item,1047,name,es,,,Caramelo Músculo +,1
+item,1047,name,es-419,,,Caramelo Músculo L,1
+item,1047,name,fr,,,Bonbon Force M,1
+item,1047,name,it,,,Caramella potenza M,1
+item,1047,name,ja,,,ちからのアメＬ,1
+item,1047,name,ko,,,힘의사탕L,1
+item,1047,name,zh-Hans,,,力量糖果Ｌ,1
+item,1047,name,zh-Hant,,,力量糖果Ｌ,1
+item,1048,name,de,,,Robustbonbon+,1
+item,1048,name,en,,,Tough Candy L,1
+item,1048,name,es,,,Caramelo Aguante +,1
+item,1048,name,es-419,,,Caramelo Aguante L,1
+item,1048,name,fr,,,Bonbon Armure M,1
+item,1048,name,it,,,Caramella protezione M,1
+item,1048,name,ja,,,まもりのアメＬ,1
+item,1048,name,ko,,,수비의사탕L,1
+item,1048,name,zh-Hans,,,守护糖果Ｌ,1
+item,1048,name,zh-Hant,,,守護糖果Ｌ,1
+item,1049,name,de,,,Gripsbonbon+,1
+item,1049,name,en,,,Smart Candy L,1
+item,1049,name,es,,,Caramelo Intelecto +,1
+item,1049,name,es-419,,,Caramelo Intelecto L,1
+item,1049,name,fr,,,Bonbon Esprit M,1
+item,1049,name,it,,,Caramella acume M,1
+item,1049,name,ja,,,ちしきのアメＬ,1
+item,1049,name,ko,,,지식의사탕L,1
+item,1049,name,zh-Hans,,,知识糖果Ｌ,1
+item,1049,name,zh-Hant,,,知識糖果Ｌ,1
+item,1050,name,de,,,Mentalbonbon+,1
+item,1050,name,en,,,Courage Candy L,1
+item,1050,name,es,,,Caramelo Mente +,1
+item,1050,name,es-419,,,Caramelo Mente L,1
+item,1050,name,fr,,,Bonbon Mental M,1
+item,1050,name,it,,,Caramella intuito M,1
+item,1050,name,ja,,,こころのアメＬ,1
+item,1050,name,ko,,,마음의사탕L,1
+item,1050,name,zh-Hans,,,心灵糖果Ｌ,1
+item,1050,name,zh-Hant,,,心靈糖果Ｌ,1
+item,1051,name,de,,,Flottbonbon+,1
+item,1051,name,en,,,Quick Candy L,1
+item,1051,name,es,,,Caramelo Ímpetu +,1
+item,1051,name,es-419,,,Caramelo Ímpetu L,1
+item,1051,name,fr,,,Bonbon Sprint M,1
+item,1051,name,it,,,Caramella rapidità M,1
+item,1051,name,ja,,,はやさのアメＬ,1
+item,1051,name,ko,,,속도의사탕L,1
+item,1051,name,zh-Hans,,,敏捷糖果Ｌ,1
+item,1051,name,zh-Hant,,,敏捷糖果Ｌ,1
+item,1052,name,de,,,Energiebonbon++,1
+item,1052,name,en,,,Health Candy XL,1
+item,1052,name,es,,,Caramelo Vigor ++,1
+item,1052,name,es-419,,,Caramelo Vigor XL,1
+item,1052,name,fr,,,Bonbon Santé L,1
+item,1052,name,it,,,Caramella vitalità L,1
+item,1052,name,ja,,,げんきのアメＸＬ,1
+item,1052,name,ko,,,기력의사탕XL,1
+item,1052,name,zh-Hans,,,元气糖果ＸＬ,1
+item,1052,name,zh-Hant,,,元氣糖果ＸＬ,1
+item,1053,name,de,,,Stärkebonbon++,1
+item,1053,name,en,,,Mighty Candy XL,1
+item,1053,name,es,,,Caramelo Músculo ++,1
+item,1053,name,es-419,,,Caramelo Músculo XL,1
+item,1053,name,fr,,,Bonbon Force L,1
+item,1053,name,it,,,Caramella potenza L,1
+item,1053,name,ja,,,ちからのアメＸＬ,1
+item,1053,name,ko,,,힘의사탕XL,1
+item,1053,name,zh-Hans,,,力量糖果ＸＬ,1
+item,1053,name,zh-Hant,,,力量糖果ＸＬ,1
+item,1054,name,de,,,Robustbonbon++,1
+item,1054,name,en,,,Tough Candy XL,1
+item,1054,name,es,,,Caramelo Aguante ++,1
+item,1054,name,es-419,,,Caramelo Aguante XL,1
+item,1054,name,fr,,,Bonbon Armure L,1
+item,1054,name,it,,,Caramella protezione L,1
+item,1054,name,ja,,,まもりのアメＸＬ,1
+item,1054,name,ko,,,수비의사탕XL,1
+item,1054,name,zh-Hans,,,守护糖果ＸＬ,1
+item,1054,name,zh-Hant,,,守護糖果ＸＬ,1
+item,1055,name,de,,,Gripsbonbon++,1
+item,1055,name,en,,,Smart Candy XL,1
+item,1055,name,es,,,Caramelo Intelecto ++,1
+item,1055,name,es-419,,,Caramelo Intelecto XL,1
+item,1055,name,fr,,,Bonbon Esprit L,1
+item,1055,name,it,,,Caramella acume L,1
+item,1055,name,ja,,,ちしきのアメＸＬ,1
+item,1055,name,ko,,,지식의사탕XL,1
+item,1055,name,zh-Hans,,,知识糖果ＸＬ,1
+item,1055,name,zh-Hant,,,知識糖果ＸＬ,1
+item,1056,name,de,,,Mentalbonbon++,1
+item,1056,name,en,,,Courage Candy XL,1
+item,1056,name,es,,,Caramelo Mente ++,1
+item,1056,name,es-419,,,Caramelo Mente XL,1
+item,1056,name,fr,,,Bonbon Mental L,1
+item,1056,name,it,,,Caramella intuito L,1
+item,1056,name,ja,,,こころのアメＸＬ,1
+item,1056,name,ko,,,마음의사탕XL,1
+item,1056,name,zh-Hans,,,心灵糖果ＸＬ,1
+item,1056,name,zh-Hant,,,心靈糖果ＸＬ,1
+item,1057,name,de,,,Flottbonbon++,1
+item,1057,name,en,,,Quick Candy XL,1
+item,1057,name,es,,,Caramelo Ímpetu ++,1
+item,1057,name,es-419,,,Caramelo Ímpetu XL,1
+item,1057,name,fr,,,Bonbon Sprint L,1
+item,1057,name,it,,,Caramella rapidità L,1
+item,1057,name,ja,,,はやさのアメＸＬ,1
+item,1057,name,ko,,,속도의사탕XL,1
+item,1057,name,zh-Hans,,,敏捷糖果ＸＬ,1
+item,1057,name,zh-Hant,,,敏捷糖果ＸＬ,1
+item,1058,name,de,,,Bisasam-Bonbon,1
+item,1058,name,en,,,Bulbasaur Candy,1
+item,1058,name,es,,,Caramelo Bulbasaur,1
+item,1058,name,es-419,,,Caramelo Bulbasaur,1
+item,1058,name,fr,,,Bonbon Bulbizarre,1
+item,1058,name,it,,,Caramella Bulbasaur,1
+item,1058,name,ja,,,フシギダネのアメ,1
+item,1058,name,ko,,,이상해씨의사탕,1
+item,1058,name,zh-Hans,,,妙蛙种子的糖果,1
+item,1058,name,zh-Hant,,,妙蛙種子的糖果,1
+item,1059,name,de,,,Glumanda-Bonbon,1
+item,1059,name,en,,,Charmander Candy,1
+item,1059,name,es,,,Caramelo Charmander,1
+item,1059,name,es-419,,,Caramelo Charmander,1
+item,1059,name,fr,,,Bonbon Salamèche,1
+item,1059,name,it,,,Caramella Charmander,1
+item,1059,name,ja,,,ヒトカゲのアメ,1
+item,1059,name,ko,,,파이리의사탕,1
+item,1059,name,zh-Hans,,,小火龙的糖果,1
+item,1059,name,zh-Hant,,,小火龍的糖果,1
+item,1060,name,de,,,Schiggy-Bonbon,1
+item,1060,name,en,,,Squirtle Candy,1
+item,1060,name,es,,,Caramelo Squirtle,1
+item,1060,name,es-419,,,Caramelo Squirtle,1
+item,1060,name,fr,,,Bonbon Carapuce,1
+item,1060,name,it,,,Caramella Squirtle,1
+item,1060,name,ja,,,ゼニガメのアメ,1
+item,1060,name,ko,,,꼬부기의사탕,1
+item,1060,name,zh-Hans,,,杰尼龟的糖果,1
+item,1060,name,zh-Hant,,,傑尼龜的糖果,1
+item,1061,name,de,,,Raupy-Bonbon,1
+item,1061,name,en,,,Caterpie Candy,1
+item,1061,name,es,,,Caramelo Caterpie,1
+item,1061,name,es-419,,,Caramelo Caterpie,1
+item,1061,name,fr,,,Bonbon Chenipan,1
+item,1061,name,it,,,Caramella Caterpie,1
+item,1061,name,ja,,,キャタピーのアメ,1
+item,1061,name,ko,,,캐터피의사탕,1
+item,1061,name,zh-Hans,,,绿毛虫的糖果,1
+item,1061,name,zh-Hant,,,綠毛蟲的糖果,1
+item,1062,name,de,,,Hornliu-Bonbon,1
+item,1062,name,en,,,Weedle Candy,1
+item,1062,name,es,,,Caramelo Weedle,1
+item,1062,name,es-419,,,Caramelo Weedle,1
+item,1062,name,fr,,,Bonbon Aspicot,1
+item,1062,name,it,,,Caramella Weedle,1
+item,1062,name,ja,,,ビードルのアメ,1
+item,1062,name,ko,,,뿔충이의사탕,1
+item,1062,name,zh-Hans,,,独角虫的糖果,1
+item,1062,name,zh-Hant,,,獨角蟲的糖果,1
+item,1063,name,de,,,Taubsi-Bonbon,1
+item,1063,name,en,,,Pidgey Candy,1
+item,1063,name,es,,,Caramelo Pidgey,1
+item,1063,name,es-419,,,Caramelo Pidgey,1
+item,1063,name,fr,,,Bonbon Roucool,1
+item,1063,name,it,,,Caramella Pidgey,1
+item,1063,name,ja,,,ポッポのアメ,1
+item,1063,name,ko,,,구구의사탕,1
+item,1063,name,zh-Hans,,,波波的糖果,1
+item,1063,name,zh-Hant,,,波波的糖果,1
+item,1064,name,de,,,Rattfratz-Bonbon,1
+item,1064,name,en,,,Rattata Candy,1
+item,1064,name,es,,,Caramelo Rattata,1
+item,1064,name,es-419,,,Caramelo Rattata,1
+item,1064,name,fr,,,Bonbon Rattata,1
+item,1064,name,it,,,Caramella Rattata,1
+item,1064,name,ja,,,コラッタのアメ,1
+item,1064,name,ko,,,꼬렛의사탕,1
+item,1064,name,zh-Hans,,,小拉达的糖果,1
+item,1064,name,zh-Hant,,,小拉達的糖果,1
+item,1065,name,de,,,Habitak-Bonbon,1
+item,1065,name,en,,,Spearow Candy,1
+item,1065,name,es,,,Caramelo Spearow,1
+item,1065,name,es-419,,,Caramelo Spearow,1
+item,1065,name,fr,,,Bonbon Piafabec,1
+item,1065,name,it,,,Caramella Spearow,1
+item,1065,name,ja,,,オニスズメのアメ,1
+item,1065,name,ko,,,깨비참의사탕,1
+item,1065,name,zh-Hans,,,烈雀的糖果,1
+item,1065,name,zh-Hant,,,烈雀的糖果,1
+item,1066,name,de,,,Rettan-Bonbon,1
+item,1066,name,en,,,Ekans Candy,1
+item,1066,name,es,,,Caramelo Ekans,1
+item,1066,name,es-419,,,Caramelo Ekans,1
+item,1066,name,fr,,,Bonbon Abo,1
+item,1066,name,it,,,Caramella Ekans,1
+item,1066,name,ja,,,アーボのアメ,1
+item,1066,name,ko,,,아보의사탕,1
+item,1066,name,zh-Hans,,,阿柏蛇的糖果,1
+item,1066,name,zh-Hant,,,阿柏蛇的糖果,1
+item,1067,name,de,,,Pikachu-Bonbon,1
+item,1067,name,en,,,Pikachu Candy,1
+item,1067,name,es,,,Caramelo Pikachu,1
+item,1067,name,es-419,,,Caramelo Pikachu,1
+item,1067,name,fr,,,Bonbon Pikachu,1
+item,1067,name,it,,,Caramella Pikachu,1
+item,1067,name,ja,,,ピカチュウのアメ,1
+item,1067,name,ko,,,피카츄의사탕,1
+item,1067,name,zh-Hans,,,皮卡丘的糖果,1
+item,1067,name,zh-Hant,,,皮卡丘的糖果,1
+item,1068,name,de,,,Sandan-Bonbon,1
+item,1068,name,en,,,Sandshrew Candy,1
+item,1068,name,es,,,Caramelo Sandshrew,1
+item,1068,name,es-419,,,Caramelo Sandshrew,1
+item,1068,name,fr,,,Bonbon Sabelette,1
+item,1068,name,it,,,Caramella Sandshrew,1
+item,1068,name,ja,,,サンドのアメ,1
+item,1068,name,ko,,,모래두지의사탕,1
+item,1068,name,zh-Hans,,,穿山鼠的糖果,1
+item,1068,name,zh-Hant,,,穿山鼠的糖果,1
+item,1069,name,de,,,Nidoran♀-Bonbon,1
+item,1069,name,en,,,Nidoran♀ Candy,1
+item,1069,name,es,,,Caramelo Nidoran♀,1
+item,1069,name,es-419,,,Caramelo Nidoran♀,1
+item,1069,name,fr,,,Bonbon Nidoran♀,1
+item,1069,name,it,,,Caramella Nidoran♀,1
+item,1069,name,ja,,,ニドラン♀のアメ,1
+item,1069,name,ko,,,니드런♀의사탕,1
+item,1069,name,zh-Hans,,,尼多兰的糖果,1
+item,1069,name,zh-Hant,,,尼多蘭的糖果,1
+item,1070,name,de,,,Nidoran♂-Bonbon,1
+item,1070,name,en,,,Nidoran♂ Candy,1
+item,1070,name,es,,,Caramelo Nidoran♂,1
+item,1070,name,es-419,,,Caramelo Nidoran♂,1
+item,1070,name,fr,,,Bonbon Nidoran♂,1
+item,1070,name,it,,,Caramella Nidoran♂,1
+item,1070,name,ja,,,ニドラン♂のアメ,1
+item,1070,name,ko,,,니드런♂의사탕,1
+item,1070,name,zh-Hans,,,尼多朗的糖果,1
+item,1070,name,zh-Hant,,,尼多朗的糖果,1
+item,1071,name,de,,,Piepi-Bonbon,1
+item,1071,name,en,,,Clefairy Candy,1
+item,1071,name,es,,,Caramelo Clefairy,1
+item,1071,name,es-419,,,Caramelo Clefairy,1
+item,1071,name,fr,,,Bonbon Mélofée,1
+item,1071,name,it,,,Caramella Clefairy,1
+item,1071,name,ja,,,ピッピのアメ,1
+item,1071,name,ko,,,삐삐의사탕,1
+item,1071,name,zh-Hans,,,皮皮的糖果,1
+item,1071,name,zh-Hant,,,皮皮的糖果,1
+item,1072,name,de,,,Vulpix-Bonbon,1
+item,1072,name,en,,,Vulpix Candy,1
+item,1072,name,es,,,Caramelo Vulpix,1
+item,1072,name,es-419,,,Caramelo Vulpix,1
+item,1072,name,fr,,,Bonbon Goupix,1
+item,1072,name,it,,,Caramella Vulpix,1
+item,1072,name,ja,,,ロコンのアメ,1
+item,1072,name,ko,,,식스테일의사탕,1
+item,1072,name,zh-Hans,,,六尾的糖果,1
+item,1072,name,zh-Hant,,,六尾的糖果,1
+item,1073,name,de,,,Pummeluff-Bonbon,1
+item,1073,name,en,,,Jigglypuff Candy,1
+item,1073,name,es,,,Caramelo Jigglypuff,1
+item,1073,name,es-419,,,Caramelo Jigglypuff,1
+item,1073,name,fr,,,Bonbon Rondoudou,1
+item,1073,name,it,,,Caramella Jigglypuff,1
+item,1073,name,ja,,,プリンのアメ,1
+item,1073,name,ko,,,푸린의사탕,1
+item,1073,name,zh-Hans,,,胖丁的糖果,1
+item,1073,name,zh-Hant,,,胖丁的糖果,1
+item,1074,name,de,,,Zubat-Bonbon,1
+item,1074,name,en,,,Zubat Candy,1
+item,1074,name,es,,,Caramelo Zubat,1
+item,1074,name,es-419,,,Caramelo Zubat,1
+item,1074,name,fr,,,Bonbon Nosferapti,1
+item,1074,name,it,,,Caramella Zubat,1
+item,1074,name,ja,,,ズバットのアメ,1
+item,1074,name,ko,,,주뱃의사탕,1
+item,1074,name,zh-Hans,,,超音蝠的糖果,1
+item,1074,name,zh-Hant,,,超音蝠的糖果,1
+item,1075,name,de,,,Myrapla-Bonbon,1
+item,1075,name,en,,,Oddish Candy,1
+item,1075,name,es,,,Caramelo Oddish,1
+item,1075,name,es-419,,,Caramelo Oddish,1
+item,1075,name,fr,,,Bonbon Mystherbe,1
+item,1075,name,it,,,Caramella Oddish,1
+item,1075,name,ja,,,ナゾノクサのアメ,1
+item,1075,name,ko,,,뚜벅쵸의사탕,1
+item,1075,name,zh-Hans,,,走路草的糖果,1
+item,1075,name,zh-Hant,,,走路草的糖果,1
+item,1076,name,de,,,Paras-Bonbon,1
+item,1076,name,en,,,Paras Candy,1
+item,1076,name,es,,,Caramelo Paras,1
+item,1076,name,es-419,,,Caramelo Paras,1
+item,1076,name,fr,,,Bonbon Paras,1
+item,1076,name,it,,,Caramella Paras,1
+item,1076,name,ja,,,パラスのアメ,1
+item,1076,name,ko,,,파라스의사탕,1
+item,1076,name,zh-Hans,,,派拉斯的糖果,1
+item,1076,name,zh-Hant,,,派拉斯的糖果,1
+item,1077,name,de,,,Bluzuk-Bonbon,1
+item,1077,name,en,,,Venonat Candy,1
+item,1077,name,es,,,Caramelo Venonat,1
+item,1077,name,es-419,,,Caramelo Venonat,1
+item,1077,name,fr,,,Bonbon Mimitoss,1
+item,1077,name,it,,,Caramella Venonat,1
+item,1077,name,ja,,,コンパンのアメ,1
+item,1077,name,ko,,,콘팡의사탕,1
+item,1077,name,zh-Hans,,,毛球的糖果,1
+item,1077,name,zh-Hant,,,毛球的糖果,1
+item,1078,name,de,,,Digda-Bonbon,1
+item,1078,name,en,,,Diglett Candy,1
+item,1078,name,es,,,Caramelo Diglett,1
+item,1078,name,es-419,,,Caramelo Diglett,1
+item,1078,name,fr,,,Bonbon Taupiqueur,1
+item,1078,name,it,,,Caramella Diglett,1
+item,1078,name,ja,,,ディグダのアメ,1
+item,1078,name,ko,,,디그다의사탕,1
+item,1078,name,zh-Hans,,,地鼠的糖果,1
+item,1078,name,zh-Hant,,,地鼠的糖果,1
+item,1079,name,de,,,Mauzi-Bonbon,1
+item,1079,name,en,,,Meowth Candy,1
+item,1079,name,es,,,Caramelo Meowth,1
+item,1079,name,es-419,,,Caramelo Meowth,1
+item,1079,name,fr,,,Bonbon Miaouss,1
+item,1079,name,it,,,Caramella Meowth,1
+item,1079,name,ja,,,ニャースのアメ,1
+item,1079,name,ko,,,나옹의사탕,1
+item,1079,name,zh-Hans,,,喵喵的糖果,1
+item,1079,name,zh-Hant,,,喵喵的糖果,1
+item,1080,name,de,,,Enton-Bonbon,1
+item,1080,name,en,,,Psyduck Candy,1
+item,1080,name,es,,,Caramelo Psyduck,1
+item,1080,name,es-419,,,Caramelo Psyduck,1
+item,1080,name,fr,,,Bonbon Psykokwak,1
+item,1080,name,it,,,Caramella Psyduck,1
+item,1080,name,ja,,,コダックのアメ,1
+item,1080,name,ko,,,고라파덕의사탕,1
+item,1080,name,zh-Hans,,,可达鸭的糖果,1
+item,1080,name,zh-Hant,,,可達鴨的糖果,1
+item,1081,name,de,,,Menki-Bonbon,1
+item,1081,name,en,,,Mankey Candy,1
+item,1081,name,es,,,Caramelo Mankey,1
+item,1081,name,es-419,,,Caramelo Mankey,1
+item,1081,name,fr,,,Bonbon Férosinge,1
+item,1081,name,it,,,Caramella Mankey,1
+item,1081,name,ja,,,マンキーのアメ,1
+item,1081,name,ko,,,망키의사탕,1
+item,1081,name,zh-Hans,,,猴怪的糖果,1
+item,1081,name,zh-Hant,,,猴怪的糖果,1
+item,1082,name,de,,,Fukano-Bonbon,1
+item,1082,name,en,,,Growlithe Candy,1
+item,1082,name,es,,,Caramelo Growlithe,1
+item,1082,name,es-419,,,Caramelo Growlithe,1
+item,1082,name,fr,,,Bonbon Caninos,1
+item,1082,name,it,,,Caramella Growlithe,1
+item,1082,name,ja,,,ガーディのアメ,1
+item,1082,name,ko,,,가디의사탕,1
+item,1082,name,zh-Hans,,,卡蒂狗的糖果,1
+item,1082,name,zh-Hant,,,卡蒂狗的糖果,1
+item,1083,name,de,,,Quapsel-Bonbon,1
+item,1083,name,en,,,Poliwag Candy,1
+item,1083,name,es,,,Caramelo Poliwag,1
+item,1083,name,es-419,,,Caramelo Poliwag,1
+item,1083,name,fr,,,Bonbon Ptitard,1
+item,1083,name,it,,,Caramella Poliwag,1
+item,1083,name,ja,,,ニョロモのアメ,1
+item,1083,name,ko,,,발챙이의사탕,1
+item,1083,name,zh-Hans,,,蚊香蝌蚪的糖果,1
+item,1083,name,zh-Hant,,,蚊香蝌蚪的糖果,1
+item,1084,name,de,,,Abra-Bonbon,1
+item,1084,name,en,,,Abra Candy,1
+item,1084,name,es,,,Caramelo Abra,1
+item,1084,name,es-419,,,Caramelo Abra,1
+item,1084,name,fr,,,Bonbon Abra,1
+item,1084,name,it,,,Caramella Abra,1
+item,1084,name,ja,,,ケーシィのアメ,1
+item,1084,name,ko,,,캐이시의사탕,1
+item,1084,name,zh-Hans,,,凯西的糖果,1
+item,1084,name,zh-Hant,,,凱西的糖果,1
+item,1085,name,de,,,Machollo-Bonbon,1
+item,1085,name,en,,,Machop Candy,1
+item,1085,name,es,,,Caramelo Machop,1
+item,1085,name,es-419,,,Caramelo Machop,1
+item,1085,name,fr,,,Bonbon Machoc,1
+item,1085,name,it,,,Caramella Machop,1
+item,1085,name,ja,,,ワンリキーのアメ,1
+item,1085,name,ko,,,알통몬의사탕,1
+item,1085,name,zh-Hans,,,腕力的糖果,1
+item,1085,name,zh-Hant,,,腕力的糖果,1
+item,1086,name,de,,,Knofensa-Bonbon,1
+item,1086,name,en,,,Bellsprout Candy,1
+item,1086,name,es,,,Caramelo Bellsprout,1
+item,1086,name,es-419,,,Caramelo Bellsprout,1
+item,1086,name,fr,,,Bonbon Chétiflor,1
+item,1086,name,it,,,Caramella Bellsprout,1
+item,1086,name,ja,,,マダツボミのアメ,1
+item,1086,name,ko,,,모다피의사탕,1
+item,1086,name,zh-Hans,,,喇叭芽的糖果,1
+item,1086,name,zh-Hant,,,喇叭芽的糖果,1
+item,1087,name,de,,,Tentacha-Bonbon,1
+item,1087,name,en,,,Tentacool Candy,1
+item,1087,name,es,,,Caramelo Tentacool,1
+item,1087,name,es-419,,,Caramelo Tentacool,1
+item,1087,name,fr,,,Bonbon Tentacool,1
+item,1087,name,it,,,Caramella Tentacool,1
+item,1087,name,ja,,,メノクラゲのアメ,1
+item,1087,name,ko,,,왕눈해의사탕,1
+item,1087,name,zh-Hans,,,玛瑙水母的糖果,1
+item,1087,name,zh-Hant,,,瑪瑙水母的糖果,1
+item,1088,name,de,,,Kleinstein-Bonbon,1
+item,1088,name,en,,,Geodude Candy,1
+item,1088,name,es,,,Caramelo Geodude,1
+item,1088,name,es-419,,,Caramelo Geodude,1
+item,1088,name,fr,,,Bonbon Racaillou,1
+item,1088,name,it,,,Caramella Geodude,1
+item,1088,name,ja,,,イシツブテのアメ,1
+item,1088,name,ko,,,꼬마돌의사탕,1
+item,1088,name,zh-Hans,,,小拳石的糖果,1
+item,1088,name,zh-Hant,,,小拳石的糖果,1
+item,1089,name,de,,,Ponita-Bonbon,1
+item,1089,name,en,,,Ponyta Candy,1
+item,1089,name,es,,,Caramelo Ponyta,1
+item,1089,name,es-419,,,Caramelo Ponyta,1
+item,1089,name,fr,,,Bonbon Ponyta,1
+item,1089,name,it,,,Caramella Ponyta,1
+item,1089,name,ja,,,ポニータのアメ,1
+item,1089,name,ko,,,포니타의사탕,1
+item,1089,name,zh-Hans,,,小火马的糖果,1
+item,1089,name,zh-Hant,,,小火馬的糖果,1
+item,1090,name,de,,,Flegmon-Bonbon,1
+item,1090,name,en,,,Slowpoke Candy,1
+item,1090,name,es,,,Caramelo Slowpoke,1
+item,1090,name,es-419,,,Caramelo Slowpoke,1
+item,1090,name,fr,,,Bonbon Ramoloss,1
+item,1090,name,it,,,Caramella Slowpoke,1
+item,1090,name,ja,,,ヤドンのアメ,1
+item,1090,name,ko,,,야돈의사탕,1
+item,1090,name,zh-Hans,,,呆呆兽的糖果,1
+item,1090,name,zh-Hant,,,呆呆獸的糖果,1
+item,1091,name,de,,,Magnetilo-Bonbon,1
+item,1091,name,en,,,Magnemite Candy,1
+item,1091,name,es,,,Caramelo Magnemite,1
+item,1091,name,es-419,,,Caramelo Magnemite,1
+item,1091,name,fr,,,Bonbon Magnéti,1
+item,1091,name,it,,,Caramella Magnemite,1
+item,1091,name,ja,,,コイルのアメ,1
+item,1091,name,ko,,,코일의사탕,1
+item,1091,name,zh-Hans,,,小磁怪的糖果,1
+item,1091,name,zh-Hant,,,小磁怪的糖果,1
+item,1092,name,de,,,Porenta-Bonbon,1
+item,1092,name,en,,,Farfetch’d Candy,1
+item,1092,name,es,,,Caramelo Farfetch’d,1
+item,1092,name,es-419,,,Caramelo Farfetch’d,1
+item,1092,name,fr,,,Bonbon Canarticho,1
+item,1092,name,it,,,Caramella Farfetch’d,1
+item,1092,name,ja,,,カモネギのアメ,1
+item,1092,name,ko,,,파오리의사탕,1
+item,1092,name,zh-Hans,,,大葱鸭的糖果,1
+item,1092,name,zh-Hant,,,大蔥鴨的糖果,1
+item,1093,name,de,,,Dodu-Bonbon,1
+item,1093,name,en,,,Doduo Candy,1
+item,1093,name,es,,,Caramelo Doduo,1
+item,1093,name,es-419,,,Caramelo Doduo,1
+item,1093,name,fr,,,Bonbon Doduo,1
+item,1093,name,it,,,Caramella Doduo,1
+item,1093,name,ja,,,ドードーのアメ,1
+item,1093,name,ko,,,두두의사탕,1
+item,1093,name,zh-Hans,,,嘟嘟的糖果,1
+item,1093,name,zh-Hant,,,嘟嘟的糖果,1
+item,1094,name,de,,,Jurob-Bonbon,1
+item,1094,name,en,,,Seel Candy,1
+item,1094,name,es,,,Caramelo Seel,1
+item,1094,name,es-419,,,Caramelo Seel,1
+item,1094,name,fr,,,Bonbon Otaria,1
+item,1094,name,it,,,Caramella Seel,1
+item,1094,name,ja,,,パウワウのアメ,1
+item,1094,name,ko,,,쥬쥬의사탕,1
+item,1094,name,zh-Hans,,,小海狮的糖果,1
+item,1094,name,zh-Hant,,,小海獅的糖果,1
+item,1095,name,de,,,Sleima-Bonbon,1
+item,1095,name,en,,,Grimer Candy,1
+item,1095,name,es,,,Caramelo Grimer,1
+item,1095,name,es-419,,,Caramelo Grimer,1
+item,1095,name,fr,,,Bonbon Tadmorv,1
+item,1095,name,it,,,Caramella Grimer,1
+item,1095,name,ja,,,ベトベターのアメ,1
+item,1095,name,ko,,,질퍽이의사탕,1
+item,1095,name,zh-Hans,,,臭泥的糖果,1
+item,1095,name,zh-Hant,,,臭泥的糖果,1
+item,1096,name,de,,,Muschas-Bonbon,1
+item,1096,name,en,,,Shellder Candy,1
+item,1096,name,es,,,Caramelo Shellder,1
+item,1096,name,es-419,,,Caramelo Shellder,1
+item,1096,name,fr,,,Bonbon Kokiyas,1
+item,1096,name,it,,,Caramella Shellder,1
+item,1096,name,ja,,,シェルダーのアメ,1
+item,1096,name,ko,,,셀러의사탕,1
+item,1096,name,zh-Hans,,,大舌贝的糖果,1
+item,1096,name,zh-Hant,,,大舌貝的糖果,1
+item,1097,name,de,,,Nebulak-Bonbon,1
+item,1097,name,en,,,Gastly Candy,1
+item,1097,name,es,,,Caramelo Gastly,1
+item,1097,name,es-419,,,Caramelo Gastly,1
+item,1097,name,fr,,,Bonbon Fantominus,1
+item,1097,name,it,,,Caramella Gastly,1
+item,1097,name,ja,,,ゴースのアメ,1
+item,1097,name,ko,,,고오스의사탕,1
+item,1097,name,zh-Hans,,,鬼斯的糖果,1
+item,1097,name,zh-Hant,,,鬼斯的糖果,1
+item,1098,name,de,,,Onix-Bonbon,1
+item,1098,name,en,,,Onix Candy,1
+item,1098,name,es,,,Caramelo Onix,1
+item,1098,name,es-419,,,Caramelo Onix,1
+item,1098,name,fr,,,Bonbon Onix,1
+item,1098,name,it,,,Caramella Onix,1
+item,1098,name,ja,,,イワークのアメ,1
+item,1098,name,ko,,,롱스톤의사탕,1
+item,1098,name,zh-Hans,,,大岩蛇的糖果,1
+item,1098,name,zh-Hant,,,大岩蛇的糖果,1
+item,1099,name,de,,,Traumato-Bonbon,1
+item,1099,name,en,,,Drowzee Candy,1
+item,1099,name,es,,,Caramelo Drowzee,1
+item,1099,name,es-419,,,Caramelo Drowzee,1
+item,1099,name,fr,,,Bonbon Soporifik,1
+item,1099,name,it,,,Caramella Drowzee,1
+item,1099,name,ja,,,スリープのアメ,1
+item,1099,name,ko,,,슬리프의사탕,1
+item,1099,name,zh-Hans,,,催眠貘的糖果,1
+item,1099,name,zh-Hant,,,催眠貘的糖果,1
+item,1100,name,de,,,Krabby-Bonbon,1
+item,1100,name,en,,,Krabby Candy,1
+item,1100,name,es,,,Caramelo Krabby,1
+item,1100,name,es-419,,,Caramelo Krabby,1
+item,1100,name,fr,,,Bonbon Krabby,1
+item,1100,name,it,,,Caramella Krabby,1
+item,1100,name,ja,,,クラブのアメ,1
+item,1100,name,ko,,,크랩의사탕,1
+item,1100,name,zh-Hans,,,大钳蟹的糖果,1
+item,1100,name,zh-Hant,,,大鉗蟹的糖果,1
+item,1101,name,de,,,Voltobal-Bonbon,1
+item,1101,name,en,,,Voltorb Candy,1
+item,1101,name,es,,,Caramelo Voltorb,1
+item,1101,name,es-419,,,Caramelo Voltorb,1
+item,1101,name,fr,,,Bonbon Voltorbe,1
+item,1101,name,it,,,Caramella Voltorb,1
+item,1101,name,ja,,,ビリリダマのアメ,1
+item,1101,name,ko,,,찌리리공의사탕,1
+item,1101,name,zh-Hans,,,霹雳电球的糖果,1
+item,1101,name,zh-Hant,,,霹靂電球的糖果,1
+item,1102,name,de,,,Owei-Bonbon,1
+item,1102,name,en,,,Exeggcute Candy,1
+item,1102,name,es,,,Caramelo Exeggcute,1
+item,1102,name,es-419,,,Caramelo Exeggcute,1
+item,1102,name,fr,,,Bonbon Noeunoeuf,1
+item,1102,name,it,,,Caramella Exeggcute,1
+item,1102,name,ja,,,タマタマのアメ,1
+item,1102,name,ko,,,아라리의사탕,1
+item,1102,name,zh-Hans,,,蛋蛋的糖果,1
+item,1102,name,zh-Hant,,,蛋蛋的糖果,1
+item,1103,name,de,,,Tragosso-Bonbon,1
+item,1103,name,en,,,Cubone Candy,1
+item,1103,name,es,,,Caramelo Cubone,1
+item,1103,name,es-419,,,Caramelo Cubone,1
+item,1103,name,fr,,,Bonbon Osselait,1
+item,1103,name,it,,,Caramella Cubone,1
+item,1103,name,ja,,,カラカラのアメ,1
+item,1103,name,ko,,,탕구리의사탕,1
+item,1103,name,zh-Hans,,,卡拉卡拉的糖果,1
+item,1103,name,zh-Hant,,,卡拉卡拉的糖果,1
+item,1104,name,de,,,Kicklee-Bonbon,1
+item,1104,name,en,,,Hitmonlee Candy,1
+item,1104,name,es,,,Caramelo Hitmonlee,1
+item,1104,name,es-419,,,Caramelo Hitmonlee,1
+item,1104,name,fr,,,Bonbon Kicklee,1
+item,1104,name,it,,,Caramella Hitmonlee,1
+item,1104,name,ja,,,サワムラーのアメ,1
+item,1104,name,ko,,,시라소몬의사탕,1
+item,1104,name,zh-Hans,,,飞腿郎的糖果,1
+item,1104,name,zh-Hant,,,飛腿郎的糖果,1
+item,1105,name,de,,,Nockchan-Bonbon,1
+item,1105,name,en,,,Hitmonchan Candy,1
+item,1105,name,es,,,Caramelo Hitmonchan,1
+item,1105,name,es-419,,,Caramelo Hitmonchan,1
+item,1105,name,fr,,,Bonbon Tygnon,1
+item,1105,name,it,,,Caramella Hitmonchan,1
+item,1105,name,ja,,,エビワラーのアメ,1
+item,1105,name,ko,,,홍수몬의사탕,1
+item,1105,name,zh-Hans,,,快拳郎的糖果,1
+item,1105,name,zh-Hant,,,快拳郎的糖果,1
+item,1106,name,de,,,Schlurp-Bonbon,1
+item,1106,name,en,,,Lickitung Candy,1
+item,1106,name,es,,,Caramelo Lickitung,1
+item,1106,name,es-419,,,Caramelo Lickitung,1
+item,1106,name,fr,,,Bonbon Excelangue,1
+item,1106,name,it,,,Caramella Lickitung,1
+item,1106,name,ja,,,ベロリンガのアメ,1
+item,1106,name,ko,,,내루미의사탕,1
+item,1106,name,zh-Hans,,,大舌头的糖果,1
+item,1106,name,zh-Hant,,,大舌頭的糖果,1
+item,1107,name,de,,,Smogon-Bonbon,1
+item,1107,name,en,,,Koffing Candy,1
+item,1107,name,es,,,Caramelo Koffing,1
+item,1107,name,es-419,,,Caramelo Koffing,1
+item,1107,name,fr,,,Bonbon Smogo,1
+item,1107,name,it,,,Caramella Koffing,1
+item,1107,name,ja,,,ドガースのアメ,1
+item,1107,name,ko,,,또가스의사탕,1
+item,1107,name,zh-Hans,,,瓦斯弹的糖果,1
+item,1107,name,zh-Hant,,,瓦斯彈的糖果,1
+item,1108,name,de,,,Rihorn-Bonbon,1
+item,1108,name,en,,,Rhyhorn Candy,1
+item,1108,name,es,,,Caramelo Rhyhorn,1
+item,1108,name,es-419,,,Caramelo Rhyhorn,1
+item,1108,name,fr,,,Bonbon Rhinocorne,1
+item,1108,name,it,,,Caramella Rhyhorn,1
+item,1108,name,ja,,,サイホーンのアメ,1
+item,1108,name,ko,,,뿔카노의사탕,1
+item,1108,name,zh-Hans,,,独角犀牛的糖果,1
+item,1108,name,zh-Hant,,,獨角犀牛的糖果,1
+item,1109,name,de,,,Chaneira-Bonbon,1
+item,1109,name,en,,,Chansey Candy,1
+item,1109,name,es,,,Caramelo Chansey,1
+item,1109,name,es-419,,,Caramelo Chansey,1
+item,1109,name,fr,,,Bonbon Leveinard,1
+item,1109,name,it,,,Caramella Chansey,1
+item,1109,name,ja,,,ラッキーのアメ,1
+item,1109,name,ko,,,럭키의사탕,1
+item,1109,name,zh-Hans,,,吉利蛋的糖果,1
+item,1109,name,zh-Hant,,,吉利蛋的糖果,1
+item,1110,name,de,,,Tangela-Bonbon,1
+item,1110,name,en,,,Tangela Candy,1
+item,1110,name,es,,,Caramelo Tangela,1
+item,1110,name,es-419,,,Caramelo Tangela,1
+item,1110,name,fr,,,Bonbon Saquedeneu,1
+item,1110,name,it,,,Caramella Tangela,1
+item,1110,name,ja,,,モンジャラのアメ,1
+item,1110,name,ko,,,덩쿠리의사탕,1
+item,1110,name,zh-Hans,,,蔓藤怪的糖果,1
+item,1110,name,zh-Hant,,,蔓藤怪的糖果,1
+item,1111,name,de,,,Kangama-Bonbon,1
+item,1111,name,en,,,Kangaskhan Candy,1
+item,1111,name,es,,,Caramelo Kangaskhan,1
+item,1111,name,es-419,,,Caramelo Kangaskhan,1
+item,1111,name,fr,,,Bonbon Kangourex,1
+item,1111,name,it,,,Caramella Kangaskhan,1
+item,1111,name,ja,,,ガルーラのアメ,1
+item,1111,name,ko,,,캥카의사탕,1
+item,1111,name,zh-Hans,,,袋兽的糖果,1
+item,1111,name,zh-Hant,,,袋獸的糖果,1
+item,1112,name,de,,,Seeper-Bonbon,1
+item,1112,name,en,,,Horsea Candy,1
+item,1112,name,es,,,Caramelo Horsea,1
+item,1112,name,es-419,,,Caramelo Horsea,1
+item,1112,name,fr,,,Bonbon Hypotrempe,1
+item,1112,name,it,,,Caramella Horsea,1
+item,1112,name,ja,,,タッツーのアメ,1
+item,1112,name,ko,,,쏘드라의사탕,1
+item,1112,name,zh-Hans,,,墨海马的糖果,1
+item,1112,name,zh-Hant,,,墨海馬的糖果,1
+item,1113,name,de,,,Goldini-Bonbon,1
+item,1113,name,en,,,Goldeen Candy,1
+item,1113,name,es,,,Caramelo Goldeen,1
+item,1113,name,es-419,,,Caramelo Goldeen,1
+item,1113,name,fr,,,Bonbon Poissirène,1
+item,1113,name,it,,,Caramella Goldeen,1
+item,1113,name,ja,,,トサキントのアメ,1
+item,1113,name,ko,,,콘치의사탕,1
+item,1113,name,zh-Hans,,,角金鱼的糖果,1
+item,1113,name,zh-Hant,,,角金魚的糖果,1
+item,1114,name,de,,,Sterndu-Bonbon,1
+item,1114,name,en,,,Staryu Candy,1
+item,1114,name,es,,,Caramelo Staryu,1
+item,1114,name,es-419,,,Caramelo Staryu,1
+item,1114,name,fr,,,Bonbon Stari,1
+item,1114,name,it,,,Caramella Staryu,1
+item,1114,name,ja,,,ヒトデマンのアメ,1
+item,1114,name,ko,,,별가사리의사탕,1
+item,1114,name,zh-Hans,,,海星星的糖果,1
+item,1114,name,zh-Hant,,,海星星的糖果,1
+item,1115,name,de,,,Pantimos-Bonbon,1
+item,1115,name,en,,,Mr. Mime Candy,1
+item,1115,name,es,,,Caramelo Mr. Mime,1
+item,1115,name,es-419,,,Caramelo Mr. Mime,1
+item,1115,name,fr,,,Bonbon M. Mime,1
+item,1115,name,it,,,Caramella Mr. Mime,1
+item,1115,name,ja,,,バリヤードのアメ,1
+item,1115,name,ko,,,마임맨의사탕,1
+item,1115,name,zh-Hans,,,魔墙人偶的糖果,1
+item,1115,name,zh-Hant,,,魔牆人偶的糖果,1
+item,1116,name,de,,,Sichlor-Bonbon,1
+item,1116,name,en,,,Scyther Candy,1
+item,1116,name,es,,,Caramelo Scyther,1
+item,1116,name,es-419,,,Caramelo Scyther,1
+item,1116,name,fr,,,Bonbon Insécateur,1
+item,1116,name,it,,,Caramella Scyther,1
+item,1116,name,ja,,,ストライクのアメ,1
+item,1116,name,ko,,,스라크의사탕,1
+item,1116,name,zh-Hans,,,飞天螳螂的糖果,1
+item,1116,name,zh-Hant,,,飛天螳螂的糖果,1
+item,1117,name,de,,,Rossana-Bonbon,1
+item,1117,name,en,,,Jynx Candy,1
+item,1117,name,es,,,Caramelo Jynx,1
+item,1117,name,es-419,,,Caramelo Jynx,1
+item,1117,name,fr,,,Bonbon Lippoutou,1
+item,1117,name,it,,,Caramella Jynx,1
+item,1117,name,ja,,,ルージュラのアメ,1
+item,1117,name,ko,,,루주라의사탕,1
+item,1117,name,zh-Hans,,,迷唇姐的糖果,1
+item,1117,name,zh-Hant,,,迷唇姐的糖果,1
+item,1118,name,de,,,Elektek-Bonbon,1
+item,1118,name,en,,,Electabuzz Candy,1
+item,1118,name,es,,,Caramelo Electabuzz,1
+item,1118,name,es-419,,,Caramelo Electabuzz,1
+item,1118,name,fr,,,Bonbon Élektek,1
+item,1118,name,it,,,Caramella Electabuzz,1
+item,1118,name,ja,,,エレブーのアメ,1
+item,1118,name,ko,,,에레브의사탕,1
+item,1118,name,zh-Hans,,,电击兽的糖果,1
+item,1118,name,zh-Hant,,,電擊獸的糖果,1
+item,1119,name,de,,,Pinsir-Bonbon,1
+item,1119,name,en,,,Pinsir Candy,1
+item,1119,name,es,,,Caramelo Pinsir,1
+item,1119,name,es-419,,,Caramelo Pinsir,1
+item,1119,name,fr,,,Bonbon Scarabrute,1
+item,1119,name,it,,,Caramella Pinsir,1
+item,1119,name,ja,,,カイロスのアメ,1
+item,1119,name,ko,,,쁘사이저의사탕,1
+item,1119,name,zh-Hans,,,凯罗斯的糖果,1
+item,1119,name,zh-Hant,,,凱羅斯的糖果,1
+item,1120,name,de,,,Tauros-Bonbon,1
+item,1120,name,en,,,Tauros Candy,1
+item,1120,name,es,,,Caramelo Tauros,1
+item,1120,name,es-419,,,Caramelo Tauros,1
+item,1120,name,fr,,,Bonbon Tauros,1
+item,1120,name,it,,,Caramella Tauros,1
+item,1120,name,ja,,,ケンタロスのアメ,1
+item,1120,name,ko,,,켄타로스의사탕,1
+item,1120,name,zh-Hans,,,肯泰罗的糖果,1
+item,1120,name,zh-Hant,,,肯泰羅的糖果,1
+item,1121,name,de,,,Karpador-Bonbon,1
+item,1121,name,en,,,Magikarp Candy,1
+item,1121,name,es,,,Caramelo Magikarp,1
+item,1121,name,es-419,,,Caramelo Magikarp,1
+item,1121,name,fr,,,Bonbon Magicarpe,1
+item,1121,name,it,,,Caramella Magikarp,1
+item,1121,name,ja,,,コイキングのアメ,1
+item,1121,name,ko,,,잉어킹의사탕,1
+item,1121,name,zh-Hans,,,鲤鱼王的糖果,1
+item,1121,name,zh-Hant,,,鯉魚王的糖果,1
+item,1122,name,de,,,Lapras-Bonbon,1
+item,1122,name,en,,,Lapras Candy,1
+item,1122,name,es,,,Caramelo Lapras,1
+item,1122,name,es-419,,,Caramelo Lapras,1
+item,1122,name,fr,,,Bonbon Lokhlass,1
+item,1122,name,it,,,Caramella Lapras,1
+item,1122,name,ja,,,ラプラスのアメ,1
+item,1122,name,ko,,,라프라스의사탕,1
+item,1122,name,zh-Hans,,,拉普拉斯的糖果,1
+item,1122,name,zh-Hant,,,拉普拉斯的糖果,1
+item,1123,name,de,,,Ditto-Bonbon,1
+item,1123,name,en,,,Ditto Candy,1
+item,1123,name,es,,,Caramelo Ditto,1
+item,1123,name,es-419,,,Caramelo Ditto,1
+item,1123,name,fr,,,Bonbon Métamorph,1
+item,1123,name,it,,,Caramella Ditto,1
+item,1123,name,ja,,,メタモンのアメ,1
+item,1123,name,ko,,,메타몽의사탕,1
+item,1123,name,zh-Hans,,,百变怪的糖果,1
+item,1123,name,zh-Hant,,,百變怪的糖果,1
+item,1124,name,de,,,Evoli-Bonbon,1
+item,1124,name,en,,,Eevee Candy,1
+item,1124,name,es,,,Caramelo Eevee,1
+item,1124,name,es-419,,,Caramelo Eevee,1
+item,1124,name,fr,,,Bonbon Évoli,1
+item,1124,name,it,,,Caramella Eevee,1
+item,1124,name,ja,,,イーブイのアメ,1
+item,1124,name,ko,,,이브이의사탕,1
+item,1124,name,zh-Hans,,,伊布的糖果,1
+item,1124,name,zh-Hant,,,伊布的糖果,1
+item,1125,name,de,,,Porygon-Bonbon,1
+item,1125,name,en,,,Porygon Candy,1
+item,1125,name,es,,,Caramelo Porygon,1
+item,1125,name,es-419,,,Caramelo Porygon,1
+item,1125,name,fr,,,Bonbon Porygon,1
+item,1125,name,it,,,Caramella Porygon,1
+item,1125,name,ja,,,ポリゴンのアメ,1
+item,1125,name,ko,,,폴리곤의사탕,1
+item,1125,name,zh-Hans,,,多边兽的糖果,1
+item,1125,name,zh-Hant,,,多邊獸的糖果,1
+item,1126,name,de,,,Amonitas-Bonbon,1
+item,1126,name,en,,,Omanyte Candy,1
+item,1126,name,es,,,Caramelo Omanyte,1
+item,1126,name,es-419,,,Caramelo Omanyte,1
+item,1126,name,fr,,,Bonbon Amonita,1
+item,1126,name,it,,,Caramella Omanyte,1
+item,1126,name,ja,,,オムナイトのアメ,1
+item,1126,name,ko,,,암나이트의사탕,1
+item,1126,name,zh-Hans,,,菊石兽的糖果,1
+item,1126,name,zh-Hant,,,菊石獸的糖果,1
+item,1127,name,de,,,Kabuto-Bonbon,1
+item,1127,name,en,,,Kabuto Candy,1
+item,1127,name,es,,,Caramelo Kabuto,1
+item,1127,name,es-419,,,Caramelo Kabuto,1
+item,1127,name,fr,,,Bonbon Kabuto,1
+item,1127,name,it,,,Caramella Kabuto,1
+item,1127,name,ja,,,カブトのアメ,1
+item,1127,name,ko,,,투구의사탕,1
+item,1127,name,zh-Hans,,,化石盔的糖果,1
+item,1127,name,zh-Hant,,,化石盔的糖果,1
+item,1128,name,de,,,Aerodactyl-Bonbon,1
+item,1128,name,en,,,Aerodactyl Candy,1
+item,1128,name,es,,,Caramelo Aerodactyl,1
+item,1128,name,es-419,,,Caramelo Aerodactyl,1
+item,1128,name,fr,,,Bonbon Ptéra,1
+item,1128,name,it,,,Caramella Aerodactyl,1
+item,1128,name,ja,,,プテラのアメ,1
+item,1128,name,ko,,,프테라의사탕,1
+item,1128,name,zh-Hans,,,化石翼龙的糖果,1
+item,1128,name,zh-Hant,,,化石翼龍的糖果,1
+item,1129,name,de,,,Relaxo-Bonbon,1
+item,1129,name,en,,,Snorlax Candy,1
+item,1129,name,es,,,Caramelo Snorlax,1
+item,1129,name,es-419,,,Caramelo Snorlax,1
+item,1129,name,fr,,,Bonbon Ronflex,1
+item,1129,name,it,,,Caramella Snorlax,1
+item,1129,name,ja,,,カビゴンのアメ,1
+item,1129,name,ko,,,잠만보의사탕,1
+item,1129,name,zh-Hans,,,卡比兽的糖果,1
+item,1129,name,zh-Hant,,,卡比獸的糖果,1
+item,1130,name,de,,,Arktos-Bonbon,1
+item,1130,name,en,,,Articuno Candy,1
+item,1130,name,es,,,Caramelo Articuno,1
+item,1130,name,es-419,,,Caramelo Articuno,1
+item,1130,name,fr,,,Bonbon Artikodin,1
+item,1130,name,it,,,Caramella Articuno,1
+item,1130,name,ja,,,フリーザーのアメ,1
+item,1130,name,ko,,,프리져의사탕,1
+item,1130,name,zh-Hans,,,急冻鸟的糖果,1
+item,1130,name,zh-Hant,,,急凍鳥的糖果,1
+item,1131,name,de,,,Zapdos-Bonbon,1
+item,1131,name,en,,,Zapdos Candy,1
+item,1131,name,es,,,Caramelo Zapdos,1
+item,1131,name,es-419,,,Caramelo Zapdos,1
+item,1131,name,fr,,,Bonbon Électhor,1
+item,1131,name,it,,,Caramella Zapdos,1
+item,1131,name,ja,,,サンダーのアメ,1
+item,1131,name,ko,,,썬더의사탕,1
+item,1131,name,zh-Hans,,,闪电鸟的糖果,1
+item,1131,name,zh-Hant,,,閃電鳥的糖果,1
+item,1132,name,de,,,Lavados-Bonbon,1
+item,1132,name,en,,,Moltres Candy,1
+item,1132,name,es,,,Caramelo Moltres,1
+item,1132,name,es-419,,,Caramelo Moltres,1
+item,1132,name,fr,,,Bonbon Sulfura,1
+item,1132,name,it,,,Caramella Moltres,1
+item,1132,name,ja,,,ファイヤーのアメ,1
+item,1132,name,ko,,,파이어의사탕,1
+item,1132,name,zh-Hans,,,火焰鸟的糖果,1
+item,1132,name,zh-Hant,,,火焰鳥的糖果,1
+item,1133,name,de,,,Dratini-Bonbon,1
+item,1133,name,en,,,Dratini Candy,1
+item,1133,name,es,,,Caramelo Dratini,1
+item,1133,name,es-419,,,Caramelo Dratini,1
+item,1133,name,fr,,,Bonbon Minidraco,1
+item,1133,name,it,,,Caramella Dratini,1
+item,1133,name,ja,,,ミニリュウのアメ,1
+item,1133,name,ko,,,미뇽의사탕,1
+item,1133,name,zh-Hans,,,迷你龙的糖果,1
+item,1133,name,zh-Hant,,,迷你龍的糖果,1
+item,1134,name,de,,,Mewtu-Bonbon,1
+item,1134,name,en,,,Mewtwo Candy,1
+item,1134,name,es,,,Caramelo Mewtwo,1
+item,1134,name,es-419,,,Caramelo Mewtwo,1
+item,1134,name,fr,,,Bonbon Mewtwo,1
+item,1134,name,it,,,Caramella Mewtwo,1
+item,1134,name,ja,,,ミュウツーのアメ,1
+item,1134,name,ko,,,뮤츠의사탕,1
+item,1134,name,zh-Hans,,,超梦的糖果,1
+item,1134,name,zh-Hant,,,超夢的糖果,1
+item,1135,name,de,,,Mew-Bonbon,1
+item,1135,name,en,,,Mew Candy,1
+item,1135,name,es,,,Caramelo Mew,1
+item,1135,name,es-419,,,Caramelo Mew,1
+item,1135,name,fr,,,Bonbon Mew,1
+item,1135,name,it,,,Caramella Mew,1
+item,1135,name,ja,,,ミュウのアメ,1
+item,1135,name,ko,,,뮤의사탕,1
+item,1135,name,zh-Hans,,,梦幻的糖果,1
+item,1135,name,zh-Hant,,,夢幻的糖果,1
+item,1136,name,de,,,Meltan-Bonbon,1
+item,1136,name,en,,,Meltan Candy,1
+item,1136,name,es,,,Caramelo Meltan,1
+item,1136,name,es-419,,,Caramelo Meltan,1
+item,1136,name,fr,,,Bonbon Meltan,1
+item,1136,name,it,,,Caramella Meltan,1
+item,1136,name,ja,,,メルタンのアメ,1
+item,1136,name,ko,,,멜탄의사탕,1
+item,1136,name,zh-Hans,,,美录坦的糖果,1
+item,1136,name,zh-Hant,,,美錄坦的糖果,1
+item,1137,name,de,,,Magmar-Bonbon,1
+item,1137,name,en,,,Magmar Candy,1
+item,1137,name,es,,,Caramelo Magmar,1
+item,1137,name,es-419,,,Caramelo Magmar,1
+item,1137,name,fr,,,Bonbon Magmar,1
+item,1137,name,it,,,Caramella Magmar,1
+item,1137,name,ja,,,ブーバーのアメ,1
+item,1137,name,ko,,,마그마의사탕,1
+item,1137,name,zh-Hans,,,鸭嘴火兽的糖果,1
+item,1137,name,zh-Hant,,,鴨嘴火獸的糖果,1
 item,1138,name,de,,,Empfehlungsbrief,1
 item,1138,name,en,,,Endorsement,1
 item,1138,name,es,,,Recomendación,1
