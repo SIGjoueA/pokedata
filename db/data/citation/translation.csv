@@ -168048,3 +168048,23 @@ id,table_name,row_key,column_name,document_id,observed_value,agrees
 859627,translation,"[""item"",""1030"",""name"",""zh-Hans"",null,null]",text,8782,"""银色叶子""",1
 859628,translation,"[""item"",""1030"",""name"",""zh-Hant"",null,null]",text,76,"""銀色葉子""",0
 859629,translation,"[""item"",""1030"",""name"",""zh-Hant"",null,null]",text,8783,"""銀葉""",1
+859856,translation,"[""item"",""10115"",""name"",""de"",null,null]",text,8777,"""GS-Ball""",1
+859857,translation,"[""item"",""10115"",""name"",""en"",null,null]",text,8775,"""GS Ball""",1
+859858,translation,"[""item"",""10115"",""name"",""es"",null,null]",text,8779,"""GS Ball""",1
+859859,translation,"[""item"",""10115"",""name"",""es-419"",null,null]",text,8780,"""GS Ball""",1
+859860,translation,"[""item"",""10115"",""name"",""fr"",null,null]",text,8776,"""GS Ball""",1
+859861,translation,"[""item"",""10115"",""name"",""it"",null,null]",text,8778,"""GS Ball""",1
+859862,translation,"[""item"",""10115"",""name"",""ja"",null,null]",text,8774,"""ジーエスボール""",1
+859863,translation,"[""item"",""10115"",""name"",""ko"",null,null]",text,8781,"""GS볼""",1
+859864,translation,"[""item"",""10115"",""name"",""zh-Hans"",null,null]",text,8782,"""ＧＳ球""",1
+859865,translation,"[""item"",""10115"",""name"",""zh-Hant"",null,null]",text,8783,"""ＧＳ球""",1
+859866,translation,"[""item"",""10129"",""name"",""de"",null,null]",text,8777,"""Egg Ticket""",1
+859867,translation,"[""item"",""10129"",""name"",""en"",null,null]",text,8775,"""Egg Ticket""",1
+859868,translation,"[""item"",""10129"",""name"",""es"",null,null]",text,8779,"""Ticket huevo""",1
+859869,translation,"[""item"",""10129"",""name"",""es-419"",null,null]",text,8780,"""Ticket huevo""",1
+859870,translation,"[""item"",""10129"",""name"",""fr"",null,null]",text,8776,"""Ticket Œuf""",1
+859871,translation,"[""item"",""10129"",""name"",""it"",null,null]",text,8778,"""Bigl.Uovo""",1
+859872,translation,"[""item"",""10129"",""name"",""ja"",null,null]",text,8774,"""タマゴけん""",1
+859873,translation,"[""item"",""10129"",""name"",""ko"",null,null]",text,8781,"""알 티켓""",1
+859874,translation,"[""item"",""10129"",""name"",""zh-Hans"",null,null]",text,8782,"""宝可梦的蛋兑换券""",1
+859875,translation,"[""item"",""10129"",""name"",""zh-Hant"",null,null]",text,8783,"""寶可夢蛋兌換券""",1
